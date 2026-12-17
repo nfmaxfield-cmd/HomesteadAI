@@ -1,0 +1,786 @@
+round6a calc run, 2026-12-17 (drafter). Merged temp copy /home/claude/scratch/m6a/data: drug_doses.json (247) + round6a.json (87) = 334. Called with indication=<entry id>, route=<entry route>.
+duplicate ids vs live: []
+validate() errors: []
+
+=== azithromycin_shigellosis (Provisional) | shigellosis (bloody diarrhoea; bacillary dysentery), second line: child 1 month to 17 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  120.0-120.0 mg per dose (once daily), daily top 120.0 mg, max for person None | other: days 2 to 5 (MSF)=applies
+  5y 18kg                  216.0-216.0 mg per dose (once daily), daily top 216.0 mg, max for person None | other: days 2 to 5 (MSF)=applies
+  10y 30kg                 360.0-360.0 mg per dose (once daily), daily top 360.0 mg, max for person None | other: days 2 to 5 (MSF)=applies
+  15y 50kg                 500-500 mg per dose (once daily), daily top 500.0 mg, max for person None [capped] | other: days 2 to 5 (MSF)=applies
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead azithromycin_shigellosis_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead azithromycin_shigellosis_adult
+
+=== azithromycin_shigellosis_adult (Provisional) | shigellosis (bloody diarrhoea; bacillary dysentery), second line: adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead azithromycin_shigellosis
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead azithromycin_shigellosis
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead azithromycin_shigellosis
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead azithromycin_shigellosis
+  adult 30y 70kg           FIXED: Adults: 500 mg on day 1, then 250 mg once daily on days 2 to 5 (MSF).
+  pregnant adult 30y 70kg  FIXED: Adults: 500 mg on day 1, then 250 mg once daily on days 2 to 5 (MSF).
+
+=== cefixime_shigellosis (Provisional) | shigellosis (bloody diarrhoea; bacillary dysentery), second line: child 1 month to 17 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  80.0-80.0 mg per dose (once daily), daily top 80.0 mg, max for person 400.0
+  5y 18kg                  144.0-144.0 mg per dose (once daily), daily top 144.0 mg, max for person 400.0
+  10y 30kg                 240.0-240.0 mg per dose (once daily), daily top 240.0 mg, max for person 400.0
+  15y 50kg                 400.0-400.0 mg per dose (once daily), daily top 400.0 mg, max for person 400.0
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefixime_shigellosis_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefixime_shigellosis_adult
+
+=== cefixime_shigellosis_adult (Provisional) | shigellosis (bloody diarrhoea; bacillary dysentery), second line: adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefixime_shigellosis
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefixime_shigellosis
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefixime_shigellosis
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefixime_shigellosis
+  adult 30y 70kg           FIXED: Adults: 400 mg once daily for 5 days (MSF).
+  pregnant adult 30y 70kg  FIXED: Adults: 400 mg once daily for 5 days (MSF).
+
+=== ceftriaxone_shigellosis (Provisional) | shigellosis (bloody diarrhoea; bacillary dysentery), severe or cannot take by mouth: child 1 month to 17 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  500.0-1000.0 mg per dose (once daily), daily top 1000.0 mg, max for person 1000.0
+  5y 18kg                  900.0-1000 mg per dose (once daily), daily top 1000.0 mg, max for person 1000.0 [capped]
+  10y 30kg                 1000-1000 mg per dose (once daily), daily top 1000.0 mg, max for person 1000.0 [capped]
+  15y 50kg                 1000-1000 mg per dose (once daily), daily top 1000.0 mg, max for person 1000.0 [capped]
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_shigellosis_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_shigellosis_adult
+
+=== ceftriaxone_shigellosis_adult (Provisional) | shigellosis (bloody diarrhoea; bacillary dysentery), severe or cannot take by mouth: adults incl. pregnancy
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_shigellosis
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_shigellosis
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_shigellosis
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_shigellosis
+  adult 30y 70kg           FIXED: Adults (also pregnant women): 1 to 2 g once daily IM for 3 days (MSF).
+  pregnant adult 30y 70kg  FIXED: Adults (also pregnant women): 1 to 2 g once daily IM for 3 days (MSF).
+
+=== ciprofloxacin_pyelonephritis_adult (Provisional) | kidney infection (acute pyelonephritis), uncomplicated, outpatient: adults, after a single ceftriaxone or gentamicin dose | avoid_in_pregnancy
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Adults: 500 mg 2 times daily for 7 days, after ceftriaxone 1 g IM single dose or gentamicin 5 mg/kg IM single dose (MSF).
+  pregnant adult 30y 70kg  FIXED: Adults: 500 mg 2 times daily for 7 days, after ceftriaxone 1 g IM single dose or gentamicin 5 mg/kg IM single dose (MSF). | PREGNANCY WARNING (2 cautions)
+
+=== ciprofloxacin_cystitis_adult (Provisional) | bladder infection (acute cystitis), treatment failure or recurrent (more than 3-4 a year): young non-pregnant women | avoid_in_pregnancy
+  newborn 0.02y 3kg        REFUSED: Not covered under age 16 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 16 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 16 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 16 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 16 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: 500 mg 2 times daily for 3 days (MSF, young non-pregnant women, failure or recurrence).
+  pregnant adult 30y 70kg  FIXED: 500 mg 2 times daily for 3 days (MSF, young non-pregnant women, failure or recurrence). | PREGNANCY WARNING (2 cautions)
+
+=== trimethoprim_cystitis_child (Provisional) | bladder infection (lower urinary tract infection; cystitis): child 3 months to 11 years | avoid_in_pregnancy
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.25 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  40.0-40.0 mg per dose (twice a day), daily top 80.0 mg, max for person None | other: fixed dose 3-5 months (NICE)=n/a; fixed dose 6 months-5 years (NICE)=applies; fixed dose 6-11 years (NICE)=n/a
+  5y 18kg                  72.0-72.0 mg per dose (twice a day), daily top 144.0 mg, max for person None | other: fixed dose 3-5 months (NICE)=n/a; fixed dose 6 months-5 years (NICE)=applies; fixed dose 6-11 years (NICE)=n/a
+  10y 30kg                 120.0-120.0 mg per dose (twice a day), daily top 240.0 mg, max for person None | other: fixed dose 3-5 months (NICE)=n/a; fixed dose 6 months-5 years (NICE)=n/a; fixed dose 6-11 years (NICE)=applies
+  15y 50kg                 REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead trimethoprim_cystitis_12to15
+  adult 30y 70kg           REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead trimethoprim_cystitis_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead trimethoprim_cystitis_adult
+
+=== trimethoprim_cystitis_12to15 (Provisional) | bladder infection (lower urinary tract infection; cystitis): 12 to 15 years | avoid_in_pregnancy
+  newborn 0.02y 3kg        REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead trimethoprim_cystitis_child
+  5y 18kg                  REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead trimethoprim_cystitis_child
+  10y 30kg                 REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead trimethoprim_cystitis_child
+  15y 50kg                 FIXED: 200 mg twice a day for 3 days (NICE, 12-15 years).
+  adult 30y 70kg           REFUSED: Not covered above age 15.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead trimethoprim_cystitis_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 15.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead trimethoprim_cystitis_adult
+
+=== trimethoprim_cystitis_adult (Provisional) | bladder infection (lower urinary tract infection; cystitis): 16 and over, not pregnant | avoid_in_pregnancy
+  newborn 0.02y 3kg        REFUSED: Not covered under age 16 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 16 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead trimethoprim_cystitis_child
+  5y 18kg                  REFUSED: Not covered under age 16 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead trimethoprim_cystitis_child
+  10y 30kg                 REFUSED: Not covered under age 16 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead trimethoprim_cystitis_child
+  15y 50kg                 REFUSED: Not covered under age 16 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead trimethoprim_cystitis_12to15
+  adult 30y 70kg           FIXED: 200 mg twice a day: women 3 days; men 7 days (NICE).
+  pregnant adult 30y 70kg  FIXED: 200 mg twice a day: women 3 days; men 7 days (NICE). | PREGNANCY WARNING (1 cautions)
+
+=== cefalexin_cystitis (Provisional) | bladder infection (lower urinary tract infection; cystitis), second choice: child 3 months to 11 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.25 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  125.0-125.0 mg per dose (twice a day), daily top 250.0 mg, max for person None | other: fixed dose 3-11 months (NICE)=n/a; fixed dose 1-4 years (NICE)=applies; fixed dose 5-11 years (NICE)=n/a
+  5y 18kg                  225.0-225.0 mg per dose (twice a day), daily top 450.0 mg, max for person None | other: fixed dose 3-11 months (NICE)=n/a; fixed dose 1-4 years (NICE)=n/a; fixed dose 5-11 years (NICE)=applies
+  10y 30kg                 375.0-375.0 mg per dose (twice a day), daily top 750.0 mg, max for person None | other: fixed dose 3-11 months (NICE)=n/a; fixed dose 1-4 years (NICE)=n/a; fixed dose 5-11 years (NICE)=applies
+  15y 50kg                 REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefalexin_cystitis_12to15
+  adult 30y 70kg           REFUSED: Not covered above age 11.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 11.99 years (person is 30). No vetted dose covers this person; get help.
+
+=== cefalexin_cystitis_12to15 (Provisional) | bladder infection (lower urinary tract infection; cystitis), second choice: 12 to 15 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefalexin_cystitis
+  5y 18kg                  REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefalexin_cystitis
+  10y 30kg                 REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefalexin_cystitis
+  15y 50kg                 FIXED: 500 mg twice a day for 3 days (NICE).
+  adult 30y 70kg           REFUSED: Not covered above age 15.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 15.99 years (person is 30). No vetted dose covers this person; get help.
+
+=== cefalexin_cystitis_pregnancy (Provisional) | bladder infection (lower urinary tract infection; cystitis) in pregnancy: pregnant women 12 and over | pregnancy_only
+  newborn 0.02y 3kg        REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y 10kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y 18kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 30kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y 50kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 30y 70kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult 30y 70kg  FIXED: Pregnant women: 500 mg twice a day for 7 days (NICE second choice; first choice nitrofurantoin, avoided at term).
+
+=== amoxicillin_cystitis_pregnancy (Provisional) | bladder infection (lower urinary tract infection; cystitis) in pregnancy, only if culture shows the germ is susceptible: pregnant women 12 and over | pregnancy_only
+  newborn 0.02y 3kg        REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y 10kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y 18kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 30kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y 50kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 30y 70kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult 30y 70kg  FIXED: Pregnant women: 500 mg three times a day for 7 days, ONLY if culture shows susceptibility (NICE).
+
+=== cefixime_cystitis (Provisional) | bladder infection (acute cystitis): girls 2 years and over
+  newborn 0.02y 3kg        REFUSED: Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 2 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  144.0-144.0 mg per dose (once daily), daily top 144.0 mg, max for person None
+  10y 30kg                 240.0-240.0 mg per dose (once daily), daily top 240.0 mg, max for person None
+  15y 50kg                 400.0-400.0 mg per dose (once daily), daily top 400.0 mg, max for person None
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefixime_cystitis_pregnancy
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefixime_cystitis_pregnancy
+
+=== cefixime_cystitis_pregnancy (Provisional) | bladder infection (acute cystitis): pregnant or breastfeeding women
+  newborn 0.02y 3kg        REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 12 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefixime_cystitis
+  10y 30kg                 REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefixime_cystitis
+  15y 50kg                 FIXED: Pregnant or breastfeeding women: 200 mg 2 times daily for 5 days (MSF).
+  adult 30y 70kg           FIXED: Pregnant or breastfeeding women: 200 mg 2 times daily for 5 days (MSF).
+  pregnant adult 30y 70kg  FIXED: Pregnant or breastfeeding women: 200 mg 2 times daily for 5 days (MSF).
+
+=== amoxicillin_clavulanate_cystitis (Provisional) | bladder infection (acute cystitis): girls 2 years and over
+  newborn 0.02y 3kg        REFUSED: Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 2 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  225.0-225.0 mg per dose (2 times daily), daily top 450.0 mg, max for person None
+  10y 30kg                 375.0-375.0 mg per dose (2 times daily), daily top 750.0 mg, max for person None
+  15y 50kg                 625.0-625.0 mg per dose (2 times daily), daily top 1250.0 mg, max for person None
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+
+=== ceftriaxone_pyelonephritis (Provisional) | kidney infection (acute pyelonephritis): child 1 month and over
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  500.0-500.0 mg per dose (once daily), daily top 500.0 mg, max for person None
+  5y 18kg                  900.0-900.0 mg per dose (once daily), daily top 900.0 mg, max for person None
+  10y 30kg                 1000-1000 mg per dose (once daily), daily top 1000.0 mg, max for person None [capped]
+  15y 50kg                 1000-1000 mg per dose (once daily), daily top 1000.0 mg, max for person None [capped]
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+
+=== ceftriaxone_pyelonephritis_adult (Provisional) | kidney infection (acute pyelonephritis): adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Adults outpatient: 1 g IM single dose, with ciprofloxacin 500 mg 2 times daily 7 days. Admitted: 1 g IV once daily for at least 3 days (+ gentamicin 5 mg/kg onc
+  pregnant adult 30y 70kg  FIXED: Adults outpatient: 1 g IM single dose, with ciprofloxacin 500 mg 2 times daily 7 days. Admitted: 1 g IV once daily for at least 3 days (+ gentamicin 5 mg/kg onc
+
+=== amoxicillin_clavulanate_pyelonephritis (Provisional) | kidney infection (acute pyelonephritis), by mouth after ceftriaxone: child 1 month and over, under 40 kg
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  250.0-250.0 mg per dose (2 times daily), daily top 500.0 mg, max for person None
+  5y 18kg                  450.0-450.0 mg per dose (2 times daily), daily top 900.0 mg, max for person None
+  10y 30kg                 750.0-750.0 mg per dose (2 times daily), daily top 1500.0 mg, max for person None
+  15y 50kg                 REFUSED: Only covers weight under 40 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_clavulanate_pyelonephritis_40kg
+  adult 30y 70kg           REFUSED: Only covers weight under 40 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_clavulanate_pyelonephritis_40kg
+  pregnant adult 30y 70kg  REFUSED: Only covers weight under 40 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_clavulanate_pyelonephritis_40kg
+
+=== amoxicillin_clavulanate_pyelonephritis_40kg (Provisional) | kidney infection (acute pyelonephritis): 40 kg and over and adults
+  newborn 0.02y 3kg        REFUSED: Not covered under 40 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under 40 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_clavulanate_pyelonephritis
+  5y 18kg                  REFUSED: Not covered under 40 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_clavulanate_pyelonephritis
+  10y 30kg                 REFUSED: Not covered under 40 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_clavulanate_pyelonephritis
+  15y 50kg                 FIXED: 40 kg and over: ratio 8:1 2000 mg amoxicillin a day, or ratio 7:1 1750 mg a day (MSF); children to complete 10 days, adults 10 to 14 days.
+  adult 30y 70kg           FIXED: 40 kg and over: ratio 8:1 2000 mg amoxicillin a day, or ratio 7:1 1750 mg a day (MSF); children to complete 10 days, adults 10 to 14 days.
+  pregnant adult 30y 70kg  FIXED: 40 kg and over: ratio 8:1 2000 mg amoxicillin a day, or ratio 7:1 1750 mg a day (MSF); children to complete 10 days, adults 10 to 14 days.
+
+=== cefixime_pyelonephritis_adult (Provisional) | kidney infection (acute pyelonephritis), uncomplicated outpatient: adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Adults: 200 mg 2 times daily, or 400 mg once daily, for 10 to 14 days (MSF).
+  pregnant adult 30y 70kg  FIXED: Adults: 200 mg 2 times daily, or 400 mg once daily, for 10 to 14 days (MSF).
+
+=== amoxicillin_clavulanate_cellulitis (Provisional) | skin infection (cellulitis; erysipelas), outpatient: child under 40 kg
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.25 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  250.0-250.0 mg per dose (2 times daily), daily top 500.0 mg, max for person None
+  5y 18kg                  450.0-450.0 mg per dose (2 times daily), daily top 900.0 mg, max for person None
+  10y 30kg                 750.0-750.0 mg per dose (2 times daily), daily top 1500.0 mg, max for person None
+  15y 50kg                 REFUSED: Only covers weight under 40 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_clavulanate_cellulitis_40kg
+  adult 30y 70kg           REFUSED: Only covers weight under 40 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_clavulanate_cellulitis_40kg
+  pregnant adult 30y 70kg  REFUSED: Only covers weight under 40 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_clavulanate_cellulitis_40kg
+
+=== amoxicillin_clavulanate_cellulitis_40kg (Provisional) | skin infection (cellulitis; erysipelas), outpatient: 40 kg and over and adults
+  newborn 0.02y 3kg        REFUSED: Not covered under 40 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under 40 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_clavulanate_cellulitis
+  5y 18kg                  REFUSED: Not covered under 40 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_clavulanate_cellulitis
+  10y 30kg                 REFUSED: Not covered under 40 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_clavulanate_cellulitis
+  15y 50kg                 FIXED: Ratio 8:1: 2000 mg a day (2 tablets of 500/62.5 mg 2 times daily) OR ratio 7:1: 1750 mg a day (1 tablet of 875/125 mg 2 times daily) (MSF).
+  adult 30y 70kg           FIXED: Ratio 8:1: 2000 mg a day (2 tablets of 500/62.5 mg 2 times daily) OR ratio 7:1: 1750 mg a day (1 tablet of 875/125 mg 2 times daily) (MSF).
+  pregnant adult 30y 70kg  FIXED: Ratio 8:1: 2000 mg a day (2 tablets of 500/62.5 mg 2 times daily) OR ratio 7:1: 1750 mg a day (1 tablet of 875/125 mg 2 times daily) (MSF).
+
+=== doxycycline_bites_penicillin_allergy (Provisional) | animal or human bite, penicillin allergy (with metronidazole): 12 years and over | avoid_in_pregnancy
+  newborn 0.02y 3kg        REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 12 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 12 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 12 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 FIXED: 200 mg on the first day, then 100 mg or 200 mg once daily, WITH metronidazole 400 mg three times a day (NICE).
+  adult 30y 70kg           FIXED: 200 mg on the first day, then 100 mg or 200 mg once daily, WITH metronidazole 400 mg three times a day (NICE).
+  pregnant adult 30y 70kg  FIXED: 200 mg on the first day, then 100 mg or 200 mg once daily, WITH metronidazole 400 mg three times a day (NICE). | PREGNANCY WARNING (2 cautions)
+
+=== metronidazole_bites_penicillin_allergy (Provisional) | animal or human bite, penicillin allergy (with doxycycline): 12 years and over
+  newborn 0.02y 3kg        REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 12 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 12 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 12 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 FIXED: 400 mg three times a day, WITH doxycycline (NICE).
+  adult 30y 70kg           FIXED: 400 mg three times a day, WITH doxycycline (NICE).
+  pregnant adult 30y 70kg  FIXED: 400 mg three times a day, WITH doxycycline (NICE).
+
+=== cotrimoxazole_bites_child (Provisional) | animal or human bite when co-amoxiclav is unsuitable (penicillin allergy): child 6 weeks to 11 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  240.0-240.0 mg per dose (twice a day), daily top 480.0 mg, max for person None | other: fixed 6 weeks-5 months (NICE)=n/a; fixed 6 months-5 years (NICE)=applies; fixed 6-11 years (NICE)=n/a
+  5y 18kg                  432.0-432.0 mg per dose (twice a day), daily top 864.0 mg, max for person None | other: fixed 6 weeks-5 months (NICE)=n/a; fixed 6 months-5 years (NICE)=applies; fixed 6-11 years (NICE)=n/a
+  10y 30kg                 720.0-720.0 mg per dose (twice a day), daily top 1440.0 mg, max for person None | other: fixed 6 weeks-5 months (NICE)=n/a; fixed 6 months-5 years (NICE)=n/a; fixed 6-11 years (NICE)=applies
+  15y 50kg                 REFUSED: Not covered above age 11.99 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Not covered above age 11.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 11.99 years (person is 30). No vetted dose covers this person; get help.
+
+=== cefazolin_burn_infection (Provisional) | burn with systemic infection (with ciprofloxacin): child over 1 month
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  250.0-250.0 mg per dose (every 8 hours), daily top 750.0 mg, max for person None
+  5y 18kg                  450.0-450.0 mg per dose (every 8 hours), daily top 1350.0 mg, max for person None
+  10y 30kg                 750.0-750.0 mg per dose (every 8 hours), daily top 2250.0 mg, max for person None
+  15y 50kg                 1250.0-1250.0 mg per dose (every 8 hours), daily top 3750.0 mg, max for person None
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_burn_infection_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_burn_infection_adult
+
+=== cefazolin_burn_infection_adult (Provisional) | burn with systemic infection (with ciprofloxacin): adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_burn_infection
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_burn_infection
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_burn_infection
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_burn_infection
+  adult 30y 70kg           FIXED: Adults: 2 g IV every 8 hours (MSF).
+  pregnant adult 30y 70kg  FIXED: Adults: 2 g IV every 8 hours (MSF).
+
+=== ciprofloxacin_burn_infection (Provisional) | burn with systemic infection (with cefazolin): child over 1 month | avoid_in_pregnancy
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  150.0-150.0 mg per dose (2 times daily), daily top 300.0 mg, max for person None
+  5y 18kg                  270.0-270.0 mg per dose (2 times daily), daily top 540.0 mg, max for person None
+  10y 30kg                 450.0-450.0 mg per dose (2 times daily), daily top 900.0 mg, max for person None
+  15y 50kg                 500-500 mg per dose (2 times daily), daily top 1000.0 mg, max for person None [capped]
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ciprofloxacin_burn_infection_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ciprofloxacin_burn_infection_adult
+
+=== ciprofloxacin_burn_infection_adult (Provisional) | burn with systemic infection (with cefazolin): adults | avoid_in_pregnancy
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ciprofloxacin_burn_infection
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ciprofloxacin_burn_infection
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ciprofloxacin_burn_infection
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ciprofloxacin_burn_infection
+  adult 30y 70kg           FIXED: Adults: 500 mg 3 times daily (MSF burns).
+  pregnant adult 30y 70kg  FIXED: Adults: 500 mg 3 times daily (MSF burns). | PREGNANCY WARNING (1 cautions)
+
+=== ciprofloxacin_tularemia (Provisional) | tularemia (rabbit fever): child 1 month to 17 years | avoid_in_pregnancy
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  150.0-150.0 mg per dose (every 12 hours), daily top 300.0 mg, max for person None | other: every 8 hours (CDC)=applies; IV (CDC)=applies
+  5y 18kg                  270.0-270.0 mg per dose (every 12 hours), daily top 540.0 mg, max for person None | other: every 8 hours (CDC)=applies; IV (CDC)=applies
+  10y 30kg                 450.0-450.0 mg per dose (every 12 hours), daily top 900.0 mg, max for person None | other: every 8 hours (CDC)=applies; IV (CDC)=applies
+  15y 50kg                 750.0-750.0 mg per dose (every 12 hours), daily top 1500.0 mg, max for person None | other: every 8 hours (CDC)=applies; IV (CDC)=applies
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ciprofloxacin_tularemia_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ciprofloxacin_tularemia_adult
+
+=== ciprofloxacin_tularemia_adult (Provisional) | tularemia (rabbit fever): adults | avoid_in_pregnancy
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ciprofloxacin_tularemia
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ciprofloxacin_tularemia
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ciprofloxacin_tularemia
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ciprofloxacin_tularemia
+  adult 30y 70kg           FIXED: Adults: 750 mg by mouth every 12 hours for 10 days; or 400 mg IV every 8 hours (CDC).
+  pregnant adult 30y 70kg  FIXED: Adults: 750 mg by mouth every 12 hours for 10 days; or 400 mg IV every 8 hours (CDC). | PREGNANCY WARNING (1 cautions)
+
+=== levofloxacin_tularemia_under5 (Provisional) | tularemia (rabbit fever): child 1 month to under 5 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  100.0-100.0 mg per dose (every 12 hours), daily top 200.0 mg, max for person None
+  5y 18kg                  REFUSED: Not covered above age 4.99 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levofloxacin_tularemia_5to17
+  10y 30kg                 REFUSED: Not covered above age 4.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levofloxacin_tularemia_5to17
+  15y 50kg                 REFUSED: Not covered above age 4.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levofloxacin_tularemia_5to17
+  adult 30y 70kg           REFUSED: Not covered above age 4.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levofloxacin_tularemia_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 4.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levofloxacin_tularemia_adult
+
+=== levofloxacin_tularemia_5to17 (Provisional) | tularemia (rabbit fever): child 5 to 17 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 5 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 5 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levofloxacin_tularemia_under5
+  5y 18kg                  180.0-180.0 mg per dose (every 24 hours), daily top 180.0 mg, max for person None
+  10y 30kg                 300.0-300.0 mg per dose (every 24 hours), daily top 300.0 mg, max for person None
+  15y 50kg                 500.0-500.0 mg per dose (every 24 hours), daily top 500.0 mg, max for person None
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levofloxacin_tularemia_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levofloxacin_tularemia_adult
+
+=== levofloxacin_tularemia_adult (Provisional) | tularemia (rabbit fever): adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levofloxacin_tularemia_under5
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levofloxacin_tularemia_5to17
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levofloxacin_tularemia_5to17
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levofloxacin_tularemia_5to17
+  adult 30y 70kg           FIXED: Adults: 750 mg by mouth or IV every 24 hours for 10 days (CDC).
+  pregnant adult 30y 70kg  FIXED: Adults: 750 mg by mouth or IV every 24 hours for 10 days (CDC).
+
+=== gentamicin_tularemia (Provisional) | tularemia (rabbit fever), incl. severe: child 1 month to 17 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  50.0-75.0 mg per dose (every 24 hours), daily top 75.0 mg, max for person None
+  5y 18kg                  90.0-135.0 mg per dose (every 24 hours), daily top 135.0 mg, max for person None
+  10y 30kg                 150.0-225.0 mg per dose (every 24 hours), daily top 225.0 mg, max for person None
+  15y 50kg                 250.0-375.0 mg per dose (every 24 hours), daily top 375.0 mg, max for person None
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead gentamicin_tularemia_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead gentamicin_tularemia_adult
+
+=== gentamicin_tularemia_adult (Provisional) | tularemia (rabbit fever), incl. severe: adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead gentamicin_tularemia
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead gentamicin_tularemia
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead gentamicin_tularemia
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead gentamicin_tularemia
+  adult 30y 70kg           420.0-420.0 mg per dose (every 24 hours), daily top 420.0 mg, max for person None
+  pregnant adult 30y 70kg  420.0-420.0 mg per dose (every 24 hours), daily top 420.0 mg, max for person None
+
+=== doxycycline_tularemia (Provisional) | tularemia (rabbit fever), mild only: child 1 month to 17 years | avoid_in_pregnancy
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  22.0-22.0 mg per dose (every 12 hours), daily top 44.0 mg, max for person None | other: loading dose (CDC)=applies
+  5y 18kg                  39.6-39.6 mg per dose (every 12 hours), daily top 79.2 mg, max for person None | other: loading dose (CDC)=applies
+  10y 30kg                 66.0-66.0 mg per dose (every 12 hours), daily top 132.0 mg, max for person None | other: loading dose (CDC)=applies
+  15y 50kg                 100-100 mg per dose (every 12 hours), daily top 200.0 mg, max for person None [capped] | other: loading dose (CDC)=applies
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead doxycycline_tularemia_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead doxycycline_tularemia_adult
+
+=== doxycycline_tularemia_adult (Provisional) | tularemia (rabbit fever), mild only: adults | avoid_in_pregnancy
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead doxycycline_tularemia
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead doxycycline_tularemia
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead doxycycline_tularemia
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead doxycycline_tularemia
+  adult 30y 70kg           FIXED: Adults: 200 mg loading dose, then 100 mg every 12 hours for 14 to 21 days (CDC).
+  pregnant adult 30y 70kg  FIXED: Adults: 200 mg loading dose, then 100 mg every 12 hours for 14 to 21 days (CDC). | PREGNANCY WARNING (1 cautions)
+
+=== amoxicillin_clavulanate_iv_obstetric_infection (Provisional) | pelvic infection after abortion, miscarriage or birth (septic abortion; postpartum endometritis): first doses (IV/IM) | pregnancy_only
+  newborn 0.02y 3kg        REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y 10kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y 18kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 30kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y 50kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 30y 70kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult 30y 70kg  FIXED: 1000 mg IV every 8 hours (MSF) - dose expressed in amoxicillin
+
+=== ampicillin_obstetric_infection (Provisional) | pelvic infection after abortion, miscarriage or birth (septic abortion; postpartum endometritis): first doses (IV/IM) | pregnancy_only
+  newborn 0.02y 3kg        REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y 10kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y 18kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 30kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y 50kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 30y 70kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult 30y 70kg  FIXED: 2000 mg IV every 8 hours (MSF)
+
+=== metronidazole_iv_obstetric_infection (Provisional) | pelvic infection after abortion, miscarriage or birth (septic abortion; postpartum endometritis): first doses (IV/IM) | pregnancy_only
+  newborn 0.02y 3kg        REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y 10kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y 18kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 30kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y 50kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 30y 70kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult 30y 70kg  FIXED: 500 mg IV every 8 hours (MSF)
+
+=== gentamicin_obstetric_infection (Provisional) | pelvic infection after abortion, miscarriage or birth (septic abortion; postpartum endometritis): first doses (IV/IM) | pregnancy_only
+  newborn 0.02y 3kg        REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y 10kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y 18kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 30kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y 50kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 30y 70kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult 30y 70kg  350.0-350.0 mg per dose (once daily), daily top 350.0 mg, max for person None
+
+=== amoxicillin_clavulanate_obstetric_infection_oral (Provisional) | pelvic infection after abortion, miscarriage or birth (septic abortion; postpartum endometritis): by mouth (step-down after IV, or early minor endometritis) | pregnancy_only
+  newborn 0.02y 3kg        REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y 10kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y 18kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 30kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y 50kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 30y 70kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult 30y 70kg  FIXED: Ratio 8:1: 3000 mg a day (2 tablets of 500/62.5 mg 3 times daily) OR ratio 7:1: 2625 mg a day (1 tablet of 875/125 mg 3 times daily) (MSF).
+
+=== amoxicillin_obstetric_infection_oral (Provisional) | pelvic infection after abortion, miscarriage or birth (septic abortion; postpartum endometritis): by mouth with metronidazole (step-down, or retained placenta) | pregnancy_only
+  newborn 0.02y 3kg        REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y 10kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y 18kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 30kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y 50kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 30y 70kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult 30y 70kg  FIXED: 1 g 3 times daily WITH metronidazole 500 mg 3 times daily, 5 days (MSF).
+
+=== metronidazole_obstetric_infection_oral (Provisional) | pelvic infection after abortion, miscarriage or birth (septic abortion; postpartum endometritis): by mouth with amoxicillin (step-down, or retained placenta) | pregnancy_only
+  newborn 0.02y 3kg        REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y 10kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y 18kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 30kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y 50kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 30y 70kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult 30y 70kg  FIXED: 500 mg 3 times daily WITH amoxicillin 1 g 3 times daily, 5 days (MSF).
+
+=== amoxicillin_dental_abscess (Provisional) | dental abscess spreading into bone/tissue (dento-alveolar abscess), after drainage or extraction: child 1 month to 17 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  250.0-250.0 mg per dose (2 times daily), daily top 500.0 mg, max for person None
+  5y 18kg                  450.0-450.0 mg per dose (2 times daily), daily top 900.0 mg, max for person None
+  10y 30kg                 750.0-750.0 mg per dose (2 times daily), daily top 1500.0 mg, max for person None
+  15y 50kg                 1000-1000 mg per dose (2 times daily), daily top 2000.0 mg, max for person None [capped]
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_dental_abscess_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_dental_abscess_adult
+
+=== amoxicillin_dental_abscess_adult (Provisional) | dental abscess spreading into bone/tissue (dento-alveolar abscess), after drainage or extraction: adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_dental_abscess
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_dental_abscess
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_dental_abscess
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_dental_abscess
+  adult 30y 70kg           FIXED: Adults: 1 g 2 times daily for 5 days (MSF).
+  pregnant adult 30y 70kg  FIXED: Adults: 1 g 2 times daily for 5 days (MSF).
+
+=== metronidazole_tetanus_newborn_0to7d (Provisional) | tetanus: newborn 0 to 7 days
+  newborn 0.02y 3kg        22.5-22.5 mg per dose (every 12 hours (from 24 h after the day-1 dose)), daily top 45.0 mg, max for person None | other: day-1 dose (MSF)=applies
+  1y 10kg                  REFUSED: Not covered above age 0.02 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_child
+  5y 18kg                  REFUSED: Not covered above age 0.02 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_child
+  10y 30kg                 REFUSED: Not covered above age 0.02 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_child
+  15y 50kg                 REFUSED: Not covered above age 0.02 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_child
+  adult 30y 70kg           REFUSED: Not covered above age 0.02 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 0.02 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_adult
+
+=== metronidazole_tetanus_newborn_8to28d (Provisional) | tetanus: newborn 8 days to under 1 month
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.02 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_newborn_0to7d
+  1y 10kg                  REFUSED: Not covered above age 0.08 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_child
+  5y 18kg                  REFUSED: Not covered above age 0.08 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_child
+  10y 30kg                 REFUSED: Not covered above age 0.08 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_child
+  15y 50kg                 REFUSED: Not covered above age 0.08 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_child
+  adult 30y 70kg           REFUSED: Not covered above age 0.08 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 0.08 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_adult
+
+=== metronidazole_tetanus_child (Provisional) | tetanus: child 1 month to 17 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_newborn_0to7d
+  1y 10kg                  100.0-100.0 mg per dose (every 8 hours), daily top 300.0 mg, max for person 1500.0
+  5y 18kg                  180.0-180.0 mg per dose (every 8 hours), daily top 540.0 mg, max for person 1500.0
+  10y 30kg                 300.0-300.0 mg per dose (every 8 hours), daily top 900.0 mg, max for person 1500.0
+  15y 50kg                 500.0-500.0 mg per dose (every 8 hours), daily top 1500.0 mg, max for person 1500.0
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_adult
+
+=== metronidazole_tetanus_adult (Provisional) | tetanus: adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_newborn_0to7d
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_child
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_child
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_child
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_tetanus_child
+  adult 30y 70kg           FIXED: Adults: 500 mg IV every 8 hours for 7 days (MSF).
+  pregnant adult 30y 70kg  FIXED: Adults: 500 mg IV every 8 hours for 7 days (MSF).
+
+=== chloramphenicol_eye_corneal_abrasion (Provisional) | scratched eye surface (corneal abrasion)
+  newborn 0.02y 3kg        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg                  FIXED: Chloramphenicol 1% eye ointment: put in once straight away, then four times a day for 5 days (after the pad comes off, or straight away if no pad) (Moorfields).
+  5y 18kg                  FIXED: Chloramphenicol 1% eye ointment: put in once straight away, then four times a day for 5 days (after the pad comes off, or straight away if no pad) (Moorfields).
+  10y 30kg                 FIXED: Chloramphenicol 1% eye ointment: put in once straight away, then four times a day for 5 days (after the pad comes off, or straight away if no pad) (Moorfields).
+  15y 50kg                 FIXED: Chloramphenicol 1% eye ointment: put in once straight away, then four times a day for 5 days (after the pad comes off, or straight away if no pad) (Moorfields).
+  adult 30y 70kg           FIXED: Chloramphenicol 1% eye ointment: put in once straight away, then four times a day for 5 days (after the pad comes off, or straight away if no pad) (Moorfields).
+  pregnant adult 30y 70kg  FIXED: Chloramphenicol 1% eye ointment: put in once straight away, then four times a day for 5 days (after the pad comes off, or straight away if no pad) (Moorfields).
+
+=== mebendazole_worms (Verified) | worms (whipworm; roundworm; hookworm), 3-day course: 10 kg and over (over 6 months)
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.5 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  FIXED: 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children). | other: 500 mg single dose (CDC)=applies; pinworm single dose (MSF)=applies
+  5y 18kg                  FIXED: 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children). | other: 500 mg single dose (CDC)=applies; pinworm single dose (MSF)=applies
+  10y 30kg                 FIXED: 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children). | other: 500 mg single dose (CDC)=applies; pinworm single dose (MSF)=applies
+  15y 50kg                 FIXED: 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children). | other: 500 mg single dose (CDC)=applies; pinworm single dose (MSF)=applies
+  adult 30y 70kg           FIXED: 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children). | other: 500 mg single dose (CDC)=applies; pinworm single dose (MSF)=applies
+  pregnant adult 30y 70kg  FIXED: 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children). | other: 500 mg single dose (CDC)=applies; pinworm single dose (MSF)=applies
+
+=== mebendazole_worms_under10kg (Provisional) | worms (whipworm; roundworm; hookworm), 3-day course: child over 6 months, under 10 kg
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.5 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Only covers weight under 10 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead mebendazole_worms
+  5y 18kg                  REFUSED: Only covers weight under 10 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead mebendazole_worms
+  10y 30kg                 REFUSED: Only covers weight under 10 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead mebendazole_worms
+  15y 50kg                 REFUSED: Only covers weight under 10 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead mebendazole_worms
+  adult 30y 70kg           REFUSED: Only covers weight under 10 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead mebendazole_worms
+  pregnant adult 30y 70kg  REFUSED: Only covers weight under 10 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead mebendazole_worms
+
+=== albendazole_whipworm (Verified) | whipworm (trichuriasis), 3-day course: 10 kg and over (over 6 months)
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.5 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  FIXED: 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).
+  5y 18kg                  FIXED: 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).
+  10y 30kg                 FIXED: 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).
+  15y 50kg                 FIXED: 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).
+  adult 30y 70kg           FIXED: 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).
+  pregnant adult 30y 70kg  FIXED: 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).
+
+=== albendazole_whipworm_under10kg (Provisional) | whipworm (trichuriasis), 3-day course: child over 6 months, under 10 kg
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.5 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Only covers weight under 10 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead albendazole_whipworm
+  5y 18kg                  REFUSED: Only covers weight under 10 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead albendazole_whipworm
+  10y 30kg                 REFUSED: Only covers weight under 10 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead albendazole_whipworm
+  15y 50kg                 REFUSED: Only covers weight under 10 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead albendazole_whipworm
+  adult 30y 70kg           REFUSED: Only covers weight under 10 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead albendazole_whipworm
+  pregnant adult 30y 70kg  REFUSED: Only covers weight under 10 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead albendazole_whipworm
+
+=== ivermectin_whipworm (Provisional) | whipworm (trichuriasis), 3-day course: 15 kg and over
+  newborn 0.02y 3kg        REFUSED: Not covered under 15 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under 15 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5y 18kg                  3.6-3.6 mg per dose (once daily), daily top 3.6 mg, max for person None
+  10y 30kg                 6.0-6.0 mg per dose (once daily), daily top 6.0 mg, max for person None
+  15y 50kg                 10.0-10.0 mg per dose (once daily), daily top 10.0 mg, max for person None
+  adult 30y 70kg           14.0-14.0 mg per dose (once daily), daily top 14.0 mg, max for person None
+  pregnant adult 30y 70kg  14.0-14.0 mg per dose (once daily), daily top 14.0 mg, max for person None
+
+=== albendazole_trichinellosis (Provisional) | trichinellosis (trichinosis; from undercooked pork, bear or wild game): child 2 to 17 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 2 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  90.0-90.0 mg per dose (2 times daily), daily top 180.0 mg, max for person None | other: CDC adult and pediatric dose=applies
+  10y 30kg                 150.0-150.0 mg per dose (2 times daily), daily top 300.0 mg, max for person None | other: CDC adult and pediatric dose=applies
+  15y 50kg                 250.0-250.0 mg per dose (2 times daily), daily top 500.0 mg, max for person None | other: CDC adult and pediatric dose=applies
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead albendazole_trichinellosis_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead albendazole_trichinellosis_adult
+
+=== albendazole_trichinellosis_adult (Verified) | trichinellosis (trichinosis; from undercooked pork, bear or wild game): adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead albendazole_trichinellosis
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead albendazole_trichinellosis
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead albendazole_trichinellosis
+  adult 30y 70kg           FIXED: Adults: 400 mg 2 times daily; MSF 10 to 15 days, CDC 8 to 14 days.
+  pregnant adult 30y 70kg  FIXED: Adults: 400 mg 2 times daily; MSF 10 to 15 days, CDC 8 to 14 days.
+
+=== mebendazole_trichinellosis (Provisional) | trichinellosis (trichinosis): child 2 to 17 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 2 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  45.0-45.0 mg per dose (2 times daily), daily top 90.0 mg, max for person None | other: CDC adult and pediatric dose=applies
+  10y 30kg                 75.0-75.0 mg per dose (2 times daily), daily top 150.0 mg, max for person None | other: CDC adult and pediatric dose=applies
+  15y 50kg                 125.0-125.0 mg per dose (2 times daily), daily top 250.0 mg, max for person None | other: CDC adult and pediatric dose=applies
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead mebendazole_trichinellosis_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead mebendazole_trichinellosis_adult
+
+=== mebendazole_trichinellosis_adult (Provisional) | trichinellosis (trichinosis): adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead mebendazole_trichinellosis
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead mebendazole_trichinellosis
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead mebendazole_trichinellosis
+  adult 30y 70kg           FIXED: Adults: 200 mg 2 times daily for 10 to 15 days (MSF). | other: CDC dose=applies
+  pregnant adult 30y 70kg  FIXED: Adults: 200 mg 2 times daily for 10 to 15 days (MSF). | other: CDC dose=applies
+
+=== prednisolone_trichinellosis (Provisional) | trichinellosis (trichinosis), with albendazole or mebendazole: child over 2 years and adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 2 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  9.0-18.0 mg per dose (once daily), daily top 18.0 mg, max for person None
+  10y 30kg                 15.0-30.0 mg per dose (once daily), daily top 30.0 mg, max for person None
+  15y 50kg                 25.0-50.0 mg per dose (once daily), daily top 50.0 mg, max for person None
+  adult 30y 70kg           35.0-70.0 mg per dose (once daily), daily top 70.0 mg, max for person None
+  pregnant adult 30y 70kg  35.0-70.0 mg per dose (once daily), daily top 70.0 mg, max for person None
+
+=== mupirocin_impetigo (Provisional) | impetigo (crusted skin sores), few lesions
+  newborn 0.02y 3kg        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg                  FIXED: 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).
+  5y 18kg                  FIXED: 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).
+  10y 30kg                 FIXED: 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).
+  15y 50kg                 FIXED: 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).
+  adult 30y 70kg           FIXED: 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).
+  pregnant adult 30y 70kg  FIXED: 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).
+
+=== miconazole_skin (Provisional) | fungal skin infection (ringworm; skin-fold candidiasis)
+  newborn 0.02y 3kg        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg                  FIXED: Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with o
+  5y 18kg                  FIXED: Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with o
+  10y 30kg                 FIXED: Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with o
+  15y 50kg                 FIXED: Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with o
+  adult 30y 70kg           FIXED: Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with o
+  pregnant adult 30y 70kg  FIXED: Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with o
+
+=== griseofulvin_scalp_ringworm (Provisional) | scalp ringworm (tinea capitis): child 1 to 11 years | avoid_in_pregnancy
+  newborn 0.02y 3kg        REFUSED: Not covered under age 1 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  100.0-200.0 mg per dose (once daily), daily top 200.0 mg, max for person 500.0
+  5y 18kg                  180.0-360.0 mg per dose (once daily), daily top 360.0 mg, max for person 500.0
+  10y 30kg                 300.0-500 mg per dose (once daily), daily top 500.0 mg, max for person 500.0 [capped]
+  15y 50kg                 REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead griseofulvin_scalp_ringworm_12plus
+  adult 30y 70kg           REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead griseofulvin_scalp_ringworm_12plus
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead griseofulvin_scalp_ringworm_12plus
+
+=== griseofulvin_scalp_ringworm_12plus (Provisional) | scalp ringworm (tinea capitis): 12 years and over and adults | avoid_in_pregnancy
+  newborn 0.02y 3kg        REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead griseofulvin_scalp_ringworm
+  5y 18kg                  REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead griseofulvin_scalp_ringworm
+  10y 30kg                 REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead griseofulvin_scalp_ringworm
+  15y 50kg                 FIXED: 500 mg to 1 g once daily, depending on severity, for 6 weeks minimum (up to 8 to 12 weeks) (MSF).
+  adult 30y 70kg           FIXED: 500 mg to 1 g once daily, depending on severity, for 6 weeks minimum (up to 8 to 12 weeks) (MSF).
+  pregnant adult 30y 70kg  FIXED: 500 mg to 1 g once daily, depending on severity, for 6 weeks minimum (up to 8 to 12 weeks) (MSF). | PREGNANCY WARNING (1 cautions)
+
+=== itraconazole_scalp_ringworm (Provisional) | scalp ringworm (tinea capitis): child | avoid_in_pregnancy
+  newborn 0.02y 3kg        REFUSED: Not covered under age 1 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  30.0-50.0 mg per dose (once daily), daily top 50.0 mg, max for person 200.0
+  5y 18kg                  54.0-90.0 mg per dose (once daily), daily top 90.0 mg, max for person 200.0
+  10y 30kg                 90.0-150.0 mg per dose (once daily), daily top 150.0 mg, max for person 200.0
+  15y 50kg                 150.0-200 mg per dose (once daily), daily top 200.0 mg, max for person 200.0 [capped]
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead itraconazole_scalp_ringworm_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead itraconazole_scalp_ringworm_adult
+
+=== itraconazole_scalp_ringworm_adult (Provisional) | scalp ringworm (tinea capitis): adults | avoid_in_pregnancy
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead itraconazole_scalp_ringworm
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead itraconazole_scalp_ringworm
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead itraconazole_scalp_ringworm
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead itraconazole_scalp_ringworm
+  adult 30y 70kg           FIXED: Adults: 200 mg once daily for 2 to 4 weeks (MSF).
+  pregnant adult 30y 70kg  FIXED: Adults: 200 mg once daily for 2 to 4 weeks (MSF). | PREGNANCY WARNING (1 cautions)
+
+=== azithromycin_leptospirosis (Provisional) | leptospirosis, mild (also first choice in pregnancy): child 1 month to 17 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  100.0-100.0 mg per dose (once daily), daily top 100.0 mg, max for person None | other: days 2 and 3 (MSF)=applies
+  5y 18kg                  180.0-180.0 mg per dose (once daily), daily top 180.0 mg, max for person None | other: days 2 and 3 (MSF)=applies
+  10y 30kg                 300.0-300.0 mg per dose (once daily), daily top 300.0 mg, max for person None | other: days 2 and 3 (MSF)=applies
+  15y 50kg                 500.0-500.0 mg per dose (once daily), daily top 500.0 mg, max for person None | other: days 2 and 3 (MSF)=applies
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead azithromycin_leptospirosis_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead azithromycin_leptospirosis_adult
+
+=== azithromycin_leptospirosis_adult (Provisional) | leptospirosis, mild (also first choice in pregnancy): adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead azithromycin_leptospirosis
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead azithromycin_leptospirosis
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead azithromycin_leptospirosis
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead azithromycin_leptospirosis
+  adult 30y 70kg           FIXED: Adults (MSF: particularly pregnant women): 1 g on day 1, then 500 mg once daily on days 2 and 3.
+  pregnant adult 30y 70kg  FIXED: Adults (MSF: particularly pregnant women): 1 g on day 1, then 500 mg once daily on days 2 and 3.
+
+=== amoxicillin_leptospirosis (Provisional) | leptospirosis, mild, if azithromycin is not available: child 1 month to 17 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  250.0-250.0 mg per dose (2 times daily), daily top 500.0 mg, max for person None
+  5y 18kg                  450.0-450.0 mg per dose (2 times daily), daily top 900.0 mg, max for person None
+  10y 30kg                 750.0-750.0 mg per dose (2 times daily), daily top 1500.0 mg, max for person None
+  15y 50kg                 1000-1000 mg per dose (2 times daily), daily top 2000.0 mg, max for person None [capped]
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_leptospirosis_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_leptospirosis_adult
+
+=== amoxicillin_leptospirosis_adult (Provisional) | leptospirosis, mild, if azithromycin is not available: adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_leptospirosis
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_leptospirosis
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_leptospirosis
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_leptospirosis
+  adult 30y 70kg           FIXED: Adults: 1 g 2 times daily for 7 days (MSF).
+  pregnant adult 30y 70kg  FIXED: Adults: 1 g 2 times daily for 7 days (MSF).
+
+=== ceftriaxone_leptospirosis (Provisional) | leptospirosis, severe: child 1 month to 17 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  800.0-1000.0 mg per dose (once daily), daily top 1000.0 mg, max for person None
+  5y 18kg                  1440.0-1800.0 mg per dose (once daily), daily top 1800.0 mg, max for person None
+  10y 30kg                 2000-2000 mg per dose (once daily), daily top 2000.0 mg, max for person None [capped]
+  15y 50kg                 2000-2000 mg per dose (once daily), daily top 2000.0 mg, max for person None [capped]
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_leptospirosis_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_leptospirosis_adult
+
+=== ceftriaxone_leptospirosis_adult (Provisional) | leptospirosis, severe: adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_leptospirosis
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_leptospirosis
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_leptospirosis
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_leptospirosis
+  adult 30y 70kg           FIXED: Adults: 2 g IV once daily for 7 days (MSF).
+  pregnant adult 30y 70kg  FIXED: Adults: 2 g IV once daily for 7 days (MSF).
+
+=== benzylpenicillin_leptospirosis (Provisional) | leptospirosis, severe (alternative to ceftriaxone): child 1 month to 17 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  300.0-300.0 mg per dose (every 6 hours), daily top 1200.0 mg, max for person None
+  5y 18kg                  540.0-540.0 mg per dose (every 6 hours), daily top 2160.0 mg, max for person None
+  10y 30kg                 900.0-900.0 mg per dose (every 6 hours), daily top 3600.0 mg, max for person None
+  15y 50kg                 1200-1200 mg per dose (every 6 hours), daily top 4800.0 mg, max for person None [capped]
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead benzylpenicillin_leptospirosis_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead benzylpenicillin_leptospirosis_adult
+
+=== benzylpenicillin_leptospirosis_adult (Provisional) | leptospirosis, severe (alternative to ceftriaxone): adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead benzylpenicillin_leptospirosis
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead benzylpenicillin_leptospirosis
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead benzylpenicillin_leptospirosis
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead benzylpenicillin_leptospirosis
+  adult 30y 70kg           FIXED: Adults: 1 to 2 MIU (600 to 1200 mg) IV every 6 hours for 7 days (MSF).
+  pregnant adult 30y 70kg  FIXED: Adults: 1 to 2 MIU (600 to 1200 mg) IV every 6 hours for 7 days (MSF).
+
+=== cefixime_typhoid (Provisional) | typhoid fever (enteric fever), uncomplicated: child 1 month to 17 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  100.0-100.0 mg per dose (2 times daily), daily top 200.0 mg, max for person None
+  5y 18kg                  180.0-180.0 mg per dose (2 times daily), daily top 360.0 mg, max for person None
+  10y 30kg                 200-200 mg per dose (2 times daily), daily top 400.0 mg, max for person None [capped]
+  15y 50kg                 200-200 mg per dose (2 times daily), daily top 400.0 mg, max for person None [capped]
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefixime_typhoid_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefixime_typhoid_adult
+
+=== cefixime_typhoid_adult (Provisional) | typhoid fever (enteric fever), uncomplicated: adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefixime_typhoid
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefixime_typhoid
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefixime_typhoid
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefixime_typhoid
+  adult 30y 70kg           FIXED: Adults: 200 mg 2 times daily for 10 to 14 days (MSF).
+  pregnant adult 30y 70kg  FIXED: Adults: 200 mg 2 times daily for 10 to 14 days (MSF).
+
+=== amoxicillin_typhoid (Provisional) | typhoid fever (enteric fever), only if known susceptible: child 1 month to 17 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  300.0-300.0 mg per dose (3 times daily), daily top 900.0 mg, max for person None
+  5y 18kg                  540.0-540.0 mg per dose (3 times daily), daily top 1620.0 mg, max for person None
+  10y 30kg                 900.0-900.0 mg per dose (3 times daily), daily top 2700.0 mg, max for person None
+  15y 50kg                 1000-1000 mg per dose (3 times daily), daily top 3000.0 mg, max for person None [capped]
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_typhoid_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_typhoid_adult
+
+=== amoxicillin_typhoid_adult (Provisional) | typhoid fever (enteric fever), only if known susceptible: adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_typhoid
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_typhoid
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_typhoid
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amoxicillin_typhoid
+  adult 30y 70kg           FIXED: Adults: 1 g 3 times daily for 14 days (MSF).
+  pregnant adult 30y 70kg  FIXED: Adults: 1 g 3 times daily for 14 days (MSF).
+
+=== cotrimoxazole_typhoid (Provisional) | typhoid fever (enteric fever), only if known susceptible: child 1 month to 17 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  200.0-200.0 mg per dose (2 times daily), daily top 400.0 mg, max for person None
+  5y 18kg                  360.0-360.0 mg per dose (2 times daily), daily top 720.0 mg, max for person None
+  10y 30kg                 600.0-600.0 mg per dose (2 times daily), daily top 1200.0 mg, max for person None
+  15y 50kg                 800-800 mg per dose (2 times daily), daily top 1600.0 mg, max for person None [capped]
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cotrimoxazole_typhoid_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cotrimoxazole_typhoid_adult
+
+=== cotrimoxazole_typhoid_adult (Provisional) | typhoid fever (enteric fever), only if known susceptible: adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cotrimoxazole_typhoid
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cotrimoxazole_typhoid
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cotrimoxazole_typhoid
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cotrimoxazole_typhoid
+  adult 30y 70kg           FIXED: Adults: 800 mg SMX + 160 mg TMP 2 times daily for 14 days (MSF).
+  pregnant adult 30y 70kg  FIXED: Adults: 800 mg SMX + 160 mg TMP 2 times daily for 14 days (MSF).
+
+=== hepatitis_a_vaccine_pep (Provisional) | hepatitis A post-exposure (after contact with a case): unvaccinated, 12 months and over
+  newborn 0.02y 3kg        REFUSED: Not covered under age 1 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  FIXED: ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened
+  5y 18kg                  FIXED: ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened
+  10y 30kg                 FIXED: ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened
+  15y 50kg                 FIXED: ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened
+  adult 30y 70kg           FIXED: ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened
+  pregnant adult 30y 70kg  FIXED: ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened
+
+=== hepatitis_a_immune_globulin_pep (Provisional) | hepatitis A post-exposure (after contact with a case): IG
+  newborn 0.02y 3kg        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg                  FIXED: GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).
+  5y 18kg                  FIXED: GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).
+  10y 30kg                 FIXED: GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).
+  15y 50kg                 FIXED: GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).
+  adult 30y 70kg           FIXED: GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).
+  pregnant adult 30y 70kg  FIXED: GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).
