@@ -1,0 +1,788 @@
+ID|Domain|Subcategory|Covers|Priority|Regional|Best source|Evidence
+H050|Water|Wells|Hand-dug and driven wells, well repair, casing, hand pumps|P1|No|Water Supply for Rural Areas (WHO); Practical Action briefs|recovered/7becf8be-saturation2.txt old K089 inferred (well casing)
+H051|Water|Water purification|Boiling, chlorine and bleach dosing, filters, SODIS, ceramic and slow-sand filters|P1|No|WHO Guidelines for Drinking-water Quality; CDC household water treatment|planning/GAP_AUDIT.md old K091 named (P1, no card)
+H052|Water|Rain catchment and storage|Roof catchment, first-flush diverters, cisterns, tank sizing|P1|Yes|The Texas Manual on Rainwater Harvesting (TWDB, 3rd ed., 2005)|recovered/03a0f674-anchors_check.md 9 / Rain catchment and storage; planning/GAP_AUDIT.md K092
+H053|Water|Household water budget|Litres per person, per animal, per garden; demand planning|P1|No|Sphere Handbook water standards|planning/GAP_AUDIT.md old K098 named
+H054|Water|Emergency water sources|Water heaters, pipes, pools, snow; what not to drink|P1|No|ready.gov; CDC|reconstructed
+H055|Sanitation and waste|Latrines and toilets|Pit latrines, composting toilets, siting from wells, maintenance|P1|No|WHO Guidelines on Sanitation and Health; The Humanure Handbook (Jenkins)|reconstructed
+H056|Sanitation and waste|Field hygiene and sanitation|Hand washing, food handling, waste disposal for the household and crews|P1|No|US Army TC 4-02.3 Field Hygiene and Sanitation (supersedes FM 21-10)|recovered/d08959fa-review.md K010/K077 anchor -> TC 4-02.3
+H057|Heating, cooling and ventilation|Wood heat|Stove selection and installation, chimneys, clearances, chimney fires, firewood needs|P1|Yes|NFPA 211; EPA Burn Wise|planning/GAP_AUDIT.md old K213 named (P1, no card)
+H058|Heating, cooling and ventilation|Winterizing an existing house without grid|Heating one zone, insulating windows and doors, draft sealing, banking foundations, draining unused plumbing|P1|Yes|To identify|recovered/d08959fa-review.md gap; planning/GAP_AUDIT.md K529 winterizing
+H059|Heating, cooling and ventilation|Keeping warm with little fuel|Clothing, bedding, one-room living, hot-water bottles|P1|No|To identify|reconstructed
+H060|Emergency and trauma care|Bleeding control and shock|Direct pressure, wound packing, tourniquets (commercial and improvised), pressure dressings, recognising and treating shock; gunshot and penetrating wounds to limbs and trunk|P1|No|Tactical Combat Casualty Care guidelines; Stop the Bleed (American College of Surgeons)|planning/GAP_AUDIT.md old K001 named (add gunshot/penetrating per planning/GAP_AUDIT.md)
+H061|Emergency and trauma care|Wound care and suturing|Cleaning, irrigation, closure by tape, glue, sutures and staples; when to leave a wound open; dressing changes; infection signs|P1|No|Where There Is No Doctor (Hesperian); Wilderness Medicine (Auerbach)|recovered/7becf8be-saturation2.txt old K002 inferred (cellulitis scenario)
+H062|Emergency and trauma care|Fractures, sprains and dislocations|Splinting, traction splints, reducing shoulder, finger and kneecap dislocations, casting with plaster, healing times; hip fracture in elders|P1|No|Where There Is No Doctor (Hesperian); Wilderness Medicine (Auerbach)|planning/GAP_AUDIT.md old K003 named; recovered/7becf8be-saturation2.txt K028 plaster casts
+H063|Emergency and trauma care|Burns|Cooling, assessing size and depth, dressings, fluid replacement by mouth, honey dressings, contractures, burn infection|P1|No|Where There Is No Doctor (Hesperian); WHO burn care guidance|reconstructed
+H064|Emergency and trauma care|Heat and cold illness|Heat exhaustion and heatstroke, hypothermia, frostbite, rewarming, lightning strike|P1|No|Wilderness Medicine (Auerbach); US Army TB MED 507 and TB MED 508|recovered/7becf8be-saturation2.txt old K004 inferred (lightning scenario); recovered/d08959fa-review.md K004/K031
+H065|Emergency and trauma care|Bites, stings and poisoning|Snakebite, spider and scorpion stings, bee-sting allergy and anaphylaxis, dog and wild-animal bites, poisonous plants and mushrooms|P1|Yes|Where There Is No Doctor (Hesperian); poison control centre guidance|planning/GAP_AUDIT.md old K005 named
+H066|Emergency and trauma care|CPR, choking and airway|Adult, child and infant CPR, choking, recovery position, airway adjuncts, when to stop|P1|No|American Heart Association / Red Cross first aid manuals|reconstructed
+H067|Emergency and trauma care|Poisoning and toxic exposures|Household and farm chemicals, lye burns from soap-making, pesticides, fuel ingestion, medication overdose, activated charcoal, button batteries|P1|No|Poison control centre guidance (poison.org); WHO/IPCS|recovered/d08959fa-review.md gap 1; recovered/7becf8be-saturation2.txt button battery scenario
+H068|Emergency and trauma care|Carbon monoxide poisoning|Generators, stoves and heaters indoors, symptoms, CO alarms, ventilation, treatment|P1|No|CDC carbon monoxide guidance|reconstructed
+H069|Public health and infectious disease|Epidemic isolation and quarantine|Isolating the sick, sick-room set-up, PPE, contact lists|P1|No|WHO infection prevention and control guidance|recovered/d08959fa-review.md K070 -> P1
+H070|Public health and infectious disease|Diseases from animals and ticks|Rabies, Lyme, hantavirus, tularemia, tick removal|P1|Yes|CDC zoonotic disease pages|recovered/d08959fa-review.md K071 -> P1; recovered/7becf8be-saturation2.txt Lyme, hantavirus
+H071|Public health and infectious disease|Diarrhoea, cholera and dysentery|Outbreak control, ORS, hand washing, safe food|P1|No|WHO cholera and diarrhoeal disease guidance|reconstructed
+H072|Public health and infectious disease|Hand hygiene and personal cleanliness|Hand washing stations, soap, bathing in winter|P1|No|WHO hand hygiene guidance|reconstructed
+H073|Food preservation and storage|Canning|Water-bath and pressure canning, safe processing times, botulism, jar reuse|P1|No|USDA Complete Guide to Home Canning|recovered/7becf8be-saturation2.txt old K173 inferred
+H074|Food preservation and storage|Root cellaring|Cellars, clamps, curing squash and sweet potatoes, storage conditions|P1|Yes|Root Cellaring (Bubel)|recovered/7becf8be-saturation2.txt old K176 inferred
+H075|Food preservation and storage|Bulk dry food storage|Grain, beans, rice: containers, oxygen absorbers, rodent-proofing, rotation|P1|No|USU Extension food storage guides|planning/GAP_AUDIT.md old K177 named (no card)
+H076|Food preservation and storage|Food spoilage and safety|Recognising spoiled food, botulism, mould, rancidity|P1|No|USDA FSIS; NCHFP|recovered/7becf8be-saturation2.txt K180/K190 inferred
+H077|Fire safety and wildfire|Fire prevention and firefighting|House fires, extinguishers, bucket brigades, water supply, no fire department|P1|No|NFPA; FEMA CERT fire safety unit|recovered/d08959fa-review.md K343 -> P1
+H078|Nutrition|Calorie and protein needs|Daily needs by age, sex, pregnancy and workload; rationing a household|P1|No|WHO/FAO energy and protein requirements|planning/GAP_AUDIT.md K106 (2,100 kcal per person)
+H079|Nutrition|Nutrition for children, pregnancy and elders|Weaning foods, growth monitoring, pregnancy and elder diets|P1|No|WHO; Where There Is No Doctor (Hesperian)|recovered/d08959fa-review.md K083 -> P1
+H080|General and long-term medicine|Common illnesses|Colds and flu, sore throat, minor digestive complaints, headache and migraine, minor aches|P1|No|Where There Is No Doctor (Hesperian)|planning/GAP_AUDIT.md old K014 named (add headache/migraine)
+H081|General and long-term medicine|Chronic disease management|High blood pressure and heart disease, asthma, diabetes without supplies (insulin stretching, ketoacidosis, low sugar), heart failure (salt, fluid, diuretic stock), thyroid disease|P1|No|Where There Is No Doctor (Hesperian); WHO HEARTS technical package|recovered/d08959fa-review.md K015 -> P1; planning/GAP_AUDIT.md K015 heart failure
+H082|General and long-term medicine|Life-sustaining drug dependency plan|Who depends on insulin, thyroid, anti-seizure, heart and transplant drugs; stock math, stretching, taper and end plans|P1|No|To identify|planning/GAP_AUDIT.md old K055 named
+H083|General and long-term medicine|Fever management|Measuring fever, cooling, paracetamol and ibuprofen, danger signs|P1|No|Where There Is No Doctor (Hesperian)|reconstructed
+H084|General and long-term medicine|Respiratory infections and pneumonia|Coughs, pneumonia, breathing rates, antibiotics, steam|P1|No|WHO IMCI; Where There Is No Doctor (Hesperian)|reconstructed
+H085|General and long-term medicine|Dehydration in adults and elders|Recognising and treating dehydration, ORS|P1|No|WHO|reconstructed
+H086|Medicines and pharmacy|Essential medicines|What to stock, WHO Model List, uses and substitutes|P1|No|WHO Model List of Essential Medicines (current); WHO Model Formulary (2008 ed.)|recovered/03a0f674-anchors_check.md 5 / Essential medicines
+H087|Medicines and pharmacy|Antibiotics and their use|Which antibiotic for which infection, courses, allergies, resistance|P1|No|MSF Clinical Guidelines; WHO AWaRe antibiotic book|reconstructed
+H088|Medicines and pharmacy|Dose calculation for children and weight|Weight-based dosing, the homestead dose calculator, measuring liquids|P1|No|MSF Essential Drugs guide; dose calculator (tools)|reconstructed
+H089|Medicines and pharmacy|Oral rehydration and IV fluids|ORS recipe, rectal and subcutaneous fluids, IV fluid limits|P1|No|WHO ORS guidance; MSF Clinical Guidelines|reconstructed
+H090|Women's health, pregnancy and birth|Childbirth|Normal labour and delivery, shoulder dystocia, breech and transverse lie, retained placenta, obstructed labour|P1|No|A Book for Midwives (Hesperian); WHO Managing Complications in Pregnancy and Childbirth|planning/GAP_AUDIT.md old K036 named; recovered/7becf8be-saturation2.txt scenarios
+H091|Women's health, pregnancy and birth|Postpartum bleeding and complications|Postpartum haemorrhage, uterine massage, oxytocin and misoprostol from stock, tranexamic acid, infection|P1|No|WHO Managing Complications in Pregnancy and Childbirth|recovered/7becf8be-saturation2.txt old K043 inferred
+H092|Women's health, pregnancy and birth|Pregnancy emergencies|Pre-eclampsia and eclampsia, bleeding in pregnancy, ectopic pregnancy, miscarriage|P1|No|WHO Managing Complications in Pregnancy and Childbirth|planning/GAP_AUDIT.md old K042 named
+H093|Women's health, pregnancy and birth|Newborn resuscitation|Helping Babies Breathe steps, bag and mask|P1|No|Helping Babies Breathe (AAP)|reconstructed
+H094|Children and parenting|Newborn care|Newborn checks, cord care, warmth, jaundice, feeding problems, vitamin K|P1|No|A Book for Midwives (Hesperian); WHO newborn care|recovered/7becf8be-saturation2.txt old K037 named (newborn care)
+H095|Children and parenting|Childhood illnesses|Fever, diarrhoea, dehydration, pneumonia in children, danger signs|P1|No|WHO IMCI; Where There Is No Doctor (Hesperian)|reconstructed
+H096|Children and parenting|Infant feeding without formula|Breast milk, wet nursing, safe substitutes, weaning|P1|No|WHO infant feeding guidance|reconstructed
+H097|Soil and crops|Basic vegetable growing|Bed preparation, sowing, transplanting, spacing, watering, yields per 100 ft|P1|No|How to Grow More Vegetables (Jeavons); extension guides|planning/GAP_AUDIT.md old K106 named (card)
+H098|Soil and crops|Staple crops: grains, beans and potatoes|Wheat, corn, oats, beans, potatoes: planting to harvest, yields per acre|P1|No|Small-Scale Grain Raising (Logsdon); extension guides|planning/GAP_AUDIT.md old K108 named; K580 yields
+H099|Soil and crops|Crop pests|Insect pests by crop, hand control, row covers, traps, biological control|P1|No|UC IPM; extension pest guides|recovered/d08959fa-review.md K109 -> P1
+H100|Soil and crops|Weed control|Hoeing, mulching, cultivation timing, stale seedbeds|P1|No|Steel in the Field (SARE)|recovered/d08959fa-review.md K112 -> P1
+H101|Soil and crops|Potato growing and storage|Seed potatoes, blight, hilling, yields, storage|P1|No|Extension potato guides|reconstructed
+H102|Soil and crops|Garden planning and yields|Plot size per person, succession, calorie crops|P1|No|How to Grow More Vegetables (Jeavons)|reconstructed
+H103|Soil and crops|Fast-maturing crops for year one|Radishes, greens, bush beans, potatoes, buckwheat: days to harvest and calories for the first season|P1|No|Extension guides|planning/GAP_AUDIT.md realism pass (calories)
+H104|Soil and crops|Breaking new ground for a first garden|Removing sod, sheet mulching, hand digging, first-year soil fixes|P1|No|Extension guides|reconstructed
+H105|Food processing and cooking|Cooking from scratch with stored foods|Recipes and methods for beans, grains and stored staples; stretching meals|P1|No|Joy of Cooking plus a wood-stove cooking source|recovered/d08959fa-review.md K185 add wood-stove source
+H106|Livestock|Poultry|Chickens, ducks, turkeys: housing, feed, laying, brooding, egg yields|P1|No|Storey's Guide to Raising Chickens|planning/GAP_AUDIT.md old K132 named (card)
+H107|Livestock|Goats and sheep|Husbandry, dairy and meat, feeding, shearing, kidding and lambing|P1|No|Storey's Guide to Raising Dairy Goats / Sheep|recovered/d08959fa-review.md K133 -> P1
+H108|Livestock|Rabbits and pigs|Fastest year-one meat: housing, feeding, breeding, yields|P1|No|Storey's Guides to Raising Rabbits / Pigs|recovered/d08959fa-review.md K135 -> P1
+H109|Veterinary care|Animal first aid and disease|Common diseases by species, wounds, bloat, scours, parasites, diagnosis|P1|No|Merck Veterinary Manual; Where There Is No Animal Doctor|recovered/7becf8be-saturation2.txt old K147 named as broad row
+H110|Veterinary care|Birthing problems in livestock|Assisted kidding, lambing, calving, farrowing; malpresentations|P1|No|Merck Veterinary Manual; Storey's guides|recovered/d08959fa-review.md K148 -> P1
+H111|Homestead planning and design|First 90 days transition plan|Ordered checklist for the first days, weeks and season after the grid goes down: water, heat, food inventory, medicine audit, security|P1|No|To write ourselves|recovered/d08959fa-review.md gap
+H112|Home and property security|Neighbourhood watch and drills|Watches, rally points, drills, block captains|P1|No|FEMA CERT|recovered/d08959fa-review.md K340 -> P1; planning/GAP_AUDIT.md K340
+H113|Mental health and resilience|Crisis mental health|Suicide risk, acute psychosis, psychological first aid (look, listen, link), restraint as last resort|P1|No|WHO Psychological First Aid guide; Where There Is No Psychiatrist (Patel)|recovered/d08959fa-review.md K061 -> P1
+H114|Woodworking, forestry and lumber|Chainsaw use and safety|Felling direction, escape routes, hazard trees, limbing, bucking, kickback, sharpening, PPE|P1|No|USDA Forest Service Chainsaw and Crosscut Saw Training Course|reconstructed
+H115|Woodworking, forestry and lumber|Firewood production and seasoning|Splitting, stacking, seasoning, moisture, firewood budget|P1|Yes|To identify|planning/GAP_AUDIT.md firewood_budget calculator
+H116|Energy and power|Generators|Running, maintaining and fuelling generators, backfeed and transfer switches|P1|No|Manufacturer manuals; NFPA 70|planning/GAP_AUDIT.md old K584 generator backfeed
+H117|Energy and power|Fuel stockpile storage and shelf life|Gasoline, diesel, propane, kerosene: stabilisers, rotation, water and microbial contamination, safe siting|P1|No|To identify|recovered/d08959fa-review.md gap; planning/GAP_AUDIT.md K536 (P1, no card)
+H118|Keeping the library alive|Backups|Copies of the library, rotation, offsite copies|P1|No|To write ourselves|recovered/7becf8be-saturation2.txt old K391 named (backups)
+H119|Keeping the library alive|Printed fallback set|Top cards printed on paper for when computers fail|P1|No|To write ourselves|recovered/d08959fa-review.md K396 printed fallback set
+H010|Water|Spring development and protection|Spring boxes, collection lines, overflow, contamination protection|P1|No|Penn State Extension spring development guides|planning/add_year.psv (batch R1)
+H011|Water|Drought water budgeting (Regional)|Rationing priorities for household, stock and garden; destocking decisions|P1|Yes|National Drought Mitigation Center (Univ. of Nebraska) planning guides|planning/add_year.psv (batch R1)
+H033|Water|Water source protection|Spring boxes, wellhead sealing, setbacks from latrines and livestock|P1|No|A Community Guide to Environmental Health (Hesperian), water chapters|planning/add_expert.psv (batch R1); overlaps H010 (review: dup K097/K104)
+H120|Water|Irrigation|Drip and furrow irrigation, gravity systems, scheduling, ditch shares|P1|Yes|FAO irrigation manuals|recovered/d08959fa-review.md K093 -> P1 (Regional)
+H121|Water|Well disinfection|Shock chlorination of wells and cisterns after contamination|P1|No|CDC well disinfection guidance|reconstructed
+H122|Water|Hauling and carrying water|Containers, carts, gravity lines from springs|P1|No|To identify|reconstructed
+H123|Sanitation and waste|Fly control|Filth flies breeding in manure and latrines, traps, screening food, manure handling, dysentery link|P1|No|WHO vector control; TC 4-02.3|recovered/d08959fa-review.md gap
+H124|Sanitation and waste|Rodent control around buildings|Rodent-proofing, trapping, hantavirus-safe cleanup|P1|No|CDC rodent control guidance|recovered/7becf8be-saturation2.txt old K506 inferred
+H125|Sanitation and waste|Toilets during floods and freezes|Bucket toilets, emergency sanitation|P1|No|To identify|reconstructed
+H126|Heating, cooling and ventilation|Chimney and stovepipe maintenance|Creosote, sweeping, stovepipe through roofs, recognising and handling chimney fires|P1|No|CSIA guidance; NFPA 211|planning/GAP_AUDIT.md K213/K214 need cards; recovered/7becf8be-saturation2.txt K654
+H127|Heating, cooling and ventilation|Cooling without power (Regional)|Heat illness prevention, shade, ventilation, evaporative cooling|P1|Yes|Practical Action brief "Evaporative Cooling"|recovered/d08959fa-review.md K217 -> P1; recovered/03a0f674-anchors_check.md 22 / Cooling
+H128|Heating, cooling and ventilation|Heating with propane and kerosene|Heaters, ventilation, CO risk, fuel storage|P1|No|NFPA 58; manufacturer manuals|reconstructed
+H129|Emergency and trauma care|Triage and mass casualty|Sorting many casualties, SALT triage, casualty collection point, record tags|P1|No|SALT triage (CHEMM, US HHS); TCCC guidelines|planning/GAP_AUDIT.md old K006 named; recovered/03a0f674-anchors_check.md 1 / Triage and mass casualty (add SALT)
+H130|Emergency and trauma care|Head, spine and chest injuries|Concussion, skull fracture, spinal immobilisation and log-roll, rib fractures, pneumothorax, flail chest, needle decompression limits|P1|No|Wilderness Medicine (Auerbach); Emergency War Surgery (Borden Institute)|recovered/d08959fa-review.md gap 1
+H131|Emergency and trauma care|Eye injuries|Foreign bodies, chemical splashes, corneal scratches, penetrating eye injury, patching|P1|No|Where There Is No Doctor (Hesperian)|reconstructed
+H132|Emergency and trauma care|Allergic reactions and anaphylaxis|Recognition, epinephrine use and stock, antihistamines, after-care|P1|No|WHO and resuscitation council anaphylaxis guidance|reconstructed
+H133|Emergency and trauma care|Improvised first-aid kits and stocking|Contents for home, vehicle and field kits, rotation, improvised splints and dressings|P1|No|Red Cross First Aid manual|reconstructed
+H134|Emergency and trauma care|Gunshot and penetrating wounds|Entry and exit wounds, packing, chest seals, abdominal wounds, when survival needs surgery|P1|No|TCCC guidelines; Emergency War Surgery (Borden Institute)|planning/GAP_AUDIT.md K001/K520 (gunshot and penetrating named)
+H135|Emergency and trauma care|Dog bites and rabies exposure first aid|Wound washing, rabies risk assessment, observation of the animal|P1|No|WHO rabies guidance|reconstructed
+H136|Emergency and trauma care|Vital signs and patient monitoring|Pulse, breathing, blood pressure, temperature, AVPU, charting|P1|No|Wilderness first responder texts|reconstructed
+H137|Emergency and trauma care|Chainsaw and axe wounds|Typical injuries and immediate care|P1|No|Wilderness Medicine (Auerbach)|reconstructed
+H138|Public health and infectious disease|Tetanus and TB|Tetanus after wounds, tetanus immune globulin, TB recognition and isolation|P1|No|WHO tetanus and TB guidance|recovered/d08959fa-review.md K073 -> P1
+H139|Public health and infectious disease|Newcomer health screening|Screening and quarantine of new arrivals and travellers|P1|No|Sphere Handbook|recovered/d08959fa-review.md K078 (keep, strip from K459); planning/GAP_AUDIT.md K078
+H140|Public health and infectious disease|Lice, scabies and bedbugs|Body lice and typhus, scabies, bedbugs, treatment|P1|No|Where There Is No Doctor (Hesperian)|recovered/d08959fa-review.md K508 -> P1 (single home for lice/scabies)
+H141|Public health and infectious disease|Diseases caught from livestock|Brucellosis, Q fever, leptospirosis, avian influenza, salmonella from chicks, ringworm, raw-milk risks and home pasteurisation|P1|No|CDC One Health pages|recovered/d08959fa-review.md gap
+H142|Public health and infectious disease|Vaccine-preventable diseases after vaccines run out|Measles, whooping cough, diphtheria, polio, mumps, chickenpox: recognition, nursing, complications, isolation|P1|No|WHO and CDC disease pages|recovered/d08959fa-review.md gap
+H143|Public health and infectious disease|Respiratory epidemics: masks and ventilation|Masks, ventilation, cough hygiene, influenza and COVID-type outbreaks|P1|No|WHO|reconstructed
+H144|Public health and infectious disease|Safe food handling|Kitchen hygiene, cross-contamination, leftovers|P1|No|USDA FSIS; WHO Five Keys to Safer Food|reconstructed
+H145|Public health and infectious disease|Household disinfection|Bleach strengths for surfaces, laundry, dishes and spills of body fluids during illness|P1|No|WHO; CDC|reconstructed
+H146|Food preservation and storage|Drying and dehydrating|Sun, solar and stove drying of fruit, vegetables, meat|P1|No|So Easy to Preserve (UGA)|reconstructed
+H147|Food preservation and storage|Salting and curing meat|Dry cure, brine, hams, bacon, jerky, nitrite safety|P1|No|USDA FSIS; To identify|recovered/7becf8be-saturation2.txt old K180 inferred
+H148|Food preservation and storage|Food inventory and rotation|First-in first-out, inventory sheets, consumption rates|P1|No|To identify|reconstructed
+H149|Food preservation and storage|Rodent and pest control in stores|Rats, mice, weevils, moths in stored food|P1|No|CDC rodent control; extension stored-grain insects|recovered/7becf8be-saturation2.txt old K506 inferred
+H150|Food preservation and storage|Preserving meat without refrigeration|Canning meat, confit, salting, drying|P1|No|USDA FSIS; NCHFP|reconstructed
+H151|Food preservation and storage|Storing grain on the farm|Drying, bins, cribs, insects, moisture|P1|No|Extension stored grain guides|reconstructed
+H152|Food preservation and storage|Freezer management in outages|Keeping a freezer cold, refreezing rules|P1|No|USDA FSIS|reconstructed
+H153|Fire safety and wildfire|Wildfire defence (Regional)|Defensible space, ember protection, evacuation triggers|P1|Yes|CAL FIRE Ready Set Go; NFPA Firewise|reconstructed
+H154|Fire safety and wildfire|Barn, hay and outbuilding fires|Spontaneous combustion of damp hay, probing stack temperature, oily rags, sawdust and manure piles, getting animals out|P1|No|Extension hay fire guidance|recovered/d08959fa-review.md gap
+H155|Fire safety and wildfire|Smoke alarms and fire escape plans|Alarms, exits, drills|P1|No|NFPA|reconstructed
+H156|Nutrition|Vitamin and mineral deficiencies|Scurvy, rickets, pellagra, beriberi, iodine and iron deficiency, night blindness|P1|No|WHO micronutrient guidance|recovered/d08959fa-review.md K082 via recovered/7becf8be-saturation2.txt (hookworm anaemia)
+H157|Nutrition|Fat and oil supply planning|Fat needs, fat sources (lard, oilseeds, dairy, nuts), rabbit starvation on lean meat|P1|No|To identify|planning/GAP_AUDIT.md H047 fat-starvation caution
+H158|Nutrition|Salt needs and stockpile|Salt for people, livestock and preserving; amounts per year; iodine|P1|No|To identify|reconstructed
+H046|General and long-term medicine|Urinary tract and kidney problems|Bladder and kidney infections (cystitis, pyelonephritis, signs of urosepsis), kidney stones, urinary retention in women and elders, catheter infections, blood in urine, prevention through fluids and hygiene, which stocked antibiotics apply|P1|No|Card (sources already in the Storage plan: Hesperian Where There Is No Doctor ch. 18, Where Women Have No Doctor ch. 23)|planning/gap_rows.psv (batch R1)
+H159|General and long-term medicine|Diagnosis without a lab|History and exam, vital signs, urine strips, salvaged microscope, rapid tests, when to refer|P1|No|Where There Is No Doctor (Hesperian); Oxford Handbook of Clinical Medicine|planning/GAP_AUDIT.md old K013 named; recovered/d08959fa-review.md K018 microscope
+H160|General and long-term medicine|Minor surgery|Abscess drainage, foreign bodies, ingrown nails, sterile technique|P1|No|Primary Surgery Vol. 1 (King); Where There Is No Doctor (Hesperian)|recovered/d08959fa-review.md K016 -> P1
+H161|General and long-term medicine|Home nursing and bed care|Bed baths, pressure sores, catheters, feeding, fluids, incontinence, turning|P1|No|Where There Is No Doctor (Hesperian); nursing fundamentals text|recovered/d08959fa-review.md K017 -> Salvage; recovered/7becf8be-saturation2.txt incontinence scenario
+H162|General and long-term medicine|Skin conditions|Cellulitis, impetigo, fungal infections, rashes, boils, ulcers|P1|No|Where There Is No Doctor (Hesperian)|recovered/7becf8be-saturation2.txt old K020 inferred (cellulitis, impetigo)
+H163|General and long-term medicine|Infection care without antibiotics|Wound and infection care once antibiotics run out, honey, drainage, nursing sepsis|P1|No|Where There Is No Doctor (Hesperian)|planning/GAP_AUDIT.md old K054 named
+H164|General and long-term medicine|Sepsis recognition and fluids|Signs of sepsis, oral and rectal fluids, when antibiotics are essential|P1|No|WHO and Surviving Sepsis guidance|reconstructed
+H165|General and long-term medicine|Seizures and epilepsy|First aid for seizures, drug stock, status epilepticus|P1|No|Where There Is No Doctor (Hesperian)|reconstructed
+H166|General and long-term medicine|Stroke and heart attack recognition|FAST, aspirin, what can be done at home|P1|No|American Heart Association|reconstructed
+H167|General and long-term medicine|Sterile technique and instrument reprocessing|Boiling, pressure-cooker sterilising, autoclaves, gloves|P1|No|WHO decontamination and reprocessing manual|reconstructed
+H168|General and long-term medicine|Caring for the bedridden sick at home in an epidemic|Nursing many sick at once, fluids, feeding|P1|No|WHO home care guidance|reconstructed
+H169|General and long-term medicine|When to seek outside medical care|Which conditions need a hospital, judging travel risk, moving a patient, what to send with them|P1|No|To identify|reconstructed
+H170|Medicines and pharmacy|Pain and anesthesia|Non-opioid pain relief, local anaesthetic (lidocaine), nerve blocks|P1|No|WHO Model Formulary (2008 ed.)|recovered/03a0f674-anchors_check.md 5 / Pain and anesthesia; recovered/d08959fa-review.md K052 -> P1
+H171|Medicines and pharmacy|Storage and shelf life|Expiry, heat and humidity, which drugs keep, SLEP evidence|P1|No|Lyon et al. 2006 J Pharm Sci (SLEP summary)|recovered/03a0f674-anchors_check.md 5 / Storage and shelf life
+H172|Medicines and pharmacy|Medicine inventory and rotation|Stock counts, use rates, expiry tracking|P1|No|To write ourselves|reconstructed
+H173|Medicines and pharmacy|Medicines for children|Child-safe medicines, liquids, avoiding aspirin|P1|No|WHO Model List for Children|reconstructed
+H174|Medicines and pharmacy|Keeping medicines cold without power|Insulin, vaccines, oxytocin: evaporative coolers, root cellars, springs, stability limits|P1|No|WHO; manufacturer stability data|reconstructed
+H175|Women's health, pregnancy and birth|Prenatal care|Checkups without a clinic, nutrition, danger signs, dating|P1|No|A Book for Midwives (Hesperian)|recovered/7becf8be-saturation2.txt old K035 inferred
+H176|Women's health, pregnancy and birth|Breastfeeding and lactation|Latch, supply, mastitis, wet nursing, when breastfeeding fails|P1|No|A Book for Midwives (Hesperian); WHO infant feeding guidance|reconstructed
+H177|Women's health, pregnancy and birth|Birth supplies and clean birth kit|What to stock, cord clamps, sterile gloves|P1|No|WHO clean delivery kit guidance|reconstructed
+H178|Children and parenting|Child safety on the homestead|Water, fire, machinery, animals, poisons|P1|No|To identify|add_year farm hazards; C
+H013|Soil and crops|Crop and garden wildlife damage (Regional)|Deer, gophers, voles, birds, bears, feral pigs: exclusion and deterrents|P1|Yes|Prevention and Control of Wildlife Damage (Univ. of Nebraska / ICWDM)|planning/add_year.psv (batch R1)
+H179|Soil and crops|Plant diseases|Blights, rots, mildews, sanitation, resistant varieties|P1|No|Extension plant disease guides|recovered/7becf8be-saturation2.txt old K110 inferred (white rot)
+H180|Soil and crops|Grain harvest and threshing|Threshing, winnowing, drying, hulling|P1|No|Small-Scale Grain Raising (Logsdon)|recovered/7becf8be-saturation2.txt old K113 inferred (hulled oats)
+H181|Soil and crops|Composting and soil fertility|Compost, manure, bone meal, wood ash, humanure use|P1|No|The Rodale Book of Composting; SARE Building Soils for Better Crops|recovered/d08959fa-review.md keep K105 (merge K307)
+H182|Soil and crops|Frost dates and planting calendar (Regional)|Frost dates, last-frost risk, regional planting calendar|P1|Yes|Extension frost date tables (regions.psv sources)|recovered/d08959fa-review.md K118 -> P1 (Regional)
+H183|Soil and crops|Mycotoxins in grain, hay and feed|Ergot in rye, aflatoxin in corn and peanuts, mouldy hay and silage, drying to safe moisture, sorting, corn cribs|P1|No|FAO mycotoxin guidance; extension grain storage|recovered/d08959fa-review.md gap
+H184|Soil and crops|Beans and peas|Dry beans, field peas, yields, nitrogen|P1|No|Extension guides|reconstructed
+H185|Soil and crops|Corn growing|Open-pollinated corn, flint and dent, yields, drying|P1|Yes|Extension guides|reconstructed
+H186|Soil and crops|Squash and pumpkins|Winter squash for storage, pests, curing|P1|No|Extension guides|reconstructed
+H187|Soil and crops|Leafy greens and brassicas|Kale, cabbage, collards, nutrient-dense greens|P1|No|Extension guides|reconstructed
+H188|Soil and crops|Root crops|Carrots, beets, turnips, parsnips, rutabaga|P1|No|Extension guides|reconstructed
+H189|Soil and crops|Seed stock for year one|Seed quantities per person, varieties, storage until planting|P1|No|To identify|reconstructed
+H190|Food processing and cooking|Grain milling|Hand mills, grinding, sifting, flour storage|P1|No|To identify|planning/GAP_AUDIT.md old K183 named (card)
+H191|Food processing and cooking|Wood-stove and open-fire cooking|Heat control, Dutch ovens, baking on wood stoves|P1|No|To identify|recovered/d08959fa-review.md K185 wood-stove source
+H192|Food processing and cooking|Cooking dried beans and grains efficiently|Soaking, pressure cooking, fuel use|P1|No|To identify|reconstructed
+H193|Livestock|Pasture and winter feeding|Grazing management, hay needs per animal, winter rations|P1|Yes|Management-intensive Grazing (Judy); extension forage guides|recovered/d08959fa-review.md K136 -> P1
+H194|Livestock|Hay making|Cutting, curing, baling or stacking by hand, hay quality, storage|P1|No|Extension hay guides|recovered/d08959fa-review.md K137 P1
+H195|Livestock|Slaughter|Humane slaughter and dressing of poultry, rabbits, pigs, goats, cattle|P1|No|Basic Butchering of Livestock and Game (Mettler)|recovered/d08959fa-review.md K138 P1
+H196|Livestock|Predator protection|Fencing, guardians, night housing, losses to predators|P1|Yes|Prevention and Control of Wildlife Damage (ICWDM)|reconstructed
+H197|Livestock|Feeding livestock without bought feed|Homegrown rations, scraps, foraging pigs and poultry|P1|No|To identify|reconstructed
+H198|Livestock|Choosing livestock for year one|Which species, numbers per family, feed and labour implications, what to buy first|P1|No|To identify|recovered/d08959fa-review.md K133/K135 (usual starting animals)
+H199|Veterinary care|Internal and external parasites|Worms, FAMACHA, mites, lice, rotation|P1|No|American Consortium for Small Ruminant Parasite Control|reconstructed
+H200|Veterinary care|Wound care in animals|Cleaning and closing wounds, fly strike, abscesses|P1|No|Merck Veterinary Manual|reconstructed
+H201|Veterinary care|Bloat, scours and digestive upset|Treating bloat, scours, grain overload|P1|No|Merck Veterinary Manual|reconstructed
+H202|Veterinary care|Rabies in animals|Recognition, quarantine of bitten animals|P1|Yes|CDC; WOAH|reconstructed
+H043|Homestead planning and design|Realistic food sources and calorie budget|Calories and protein per acre, per animal and per labour hour for staple crops, gardens, poultry, goats, pigs, cattle, fishing, trapping and hunting; game and fish depletion under heavy local harvest pressure; which sources are primary, backup or marginal; month-by-month calorie calendar for a family|P1|Yes|Card + calculator (food_source_budget: family kcal and protein need against planned sources, with yields from cards K106, K580, K132, K162, K166)|planning/gap_rows.psv (batch R1)
+H203|Homestead planning and design|Labour budgeting|Person-hours per acre, per cord, per animal; seasonal peaks; matching workload to household size and health|P1|No|To identify|recovered/d08959fa-review.md gap
+H204|Homestead planning and design|Crop failure reserves and famine foods|Two-year carry-over reserve, fast-maturing backup crops, emergency culling, famine foods|P1|No|To identify|recovered/d08959fa-review.md gap; planning/GAP_AUDIT.md K532 (card)
+H205|Homestead planning and design|Stockpile list|Master stockpile list of consumables|P1|No|To write ourselves|recovered/d08959fa-review.md K503 -> 53
+H206|Homestead planning and design|Food self-sufficiency timeline|Years to full food production, bridging stocks|P1|No|To write ourselves|planning/GAP_AUDIT.md realism pass
+H207|Homestead planning and design|Daily and weekly homestead checklist|Routine checks of water, stores, animals, fire, security, health|P1|No|To write ourselves|reconstructed
+H208|Home and property security|Hardening the home|Doors, locks, windows, lighting, safe room against intruders|P1|No|To identify|recovered/03a0f674-anchors_check.md 36 / Hardening the home (FEMA P-320 moved)
+H209|Home and property security|Ethics and law of using force|When force is justified, limits, aftermath|P1|No|To identify|planning/GAP_AUDIT.md old K677 named (card)
+H210|Home and property security|Negotiation and de-escalation|Talking down threats, checkpoints, hostage-free resolution|P1|No|To identify|recovered/7becf8be-saturation2.txt old K569 named
+H211|Home and property security|Strangers at the gate|Talking to strangers, approaching groups|P1|No|To identify|reconstructed
+H044|Governance, law and conflict|Community defence and emergency organisation|Mutual-defence and mutual-aid agreements between households and neighbouring settlements; roles and a simple chain of command for fire, flood, medical and intruder emergencies (incident-command style); alarm and muster signals between farms; shared watch schedules; training and drill standards; written limits on force tied to K677 and K328; after-action review|P1|No|Card + download (FEMA CERT Basic Training manual, CERT organisation unit; FEMA ICS-100 text)|planning/gap_rows.psv (batch R1)
+H212|Governance, law and conflict|Receiving newcomers and displaced groups|Health screening, quarantine, shelter, rationing, integration rules|P1|No|Sphere Handbook|planning/add_expert.psv; review K459 -> P1 (screening lives in "Newcomer health screening")
+H213|Governance, law and conflict|Relations with neighbouring settlements|First contact, alliances, boundary and water agreements, trade days, preventing feuds|P1|No|To identify|recovered/d08959fa-review.md gap; planning/GAP_AUDIT.md K533
+H009|Disasters and emergencies|Post-flood recovery|Well shock chlorination, drying buildings, flooded food, silted fields, leptospirosis|P1|No|CDC flood cleanup and private well disinfection guidance|planning/add_year.psv (batch R1)
+H045|Disasters and emergencies|Utility and fuel shutoffs|Shutting off propane tanks, natural gas meters, electrical mains and generator interlocks, water mains and stored fuel after an earthquake, flood, fire or leak; recognising a gas leak indoors; when not to relight; tagging and recording shutoffs|P1|No|Card (source: FEMA CERT fire safety and utility controls unit; ready.gov)|planning/gap_rows.psv (batch R1)
+H214|Disasters and emergencies|Hazard plans|Household plans for each local hazard|P1|Yes|FEMA P-320 Taking Shelter from the Storm; FEMA Are You Ready?|recovered/03a0f674-anchors_check.md 38 / Hazard plans
+H215|Disasters and emergencies|Natural hazards by region|Hurricanes, tornadoes, earthquakes, volcanoes, dust storms, tsunami|P1|Yes|FEMA Are You Ready?; NWS|recovered/7becf8be-saturation2.txt old K347 named; recovered/d08959fa-review.md keep K347 drop K353
+H216|Disasters and emergencies|Floods|Flood preparation and response|P1|Yes|FEMA; NWS|recovered/7becf8be-saturation2.txt old K355 inferred
+H217|Disasters and emergencies|Blizzards and extreme cold (Regional)|Preparing for storms, keeping warm, travel|P1|Yes|NWS|reconstructed
+H218|Disasters and emergencies|Heat waves (Regional)|Heat waves without power|P1|Yes|CDC heat guidance|reconstructed
+H219|Woodworking, forestry and lumber|Woodlot management|Sustainable firewood and timber cutting, cords per acre|P1|Yes|To identify|recovered/7becf8be-saturation2.txt old K266 named (woodlot management)
+H220|Woodworking, forestry and lumber|Axe work and hand felling|Hanging handles, felling and limbing with an axe, splitting, wedges, axe injury prevention once chainsaws stop|P1|No|To identify|recovered/d08959fa-review.md gap
+H221|Energy and power|Solar electric systems|Panels, charge controllers, inverters, wiring, sizing, maintenance; grid-tie without the grid|P1|No|Photovoltaics: Design and Installation Manual (SEI)|recovered/7becf8be-saturation2.txt old K220 inferred
+H222|Energy and power|Batteries and storage|Lead-acid and lithium banks, BMS in cold, charging, life|P1|No|To identify|recovered/7becf8be-saturation2.txt old K221/K238 inferred
+H223|Energy and power|Lighting without the grid|Lamps, candles, LED and battery lighting, fire risk|P1|No|To identify|reconstructed
+H224|Energy and power|Small power systems for essentials|Powering radios, lights, medical devices, phones|P1|No|To identify|reconstructed
+H225|Communications|Ham radio|Licensing, HF and VHF, antennas, operating, nets|P1|No|ARRL Handbook; ARRL Operating Manual|planning/GAP_AUDIT.md old K360 named (card)
+H226|Communications|GMRS, FRS and MURS radios|Short-range family radios, ranges, channels|P1|No|To identify|planning/GAP_AUDIT.md K361 inferred (backup comms)
+H227|Communications|Frequency and contact plan|Who calls whom, when, on which frequency|P1|No|To write ourselves|planning/GAP_AUDIT.md old K597 named
+H228|Communications|Emergency communication plan|Family meeting places, message boards|P1|No|ready.gov|reconstructed
+H229|Hunting, trapping and butchering|Hunting|Big game hunting, shot placement and range, game recovery and blood-trailing, field carries, elevated-stand safety, hunter ethics|P1|Yes|IHEA-USA hunter education standards|planning/GAP_AUDIT.md old K160 named (10 audit items)
+H230|Hunting, trapping and butchering|Field dressing and butchering game|Gutting, skinning, quartering, cooling, cuts, yields|P1|No|Basic Butchering of Livestock and Game (Mettler)|planning/GAP_AUDIT.md old K162 named (venison yield)
+H231|Hunting, trapping and butchering|Meat cooling and aging|Keeping carcasses cool, hanging temperatures, flies|P1|No|USDA FSIS|reconstructed
+H232|Fish and aquaculture|Fishing|Hook and line, nets, traps, ice fishing, yields|P1|Yes|To identify|planning/GAP_AUDIT.md old K155 named (card)
+H233|Building and construction|Emergency shelter|Tarps, tents, winter shelter for displaced families|P1|No|Sphere Handbook shelter chapter; Shelter Cluster|reconstructed
+H234|Engines, vehicles and machines|Small engine repair|Chainsaws, mowers, tillers, pumps: carburettors, ignition, two-stroke mix|P1|No|To identify|recovered/7becf8be-saturation2.txt old K243 inferred
+H235|Engines, vehicles and machines|Chainsaw maintenance|Chain sharpening, bar oil, carburettor, spare parts|P1|No|Manufacturer manuals|recovered/7becf8be-saturation2.txt bar oil scenario
+H236|Textiles and clothing|Cold-weather clothing|Layering, wool, mittens, boots, vapour barriers|P1|Yes|US Army cold-weather manuals|add_year note "base list has cold-weather only"
+H237|Textiles and clothing|Bedding and blankets|Quilts, blankets, wool, sleeping warm|P1|No|To identify|reconstructed
+H238|Tools|Hand tools|Essential tool kit, use, sharpening|P1|No|To identify|reconstructed
+H239|Wilderness survival and rescue|Fire starting|Ferro rods, bow drill, tinder, keeping fire in wet weather|P1|No|ATP 3-50.21 Survival|reconstructed
+H240|Keeping the library alive|Using the offline AI|How to ask questions, limits of the AI, checking answers|P1|No|docs/build_instructions.md|reconstructed
+H241|Death and burial|Burial|Grave digging, siting graves away from wells|P1|No|To identify|recovered/d08959fa-review.md K442 -> P1; recovered/7becf8be-saturation2.txt K443
+H242|Death and burial|Confirming death and handling bodies|Signs of death, infectious bodies, mass fatality|P1|No|WHO; PAHO management of dead bodies|recovered/d08959fa-review.md K447 -> P1
+H243|Economy and trade|Barter and trade|Barter rates, trade goods, markets|P1|No|To identify|recovered/d08959fa-review.md K461 -> P1
+H244|Foraging and wild identification|Wild edible plants|Identification, look-alikes, seasons, yields|P1|Yes|Regional field guides; Peterson Field Guide to Edible Wild Plants|recovered/d08959fa-review.md K168 -> P1
+H245|Foraging and wild identification|Poisonous plants and look-alikes|Water hemlock, poison hemlock, nightshades, toxic berries|P1|Yes|Regional guides|recovered/7becf8be-saturation2.txt old K170 inferred
+H246|Weather and climate|Severe weather recognition|Tornado, thunderstorm, blizzard warning signs|P1|Yes|NWS Skywarn spotter guides|reconstructed
+H247|Teeth, eyes and ears|Dentistry|Toothache, abscess, extraction, temporary fillings, dental trauma, thrush and mouth sores|P1|No|Where There Is No Dentist (Hesperian)|planning/GAP_AUDIT.md old K030 named
+H248|Seeds and plant breeding|Seed saving|Isolation distances, population sizes, drying and storing seed, viability|P1|No|Seed to Seed (Ashworth)|reconstructed
+H249|Firearms (lawful use and care)|Safe firearm handling and storage|Rules of safe handling, storage from children, transport|P1|No|IHEA hunter education; NRA safety rules|docs/EXCLUDED_TOPICS.md old K329 named
+H250|Fencing, land and boundaries|Fencing|Wire, electric, woven and wooden fences, gates, posts|P1|No|To identify|reconstructed
+H012|Water|Winter water access (Regional)|Melting snow and ice (fuel cost), ice holes, keeping holes open|P1|Yes|US Army ATP 3-50.21 Survival|planning/add_year.psv (batch R1)
+H251|Water|Freeze protection of water systems|Burying lines, draining, heat tape alternatives|P1|Yes|To identify|reconstructed
+H030|Sanitation and waste|Sanitation in difficult ground (Regional)|Frozen ground, permafrost honey-bucket systems, high water table, bedrock|P1|Yes|Alaska Native Tribal Health Consortium sanitation materials; WHO Guidelines on Sanitation and Health|planning/add_year.psv (batch R1)
+H252|Sanitation and waste|Soap and hygiene supplies stock|How much to stock, making soap|P1|No|To identify|reconstructed
+H027|Heating, cooling and ventilation|Alternative solid fuels (Regional)|Coal, peat, dung, corn, straw and twisted hay; stoves and hazards|P1|Yes|To identify|planning/add_year.psv (batch R1)
+H001|Emergency and trauma care|Foot care and immersion foot|Trench foot, blisters, chilblains, wet-cold foot injury, foot hygiene|P1|No|US Army FM 21-10 Field Hygiene and Sanitation|planning/add_year.psv (batch R1)
+H253|Emergency and trauma care|Drowning and cold-water immersion|Rescue without becoming a victim, rewarming, after-drop, secondary drowning signs|P1|No|Red Cross lifeguarding and water safety manuals|reconstructed
+H254|Emergency and trauma care|Chest seals and breathing emergencies|Sucking chest wounds, asthma attack, choking, tension pneumothorax signs|P1|No|TCCC guidelines|reconstructed
+H255|Emergency and trauma care|Amputation and degloving injuries|Bleeding control, care of the stump, saving the part|P1|No|Emergency War Surgery (Borden Institute)|reconstructed
+H256|Emergency and trauma care|Splints and slings from improvised materials|SAM splints, pillows, sticks, slings and swathes|P1|No|US Army FM 4-25.11 First Aid|reconstructed
+H257|Emergency and trauma care|Making and sterilising dressings|Cutting, boiling, baking and pressure-cooking cloth dressings, storing them clean|P1|No|WHO decontamination manual|reconstructed
+H003|Public health and infectious disease|Intestinal worms and parasites (human)|Hookworm, roundworm, pinworm, tapeworm; footwear, latrine siting, deworming|P1|No|Where There Is No Doctor (Hesperian); WHO soil-transmitted helminth guidance|planning/add_year.psv (batch R1)
+H004|Public health and infectious disease|Wild game and fish meat safety (Regional)|Trichinella in bear and walrus, chronic wasting disease, tularemia, fish tapeworm, safe freezing and cooking|P1|Yes|CDC parasite pages; state and provincial wildlife agency CWD guidance|planning/add_year.psv (batch R1); overlaps H035 (review: keep K167 drop K076)
+H005|Public health and infectious disease|Biting insect protection (Regional)|Screens, bed nets, head nets, repellents, smudge fires, breeding-site control|P1|Yes|WHO vector control guidance; US Army FM 21-10 Field Hygiene and Sanitation|planning/add_year.psv (batch R1)
+H023|Food preservation and storage|Food storage in heat and humidity (Regional)|Mold, rancidity, insect pressure, moisture control, desiccants|P1|Yes|To identify|planning/add_year.psv (batch R1)
+H258|Food preservation and storage|Pressure canner maintenance|Gauges, gaskets, testing, safety|P1|No|USDA Complete Guide to Home Canning|reconstructed
+H007|Fire safety and wildfire|Wildfire smoke, vog and dust (Regional)|Respiratory protection, clean-air room, improvised box-fan filters, ash cleanup|P1|Yes|EPA Wildfire Smoke: A Guide for Public Health Officials; USGS Volcano Hazards Program (vog)|planning/add_year.psv (batch R1)
+H026|Nutrition|Winter fresh greens and sprouts|Sprouting, microgreens, forcing chicory and endive|P1|No|Four-Season Harvest (Coleman); sprouting guide to identify|planning/add_year.psv (batch R1)
+H259|Nutrition|Famine, severe malnutrition and refeeding|Refeeding syndrome, therapeutic feeding, starvation recovery|P1|No|WHO Management of Severe Malnutrition: a Manual for Physicians and Other Senior Health Workers (1999)|planning/add_expert.psv; review K087 -> P1
+H260|General and long-term medicine|Major emergency surgery|Appendicitis, bowel obstruction, strangulated hernia, ectopic pregnancy, C-section, amputation, chest drains, abdominal trauma; deciding when to operate|P1|No|Primary Surgery Vols 1-2 (Maurice King); WHO Surgical Care at the District Hospital (2003); Emergency War Surgery, 5th US Revision (Borden Institute)|planning/add_expert.psv; merged add_year.psv "Major surgical emergencies"; recovered/d08959fa-review.md K029 -> P1
+H261|General and long-term medicine|Deprescribing and medication review|Which long-term drugs can be stopped or tapered safely when stock runs short|P1|No|To identify|reconstructed
+H262|Women's health, pregnancy and birth|Contraception (reversible)|Stocked methods, fertility awareness, barrier methods, when stocks run out|P1|No|Family Planning: A Global Handbook for Providers (WHO)|recovered/7becf8be-saturation2.txt old K039/K041 inferred
+H014|Soil and crops|Scythes and hand harvesting|Scything, peening, grain cradles, binding sheaves, stooking|P1|No|The Scythe Book (Tresemer)|planning/add_year.psv (batch R1)
+H025|Food processing and cooking|Fuel-saving cooking|Solar cookers, rocket stoves, haybox and retained-heat cookers|P1|No|Aprovecho Research Center, Design Principles for Wood Burning Cook Stoves; Solar Cookers International|planning/add_year.psv (batch R1); merged add_expert.psv "Fuel-efficient stoves and solar cookers"
+H263|Food processing and cooking|Toxic staples and how to process them (Regional)|Cassava cyanide, taro oxalate, bitter acorns, raw kidney beans, green potatoes, fava beans|P1|Yes|FAO; To identify|recovered/d08959fa-review.md gap
+H264|Food processing and cooking|Nixtamalisation and corn processing|Lime-treating corn to prevent pellagra, hominy, masa|P1|No|To identify|reconstructed
+H019|Livestock|Livestock weather stress (Regional)|Heat stress, cold stress, winter calving and lambing, frostbite, shade and bedding|P1|Yes|Merck Veterinary Manual|planning/add_year.psv (batch R1)
+H020|Livestock|Winter stock water (Regional)|Ice-free troughs, breaking ice, off-grid heated waterers, snow as water|P1|Yes|To identify|planning/add_year.psv (batch R1)
+H265|Veterinary care|Humane euthanasia of animals|Pets, horses and injured stock without a vet; methods by species; carcass handling|P1|No|AVMA Guidelines for the Euthanasia of Animals|recovered/d08959fa-review.md gap
+H032|Homestead planning and design|Seasonal task calendar (Regional)|Month-by-month job calendar for each region|P1|Yes|Templates to write ourselves|planning/add_year.psv (batch R1)
+H008|Disasters and emergencies|Ice storms, hail, dust storms and ice jams (Regional)|Hazards missing from the base hazard list|P1|Yes|NWS weather safety guidance; FEMA Are You Ready?|planning/add_year.psv (batch R1)
+H266|Disasters and emergencies|Hurricanes (Regional)|Preparation, shutters, storm surge, aftermath|P1|Yes|NOAA National Hurricane Center|planning/regions.psv region 11
+H029|Woodworking, forestry and lumber|Storm-damaged trees|Hung limbs, spring poles, uprooted trees, cleanup safety|P1|No|USDA Forest Service Chainsaw and Crosscut Saw Training Course|planning/add_year.psv (batch R1)
+H017|Farm and workshop safety|Farm hazards|Grain bin engulfment, silo and manure-pit gas, PTO and machinery, livestock handling, children near ponds and cisterns|P1|No|NIOSH agricultural safety; Penn State Extension farm safety|planning/add_year.psv (batch R1)
+H018|Farm and workshop safety|Falls and working at height|Ladders, roofs, haylofts, tree work, fall arrest from rope|P1|No|OSHA ladder and fall protection guidance|planning/add_year.psv (batch R1)
+H034|Farm and workshop safety|Farm and workshop safety|Tractor rollover, PTO, grinders, falls from roofs and ladders, silo and manure-pit gas, noise, chemical handling|P1|No|Workers' Guide to Health and Safety (Hesperian)|planning/add_expert.psv (batch R1); overlaps H017; review K517/K519: keep workshop focus
+H021|Hunting, trapping and butchering|Dangerous wildlife encounters (Regional)|Bears, polar bears, cougars, moose, bison, alligators; food and attractant storage|P1|Yes|Parks Canada and US National Park Service bear safety guidance|planning/add_year.psv (batch R1)
+H035|Hunting, trapping and butchering|Meat inspection and parasites|Trichinella, tapeworm, chronic wasting disease, tularemia, flukes, when to discard a carcass|P1|No|To identify|planning/add_expert.psv (batch R1); overlaps H004
+H267|Fish and aquaculture|Shellfish and paralytic shellfish poisoning (Regional)|Clams, mussels, oysters, PSP closures, red tide|P1|Yes|Fisheries and Oceans Canada; state shellfish programs|recovered/7becf8be-saturation2.txt old K157 inferred
+H015|Building and construction|Roofing and roof maintenance|Leaks, wood shakes, metal, sod, thatch, gutters, moss|P1|No|Building Construction Illustrated (Ching); materials guide to identify|planning/add_year.psv (batch R1)
+H016|Building and construction|Snow and ice management|Roof snow removal, ice dams, paths, clearing by hand and animal|P1|No|To identify|planning/add_year.psv (batch R1)
+H268|Textiles and clothing|Sewing and mending|Hand and treadle sewing, patching, darning|P1|No|To identify|reconstructed
+H038|Wilderness survival and rescue|Swimming and water safety|Teaching children to swim, cold-water and ice-water self-rescue|P1|No|To identify|planning/add_expert.psv (batch R1)
+H269|Wilderness survival and rescue|Ice safety (Regional)|Ice thickness, crossing, ice rescue|P1|Yes|Government of Nunavut ice guidance; Red Cross|recovered/7becf8be-saturation2.txt old K357 inferred
+H042|Keeping the library alive|Credential and key escrow|Sealed and duplicated password and recovery-key records, disk-encryption recovery keys, two-person access, yearly access tests, succession of the keeper's role|P1|No|To identify|planning/add_r5.psv (batch R1)
+H270|Weather and climate|Weather forecasting without services|Clouds, barometer, wind, signs, local patterns|P1|No|To identify|reconstructed
+H271|Electrical and electronics|Basic electrical wiring and safety|DC and AC circuits, wiring, fuses, grounding, electrical fires|P1|No|NFPA 70 (NEC) handbook; Ugly's Electrical References|reconstructed
+H272|Elders and disability|Elder care|Daily care, falls prevention, nutrition, medicines|P1|No|To identify|recovered/d08959fa-review.md thin (Elders 7)
+H002|Emergency and trauma care|Sun, UV and snow blindness (Regional)|Sunburn, snow blindness, improvised slit goggles, eye and skin protection|P1|Yes|Wilderness Medicine (Auerbach)|planning/add_year.psv (batch R1)
+H022|Food preservation and storage|Winter freezing and caches (Regional)|Outdoor frozen storage, raised caches, permafrost ice cellars, animal-proofing|P1|Yes|UAF Cooperative Extension Service food preservation publications|planning/add_year.psv (batch R1)
+H039|General and long-term medicine|Blood clots: DVT and pulmonary embolism|Risk after injury, surgery, birth and bed rest; recognition of leg clot and embolism; prevention by early mobilisation, leg exercises and compression; options when anticoagulants are gone|P1|No|Oxford Handbook of Clinical Medicine (Oxford University Press); WikiMed|planning/add_r5.psv (batch R1)
+H040|Women's health, pregnancy and birth|Gestational diabetes and post-term pregnancy|Screening for gestational diabetes without a lab, diet control, big-baby birth planning, newborn low blood sugar; post-term dating, risks of waiting, membrane sweep, misoprostol induction dosing from stock, evidence on home methods|P1|No|Managing Complications in Pregnancy and Childbirth (WHO); A Book for Midwives (Susan Klein et al., Hesperian)|planning/add_r5.psv (batch R1)
+H024|Food processing and cooking|Rendering fats and oils|Lard, tallow, bear, seal and fish oil; storage|P1|No|To identify|planning/add_year.psv (batch R1); H037 (add_expert.psv "Rendering fats") merged here
+H041|Farm and workshop safety|Excavation and trench safety|Soil types, sloping and benching, timber shoring, spoil placement, water in the hole, cave-in rescue|P1|No|OSHA Trenching and Excavation standard (29 CFR 1926 Subpart P) and its guidance|planning/add_r5.psv (batch R1)
+H006|Fish and aquaculture|Marine fish toxins (Regional)|Ciguatera, scombroid, pufferfish, red tide; which reef fish to avoid|P1|Yes|CDC marine toxin pages; WikiMed|planning/add_year.psv (batch R1)
+H028|Engines, vehicles and machines|Cold-weather operation (Regional)|Starting engines, batteries, fuels, lubricants and tools at -30 to -50|P1|Yes|US Army FM 9-207 Operation and Maintenance of Ordnance Materiel in Cold Weather|planning/add_year.psv (batch R1)
+H031|Textiles and clothing|Wet- and hot-climate clothing (Regional)|Rain gear, waxed and oiled cloth, sun clothing, insect-proof clothing|P1|Yes|To identify|planning/add_year.psv (batch R1)
+H036|Tools|Corrosion control and equipment storage|Rust prevention, mothballing engines and tools, lubrication schedules|P1|No|To identify|planning/add_expert.psv (batch R1); merged add_year.psv "Corrosion protection" (salt air, solar hardware)
+H273|Emergency and trauma care|Crush injuries and entrapment|Crush syndrome, releasing trapped limbs, compartment syndrome, cribbing and lifting|P2|No|FEMA CERT light search and rescue unit; Wilderness Medicine (Auerbach)|planning/GAP_AUDIT.md K358/K564 partial
+H274|Emergency and trauma care|Electrical injury|Shock from salvaged wiring and generators, safe approach, burns, cardiac monitoring|P2|No|Wilderness Medicine (Auerbach)|reconstructed
+H275|Emergency and trauma care|Abdominal emergencies first aid|Recognising surgical abdomen, keeping nil by mouth, positioning, what to watch for|P2|No|Where There Is No Doctor (Hesperian)|reconstructed
+H276|Emergency and trauma care|Casualty evacuation and carries|Stretchers, improvised litters, two-person carries, moving a casualty over rough ground|P2|No|US Army FM 4-25.11 First Aid|planning/GAP_AUDIT.md K358/K564 partial
+H277|Emergency and trauma care|Fish hook and impalement injuries|Removing hooks, leaving impaled objects|P2|No|Wilderness Medicine (Auerbach)|reconstructed
+H278|Public health and infectious disease|Fungal infections from soil and dust (Regional)|Valley fever, histoplasmosis, blastomycosis; dust control when digging|P2|Yes|CDC fungal disease pages; WikiMed|planning/add_year.psv
+H279|Public health and infectious disease|Environmental toxics and contamination|Lead in soil and paint, mercury, pesticides, fuel spills, mine and dump sites, lead glazes, arsenic and nitrate in wells|P2|No|A Community Guide to Environmental Health (Hesperian)|planning/add_expert.psv
+H280|Public health and infectious disease|Hepatitis and food-borne disease|Hepatitis A and E, salmonella, botulism recognition|P2|No|CDC|recovered/7becf8be-saturation2.txt old K072 inferred
+H281|Public health and infectious disease|Mosquito- and tick-borne disease (Regional)|West Nile, dengue, Rocky Mountain spotted fever, alpha-gal|P2|Yes|CDC vector-borne disease pages|reconstructed
+H282|Public health and infectious disease|Leptospirosis and flood diseases|Leptospirosis after floods and wading, prevention|P2|Yes|CDC leptospirosis|recovered/7becf8be-saturation2.txt old K522 inferred
+H283|Public health and infectious disease|Typhoid and enteric fever|Recognition, carriers, food handlers|P2|No|WHO|reconstructed
+H284|Public health and infectious disease|Disease surveillance|Tracking cases between farms, outbreak notice|P2|No|To identify|reconstructed
+H285|Public health and infectious disease|Mosquito control around the homestead|Removing breeding water, larvicides|P2|Yes|CDC|reconstructed
+H286|Fish and aquaculture|Run-fishing gear (Regional)|Weirs, fish wheels, dip nets and fish traps for salmon, smelt, herring and whitefish runs|P2|Yes|To identify|planning/add_year.psv
+H287|Fish and aquaculture|Cleaning and preserving fish|Filleting, salting, smoking, drying fish|P2|No|To identify|recovered/7becf8be-saturation2.txt old K158 inferred
+H288|Fish and aquaculture|Ice fishing (Regional)|Ice safety, gear, setting lines under ice|P2|Yes|To identify|recovered/7becf8be-saturation2.txt ice fishing scenario
+H289|Fish and aquaculture|Fishing gear repair and making|Hooks, lines, lures, mending|P2|No|To identify|reconstructed
+H290|Fish and aquaculture|Freshwater fish ID and seasons|Which fish, where, when they spawn|P2|Yes|State and provincial fish guides|reconstructed
+H291|Fire safety and wildfire|Controlled burning|Brush piles, field and fuel-reduction burns, firebreaks, holding a fire line|P2|No|NWCG Standards for Prescribed Fire Planning and Implementation (PMS 484)|planning/add_year.psv
+H292|Fire safety and wildfire|Fire extinguishers and suppression gear|Types, maintenance, pumps, hoses|P2|No|NFPA 10|reconstructed
+H293|Disasters and emergencies|Landslides, debris flows and sinkholes (Regional)|Warning signs, siting, post-fire debris flows, karst collapse|P2|Yes|USGS Landslide Hazards Program|planning/add_year.psv
+H294|Disasters and emergencies|Animals in disasters|Evacuating and sheltering livestock and pets, carcass disposal|P2|No|FEMA IS-10 Animals in Disasters|planning/add_year.psv
+H295|Disasters and emergencies|Evacuation and bug-out|When to leave, routes, go-bags|P2|No|FEMA|reconstructed
+H296|Disasters and emergencies|Tornado and storm shelters|Safe rooms and storm cellars|P2|Yes|FEMA P-320|recovered/7becf8be-saturation2.txt old K351 inferred
+H297|Disasters and emergencies|Nuclear and radiological events|Fallout shelter, decontamination, potassium iodide|P2|No|FEMA Nuclear Detonation planning guidance|reconstructed
+H298|Disasters and emergencies|Chemical and industrial accidents|Pipeline leaks, derailments, shelter in place|P2|No|To identify|planning/GAP_AUDIT.md old K566 named
+H299|Disasters and emergencies|Pandemics|Long epidemics, community response|P2|No|WHO|reconstructed
+H300|Disasters and emergencies|Search and rescue in collapsed buildings|Light search and rescue, cribbing, casualty carries|P2|No|FEMA CERT light search and rescue unit|planning/GAP_AUDIT.md K358/K564 partial
+H301|Disasters and emergencies|Earthquake (Regional)|Drop-cover-hold, securing furniture, after-shock checks|P2|Yes|USGS; FEMA|reconstructed
+H302|Water|Chemical contaminants in water (Regional)|Arsenic, nitrate, uranium, fluoride, radon, salinity, mine drainage; simple field tests|P2|Yes|USGS National Water-Quality Assessment; WHO Guidelines for Drinking-water Quality|planning/add_year.psv
+H303|Water|Harmful algal blooms|Toxic cyanobacteria in ponds and lakes; people, livestock and dogs|P2|No|CDC and EPA harmful algal bloom guidance|planning/add_year.psv
+H304|Water|Landscape water harvesting (Regional)|Swales, check dams, berms, mulch basins, ditch-fed beds|P2|Yes|Rainwater Harvesting for Drylands and Beyond (Lancaster)|planning/add_year.psv
+H305|Water|Pumps and water lifting|Hand pumps, ram pumps, solar pumps, windmills, rope pumps|P2|No|Practical Action briefs|reconstructed
+H306|Water|Plumbing and pipe repair|Pipe types, joints, freezing protection, lead solder|P2|No|To identify|recovered/7becf8be-saturation2.txt old K095 inferred
+H307|Water|Water storage hygiene|Tank cleaning, safe containers, salvaged tanks that held fuel|P2|No|CDC safe water storage|recovered/7becf8be-saturation2.txt old K683 inferred
+H308|Water|Water rights and sharing|Shared ditches, priority, disputes|P2|Yes|To identify|recovered/7becf8be-saturation2.txt snowmelt ditch scenario
+H309|Water|Ponds and dams|Small dams, stock ponds, leak sealing, spillways|P2|No|NRCS Ponds: Planning, Design, Construction (Handbook 590)|reconstructed
+H310|Water|Testing water quality|Coliform tests, simple field kits, taste and odour clues|P2|No|To identify|reconstructed
+H311|Water|Gravity-fed water systems|Pipe sizing, head, break-pressure tanks|P2|No|Practical Action briefs|reconstructed
+H312|Water|Water filters: maintenance and making|Ceramic, sand and cloth filters, cleaning|P2|No|CAWST biosand filter manual|reconstructed
+H313|Water|Water for livestock in drought|Prioritising, hauling, culling|P2|Yes|To identify|reconstructed
+H314|Soil and crops|Saline, alkaline and salt-intruded soils (Regional)|Reclamation, leaching, tolerant crops, recovery after storm surge|P2|Yes|USDA Agriculture Handbook 60, Diagnosis and Improvement of Saline and Alkali Soils|planning/add_year.psv
+H315|Soil and crops|Erosion control and hillside terracing (Regional)|Contour planting, terraces, gully repair, wind erosion|P2|Yes|NRCS Conservation Practice Standards|planning/add_year.psv
+H316|Soil and crops|Frost protection for crops and orchards|Row covers, sprinklers, smudging, siting, cold-air drainage|P2|No|FAO Frost Protection: Fundamentals, Practice and Economics|planning/add_year.psv
+H317|Soil and crops|Seaweed and marine fertilizers (Regional)|Gathering, composting, fish waste, seaweed as iodine source|P2|Yes|To identify|planning/add_year.psv; moved per review K313 -> 10
+H318|Soil and crops|Erosion control and soil conservation (Regional)|Contour planting, terraces, A-frame level, gully repair, grassed waterways|P2|Yes|Peace Corps R0062 Conservation Techniques for Hillside Farms; Practical Action briefs "Soil Erosion" and "The A Frame"|planning/add_expert.psv; merged add_year.psv "Erosion control and hillside terracing"
+H319|Soil and crops|Mushroom cultivation|Log and bed growing, keeping spawn going|P2|No|Practical Action brief "Mushroom Growing"; Growing Gourmet and Medicinal Mushrooms (Stamets)|planning/add_expert.psv; merged add_year.psv "Mushroom cultivation"
+H320|Soil and crops|Crop rotation|Rotation plans, rest years, green manure|P2|No|Crop Rotation on Organic Farms (SARE)|recovered/d08959fa-review.md K111 -> P2
+H321|Soil and crops|Season extension|Cold frames, hoop houses, greenhouses|P2|No|Four-Season Harvest (Coleman)|recovered/d08959fa-review.md K107 -> P2
+H322|Soil and crops|Soil testing and amendments|Simple soil tests, pH, lime, nutrient deficiency signs|P2|No|SARE Building Soils for Better Crops|reconstructed
+H323|Soil and crops|Draft-animal and hand tillage|Plows, harrows, broadforks, hand tools|P2|No|To identify|reconstructed
+H324|Soil and crops|Cover crops and green manure|Legumes, winter cover, nitrogen fixing|P2|No|Managing Cover Crops Profitably (SARE)|reconstructed
+H325|Soil and crops|Companion and intercropping|Three sisters, polycultures|P2|No|To identify|reconstructed
+H326|Soil and crops|Oilseeds|Sunflower, flax, canola, pressing oil|P2|No|To identify|reconstructed
+H327|Soil and crops|Sweet potatoes (Regional)|Slips, growing, curing|P2|Yes|Extension guides|reconstructed
+H328|Soil and crops|Small grains by hand|Wheat, oats, barley, rye on a small plot|P2|Yes|Small-Scale Grain Raising (Logsdon)|reconstructed
+H329|Soil and crops|Greenhouse growing|Unheated greenhouses, ventilation, pests|P2|No|To identify|reconstructed
+H330|Soil and crops|Herbs and culinary plants|Growing culinary and medicinal herbs|P2|No|To identify|reconstructed
+H331|Soil and crops|Fodder crops for livestock|Mangels, fodder beets, kale, hay crops|P2|No|To identify|reconstructed
+H332|Building and construction|Earth-sheltered buildings (Regional)|Bermed and underground houses, drainage, waterproofing|P2|Yes|The $50 and Up Underground House Book (Oehler)|planning/add_year.psv
+H333|Building and construction|Land clearing|Stumps, rocks and brush by hand, animal and winch, no explosives|P2|No|To identify|planning/add_expert.psv
+H334|Building and construction|Flood-resistant building|Elevating houses on piers or cribbing, flood vents, flood-tolerant materials, wet and dry floodproofing, siting above flood marks|P2|No|Homeowner's Guide to Retrofitting (FEMA P-312)|planning/add_r5.psv
+H335|Building and construction|Building fundamentals|Carpentry, framing, joists, stairs, trusses, loads|P2|No|US Army TM 3-34.47 Carpentry (supersedes FM 5-426)|recovered/03a0f674-anchors_check.md 21 / Building fundamentals; recovered/7becf8be-saturation2.txt old K591 inferred
+H336|Building and construction|Masonry and concrete|Mixing, forms, block and stone laying, repairs|P2|No|US Army TM 3-34.44 Concrete and Masonry (supersedes FM 5-428)|recovered/03a0f674-anchors_check.md 21 / Masonry and concrete
+H337|Building and construction|Roads, culverts and drainage|Farm roads, culverts, ditches, washouts|P2|Yes|US Army FM 5-34 Engineer Field Data (check current number)|recovered/03a0f674-anchors_check.md 21 / Roads; recovered/d08959fa-review.md K203 -> Repair
+H338|Building and construction|Foundations and frost|Frost-depth footings, expansive clay, permafrost foundations|P2|Yes|To identify|recovered/7becf8be-saturation2.txt old K209/K198 inferred
+H339|Building and construction|Building for climate hazards|Snow load, hurricane, earthquake, moisture and rot design|P2|Yes|FEMA building science publications|recovered/7becf8be-saturation2.txt old K196 inferred
+H340|Building and construction|Moisture, rot and mould control|Wood rot, sill repair, ventilation, mould cleanup|P2|Yes|To identify|recovered/7becf8be-saturation2.txt old K197 inferred
+H341|Building and construction|Insulation and weatherproofing|Insulation materials, air sealing, natural insulation (straw, wool)|P2|No|To identify|reconstructed
+H342|Building and construction|Small buildings: sheds, coops, barns|Simple outbuilding plans|P2|No|To identify|recovered/7becf8be-saturation2.txt old K202 inferred
+H343|Building and construction|Log and timber-frame building|Log cabins, timber framing, joinery|P2|No|To identify|reconstructed
+H344|Building and construction|Damaged building shoring and repair|Shoring damaged structures, checking safety after storms and quakes|P2|No|FEMA CERT; US Army shoring guides|recovered/7becf8be-saturation2.txt old K564 inferred
+H345|Building and construction|Salvage and deconstruction|Taking down buildings for materials safely|P2|No|To identify|recovered/d08959fa-review.md K480 -> Salvage
+H346|Building and construction|Door, window and lock repair|Repairing doors and windows|P2|No|To identify|reconstructed
+H347|Building and construction|Building materials salvage|Reusing lumber, nails, metal roofing|P2|No|To identify|reconstructed
+H348|Building and construction|Drainage around buildings|Gutters, grading, French drains|P2|No|To identify|reconstructed
+H349|Building and construction|Outhouse and latrine buildings|Building outhouses|P2|No|To identify|reconstructed
+H350|Building and construction|Greenhouse construction|Building hoop houses and greenhouses|P2|No|To identify|reconstructed
+H351|Building and construction|Root cellar construction|Building cellars, ventilation|P2|No|Root Cellaring (Bubel)|reconstructed
+H352|Building and construction|Chimney building|Masonry chimneys, flue liners|P2|No|To identify|reconstructed
+H353|Building and construction|Hand tools for building|Saws, chisels, planes, hand framing|P2|No|To identify|reconstructed
+H354|Building and construction|Fireproofing buildings|Spark arrestors, metal roofs, clearances|P2|Yes|NFPA Firewise|reconstructed
+H355|Farm and workshop safety|Chemical safety on the farm|Pesticides, fuels, solvents, labels, PPE|P2|No|EPA pesticide safety|reconstructed
+H356|Farm and workshop safety|Tree work and climbing safety|Climbing, limbing at height, elevated stands|P2|No|To identify|recovered/7becf8be-saturation2.txt old K518 inferred
+H357|Farm and workshop safety|Hearing and eye protection|Noise, grinders, PPE|P2|No|NIOSH|reconstructed
+H358|Farm and workshop safety|Workshop fire and machine guarding|Guards, dust, fire in the shop|P2|No|OSHA|reconstructed
+H359|Livestock|Livestock nutrition and minerals (Regional)|Rations, salt, selenium and copper deficiency, regional soil effects|P2|Yes|National Research Council Nutrient Requirements series (beef, dairy, small ruminants, horses, poultry, swine)|planning/add_year.psv
+H360|Livestock|Sled dogs (Regional)|Breeding, feeding, harness, sled-dog health|P2|Yes|To identify|planning/add_year.psv
+H361|Livestock|Artificial insemination and heat detection|Heat signs and timing by species, semen collection, extending and short-term chilled storage without liquid nitrogen, insemination technique for cattle, goats and pigs, pregnancy checking|P2|No|To identify|planning/add_r5.psv
+H362|Livestock|Livestock appraisal and buying|Ageing horses, cattle, sheep and goats by teeth, soundness and lameness checks, conformation, udder and milk-yield judging, body condition, common trader tricks|P2|No|To identify|planning/add_r5.psv
+H363|Livestock|Cattle|Beef and dairy husbandry, calving, feeding, handling|P2|No|Storey's Guide to Raising Beef Cattle|planning/GAP_AUDIT.md old K134 named (card)
+H364|Livestock|Breeding and genetics|Selecting breeding stock, inbreeding limits, record keeping|P2|No|To identify|recovered/d08959fa-review.md K139 -> Repair
+H365|Livestock|Draft animals husbandry|Horses, mules and oxen: feeding, housing, care|P2|No|The Draft Horse Primer (Telleen)|recovered/d08959fa-review.md K140 = husbandry
+H366|Livestock|Working animals|Livestock guardian dogs, donkeys and llamas, herding dogs|P2|No|Livestock Guardians (Dohner)|recovered/03a0f674-anchors_check.md 13 / Working animals
+H367|Livestock|Livestock housing and handling|Barns, shelters, pens, chutes, low-stress handling|P2|No|To identify|reconstructed
+H368|Livestock|Feed and fodder production|Grain and forage for stock, fodder trees, silage|P2|No|To identify|reconstructed
+H369|Livestock|Milk and dairy animal management|Milking routine, yields, drying off|P2|No|To identify|reconstructed
+H370|Livestock|Ducks, geese and other poultry|Waterfowl, guinea fowl, turkeys|P2|No|Storey's Guide to Raising Ducks|reconstructed
+H371|Livestock|Chickens for eggs year-round|Lighting, moulting, laying slumps, culling|P2|No|Storey's Guide to Raising Chickens|reconstructed
+H372|Livestock|Brooding chicks without power|Broody hens, heat sources, brooder safety|P2|No|To identify|reconstructed
+H373|Livestock|Livestock water systems|Troughs, gravity lines, rain-fed stock water|P2|No|To identify|reconstructed
+H374|Livestock|Castration and dehorning|Methods by species, timing, pain relief|P2|No|Merck Veterinary Manual|reconstructed
+H375|Livestock|Livestock record keeping|Breeding dates, health, yields|P2|No|To identify|reconstructed
+H047|Hunting, trapping and butchering|Small game, upland bird and waterfowl hunting|Squirrels, rabbits, hares, grouse, turkey, ducks and geese: methods, .22 and shotgun choice, shot size and range, retrieving birds from water, yield per animal, tularemia and fat-starvation cautions with lean small game|P2|Yes|Card|planning/gap_rows.psv (batch R1)
+H049|Hunting, trapping and butchering|Wildlife, bird and track identification|Identifying game and non-game mammals and birds, telling sex and age of game, tracks, scat and sign, protected and look-alike species, regional field guides|P2|Yes|Download (regional mammal, bird and track field guides) + short card for sexing and ageing game|planning/gap_rows.psv (batch R1)
+H376|Hunting, trapping and butchering|Wild harvest calendar (Regional)|Timing of salmon runs, waterfowl and caribou migration, spawning and berry seasons|P2|Yes|State and provincial fish and wildlife agency records|planning/add_year.psv
+H377|Hunting, trapping and butchering|Sustainable game and fish harvest|Population signs, harvest limits and seasons without wildlife agencies; carrying capacity and depletion when every household hunts the same range|P2|No|To identify|planning/add_expert.psv; planning/GAP_AUDIT.md K166 merged
+H378|Hunting, trapping and butchering|Trapping|Snares and live traps for food and fur, trap-nights per catch, legal and humane sets (no traps meant to injure people)|P2|Yes|State trapper education manuals|planning/GAP_AUDIT.md old K161 named
+H379|Hunting, trapping and butchering|Predator and nuisance wildlife|Wolves, coyotes, raccoons near stock and traplines|P2|Yes|ICWDM|recovered/7becf8be-saturation2.txt old K163 inferred
+H380|Hunting, trapping and butchering|Wild harvest preparation of birds|Plucking, scalding, waterfowl and upland bird prep|P2|No|To identify|reconstructed
+H381|Hunting, trapping and butchering|Using the whole animal|Organs, bones, fat, hide, blood|P2|No|To identify|reconstructed
+H382|Food preservation and storage|Eggs and dairy without refrigeration|Water-glassing and oiling eggs, salted butter, ghee|P2|No|To identify|planning/add_year.psv
+H383|Food preservation and storage|Smoking and smokehouses|Hot and cold smoking, building a safe smokehouse|P2|No|To identify|recovered/7becf8be-saturation2.txt old K174 inferred
+H384|Food preservation and storage|Fermentation|Sauerkraut, pickles, vinegar, cider, kefir|P2|No|The Art of Fermentation (Katz)|recovered/7becf8be-saturation2.txt old K175 inferred
+H385|Food preservation and storage|Pickling|Vinegar and brine pickles, safety|P2|No|NCHFP|reconstructed
+H386|Food preservation and storage|Jams and fruit preserves|Sugar and low-sugar preserves|P2|No|NCHFP|reconstructed
+H387|Food preservation and storage|Storing fats and oils|Rancidity, storage life, rendering for storage|P2|No|To identify|recovered/7becf8be-saturation2.txt K190 inferred (rancid lard)
+H388|Food preservation and storage|Storing sugar, salt, honey|Long-life staples|P2|No|To identify|reconstructed
+H389|Food preservation and storage|Egg preservation|Water-glassing, oiling, freezing, drying|P2|No|To identify|reconstructed
+H390|Food processing and cooking|Bread and baking|Sourdough, flatbreads, ovens|P2|No|To identify|reconstructed
+H391|Food processing and cooking|Salt making|Evaporating sea and spring salt|P2|Yes|To identify|recovered/d08959fa-review.md overlap K094 vs K187 (keep salt in K187)
+H392|Food processing and cooking|Dairy processing|Butter, cheese, yogurt, ghee|P2|No|Home Cheese Making (Carroll)|reconstructed
+H393|Food processing and cooking|Making yeast and sourdough starters|Wild yeast, keeping starters|P2|No|To identify|reconstructed
+H394|Food processing and cooking|Meal planning from stores|Menus that rotate stored food|P2|No|To identify|reconstructed
+H395|Food processing and cooking|Sausage making|Grinding, casings, curing safety|P2|No|To identify|reconstructed
+H396|Nutrition|Balanced homestead diet|Combining staples, pulses, fats, greens; fat starvation on lean meat|P2|No|To identify|planning/GAP_AUDIT.md H047 fat-starvation caution
+H397|Heating, cooling and ventilation|Passive solar heating|Orientation, thermal mass, glazing|P2|No|To identify|reconstructed
+H398|Heating, cooling and ventilation|Ventilation and indoor air|Moisture, smoke, CO, cooking smoke|P2|No|To identify|reconstructed
+H399|Heating, cooling and ventilation|Insulating window coverings|Quilts, shutters, curtains|P2|No|To identify|reconstructed
+H400|Engines, vehicles and machines|Hydraulic systems|Tractor and log-splitter hydraulics, hoses, seals, fluid substitutes|P2|No|To identify|planning/add_expert.psv
+H401|Engines, vehicles and machines|Diesel engines|Fuel systems, injectors, cold starting, running on vegetable oil|P2|No|Practical Action briefs "Diesel Engines" and "Diesel Engine Repair"|planning/add_expert.psv
+H402|Engines, vehicles and machines|Vehicle recovery and expedient repair|Winching stuck vehicles, field-expedient fixes|P2|No|US Army ATP 4-31 Recovery and Battle Damage Assessment and Repair (BDAR)|planning/add_expert.psv
+H403|Engines, vehicles and machines|Air compressors and pneumatics|Piston compressor repair, reed valves, unloaders and pressure switches, tank corrosion and inspection, hose and fittings, hand and foot pumps, using compressed air safely|P2|No|To identify|planning/add_r5.psv
+H404|Engines, vehicles and machines|Tractors and farm machinery|Running and maintaining salvaged tractors, implements, PTO|P2|No|To identify|recovered/d08959fa-review.md K244 -> Salvage
+H405|Engines, vehicles and machines|Vehicle maintenance and repair|Cars and trucks: fluids, brakes, batteries, electrical, keeping them running|P2|No|Haynes/Chilton manuals|recovered/7becf8be-saturation2.txt old K246 inferred
+H406|Engines, vehicles and machines|Tyre repair|Plugging and patching, tube repair, bead seating|P2|No|To identify|planning/GAP_AUDIT.md old K587 named
+H407|Engines, vehicles and machines|Bicycles|Repair, cargo bikes, trailers|P2|No|Zinn and the Art of Road Bike Maintenance|reconstructed
+H408|Engines, vehicles and machines|Vehicle batteries and electrical|Charging, jump-starting, alternators|P2|No|To identify|reconstructed
+H409|Engines, vehicles and machines|Brakes and suspension|Brake repair on cars and trailers|P2|No|To identify|reconstructed
+H410|Engines, vehicles and machines|Engine parts stock|Spare parts to stock for key engines|P2|No|To identify|reconstructed
+H411|Woodworking, forestry and lumber|Forest health: tree pests and diseases|Bark beetles, emerald ash borer, white pine blister rust, chestnut blight and beech diseases, root rots; sanitation and salvage cutting, using beetle-kill timber, replanting resistant species|P2|No|USDA Forest Service Forest Insect and Disease Leaflets (FIDL series)|planning/add_r5.psv
+H412|Woodworking, forestry and lumber|Hand woodworking|Hand tools, joinery, furniture, handles|P2|No|To identify|recovered/7becf8be-saturation2.txt old K270 inferred
+H413|Woodworking, forestry and lumber|Post-fire and dead tree hazards|Dead standing trees, beetle-kill salvage|P2|Yes|To identify|recovered/7becf8be-saturation2.txt old K271 inferred
+H414|Woodworking, forestry and lumber|Wood finishes and preservatives|Linseed oil, paints, pine tar, rot protection|P2|No|To identify|recovered/7becf8be-saturation2.txt old K310 inferred
+H415|Woodworking, forestry and lumber|Crosscut saws|Two-person saws, sharpening, use|P2|No|USDA Forest Service saw manual|reconstructed
+H416|Woodworking, forestry and lumber|Wood identification and uses|Which woods for fuel, handles, posts|P2|Yes|To identify|reconstructed
+H417|Sanitation and waste|Camp and group sanitation|Work crews, harvest gatherings, temporary camps for incoming groups|P2|No|US Army TC 4-02.3 Field Hygiene and Sanitation; ATP 4-25.12 Unit Field Sanitation Teams|planning/add_expert.psv; moved per review K080 -> 33
+H418|Sanitation and waste|Greywater|Greywater reuse and disposal|P2|No|To identify|reconstructed
+H419|Sanitation and waste|Garbage and waste disposal|Burning, burying, composting, reusing waste safely|P2|No|To identify|reconstructed
+H420|Sanitation and waste|Septic systems|Maintaining and repairing septic tanks and drain fields|P2|No|EPA septic guides; NOWRA|reconstructed
+H421|Sanitation and waste|Humanure composting|Thermophilic composting of human waste, safe use|P2|No|The Humanure Handbook (Jenkins)|reconstructed
+H422|Sanitation and waste|Pest control in the home|Cockroaches, termites, ants, bedbugs|P2|No|To identify|reconstructed
+H423|Sanitation and waste|Menstrual and incontinence supplies|Reusable cloths, washing, hygiene|P2|No|To identify|reconstructed
+H424|Sanitation and waste|Bathing and hot water|Bathing without plumbing, sun showers|P2|No|To identify|reconstructed
+H425|Sanitation and waste|Medical waste disposal|Sharps, dressings, infectious waste|P2|No|WHO|reconstructed
+H426|Sanitation and waste|Composting animal manure safely|Pathogens, curing times, use on food crops|P2|No|Extension manure guides|reconstructed
+H427|Textiles and clothing|Footwear making and repair|Boot repair, moccasins, resoling|P2|No|To identify|reconstructed
+H428|Textiles and clothing|Laundry without power|Hand washing, wringers, drying, soap|P2|No|To identify|reconstructed
+H429|Textiles and clothing|Clothing care and storage|Moths, mildew, repair|P2|No|To identify|reconstructed
+H430|Textiles and clothing|Work gloves and protective clothing|Making and repairing gloves, aprons|P2|No|To identify|reconstructed
+H431|Homestead planning and design|Site selection and layout|Choosing land, water, sun, zones, access|P2|Yes|To identify|reconstructed
+H432|Homestead planning and design|Fragile chains|Dependencies that fail first (inputs from outside)|P2|No|To write ourselves|recovered/d08959fa-review.md Fragile chains sheet
+H433|Homestead planning and design|Household skills inventory|Who knows what, training gaps|P2|No|To write ourselves|reconstructed
+H434|Homestead planning and design|Homestead annual plan|Yearly goals, budgets of food, fuel, labour|P2|No|To write ourselves|reconstructed
+H435|Homestead planning and design|Household roles and work schedules|Who does what, daily and seasonal schedules|P2|No|To write ourselves|reconstructed
+H436|Tools|Tool maintenance and sharpening|Grinding, honing, files, saw sharpening|P2|No|To identify|reconstructed
+H437|Tools|Workshop setup|Benches, vises, organisation, power-free shop|P2|No|To identify|reconstructed
+H438|Tools|Fasteners and adhesives|Nails, screws, bolts, glues incl. casein and hide glue|P2|No|To identify|recovered/7becf8be-saturation2.txt old K502 inferred
+H439|Tools|Lubricants and greases|Axle grease, tallow and plant-oil lubricants, neatsfoot oil, graphite; matching lubricant to bearing and load|P2|No|To identify|recovered/d08959fa-review.md gap
+H440|Tools|Rope, chain and lifting gear|Load ratings, inspection|P2|No|To identify|reconstructed
+H048|Wilderness survival and rescue|Safe travel between settlements|Route and timing choice, travelling in pairs or groups, check-in and overdue triggers (link K456), what to carry, approaching and being approached by strangers or another settlement, checkpoints, what to do if robbed or detained (comply, de-escalate), returning without bringing disease (link K078)|P2|No|Card (sources: FM 21-76 ch. 20 and 22 in the US Army publications ZIM; K324, K569)|planning/gap_rows.psv (batch R1)
+H441|Wilderness survival and rescue|Survival basics|Shelter, fire, water, signalling, priorities when stranded|P2|No|US Army ATP 3-50.21 Survival (FM 21-76 successor)|planning/GAP_AUDIT.md FM 21-76 checklist
+H442|Wilderness survival and rescue|Lost person search|Search plans, tracking, overdue triggers|P2|No|To identify|planning/GAP_AUDIT.md old K456 named (overdue triggers)
+H443|Wilderness survival and rescue|Signalling for rescue|Signal mirrors, fires, ground signals|P2|No|ATP 3-50.21 Survival|reconstructed
+H444|Wilderness survival and rescue|Knots and ropework|Essential knots, lashings, hitches|P2|No|The Ashley Book of Knots|reconstructed
+H445|Wilderness survival and rescue|Survival kits|Personal and vehicle kits|P2|No|To identify|reconstructed
+H446|Wilderness survival and rescue|Cold-weather survival (Regional)|Snow shelters, travel in cold|P2|Yes|ATP 3-50.21 Survival|reconstructed
+H447|Wilderness survival and rescue|Water rescue|Reach-throw-row-go|P2|No|Red Cross|reconstructed
+H448|General and long-term medicine|Anorectal problems|Hemorrhoids incl. thrombosed hemorrhoid excision, anal fissure, pilonidal abscess, perianal abscess, rectal prolapse, constipation prevention in heavy labour|P2|No|Where There Is No Doctor (David Werner, Hesperian); Primary Surgery, Volume 1: Non-Trauma (Maurice King, ed.)|planning/add_r5.psv
+H449|General and long-term medicine|Ostomy and stoma care|Stretching bag supply, washable and improvised appliances, skin barriers, colostomy irrigation, diet, blockage, prolapse and hernia signs|P2|No|UOAA (United Ostomy Associations of America) new-patient guides|planning/add_r5.psv
+H450|General and long-term medicine|Chronic lung, kidney and bone disease|COPD (pursed-lip breathing, exacerbation care, inhaler stretching and spacers, oxygen rationing); chronic kidney disease (fluid, salt, potassium and protein limits, drugs to stop or dose-reduce, end-stage comfort); osteoporosis (calcium and vitamin D from homestead food, weight-bearing work, fracture prevention) (K015 lists diabetes, heart, BP, asthma, thyroid only)|P2|No|GOLD COPD Pocket Guide (Global Initiative for Chronic Obstructive Lung Disease); KDIGO CKD guideline; WikiMed|planning/add_r5.psv
+H451|General and long-term medicine|Back, joint and muscle problems|Back pain, sciatica, arthritis, tendinitis, overuse injuries from heavy farm work|P2|No|Where There Is No Doctor (Hesperian)|recovered/7becf8be-saturation2.txt old K022 inferred (sciatica/foot drop)
+H452|General and long-term medicine|Men's health|Testicular pain and torsion, prostate problems, urinary retention in men|P2|No|Where There Is No Doctor (Hesperian)|planning/GAP_AUDIT.md old K024 named
+H453|General and long-term medicine|Neurological conditions|Seizures and epilepsy, stroke, migraine, Parkinson's disease, dementia|P2|No|Where There Is No Doctor (Hesperian); WikiMed|recovered/7becf8be-saturation2.txt old K025 inferred; planning/GAP_AUDIT.md K025 Parkinson's
+H454|General and long-term medicine|Anaemia and blood problems|Iron deficiency, hookworm anaemia, bleeding disorders, transfusion limits|P2|No|Where There Is No Doctor (Hesperian)|reconstructed
+H455|General and long-term medicine|Eye diseases|Red eye, glaucoma attack, cataract, conjunctivitis, vision loss|P2|No|Where There Is No Doctor (Hesperian)|recovered/7becf8be-saturation2.txt old K611 inferred (glaucoma)
+H456|General and long-term medicine|Cancer and palliative symptom care|Recognising cancer, comfort care, pain control without opioids, wound care|P2|No|Where There Is No Doctor (Hesperian); WHO palliative care guidance|reconstructed
+H457|General and long-term medicine|Hip fracture and long bed rest|Non-operative hip fracture care, traction, nursing, pressure sores, rehabilitation|P2|No|Primary Surgery Vol. 2 (King)|planning/GAP_AUDIT.md K003/K435 partial
+H458|General and long-term medicine|Medical devices without power|Oxygen concentrators, CPAP, pacemakers, dialysis, insulin pumps when the grid fails|P2|No|To identify|recovered/7becf8be-saturation2.txt old K559/K571 inferred
+H459|General and long-term medicine|Physical therapy and rehabilitation|Exercises after fractures and strokes, mobility aids, preventing contractures|P2|No|Disabled Village Children (Hesperian)|reconstructed
+H460|General and long-term medicine|Abdominal pain and digestive problems|Ulcers, gallbladder, constipation, reflux, when it is surgical|P2|No|Where There Is No Doctor (Hesperian)|reconstructed
+H461|General and long-term medicine|Medical records for the household|Health histories, allergies, vaccine and medicine records|P2|No|To write ourselves|reconstructed
+H462|General and long-term medicine|Injections and IV lines|Giving injections, IV access, subcutaneous fluids|P2|No|To identify|reconstructed
+H463|General and long-term medicine|Infections of bones and joints|Septic arthritis, osteomyelitis after open fractures|P2|No|Primary Surgery (King)|reconstructed
+H464|General and long-term medicine|Allergy and immune problems|Chronic allergies, autoimmune disease stock planning|P2|No|To identify|reconstructed
+H465|General and long-term medicine|Liver disease|Hepatitis, alcohol-related liver disease|P2|No|To identify|reconstructed
+H466|Women's health, pregnancy and birth|Permanent contraception|No-scalpel vasectomy, tubal ligation (minilaparotomy), consent and regret counselling, aftercare, complications, confirming sterility without a lab|P2|No|Family Planning: A Global Handbook for Providers (WHO and Johns Hopkins CCP)|planning/add_r5.psv
+H467|Women's health, pregnancy and birth|Infections in pregnancy|UTI and pyelonephritis in pregnancy, chickenpox and rubella exposure, safe medicines|P2|No|A Book for Midwives (Hesperian)|recovered/7becf8be-saturation2.txt old K576/K523 inferred
+H468|Women's health, pregnancy and birth|Gynaecological infections|Vaginal discharge, pelvic infection, STIs|P2|No|Where Women Have No Doctor (Hesperian)|planning/GAP_AUDIT.md old K039 named
+H469|Women's health, pregnancy and birth|Miscarriage and abortion care|Incomplete miscarriage, post-abortion care, misoprostol|P2|No|Where Women Have No Doctor (Hesperian)|reconstructed
+H470|Women's health, pregnancy and birth|Menstrual health|Reusable pads and cups, heavy bleeding, pain|P2|No|Where Women Have No Doctor (Hesperian)|reconstructed
+H471|Women's health, pregnancy and birth|Breast problems|Mastitis, breast abscess, lumps|P2|No|Where Women Have No Doctor (Hesperian)|reconstructed
+H472|Women's health, pregnancy and birth|Sexual assault care|Care after sexual assault, emergency contraception, STI prevention|P2|No|Where Women Have No Doctor (Hesperian)|reconstructed
+H473|Women's health, pregnancy and birth|Pelvic floor and prolapse|Prolapse, incontinence after birth, exercises, pessaries|P2|No|Where Women Have No Doctor (Hesperian)|reconstructed
+H474|Women's health, pregnancy and birth|Twins and multiple births|Recognition, delivery, care|P2|No|A Book for Midwives (Hesperian)|reconstructed
+H475|Women's health, pregnancy and birth|Training a birth attendant|Teaching midwifery skills|P2|No|A Book for Midwives (Hesperian)|reconstructed
+H476|Keeping the library alive|Maintaining library software|Kiwix, LM Studio, AnythingLLM, updates offline|P2|No|docs/build_instructions.md|recovered/d08959fa-review.md K395 -> Repair
+H477|Keeping the library alive|Power for the library|Solar and battery for the laptop and reader|P2|No|To identify|reconstructed
+H478|Keeping the library alive|Hardware care and spares|Laptop care, spare drives, readers|P2|No|To identify|reconstructed
+H479|Keeping the library alive|Succession of the keeper|Training the next library keeper|P2|No|To write ourselves|recovered/7becf8be-saturation2.txt old K513 named (succession)
+H480|Governance, law and conflict|Domestic violence and abuse response|Recognition, safety plans, child protection, care after sexual assault|P2|No|Where Women Have No Doctor (Hesperian), violence chapters|planning/add_expert.psv
+H481|Governance, law and conflict|Community justice|Theft and assault cases, hearings, restitution, banishment, without courts or police|P2|No|To identify|planning/add_expert.psv; recovered/7becf8be-saturation2.txt K458 theft scenario
+H482|Governance, law and conflict|Community decision-making|Councils, meetings, voting, written rules|P2|No|To identify|reconstructed
+H483|Governance, law and conflict|Dispute resolution and mediation|Feuds, mediation, arbitration|P2|No|To identify|recovered/7becf8be-saturation2.txt old K450 inferred
+H484|Governance, law and conflict|Property and land law|Ownership, boundaries, abandoned property|P2|Yes|To identify|recovered/7becf8be-saturation2.txt old K452 inferred
+H485|Governance, law and conflict|Wills and inheritance|Wills, estates, debts after death|P2|No|To identify|recovered/d08959fa-review.md K445 -> 51 (pairs with K452, K513)
+H486|Governance, law and conflict|Ethics of rationing and triage decisions|Who gets scarce medicine and food|P2|No|To identify|reconstructed
+H487|Governance, law and conflict|Leadership and roles|Choosing leaders, duties, term limits|P2|No|To identify|reconstructed
+H488|Governance, law and conflict|Written agreements and contracts|Simple contracts, witnesses, trade records|P2|No|To identify|reconstructed
+H489|Mental health and resilience|Winter darkness and isolation (Regional)|Seasonal depression, light budgeting, routines, cabin fever|P2|Yes|To identify|planning/add_year.psv
+H490|Mental health and resilience|Grief and trauma|Grief, PTSD, nightmares, talking support|P2|No|Where There Is No Psychiatrist (Patel)|reconstructed
+H491|Mental health and resilience|Stress, depression and anxiety|Recognition, routines, peer support, sleep|P2|No|Where There Is No Psychiatrist (Patel)|recovered/7becf8be-saturation2.txt K062 inferred
+H492|Mental health and resilience|Morale and routine|Daily structure, celebrations, purpose, work rotation|P2|No|To identify|planning/GAP_AUDIT.md old K063/K064 named
+H493|Mental health and resilience|Substance use and withdrawal|Alcohol, nicotine, benzodiazepine and opioid withdrawal, managing drinking|P2|No|Where There Is No Psychiatrist (Patel)|recovered/7becf8be-saturation2.txt drunk man scenario
+H494|Mental health and resilience|Elder abuse and neglect|Recognising abuse and neglect of elders|P2|No|To identify|recovered/7becf8be-saturation2.txt old K066 inferred
+H495|Mental health and resilience|Children's emotional health|Fear, trauma, play, explaining loss|P2|No|To identify|reconstructed
+H496|Mental health and resilience|Conflict de-escalation in the household|Anger, cooling-off, mediation at home|P2|No|To identify|reconstructed
+H497|Mental health and resilience|Dementia care|Confusion, wandering, safety, carers' burnout|P2|No|To identify|reconstructed
+H498|Mental health and resilience|Sleep and fatigue|Sleep hygiene, shift work for watches, fatigue risk|P2|No|To identify|reconstructed
+H499|Mental health and resilience|Caring for carers|Burnout in nurses, parents and leaders|P2|No|To identify|reconstructed
+H500|Mental health and resilience|Isolation and loneliness|Visits, rotation, connection between farms|P2|No|To identify|reconstructed
+H501|Mental health and resilience|Anger and violence in the household|Recognising escalation, safety plans|P2|No|To identify|reconstructed
+H502|Mental health and resilience|Purpose and meaning in hardship|Goals, faith, contribution|P2|No|To identify|reconstructed
+H503|Orchards and perennial food|Shelterbelts and windbreaks (Regional)|Species, planting, snow catch, livestock and garden shelter|P2|Yes|USDA National Agroforestry Center|planning/add_year.psv; merged add_expert.psv "Windbreaks and shelterbelts"
+H504|Orchards and perennial food|Coconut and palm products (Regional)|Oil, coir, thatch, sap|P2|Yes|To identify|planning/add_year.psv
+H505|Orchards and perennial food|Fruit trees|Planting, pruning, pests, thinning, harvesting apples, pears, stone fruit|P2|Yes|The Holistic Orchard (Phillips); extension orchard guides|reconstructed
+H506|Orchards and perennial food|Berries and small fruit|Strawberries, raspberries, blueberries, currants, grapes|P2|No|Extension guides|reconstructed
+H507|Orchards and perennial food|Nut trees|Walnuts, chestnuts, hazelnuts, pecans, acorns, pine nuts|P2|Yes|To identify|recovered/7becf8be-saturation2.txt old K756 inferred (pinyon)
+H508|Orchards and perennial food|Maple syrup and tree saps|Tapping, boiling, birch and walnut syrup|P2|Yes|North American Maple Syrup Producers Manual (Ohio State)|reconstructed
+H509|Orchards and perennial food|Perennial vegetables|Asparagus, rhubarb, sunchokes, perennial greens|P2|No|Perennial Vegetables (Toensmeier)|reconstructed
+H510|Orchards and perennial food|Tropical staples (Regional)|Breadfruit, taro, banana, cassava, sweet potato|P2|Yes|Breadfruit Institute (NTBG); University of Hawaii CTAHR|planning/regions.psv region 14
+H511|Bees and beneficial insects|Africanized bees (Regional)|Recognition, hive management, mass-sting response|P2|Yes|UF/IFAS African Bee Extension and Education Program|planning/add_year.psv
+H512|Bees and beneficial insects|Beekeeping|Hive types, seasonal management, swarms, honey harvest, wintering|P2|No|The Beekeeper's Handbook (Sammataro)|recovered/d08959fa-review.md thin domain
+H513|Bees and beneficial insects|Varroa and bee diseases|Varroa monitoring and treatment, foulbrood, nosema|P2|No|Scientific Beekeeping (Oliver); extension|reconstructed
+H514|Death and burial|Winter death care (Regional)|Holding a body until thaw, frozen-ground graves|P2|Yes|To identify|planning/add_year.psv
+H515|Death and burial|Funerals and grieving rites|Rites, memorials|P2|No|To identify|reconstructed
+H516|Death and burial|Death records|Recording deaths and causes|P2|No|To identify|reconstructed
+H517|Transportation without fuel supply|Small-craft seamanship and sailing|Sailing, rowing, weather at sea, inter-island travel, boat safety|P2|No|Chapman Piloting and Seamanship|planning/add_year.psv
+H518|Transportation without fuel supply|Pack animals and packing|Saddles, loading, balancing loads, trail care|P2|No|US Army FM 3-05.213 Special Forces Use of Pack Animals|planning/add_expert.psv
+H519|Transportation without fuel supply|Animal-drawn carts and sleds|Carts, wagons, sleds, harness|P2|No|To identify|recovered/d08959fa-review.md K383 -> Repair
+H520|Transportation without fuel supply|Boat building and repair|Small boats: building, caulking, repair|P2|Yes|To identify|recovered/d08959fa-review.md K384 -> Repair; recovered/7becf8be-saturation2.txt K386
+H521|Transportation without fuel supply|Driving, riding and shoeing draft animals|Driving teams, riding, horseshoeing|P2|No|To identify|recovered/d08959fa-review.md K382 (driving, riding, shoeing)
+H522|Transportation without fuel supply|Walking and load carrying|Packs, handcarts, trail travel|P2|No|To identify|reconstructed
+H523|Navigation, maps and time|Tide tables (Regional)|50-year tide predictions, tidal currents, timing for shellfish and fishing|P2|Yes|NOAA tide predictions; Canadian Hydrographic Service tide tables (to generate offline)|planning/add_year.psv
+H524|Navigation, maps and time|Map and compass|Reading topo maps, compass, triangulation|P2|No|TC 3-25.26 Map Reading and Land Navigation|recovered/03a0f674-anchors_check.md 41 / Map and compass
+H525|Navigation, maps and time|Natural navigation|Sun, stars, terrain|P2|No|To identify|reconstructed
+H526|Navigation, maps and time|Timekeeping and calendars|Keeping time and date without electronics, sundials, almanacs|P2|No|To identify|recovered/7becf8be-saturation2.txt old K372 inferred
+H527|Navigation, maps and time|Offline maps|Downloaded topo and road maps, GPS without cell|P2|No|To identify|reconstructed
+H528|Medicines and pharmacy|General anesthesia and sedation|Ketamine, ether, spinal blocks, monitoring without machines|P2|No|Anaesthesia at the District Hospital (Dobson, WHO)|planning/add_expert.psv
+H529|Medicines and pharmacy|Compounding and sterile preparations|Saline, ointments, tinctures, dividing bulk stock, weight-based dosing from bulk|P2|No|To identify|planning/add_expert.psv
+H530|Medicines and pharmacy|Herbal and plant medicines|Evidence-rated herbal remedies, growing a medicinal garden, dangerous herbs|P2|No|To identify|reconstructed
+H531|Medicines and pharmacy|Vaccines and cold chain|Stocked vaccines, records, keeping cold without the grid|P2|No|WHO immunization guidance|recovered/d08959fa-review.md K069 -> Salvage
+H532|Medicines and pharmacy|Making antibiotics at home: why it fails|Why home mould cultures fail, what to stock instead, antiseptics, honey dressings|P2|No|To identify|docs/EXCLUDED_TOPICS.md old K058 named
+H533|Medicines and pharmacy|Drug interactions and allergies|Common interactions, allergy records, pregnancy safety|P2|No|BNF; WHO Model Formulary|reconstructed
+H534|Medicines and pharmacy|Topical medicines and wound products|Antiseptics, antibiotic ointments, antifungals, dressings stock|P2|No|To identify|reconstructed
+H535|Medicines and pharmacy|Veterinary drugs for human use|When animal medicines are the same drug, risks|P2|No|To identify|reconstructed
+H536|Medicines and pharmacy|Anti-diarrhoeal and stomach medicines|ORS, zinc, loperamide limits, antacids|P2|No|WHO Model Formulary|reconstructed
+H537|Education|Schooling at home|Curriculum, timetables, mixed-age classes|P2|No|To identify|recovered/7becf8be-saturation2.txt old K408 named (all subjects)
+H538|Education|Early reading and writing|Teaching literacy|P2|No|To identify|recovered/d08959fa-review.md K407 -> P2
+H539|Education|Foundations of schooling|Basic arithmetic and literacy sequence|P2|No|To identify|recovered/d08959fa-review.md K399/K400 -> Repair
+H540|Education|Apprenticeship and teaching children skills|Apprenticing children, teaching work skills|P2|No|To identify|recovered/d08959fa-review.md keep K409 (fold K512 into K410)
+H541|Education|Teaching first aid|First aid for every child|P2|No|To identify|recovered/7becf8be-saturation2.txt old K430 inferred
+H542|Education|Teaching practical skills to teens|Skill ladders, safe tool use|P2|No|To identify|reconstructed
+H543|Children and parenting|Blind and deaf children|Sign language from infancy, braille, mobility, communication at home|P2|No|Helping Children Who Are Blind; Helping Children Who Are Deaf (Hesperian)|planning/add_expert.psv
+H544|Children and parenting|Paediatric surgical emergencies|Pyloric stenosis, intussusception (air or saline reduction), infant inguinal and umbilical hernia, undescended and torted testis, newborn bowel obstruction signs; when surgery is the only option|P2|No|Primary Surgery, Volume 1: Non-Trauma (Maurice King, ed.)|planning/add_r5.psv
+H545|Children and parenting|Speech and language therapy|Stuttering, articulation and language delay, home speech exercises, communication boards; adult aphasia and swallowing therapy after stroke|P2|No|To identify|planning/add_r5.psv
+H546|Children and parenting|Child growth and development|Milestones, growth charts|P2|No|WHO child growth standards|reconstructed
+H547|Children and parenting|Puberty and sex education|Adolescent puberty, sex education|P2|No|To identify|recovered/d08959fa-review.md K023 keeps puberty + sex ed
+H548|Children and parenting|Children with disabilities|Disabled children at home|P2|No|Disabled Village Children (Hesperian)|recovered/7becf8be-saturation2.txt old K434 inferred
+H549|Children and parenting|Child protection|Abuse recognition, safe adults, newcomers with records|P2|No|To identify|recovered/7becf8be-saturation2.txt old K428 inferred
+H550|Children and parenting|Talking to children about death and danger|Explaining death, fear, collapse|P2|No|To identify|recovered/7becf8be-saturation2.txt old K427 inferred
+H551|Children and parenting|Play and games|Toys, games, outdoor play|P2|No|To identify|recovered/d08959fa-review.md K472 -> Salvage
+H552|Children and parenting|Childhood vaccines and records|What is available, records, catch-up|P2|No|CDC; WHO|reconstructed
+H553|Children and parenting|Teething, colic and common infant problems|Non-urgent infant complaints|P2|No|To identify|reconstructed
+H554|Children and parenting|Teenagers|Responsibility, risk-taking, mental health in teens|P2|No|To identify|reconstructed
+H555|Economy and trade|Mutual aid and cooperatives|Shared grain banks, labour exchange, barn raisings, co-op rules|P2|No|Practical Action brief "Community Cereal Banks"|planning/add_expert.psv; recovered/7becf8be-saturation2.txt K463 co-op scenarios
+H556|Economy and trade|Labour exchange and wages|Fair rates for skilled versus field work|P2|No|To identify|recovered/7becf8be-saturation2.txt old K462 inferred
+H557|Economy and trade|Money and currency|Coins, silver testing, scrip, credit|P2|No|To identify|recovered/7becf8be-saturation2.txt old K668 inferred
+H558|Economy and trade|Grain banks and credit|Lending grain, defaults, debts|P2|No|To identify|recovered/7becf8be-saturation2.txt old K669 named
+H559|Economy and trade|Trade goods to stockpile|What will be valued, storage|P2|No|To identify|reconstructed
+H560|Economy and trade|Valuing skills and goods|Pricing, scarcity, fair exchange|P2|No|To identify|reconstructed
+H561|Economy and trade|Markets and trade days|Organising markets, safety, disputes|P2|No|To identify|reconstructed
+H562|Records, writing and language|Genealogy and vital records|Births, deaths, marriages, kinship charts to avoid close-relative marriage|P2|No|To identify|planning/add_expert.psv; review keep K418 drop K416
+H563|Records, writing and language|Library catalog and index|Printed index of what the library holds and where, for readers decades later|P2|No|To write ourselves|planning/add_expert.psv; review K419 -> 44
+H564|Records, writing and language|Homestead records|Logs of crops, animals, weather, what worked and failed|P2|No|To write ourselves|recovered/d08959fa-review.md keep K413 drop K510
+H565|Math, science and engineering|Technical drawing and drafting|Hand drafting, orthographic views, scale plans, reading drawings|P2|No|Technical Drawing with Engineering Graphics (Giesecke et al.)|planning/add_expert.psv
+H566|Math, science and engineering|Scientific method and experiments|Controlled trials on crops, animals and remedies; recording and testing claims|P2|No|The Knowledge (Dartnell), final chapter|planning/add_expert.psv
+H567|Math, science and engineering|Practical math|Arithmetic, geometry, measurement for building and farming|P2|No|To identify|reconstructed
+H568|Foraging and wild identification|Trees and woody plants ID (Regional)|Species ID for timber, firewood, food and medicine|P2|Yes|The Sibley Guide to Trees (Sibley)|planning/add_expert.psv
+H569|Foraging and wild identification|Mushroom identification|Safe species, deadly look-alikes, spore prints|P2|Yes|Regional mushroom guides|reconstructed
+H570|Foraging and wild identification|Field guide set|Downloaded regional plant, mushroom and tree guides|P2|Yes|Regional field guides|planning/GAP_AUDIT.md old K641 named
+H571|Foraging and wild identification|Famine foods|Cattail, inner bark, acorns, lichens; processing and limits|P2|Yes|To identify|recovered/d08959fa-review.md gap (crop failure reserves)
+H572|Foraging and wild identification|Berries and wild fruit|Identifying edible berries and look-alikes|P2|Yes|Regional field guides|reconstructed
+H573|Foraging and wild identification|Wild greens and roots|Dandelion, nettle, lamb's quarters, cattail, burdock|P2|Yes|Regional field guides|reconstructed
+H574|Foraging and wild identification|Acorns and wild nuts|Leaching acorns, gathering nuts|P2|Yes|To identify|reconstructed
+H575|Veterinary care|Carcass disposal|Burial, composting dead stock, handling diseased carcasses|P2|No|To identify|planning/add_expert.psv
+H576|Veterinary care|Hoof, teeth and routine care|Hoof trimming, floating teeth, shearing, dehorning, castration|P2|No|Merck Veterinary Manual|recovered/7becf8be-saturation2.txt old K149 inferred
+H577|Veterinary care|Veterinary medicines and doses|Stocked vet drugs, withdrawal times, doses by weight|P2|No|Merck Veterinary Manual; FARAD|reconstructed
+H578|Veterinary care|Poisonous plants for livestock|Plants that poison stock, recognition, treatment|P2|Yes|Merck Veterinary Manual; extension toxic plant lists|recovered/7becf8be-saturation2.txt old K170 inferred (rhododendron)
+H579|Veterinary care|Mastitis and milking hygiene|Hand milking, teat dipping, California mastitis test, dry-off, treatment without antibiotics|P2|No|Merck Veterinary Manual|recovered/d08959fa-review.md gap
+H580|Veterinary care|Poultry diseases|Marek's, coccidiosis, blackhead, mites, biosecurity|P2|No|Merck Veterinary Manual|recovered/7becf8be-saturation2.txt old K562 inferred
+H581|Veterinary care|Pig and cattle diseases|Erysipelas, scours, pneumonia, foot rot|P2|No|Merck Veterinary Manual|recovered/7becf8be-saturation2.txt old K578 inferred
+H582|Veterinary care|Dog and cat care|Feeding, vaccines, parasites, injuries|P2|No|To identify|reconstructed
+H583|Veterinary care|Lameness and foot rot|Foot rot, abscesses, laminitis|P2|No|Merck Veterinary Manual|reconstructed
+H584|Veterinary care|Vaccinating livestock|Core vaccines by species, storage, schedules|P2|No|Merck Veterinary Manual|reconstructed
+H585|Veterinary care|Nutritional diseases in livestock|Milk fever, ketosis, grass tetany, white muscle disease|P2|No|Merck Veterinary Manual|reconstructed
+H586|Cordage, rope, baskets and nets|Heavy rigging and moving loads|Block and tackle, gin poles, rollers, levers, anchors|P2|No|US Army FM 5-125 Rigging Techniques, Procedures and Applications|planning/add_expert.psv
+H587|Cordage, rope, baskets and nets|Rope and cordage making|Plant fibre cordage, nettle, rope walks|P2|No|To identify|recovered/7becf8be-saturation2.txt old K492 inferred
+H588|Metalworking|Identifying salvaged metals|Spark, magnet and file tests; telling steel grades and alloys apart|P2|No|To identify|planning/add_expert.psv
+H589|Metalworking|Blacksmithing|Forge, anvil work, tools, heat treatment|P2|No|The New Edge of the Anvil (Andrews)|reconstructed
+H590|Metalworking|Welding and brazing|Stick and oxy-acetylene welding, brazing, soldering|P2|No|To identify|reconstructed
+H591|Energy and power|Fuels and lubricants|Fuel types, substitute lubricants, oil reuse|P2|No|Practical Action brief "Liquid Biofuels"|recovered/03a0f674-anchors_check.md 23 / Fuels and lubricants
+H592|Energy and power|Energy budget|Daily load planning, what to run, seasonal power|P2|No|To identify|reconstructed
+H593|Energy and power|Wear-out register|Expected life and replacement plan for panels, batteries, roofs, jars, tools, tyres|P2|No|To write ourselves|recovered/d08959fa-review.md gap; planning/GAP_AUDIT.md K538
+H594|Energy and power|Charging from vehicles|Using vehicles as generators, inverters|P2|No|To identify|reconstructed
+H595|Energy and power|Inverters and power electronics|Inverter types, sizing, failures|P2|No|To identify|reconstructed
+H596|Energy and power|Propane systems|Tanks, regulators, leak tests, appliances|P2|No|NFPA 58|reconstructed
+H597|Energy and power|Kerosene and oil lamps|Lamps, wicks, fuel safety|P2|No|To identify|reconstructed
+H598|Energy and power|Solar panel maintenance and repair|Cleaning, connectors, damaged panels|P2|No|To identify|reconstructed
+H599|Energy and power|Battery bank maintenance|Equalising, watering, temperature|P2|No|To identify|reconstructed
+H600|Basic chemistry and materials|Distillation|Building a still, fuel and antiseptic alcohol, essential oils, methanol hazard, legal limits (Regional)|P2|No|Practical Action brief "Essential Oils"|planning/add_expert.psv; merged add_year.psv "Distilling alcohol"
+H601|Basic chemistry and materials|Soap making|Ash lye and bought lye, fats, safety|P2|No|To identify|recovered/d08959fa-review.md K304 -> Repair
+H602|Basic chemistry and materials|Bleach and disinfectants|Making hypochlorite with a purpose-built unit, disinfectant strengths|P2|No|Manufacturer manuals for on-site hypochlorite generators|docs/EXCLUDED_TOPICS.md old K314/K318 named
+H603|Basic chemistry and materials|Handling salvaged acids and chemicals|Battery acid, solvents, safe storage and dilution|P2|No|To identify|docs/EXCLUDED_TOPICS.md old K318 named
+H604|Communications|Radio repair and antennas|Antenna building, coax, radio repair|P2|No|ARRL Antenna Book|planning/GAP_AUDIT.md K364 inferred
+H605|Communications|Messengers and signals|Runners, flags, bells, horns, signal codes between farms|P2|No|To identify|reconstructed
+H606|Communications|Receiving news and broadcasts|Shortwave listening, AM/FM, emergency broadcasts|P2|No|To identify|reconstructed
+H607|Communications|Radio power and batteries|Running radios off solar and batteries|P2|No|To identify|reconstructed
+H608|Communications|Message boards and written notices|Posting notices between farms|P2|No|To identify|reconstructed
+H609|Hides, leather and fur|Tanning hides|Brain, bark and alum tanning, rawhide|P2|No|To identify|recovered/7becf8be-saturation2.txt old K293/K288 inferred
+H610|History, arts and recreation|Games and recreation|Games, sports, festivals|P2|No|To identify|recovered/d08959fa-review.md K472 -> Salvage
+H611|Weather and climate|Climate data for the homestead (Regional)|Frost dates, rainfall, temperature records|P2|Yes|NOAA climate normals; Environment Canada|planning/regions.psv regions.psv
+H612|Weather and climate|Lightning safety|Outdoor work, shelter, grounding|P2|No|NWS|recovered/7becf8be-saturation2.txt lightning scenario
+H613|Weather and climate|Weather instruments|Barometer, rain gauge, thermometer, records|P2|No|To identify|reconstructed
+H614|Weather and climate|Microclimates on the homestead|Frost pockets, sun traps, wind|P2|No|To identify|reconstructed
+H615|Teeth, eyes and ears|Dental hygiene and prevention|Brushing, tooth powder, flossing, diet, fluoride|P2|No|Where There Is No Dentist (Hesperian)|reconstructed
+H616|Teeth, eyes and ears|Eyeglasses and vision|Fitting stocked reading glasses, vision testing, eye protection|P2|No|To identify|recovered/d08959fa-review.md K032 -> Salvage
+H617|Teeth, eyes and ears|Ear, nose and throat|Ear infections, glue ear, nosebleeds, foreign bodies in nose and ear, hearing loss|P2|No|Where There Is No Doctor (Hesperian)|recovered/7becf8be-saturation2.txt old K034 inferred
+H618|Teeth, eyes and ears|Long-term dentistry|Temporary filling stock, tooth powder and brushes, fluoride sources, making and fitting dentures|P2|No|Where There Is No Dentist (Hesperian)|recovered/d08959fa-review.md gap
+H619|Seeds and plant breeding|Seed storage and germination testing|Moisture, cold storage, germination tests|P2|No|Seed to Seed (Ashworth)|reconstructed
+H620|Seeds and plant breeding|Grafting and propagation|Cuttings, layering, grafting|P2|No|The Grafter's Handbook (Garner)|reconstructed
+H621|Electrical and electronics|Electronics repair|Multimeter use, soldering, repairing chargers and radios|P2|No|To identify|reconstructed
+H622|Electrical and electronics|Computer and phone upkeep offline|Keeping laptops and phones running without internet|P2|No|To identify|reconstructed
+H623|Electrical and electronics|12-volt systems|DC wiring, fuses, wire sizing, connectors|P2|No|To identify|reconstructed
+H624|Electrical and electronics|Electrical troubleshooting|Finding faults with a multimeter|P2|No|To identify|reconstructed
+H625|Electrical and electronics|Battery charging and care|Chargers, AA and AAA rechargeables, storage|P2|No|To identify|reconstructed
+H626|Personal self-defense and fitness|Lifting and ergonomics|Safe lifting, injury prevention|P2|No|NIOSH lifting guidance|recovered/d08959fa-review.md K327 -> 64 (moved)
+H627|Firearms (lawful use and care)|Marksmanship|Fundamentals, zeroing, practice|P2|No|IHEA hunter education|planning/GAP_AUDIT.md old K330 named
+H628|Firearms (lawful use and care)|Firearm cleaning and repair|Cleaning, maintenance, replacing worn parts with factory parts; misfire, hangfire, squib and barrel obstruction|P2|No|Manufacturer manuals; IHEA standards|planning/GAP_AUDIT.md old K331 named (7 audit items); docs/EXCLUDED_TOPICS.md
+H629|Firearms (lawful use and care)|Ammunition storage and stockpile planning|Shelf life, storage conditions, stockpile arithmetic (no load data, no powder or primer making)|P2|No|SAAMI storage guidance|planning/GAP_AUDIT.md old K809; docs/EXCLUDED_TOPICS.md K332/K809
+H630|Firearms (lawful use and care)|Self-defense law|Self-defense statutes, use of force|P2|Yes|State and provincial statutes|recovered/d08959fa-review.md K328 -> P2
+H631|Firearms (lawful use and care)|Firearms law|Possession, transport, US and Canada differences|P2|Yes|ATF; RCMP Canadian Firearms Program|recovered/d08959fa-review.md K333 -> P2
+H632|Home and property security|Caching and dispersal|Dispersed caches, records, hiding stores|P2|No|To identify|recovered/7becf8be-saturation2.txt old K779 named (caches)
+H633|Home and property security|Light, smoke and noise discipline|Not advertising stores, camouflage of the homestead|P2|No|FM 21-76 camouflage chapter|planning/GAP_AUDIT.md K779 partial
+H634|Home and property security|Perimeter, alarms and observation|Simple alarms, dogs, lighting, observation posts (defensive only)|P2|No|To identify|reconstructed
+H635|Home and property security|Recognising threats|Scouting, rumours, false alarms, verifying information|P2|No|To identify|recovered/7becf8be-saturation2.txt old K674 inferred
+H636|Home and property security|Night watch schedules|Rotations, fatigue, shift lengths|P2|No|To identify|recovered/7becf8be-saturation2.txt watch scenario
+H637|Home and property security|Securing stores and outbuildings|Locks, alarms, dogs for stores|P2|No|To identify|reconstructed
+H638|Home and property security|Secure communication|Codes, call signs, what not to say on radio|P2|No|To identify|reconstructed
+H639|Elders and disability|Mobility aids|Crutches, wheelchairs, walkers, repair and making|P2|No|To identify|recovered/d08959fa-review.md K436 -> Salvage
+H640|Elders and disability|Stroke recovery|Rehabilitation after stroke|P2|No|To identify|recovered/7becf8be-saturation2.txt old K438 named
+H641|Elders and disability|End-of-life care|Comfort care, dying at home|P2|No|To identify|recovered/7becf8be-saturation2.txt old K441 inferred
+H642|Religion, ethics and meaning|Religious texts and rites|Scriptures, prayers, rites for comfort and burial|P2|No|To identify|recovered/d08959fa-review.md K476 -> Salvage; thin domain
+H643|Emergency and trauma care|Altitude illness (Regional)|Acute mountain sickness, HAPE, HACE, descent|P3|Yes|Wilderness Medicine (Auerbach)|planning/regions.psv region 5 Rockies
+H644|Fish and aquaculture|Fish ponds|Pond aquaculture, stocking, oxygen problems|P3|No|SRAC fact sheets|planning/GAP_AUDIT.md old K156 named (P3)
+H645|Fish and aquaculture|Net making and mending|Knots, mesh, mending gill and seine nets|P3|No|To identify|reconstructed
+H646|Disasters and emergencies|Tsunami (Regional)|Natural warning signs, evacuation|P3|Yes|NOAA|planning/regions.psv regions 1, 14
+H647|Disasters and emergencies|Volcanic ash (Regional)|Ash on roofs, pastures, health|P3|Yes|USGS Volcano Hazards Program|recovered/7becf8be-saturation2.txt ash scenario
+H648|Water|Fog harvesting|Mesh fog collectors, siting on ridges and coasts, yield expectations, materials and maintenance (Regional: coastal California, Pacific coast)|P3|No|To identify|planning/add_r5.psv
+H649|Water|Water witching and siting wells|Finding groundwater by geology, why dowsing fails|P3|No|USGS groundwater basics|recovered/7becf8be-saturation2.txt old K088 inferred
+H650|Water|Desalination and salt|Solar stills, distillation, salt water for cooking|P3|Yes|Practical Action brief "Solar Distillation"|recovered/03a0f674-anchors_check.md 9 / Desalination and salt
+H651|Soil and crops|Land drainage (Regional)|Open ditches, tile and French drains, wet-field reclamation|P3|Yes|To identify|planning/add_expert.psv
+H652|Soil and crops|Sugar and sweeteners crops|Sorghum syrup, sugar beets, maple (see orchards)|P3|No|To identify|reconstructed
+H653|Soil and crops|Hydroponics and container growing|Small indoor growing, containers on poor ground|P3|No|To identify|reconstructed
+H654|Soil and crops|Ak-chin and floodwater farming (Regional)|Desert floodwater farming, tepary beans, monsoon planting|P3|Yes|Native Seeds/SEARCH|recovered/7becf8be-saturation2.txt old K757 inferred
+H655|Soil and crops|Fiber crops: flax and hemp|Growing and retting flax and hemp|P3|No|To identify|reconstructed
+H656|Soil and crops|Rice (Regional)|Paddy and upland rice on small plots|P3|Yes|To identify|planning/regions.psv region 11
+H657|Building and construction|Bamboo growing and building (Regional)|Planting, harvest, curing, structures, pipe|P3|Yes|INBAR (International Bamboo and Rattan Organisation) technical reports|planning/add_year.psv
+H658|Building and construction|Soil mechanics for foundations and roads|Soil classification, compaction, bearing capacity|P3|No|US Army TM 3-34.64 Military Soils Engineering|planning/add_expert.psv
+H659|Building and construction|Roofing from local materials (Regional)|Split shakes, sod, thatch, roof repair|P3|Yes|To identify|planning/add_expert.psv; review K205/K211 split: this row = making roofs
+H660|Building and construction|Ferrocement|Tanks, cisterns, roofs, troughs|P3|No|To identify|planning/add_expert.psv
+H661|Building and construction|Earth and straw building|Cob, adobe, rammed earth, straw bale|P3|Yes|To identify|reconstructed
+H662|Building and construction|Glass and windows|Glazing, window repair, plastic substitutes|P3|No|To identify|reconstructed
+H663|Livestock|Reindeer herding (Regional)|Herding, corrals, lichen range, slaughter|P3|Yes|University of Alaska Fairbanks Reindeer Research Program|planning/add_year.psv
+H664|Livestock|Bison husbandry|Fencing heights and strength, handling facilities, temperament and handler safety, range and water needs, field harvest (Regional: Plains and Prairies)|P3|No|To identify|planning/add_r5.psv
+H665|Livestock|Horses for riding|Riding, saddlery, hoof care|P3|No|To identify|reconstructed
+H666|Hunting, trapping and butchering|Archery for hunting|Using and maintaining bought archery equipment as a supplement|P3|No|IHEA bowhunter addendum|planning/GAP_AUDIT.md old K810 named (P3 supplement)
+H667|Hunting, trapping and butchering|Hunting ethics and fair chase|Wounding loss, legal and community rules|P3|No|IHEA hunter education|reconstructed
+H668|Food preservation and storage|Ice houses and natural cold storage|Harvesting ice, ice houses, spring houses|P3|Yes|To identify|recovered/d08959fa-review.md K497 anchor to identify
+H669|Food processing and cooking|Water- and animal-powered mills|Gristmills, millstone dressing, gearing|P3|No|The Young Mill-Wright and Miller's Guide (Oliver Evans)|planning/add_expert.psv
+H670|Food processing and cooking|Soybean processing|Soaking and cooking off trypsin inhibitors, soy milk, tofu with nigari, gypsum or vinegar, tempeh and miso cultures, okara use|P3|No|The Book of Tofu (William Shurtleff and Akiko Aoyagi)|planning/add_r5.psv
+H671|Food processing and cooking|Weather-damaged grain|Pre-harvest sprouting, hand sprout counts and simple falling-number style tests, blending sprouted flour, using damaged grain for feed, malt or flatbreads|P3|No|To identify|planning/add_r5.psv
+H672|Food processing and cooking|Brewing and cider|Beer, cider, wine, vinegar from homestead produce|P3|No|To identify|recovered/d08959fa-review.md K186 -> Repair; recovered/7becf8be-saturation2.txt cider scenario
+H673|Food processing and cooking|Vegetable oil pressing|Small presses, linseed and sunflower oil|P3|No|To identify|recovered/7becf8be-saturation2.txt old K187 inferred (linseed)
+H674|Food processing and cooking|Sugar and syrup making|Sorghum syrup, honey, beet sugar|P3|No|To identify|reconstructed
+H675|Food processing and cooking|Cooking for groups|Batch cooking for work crews and gatherings, food safety at scale|P3|No|To identify|reconstructed
+H676|Food processing and cooking|Making vinegar|Vinegar from fruit and cider|P3|No|To identify|reconstructed
+H677|Nutrition|Food allergies and special diets|Coeliac, allergies, diabetic diets without packaged food|P3|No|To identify|reconstructed
+H678|Heating, cooling and ventilation|Masonry heaters and rocket mass heaters|Efficient wood heaters, building risks|P3|No|To identify|reconstructed
+H679|Engines, vehicles and machines|Machine design reference|Bearings, gears, shafts, fasteners|P3|No|Machinery's Handbook|recovered/d08959fa-review.md K245 -> Repair
+H680|Engines, vehicles and machines|Snowmobiles and ATVs (Regional)|Repair and field fixes|P3|Yes|To identify|recovered/7becf8be-saturation2.txt Arctic snowmobile scenario
+H681|Engines, vehicles and machines|Fuel siphoning and salvage|Pulling fuel from tanks safely|P3|No|To identify|recovered/7becf8be-saturation2.txt old K481 inferred
+H682|Engines, vehicles and machines|Trailers and towing|Hitches, safe loads|P3|No|To identify|reconstructed
+H683|Woodworking, forestry and lumber|Tree nursery and coppicing|Raising seedlings, replanting, coppice and pollard rotations|P3|No|Practical Action brief "Planting and Care of Tree Seedlings"|planning/add_expert.psv
+H684|Woodworking, forestry and lumber|Milling lumber|Chainsaw mills, sawpits, drying lumber|P3|No|To identify|reconstructed
+H685|Textiles and clothing|Cotton and plant fibers (Regional)|Cotton, hemp, nettle, yucca, coir: growing and processing|P3|Yes|To identify|planning/add_year.psv
+H686|Textiles and clothing|Spinning and weaving|Spinning wheels, looms, wool and flax|P3|No|To identify|recovered/d08959fa-review.md K286 -> Repair
+H687|Textiles and clothing|Knitting and felting|Socks, hats, felting|P3|No|To identify|recovered/7becf8be-saturation2.txt old K287 inferred
+H688|Textiles and clothing|Clothing patterns and drafting|Drafting patterns for clothing|P3|No|To identify|planning/GAP_AUDIT.md K282 partial
+H689|Homestead planning and design|Defending the homestead site design|Siting buildings for visibility and fire safety|P3|No|To identify|reconstructed
+H690|Tools|Tool making|Making simple tools and handles|P3|No|To identify|recovered/7becf8be-saturation2.txt old K276 inferred
+H691|Tools|Measuring and standards|Weights and measures, units, conversion|P3|No|NIST SP 811 (plus NIST SP 330)|recovered/d08959fa-review.md K277 anchor -> NIST SP 811
+H692|Tools|Measuring and marking tools|Squares, levels, tapes|P3|No|To identify|reconstructed
+H693|Wilderness survival and rescue|Avalanche safety (Regional)|Avalanche terrain, rescue|P3|Yes|Avalanche Canada|planning/regions.psv region 5
+H694|Wilderness survival and rescue|Desert survival (Regional)|Heat, water, shade|P3|Yes|ATP 3-50.21 Survival|reconstructed
+H695|General and long-term medicine|Infectious fevers and malaria (Regional)|Malaria, dengue, typhoid, recurring fevers|P3|Yes|Where There Is No Doctor (Hesperian)|reconstructed
+H696|Women's health, pregnancy and birth|Infertility and menopause|Infertility causes and limits, menopause symptoms|P3|No|Where Women Have No Doctor (Hesperian)|recovered/d08959fa-review.md K040 keeps infertility + menopause
+H697|Keeping the library alive|Book repair|Repairing printed books|P3|No|To identify|recovered/d08959fa-review.md K414 -> Repair
+H698|Keeping the library alive|Data formats and readers|Keeping files readable long-term|P3|No|To identify|reconstructed
+H699|Governance, law and conflict|Rights and constitution|Bill of rights, Charter, basic law reference|P3|Yes|US Constitution; Canadian Charter|reconstructed
+H700|Governance, law and conflict|Cross-border issues|US-Canada law and units differences|P3|Yes|To identify|recovered/7becf8be-saturation2.txt old K732/K740 inferred
+H701|Orchards and perennial food|Forest gardens and agroforestry|Food forests, alley cropping, silvopasture|P3|No|USDA National Agroforestry Center|recovered/d08959fa-review.md K128 -> Repair
+H702|Bees and beneficial insects|Pollinator habitat|Native bees, plantings, nesting sites|P3|No|Xerces Society guides|recovered/d08959fa-review.md K153 -> Repair
+H703|Bees and beneficial insects|Beeswax and hive products|Rendering wax, candles, propolis|P3|No|To identify|reconstructed
+H704|Transportation without fuel supply|Gravity goods ropeways|Moving loads across slopes and streams by cable|P3|No|Practical Action brief "Gravity Goods Ropeway"|planning/add_expert.psv
+H705|Transportation without fuel supply|Trade caravans|Organising long trips, convoy safety|P3|No|To identify|recovered/7becf8be-saturation2.txt old K387 inferred
+H706|Transportation without fuel supply|Harness making and repair|Harness for horses and oxen|P3|No|To identify|reconstructed
+H707|Transportation without fuel supply|Road and trail maintenance|Keeping lanes passable|P3|No|To identify|reconstructed
+H708|Navigation, maps and time|Local map making|Mapping springs, wells, boundaries, trails as old maps go stale|P3|No|To identify|planning/add_expert.psv
+H709|Navigation, maps and time|Clock repair|Mechanical clocks and watches|P3|No|To identify|recovered/d08959fa-review.md K372 -> Repair
+H710|Navigation, maps and time|Surveying and boundaries|Chains, levels, property lines|P3|No|To identify|recovered/d08959fa-review.md K373 -> Repair; recovered/7becf8be-saturation2.txt K373
+H711|Navigation, maps and time|Simple instruments|Levels, plumb bobs, sextants from salvage|P3|No|To identify|recovered/d08959fa-review.md K378 -> Repair
+H712|Navigation, maps and time|Almanac and tables|Sunrise, moon phases, star charts printed|P3|No|To identify|reconstructed
+H713|Medicines and pharmacy|Making antiseptics and simple drugs|Distilled alcohol, honey dressings, salt solutions; growing mould antibiotics is excluded (docs/EXCLUDED_TOPICS.md)|P3|No|The Knowledge (Dartnell), medicine chapter|planning/add_expert.psv; covers trimmed to library limits
+H714|Education|Training health workers|Teaching first aid, nursing and midwifery skills to the next generation|P3|No|Helping Health Workers Learn (Hesperian)|planning/add_expert.psv
+H715|Education|Science lab and experiments for school|Safe school chemistry lab|P3|No|To identify|recovered/7becf8be-saturation2.txt old K544 inferred
+H716|Education|Explaining the old world|How the grid, internet and cities worked|P3|No|To identify|recovered/7becf8be-saturation2.txt old K402/K403 inferred
+H717|Education|Foreign languages|French and Spanish for trade and contact|P3|No|To identify|recovered/d08959fa-review.md K415 -> Repair
+H718|Education|Special educational needs|Autism, ADHD, dyslexia|P3|No|To identify|recovered/7becf8be-saturation2.txt old K429 named
+H719|Education|Adult education|Evening classes, skill sharing|P3|No|To identify|recovered/7becf8be-saturation2.txt old K663 inferred
+H720|Children and parenting|Discipline and family life|Parenting, chores, routines|P3|No|To identify|recovered/d08959fa-review.md K431 chore charts -> P2 (narrowed)
+H721|Economy and trade|Common funds and public works|Funding schools and shared buildings|P3|No|To identify|recovered/7becf8be-saturation2.txt old K673 inferred
+H722|Records, writing and language|Paper, ink and writing|Making ink, paper, pencils; writing without printers|P3|No|To identify|reconstructed
+H723|Records, writing and language|Printing and copying|Duplicating documents without power|P3|No|To identify|reconstructed
+H724|Math, science and engineering|Calculation without electronics|Slide rules, printed log and trig tables, nomograms, abacus|P3|No|To identify|planning/add_expert.psv
+H725|Math, science and engineering|Engineering handbooks|Field engineering data, structural tables|P3|No|US Army FM 5-34 Engineer Field Data (check current number)|recovered/03a0f674-anchors_check.md 45 / Engineering handbooks
+H726|Math, science and engineering|Physics and mechanics|Levers, pulleys, energy, heat|P3|No|To identify|reconstructed
+H727|Math, science and engineering|Biology and microbiology basics|Germ theory, microscopy, hygiene science|P3|No|To identify|reconstructed
+H728|Math, science and engineering|Higher math|Algebra, trig, calculus for advanced students|P3|No|To identify|recovered/7becf8be-saturation2.txt old K547 inferred
+H729|Foraging and wild identification|Medicinal wild plants|Evidence-rated wild remedies|P3|Yes|To identify|reconstructed
+H730|Foraging and wild identification|Wild seaweed and coastal foods (Regional)|Edible seaweeds, beach foods|P3|Yes|To identify|planning/regions.psv regions 1, 9
+H731|Cordage, rope, baskets and nets|Brooms and brushes|Broomcorn, twig brooms, brushes|P3|No|To identify|planning/add_expert.psv
+H732|Cordage, rope, baskets and nets|Basketry|Baskets for harvest and storage|P3|No|To identify|recovered/d08959fa-review.md K493 -> Repair
+H733|Pottery, glass and ceramics|Brick, tile and earth-block making|Firing bricks, clay roof tiles, compressed earth blocks|P3|No|Practical Action briefs "Sustainable Small Scale Brick Production" and "Clay Tile Manufacture"; Compressed Earth Blocks: Manual of Production (Rigassi, CRATerre)|planning/add_expert.psv
+H734|Pottery, glass and ceramics|Pottery|Finding clay, forming, firing, lead-free glazes|P3|No|To identify|reconstructed
+H735|Pottery, glass and ceramics|Glass reuse and simple glasswork|Cutting bottles, simple glass melting|P3|No|To identify|reconstructed
+H736|Metalworking|Wire drawing|Drawing wire for fencing, springs, repairs|P3|No|To identify|planning/add_expert.psv
+H737|Metalworking|Sheet metal work|Stovepipe, containers, roofing from salvaged sheet|P3|No|To identify|recovered/d08959fa-review.md K255 -> Repair
+H738|Metalworking|Machining|Running a salvaged lathe and mill|P3|No|To identify|recovered/d08959fa-review.md K257 -> Repair
+H739|Metalworking|Casting|Scrap aluminium, bronze and iron casting, stove grates|P3|No|To identify|recovered/d08959fa-review.md K258 -> Repair; recovered/7becf8be-saturation2.txt K260
+H740|Metalworking|Using salvage steel as tool stock|Choosing salvaged steel for tools, heat treating|P3|No|To identify|recovered/d08959fa-review.md overlap K261 vs K265
+H741|Metalworking|Smelting ore|Bloomery iron from ore|P3|No|To identify|planning/GAP_AUDIT.md old K259 named (not proposed)
+H742|Metalworking|Soldering and tinsmithing|Soldering, repairing pots and containers|P3|No|To identify|reconstructed
+H743|Metalworking|Heat treating and hardening|Hardening, tempering tools|P3|No|To identify|reconstructed
+H744|Energy and power|Long-life batteries|Nickel-iron cells, electrolyte renewal, lead-acid reconditioning|P3|No|To identify|planning/add_expert.psv
+H745|Energy and power|Power transmission|Belts, pulleys, line shafts, clutches for shared machines|P3|No|To identify|planning/add_expert.psv
+H746|Energy and power|Wind power|Small wind turbines, repair|P3|No|To identify|reconstructed
+H747|Energy and power|Micro-hydro|Small hydro, water wheels|P3|No|Practical Action micro-hydro briefs|recovered/7becf8be-saturation2.txt old K228/K247 inferred
+H748|Energy and power|Wood gas|Gasifiers for engines|P3|No|FEMA wood gas generator plans (1989)|recovered/d08959fa-review.md K226 -> Repair
+H749|Energy and power|Alcohol fuel and biodiesel|Fuel alcohol, engine conversion, biodiesel|P3|No|Practical Action brief "Liquid Biofuels"|recovered/03a0f674-anchors_check.md 23 / Fuels and lubricants; recovered/d08959fa-review.md K227
+H750|Energy and power|Solar water heating|Batch and thermosiphon heaters|P3|No|Practical Action brief "Solar Water Heating"|recovered/03a0f674-anchors_check.md 23 / Solar water heating; recovered/d08959fa-review.md overlap K223 vs K485
+H751|Energy and power|Candles and lighting fuels|Candle making, tallow and wax|P3|No|To identify|reconstructed
+H752|Energy and power|Human and animal power|Treadles, pedal power, animal treadmills|P3|No|To identify|reconstructed
+H753|Basic chemistry and materials|Basic industrial chemicals|Potash and soda ash; sulfuric acid and chlorine are excluded (see docs/EXCLUDED_TOPICS.md)|P3|No|The Knowledge (Dartnell), substances and applied chemistry chapters|planning/add_expert.psv; covers trimmed to library limits
+H754|Basic chemistry and materials|Plastics repair and reuse|Plastic types, welding polyethylene tanks and pipe, safe reuse|P3|No|To identify|planning/add_expert.psv
+H755|Basic chemistry and materials|Lime and plaster|Burning lime, plaster of Paris, mortar|P3|No|To identify|recovered/7becf8be-saturation2.txt old K305 inferred
+H756|Basic chemistry and materials|Charcoal making|Kilns, retorts, forge charcoal|P3|No|To identify|recovered/d08959fa-review.md K306 -> Repair
+H757|Basic chemistry and materials|Chemistry reference|General chemistry, safe lab practice|P3|No|To identify|recovered/d08959fa-review.md K312 -> Repair
+H758|Basic chemistry and materials|Coal, peat and coking|Finding and cutting coal and peat, coking|P3|Yes|To identify|recovered/d08959fa-review.md overlap K219 vs K316
+H759|Communications|Wired telephone and telegraph|Field-telephone lines, magneto phones, telegraph keys|P3|No|To identify|planning/add_expert.psv
+H760|Communications|Morse code|Learning and using CW|P3|No|To identify|reconstructed
+H761|Communications|Mesh and local data networks|Offline wifi mesh, LoRa messaging|P3|No|To identify|reconstructed
+H762|Hides, leather and fur|Bone, horn and antler work|Tools, handles, buttons, combs, containers|P3|No|To identify|planning/add_expert.psv
+H763|Hides, leather and fur|Leatherwork|Harness, belts, sewing leather|P3|No|To identify|reconstructed
+H764|Hides, leather and fur|Fur processing|Skinning, fleshing, drying furs|P3|No|To identify|reconstructed
+H765|History, arts and recreation|Oral history and storytelling|Recording elders' skills, passing stories down|P3|No|Foxfire series (as the method model)|planning/add_expert.psv; review keep K514 drop K475 (recording elders' skills)
+H766|History, arts and recreation|History reference|World and local history, how we got here|P3|No|To identify|recovered/d08959fa-review.md K469/K470 -> Repair
+H767|History, arts and recreation|Music and instruments|Making and repairing instruments, songs|P3|No|To identify|recovered/d08959fa-review.md K471 -> Repair
+H768|History, arts and recreation|Arts and crafts|Drawing, carving, decorating|P3|No|To identify|reconstructed
+H769|History, arts and recreation|Literature and stories|Books for reading aloud, story collections|P3|No|Project Gutenberg|reconstructed
+H770|Weather and climate|Long-term climate shift (Regional)|Shifting zones over decades, choosing varieties for the future climate|P3|Yes|To identify|planning/add_expert.psv
+H771|Teeth, eyes and ears|Lens grinding|Grinding and fitting spectacle lenses|P3|No|To identify|planning/GAP_AUDIT.md old K033 named (not proposed)
+H772|Seeds and plant breeding|Plant breeding and selection|Selecting for local adaptation, landraces|P3|No|Breed Your Own Vegetable Varieties (Deppe)|recovered/d08959fa-review.md thin domain (Seeds 3 rows)
+H773|Seeds and plant breeding|Seed bank and community exchange|Community seed libraries, regional varieties|P3|No|To identify|reconstructed
+H774|Electrical and electronics|Electric motor repair and rewinding|Motor faults, bearings, rewinding|P3|No|To identify|recovered/d08959fa-review.md K237 -> Repair
+H775|Electrical and electronics|Protecting electronics|EMP and surge protection myths and facts, storage|P3|No|To identify|reconstructed
+H776|Personal self-defense and fitness|Unarmed self-defense|Basic self-defense and escape|P3|No|US Army TC 3-25.150 Combatives (supersedes FM 3-25.150)|recovered/03a0f674-anchors_check.md 34 / Unarmed self-defense
+H777|Personal self-defense and fitness|Physical fitness for farm work|Strength, endurance, mobility for heavy work|P3|No|To identify|reconstructed
+H778|Firearms (lawful use and care)|Reloading process and safety|Process and safety only; charge must be read from a published manual (no load data in library)|P3|No|Published reloading manuals (owner downloads)|docs/EXCLUDED_TOPICS.md old K332 named
+H779|Home and property security|Guard dogs|Training dogs to guard people and property|P3|No|To identify|recovered/03a0f674-anchors_check.md 36 / Guard dogs
+H780|Home and property security|Locks and keys|Lock repair, rekeying|P3|No|To identify|recovered/d08959fa-review.md K341 -> Repair
+H781|Elders and disability|Requests to die|Ethics and response to requests for assisted death|P3|No|To identify|recovered/7becf8be-saturation2.txt old K437/K676 inferred
+H782|Elders and disability|Hearing and vision loss in elders|Communication, aids|P3|No|To identify|reconstructed
+H783|Religion, ethics and meaning|Philosophy and ethics|Ethics, moral reasoning|P3|No|To identify|recovered/d08959fa-review.md K477 -> Repair
+H784|Religion, ethics and meaning|Community celebrations and calendar|Holidays, harvest festivals|P3|No|To identify|reconstructed
+H785|Religion, ethics and meaning|Pastoral care|Chaplaincy-style support for the dying and grieving|P3|No|To identify|reconstructed
+H786|Fencing, land and boundaries|Living fences and hedgerows|Live fences, hedge laying|P3|No|Practical Action brief "Live Fencing"|recovered/03a0f674-anchors_check.md 58 / Living fences and hedgerows; recovered/d08959fa-review.md K488 -> Repair
+H787|Fencing, land and boundaries|Stone walls|Building and rebuilding dry stone walls|P3|Yes|To identify|recovered/7becf8be-saturation2.txt old K487 inferred
+H788|Fencing, land and boundaries|Land restoration|Restoring overgrazed or damaged land|P3|No|To identify|recovered/d08959fa-review.md K466 restoration only

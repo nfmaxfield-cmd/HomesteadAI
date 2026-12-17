@@ -1,0 +1,44 @@
+# Wilderness survival and rescue
+Survival basics|Shelter, fire, water, signalling, priorities when stranded|P2|N|US Army ATP 3-50.21 Survival (FM 21-76 successor)|GA FM 21-76 checklist|
+Fire starting|Ferro rods, bow drill, tinder, keeping fire in wet weather|P1|N|ATP 3-50.21 Survival|C|2
+Ice safety (Regional)|Ice thickness, crossing, ice rescue|P1|Y|Government of Nunavut ice guidance; Red Cross|SAT old K357 inferred|3
+Lost person search|Search plans, tracking, overdue triggers|P2|N|To identify|GA old K456 named (overdue triggers)|
+Signalling for rescue|Signal mirrors, fires, ground signals|P2|N|ATP 3-50.21 Survival|C|
+Knots and ropework|Essential knots, lashings, hitches|P2|N|The Ashley Book of Knots|C|
+Avalanche safety (Regional)|Avalanche terrain, rescue|P3|Y|Avalanche Canada|RG region 5|
+# Communications
+Ham radio|Licensing, HF and VHF, antennas, operating, nets|P1|N|ARRL Handbook; ARRL Operating Manual|GA old K360 named (card)|2
+GMRS, FRS and MURS radios|Short-range family radios, ranges, channels|P1|N|To identify|GA K361 inferred (backup comms)|2
+Frequency and contact plan|Who calls whom, when, on which frequency|P1|N|To write ourselves|GA old K597 named|2
+Radio repair and antennas|Antenna building, coax, radio repair|P2|N|ARRL Antenna Book|GA K364 inferred|
+Messengers and signals|Runners, flags, bells, horns, signal codes between farms|P2|N|To identify|C|
+Morse code|Learning and using CW|P3|N|To identify|C|
+Receiving news and broadcasts|Shortwave listening, AM/FM, emergency broadcasts|P2|N|To identify|C|
+Mesh and local data networks|Offline wifi mesh, LoRa messaging|P3|N|To identify|C|
+# Navigation, maps and time
+Map and compass|Reading topo maps, compass, triangulation|P2|N|TC 3-25.26 Map Reading and Land Navigation|AN 41 / Map and compass|
+Natural navigation|Sun, stars, terrain|P2|N|To identify|C|
+Timekeeping and calendars|Keeping time and date without electronics, sundials, almanacs|P2|N|To identify|SAT old K372 inferred|
+Clock repair|Mechanical clocks and watches|P3|N|To identify|RV K372 -> Repair|
+Surveying and boundaries|Chains, levels, property lines|P3|N|To identify|RV K373 -> Repair; SAT K373|
+Simple instruments|Levels, plumb bobs, sextants from salvage|P3|N|To identify|RV K378 -> Repair|
+Offline maps|Downloaded topo and road maps, GPS without cell|P2|N|To identify|C|
+# Weather and climate
+Weather forecasting without services|Clouds, barometer, wind, signs, local patterns|P1|N|To identify|C|3
+Climate data for the homestead (Regional)|Frost dates, rainfall, temperature records|P2|Y|NOAA climate normals; Environment Canada|RG regions.psv|
+Severe weather recognition|Tornado, thunderstorm, blizzard warning signs|P1|Y|NWS Skywarn spotter guides|C|2
+Lightning safety|Outdoor work, shelter, grounding|P2|N|NWS|SAT lightning scenario|
+# Transportation without fuel supply
+Animal-drawn carts and sleds|Carts, wagons, sleds, harness|P2|N|To identify|RV K383 -> Repair|
+Boat building and repair|Small boats: building, caulking, repair|P2|Y|To identify|RV K384 -> Repair; SAT K386|
+Driving, riding and shoeing draft animals|Driving teams, riding, horseshoeing|P2|N|To identify|RV K382 (driving, riding, shoeing)|
+Walking and load carrying|Packs, handcarts, trail travel|P2|N|To identify|C|
+Trade caravans|Organising long trips, convoy safety|P3|N|To identify|SAT old K387 inferred|
+# Keeping the library alive
+Backups|Copies of the library, rotation, offsite copies|P1|N|To write ourselves|SAT old K391 named (backups)|1
+Printed fallback set|Top cards printed on paper for when computers fail|P1|N|To write ourselves|RV K396 printed fallback set|1
+Maintaining library software|Kiwix, LM Studio, AnythingLLM, updates offline|P2|N|docs/build_instructions.md|RV K395 -> Repair|
+Power for the library|Solar and battery for the laptop and reader|P2|N|To identify|C|
+Hardware care and spares|Laptop care, spare drives, readers|P2|N|To identify|C|
+Book repair|Repairing printed books|P3|N|To identify|RV K414 -> Repair|
+Succession of the keeper|Training the next library keeper|P2|N|To write ourselves|SAT old K513 named (succession)|

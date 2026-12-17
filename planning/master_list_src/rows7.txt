@@ -1,0 +1,58 @@
+# Engines, vehicles and machines
+Small engine repair|Chainsaws, mowers, tillers, pumps: carburettors, ignition, two-stroke mix|P1|N|To identify|SAT old K243 inferred|2
+Tractors and farm machinery|Running and maintaining salvaged tractors, implements, PTO|P2|N|To identify|RV K244 -> Salvage|
+Vehicle maintenance and repair|Cars and trucks: fluids, brakes, batteries, electrical, keeping them running|P2|N|Haynes/Chilton manuals|SAT old K246 inferred|
+Tyre repair|Plugging and patching, tube repair, bead seating|P2|N|To identify|GA old K587 named|
+Machine design reference|Bearings, gears, shafts, fasteners|P3|N|Machinery's Handbook|RV K245 -> Repair|
+Bicycles|Repair, cargo bikes, trailers|P2|N|Zinn and the Art of Road Bike Maintenance|C|
+Snowmobiles and ATVs (Regional)|Repair and field fixes|P3|Y|To identify|SAT Arctic snowmobile scenario|
+Fuel siphoning and salvage|Pulling fuel from tanks safely|P3|N|To identify|SAT old K481 inferred|
+# Metalworking
+Blacksmithing|Forge, anvil work, tools, heat treatment|P2|N|The New Edge of the Anvil (Andrews)|C|
+Welding and brazing|Stick and oxy-acetylene welding, brazing, soldering|P2|N|To identify|C|
+Sheet metal work|Stovepipe, containers, roofing from salvaged sheet|P3|N|To identify|RV K255 -> Repair|
+Machining|Running a salvaged lathe and mill|P3|N|To identify|RV K257 -> Repair|
+Casting|Scrap aluminium, bronze and iron casting, stove grates|P3|N|To identify|RV K258 -> Repair; SAT K260|
+Using salvage steel as tool stock|Choosing salvaged steel for tools, heat treating|P3|N|To identify|RV overlap K261 vs K265|
+Smelting ore|Bloomery iron from ore|P3|N|To identify|GA old K259 named (not proposed)|
+# Woodworking, forestry and lumber
+Woodlot management|Sustainable firewood and timber cutting, cords per acre|P1|Y|To identify|SAT old K266 named (woodlot management)|2
+Chainsaw use and safety|Felling direction, escape routes, hazard trees, limbing, bucking, kickback, sharpening, PPE|P1|N|USDA Forest Service Chainsaw and Crosscut Saw Training Course|C|1
+Axe work and hand felling|Hanging handles, felling and limbing with an axe, splitting, wedges, axe injury prevention once chainsaws stop|P1|N|To identify|RV gap|2
+Firewood production and seasoning|Splitting, stacking, seasoning, moisture, firewood budget|P1|Y|To identify|GA firewood_budget calculator|1
+Hand woodworking|Hand tools, joinery, furniture, handles|P2|N|To identify|SAT old K270 inferred|
+Milling lumber|Chainsaw mills, sawpits, drying lumber|P3|N|To identify|C|
+Post-fire and dead tree hazards|Dead standing trees, beetle-kill salvage|P2|Y|To identify|SAT old K271 inferred|
+Wood finishes and preservatives|Linseed oil, paints, pine tar, rot protection|P2|N|To identify|SAT old K310 inferred|
+# Tools
+Hand tools|Essential tool kit, use, sharpening|P1|N|To identify|C|2
+Tool maintenance and sharpening|Grinding, honing, files, saw sharpening|P2|N|To identify|C|
+Tool making|Making simple tools and handles|P3|N|To identify|SAT old K276 inferred|
+Measuring and standards|Weights and measures, units, conversion|P3|N|NIST SP 811 (plus NIST SP 330)|RV K277 anchor -> NIST SP 811|
+Workshop setup|Benches, vises, organisation, power-free shop|P2|N|To identify|C|
+Fasteners and adhesives|Nails, screws, bolts, glues incl. casein and hide glue|P2|N|To identify|SAT old K502 inferred|
+# Textiles and clothing
+Sewing and mending|Hand and treadle sewing, patching, darning|P1|N|To identify|C|3
+Cold-weather clothing|Layering, wool, mittens, boots, vapour barriers|P1|Y|US Army cold-weather manuals|add_year note "base list has cold-weather only"|2
+Spinning and weaving|Spinning wheels, looms, wool and flax|P3|N|To identify|RV K286 -> Repair|
+Knitting and felting|Socks, hats, felting|P3|N|To identify|SAT old K287 inferred|
+Footwear making and repair|Boot repair, moccasins, resoling|P2|N|To identify|C|
+Clothing patterns and drafting|Drafting patterns for clothing|P3|N|To identify|GA K282 partial|
+Laundry without power|Hand washing, wringers, drying, soap|P2|N|To identify|C|
+# Hides, leather and fur
+Tanning hides|Brain, bark and alum tanning, rawhide|P2|N|To identify|SAT old K293/K288 inferred|
+Leatherwork|Harness, belts, sewing leather|P3|N|To identify|C|
+Fur processing|Skinning, fleshing, drying furs|P3|N|To identify|C|
+# Pottery, glass and ceramics
+Pottery|Finding clay, forming, firing, lead-free glazes|P3|N|To identify|C|
+Glass reuse and simple glasswork|Cutting bottles, simple glass melting|P3|N|To identify|C|
+# Basic chemistry and materials
+Soap making|Ash lye and bought lye, fats, safety|P2|N|To identify|RV K304 -> Repair|
+Lime and plaster|Burning lime, plaster of Paris, mortar|P3|N|To identify|SAT old K305 inferred|
+Charcoal making|Kilns, retorts, forge charcoal|P3|N|To identify|RV K306 -> Repair|
+Chemistry reference|General chemistry, safe lab practice|P3|N|To identify|RV K312 -> Repair|
+Bleach and disinfectants|Making hypochlorite with a purpose-built unit, disinfectant strengths|P2|N|Manufacturer manuals for on-site hypochlorite generators|EX old K314/K318 named|
+Handling salvaged acids and chemicals|Battery acid, solvents, safe storage and dilution|P2|N|To identify|EX old K318 named|
+Coal, peat and coking|Finding and cutting coal and peat, coking|P3|Y|To identify|RV overlap K219 vs K316|
+# Tools
+Lubricants and greases|Axle grease, tallow and plant-oil lubricants, neatsfoot oil, graphite; matching lubricant to bearing and load|P2|N|To identify|RV gap|
