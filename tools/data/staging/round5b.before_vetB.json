@@ -1,0 +1,2094 @@
+[
+ {
+  "id": "salbutamol_inhaler_asthma_attack",
+  "name": "salbutamol",
+  "alternative_names": [
+   "albuterol",
+   "Ventolin",
+   "ProAir",
+   "salbutamol inhaler",
+   "albuterol inhaler"
+  ],
+  "route": "inhaled (MDI with spacer)",
+  "indication": "asthma attack: metered-dose inhaler (100 micrograms per puff) through a spacer, child and adult",
+  "dose_mg_per_kg": null,
+  "frequency": "see fixed_dose (sources differ)",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Puffs of a 100 microgram/puff inhaler, through a spacer (face mask on the spacer under 3 years, MSF). All sources shown: MSF: 2 to 10 puffs every 20 minutes during the first hour; if partly better 2 to 10 puffs every 1 to 4 hours; then 2 to 4 puffs every 4 to 6 hours for 24-48 h. NHS: 1 puff every 30 to 60 seconds up to a maximum of 10 puffs; if not better after 10 minutes and no help has come, repeat up to 10 puffs. BTS/SIGN (children): start 2 to 4 puffs, then 1 puff every 30-60 seconds up to a maximum of 10 puffs.",
+  "duration": "until the attack settles; MSF outpatient 24 to 48 hours",
+  "strengths": [
+   "100 micrograms per puff metered-dose inhaler (MSF, SIGN)"
+  ],
+  "contraindications": [
+   "Newborns (under 1 month): no source opened gives a dose; refused."
+  ],
+  "warnings": [
+   "Units are PUFFS of 100 micrograms, not mg.",
+   "Shake the inhaler before each puff; use a spacer if you have one (NHS). \"Spacers are especially useful for giving salbutamol to young children\" (NHS).",
+   "Everyday (not attack) use: 1 or 2 puffs when needed, up to 4 times in 24 hours (NHS) - different use.",
+   "MSF also gives oxygen if SpO2 < 94% and, for a severe attack, salbutamol + ipratropium by nebuliser (see salbutamol nebulised entries); without a nebuliser MSF gives ipratropium MDI 20 micrograms/puff, 4 to 8 puffs every 20 minutes for the first hour with the salbutamol MDI.",
+   "Give a steroid too: MSF gives prednisolone in mild, moderate and severe attacks (see prednisolone / dexamethasone 'asthma attack' entries).",
+   "BTS/SIGN: inhaled beta2 agonists are first-line \"for acute asthma in children aged two years and over\"; \"Children under three years of age are likely to require a face mask\" with the spacer; under two with a poor response to beta2 agonists, consider an alternative diagnosis (SIGN, paraphrase). MSF prints no lower age."
+  ],
+  "seek_help": [
+   "NHS: get emergency help if symptoms get worse at any time, not better after 10 puffs, or no inhaler.",
+   "MSF severe signs: cannot complete sentences in one breath or too breathless to talk or feed; breathing over 40/min (2-5 y) or over 30/min (over 5 and adults); heart rate over 180 (2-3 y), 150 (4-5 y), 120 (over 5 and adults). Life-threatening: drowsiness, confusion, coma, exhaustion, silent chest, blue lips (cyanosis).",
+   "MSF: mild or moderate attack that worsens or does not improve = treat as severe; severe not improving after one hour = intensive care.",
+   "MSF severe signs also: SpO2 below 90% (below 92% for ages 2 to 5); arrhythmia or low blood pressure in adults (life-threatening)."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Asthma attack (acute asthma) (last updated June 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/asthma-attack-acute-asthma-16689575.html",
+    "quote": "Salbutamol MDI 100 micrograms/puff with spacer (face mask under 3): \"2 to 10 puffs every 20 minutes during the first hour\"; partial resolution \"2 to 10 puffs every 1 to 4 hours\"; outpatient \"2 to 4 puffs every 4 to 6 hours\". Nebuliser every 20 min first hour: under 5 \"salbutamol 2.5 mg (1.25 ml) + ipratropium 0.25 mg (1 ml)\"; 5-11 \"salbutamol 2.5 to 5 mg (1.25 to 2.5 ml) + ipratropium 0.5 mg (2 ml)\"; 12+ and adults \"salbutamol 5 mg (2.5 ml) + ipratropium 0.5 mg (2 ml)\". Prednisolone \"one dose of 1 to 2 mg/kg (max. 50 mg) for children over 5 years and adults\", once daily to \"complete 5 days of treatment\"; children up to 5 one dose \"if symptoms recur within 3 to 4 hours\"; severe \"one dose of 1 to 2 mg/kg (max. 50 mg)\". Dexamethasone (if prednisolone unavailable or oral not possible): children \"dexamethasone PO/IV/IM, one dose of 0.15 to 0.6 mg/kg (max. 16 mg)\". [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "NHS, How and when to use salbutamol inhalers",
+    "url": "https://www.nhs.uk/medicines/salbutamol-inhaler/how-and-when-to-use-salbutamol-inhalers/",
+    "quote": "\"The normal way to use your salbutamol inhaler (both adults and children) is 1 or 2 puffs when you need it.\" \"You can use it up to a maximum of 4 times in 24 hours\". \"In a sudden asthma attack you can use your inhaler more and take up to 10 puffs.\" \"Wait 30 to 60 seconds between each puff\". Not better after 10 minutes and no ambulance: \"use your inhaler again. Take 1 puff every 30 to 60 seconds, up to a maximum of 10 puffs.\" \"Spacers are especially useful for giving salbutamol to young children.\" [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "NHS, Asthma attack",
+    "url": "https://www.nhs.uk/conditions/asthma/asthma-attack",
+    "quote": "Blue reliever inhaler: take 1 puff every 30 to 60 seconds until you feel better, up to a maximum of 10 puffs; shake between puffs, use a spacer if you have one. AIR/MART inhaler: 1 puff every 1 to 3 minutes, max 6 puffs. Call 999 if worse at any time, not better after the maximum puffs, or no inhaler; not better after 10 minutes and no ambulance: use the inhaler again up to the same maximum. [fetch tool paraphrase, not verbatim]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "BTS/SIGN British guideline on the management of asthma (SIGN 158, 2019), via NHS Scotland Right Decisions: Initial treatment of acute asthma in children",
+    "url": "https://rightdecisions.scot.nhs.uk/asthma-pathway-bts-nice-sign-sign-244/managing-acute-asthma/management-of-acute-asthma-in-children/initial-treatment-of-acute-asthma-in-children",
+    "quote": "\"Two to four puffs of salbutamol (100 micrograms via a pMDI + spacer)\"; up to 10 puffs for more severe attacks; \"giving one puff every 30-60 seconds, according to response, up to a maximum of ten puffs.\" Nebulised severe/life-threatening \"(2.5-5 mg salbutamol)\", \"can be repeated every 20-30 minutes.\" \"Use a dose of 10 mg prednisolone for children under two years of age,\" \"20 mg for children aged 2-5 years and 30-40 mg for children older than five years.\" On maintenance steroid tablets: \"2 mg/kg prednisolone up to a maximum dose of 60 mg.\" \"Treatment for up to three days is usually sufficient.\" [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use (acute attack), different schedules, all shown, none ranked: MSF 2-10 puffs every 20 minutes in the first hour (up to 30 puffs in the hour by writer arithmetic); NHS and BTS/SIGN 1 puff every 30-60 seconds up to 10 puffs, NHS repeating once after 10 minutes. All three agree on 10 puffs as the top of one round. MSF's schedule is for clinic treatment; NHS's is for home first aid while waiting for help."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: all sources agree on 100 microgram puffs, spacer and 'up to 10 puffs' per round, but repeat schedules differ.",
+   "Newborn refusal: no source opened covers under 1 month (MSF face mask note is for 'under 3' with no lower age).",
+   "[vetter A 2026-12-17] Re-opened MSF asthma and BTS/SIGN children's page: all numbers match. NHS salbutamol-inhaler and NHS asthma-attack pages NOT re-opened (fetch limit hit); their lines are as the writer read them. Added SIGN age lines (2 y+, face mask under 3, under-2 alternative diagnosis) and MSF SpO2 thresholds."
+  ]
+ },
+ {
+  "id": "salbutamol_nebulised_asthma_under5",
+  "name": "salbutamol",
+  "alternative_names": [
+   "albuterol",
+   "Ventolin nebules",
+   "salbutamol nebules"
+  ],
+  "route": "nebulised",
+  "indication": "asthma attack: severe, by nebuliser",
+  "dose_mg_per_kg": null,
+  "frequency": "every 20 minutes for the first hour, then every 1 to 4 hours (MSF)",
+  "max_single_dose_mg": 2.5,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": 4.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Under 5 years: salbutamol 2.5 mg (1.25 ml) with ipratropium 0.25 mg (1 ml) by nebuliser every 20 minutes for the first hour (MSF); later every 1 to 4 hours depending on symptoms (MSF gives no later dose). BTS/SIGN (children, no age band): 2.5-5 mg, repeat every 20-30 minutes.",
+  "duration": "first hour, then by symptoms (MSF)",
+  "strengths": [
+   "MSF volumes imply a 2 mg/ml (5 mg/2.5 ml) nebuliser solution (writer arithmetic from MSF's mg and ml pairs)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "MSF mixes salbutamol with ipratropium in the nebuliser for severe attacks.",
+   "Oxygen to keep SpO2 94-98% in a severe attack (MSF). Without pulse oximetry MSF gives oxygen continuously in moderate, severe or life-threatening attacks.",
+   "MSF: if no improvement after one hour, magnesium sulfate IV (children 40 mg/kg max 2 g; adults 2 g) - not entered in the dose table (hospital IV medicine).",
+   "BTS/SIGN (children): nebulised 2.5-5 mg salbutamol \"driven by oxygen\" for severe or life-threatening asthma (SpO2 under 92%); repeat every 20-30 minutes.",
+   "BTS/SIGN: under two years with a poor response to beta2 agonists, consider an alternative diagnosis (paraphrase)."
+  ],
+  "seek_help": [
+   "Severe or life-threatening asthma (cannot talk in sentences, drowsy, confused, blue, silent chest): emergency; MSF transfers to intensive care."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Asthma attack (acute asthma) (last updated June 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/asthma-attack-acute-asthma-16689575.html",
+    "quote": "Salbutamol MDI 100 micrograms/puff with spacer (face mask under 3): \"2 to 10 puffs every 20 minutes during the first hour\"; partial resolution \"2 to 10 puffs every 1 to 4 hours\"; outpatient \"2 to 4 puffs every 4 to 6 hours\". Nebuliser every 20 min first hour: under 5 \"salbutamol 2.5 mg (1.25 ml) + ipratropium 0.25 mg (1 ml)\"; 5-11 \"salbutamol 2.5 to 5 mg (1.25 to 2.5 ml) + ipratropium 0.5 mg (2 ml)\"; 12+ and adults \"salbutamol 5 mg (2.5 ml) + ipratropium 0.5 mg (2 ml)\". Prednisolone \"one dose of 1 to 2 mg/kg (max. 50 mg) for children over 5 years and adults\", once daily to \"complete 5 days of treatment\"; children up to 5 one dose \"if symptoms recur within 3 to 4 hours\"; severe \"one dose of 1 to 2 mg/kg (max. 50 mg)\". Dexamethasone (if prednisolone unavailable or oral not possible): children \"dexamethasone PO/IV/IM, one dose of 0.15 to 0.6 mg/kg (max. 16 mg)\". [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "BTS/SIGN British guideline on the management of asthma (SIGN 158, 2019), via NHS Scotland Right Decisions: Initial treatment of acute asthma in children",
+    "url": "https://rightdecisions.scot.nhs.uk/asthma-pathway-bts-nice-sign-sign-244/managing-acute-asthma/management-of-acute-asthma-in-children/initial-treatment-of-acute-asthma-in-children",
+    "quote": "\"Two to four puffs of salbutamol (100 micrograms via a pMDI + spacer)\"; up to 10 puffs for more severe attacks; \"giving one puff every 30-60 seconds, according to response, up to a maximum of ten puffs.\" Nebulised severe/life-threatening \"(2.5-5 mg salbutamol)\", \"can be repeated every 20-30 minutes.\" \"Use a dose of 10 mg prednisolone for children under two years of age,\" \"20 mg for children aged 2-5 years and 30-40 mg for children older than five years.\" On maintenance steroid tablets: \"2 mg/kg prednisolone up to a maximum dose of 60 mg.\" \"Treatment for up to three days is usually sufficient.\" [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use and quantity: MSF 2.5 mg for under 5; BTS/SIGN 2.5-5 mg for children with no age band. MSF 2.5 mg is the stricter (lower) for under-5s; both shown."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: MSF is the only source with an under-5 band.",
+   "max_age 4.99 = MSF 'under 5'; 11.99 = MSF '5 to 11'. Newborns: refused (no source line).",
+   "[vetter A 2026-12-17] Re-opened MSF and BTS/SIGN: every dose, volume and interval matches the printed figure."
+  ]
+ },
+ {
+  "id": "salbutamol_nebulised_asthma_5to11",
+  "name": "salbutamol",
+  "alternative_names": [
+   "albuterol",
+   "Ventolin nebules",
+   "salbutamol nebules"
+  ],
+  "route": "nebulised",
+  "indication": "asthma attack: severe, by nebuliser",
+  "dose_mg_per_kg": null,
+  "frequency": "every 20 minutes for the first hour, then every 1 to 4 hours (MSF)",
+  "max_single_dose_mg": 5,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 5,
+  "max_age_years": 11.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Age 5 to 11: salbutamol 2.5 to 5 mg (1.25 to 2.5 ml) with ipratropium 0.5 mg (2 ml) by nebuliser every 20 minutes for the first hour (MSF); later every 1 to 4 hours (MSF, no later dose given). BTS/SIGN (children): 2.5-5 mg, repeat every 20-30 minutes.",
+  "duration": "first hour, then by symptoms (MSF)",
+  "strengths": [
+   "MSF volumes imply a 2 mg/ml (5 mg/2.5 ml) nebuliser solution (writer arithmetic from MSF's mg and ml pairs)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "MSF mixes salbutamol with ipratropium in the nebuliser for severe attacks.",
+   "Oxygen to keep SpO2 94-98% in a severe attack (MSF). Without pulse oximetry MSF gives oxygen continuously in moderate, severe or life-threatening attacks.",
+   "MSF: if no improvement after one hour, magnesium sulfate IV (children 40 mg/kg max 2 g; adults 2 g) - not entered in the dose table (hospital IV medicine).",
+   "BTS/SIGN (children): nebulised 2.5-5 mg salbutamol \"driven by oxygen\" for severe or life-threatening asthma (SpO2 under 92%); repeat every 20-30 minutes."
+  ],
+  "seek_help": [
+   "Severe or life-threatening asthma (cannot talk in sentences, drowsy, confused, blue, silent chest): emergency; MSF transfers to intensive care."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Asthma attack (acute asthma) (last updated June 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/asthma-attack-acute-asthma-16689575.html",
+    "quote": "Salbutamol MDI 100 micrograms/puff with spacer (face mask under 3): \"2 to 10 puffs every 20 minutes during the first hour\"; partial resolution \"2 to 10 puffs every 1 to 4 hours\"; outpatient \"2 to 4 puffs every 4 to 6 hours\". Nebuliser every 20 min first hour: under 5 \"salbutamol 2.5 mg (1.25 ml) + ipratropium 0.25 mg (1 ml)\"; 5-11 \"salbutamol 2.5 to 5 mg (1.25 to 2.5 ml) + ipratropium 0.5 mg (2 ml)\"; 12+ and adults \"salbutamol 5 mg (2.5 ml) + ipratropium 0.5 mg (2 ml)\". Prednisolone \"one dose of 1 to 2 mg/kg (max. 50 mg) for children over 5 years and adults\", once daily to \"complete 5 days of treatment\"; children up to 5 one dose \"if symptoms recur within 3 to 4 hours\"; severe \"one dose of 1 to 2 mg/kg (max. 50 mg)\". Dexamethasone (if prednisolone unavailable or oral not possible): children \"dexamethasone PO/IV/IM, one dose of 0.15 to 0.6 mg/kg (max. 16 mg)\". [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "BTS/SIGN British guideline on the management of asthma (SIGN 158, 2019), via NHS Scotland Right Decisions: Initial treatment of acute asthma in children",
+    "url": "https://rightdecisions.scot.nhs.uk/asthma-pathway-bts-nice-sign-sign-244/managing-acute-asthma/management-of-acute-asthma-in-children/initial-treatment-of-acute-asthma-in-children",
+    "quote": "\"Two to four puffs of salbutamol (100 micrograms via a pMDI + spacer)\"; up to 10 puffs for more severe attacks; \"giving one puff every 30-60 seconds, according to response, up to a maximum of ten puffs.\" Nebulised severe/life-threatening \"(2.5-5 mg salbutamol)\", \"can be repeated every 20-30 minutes.\" \"Use a dose of 10 mg prednisolone for children under two years of age,\" \"20 mg for children aged 2-5 years and 30-40 mg for children older than five years.\" On maintenance steroid tablets: \"2 mg/kg prednisolone up to a maximum dose of 60 mg.\" \"Treatment for up to three days is usually sufficient.\" [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Verified",
+  "alternative_doses": [],
+  "field_notes": [
+   "Verified: MSF 2.5-5 mg (5-11 y) and BTS/SIGN 2.5-5 mg (children) agree.",
+   "max_age 4.99 = MSF 'under 5'; 11.99 = MSF '5 to 11'. Newborns: refused (no source line).",
+   "[vetter A 2026-12-17] Re-opened MSF and BTS/SIGN: every dose, volume and interval matches the printed figure."
+  ]
+ },
+ {
+  "id": "salbutamol_nebulised_asthma_12plus",
+  "name": "salbutamol",
+  "alternative_names": [
+   "albuterol",
+   "Ventolin nebules",
+   "salbutamol nebules"
+  ],
+  "route": "nebulised",
+  "indication": "asthma attack: severe, by nebuliser",
+  "dose_mg_per_kg": null,
+  "frequency": "every 20 minutes for the first hour, then every 1 to 4 hours (MSF)",
+  "max_single_dose_mg": 5,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Age 12 and over and adults: salbutamol 5 mg (2.5 ml) with ipratropium 0.5 mg (2 ml) by nebuliser every 20 minutes for the first hour (MSF); later every 1 to 4 hours (MSF, no later dose given). BTS/SIGN children's page: 2.5-5 mg, repeat every 20-30 minutes (children; covers 12-17).",
+  "duration": "first hour, then by symptoms (MSF)",
+  "strengths": [
+   "MSF volumes imply a 2 mg/ml (5 mg/2.5 ml) nebuliser solution (writer arithmetic from MSF's mg and ml pairs)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "MSF mixes salbutamol with ipratropium in the nebuliser for severe attacks.",
+   "Oxygen to keep SpO2 94-98% in a severe attack (MSF). Without pulse oximetry MSF gives oxygen continuously in moderate, severe or life-threatening attacks.",
+   "MSF: if no improvement after one hour, magnesium sulfate IV (children 40 mg/kg max 2 g; adults 2 g) - not entered in the dose table (hospital IV medicine).",
+   "BTS/SIGN (children): nebulised 2.5-5 mg salbutamol \"driven by oxygen\" for severe or life-threatening asthma (SpO2 under 92%); repeat every 20-30 minutes."
+  ],
+  "seek_help": [
+   "Severe or life-threatening asthma (cannot talk in sentences, drowsy, confused, blue, silent chest): emergency; MSF transfers to intensive care."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Asthma attack (acute asthma) (last updated June 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/asthma-attack-acute-asthma-16689575.html",
+    "quote": "Salbutamol MDI 100 micrograms/puff with spacer (face mask under 3): \"2 to 10 puffs every 20 minutes during the first hour\"; partial resolution \"2 to 10 puffs every 1 to 4 hours\"; outpatient \"2 to 4 puffs every 4 to 6 hours\". Nebuliser every 20 min first hour: under 5 \"salbutamol 2.5 mg (1.25 ml) + ipratropium 0.25 mg (1 ml)\"; 5-11 \"salbutamol 2.5 to 5 mg (1.25 to 2.5 ml) + ipratropium 0.5 mg (2 ml)\"; 12+ and adults \"salbutamol 5 mg (2.5 ml) + ipratropium 0.5 mg (2 ml)\". Prednisolone \"one dose of 1 to 2 mg/kg (max. 50 mg) for children over 5 years and adults\", once daily to \"complete 5 days of treatment\"; children up to 5 one dose \"if symptoms recur within 3 to 4 hours\"; severe \"one dose of 1 to 2 mg/kg (max. 50 mg)\". Dexamethasone (if prednisolone unavailable or oral not possible): children \"dexamethasone PO/IV/IM, one dose of 0.15 to 0.6 mg/kg (max. 16 mg)\". [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "BTS/SIGN British guideline on the management of asthma (SIGN 158, 2019), via NHS Scotland Right Decisions: Initial treatment of acute asthma in children",
+    "url": "https://rightdecisions.scot.nhs.uk/asthma-pathway-bts-nice-sign-sign-244/managing-acute-asthma/management-of-acute-asthma-in-children/initial-treatment-of-acute-asthma-in-children",
+    "quote": "\"Two to four puffs of salbutamol (100 micrograms via a pMDI + spacer)\"; up to 10 puffs for more severe attacks; \"giving one puff every 30-60 seconds, according to response, up to a maximum of ten puffs.\" Nebulised severe/life-threatening \"(2.5-5 mg salbutamol)\", \"can be repeated every 20-30 minutes.\" \"Use a dose of 10 mg prednisolone for children under two years of age,\" \"20 mg for children aged 2-5 years and 30-40 mg for children older than five years.\" On maintenance steroid tablets: \"2 mg/kg prednisolone up to a maximum dose of 60 mg.\" \"Treatment for up to three days is usually sufficient.\" [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "MSF 5 mg (12+ and adults) vs BTS/SIGN 2.5-5 mg (children's page, no age band). Same use; overlapping; both shown. No adult page from a second organisation was opened."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: adult nebulised dose MSF only.",
+   "max_age 4.99 = MSF 'under 5'; 11.99 = MSF '5 to 11'. Newborns: refused (no source line).",
+   "[vetter A 2026-12-17] Re-opened MSF and BTS/SIGN: every dose, volume and interval matches the printed figure."
+  ]
+ },
+ {
+  "id": "prednisolone_asthma_attack_under2",
+  "name": "prednisolone",
+  "alternative_names": [
+   "prednisone"
+  ],
+  "route": "oral",
+  "indication": "asthma attack: child under 2 years",
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": 1.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Under 2 years: 10 mg prednisolone (BTS/SIGN), once daily; up to 3 days usually enough.",
+  "duration": "up to three days (SIGN)",
+  "strengths": [
+   "5 mg tablet and 5 mg soluble tablet (MSF drug page)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Give with the inhaler, not instead of it (writer adaptation: MSF and BTS/SIGN give the steroid alongside salbutamol, never in place of it).",
+   "Pregnancy: MSF prednisolone drug page prints no contraindication (round 4a entry).",
+   "Tapering: BTS/SIGN - a taper is unnecessary unless the course exceeds 14 days (paraphrase). Writer read of the MSF prednisolone drug page (round 4a, not re-opened here): MSF tapers only after more than 3 weeks. Two figures, same question; both shown."
+  ],
+  "seek_help": [
+   "BTS/SIGN: in children under two with a poor response to beta2 agonists, consider an alternative diagnosis (paraphrase). Any severe sign: get help."
+  ],
+  "sources": [
+   {
+    "source": "BTS/SIGN British guideline on the management of asthma (SIGN 158, 2019), via NHS Scotland Right Decisions: Initial treatment of acute asthma in children",
+    "url": "https://rightdecisions.scot.nhs.uk/asthma-pathway-bts-nice-sign-sign-244/managing-acute-asthma/management-of-acute-asthma-in-children/initial-treatment-of-acute-asthma-in-children",
+    "quote": "\"Two to four puffs of salbutamol (100 micrograms via a pMDI + spacer)\"; up to 10 puffs for more severe attacks; \"giving one puff every 30-60 seconds, according to response, up to a maximum of ten puffs.\" Nebulised severe/life-threatening \"(2.5-5 mg salbutamol)\", \"can be repeated every 20-30 minutes.\" \"Use a dose of 10 mg prednisolone for children under two years of age,\" \"20 mg for children aged 2-5 years and 30-40 mg for children older than five years.\" On maintenance steroid tablets: \"2 mg/kg prednisolone up to a maximum dose of 60 mg.\" \"Treatment for up to three days is usually sufficient.\" [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Clinical guidelines, Asthma attack (acute asthma) (last updated June 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/asthma-attack-acute-asthma-16689575.html",
+    "quote": "Salbutamol MDI 100 micrograms/puff with spacer (face mask under 3): \"2 to 10 puffs every 20 minutes during the first hour\"; partial resolution \"2 to 10 puffs every 1 to 4 hours\"; outpatient \"2 to 4 puffs every 4 to 6 hours\". Nebuliser every 20 min first hour: under 5 \"salbutamol 2.5 mg (1.25 ml) + ipratropium 0.25 mg (1 ml)\"; 5-11 \"salbutamol 2.5 to 5 mg (1.25 to 2.5 ml) + ipratropium 0.5 mg (2 ml)\"; 12+ and adults \"salbutamol 5 mg (2.5 ml) + ipratropium 0.5 mg (2 ml)\". Prednisolone \"one dose of 1 to 2 mg/kg (max. 50 mg) for children over 5 years and adults\", once daily to \"complete 5 days of treatment\"; children up to 5 one dose \"if symptoms recur within 3 to 4 hours\"; severe \"one dose of 1 to 2 mg/kg (max. 50 mg)\". Dexamethasone (if prednisolone unavailable or oral not possible): children \"dexamethasone PO/IV/IM, one dose of 0.15 to 0.6 mg/kg (max. 16 mg)\". [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Different dose methods for the same use: BTS/SIGN fixed 10 mg under 2 years vs MSF 1-2 mg/kg (max 50 mg) for a severe attack or recurrence in children up to 5. For a 10 kg child MSF gives 10-20 mg (writer arithmetic): BTS/SIGN 10 mg is the stricter (lower) figure. Both shown."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "MSF dose, severe attack (no age given), or a child up to 5 whose symptoms come back within 3-4 hours",
+    "when": "severe attack, or symptoms recur within 3 to 4 hours (child up to 5)",
+    "dose_mg_per_kg": [
+     1,
+     2
+    ],
+    "frequency": "one dose",
+    "max_single_dose_mg": 50,
+    "max_daily_mg": 50,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://medicalguidelines.msf.org/en/viewport/CG/english/asthma-attack-acute-asthma-16689575.html",
+    "quote": "Severe: \"one dose of 1 to 2 mg/kg (max. 50 mg)\"; \"For children up to 5 years, administer one dose of prednisolone PO as above if symptoms recur within 3 to 4 hours\" (vetter A re-read: 'as above' = 1 to 2 mg/kg, max. 50 mg)",
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Child already on maintenance steroid tablets (BTS/SIGN)",
+    "when": "child who already takes steroid tablets every day",
+    "dose_mg_per_kg": [
+     2,
+     2
+    ],
+    "frequency": "once daily",
+    "max_single_dose_mg": 60,
+    "max_daily_mg": 60,
+    "max_daily_mg_per_kg": null,
+    "duration": "up to 3 days usually sufficient (SIGN)",
+    "fixed_dose": null,
+    "source_url": "https://rightdecisions.scot.nhs.uk/asthma-pathway-bts-nice-sign-sign-244/managing-acute-asthma/management-of-acute-asthma-in-children/initial-treatment-of-acute-asthma-in-children",
+    "quote": "\"2 mg/kg prednisolone up to a maximum dose of 60 mg.\"",
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     1,
+     1
+    ]
+   }
+  ],
+  "field_notes": [
+   "Provisional: fixed 10 mg is BTS/SIGN only.",
+   "Newborn: refused (no source line for under 1 month).",
+   "[vetter A 2026-12-17] Re-opened MSF and BTS/SIGN: 10 mg / 20 mg / 30-40 mg, 1-2 mg/kg max 50 mg, 5 days, 2 mg/kg max 60 mg, up to 3 days all match. MSF verbatim: \"For children up to 5 years, administer one dose of prednisolone PO as above if symptoms recur within 3 to 4 hours\" - 'as above' = 1 to 2 mg/kg (max. 50 mg), so the writer reading is confirmed."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "prednisolone_asthma_attack_2to5",
+  "name": "prednisolone",
+  "alternative_names": [
+   "prednisone"
+  ],
+  "route": "oral",
+  "indication": "asthma attack: child 2 to 5 years",
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 2,
+  "max_age_years": 5.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Age 2 to 5: 20 mg prednisolone (BTS/SIGN), once daily; up to 3 days usually enough.",
+  "duration": "up to three days (SIGN)",
+  "strengths": [
+   "5 mg tablet and 5 mg soluble tablet (MSF drug page)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Give with the inhaler, not instead of it (writer adaptation: MSF and BTS/SIGN give the steroid alongside salbutamol, never in place of it).",
+   "Pregnancy: MSF prednisolone drug page prints no contraindication (round 4a entry).",
+   "Tapering: BTS/SIGN - a taper is unnecessary unless the course exceeds 14 days (paraphrase). Writer read of the MSF prednisolone drug page (round 4a, not re-opened here): MSF tapers only after more than 3 weeks. Two figures, same question; both shown."
+  ],
+  "seek_help": [
+   "Severe signs (see salbutamol entry): get help."
+  ],
+  "sources": [
+   {
+    "source": "BTS/SIGN British guideline on the management of asthma (SIGN 158, 2019), via NHS Scotland Right Decisions: Initial treatment of acute asthma in children",
+    "url": "https://rightdecisions.scot.nhs.uk/asthma-pathway-bts-nice-sign-sign-244/managing-acute-asthma/management-of-acute-asthma-in-children/initial-treatment-of-acute-asthma-in-children",
+    "quote": "\"Two to four puffs of salbutamol (100 micrograms via a pMDI + spacer)\"; up to 10 puffs for more severe attacks; \"giving one puff every 30-60 seconds, according to response, up to a maximum of ten puffs.\" Nebulised severe/life-threatening \"(2.5-5 mg salbutamol)\", \"can be repeated every 20-30 minutes.\" \"Use a dose of 10 mg prednisolone for children under two years of age,\" \"20 mg for children aged 2-5 years and 30-40 mg for children older than five years.\" On maintenance steroid tablets: \"2 mg/kg prednisolone up to a maximum dose of 60 mg.\" \"Treatment for up to three days is usually sufficient.\" [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Clinical guidelines, Asthma attack (acute asthma) (last updated June 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/asthma-attack-acute-asthma-16689575.html",
+    "quote": "Salbutamol MDI 100 micrograms/puff with spacer (face mask under 3): \"2 to 10 puffs every 20 minutes during the first hour\"; partial resolution \"2 to 10 puffs every 1 to 4 hours\"; outpatient \"2 to 4 puffs every 4 to 6 hours\". Nebuliser every 20 min first hour: under 5 \"salbutamol 2.5 mg (1.25 ml) + ipratropium 0.25 mg (1 ml)\"; 5-11 \"salbutamol 2.5 to 5 mg (1.25 to 2.5 ml) + ipratropium 0.5 mg (2 ml)\"; 12+ and adults \"salbutamol 5 mg (2.5 ml) + ipratropium 0.5 mg (2 ml)\". Prednisolone \"one dose of 1 to 2 mg/kg (max. 50 mg) for children over 5 years and adults\", once daily to \"complete 5 days of treatment\"; children up to 5 one dose \"if symptoms recur within 3 to 4 hours\"; severe \"one dose of 1 to 2 mg/kg (max. 50 mg)\". Dexamethasone (if prednisolone unavailable or oral not possible): children \"dexamethasone PO/IV/IM, one dose of 0.15 to 0.6 mg/kg (max. 16 mg)\". [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use: BTS/SIGN fixed 20 mg (2-5 y) vs MSF 1-2 mg/kg (max 50 mg) for a severe attack or recurrence. For 18 kg MSF gives 18-36 mg (writer arithmetic): the stricter depends on weight; both shown, none ranked.",
+   "MSF gives the 5-day course only to 'children over 5 years and adults'; for up to 5 it gives one dose if symptoms recur."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "MSF dose, severe attack (no age given), or a child up to 5 whose symptoms come back within 3-4 hours",
+    "when": "severe attack, or symptoms recur within 3 to 4 hours (child up to 5)",
+    "dose_mg_per_kg": [
+     1,
+     2
+    ],
+    "frequency": "one dose",
+    "max_single_dose_mg": 50,
+    "max_daily_mg": 50,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://medicalguidelines.msf.org/en/viewport/CG/english/asthma-attack-acute-asthma-16689575.html",
+    "quote": "Severe: \"one dose of 1 to 2 mg/kg (max. 50 mg)\"; \"For children up to 5 years, administer one dose of prednisolone PO as above if symptoms recur within 3 to 4 hours\" (vetter A re-read: 'as above' = 1 to 2 mg/kg, max. 50 mg)",
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Child already on maintenance steroid tablets (BTS/SIGN)",
+    "when": "child who already takes steroid tablets every day",
+    "dose_mg_per_kg": [
+     2,
+     2
+    ],
+    "frequency": "once daily",
+    "max_single_dose_mg": 60,
+    "max_daily_mg": 60,
+    "max_daily_mg_per_kg": null,
+    "duration": "up to 3 days usually sufficient (SIGN)",
+    "fixed_dose": null,
+    "source_url": "https://rightdecisions.scot.nhs.uk/asthma-pathway-bts-nice-sign-sign-244/managing-acute-asthma/management-of-acute-asthma-in-children/initial-treatment-of-acute-asthma-in-children",
+    "quote": "\"2 mg/kg prednisolone up to a maximum dose of 60 mg.\"",
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     1,
+     1
+    ]
+   }
+  ],
+  "field_notes": [
+   "Provisional: fixed 20 mg is BTS/SIGN only.",
+   "max_age 5.99: SIGN '2-5 years' read as up to the 6th birthday (writer reading).",
+   "[vetter A 2026-12-17] Re-opened MSF and BTS/SIGN: 10 mg / 20 mg / 30-40 mg, 1-2 mg/kg max 50 mg, 5 days, 2 mg/kg max 60 mg, up to 3 days all match. MSF verbatim: \"For children up to 5 years, administer one dose of prednisolone PO as above if symptoms recur within 3 to 4 hours\" - 'as above' = 1 to 2 mg/kg (max. 50 mg), so the writer reading is confirmed."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "prednisolone_asthma_attack_6plus",
+  "name": "prednisolone",
+  "alternative_names": [
+   "prednisone"
+  ],
+  "route": "oral",
+  "indication": "asthma attack: over 5 years and adult",
+  "dose_mg_per_kg": [
+   1,
+   2
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": 50,
+  "max_daily_mg": 50,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 6,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "5 days in total (MSF)",
+  "strengths": [
+   "5 mg tablet and 5 mg soluble tablet (MSF drug page)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Give with the inhaler, not instead of it (writer adaptation: MSF and BTS/SIGN give the steroid alongside salbutamol, never in place of it).",
+   "Pregnancy: MSF prednisolone drug page prints no contraindication (round 4a entry).",
+   "Tapering: BTS/SIGN - a taper is unnecessary unless the course exceeds 14 days (paraphrase). Writer read of the MSF prednisolone drug page (round 4a, not re-opened here): MSF tapers only after more than 3 weeks. Two figures, same question; both shown."
+  ],
+  "seek_help": [
+   "Severe signs (see salbutamol entry): get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Asthma attack (acute asthma) (last updated June 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/asthma-attack-acute-asthma-16689575.html",
+    "quote": "Salbutamol MDI 100 micrograms/puff with spacer (face mask under 3): \"2 to 10 puffs every 20 minutes during the first hour\"; partial resolution \"2 to 10 puffs every 1 to 4 hours\"; outpatient \"2 to 4 puffs every 4 to 6 hours\". Nebuliser every 20 min first hour: under 5 \"salbutamol 2.5 mg (1.25 ml) + ipratropium 0.25 mg (1 ml)\"; 5-11 \"salbutamol 2.5 to 5 mg (1.25 to 2.5 ml) + ipratropium 0.5 mg (2 ml)\"; 12+ and adults \"salbutamol 5 mg (2.5 ml) + ipratropium 0.5 mg (2 ml)\". Prednisolone \"one dose of 1 to 2 mg/kg (max. 50 mg) for children over 5 years and adults\", once daily to \"complete 5 days of treatment\"; children up to 5 one dose \"if symptoms recur within 3 to 4 hours\"; severe \"one dose of 1 to 2 mg/kg (max. 50 mg)\". Dexamethasone (if prednisolone unavailable or oral not possible): children \"dexamethasone PO/IV/IM, one dose of 0.15 to 0.6 mg/kg (max. 16 mg)\". [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "BTS/SIGN British guideline on the management of asthma (SIGN 158, 2019), via NHS Scotland Right Decisions: Initial treatment of acute asthma in children",
+    "url": "https://rightdecisions.scot.nhs.uk/asthma-pathway-bts-nice-sign-sign-244/managing-acute-asthma/management-of-acute-asthma-in-children/initial-treatment-of-acute-asthma-in-children",
+    "quote": "\"Two to four puffs of salbutamol (100 micrograms via a pMDI + spacer)\"; up to 10 puffs for more severe attacks; \"giving one puff every 30-60 seconds, according to response, up to a maximum of ten puffs.\" Nebulised severe/life-threatening \"(2.5-5 mg salbutamol)\", \"can be repeated every 20-30 minutes.\" \"Use a dose of 10 mg prednisolone for children under two years of age,\" \"20 mg for children aged 2-5 years and 30-40 mg for children older than five years.\" On maintenance steroid tablets: \"2 mg/kg prednisolone up to a maximum dose of 60 mg.\" \"Treatment for up to three days is usually sufficient.\" [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use, same population (children over 5): MSF 1-2 mg/kg max 50 mg for 5 days vs BTS/SIGN 30-40 mg for up to 3 days. BTS/SIGN is the stricter (lower dose, shorter course); both shown. For adults only MSF was opened (max 50 mg, 5 days)."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "BTS/SIGN fixed dose, child older than five years",
+    "when": "child older than 5 (SIGN children's guideline)",
+    "dose_mg_per_kg": null,
+    "frequency": "once daily",
+    "max_single_dose_mg": 40,
+    "max_daily_mg": 40,
+    "max_daily_mg_per_kg": null,
+    "duration": "up to 3 days",
+    "fixed_dose": "30 to 40 mg once daily, up to 3 days (BTS/SIGN, children older than five)",
+    "source_url": "https://rightdecisions.scot.nhs.uk/asthma-pathway-bts-nice-sign-sign-244/managing-acute-asthma/management-of-acute-asthma-in-children/initial-treatment-of-acute-asthma-in-children",
+    "quote": "\"30-40 mg for children older than five years\"; \"Treatment for up to three days is usually sufficient.\"",
+    "min_age_years": null,
+    "max_age_years": 17.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Child already on maintenance steroid tablets (BTS/SIGN)",
+    "when": "child who already takes steroid tablets every day",
+    "dose_mg_per_kg": [
+     2,
+     2
+    ],
+    "frequency": "once daily",
+    "max_single_dose_mg": 60,
+    "max_daily_mg": 60,
+    "max_daily_mg_per_kg": null,
+    "duration": "up to 3 days usually sufficient (SIGN)",
+    "fixed_dose": null,
+    "source_url": "https://rightdecisions.scot.nhs.uk/asthma-pathway-bts-nice-sign-sign-244/managing-acute-asthma/management-of-acute-asthma-in-children/initial-treatment-of-acute-asthma-in-children",
+    "quote": "\"2 mg/kg prednisolone up to a maximum dose of 60 mg.\"",
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     1,
+     1
+    ]
+   }
+  ],
+  "field_notes": [
+   "Provisional: adult dose MSF only; child doses differ between sources.",
+   "min_age 6 = SIGN 'older than five years' and MSF 'over 5 years' read as from the 6th birthday (writer reading; a 5.5-year-old is in the 2to5 entry).",
+   "SIGN alternative max_age 17.99 is a writer choice (SIGN page is for children; no age top printed). A DOE would not settle this; a source would.",
+   "[vetter A 2026-12-17] Re-opened MSF and BTS/SIGN: 10 mg / 20 mg / 30-40 mg, 1-2 mg/kg max 50 mg, 5 days, 2 mg/kg max 60 mg, up to 3 days all match. MSF verbatim: \"For children up to 5 years, administer one dose of prednisolone PO as above if symptoms recur within 3 to 4 hours\" - 'as above' = 1 to 2 mg/kg (max. 50 mg), so the writer reading is confirmed."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "dexamethasone_asthma_attack_child",
+  "name": "dexamethasone",
+  "alternative_names": [
+   "Decadron"
+  ],
+  "route": "oral, IV or IM",
+  "indication": "asthma attack: child, only if prednisolone is unavailable or oral treatment not possible",
+  "dose_mg_per_kg": [
+   0.15,
+   0.6
+  ],
+  "frequency": "one dose",
+  "max_single_dose_mg": 16,
+  "max_daily_mg": 16,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": 11.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "one dose (MSF)",
+  "strengths": [
+   "not read this round (GAP)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "MSF uses dexamethasone only when prednisolone is not available or the child cannot take it by mouth.",
+   "For adults MSF gives hydrocortisone IV 4 mg/kg (max 100 mg) every 6 hours for 24 hours instead (see hydrocortisone entries, round 4a)."
+  ],
+  "seek_help": [
+   "Severe signs (see salbutamol entry): get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Asthma attack (acute asthma) (last updated June 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/asthma-attack-acute-asthma-16689575.html",
+    "quote": "Salbutamol MDI 100 micrograms/puff with spacer (face mask under 3): \"2 to 10 puffs every 20 minutes during the first hour\"; partial resolution \"2 to 10 puffs every 1 to 4 hours\"; outpatient \"2 to 4 puffs every 4 to 6 hours\". Nebuliser every 20 min first hour: under 5 \"salbutamol 2.5 mg (1.25 ml) + ipratropium 0.25 mg (1 ml)\"; 5-11 \"salbutamol 2.5 to 5 mg (1.25 to 2.5 ml) + ipratropium 0.5 mg (2 ml)\"; 12+ and adults \"salbutamol 5 mg (2.5 ml) + ipratropium 0.5 mg (2 ml)\". Prednisolone \"one dose of 1 to 2 mg/kg (max. 50 mg) for children over 5 years and adults\", once daily to \"complete 5 days of treatment\"; children up to 5 one dose \"if symptoms recur within 3 to 4 hours\"; severe \"one dose of 1 to 2 mg/kg (max. 50 mg)\". Dexamethasone (if prednisolone unavailable or oral not possible): children \"dexamethasone PO/IV/IM, one dose of 0.15 to 0.6 mg/kg (max. 16 mg)\". [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: single source (MSF).",
+   "max_age 11.99: MSF says 'children' with no top age; the same MSF page uses '12 years and over and adults' for the nebuliser bands, so 12 is used (writer choice). A DOE would not settle it.",
+   "Newborns refused (no source line).",
+   "[vetter A 2026-12-17] Re-opened MSF: \"Children: dexamethasone PO/IV/IM, one dose of 0.15 to 0.6 mg/kg (max. 16 mg)\" - matches. MSF adults: hydrocortisone 4 mg/kg IV max 100 mg every 6 h for 24 h - matches."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "dexamethasone_croup",
+  "name": "dexamethasone",
+  "alternative_names": [
+   "Decadron"
+  ],
+  "route": "oral",
+  "indication": "croup: child (barking cough)",
+  "dose_mg_per_kg": [
+   0.15,
+   0.15
+  ],
+  "frequency": "single dose; may repeat after 6 to 12 hours if needed (NHS Highland)",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": 12,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "single dose, repeat once after 6-12 h if needed",
+  "strengths": [
+   "not read this round (GAP)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "NHS Highland prints no maximum dose.",
+   "Child too unwell to swallow: nebulised budesonide 2 mg single dose (NHS Highland) - not in the dose table.",
+   "Severe croup: nebulised adrenaline 1:1000 (1 mg/mL) 400 micrograms/kg, maximum 5 mg, repeat after 30 minutes if needed (NHS Highland) - hospital treatment, not in the dose table; see epinephrine entries for anaphylaxis only.",
+   "NHS Highland: croup \"most commonly affects children between 6 months and 6 years of age\"; the guideline is \"Paediatrics only\" (no top age printed).",
+   "BMJ Clinical Evidence (2014) also cites a trial comparing 0.15 vs 0.3 vs 0.6 mg/kg (reference title); its evidence grade for higher vs lower dose is \"moderate\" for symptoms and \"low\" for need for more care."
+  ],
+  "seek_help": [
+   "NHS Highland: moderate = barking cough WITH stridor or breathing distress at rest; severe = with agitation or lethargy; pallor, blue colour, drowsiness or fast heart rate = impending respiratory failure. Admission considered if breathing rate over 60/min.",
+   "NHS Highland: moderate croup with stridor or work of breathing still present after 1 to 2 hours' observation after dexamethasone should be admitted (paraphrase). Mild = barking cough, NO stridor or recession at rest."
+  ],
+  "sources": [
+   {
+    "source": "NHS Highland TAM, Croup paediatric guidelines (TAM332 v1.2, last reviewed 01/10/2024, next review 29/10/2027), Right Decision Service",
+    "url": "https://www.rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/paediatric-therapeutic-guidelines/respiratory-paediatric-guidelines/croup-paediatric-guidelines/?searchTerm=croup",
+    "quote": "\"oral dexamethasone 0.15 mg/kg.\" \"The steroid dose can be repeated after 6 to 12 hours, if needed.\" If dexamethasone unavailable: \"prednisolone 1mg/kg once daily for 2 days.\" \"A single dose of prednisolone (1mg/kg) is NOT as effective as a single dose of dexamethasone\"; \"a SECOND dose is recommended.\" Too unwell for oral: \"nebulised budesonide 2 mg\". \"nebulised adrenaline solution 1:1000 (1 mg/mL) a dose of 400 micrograms/kg (maximum 5 mg)\", \"repeated after 30 minutes, if necessary.\" No maximum given for dexamethasone or prednisolone. [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "Johnson DW, Croup, BMJ Clinical Evidence 2014;2014:0321 (PMC4178284), systematic review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4178284",
+    "quote": "\"A dexamethasone dose of 0.15 mg/kg may be as effective as a dose of 0.6 mg/kg.\" \"oral dexamethasone 0.6 mg/kg (single dose)\" (adverse-effects table). \"A single oral dose of dexamethasone improves symptoms in children with mild croup.\" Population: \"children aged up to 12 years with croup.\" [fetch tool quotes; review of trials, not a dosing guideline; page read to 100000 of 134170 characters]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use: NHS Highland 0.15 mg/kg; BMJ Clinical Evidence review reports 0.6 mg/kg in trials and says 0.15 may be as effective. 0.15 mg/kg is the stricter; both shown. No maximum mg read in either source (GAP)."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "Higher trial dose 0.6 mg/kg (BMJ Clinical Evidence review)",
+    "when": "the review says 0.15 mg/kg may be as effective; 0.6 mg/kg single dose appears in the trials",
+    "dose_mg_per_kg": [
+     0.6,
+     0.6
+    ],
+    "frequency": "single dose",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4178284",
+    "quote": "\"A dexamethasone dose of 0.15 mg/kg may be as effective as a dose of 0.6 mg/kg.\"; \"oral dexamethasone 0.6 mg/kg (single dose)\"",
+    "min_age_years": null,
+    "max_age_years": 12,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     1,
+     1
+    ]
+   }
+  ],
+  "field_notes": [
+   "Provisional: one guideline (NHS Highland) plus a review that supports 0.15 mg/kg but is not a dosing guideline; vetters may judge Verified.",
+   "max_age 12 = BMJ CE population 'children aged up to 12 years'.",
+   "MSF croup chapter not opened this round (GAP). Newborns refused.",
+   "[vetter A 2026-12-17] Re-opened NHS Highland: 0.15 mg/kg, repeat after 6-12 h, prednisolone 1 mg/kg once daily for 2 days, budesonide 2 mg, adrenaline 400 micrograms/kg max 5 mg repeat after 30 min, RR over 60/min all match. NO maximum mg printed for either steroid (re-confirmed); BMJ CE also prints none. Croup maximum stays a GAP (no further source could be opened: fetch limit). max_age 12 stays a writer choice from the BMJ CE population; NHS Highland prints only 'Paediatrics only'.",
+   "[vetter A 2026-12-17] Re-opened BMJ CE (Johnson 2014, PMC4178284): 0.15 vs 0.6 mg/kg line, 0.6 mg/kg single-dose table and 'up to 12 years' all match; page read to 100000 of 134170 characters."
+  ],
+  "doses_per_day": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "prednisolone_croup",
+  "name": "prednisolone",
+  "alternative_names": [
+   "prednisone"
+  ],
+  "route": "oral",
+  "indication": "croup: child, only if dexamethasone is unavailable",
+  "dose_mg_per_kg": [
+   1,
+   1
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": 12,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "2 days (NHS Highland)",
+  "strengths": [
+   "5 mg tablet and 5 mg soluble tablet (MSF drug page)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "\"A single dose of prednisolone (1mg/kg) is NOT as effective as a single dose of dexamethasone\"; give the SECOND day's dose (NHS Highland).",
+   "No maximum printed (GAP).",
+   "NHS Highland: croup \"most commonly affects children between 6 months and 6 years of age\"; the guideline is \"Paediatrics only\" (no top age printed)."
+  ],
+  "seek_help": [
+   "Stridor at rest, agitation, drowsiness, pale or blue colour: get help (NHS Highland severity signs).",
+   "NHS Highland: moderate croup with stridor or work of breathing still present after 1 to 2 hours' observation after dexamethasone should be admitted (paraphrase). Mild = barking cough, NO stridor or recession at rest."
+  ],
+  "sources": [
+   {
+    "source": "NHS Highland TAM, Croup paediatric guidelines (TAM332 v1.2, last reviewed 01/10/2024, next review 29/10/2027), Right Decision Service",
+    "url": "https://www.rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/paediatric-therapeutic-guidelines/respiratory-paediatric-guidelines/croup-paediatric-guidelines/?searchTerm=croup",
+    "quote": "\"oral dexamethasone 0.15 mg/kg.\" \"The steroid dose can be repeated after 6 to 12 hours, if needed.\" If dexamethasone unavailable: \"prednisolone 1mg/kg once daily for 2 days.\" \"A single dose of prednisolone (1mg/kg) is NOT as effective as a single dose of dexamethasone\"; \"a SECOND dose is recommended.\" Too unwell for oral: \"nebulised budesonide 2 mg\". \"nebulised adrenaline solution 1:1000 (1 mg/mL) a dose of 400 micrograms/kg (maximum 5 mg)\", \"repeated after 30 minutes, if necessary.\" No maximum given for dexamethasone or prednisolone. [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: single source.",
+   "max_age 12 borrowed from the BMJ CE croup population (writer choice; NHS Highland page is paediatric, no top age printed). Newborns refused.",
+   "[vetter A 2026-12-17] Re-opened NHS Highland: 0.15 mg/kg, repeat after 6-12 h, prednisolone 1 mg/kg once daily for 2 days, budesonide 2 mg, adrenaline 400 micrograms/kg max 5 mg repeat after 30 min, RR over 60/min all match. NO maximum mg printed for either steroid (re-confirmed); BMJ CE also prints none. Croup maximum stays a GAP (no further source could be opened: fetch limit). max_age 12 stays a writer choice from the BMJ CE population; NHS Highland prints only 'Paediatrics only'."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "cetirizine_allergy_2to5",
+  "name": "cetirizine",
+  "alternative_names": [
+   "Zyrtec",
+   "Zirtek",
+   "Reactine"
+  ],
+  "route": "oral",
+  "indication": "allergy symptoms (hay fever, hives, itching): child 2 to 5 years",
+  "dose_mg_per_kg": null,
+  "frequency": "5 mg a day, as one dose or split into two",
+  "max_single_dose_mg": null,
+  "max_daily_mg": 5,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 2,
+  "max_age_years": 5.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Age 2 to 5: 5 mg a day of 5 mg/5 ml liquid: either 5 ml once daily or 2.5 ml twice daily (SmPC). NHS: liquid for 2 years and over, dose from the packet.",
+  "duration": null,
+  "strengths": [
+   "5 mg/5 ml oral solution",
+   "10 mg tablet (NHS)"
+  ],
+  "contraindications": [
+   "Allergy to cetirizine, hydroxyzine or any piperazine derivative (SmPC).",
+   "Severe kidney failure (CrCl under 10 ml/min) (SmPC)."
+  ],
+  "warnings": [
+   "Kidney disease: CrCl 30-49 ml/min 5 mg once daily; under 30 5 mg every 2 days; under 10 or on dialysis contraindicated (SmPC, adult table).",
+   "Tell a doctor or pharmacist first if: ever allergic to cetirizine or another medicine, allergy to food additives, kidney failure, epilepsy or seizure risk, difficulty peeing, or due an allergy test (NHS).",
+   "Antihistamines do not treat the breathing or circulation problems of anaphylaxis: use epinephrine (see epinephrine entries).",
+   "Pregnancy and breastfeeding: \"Caution should be exercised\" (SmPC); passes into breast milk at 25-90% of plasma levels (SmPC).",
+   "Age 1: NHS says only if prescribed by a doctor (no dose printed); SmPC: insufficient data under 2.",
+   "Overdose (SmPC 4.9): mainly CNS or anticholinergic-type effects; no specific antidote; supportive care; consider activated charcoal within 1 hour; not removed by dialysis. Liver impairment alone: no dose change (SmPC)."
+  ],
+  "seek_help": [
+   "Trouble breathing, swelling of lips or tongue, collapse: anaphylaxis - epinephrine and get help."
+  ],
+  "sources": [
+   {
+    "source": "emc SmPC, Cetirizine Hydrochloride 5 mg/5 ml Oral Solution (Pinewood Healthcare, text revised 17/11/2020)",
+    "url": "https://www.medicines.org.uk/emc/medicine/24483/spc",
+    "quote": "\"Adults and children aged 12 years and above: 10 ml once daily.\" \"Children aged between 6 to 11 years: Either 5 ml twice daily or 10 ml once daily.\" \"Children aged between 2-5 years: 5 mg daily.\" \"Either 5 ml once daily or 2.5 ml twice daily.\" \"insufficient clinical data to recommend the use of Cetirizine in children under 2 years of age.\" Renal: CrCl 30-49 \"5 mg once daily\"; <30 \"5 mg once every 2 days\"; <10 dialysis \"contraindicated\". Pregnancy: \"Caution should be exercised\". [fetch tool quotes, writer 2026-12-17]",
+    "tier": 2,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "NHS, How and when to take cetirizine",
+    "url": "https://www.nhs.uk/medicines/cetirizine/how-and-when-to-take-cetirizine/",
+    "quote": "\"adults and children aged 12 and over should only take 1 tablet a day\"; \"children aged between 6 and 12 years should take half a tablet, twice a day\" (10 mg tablets). Liquid \"suitable for most adults and children aged 2 years and above\"; \"check the packet or leaflet\". No mg dose printed for ages 2-5. [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "NHS, Who can and cannot take cetirizine",
+    "url": "https://www.nhs.uk/medicines/cetirizine/who-can-and-cannot-take-cetirizine/",
+    "quote": "\"Children aged 1 year can take cetirizine liquid if it's prescribed by their doctor.\" \"Children aged 2 to 5 years can take cetirizine liquid bought from pharmacies\". Tell doctor if kidney failure, epilepsy/seizure risk, difficulty peeing. [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: the 2-5 y mg amount was read only on the SmPC (NHS page prints no amount; round 4a vetter A reported NHS 2.5 mg twice a day from another fetch, not re-read here).",
+   "[vetter A 2026-12-17] Re-opened SmPC (Pinewood 5 mg/5 ml solution) and both NHS pages: every dose, band, renal step and contraindication matches. NHS has a separate pregnancy page that was not opened."
+  ],
+  "doses_per_day": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "cetirizine_allergy_6to11",
+  "name": "cetirizine",
+  "alternative_names": [
+   "Zyrtec",
+   "Zirtek",
+   "Reactine"
+  ],
+  "route": "oral",
+  "indication": "allergy symptoms (hay fever, hives, itching): child 6 to 11 years",
+  "dose_mg_per_kg": null,
+  "frequency": "5 mg twice daily, or 10 mg once daily (SmPC)",
+  "max_single_dose_mg": null,
+  "max_daily_mg": 10,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 6,
+  "max_age_years": 11.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Age 6 to 11: half a 10 mg tablet (5 mg) twice a day (NHS); or 5 ml of 5 mg/5 ml twice daily or 10 ml once daily (SmPC).",
+  "duration": null,
+  "strengths": [
+   "10 mg tablet",
+   "5 mg/5 ml oral solution"
+  ],
+  "contraindications": [
+   "Allergy to cetirizine, hydroxyzine or any piperazine derivative (SmPC).",
+   "Severe kidney failure (CrCl under 10 ml/min) (SmPC)."
+  ],
+  "warnings": [
+   "Kidney disease: CrCl 30-49 ml/min 5 mg once daily; under 30 5 mg every 2 days; under 10 or on dialysis contraindicated (SmPC, adult table).",
+   "Tell a doctor or pharmacist first if: ever allergic to cetirizine or another medicine, allergy to food additives, kidney failure, epilepsy or seizure risk, difficulty peeing, or due an allergy test (NHS).",
+   "Antihistamines do not treat the breathing or circulation problems of anaphylaxis: use epinephrine (see epinephrine entries).",
+   "Pregnancy and breastfeeding: \"Caution should be exercised\" (SmPC); passes into breast milk at 25-90% of plasma levels (SmPC).",
+   "Overdose (SmPC 4.9): mainly CNS or anticholinergic-type effects; no specific antidote; supportive care; consider activated charcoal within 1 hour; not removed by dialysis. Liver impairment alone: no dose change (SmPC)."
+  ],
+  "seek_help": [
+   "Anaphylaxis signs: epinephrine and get help."
+  ],
+  "sources": [
+   {
+    "source": "NHS, How and when to take cetirizine",
+    "url": "https://www.nhs.uk/medicines/cetirizine/how-and-when-to-take-cetirizine/",
+    "quote": "\"adults and children aged 12 and over should only take 1 tablet a day\"; \"children aged between 6 and 12 years should take half a tablet, twice a day\" (10 mg tablets). Liquid \"suitable for most adults and children aged 2 years and above\"; \"check the packet or leaflet\". No mg dose printed for ages 2-5. [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "emc SmPC, Cetirizine Hydrochloride 5 mg/5 ml Oral Solution (Pinewood Healthcare, text revised 17/11/2020)",
+    "url": "https://www.medicines.org.uk/emc/medicine/24483/spc",
+    "quote": "\"Adults and children aged 12 years and above: 10 ml once daily.\" \"Children aged between 6 to 11 years: Either 5 ml twice daily or 10 ml once daily.\" \"Children aged between 2-5 years: 5 mg daily.\" \"Either 5 ml once daily or 2.5 ml twice daily.\" \"insufficient clinical data to recommend the use of Cetirizine in children under 2 years of age.\" Renal: CrCl 30-49 \"5 mg once daily\"; <30 \"5 mg once every 2 days\"; <10 dialysis \"contraindicated\". Pregnancy: \"Caution should be exercised\". [fetch tool quotes, writer 2026-12-17]",
+    "tier": 2,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Verified",
+  "alternative_doses": [],
+  "field_notes": [
+   "Verified: NHS and SmPC agree on 10 mg a day (5 mg twice). SmPC also allows 10 mg once daily.",
+   "NHS band '6 and 12' vs SmPC '6 to 11'; 12 goes to the 12+ entry (both agree 12+ = 10 mg once).",
+   "[vetter A 2026-12-17] Re-opened SmPC (Pinewood 5 mg/5 ml solution) and both NHS pages: every dose, band, renal step and contraindication matches. NHS has a separate pregnancy page that was not opened."
+  ],
+  "doses_per_day": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "cetirizine_allergy_12plus",
+  "name": "cetirizine",
+  "alternative_names": [
+   "Zyrtec",
+   "Zirtek",
+   "Reactine"
+  ],
+  "route": "oral",
+  "indication": "allergy symptoms (hay fever, hives, itching): 12 years and over and adult",
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": 10,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "12 and over and adults: 10 mg (1 tablet, or 10 ml of 5 mg/5 ml) once a day (NHS, SmPC).",
+  "duration": null,
+  "strengths": [
+   "10 mg tablet",
+   "5 mg/5 ml oral solution"
+  ],
+  "contraindications": [
+   "Allergy to cetirizine, hydroxyzine or any piperazine derivative (SmPC).",
+   "Severe kidney failure (CrCl under 10 ml/min) (SmPC)."
+  ],
+  "warnings": [
+   "Kidney disease: CrCl 30-49 ml/min 5 mg once daily; under 30 5 mg every 2 days; under 10 or on dialysis contraindicated (SmPC, adult table).",
+   "Tell a doctor or pharmacist first if: ever allergic to cetirizine or another medicine, allergy to food additives, kidney failure, epilepsy or seizure risk, difficulty peeing, or due an allergy test (NHS).",
+   "Antihistamines do not treat the breathing or circulation problems of anaphylaxis: use epinephrine (see epinephrine entries).",
+   "Pregnancy and breastfeeding: \"Caution should be exercised\" (SmPC); passes into breast milk at 25-90% of plasma levels (SmPC).",
+   "Missed dose: do not take 2 doses to make up (NHS).",
+   "Overdose (SmPC 4.9): mainly CNS or anticholinergic-type effects; no specific antidote; supportive care; consider activated charcoal within 1 hour; not removed by dialysis. Liver impairment alone: no dose change (SmPC)."
+  ],
+  "seek_help": [
+   "Anaphylaxis signs: epinephrine and get help."
+  ],
+  "sources": [
+   {
+    "source": "NHS, How and when to take cetirizine",
+    "url": "https://www.nhs.uk/medicines/cetirizine/how-and-when-to-take-cetirizine/",
+    "quote": "\"adults and children aged 12 and over should only take 1 tablet a day\"; \"children aged between 6 and 12 years should take half a tablet, twice a day\" (10 mg tablets). Liquid \"suitable for most adults and children aged 2 years and above\"; \"check the packet or leaflet\". No mg dose printed for ages 2-5. [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "emc SmPC, Cetirizine Hydrochloride 5 mg/5 ml Oral Solution (Pinewood Healthcare, text revised 17/11/2020)",
+    "url": "https://www.medicines.org.uk/emc/medicine/24483/spc",
+    "quote": "\"Adults and children aged 12 years and above: 10 ml once daily.\" \"Children aged between 6 to 11 years: Either 5 ml twice daily or 10 ml once daily.\" \"Children aged between 2-5 years: 5 mg daily.\" \"Either 5 ml once daily or 2.5 ml twice daily.\" \"insufficient clinical data to recommend the use of Cetirizine in children under 2 years of age.\" Renal: CrCl 30-49 \"5 mg once daily\"; <30 \"5 mg once every 2 days\"; <10 dialysis \"contraindicated\". Pregnancy: \"Caution should be exercised\". [fetch tool quotes, writer 2026-12-17]",
+    "tier": 2,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Verified",
+  "alternative_doses": [],
+  "field_notes": [
+   "Verified: NHS and SmPC agree.",
+   "[vetter A 2026-12-17] Re-opened SmPC (Pinewood 5 mg/5 ml solution) and both NHS pages: every dose, band, renal step and contraindication matches. NHS has a separate pregnancy page that was not opened."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "diphenhydramine_allergy_6to11",
+  "name": "diphenhydramine",
+  "alternative_names": [
+   "Benadryl",
+   "Allergy Relief"
+  ],
+  "route": "oral",
+  "indication": "allergy symptoms (hay fever, runny nose, itching): child 6 to 11 years",
+  "dose_mg_per_kg": null,
+  "frequency": "every 4 to 6 hours, no more than 6 times in 24 hours",
+  "max_single_dose_mg": 25,
+  "max_daily_mg": 150,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 6,
+  "max_age_years": 11.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Age 6 to under 12: 1 tablet of 25 mg (tablet labels), or 5 to 10 ml of 12.5 mg/5 ml liquid (12.5 to 25 mg; liquid label), every 4 to 6 hours, no more than 6 doses in 24 hours.",
+  "duration": null,
+  "strengths": [
+   "25 mg tablet",
+   "12.5 mg/5 ml oral solution"
+  ],
+  "contraindications": [
+   "Under 6: tablets 'do not use'; liquid under 2 'do not use', 2 to 5 'do not use unless directed by a doctor' (no dose printed)."
+  ],
+  "warnings": [
+   "Marked drowsiness; excitability may occur, especially in children (label). Avoid alcohol, sedatives, tranquilizers; care with machinery.",
+   "Do not use to make a child sleepy; do not combine with any other diphenhydramine product, even on skin (label).",
+   "Ask a doctor first if breathing problem such as emphysema or chronic bronchitis, glaucoma, or trouble urinating from an enlarged prostate (label).",
+   "Pregnant or breast-feeding: ask a health professional before use (tablet label).",
+   "Antihistamines do not treat anaphylaxis breathing or circulation problems: use epinephrine.",
+   "Overdose: get medical help or contact a Poison Control Center (label).",
+   "Ask a doctor or pharmacist before use if taking sedatives or tranquilizers (both label types)."
+  ],
+  "seek_help": [
+   "Anaphylaxis signs: epinephrine and get help."
+  ],
+  "sources": [
+   {
+    "source": "DailyMed, ALLERGY RELIEF diphenhydramine HCl 25 mg tablet (OTC Drug Facts)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=39ce76a3-b7a8-43be-9b61-5c1446cd9e90",
+    "quote": "\"take every 4 to 6 hours, or as directed by a doctor\"; \"do not take more than 6 times in 24 hours\"; \"adults and children 12 years and over\" \"1 to 2 tablets\"; \"children 6 to under 12 years\" \"1 tablet\"; \"children under 6 years\" \"do not use\". Do not use \"to make a child sleepy\"; \"marked drowsiness may occur\"; \"excitability may occur, especially in children\"; \"If pregnant or breast-feeding, ask a health professional before use.\" [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "DailyMed, DIPHENHYDRAMINE HYDROCHLORIDE 25MG tablet (another OTC label)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b440eb2e-4de9-2b65-e053-2995a90abda8",
+    "quote": "Same directions: 12+ \"1 to 2 tablets\"; 6 to under 12 \"1 tablet\"; under 6 \"do not use\"; \"do not take more than 6 times in 24 hours\". [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "DailyMed, DIPHENHYDRAMINE HCL oral solution 12.5 mg/5 mL (OTC)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b591e27-b00b-41c8-9fe9-c633aba09134",
+    "quote": "\"Diphenhydramine HCl 12.5 mg\" per 5 mL; \"take every 4 to 6 hours\"; \"do not take more than 6 doses in 24 hours\"; \"children under 2 years\" \"do not use\"; \"children 2 to 5 years\" \"do not use unless directed by a doctor\"; \"children 6 to 11 years\" \"5 mL to 10 mL\". [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use: tablet labels 25 mg; liquid label 12.5 to 25 mg (5-10 ml). The liquid's 12.5 mg is the stricter low end; both shown."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: all three are US OTC labels on DailyMed (FDA monograph text) - counted as one publisher.",
+   "max_daily_mg 150 = 25 mg x 6 doses (writer arithmetic from the label; no mg/day printed).",
+   "[vetter A 2026-12-17] Re-opened all three DailyMed labels: 25 mg tablet, 12+ 1-2 tablets, 6 to under 12 1 tablet, under 6 do not use; liquid 12.5 mg/5 mL, 6-11 y 5-10 mL, 2-5 'do not use unless directed by a doctor', under 2 'do not use'; every 4-6 h, max 6 in 24 h - all match. Liquid label prints no pregnancy line."
+  ],
+  "doses_per_day": [
+   4,
+   6
+  ]
+ },
+ {
+  "id": "diphenhydramine_allergy_12plus",
+  "name": "diphenhydramine",
+  "alternative_names": [
+   "Benadryl",
+   "Allergy Relief"
+  ],
+  "route": "oral",
+  "indication": "allergy symptoms (hay fever, runny nose, itching): 12 years and over and adult",
+  "dose_mg_per_kg": null,
+  "frequency": "every 4 to 6 hours, no more than 6 times in 24 hours",
+  "max_single_dose_mg": 50,
+  "max_daily_mg": 300,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "12 and over and adults: 1 to 2 tablets of 25 mg (25 to 50 mg) every 4 to 6 hours, no more than 6 times in 24 hours (tablet labels).",
+  "duration": null,
+  "strengths": [
+   "25 mg tablet"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Marked drowsiness; excitability may occur, especially in children (label). Avoid alcohol, sedatives, tranquilizers; care with machinery.",
+   "Do not use to make a child sleepy; do not combine with any other diphenhydramine product, even on skin (label).",
+   "Ask a doctor first if breathing problem such as emphysema or chronic bronchitis, glaucoma, or trouble urinating from an enlarged prostate (label).",
+   "Pregnant or breast-feeding: ask a health professional before use (tablet label).",
+   "Antihistamines do not treat anaphylaxis breathing or circulation problems: use epinephrine.",
+   "Overdose: get medical help or contact a Poison Control Center (label).",
+   "Ask a doctor or pharmacist before use if taking sedatives or tranquilizers (both label types)."
+  ],
+  "seek_help": [
+   "Anaphylaxis signs: epinephrine and get help."
+  ],
+  "sources": [
+   {
+    "source": "DailyMed, ALLERGY RELIEF diphenhydramine HCl 25 mg tablet (OTC Drug Facts)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=39ce76a3-b7a8-43be-9b61-5c1446cd9e90",
+    "quote": "\"take every 4 to 6 hours, or as directed by a doctor\"; \"do not take more than 6 times in 24 hours\"; \"adults and children 12 years and over\" \"1 to 2 tablets\"; \"children 6 to under 12 years\" \"1 tablet\"; \"children under 6 years\" \"do not use\". Do not use \"to make a child sleepy\"; \"marked drowsiness may occur\"; \"excitability may occur, especially in children\"; \"If pregnant or breast-feeding, ask a health professional before use.\" [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "DailyMed, DIPHENHYDRAMINE HYDROCHLORIDE 25MG tablet (another OTC label)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b440eb2e-4de9-2b65-e053-2995a90abda8",
+    "quote": "Same directions: 12+ \"1 to 2 tablets\"; 6 to under 12 \"1 tablet\"; under 6 \"do not use\"; \"do not take more than 6 times in 24 hours\". [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: DailyMed OTC labels only (one publisher).",
+   "max_daily_mg 300 = 50 mg x 6 (writer arithmetic).",
+   "Older adults: round 4a vetter A noted a MedlinePlus line advising against use in older adults except for serious allergic reactions - not re-opened this round (GAP).",
+   "[vetter A 2026-12-17] Re-opened all three DailyMed labels: 25 mg tablet, 12+ 1-2 tablets, 6 to under 12 1 tablet, under 6 do not use; liquid 12.5 mg/5 mL, 6-11 y 5-10 mL, 2-5 'do not use unless directed by a doctor', under 2 'do not use'; every 4-6 h, max 6 in 24 h - all match. Liquid label prints no pregnancy line."
+  ],
+  "doses_per_day": [
+   4,
+   6
+  ]
+ },
+ {
+  "id": "levonorgestrel_emergency_contraception",
+  "name": "levonorgestrel",
+  "alternative_names": [
+   "Plan B",
+   "Plan B One-Step",
+   "morning after pill",
+   "emergency contraceptive pill",
+   "Levonelle",
+   "Norlevo"
+  ],
+  "route": "oral",
+  "indication": "emergency contraception after unprotected sex: woman 16 and over",
+  "dose_mg_per_kg": null,
+  "frequency": "single dose",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 16,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "One 1.5 mg tablet once, as soon as possible: WHO SmPC preferably within 12 hours and no later than 72 hours; MSF preferably within 72 hours, still recommended up to 120 hours (5 days). Vomited within 2 hours (MSF) / 3 hours (WHO): take another tablet at once.",
+  "duration": "single dose",
+  "strengths": [
+   "1.5 mg tablet"
+  ],
+  "contraindications": [
+   "Allergy to levonorgestrel or tablet ingredients (WHO SmPC).",
+   "Pregnancy: WHO SmPC: \"should not be given to pregnant women. It will not interrupt the pregnancy.\" MSF: if taken in an undiagnosed pregnancy \"there is no known harm for the foetus\".",
+   "Under 10 years: refused by the calculator. Chosen: no source prints a lower age; owner to confirm (vetter A 2026-12-17). MSF indication has no age or sex wording; WHO SmPC 4.1 gives no population limit; WHO 4.2 prints only the under-16 supervision line."
+  ],
+  "warnings": [
+   "Not an abortion pill: it does not end an existing pregnancy (WHO SmPC).",
+   "Less effective the later it is taken (MSF, WHO).",
+   "Enzyme-inducing medicines: double dose, see other doses. MSF list as re-read by vetter A: rifampicin, efavirenz, nevirapine, phenobarbital, phenytoin, carbamazepine (writer's read also gave rifabutin, lopinavir, ritonavir, griseofulvin). WHO SmPC: enzyme inducers used \"during the last 4 weeks\".",
+   "Possibly reduced effect with higher body weight/BMI; data limited and inconclusive; still given regardless of weight (WHO SmPC).",
+   "Side effects: next period disturbed, spotting, nausea, headache, dizziness (MSF).",
+   "Breastfeeding: no contraindication (MSF); exposure reduced if taken just after a feed (WHO SmPC).",
+   "WHO SmPC 4.4: \"not recommended for women at risk of ectopic pregnancy\" (previous salpingitis or ectopic pregnancy).",
+   "WHO SmPC 5.1: in a study, women under 18 had a failure rate \"comparable\" to women 18 and over."
+  ],
+  "seek_help": [
+   "Repeated vomiting: WHO SmPC says the tablet may be given vaginally.",
+   "Late or missed period afterwards: pregnancy test.",
+   "[unsupported: writer note, no opened source - vetter A] Sex without consent: also needs care for injuries, infection prevention and support."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, LEVONORGESTREL for emergency contraception (page (c) 2026, no update date)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/levonorgestrel-for-emergency-contraception-16684056.html",
+    "quote": "\"One 1.5 mg tablet, whatever the day of the cycle\" \"preferably within the first 72 hours\"; \"recommended to administer the treatment up to 120 hours (5 days) after unprotected intercourse.\" \"Double the dose (3 mg single dose) in women taking enzyme-inducing drugs\" (rifampicin, rifabutin, efavirenz, nevirapine, lopinavir, ritonavir, carbamazepine, griseofulvin, etc.). \"Re-administer treatment immediately if vomiting occurs within 2 hours\". Pregnancy: \"there is no known harm for the foetus\". Breastfeeding \"no contra-indication\". [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Prequalification, WHOPAR Part 4 SmPC, Levonorgestrel 1.5 mg tablets (RH069, March 2021)",
+    "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/RH069part4v1.pdf",
+    "quote": "\"a single tablet that should be taken as soon as possible\" \"preferably within 12 hours (and no later than 72 hours)\". \"If vomiting occurs within three hours of taking the tablet, another tablet should be taken immediately.\" Enzyme inducers: \"a double dose of levonorgestrel (i.e. 2 tablets taken together).\" \"not recommended for use by young women aged under 16 years without medical supervision.\" \"should not be given to pregnant women. It will not interrupt the pregnancy.\" Reduced efficacy with higher weight/BMI (data \"limited and inconclusive\"). [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use: time window WHO SmPC no later than 72 h vs MSF up to 120 h; vomiting window MSF 2 h vs WHO 3 h (WHO is the more cautious - re-dose over a longer window); pregnancy wording differs (WHO 'should not be given' vs MSF 'no known harm'). All shown."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "Taking enzyme-inducing medicines: double dose",
+    "when": "taking rifampicin, rifabutin, efavirenz, nevirapine, lopinavir, ritonavir, carbamazepine, griseofulvin or similar",
+    "dose_mg_per_kg": null,
+    "frequency": "single dose",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "3 mg (two 1.5 mg tablets together), once",
+    "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/levonorgestrel-for-emergency-contraception-16684056.html",
+    "quote": "\"Double the dose (3 mg single dose) in women taking enzyme-inducing drugs\" (MSF); \"a double dose of levonorgestrel (i.e. 2 tablets taken together)\" (WHO SmPC)",
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Girl 10 to under 16 (WHO SmPC: only with medical supervision; MSF prints no age limit). Lower age 10 is CHOSEN",
+    "when": "a girl under 16 who has had unprotected vaginal sex and could become pregnant. WHO SmPC: not recommended under 16 without medical supervision. Lower age 10: chosen: no source prints a lower age; owner to confirm.",
+    "dose_mg_per_kg": null,
+    "frequency": "single dose",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "One 1.5 mg tablet once (same dose; WHO SmPC asks for medical supervision under 16)",
+    "source_url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/RH069part4v1.pdf",
+    "quote": "\"not recommended for use by young women aged under 16 years without medical supervision.\" MSF page: no age stated.",
+    "min_age_years": 10,
+    "max_age_years": 15.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": true,
+    "doses_per_day": [
+     1,
+     1
+    ]
+   }
+  ],
+  "field_notes": [
+   "Verified: MSF and WHO PQ SmPC agree on one 1.5 mg tablet once and on doubling with enzyme inducers. Timing and vomiting windows differ (shown).",
+   "min_age 16 = WHO SmPC line; under 16 as covers_outside_main alternative (owner rule: show all).",
+   "avoid_in_pregnancy TRUE from WHO SmPC wording.",
+   "[vetter A 2026-12-17] Re-opened MSF and WHO PQ SmPC: 1.5 mg once, 3 mg with enzyme inducers, 72 h / 120 h, 2 h / 3 h vomiting, vaginal route if repeated vomiting, pregnancy and breastfeeding lines all match. Status Verified -> Provisional only because the under-16 alternative's lower age (10) is a chosen number, not printed. Plan B One-Step DailyMed label (setid 5b7f49c5-...) was found by search but could not be opened (fetch limit) - vetter B should read its pediatric-use / 'premenarcheal' wording and replace the chosen 10 if it prints an age.",
+   "[vetter A 2026-12-17] Under-16 alternative max_age 15.99 = WHO 'under 16' (so it no longer shows as applying to adults)."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ],
+  "avoid_in_pregnancy": true
+ },
+ {
+  "id": "methylergometrine_pph",
+  "name": "methylergometrine",
+  "alternative_names": [
+   "methylergonovine",
+   "Methergine"
+  ],
+  "route": "IM",
+  "indication": "heavy bleeding after birth (postpartum haemorrhage from a soft uterus), when oxytocin is not available or not working",
+  "dose_mg_per_kg": null,
+  "frequency": "every 2 to 4 hours if necessary (MSF)",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Woman after birth: 0.2 mg (1 ml ampoule of 0.2 mg/ml) IM, every 2 to 4 hours if necessary (MSF). MSF prefers oxytocin.",
+  "duration": "as needed for bleeding",
+  "strengths": [
+   "0.2 mg in 1 ml ampoule (0.2 mg/ml)"
+  ],
+  "contraindications": [
+   "Only after the baby is born - never during labour or before birth: MSF \"Do not administer during delivery or labour.\" The calculator refuses unless pregnant=True. [vetter A: 'SmPC' and the multiple-birth clause removed from this citation - this entry cites no SmPC; they come from the ergometrine SmPC, a different drug]",
+   "Severe high blood pressure, pre-eclampsia or eclampsia (MSF).",
+   "Septicaemia (MSF). [unsupported - vetter A: 'Severe heart disease (SmPC). Severe liver or kidney disease (SmPC 2nd listing)' - this entry cites no SmPC; copied from the ergometrine entry (different drug). Kept for vetter B to source (e.g. DailyMed Methergine label) or remove.]",
+   "Allergy to ergot alkaloids (MSF)."
+  ],
+  "warnings": [
+   "MSF prints the maximum as \"(max. 1 g)\" - as returned by the fetch tool; 1 g = 5000 ampoules, so this is almost certainly a misprint (probably 1 mg). No usable maximum: GAP. Do not use the printed figure as a limit.",
+   "Do not give at the same time as prostaglandins (misoprostol) or oxytocin; do not combine with another ergot alkaloid (MSF).",
+   "Ergot poisoning risk with metronidazole, azole antifungals, macrolides (erythromycin, azithromycin), HIV protease inhibitors, efavirenz, fluoxetine (MSF).",
+   "Caution in liver or kidney disease and ischaemic (blood-vessel) disorders (MSF).",
+   "Breastfeeding: avoid (MSF).",
+   "Store in a fridge 2-8 C, do not freeze (MSF) - hard to keep off-grid."
+  ],
+  "seek_help": [
+   "Heavy bleeding after birth is an emergency: see oxytocin, misoprostol and tranexamic acid entries and the bleeding-after-birth card."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, METHYLERGOMETRINE injectable (page (c) 2026, no update date)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/methylergometrine-injectable-16682937.html",
+    "quote": "\"Postpartum haemorrhage due to uterine atony (preferably use oxytocin for this indication)\". \"Adult: 0,2 mg every 2 to 4 hours if necessary (max. 1 g)\" [sic as returned]. \"0,2 mg in 1 ml ampoule\", IM. \"Do not administer during delivery or labour.\" Contra: ergot allergy, severe hypertension, pre-eclampsia, eclampsia, septicaemia. \"Do not administer simultaneously with prostaglandins or oxytocin\". \"To be kept refrigerated (2 °C to 8 °C). Do not freeze.\" Pregnancy \"CONTRA-INDICATED\"; breastfeeding \"avoid\". [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: single source (MSF).",
+   "Maximum-dose misprint flagged; vetters please re-read the MSF page (and look for a second source).",
+   "[vetter A 2026-12-17] NOT re-opened (fetch limit). 'max. 1 g' kept verbatim as the writer read it, with the misprint note. DailyMed Methergine label not opened: maximum still a GAP."
+  ],
+  "pregnancy_only": true
+ },
+ {
+  "id": "ergometrine_pph",
+  "name": "ergometrine",
+  "alternative_names": [
+   "ergonovine",
+   "ergometrine maleate"
+  ],
+  "route": "IM or IV",
+  "indication": "heavy bleeding after birth (postpartum haemorrhage from a soft uterus), additional uterotonic",
+  "dose_mg_per_kg": null,
+  "frequency": "once; another injection only after checking for retained placenta, tears or a clotting problem (SmPC)",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "All sources shown: WHO card escalation: Ergometrine 200 micrograms IV or IM. SmPC: 200 to 500 micrograms IM (IM recommended); IV 250 to 500 micrograms slowly only for severe bleeding from a soft uterus.",
+  "duration": "no repeat interval or maximum printed (GAP)",
+  "strengths": [
+   "500 micrograms in 1 ml ampoule (SmPC)"
+  ],
+  "contraindications": [
+   "Only after the baby is born (and, in multiple births, after the last baby) - never during labour or before birth (SmPC: not until the last child is delivered). The calculator refuses unless pregnant=True. [vetter A: 'MSF' removed - no MSF ergometrine page is cited]",
+   "Severe high blood pressure, pre-eclampsia or eclampsia (SmPC: \"Severe hypertension, pre-eclampsia, eclampsia.\").",
+   "Sepsis (SmPC). Severe cardiac disorders (SmPC). [unverified - vetter A: 'Severe liver or kidney disease (SmPC 2nd listing)' is not in the writer's quote of either SmPC; SmPCs not re-opened (fetch limit)]",
+   "[unsupported - vetter A: no MSF ergometrine page is cited on this entry; ergot allergy is printed on the MSF METHYLERGOMETRINE page, a related but different drug] Allergy to ergot alkaloids."
+  ],
+  "warnings": [
+   "Can narrow blood vessels widely and, rarely, cause fluid on the lungs (SmPC).",
+   "Avoid with strong CYP3A4 inhibitors (macrolides, HIV protease inhibitors, azole antifungals): ergot toxicity (SmPC).",
+   "Passes into breast milk and can reduce milk; avoid repeated use (SmPC).",
+   "Store 2-8 C protected from light; may be kept up to 25 C for at most 12 weeks, then thrown away (SmPC).",
+   "The WHO card prints no blood-pressure contraindication; the SmPC does (severe hypertension, pre-eclampsia)."
+  ],
+  "seek_help": [
+   "Heavy bleeding after birth is an emergency: see oxytocin, misoprostol, tranexamic acid entries."
+  ],
+  "sources": [
+   {
+    "source": "WHO postpartum haemorrhage quick card ('Updated guidance July 2026', cdn.who.int)",
+    "url": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf",
+    "quote": "Prevention, \"Give uterotonic within 1 min of birth\": \"Oxytocin 10 IU IV ... or IM or Carbetocin 100 µg IM or IV or Misoprostol 400-600 µg PO\". Escalate: \"Oxytocin 20 IU in 1000 mL IV or Misoprostol 800 µg SL or Ergometrine 200 µg IV or IM\". No hypertension contraindication printed on the card. [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "emc SmPC, Ergometrine Injection BP 500 micrograms/1 ml (hameln pharma)",
+    "url": "https://www.medicines.org.uk/emc/product/6265/smpc",
+    "quote": "Third stage: \"(often in combination with synthetic oxytocin 5 units) intramuscularly as a dose of 500 micrograms\". PPH: \"Doses of 200 micrograms to 500 micrograms of Ergometrine maleate are given intramuscularly\"; emergencies IV \"250 micrograms to 500 micrograms\". No repeat interval or maximum; check for retained placenta, tears, clotting defect before another injection. Contra: \"Severe hypertension, pre-eclampsia, eclampsia.\" \"Severe cardiac disorders.\" \"Sepsis\". \"Ergometrine may give rise to widespread vasoconstriction and rarely acute pulmonary oedema.\" Store 2-8 °C; \"up to 25°C for a maximum 12 weeks\". [fetch tool quotes, writer 2026-12-17]",
+    "tier": 2,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "emc SmPC, Ergometrine Injection BP 0.05% w/v (hameln; second emc listing of the same product)",
+    "url": "https://www.medicines.org.uk/emc/medicine/20884/spc",
+    "quote": "PPH 200 to 500 micrograms IM after placental expulsion; IV 250-500 micrograms slow, severe haemorrhage from atony only; IM recommended. Not until the last child is delivered. Paediatric: no data. Excreted in breast milk and can suppress lactation. [fetch tool paraphrase; same manufacturer as the other SmPC, counted as one source]",
+    "tier": 2,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use (treatment): WHO 200 micrograms IV or IM vs SmPC 200-500 micrograms IM (250-500 IV). 200 micrograms is the stricter; both shown. Prevention 500 micrograms is a different use."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "Prevention at birth, third stage of labour (different use; SmPC)",
+    "when": "given with oxytocin 5 units after the front shoulder is delivered or right after birth",
+    "dose_mg_per_kg": null,
+    "frequency": "once",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "500 micrograms IM once (SmPC), often with oxytocin 5 units",
+    "source_url": "https://www.medicines.org.uk/emc/product/6265/smpc",
+    "quote": "\"(often in combination with synthetic oxytocin 5 units) intramuscularly as a dose of 500 micrograms\"",
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     1,
+     1
+    ]
+   }
+  ],
+  "field_notes": [
+   "Provisional: WHO and SmPC overlap at 200 micrograms but differ in range and route; the two emc listings are the same manufacturer (one source).",
+   "[vetter A 2026-12-17] NOT re-opened (fetch limit). Repeat interval and maximum still a GAP."
+  ],
+  "pregnancy_only": true
+ },
+ {
+  "id": "carbetocin_pph_prevention",
+  "name": "carbetocin",
+  "alternative_names": [
+   "heat-stable carbetocin",
+   "Pabal",
+   "Duratocin"
+  ],
+  "route": "IM or IV",
+  "indication": "preventing heavy bleeding after birth: uterotonic within 1 minute of birth",
+  "dose_mg_per_kg": null,
+  "frequency": "once",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Woman just after birth: carbetocin 100 micrograms IM or IV, within 1 minute of birth (WHO card), as an alternative to oxytocin 10 IU or misoprostol 400-600 micrograms by mouth.",
+  "duration": "single dose",
+  "strengths": [
+   "not read this round (GAP)"
+  ],
+  "contraindications": [
+   "Only after the baby is born; the calculator refuses unless pregnant=True (writer note; WHO card gives it 'within 1 min of birth')."
+  ],
+  "warnings": [
+   "WHO (2025): \"preferably oxytocin or heat-stable carbetocin as an alternative.\" Heat-stable carbetocin matters off-grid where there is no fridge (writer note; the WHO card itself does not say heat-stable).",
+   "WHO card gives carbetocin only for prevention; treatment uses oxytocin, misoprostol, ergometrine and tranexamic acid."
+  ],
+  "seek_help": [
+   "Bleeding despite prevention: see oxytocin_pph_treatment, misoprostol_pph, tranexamic_acid_pph."
+  ],
+  "sources": [
+   {
+    "source": "WHO postpartum haemorrhage quick card ('Updated guidance July 2026', cdn.who.int)",
+    "url": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf",
+    "quote": "Prevention, \"Give uterotonic within 1 min of birth\": \"Oxytocin 10 IU IV ... or IM or Carbetocin 100 µg IM or IV or Misoprostol 400-600 µg PO\". Escalate: \"Oxytocin 20 IU in 1000 mL IV or Misoprostol 800 µg SL or Ergometrine 200 µg IV or IM\". No hypertension contraindication printed on the card. [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO news, Global health agencies issue new recommendations to help end deaths from postpartum haemorrhage (5 Oct 2025)",
+    "url": "https://www.who.int/news/item/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage",
+    "quote": "\"preferably oxytocin or heat-stable carbetocin as an alternative.\" No dose. [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: dose from the WHO card only; WHO news item confirms the use but gives no dose.",
+   "Carbetocin contraindications (hypertension, etc.) not read: GAP.",
+   "[vetter A 2026-12-17] NOT re-opened (fetch limit). Contraindications and strengths still a GAP."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ],
+  "pregnancy_only": true
+ },
+ {
+  "id": "honey_button_battery",
+  "name": "honey",
+  "alternative_names": [
+   "honey for button battery"
+  ],
+  "route": "oral",
+  "indication": "button battery swallowed: first aid on the way to help, child 12 months and older",
+  "dose_mg_per_kg": null,
+  "frequency": "every 10 minutes, up to 6 doses",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 1,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "10 mL (2 teaspoons) of honey by mouth every 10 minutes, up to 6 doses, if the battery was swallowed within the last 12 hours and the child is 12 months or older (NCPC; CMAJ 'older than 1 year'). Give it before reaching hospital (CMAJ). Do not delay getting help.",
+  "duration": "up to 6 doses (about 1 hour)",
+  "strengths": [
+   "ordinary honey (food)"
+  ],
+  "contraindications": [
+   "Under 12 months: no honey (unsafe for babies) (NCPC).",
+   "Battery possibly in the gullet more than 12 hours: do not give honey (NCPC).",
+   "GAP: no source opened gave other contraindications. [unsupported - vetter A: the drafter's list (suspected perforation, sepsis, honey allergy, cannot swallow) and 'do not give to a child who cannot swallow safely' are own knowledge; vetter B to source from the NCPC page or remove]"
+  ],
+  "warnings": [
+   "Honey is a first-aid step to reduce burns while getting to X-ray and removal; it does not replace removal (NCPC, CMAJ).",
+   "Hospital alternative: sucralfate suspension 1 g/10 mL, 10 mL every 10 minutes up to 3 doses (NCPC) - not in the dose table."
+  ],
+  "seek_help": [
+   "A swallowed button battery is an emergency even if the child seems well: it can burn through the gullet within hours. Get to X-ray and removal as fast as possible (writer summary of NCPC/CMAJ purpose)."
+  ],
+  "sources": [
+   {
+    "source": "National Capital Poison Center (poison.org), National Button Battery Ingestion Triage and Treatment Guideline (Revised 9/2016; 6/2018 on page; print PDF (c) 2024)",
+    "url": "https://www.poison.org:443/battery/guideline",
+    "quote": "\"The child is 12 months of age or older\"; \"The battery was swallowed within the prior 12 hours.\" \"Give 10 mL (2 teaspoons) of honey by mouth every 10 minutes for up to 6 doses.\" \"Do not give sucralfate or honey if the battery was possibly in the esophagus for more than 12 hours.\" In hospital: sucralfate \"1 g/10 mL. Give 10 mL PO every 10 minutes, up to 3 doses\". Honey unsafe under one year (page). [fetch tool quotes, writer 2026-12-17]",
+    "tier": 2,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "Button battery ingestions in children, CMAJ 2021;193(38):E1498 (Hospital for Sick Children / University of Toronto) (PMC8486471)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8486471/",
+    "quote": "\"Honey should be administered before the patient reaches the hospital\"; \"Honey can be given at 10 mL every 10 minutes for children older than 1 year (up to 6 doses)\". [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Verified: NCPC (Tier 2) and CMAJ 2021 (peer-reviewed, Tier 1) agree on 10 mL every 10 minutes up to 6 doses, age 1 and over. Only NCPC gives the 12-hour window.",
+   "Units: mL of honey, not mg.",
+   "doses_per_day 6 = the total course (6 doses), not a daily schedule.",
+   "[vetter A 2026-12-17] NOT re-opened (fetch limit): vetter A could not confirm the two sources, so status Verified -> Provisional; vetter B may restore Verified after re-opening NCPC and CMAJ."
+  ],
+  "doses_per_day": [
+   6,
+   6
+  ]
+ },
+ {
+  "id": "tetanus_vaccine_wound_under7",
+  "name": "tetanus vaccine",
+  "alternative_names": [
+   "DTaP",
+   "DTP",
+   "tetanus toxoid",
+   "tetanus shot",
+   "Td",
+   "Tdap"
+  ],
+  "route": "IM",
+  "indication": "wound: tetanus vaccine, child 2 months to under 7 years",
+  "dose_mg_per_kg": null,
+  "frequency": "one dose now; then complete the series",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.16,
+  "max_age_years": 6.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "One dose of DTaP (child under 7, CDC) or DTP-containing vaccine (MSF), 0.5 ml IM (MSF), if the wound rule says so. Routine DTaP series: 2, 4, 6 months, 15-18 months, 4-6 years (CDC). MSF: 3 doses before age 1, one month apart, then 12-23 months, 4-7 years, 12-15 years.",
+  "duration": "series, see fixed_dose",
+  "strengths": [
+   "0.5 ml dose (MSF)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Wound rule (CDC and MSF agree): clean minor wound - vaccine if 3+ doses before but last dose 10 or more years ago, or unknown/fewer than 3 doses; any other wound (dirt, soil, faeces, saliva, puncture, crush, burn, frostbite) - vaccine if last dose 5 or more years ago, or unknown/fewer than 3 doses, PLUS tetanus immune globulin if unknown/fewer than 3 doses (see tetanus_immune_globulin_wound).",
+   "Give vaccine and immune globulin at different sites with separate syringes (MSF).",
+   "Unvaccinated or unknown: at least 2 doses 4 weeks apart (MSF), then complete the series (MSF: to 5 doses; CDC adults: 3 doses, one Tdap).",
+   "Contraindications: severe allergic reaction to a previous dose or component; for DTaP/Tdap, brain disease (encephalopathy) within 7 days of a previous dose with no other cause (CDC Pink Book). Precautions: moderate or severe illness; Guillain-Barre within 6 weeks of a previous dose; Arthus reaction (wait 10 years) (Pink Book).",
+   "[unsupported - vetter A: writer note, storage not read] Vaccines need a fridge."
+  ],
+  "seek_help": [
+   "Stiff jaw, painful muscle spasms after a wound: tetanus - emergency (see tetanus immune globulin treatment entry)."
+  ],
+  "sources": [
+   {
+    "source": "CDC, Tetanus: Clinical guidance (wound management)",
+    "url": "https://www.cdc.gov/tetanus/hcp/clinical-guidance/",
+    "quote": "Clean and minor wounds: vaccinate if complete primary series and last dose \"10 or more years\" ago; dirty or major wounds: last dose \"5 or more years\" ago; all wounds: vaccinate if unknown history, unvaccinated or incomplete series. \"TIG is never indicated for clean and minor wounds.\" \"If indicated, administer 250 international units of TIG intramuscularly.\" [fetch tool summary with short quotes]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "CDC Pink Book, Chapter 21: Tetanus (last updated April 25, 2024)",
+    "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-21-tetanus.html",
+    "quote": "Wound care: children younger than 7 get DTaP; 7 and older not fully immunized get Tdap (preferred) or Td. Clean minor wound: unknown or <3 doses give vaccine; 3+ doses only if last dose 10+ years. All other wounds: unknown or <3 doses vaccine + TIG; 3+ doses vaccine if 5+ years. DTaP 2, 4, 6 months, 15-18 months, 4-6 years. Unvaccinated adolescents/adults: 3 doses, one Tdap. Td or Tdap every 10 years. Pregnancy: unvaccinated women at least 2 properly spaced doses, one Tdap. Contra: anaphylaxis to component/prior dose; DTaP/Tdap encephalopathy within 7 days. Page gives TIG as 500 units. [fetch tool paraphrase]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Tetanus vaccine recommendations",
+    "url": "https://www.cdc.gov/tetanus/hcp/vaccine-recommendations/index.html",
+    "quote": "\"Children younger than 7 years of age receive DTaP, while older children and adults receive Tdap or Td.\" \"Administer a 5-dose DTaP series\" at 2, 4, 6 months, 15 through 18 months, 4 through 6 years. \"CDC recommends vaccination every 10 years for all adults\". [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Clinical guidelines, Tetanus",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/tetanus-16689919.html",
+    "quote": "Minor clean wound: fully vaccinated <10 y since last dose nothing; >10 y one booster; incomplete/none/unknown start or complete vaccination, no immunoglobulin. Other wounds: <5 y nothing; 5+ y one booster; incomplete/none/unknown start or complete vaccination + immunoglobulin. Vaccine 0.5 ml IM, children and adults (Td, DTP, DTP+HepB, DTP+HepB+Hib by age/availability). Unvaccinated/unknown: at least 2 doses 4 weeks apart; incomplete: one dose; then complete to 5 doses. Adult: TV2 4 weeks after TV1, TV3 6 months-1 year after TV2, TV4 1-5 y after, TV5 1-10 y after. Immunoglobulin 250 IU, 500 IU if wound >24 h, different site. [fetch tool paraphrase]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Schedules differ: CDC 5-dose DTaP series; MSF 6 doses in childhood. MSF names DTP-type vaccines, CDC DTaP. Both shown; the wound rule (5/10 years) agrees."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: the 0.5 ml volume was read only on MSF.",
+   "min_age 0.16 = CDC first DTaP dose at 2 months (2/12 = 0.167, rounded down so an exactly-2-month-old is covered: writer choice). Under 2 months: refused - no source gave a vaccine dose; tetanus immune globulin entry covers the wound.",
+   "max_age 6.99 = CDC 'younger than 7'.",
+   "[vetter A 2026-12-17] NOT re-opened (fetch limit). 0.5 ml second source not found this round."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "tetanus_vaccine_wound_7plus",
+  "name": "tetanus vaccine",
+  "alternative_names": [
+   "Tdap",
+   "Td",
+   "tetanus toxoid",
+   "tetanus shot",
+   "DTaP",
+   "DTP"
+  ],
+  "route": "IM",
+  "indication": "wound: tetanus vaccine, 7 years and over and adult",
+  "dose_mg_per_kg": null,
+  "frequency": "one dose now; then complete the series",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 7,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "One dose of Tdap (preferred, especially 11+ with no Tdap before) or Td (CDC), 0.5 ml IM (MSF), if the wound rule says so. Booster every 10 years (CDC). Unvaccinated adult: MSF TV1 now, TV2 at least 4 weeks later, TV3 6 months to 1 year after TV2, TV4 1-5 years later, TV5 1-10 years later; CDC 3 doses, one Tdap.",
+  "duration": "series, see fixed_dose",
+  "strengths": [
+   "0.5 ml dose (MSF)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Wound rule (CDC and MSF agree): clean minor wound - vaccine if 3+ doses before but last dose 10 or more years ago, or unknown/fewer than 3 doses; any other wound (dirt, soil, faeces, saliva, puncture, crush, burn, frostbite) - vaccine if last dose 5 or more years ago, or unknown/fewer than 3 doses, PLUS tetanus immune globulin if unknown/fewer than 3 doses (see tetanus_immune_globulin_wound).",
+   "Give vaccine and immune globulin at different sites with separate syringes (MSF).",
+   "Unvaccinated or unknown: at least 2 doses 4 weeks apart (MSF), then complete the series (MSF: to 5 doses; CDC adults: 3 doses, one Tdap).",
+   "Contraindications: severe allergic reaction to a previous dose or component; for DTaP/Tdap, brain disease (encephalopathy) within 7 days of a previous dose with no other cause (CDC Pink Book). Precautions: moderate or severe illness; Guillain-Barre within 6 weeks of a previous dose; Arthus reaction (wait 10 years) (Pink Book).",
+   "[unsupported - vetter A: writer note, storage not read] Vaccines need a fridge.",
+   "Pregnancy: CDC Pink Book - Tdap in each pregnancy; unvaccinated pregnant women at least 2 properly spaced doses, one Tdap. MSF: unvaccinated pregnant women 2 doses of Td, the second at least 4 weeks after the first and at least 2 weeks before delivery."
+  ],
+  "seek_help": [
+   "Stiff jaw, painful muscle spasms after a wound: tetanus - emergency."
+  ],
+  "sources": [
+   {
+    "source": "CDC, Tetanus: Clinical guidance (wound management)",
+    "url": "https://www.cdc.gov/tetanus/hcp/clinical-guidance/",
+    "quote": "Clean and minor wounds: vaccinate if complete primary series and last dose \"10 or more years\" ago; dirty or major wounds: last dose \"5 or more years\" ago; all wounds: vaccinate if unknown history, unvaccinated or incomplete series. \"TIG is never indicated for clean and minor wounds.\" \"If indicated, administer 250 international units of TIG intramuscularly.\" [fetch tool summary with short quotes]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "CDC Pink Book, Chapter 21: Tetanus (last updated April 25, 2024)",
+    "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-21-tetanus.html",
+    "quote": "Wound care: children younger than 7 get DTaP; 7 and older not fully immunized get Tdap (preferred) or Td. Clean minor wound: unknown or <3 doses give vaccine; 3+ doses only if last dose 10+ years. All other wounds: unknown or <3 doses vaccine + TIG; 3+ doses vaccine if 5+ years. DTaP 2, 4, 6 months, 15-18 months, 4-6 years. Unvaccinated adolescents/adults: 3 doses, one Tdap. Td or Tdap every 10 years. Pregnancy: unvaccinated women at least 2 properly spaced doses, one Tdap. Contra: anaphylaxis to component/prior dose; DTaP/Tdap encephalopathy within 7 days. Page gives TIG as 500 units. [fetch tool paraphrase]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Tetanus vaccine recommendations",
+    "url": "https://www.cdc.gov/tetanus/hcp/vaccine-recommendations/index.html",
+    "quote": "\"Children younger than 7 years of age receive DTaP, while older children and adults receive Tdap or Td.\" \"Administer a 5-dose DTaP series\" at 2, 4, 6 months, 15 through 18 months, 4 through 6 years. \"CDC recommends vaccination every 10 years for all adults\". [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Clinical guidelines, Tetanus",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/tetanus-16689919.html",
+    "quote": "Minor clean wound: fully vaccinated <10 y since last dose nothing; >10 y one booster; incomplete/none/unknown start or complete vaccination, no immunoglobulin. Other wounds: <5 y nothing; 5+ y one booster; incomplete/none/unknown start or complete vaccination + immunoglobulin. Vaccine 0.5 ml IM, children and adults (Td, DTP, DTP+HepB, DTP+HepB+Hib by age/availability). Unvaccinated/unknown: at least 2 doses 4 weeks apart; incomplete: one dose; then complete to 5 doses. Adult: TV2 4 weeks after TV1, TV3 6 months-1 year after TV2, TV4 1-5 y after, TV5 1-10 y after. Immunoglobulin 250 IU, 500 IU if wound >24 h, different site. [fetch tool paraphrase]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Unvaccinated adults: CDC 3 doses vs MSF 5 doses (MSF builds lifelong protection; percentages TV2 80% 1-3 y ... TV5 99%). Both shown."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: 0.5 ml volume MSF only.",
+   "min_age 7 = CDC line.",
+   "[vetter A 2026-12-17] NOT re-opened (fetch limit). 0.5 ml second source not found this round."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "glucagon_severe_hypo_under20kg",
+  "name": "glucagon",
+  "alternative_names": [
+   "GlucaGen",
+   "glucagon emergency kit",
+   "Gvoke"
+  ],
+  "route": "SC or IM (IV by health workers)",
+  "indication": "severe low blood sugar (unconscious or cannot swallow): child under 20 kg",
+  "dose_mg_per_kg": null,
+  "frequency": "once; one more dose after 15 minutes if no response",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": 20,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Child under 20 kg: 0.5 mg (0.5 mL) SC or IM into upper arm, thigh or buttock; repeat 0.5 mg once after 15 minutes if no response (both labels). Mylan label also allows 20 to 30 micrograms/kg.",
+  "duration": null,
+  "strengths": [
+   "1 mg vial with 1 mL diluent (1 mg/mL after mixing)"
+  ],
+  "contraindications": [
+   "Pheochromocytoma (adrenal tumour: blood pressure surge) and insulinoma (labels); known allergy to glucagon (Fresenius label)."
+  ],
+  "warnings": [
+   "For a person with diabetes who is unconscious, fitting or cannot swallow: do not give food or drink by mouth (NHS); recovery position (NHS).",
+   "When awake and able to swallow, give sugar by mouth then a longer-acting carbohydrate (labels, CDC).",
+   "Get emergency help right after giving it (CDC).",
+   "If no glucagon: see glucose_low_sugar entries (round 4a) for IV/oral glucose; MSF uses 50% glucose IV in adults.",
+   "Pregnancy: labels found no drug-associated risk of birth defects or miscarriage."
+  ],
+  "seek_help": [
+   "Not awake 15 minutes after the second dose: emergency; MSF IV glucose (see glucose entries)."
+  ],
+  "sources": [
+   {
+    "source": "DailyMed, Glucagon kit 1 mg (Mylan NDC 0378-8067, repackaged Sportpharm/Enovachem)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d0fbe4e-6120-4f69-b06d-c939eaeb7708",
+    "quote": "\"Adults and Pediatric Patients Weighing 20 kg or More\": \"The recommended dosage is 1 mg (1 mL) injected subcutaneously or intramuscularly into the upper arm, thigh, or buttocks.\" \"Pediatric Patients Weighing Less Than 20 kg\": \"The recommended dosage is 0.5 mg (0.5 mL) or dose equivalent to 20 mcg/kg to 30 mcg/kg\". \"If there has been no response after 15 minutes, an additional\" dose. \"When the patient has responded to the treatment and is able to swallow, give oral carbohydrates\". Contra: pheochromocytoma, insulinoma. Pregnancy: no identified drug-associated risk. [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "FDA label, Glucagon for Injection (Fresenius Kabi, NDA 201849, revised 09/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/201849Orig1s027lbl.pdf",
+    "quote": "\"Adults and Pediatric Patients Weighing More Than 25 kg or for Pediatric Patients with Unknown Weight 6 Years and Older\": \"1 mg (1 mL)\" SC, IM \"or intravenously\". \"Pediatric Patients Weighing Less Than 25 kg or for Pediatric Patients with Unknown Weight Less Than 6 Years of Age\": \"0.5 mg (0.5 mL)\". Repeat after 15 minutes if no response. Contra: pheochromocytoma, insulinoma, hypersensitivity, glucagonoma. [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Treatment of low blood sugar (hypoglycemia)",
+    "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
+    "quote": "Injectable glucagon is the best treatment for severe lows; get emergency care right after; a person who faints usually wakes within 15 minutes, if not give one more dose; once awake and able to swallow give fast sugar then a long-acting carb with protein. [fetch tool paraphrase]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "NHS, Type 1 diabetes: Hypoglycaemia (hypos)",
+    "url": "https://www.nhs.uk/conditions/type-1-diabetes/managing-blood-glucose-levels/hypoglycaemia-hypos/",
+    "quote": "Unconscious: \"Do not give them any food or drink as they will not be able to swallow safely.\" \"Put them into the recovery position.\" \"Give them a glucagon injection straight away, if one is available and you know how to use it.\" [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "Weight-based dose (Mylan label)",
+    "when": "alternative to 0.5 mg for a child under 20 kg",
+    "dose_mg_per_kg": [
+     0.02,
+     0.03
+    ],
+    "frequency": "once; repeat after 15 minutes if no response",
+    "max_single_dose_mg": 0.5,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d0fbe4e-6120-4f69-b06d-c939eaeb7708",
+    "quote": "\"0.5 mg (0.5 mL) or dose equivalent to 20 mcg/kg to 30 mcg/kg\"",
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": 20,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     1,
+     2
+    ]
+   }
+  ],
+  "field_notes": [
+   "Provisional: two FDA-approved labels (Mylan via DailyMed, Fresenius via FDA) agree, but both are FDA label text - counted as one publisher; vetters may judge Verified.",
+   "Newborns: refused (labels say 'pediatric', no neonate line read).",
+   "Alternative max_single 0.5 mg is a writer cap so the mcg/kg dose never exceeds the fixed 0.5 mg (label gives 'or', not a cap).",
+   "[vetter A 2026-12-17] NOT re-opened (fetch limit). 20 kg (Mylan) vs 25 kg (Fresenius) split kept, both labelled. The 0.5 mg cap on the mcg/kg alternative is a writer choice (label says 'or')."
+  ],
+  "doses_per_day": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "glucagon_severe_hypo_20to25kg",
+  "name": "glucagon",
+  "alternative_names": [
+   "GlucaGen",
+   "glucagon emergency kit",
+   "Gvoke"
+  ],
+  "route": "SC or IM (IV by health workers)",
+  "indication": "severe low blood sugar (unconscious or cannot swallow): child 20 to under 25 kg (labels disagree)",
+  "dose_mg_per_kg": null,
+  "frequency": "once; one more dose after 15 minutes if no response",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": 20,
+  "max_weight_kg": 25,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Labels disagree for 20 to under 25 kg: Fresenius label 0.5 mg (0.5 mL) (under 25 kg); Mylan label 1 mg (1 mL) (20 kg or more). Same use and quantity: 0.5 mg is the stricter. Repeat the same dose once after 15 minutes if no response.",
+  "duration": null,
+  "strengths": [
+   "1 mg vial with 1 mL diluent"
+  ],
+  "contraindications": [
+   "Pheochromocytoma (adrenal tumour: blood pressure surge) and insulinoma (labels); known allergy to glucagon (Fresenius label)."
+  ],
+  "warnings": [
+   "For a person with diabetes who is unconscious, fitting or cannot swallow: do not give food or drink by mouth (NHS); recovery position (NHS).",
+   "When awake and able to swallow, give sugar by mouth then a longer-acting carbohydrate (labels, CDC).",
+   "Get emergency help right after giving it (CDC).",
+   "If no glucagon: see glucose_low_sugar entries (round 4a) for IV/oral glucose; MSF uses 50% glucose IV in adults.",
+   "Pregnancy: labels found no drug-associated risk of birth defects or miscarriage.",
+   "Unknown weight: Fresenius label uses age - under 6 years 0.5 mg, 6 and over 1 mg."
+  ],
+  "seek_help": [
+   "Not awake 15 minutes after the second dose: emergency."
+  ],
+  "sources": [
+   {
+    "source": "DailyMed, Glucagon kit 1 mg (Mylan NDC 0378-8067, repackaged Sportpharm/Enovachem)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d0fbe4e-6120-4f69-b06d-c939eaeb7708",
+    "quote": "\"Adults and Pediatric Patients Weighing 20 kg or More\": \"The recommended dosage is 1 mg (1 mL) injected subcutaneously or intramuscularly into the upper arm, thigh, or buttocks.\" \"Pediatric Patients Weighing Less Than 20 kg\": \"The recommended dosage is 0.5 mg (0.5 mL) or dose equivalent to 20 mcg/kg to 30 mcg/kg\". \"If there has been no response after 15 minutes, an additional\" dose. \"When the patient has responded to the treatment and is able to swallow, give oral carbohydrates\". Contra: pheochromocytoma, insulinoma. Pregnancy: no identified drug-associated risk. [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "FDA label, Glucagon for Injection (Fresenius Kabi, NDA 201849, revised 09/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/201849Orig1s027lbl.pdf",
+    "quote": "\"Adults and Pediatric Patients Weighing More Than 25 kg or for Pediatric Patients with Unknown Weight 6 Years and Older\": \"1 mg (1 mL)\" SC, IM \"or intravenously\". \"Pediatric Patients Weighing Less Than 25 kg or for Pediatric Patients with Unknown Weight Less Than 6 Years of Age\": \"0.5 mg (0.5 mL)\". Repeat after 15 minutes if no response. Contra: pheochromocytoma, insulinoma, hypersensitivity, glucagonoma. [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Treatment of low blood sugar (hypoglycemia)",
+    "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
+    "quote": "Injectable glucagon is the best treatment for severe lows; get emergency care right after; a person who faints usually wakes within 15 minutes, if not give one more dose; once awake and able to swallow give fast sugar then a long-acting carb with protein. [fetch tool paraphrase]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "NHS, Type 1 diabetes: Hypoglycaemia (hypos)",
+    "url": "https://www.nhs.uk/conditions/type-1-diabetes/managing-blood-glucose-levels/hypoglycaemia-hypos/",
+    "quote": "Unconscious: \"Do not give them any food or drink as they will not be able to swallow safely.\" \"Put them into the recovery position.\" \"Give them a glucagon injection straight away, if one is available and you know how to use it.\" [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Weight cut-off for the 1 mg dose: Mylan 20 kg, Fresenius 25 kg. Both shown; 0.5 mg is the stricter for this band."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: sources disagree in this band.",
+   "[vetter A 2026-12-17] NOT re-opened (fetch limit). 20 kg (Mylan) vs 25 kg (Fresenius) split kept, both labelled. The 0.5 mg cap on the mcg/kg alternative is a writer choice (label says 'or')."
+  ],
+  "doses_per_day": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "glucagon_severe_hypo_25kg_adult",
+  "name": "glucagon",
+  "alternative_names": [
+   "GlucaGen",
+   "glucagon emergency kit",
+   "Gvoke"
+  ],
+  "route": "SC or IM (IV by health workers)",
+  "indication": "severe low blood sugar (unconscious or cannot swallow): 25 kg and over, and adult",
+  "dose_mg_per_kg": null,
+  "frequency": "once; one more dose after 15 minutes if no response",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": 25,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "25 kg and over and adults: 1 mg (1 mL) SC or IM into upper arm, thigh or buttock (both labels); repeat 1 mg once after 15 minutes if no response.",
+  "duration": null,
+  "strengths": [
+   "1 mg vial with 1 mL diluent"
+  ],
+  "contraindications": [
+   "Pheochromocytoma (adrenal tumour: blood pressure surge) and insulinoma (labels); known allergy to glucagon (Fresenius label)."
+  ],
+  "warnings": [
+   "For a person with diabetes who is unconscious, fitting or cannot swallow: do not give food or drink by mouth (NHS); recovery position (NHS).",
+   "When awake and able to swallow, give sugar by mouth then a longer-acting carbohydrate (labels, CDC).",
+   "Get emergency help right after giving it (CDC).",
+   "If no glucagon: see glucose_low_sugar entries (round 4a) for IV/oral glucose; MSF uses 50% glucose IV in adults.",
+   "Pregnancy: labels found no drug-associated risk of birth defects or miscarriage.",
+   "Exactly 25 kg: Fresenius says 'more than 25 kg' for 1 mg and 'less than 25 kg' for 0.5 mg (25.0 falls in neither); Mylan gives 1 mg from 20 kg."
+  ],
+  "seek_help": [
+   "Not awake 15 minutes after the second dose: emergency."
+  ],
+  "sources": [
+   {
+    "source": "DailyMed, Glucagon kit 1 mg (Mylan NDC 0378-8067, repackaged Sportpharm/Enovachem)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d0fbe4e-6120-4f69-b06d-c939eaeb7708",
+    "quote": "\"Adults and Pediatric Patients Weighing 20 kg or More\": \"The recommended dosage is 1 mg (1 mL) injected subcutaneously or intramuscularly into the upper arm, thigh, or buttocks.\" \"Pediatric Patients Weighing Less Than 20 kg\": \"The recommended dosage is 0.5 mg (0.5 mL) or dose equivalent to 20 mcg/kg to 30 mcg/kg\". \"If there has been no response after 15 minutes, an additional\" dose. \"When the patient has responded to the treatment and is able to swallow, give oral carbohydrates\". Contra: pheochromocytoma, insulinoma. Pregnancy: no identified drug-associated risk. [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "FDA label, Glucagon for Injection (Fresenius Kabi, NDA 201849, revised 09/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/201849Orig1s027lbl.pdf",
+    "quote": "\"Adults and Pediatric Patients Weighing More Than 25 kg or for Pediatric Patients with Unknown Weight 6 Years and Older\": \"1 mg (1 mL)\" SC, IM \"or intravenously\". \"Pediatric Patients Weighing Less Than 25 kg or for Pediatric Patients with Unknown Weight Less Than 6 Years of Age\": \"0.5 mg (0.5 mL)\". Repeat after 15 minutes if no response. Contra: pheochromocytoma, insulinoma, hypersensitivity, glucagonoma. [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Treatment of low blood sugar (hypoglycemia)",
+    "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
+    "quote": "Injectable glucagon is the best treatment for severe lows; get emergency care right after; a person who faints usually wakes within 15 minutes, if not give one more dose; once awake and able to swallow give fast sugar then a long-acting carb with protein. [fetch tool paraphrase]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "NHS, Type 1 diabetes: Hypoglycaemia (hypos)",
+    "url": "https://www.nhs.uk/conditions/type-1-diabetes/managing-blood-glucose-levels/hypoglycaemia-hypos/",
+    "quote": "Unconscious: \"Do not give them any food or drink as they will not be able to swallow safely.\" \"Put them into the recovery position.\" \"Give them a glucagon injection straight away, if one is available and you know how to use it.\" [fetch tool quotes, writer 2026-12-17]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: two FDA labels (one publisher).",
+   "Newborn check not relevant (weight 25 kg+).",
+   "[vetter A 2026-12-17] NOT re-opened (fetch limit). 20 kg (Mylan) vs 25 kg (Fresenius) split kept, both labelled. The 0.5 mg cap on the mcg/kg alternative is a writer choice (label says 'or')."
+  ],
+  "doses_per_day": [
+   1,
+   2
+  ]
+ }
+]

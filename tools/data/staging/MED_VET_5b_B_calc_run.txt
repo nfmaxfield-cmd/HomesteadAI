@@ -1,0 +1,250 @@
+Vetter B calculator run, round5b merged onto live drug_doses.json (temp copy /home/claude/scratch/vet5bB/data), 2026-12-17
+validate(): []
+
+=== salbutamol_inhaler_asthma_attack (salbutamol) status=Provisional
+  newborn 0.02y 3kg  REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg            id=salbutamol_inhaler_asthma_attack status=Provisional | Fixed dose (not weight-based): Puffs of a 100 microgram/puff inhaler, through a spacer (face mask on the spacer under 3 years, MSF). All sources shown: MSF: 2 to 10 puffs
+  5y 18kg            id=salbutamol_inhaler_asthma_attack status=Provisional | Fixed dose (not weight-based): Puffs of a 100 microgram/puff inhaler, through a spacer (face mask on the spacer under 3 years, MSF). All sources shown: MSF: 2 to 10 puffs
+  10y 30kg           id=salbutamol_inhaler_asthma_attack status=Provisional | Fixed dose (not weight-based): Puffs of a 100 microgram/puff inhaler, through a spacer (face mask on the spacer under 3 years, MSF). All sources shown: MSF: 2 to 10 puffs
+  15y 50kg           id=salbutamol_inhaler_asthma_attack status=Provisional | Fixed dose (not weight-based): Puffs of a 100 microgram/puff inhaler, through a spacer (face mask on the spacer under 3 years, MSF). All sources shown: MSF: 2 to 10 puffs
+  adult 70kg         id=salbutamol_inhaler_asthma_attack status=Provisional | Fixed dose (not weight-based): Puffs of a 100 microgram/puff inhaler, through a spacer (face mask on the spacer under 3 years, MSF). All sources shown: MSF: 2 to 10 puffs
+  pregnant adult     id=salbutamol_inhaler_asthma_attack status=Provisional | Fixed dose (not weight-based): Puffs of a 100 microgram/puff inhaler, through a spacer (face mask on the spacer under 3 years, MSF). All sources shown: MSF: 2 to 10 puffs
+
+=== salbutamol_nebulised_asthma_under5 (salbutamol) status=Provisional
+  newborn 0.02y 3kg  REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg            id=salbutamol_nebulised_asthma_under5 status=Provisional | Fixed dose (not weight-based): Under 5 years: salbutamol 2.5 mg (1.25 ml) with ipratropium 0.25 mg (1 ml) by nebuliser every 20 minutes for the first hour (MSF); later ev
+  5y 18kg            REFUSED: Not covered above age 4.99 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['salbutamol_nebulised_asthma_5to11']
+  10y 30kg           REFUSED: Not covered above age 4.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['salbutamol_nebulised_asthma_5to11']
+  15y 50kg           REFUSED: Not covered above age 4.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['salbutamol_nebulised_asthma_12plus']
+  adult 70kg         REFUSED: Not covered above age 4.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['salbutamol_nebulised_asthma_12plus']
+  pregnant adult     REFUSED: Not covered above age 4.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['salbutamol_nebulised_asthma_12plus']
+
+=== salbutamol_nebulised_asthma_5to11 (salbutamol) status=Verified
+  newborn 0.02y 3kg  REFUSED: Not covered under age 5 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg            REFUSED: Not covered under age 5 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['salbutamol_nebulised_asthma_under5']
+  5y 18kg            id=salbutamol_nebulised_asthma_5to11 status=Verified | Fixed dose (not weight-based): Age 5 to 11: salbutamol 2.5 to 5 mg (1.25 to 2.5 ml) with ipratropium 0.5 mg (2 ml) by nebuliser every 20 minutes for the first hour (MSF);
+  10y 30kg           id=salbutamol_nebulised_asthma_5to11 status=Verified | Fixed dose (not weight-based): Age 5 to 11: salbutamol 2.5 to 5 mg (1.25 to 2.5 ml) with ipratropium 0.5 mg (2 ml) by nebuliser every 20 minutes for the first hour (MSF);
+  15y 50kg           REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['salbutamol_nebulised_asthma_12plus']
+  adult 70kg         REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['salbutamol_nebulised_asthma_12plus']
+  pregnant adult     REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['salbutamol_nebulised_asthma_12plus']
+
+=== salbutamol_nebulised_asthma_12plus (salbutamol) status=Provisional
+  newborn 0.02y 3kg  REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg            REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['salbutamol_nebulised_asthma_under5']
+  5y 18kg            REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['salbutamol_nebulised_asthma_5to11']
+  10y 30kg           REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['salbutamol_nebulised_asthma_5to11']
+  15y 50kg           id=salbutamol_nebulised_asthma_12plus status=Provisional | Fixed dose (not weight-based): Age 12 and over and adults: salbutamol 5 mg (2.5 ml) with ipratropium 0.5 mg (2 ml) by nebuliser every 20 minutes for the first hour (MSF);
+  adult 70kg         id=salbutamol_nebulised_asthma_12plus status=Provisional | Fixed dose (not weight-based): Age 12 and over and adults: salbutamol 5 mg (2.5 ml) with ipratropium 0.5 mg (2 ml) by nebuliser every 20 minutes for the first hour (MSF);
+  pregnant adult     id=salbutamol_nebulised_asthma_12plus status=Provisional | Fixed dose (not weight-based): Age 12 and over and adults: salbutamol 5 mg (2.5 ml) with ipratropium 0.5 mg (2 ml) by nebuliser every 20 minutes for the first hour (MSF);
+
+=== prednisolone_asthma_attack_under2 (prednisolone) status=Provisional
+  newborn 0.02y 3kg  REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg            id=prednisolone_asthma_attack_under2 status=Provisional | Fixed dose (not weight-based): Under 2 years: 10 mg prednisolone (BTS/SIGN), once daily; up to 3 days usually enough. | other: MSF dose, severe attack (no age given), or a ; Child already on maintenance steroid tablets 
+  5y 18kg            REFUSED: Not covered above age 1.99 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['prednisolone_asthma_attack_2to5']
+  10y 30kg           REFUSED: Not covered above age 1.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['prednisolone_asthma_attack_6plus']
+  15y 50kg           REFUSED: Not covered above age 1.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['prednisolone_asthma_attack_6plus']
+  adult 70kg         REFUSED: Not covered above age 1.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['prednisolone_asthma_attack_6plus']
+  pregnant adult     REFUSED: Not covered above age 1.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['prednisolone_asthma_attack_6plus']
+
+=== prednisolone_asthma_attack_2to5 (prednisolone) status=Provisional
+  newborn 0.02y 3kg  REFUSED: Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg            REFUSED: Not covered under age 2 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['prednisolone_asthma_attack_under2']
+  5y 18kg            id=prednisolone_asthma_attack_2to5 status=Provisional | Fixed dose (not weight-based): Age 2 to 5: 20 mg prednisolone (BTS/SIGN), once daily; up to 3 days usually enough. | other: MSF dose, severe attack (no age given), or a ; Child already on maintenance steroid tablets 
+  10y 30kg           REFUSED: Not covered above age 5.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['prednisolone_asthma_attack_6plus']
+  15y 50kg           REFUSED: Not covered above age 5.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['prednisolone_asthma_attack_6plus']
+  adult 70kg         REFUSED: Not covered above age 5.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['prednisolone_asthma_attack_6plus']
+  pregnant adult     REFUSED: Not covered above age 5.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['prednisolone_asthma_attack_6plus']
+
+=== prednisolone_asthma_attack_6plus (prednisolone) status=Provisional
+  newborn 0.02y 3kg  REFUSED: Not covered under age 6 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg            REFUSED: Not covered under age 6 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['prednisolone_asthma_attack_under2']
+  5y 18kg            REFUSED: Not covered under age 6 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['prednisolone_asthma_attack_2to5']
+  10y 30kg           id=prednisolone_asthma_attack_6plus status=Provisional | 1-2 mg/kg x 30 kg = 30-60 mg per dose; capped at the maximum single dose of 50 mg; 50 mg x 1 doses a day = 50 mg a day | other: BTS/SIGN fixed dose, child older than five ye; Child already on maintenance steroid tablets 
+  15y 50kg           id=prednisolone_asthma_attack_6plus status=Provisional | 1-2 mg/kg x 50 kg = 50-100 mg per dose; capped at the maximum single dose of 50 mg; 50 mg x 1 doses a day = 50 mg a day | other: BTS/SIGN fixed dose, child older than five ye; Child already on maintenance steroid tablets 
+  adult 70kg         id=prednisolone_asthma_attack_6plus status=Provisional | 1-2 mg/kg x 70 kg = 70-140 mg per dose; capped at the maximum single dose of 50 mg; 50 mg x 1 doses a day = 50 mg a day | other: BTS/SIGN fixed dose, child older than five ye (n/a); Child already on maintenance steroid tablets 
+  pregnant adult     id=prednisolone_asthma_attack_6plus status=Provisional | 1-2 mg/kg x 70 kg = 70-140 mg per dose; capped at the maximum single dose of 50 mg; 50 mg x 1 doses a day = 50 mg a day | other: BTS/SIGN fixed dose, child older than five ye (n/a); Child already on maintenance steroid tablets 
+
+=== dexamethasone_asthma_attack_child (dexamethasone) status=Provisional
+  newborn 0.02y 3kg  REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg            id=dexamethasone_asthma_attack_child status=Provisional | 0.15-0.6 mg/kg x 10 kg = 1.5-6 mg per dose; 6 mg x 1 doses a day = 6 mg a day
+  5y 18kg            id=dexamethasone_asthma_attack_child status=Provisional | 0.15-0.6 mg/kg x 18 kg = 2.7-10.8 mg per dose; 10.8 mg x 1 doses a day = 10.8 mg a day
+  10y 30kg           id=dexamethasone_asthma_attack_child status=Provisional | 0.15-0.6 mg/kg x 30 kg = 4.5-18 mg per dose; capped at the maximum single dose of 16 mg; 16 mg x 1 doses a day = 16 mg a day
+  15y 50kg           REFUSED: Not covered above age 11.99 years (person is 15). No vetted dose covers this person; get help.
+  adult 70kg         REFUSED: Not covered above age 11.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult     REFUSED: Not covered above age 11.99 years (person is 30). No vetted dose covers this person; get help.
+
+=== dexamethasone_croup (dexamethasone) status=Provisional
+  newborn 0.02y 3kg  REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg            id=dexamethasone_croup status=Provisional | 0.15-0.15 mg/kg x 10 kg = 1.5-1.5 mg per dose; 1.5 mg x 2 doses a day = 3 mg a day | other: Higher trial dose 0.6 mg/kg (BMJ Clinical Evi
+  5y 18kg            id=dexamethasone_croup status=Provisional | 0.15-0.15 mg/kg x 18 kg = 2.7-2.7 mg per dose; 2.7 mg x 2 doses a day = 5.4 mg a day | other: Higher trial dose 0.6 mg/kg (BMJ Clinical Evi
+  10y 30kg           id=dexamethasone_croup status=Provisional | 0.15-0.15 mg/kg x 30 kg = 4.5-4.5 mg per dose; 4.5 mg x 2 doses a day = 9 mg a day | other: Higher trial dose 0.6 mg/kg (BMJ Clinical Evi
+  15y 50kg           REFUSED: Not covered above age 12 years (person is 15). No vetted dose covers this person; get help.
+  adult 70kg         REFUSED: Not covered above age 12 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult     REFUSED: Not covered above age 12 years (person is 30). No vetted dose covers this person; get help.
+
+=== prednisolone_croup (prednisolone) status=Provisional
+  newborn 0.02y 3kg  REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg            id=prednisolone_croup status=Provisional | 1-1 mg/kg x 10 kg = 10-10 mg per dose; 10 mg x 1 doses a day = 10 mg a day
+  5y 18kg            id=prednisolone_croup status=Provisional | 1-1 mg/kg x 18 kg = 18-18 mg per dose; 18 mg x 1 doses a day = 18 mg a day
+  10y 30kg           id=prednisolone_croup status=Provisional | 1-1 mg/kg x 30 kg = 30-30 mg per dose; 30 mg x 1 doses a day = 30 mg a day
+  15y 50kg           REFUSED: Not covered above age 12 years (person is 15). No vetted dose covers this person; get help.
+  adult 70kg         REFUSED: Not covered above age 12 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult     REFUSED: Not covered above age 12 years (person is 30). No vetted dose covers this person; get help.
+
+=== cetirizine_allergy_2to5 (cetirizine) status=Provisional
+  newborn 0.02y 3kg  REFUSED: Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg            REFUSED: Not covered under age 2 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg            id=cetirizine_allergy_2to5 status=Provisional | Fixed dose (not weight-based): Age 2 to 5: 5 mg a day of 5 mg/5 ml liquid: either 5 ml once daily or 2.5 ml twice daily (SmPC). NHS: liquid for 2 years and over, dose fro
+  10y 30kg           REFUSED: Not covered above age 5.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cetirizine_allergy_6to11']
+  15y 50kg           REFUSED: Not covered above age 5.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cetirizine_allergy_12plus']
+  adult 70kg         REFUSED: Not covered above age 5.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cetirizine_allergy_12plus']
+  pregnant adult     REFUSED: Not covered above age 5.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cetirizine_allergy_12plus']
+
+=== cetirizine_allergy_6to11 (cetirizine) status=Verified
+  newborn 0.02y 3kg  REFUSED: Not covered under age 6 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg            REFUSED: Not covered under age 6 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg            REFUSED: Not covered under age 6 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cetirizine_allergy_2to5']
+  10y 30kg           id=cetirizine_allergy_6to11 status=Verified | Fixed dose (not weight-based): Age 6 to 11: half a 10 mg tablet (5 mg) twice a day (NHS); or 5 ml of 5 mg/5 ml twice daily or 10 ml once daily (SmPC).
+  15y 50kg           REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cetirizine_allergy_12plus']
+  adult 70kg         REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cetirizine_allergy_12plus']
+  pregnant adult     REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cetirizine_allergy_12plus']
+
+=== cetirizine_allergy_12plus (cetirizine) status=Verified
+  newborn 0.02y 3kg  REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg            REFUSED: Not covered under age 12 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg            REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cetirizine_allergy_2to5']
+  10y 30kg           REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cetirizine_allergy_6to11']
+  15y 50kg           id=cetirizine_allergy_12plus status=Verified | Fixed dose (not weight-based): 12 and over and adults: 10 mg (1 tablet, or 10 ml of 5 mg/5 ml) once a day (NHS, SmPC).
+  adult 70kg         id=cetirizine_allergy_12plus status=Verified | Fixed dose (not weight-based): 12 and over and adults: 10 mg (1 tablet, or 10 ml of 5 mg/5 ml) once a day (NHS, SmPC).
+  pregnant adult     id=cetirizine_allergy_12plus status=Verified | Fixed dose (not weight-based): 12 and over and adults: 10 mg (1 tablet, or 10 ml of 5 mg/5 ml) once a day (NHS, SmPC).
+
+=== diphenhydramine_allergy_6to11 (diphenhydramine) status=Provisional
+  newborn 0.02y 3kg  REFUSED: Not covered under age 6 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg            REFUSED: Not covered under age 6 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg            REFUSED: Not covered under age 6 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg           id=diphenhydramine_allergy_6to11 status=Provisional | Fixed dose (not weight-based): Age 6 to under 12: 1 tablet of 25 mg (tablet labels), or 5 to 10 ml of 12.5 mg/5 ml liquid (12.5 to 25 mg; liquid label), every 4 to 6 hour
+  15y 50kg           REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['diphenhydramine_allergy_12plus']
+  adult 70kg         REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['diphenhydramine_allergy_12plus']
+  pregnant adult     REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['diphenhydramine_allergy_12plus']
+
+=== diphenhydramine_allergy_12plus (diphenhydramine) status=Provisional
+  newborn 0.02y 3kg  REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg            REFUSED: Not covered under age 12 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg            REFUSED: Not covered under age 12 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg           REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['diphenhydramine_allergy_6to11']
+  15y 50kg           id=diphenhydramine_allergy_12plus status=Provisional | Fixed dose (not weight-based): 12 and over and adults: 1 to 2 tablets of 25 mg (25 to 50 mg) every 4 to 6 hours, no more than 6 times in 24 hours (tablet labels).
+  adult 70kg         id=diphenhydramine_allergy_12plus status=Provisional | Fixed dose (not weight-based): 12 and over and adults: 1 to 2 tablets of 25 mg (25 to 50 mg) every 4 to 6 hours, no more than 6 times in 24 hours (tablet labels).
+  pregnant adult     id=diphenhydramine_allergy_12plus status=Provisional | Fixed dose (not weight-based): 12 and over and adults: 1 to 2 tablets of 25 mg (25 to 50 mg) every 4 to 6 hours, no more than 6 times in 24 hours (tablet labels).
+
+=== levonorgestrel_emergency_contraception (levonorgestrel) status=Provisional
+  newborn 0.02y 3kg  REFUSED: Not covered under age 16 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg            REFUSED: Not covered under age 16 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg            REFUSED: Not covered under age 16 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg           id=levonorgestrel_emergency_contraception status=Provisional |  | other: Girl 10 to under 16 (WHO SmPC: only with medi | MAIN WITHHELD
+  15y 50kg           id=levonorgestrel_emergency_contraception status=Provisional |  | other: Girl 10 to under 16 (WHO SmPC: only with medi | MAIN WITHHELD
+  adult 70kg         id=levonorgestrel_emergency_contraception status=Provisional | Fixed dose (not weight-based): One 1.5 mg tablet once, as soon as possible: WHO SmPC preferably within 12 hours and no later than 72 hours; Plan B US label within 72 hour | other: Taking enzyme-inducing medicines: double dose; Girl 10 to under 16 (WHO SmPC: only with medi (n/a)
+  pregnant adult     id=levonorgestrel_emergency_contraception status=Provisional | Fixed dose (not weight-based): One 1.5 mg tablet once, as soon as possible: WHO SmPC preferably within 12 hours and no later than 72 hours; Plan B US label within 72 hour | other: Taking enzyme-inducing medicines: double dose; Girl 10 to under 16 (WHO SmPC: only with medi (n/a) | PREGNANCY WARNING
+
+=== methylergometrine_pph (methylergometrine) status=Verified
+  newborn 0.02y 3kg  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  1y 10kg            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  5y 18kg            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  10y 30kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  15y 50kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  adult 70kg         REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  pregnant adult     id=methylergometrine_pph status=Verified | Fixed dose (not weight-based): Woman after birth: 0.2 mg (1 ml ampoule of 0.2 mg/ml) IM, every 2 to 4 hours if necessary (MSF; FDA Methergine label "may be repeated every | other: Tablets, after birth (puerperium) - FDA Methe
+
+=== ergometrine_pph (ergometrine) status=Provisional
+  newborn 0.02y 3kg  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  1y 10kg            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  5y 18kg            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  10y 30kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  15y 50kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  adult 70kg         REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  pregnant adult     id=ergometrine_pph status=Provisional | Fixed dose (not weight-based): All sources shown: WHO card escalation: Ergometrine 200 micrograms IV or IM. SmPC: 200 to 500 micrograms IM (IM recommended); IV 250 to 500 | other: Prevention at birth, third stage of labour (d
+
+=== carbetocin_pph_prevention (carbetocin) status=Verified
+  newborn 0.02y 3kg  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  1y 10kg            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  5y 18kg            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  10y 30kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  15y 50kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  adult 70kg         REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  pregnant adult     id=carbetocin_pph_prevention status=Verified | Fixed dose (not weight-based): Woman just after birth: carbetocin 100 micrograms IM or IV, within 1 minute of birth (WHO card); SmPC: 100 micrograms (1 ml) once, only aft
+
+=== honey_button_battery (honey) status=Verified
+  newborn 0.02y 3kg  REFUSED: Not covered under age 1 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg            id=honey_button_battery status=Verified | Fixed dose (not weight-based): 10 mL (2 teaspoons) of honey by mouth every 10 minutes, up to 6 doses (NCPC; CMAJ 10 mL every 10 minutes up to 6 doses, "children older tha
+  5y 18kg            id=honey_button_battery status=Verified | Fixed dose (not weight-based): 10 mL (2 teaspoons) of honey by mouth every 10 minutes, up to 6 doses (NCPC; CMAJ 10 mL every 10 minutes up to 6 doses, "children older tha
+  10y 30kg           id=honey_button_battery status=Verified | Fixed dose (not weight-based): 10 mL (2 teaspoons) of honey by mouth every 10 minutes, up to 6 doses (NCPC; CMAJ 10 mL every 10 minutes up to 6 doses, "children older tha
+  15y 50kg           id=honey_button_battery status=Verified | Fixed dose (not weight-based): 10 mL (2 teaspoons) of honey by mouth every 10 minutes, up to 6 doses (NCPC; CMAJ 10 mL every 10 minutes up to 6 doses, "children older tha
+  adult 70kg         id=honey_button_battery status=Verified | Fixed dose (not weight-based): 10 mL (2 teaspoons) of honey by mouth every 10 minutes, up to 6 doses (NCPC; CMAJ 10 mL every 10 minutes up to 6 doses, "children older tha
+  pregnant adult     id=honey_button_battery status=Verified | Fixed dose (not weight-based): 10 mL (2 teaspoons) of honey by mouth every 10 minutes, up to 6 doses (NCPC; CMAJ 10 mL every 10 minutes up to 6 doses, "children older tha
+
+=== tetanus_vaccine_wound_under7 (tetanus vaccine) status=Verified
+  newborn 0.02y 3kg  REFUSED: Not covered under age 0.12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg            id=tetanus_vaccine_wound_under7 status=Verified | Fixed dose (not weight-based): One dose of DTaP (child under 7, CDC) or DTP-containing vaccine (MSF), 0.5 ml IM (MSF; Infanrix FDA label "Each dose is 0.5 mL"), if the wo
+  5y 18kg            id=tetanus_vaccine_wound_under7 status=Verified | Fixed dose (not weight-based): One dose of DTaP (child under 7, CDC) or DTP-containing vaccine (MSF), 0.5 ml IM (MSF; Infanrix FDA label "Each dose is 0.5 mL"), if the wo
+  10y 30kg           REFUSED: Not covered above age 6.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['tetanus_vaccine_wound_7plus']
+  15y 50kg           REFUSED: Not covered above age 6.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['tetanus_vaccine_wound_7plus']
+  adult 70kg         REFUSED: Not covered above age 6.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['tetanus_vaccine_wound_7plus']
+  pregnant adult     REFUSED: Not covered above age 6.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['tetanus_vaccine_wound_7plus']
+
+=== tetanus_vaccine_wound_7plus (tetanus vaccine) status=Verified
+  newborn 0.02y 3kg  REFUSED: Not covered under age 7 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg            REFUSED: Not covered under age 7 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['tetanus_vaccine_wound_under7']
+  5y 18kg            REFUSED: Not covered under age 7 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['tetanus_vaccine_wound_under7']
+  10y 30kg           id=tetanus_vaccine_wound_7plus status=Verified | Fixed dose (not weight-based): One dose of Tdap (preferred, especially 11+ with no Tdap before) or Td (CDC), 0.5 ml IM (MSF; Boostrix FDA label), if the wound rule says s
+  15y 50kg           id=tetanus_vaccine_wound_7plus status=Verified | Fixed dose (not weight-based): One dose of Tdap (preferred, especially 11+ with no Tdap before) or Td (CDC), 0.5 ml IM (MSF; Boostrix FDA label), if the wound rule says s
+  adult 70kg         id=tetanus_vaccine_wound_7plus status=Verified | Fixed dose (not weight-based): One dose of Tdap (preferred, especially 11+ with no Tdap before) or Td (CDC), 0.5 ml IM (MSF; Boostrix FDA label), if the wound rule says s
+  pregnant adult     id=tetanus_vaccine_wound_7plus status=Verified | Fixed dose (not weight-based): One dose of Tdap (preferred, especially 11+ with no Tdap before) or Td (CDC), 0.5 ml IM (MSF; Boostrix FDA label), if the wound rule says s
+
+=== glucagon_severe_hypo_under20kg (glucagon) status=Verified
+  newborn 0.02y 3kg  REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg            id=glucagon_severe_hypo_under20kg status=Verified | Fixed dose (not weight-based): Child under 20 kg: 0.5 mg (0.5 mL) SC or IM into upper arm, thigh or buttock; repeat 0.5 mg once after 15 minutes if no response (both labe | other: Weight-based dose (Mylan label)
+  5y 18kg            id=glucagon_severe_hypo_under20kg status=Verified | Fixed dose (not weight-based): Child under 20 kg: 0.5 mg (0.5 mL) SC or IM into upper arm, thigh or buttock; repeat 0.5 mg once after 15 minutes if no response (both labe | other: Weight-based dose (Mylan label)
+  10y 30kg           REFUSED: Only covers weight under 20 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['glucagon_severe_hypo_25kg_adult']
+  15y 50kg           REFUSED: Only covers weight under 20 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['glucagon_severe_hypo_25kg_adult']
+  adult 70kg         REFUSED: Only covers weight under 20 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['glucagon_severe_hypo_25kg_adult']
+  pregnant adult     REFUSED: Only covers weight under 20 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['glucagon_severe_hypo_25kg_adult']
+
+=== glucagon_severe_hypo_20to25kg (glucagon) status=Provisional
+  newborn 0.02y 3kg  REFUSED: Not covered under 20 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y 10kg            REFUSED: Not covered under 20 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['glucagon_severe_hypo_under20kg']
+  5y 18kg            REFUSED: Not covered under 20 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['glucagon_severe_hypo_under20kg']
+  10y 30kg           REFUSED: Only covers weight under 25 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['glucagon_severe_hypo_25kg_adult']
+  15y 50kg           REFUSED: Only covers weight under 25 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['glucagon_severe_hypo_25kg_adult']
+  adult 70kg         REFUSED: Only covers weight under 25 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['glucagon_severe_hypo_25kg_adult']
+  pregnant adult     REFUSED: Only covers weight under 25 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['glucagon_severe_hypo_25kg_adult']
+
+=== glucagon_severe_hypo_25kg_adult (glucagon) status=Verified
+  newborn 0.02y 3kg  REFUSED: Not covered under 25 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y 10kg            REFUSED: Not covered under 25 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['glucagon_severe_hypo_under20kg']
+  5y 18kg            REFUSED: Not covered under 25 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['glucagon_severe_hypo_under20kg']
+  10y 30kg           id=glucagon_severe_hypo_25kg_adult status=Verified | Fixed dose (not weight-based): 25 kg and over and adults: 1 mg (1 mL) SC or IM into upper arm, thigh or buttock (both labels); repeat 1 mg once after 15 minutes if no res
+  15y 50kg           id=glucagon_severe_hypo_25kg_adult status=Verified | Fixed dose (not weight-based): 25 kg and over and adults: 1 mg (1 mL) SC or IM into upper arm, thigh or buttock (both labels); repeat 1 mg once after 15 minutes if no res
+  adult 70kg         id=glucagon_severe_hypo_25kg_adult status=Verified | Fixed dose (not weight-based): 25 kg and over and adults: 1 mg (1 mL) SC or IM into upper arm, thigh or buttock (both labels); repeat 1 mg once after 15 minutes if no res
+  pregnant adult     id=glucagon_severe_hypo_25kg_adult status=Verified | Fixed dose (not weight-based): 25 kg and over and adults: 1 mg (1 mL) SC or IM into upper arm, thigh or buttock (both labels); repeat 1 mg once after 15 minutes if no res
+
+EXTRA: glucagon weight edges (age 8)
+  19.9 id=glucagon_severe_hypo_under20kg status=Verified | Fixed dose (not weight-based): Child under 20 kg: 0.5 mg (0.5 mL) SC or IM into upper arm, thigh or buttock; repeat 0.5 mg once after 15 minutes if no response (both labe | other: Weight-based dose (Mylan label)
+  20 id=glucagon_severe_hypo_20to25kg status=Provisional | Fixed dose (not weight-based): Labels disagree for 20 to under 25 kg: Fresenius label 0.5 mg (0.5 mL) (under 25 kg); Mylan label 1 mg (1 mL) (20 kg or more). Same use and
+  24.9 id=glucagon_severe_hypo_20to25kg status=Provisional | Fixed dose (not weight-based): Labels disagree for 20 to under 25 kg: Fresenius label 0.5 mg (0.5 mL) (under 25 kg); Mylan label 1 mg (1 mL) (20 kg or more). Same use and
+  25 id=glucagon_severe_hypo_25kg_adult status=Verified | Fixed dose (not weight-based): 25 kg and over and adults: 1 mg (1 mL) SC or IM into upper arm, thigh or buttock (both labels); repeat 1 mg once after 15 minutes if no res
+  26 id=glucagon_severe_hypo_25kg_adult status=Verified | Fixed dose (not weight-based): 25 kg and over and adults: 1 mg (1 mL) SC or IM into upper arm, thigh or buttock (both labels); repeat 1 mg once after 15 minutes if no res
+
+EXTRA: levonorgestrel age edges
+  9.9 30 REFUSED: Not covered under age 16 years (person is 9.9). No vetted dose covers this person; get help.
+  10 30 id=levonorgestrel_emergency_contraception status=Provisional |  | other: Girl 10 to under 16 (WHO SmPC: only with medi | MAIN WITHHELD
+  15.9 50 id=levonorgestrel_emergency_contraception status=Provisional |  | other: Girl 10 to under 16 (WHO SmPC: only with medi | MAIN WITHHELD
+  16 55 id=levonorgestrel_emergency_contraception status=Provisional | Fixed dose (not weight-based): One 1.5 mg tablet once, as soon as possible: WHO SmPC preferably within 12 hours and no later than 72 hours; Plan B US label within 72 hour | other: Taking enzyme-inducing medicines: double dose; Girl 10 to under 16 (WHO SmPC: only with medi (n/a)
+
+EXTRA: tetanus vaccine under7 at 0.11 y / 0.115 y / 0.2 y (5 kg)
+  0.11 REFUSED: Not covered under age 0.12 years (person is 0.11). No vetted dose covers this person; get help.
+  0.115 id=tetanus_vaccine_wound_under7 status=Verified | Fixed dose (not weight-based): One dose of DTaP (child under 7, CDC) or DTP-containing vaccine (MSF), 0.5 ml IM (MSF; Infanrix FDA label "Each dose is 0.5 mL"), if the wo
+  0.2 id=tetanus_vaccine_wound_under7 status=Verified | Fixed dose (not weight-based): One dose of DTaP (child under 7, CDC) or DTP-containing vaccine (MSF), 0.5 ml IM (MSF; Infanrix FDA label "Each dose is 0.5 mL"), if the wo
+
+EXTRA: PPH drugs not pregnant=True, adult
+  methylergometrine REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  ergometrine REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  carbetocin REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
