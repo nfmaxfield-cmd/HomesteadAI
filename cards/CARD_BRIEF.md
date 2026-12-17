@@ -1,0 +1,24 @@
+# Card brief (rebuild, from 2026-12-17)
+
+Read /home/claude/homesteadai/CLAUDE.md first: its card format, status rules, owner rules, library limits and web rules all apply.
+
+## Writer job
+- Write each assigned card to cards/<batch>/<ID>.md. Line 1: `CARD | <ID> | <title> | status Unverified`.
+- Row details: the batch input .psv (Domain, Subcategory, Covers, Priority, Best source, Notes). Best source is a starting point, not a limit.
+- Shape of a good card (about 30-70 records): ASKS (questions a family would ask that this card answers), the PRIMARY method and the BACKUP, FACT/STEP records with planning numbers, WARN/STOP/DONT for every danger, NEED (gear and supplies), DECIDE (choices with the rule for choosing), EXAMPLE (a worked example), GAP (what no opened source covers), SEE (related cards by ID or topic), SRC list ([1], [2] ... with title, publisher, year, URL, tier).
+- Tiers: 1 = government, WHO/MSF, university extension, peer-reviewed; 2 = established professional bodies, manufacturers' manuals, recognised field manuals; 3 = everything else (lead only, never sole support).
+- Every number and every STOP/DONT must cite a source you opened, with the figure as printed. Your own reasoning is labelled "writer adaptation".
+- Sources disagree: show both; name the stricter one ONLY for the same use and same quantity.
+- Medicines: the dose table is being rebuilt. Write `TOOL | drug_dose | <medicine>, <use> | dose from the table only` and never a dose number on the card.
+- "(Regional)" rows: cover US and Canadian regions; where rules differ by state/province say so.
+- Realism: this is for a family on an off-grid homestead after a rule-of-law breakdown. Say what actually feeds, protects or heals them, and what is marginal.
+- Library limits: no weapon-making, explosives, illegal modification, traps meant to injure people, reloading load data, powder or primers. Community defence = organisation, communication, de-escalation and law only.
+
+## Web
+WebSearch first, then fetch the URL exactly as the search returned it. Approved domains only (cards/approved_sites.txt, subdomains of an approved domain count). For any needed but unapproved site, append `<batch> | <ID> | <domain> | <url> | <why>` to cards/needs_approval.txt and move on. Never curl. Stay within your search budget; fetches of URLs you already have are free.
+
+## Output and backup
+Append one line per card to cards/<batch>/writer_log.psv: ID|records|main sources|key GAPs|searches used. When done: `git -C /home/claude/homesteadai pull --rebase -q`, add your files, commit (message ending with the two lines below) and `git -C /home/claude/homesteadai -c push.negotiate=true push origin main`. If the push is rejected, pull --rebase and push again.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01SeLcg2StFEYaroRb5RhRb5
