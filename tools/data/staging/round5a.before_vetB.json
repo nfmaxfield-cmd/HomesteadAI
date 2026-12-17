@@ -1,0 +1,4006 @@
+[
+ {
+  "id": "ciprofloxacin_shigellosis",
+  "name": "Ciprofloxacin",
+  "alternative_names": [
+   "Cipro",
+   "Ciproxin"
+  ],
+  "route": "oral",
+  "indication": "shigellosis (bloody diarrhoea; bacillary dysentery): child 1 month to 17 years",
+  "dose_mg_per_kg": [
+   15,
+   15
+  ],
+  "frequency": "2 times daily",
+  "max_single_dose_mg": 500,
+  "max_daily_mg": 1000,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "3 days",
+  "strengths": [
+   "250 mg and 500 mg tablets",
+   "oral suspension"
+  ],
+  "contraindications": [
+   "Previous allergy or serious side effect (e.g. tendon inflammation or rupture) from any fluoroquinolone (MSF).",
+   "Pregnancy: MSF EssDr - reserved for severe infections when there is no alternative; MSF shigellosis page - avoid in pregnant women, but may be used if ceftriaxone is not available; Merck (cholera) - single 1 g dose given 'including pregnant patients'."
+  ],
+  "warnings": [
+   "Caution: epilepsy, older people, high blood pressure, heart disease; halve the dose in kidney impairment (MSF).",
+   "Do not combine with QT-prolonging medicines (amiodarone, chloroquine, co-artemether, fluconazole, haloperidol, mefloquine, ondansetron, pentamidine, quinine) (MSF).",
+   "Take 2 h before or 4 h after antacids; 2 h apart from iron, calcium, zinc (MSF). Drink plenty of fluid (MSF).",
+   "Stop if allergic reaction, severe nerve effects, joint/muscle pain or tendon pain (MSF).",
+   "Breast-feeding: no contra-indication (MSF).",
+   "Severe illness or cannot swallow: ceftriaxone IM 3 days instead (MSF; see ceftriaxone_severe_child). No better after 48 h: MSF second line azithromycin or cefixime 5 days; no better 48 h after that: treat for amoebiasis (metronidazole_amoebic).",
+   "Never give loperamide or other anti-diarrhoeal medicines; opioid painkillers are contra-indicated (MSF). Give ORS; zinc for children under 5 (MSF)."
+  ],
+  "seek_help": [
+   "Very ill, unable to drink, signs of severe dehydration, or no better after 48 hours: get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, CIPROFLOXACIN oral (last updated Sept 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/ciprofloxacin-oral-16683360.html",
+    "quote": "Shigellosis: Child 1 month and over: 15 mg/kg (max. 500 mg) 2 times daily; Adult: 500 mg 2 times daily; 3 days. Pregnancy: reserved for severe infections when there is no therapeutic alternative. Breast-feeding: no contra-indication [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Clinical guidelines, Shigellosis (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/shigellosis-16689596.html",
+    "quote": "ciprofloxacin PO for 3 days: Children: 15 mg/kg 2 times daily (max. 1 g daily); Adults: 500 mg 2 times daily. Ciprofloxacin should be avoided in pregnant women ... including ciprofloxacin if necessary [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book of Hospital Care for Children, 2nd ed. 2013 (NCBI Bookshelf PDF), p.144 dysentery",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
+    "quote": "Give ciprofloxacin at 15 mg/kg twice a day for 3 days if antibiotic sensitivity is unknown. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Dose agrees: MSF and WHO 15 mg/kg twice daily for 3 days. Maximum: MSF EssDr 500 mg per dose, MSF CG 1 g daily (consistent); WHO gives no maximum."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Verified: 15 mg/kg x2 x3 days from MSF and WHO (two publishers). Max 500 mg/1 g is MSF only.",
+   "max_age 17.99 is a writer choice (MSF says 'children'/'adults' without an age); adult entry starts at 18. A design of experiment would not help; a source age would.",
+   "MSF ciprofloxacin oral page came from a stored copy dated 2026-10-26.",
+   "Vetter A: avoid_in_pregnancy set to match siblings; basis = writer-recorded MSF shigellosis wording 'Ciprofloxacin should be avoided in pregnant women' (calculator warns, still gives dose). Not re-opened by vetter A."
+  ],
+  "doses_per_day": [
+   2,
+   2
+  ],
+  "avoid_in_pregnancy": true
+ },
+ {
+  "id": "ciprofloxacin_shigellosis_adult",
+  "name": "Ciprofloxacin",
+  "alternative_names": [
+   "Cipro",
+   "Ciproxin"
+  ],
+  "route": "oral",
+  "indication": "shigellosis (bloody diarrhoea; bacillary dysentery): adults",
+  "dose_mg_per_kg": null,
+  "frequency": "2 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 500,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 500 mg 2 times daily for 3 days (MSF).",
+  "duration": "3 days",
+  "strengths": [
+   "250 mg and 500 mg tablets"
+  ],
+  "contraindications": [
+   "Previous allergy or serious side effect (e.g. tendon inflammation or rupture) from any fluoroquinolone (MSF).",
+   "Pregnancy: MSF EssDr - reserved for severe infections when there is no alternative; MSF shigellosis page - avoid in pregnant women, but may be used if ceftriaxone is not available; Merck (cholera) - single 1 g dose given 'including pregnant patients'."
+  ],
+  "warnings": [
+   "Caution: epilepsy, older people, high blood pressure, heart disease; halve the dose in kidney impairment (MSF).",
+   "Do not combine with QT-prolonging medicines (amiodarone, chloroquine, co-artemether, fluconazole, haloperidol, mefloquine, ondansetron, pentamidine, quinine) (MSF).",
+   "Take 2 h before or 4 h after antacids; 2 h apart from iron, calcium, zinc (MSF). Drink plenty of fluid (MSF).",
+   "Stop if allergic reaction, severe nerve effects, joint/muscle pain or tendon pain (MSF).",
+   "Breast-feeding: no contra-indication (MSF).",
+   "Severe illness or cannot swallow: ceftriaxone 1-2 g once daily for 3 days (MSF; see ceftriaxone_severe_adult). Never give loperamide or anti-diarrhoeals (MSF)."
+  ],
+  "seek_help": [
+   "Very ill or no better after 48 hours: get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, CIPROFLOXACIN oral (last updated Sept 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/ciprofloxacin-oral-16683360.html",
+    "quote": "Shigellosis: Child 1 month and over: 15 mg/kg (max. 500 mg) 2 times daily; Adult: 500 mg 2 times daily; 3 days. Pregnancy: reserved for severe infections when there is no therapeutic alternative. Breast-feeding: no contra-indication [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Clinical guidelines, Shigellosis (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/shigellosis-16689596.html",
+    "quote": "ciprofloxacin PO for 3 days: Children: 15 mg/kg 2 times daily (max. 1 g daily); Adults: 500 mg 2 times daily. Ciprofloxacin should be avoided in pregnant women ... including ciprofloxacin if necessary [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single publisher (two MSF books = one source) -> Provisional."
+  ],
+  "doses_per_day": [
+   2,
+   2
+  ],
+  "avoid_in_pregnancy": true
+ },
+ {
+  "id": "ciprofloxacin_typhoid",
+  "name": "Ciprofloxacin",
+  "alternative_names": [
+   "Cipro",
+   "Ciproxin"
+  ],
+  "route": "oral",
+  "indication": "typhoid fever (enteric fever): child 1 month to 17 years, ONLY where typhoid is known to be fluoroquinolone-sensitive",
+  "dose_mg_per_kg": [
+   15,
+   15
+  ],
+  "frequency": "twice a day",
+  "max_single_dose_mg": 500,
+  "max_daily_mg": 1000,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "7-10 days (WHO)",
+  "strengths": [
+   "250 mg and 500 mg tablets"
+  ],
+  "contraindications": [
+   "Previous allergy or serious side effect (e.g. tendon inflammation or rupture) from any fluoroquinolone (MSF).",
+   "Pregnancy: MSF EssDr - reserved for severe infections when there is no alternative; MSF shigellosis page - avoid in pregnant women, but may be used if ceftriaxone is not available; Merck (cholera) - single 1 g dose given 'including pregnant patients'."
+  ],
+  "warnings": [
+   "Caution: epilepsy, older people, high blood pressure, heart disease; halve the dose in kidney impairment (MSF).",
+   "Do not combine with QT-prolonging medicines (amiodarone, chloroquine, co-artemether, fluconazole, haloperidol, mefloquine, ondansetron, pentamidine, quinine) (MSF).",
+   "Take 2 h before or 4 h after antacids; 2 h apart from iron, calcium, zinc (MSF). Drink plenty of fluid (MSF).",
+   "Stop if allergic reaction, severe nerve effects, joint/muscle pain or tendon pain (MSF).",
+   "Breast-feeding: no contra-indication (MSF).",
+   "RESISTANCE: MSF - fluoroquinolone resistance is endemic in Asia; MSF first line is azithromycin 7 days (azithromycin_typhoid) or cefixime. CDC - most US typhoid strains are not fluoroquinolone-susceptible; do not use fluoroquinolones for empiric treatment.",
+   "Maximum: WHO, MSF typhoid, Merck and CDC print none for typhoid. Cap used here (vetter adaptation): MSF EssDr 15 mg/kg child dosing cap 500 mg per dose. MSF EssDr septicaemia (different use) 15-20 mg/kg, max 750 mg 2 times daily. Merck: fluoroquinolones may be used in children, but caution is required.",
+   "WHO ch.6: poor response after 48 h -> consider drug-resistant typhoid: IV ceftriaxone 80 mg/kg/day, or oral azithromycin 20 mg/kg/day, or another third-generation cephalosporin, for 5-7 days. WHO: any other fluoroquinolone (gatifloxacin, ofloxacin, perfloxacin) can be used instead. Merck: fluoroquinolones 7-10 days; ceftriaxone 14 days."
+  ],
+  "seek_help": [
+   "Severe typhoid (confusion, bowel bleeding, severe belly pain, shock): MSF gives ceftriaxone IV - get help."
+  ],
+  "sources": [
+   {
+    "source": "WHO Pocket Book of Hospital Care for Children, 2nd ed. 2013, p.181 typhoid",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
+    "quote": "Treat with oral ciprofloxacin at 15 mg/kg twice a day or any other fluoroquinolone ... for 7-10 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Clinical guidelines, Enteric (typhoid and paratyphoid) fevers (last updated Mar 2024)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/enteric-typhoid-and-paratyphoid-fevers-16689926.html",
+    "quote": "azithromycin PO for 7 days (including for MDR and XDR cases, and pregnant women): Children: 10 to 20 mg/kg (max. 1 g) once daily; Adults: 500 mg to 1 g once daily or 1 g on D1 then 500 mg once daily. Ciprofloxacin is used as first-line treatment in some countries, however fluoroquinolone resistance is endemic in Asia [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Clinical Guidance for Typhoid Fever and Paratyphoid Fever (last reviewed 16 Dec 2026)",
+    "url": "https://www.cdc.gov/typhoid-fever/hcp/clinical-guidance/",
+    "quote": "Most typhoid/paratyphoid infections diagnosed in the US are caused by strains not susceptible to fluoroquinolones; do not use them for empiric treatment [paraphrase] [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book of Hospital Care for Children 2013, ch.6 typhoid (NCBI HTML)",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch6",
+    "quote": "oral ciprofloxacin 15 mg/kg twice a day, 7-10 days; no maximum, age or weight limit stated [fetch-tool paraphrase]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "Merck Manual Professional, Typhoid Fever (last updated Nov 2024)",
+    "url": "https://merckmanuals.com/professional/infectious-diseases/gram-negative-bacilli/typhoid-fever",
+    "quote": "Fluoroquinolones for 7 to 10 days; Fluoroquinolones may be used in children, but caution is required [fetch-tool short quotes]; no dose given",
+    "tier": 2,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Use itself is disputed: WHO 2013 gives ciprofloxacin first line; MSF 2024 uses azithromycin/cefixime first line because of resistance; CDC says no fluoroquinolones for empiric treatment."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Dose from one source (WHO) -> Provisional. MSF and CDC give no ciprofloxacin typhoid dose.",
+   "Vetter A2 2026-12-17: VETTER ADAPTATION: max 500 mg per dose / 1000 mg a day applied. No typhoid-specific cap is printed on any opened page (WHO ch.6 typhoid, MSF typhoid guideline, Merck typhoid 2024, CDC). The 500 mg cap is read on MSF EssDr ciprofloxacin for its 15 mg/kg child dosing (shigellosis, anthrax: '15 mg/kg (max. 500 mg) 2 times daily'), and MSF's weight table gives 'adults and children 36 kg and over' 500 mg twice daily. MSF's higher cap for a different use (septicaemia 15-20 mg/kg, max 750 mg twice daily) is shown in warnings. Effect: from about 33 kg (vetter arithmetic 500/15) the dose is 500 mg. Vetter B to confirm or reject."
+  ],
+  "doses_per_day": [
+   2,
+   2
+  ],
+  "avoid_in_pregnancy": true
+ },
+ {
+  "id": "azithromycin_typhoid",
+  "name": "Azithromycin",
+  "alternative_names": [
+   "Zithromax"
+  ],
+  "route": "oral",
+  "indication": "typhoid fever (enteric fever), uncomplicated: child 1 month to 17 years",
+  "dose_mg_per_kg": [
+   10,
+   20
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": 1000,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "7 days",
+  "strengths": [
+   "250 mg and 500 mg tablets",
+   "200 mg/5 ml suspension"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "MSF: used for MDR and XDR typhoid and in pregnant women.",
+   "Severe typhoid: start ceftriaxone IV then change to azithromycin to complete at least 7 days (MSF).",
+   "WHO ch.6 (second line after poor response to ciprofloxacin): oral azithromycin 20 mg/kg per day for 5-7 days. MSF first line: 10-20 mg/kg (max 1 g) once daily for 7 days."
+  ],
+  "seek_help": [
+   "Confusion, bowel bleeding, severe belly pain or shock: get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Enteric (typhoid and paratyphoid) fevers (last updated Mar 2024)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/enteric-typhoid-and-paratyphoid-fevers-16689926.html",
+    "quote": "azithromycin PO for 7 days (including for MDR and XDR cases, and pregnant women): Children: 10 to 20 mg/kg (max. 1 g) once daily; Adults: 500 mg to 1 g once daily or 1 g on D1 then 500 mg once daily. Ciprofloxacin is used as first-line treatment in some countries, however fluoroquinolone resistance is endemic in Asia [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source (MSF). min_age 0.083 and max_age 17.99 are writer choices: MSF says 'Children' without an age."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "azithromycin_typhoid_adult",
+  "name": "Azithromycin",
+  "alternative_names": [
+   "Zithromax"
+  ],
+  "route": "oral",
+  "indication": "typhoid fever (enteric fever), uncomplicated: adults incl. pregnancy",
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 500,
+  "adult_dose": null,
+  "fixed_dose": "Adults (also pregnant women): 500 mg to 1 g once daily, or 1 g on day 1 then 500 mg once daily, for 7 days (MSF).",
+  "duration": "7 days",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "In pregnant women severe infection may cause miscarriage, preterm delivery or stillbirth (MSF).",
+   "Merck (fluoroquinolone-resistant strains): azithromycin 1 g orally on day 1, then 500 mg once a day for 6 days \"can be tried\" - same as one MSF option."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Enteric (typhoid and paratyphoid) fevers (last updated Mar 2024)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/enteric-typhoid-and-paratyphoid-fevers-16689926.html",
+    "quote": "azithromycin PO for 7 days (including for MDR and XDR cases, and pregnant women): Children: 10 to 20 mg/kg (max. 1 g) once daily; Adults: 500 mg to 1 g once daily or 1 g on D1 then 500 mg once daily. Ciprofloxacin is used as first-line treatment in some countries, however fluoroquinolone resistance is endemic in Asia [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "Merck Manual Professional, Typhoid Fever (last updated Nov 2024)",
+    "url": "https://merckmanuals.com/professional/infectious-diseases/gram-negative-bacilli/typhoid-fever",
+    "quote": "azithromycin 1 g orally on day 1, then 500 mg once a day for 6 days can be tried [fetch-tool short quote]",
+    "tier": 2,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source (MSF)."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "doxycycline_cholera",
+  "name": "Doxycycline",
+  "alternative_names": [
+   "Vibramycin",
+   "Doxy"
+  ],
+  "route": "oral",
+  "indication": "cholera: child under 12 years, single dose",
+  "dose_mg_per_kg": [
+   2,
+   4
+  ],
+  "frequency": "single dose",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": 11.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "one dose",
+  "strengths": [
+   "100 mg tablet",
+   "oral suspension"
+  ],
+  "contraindications": [
+   "Pregnancy: CDC 2010 lists only azithromycin or erythromycin for pregnant women; MSF prefers azithromycin; Merck says doxycycline is first line 'including pregnant patients'.",
+   "Cross-reference (vetted live entry doxycycline_general, MSF doxycycline): avoid in 2nd/3rd trimester; single dose OK. This cholera use is a single dose.",
+   "MSF Management of a Cholera Epidemic (2018) section 5.1.6: 'the usual contraindications for certain antibiotics (e.g. doxycycline in children and pregnant women) are relative' in an epidemic; follow national recommendations. Section 5.7.3: azithromycin 1 g single dose is the antibiotic of choice in pregnancy."
+  ],
+  "warnings": [
+   "Rehydration (ORS, IV fluids) is the main treatment; antibiotics only shorten it. MSF: for some or severe dehydration, within the first 4 hours. CDC 2010: moderately and severely ill, all hospitalised; not for people without symptoms.",
+   "MSF: tooth-staining risk in children is a relative contra-indication only, especially for a single dose."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "CDC, Defeating Cholera: Clinical Presentation and Management for Haiti Cholera Outbreak (Dec 2010)",
+    "url": "https://stacks.cdc.gov/view/cdc/21854/cdc_21854_DS1.pdf",
+    "quote": "Adults: Doxycycline: 300 mg by mouth in one dose; Azithromycin: 1 gram in a single dose; Tetracycline: 500 mg 4 times a day for 3 days; Erythromycin: 500 mg 4 times a day for 3 days. Pregnant women: Azithromycin 1 gram in one dose; Erythromycin 500 mg 4 times a day for 3 days. Children: Azithromycin 20 mg/kg in one dose; Erythromycin 12.5 mg/kg 4 times a day for 3 days; Doxycycline 2-4 mg/kg in one dose; Tetracycline 12.5 mg/kg 4 times a day for 3 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "Merck Manual Professional, Cholera (full review Jun 2024)",
+    "url": "https://www.merckmanuals.com/professional/infectious-diseases/gram-negative-bacilli/cholera",
+    "quote": "Doxycycline is recommended as first-line treatment for adults (including pregnant patients) and children. >= 12 years incl. pregnant: 1 single dose of 300 mg; children < 12: 1 single dose of 2 to 4 mg/kg. Azithromycin / ciprofloxacin (if doxycycline resistance): >= 12 incl. pregnant 1 single dose of 1 g; < 12: 1 single dose of 20 mg/kg (maximum 1 g) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 2,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF, Management of a Cholera Epidemic (2018 ed.), Table 5.4 p.94, p.97, p.108",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-800-en.pdf",
+    "quote": "doxycycline PO 4 mg/kg single dose 300 mg single dose; azithromycin PO 20 mg/kg single dose 1 g single dose; ciprofloxacin PO 20 mg/kg single dose 1 g single dose. Ciprofloxacin should not be used unless there is resistance to doxycycline and azithromycin. Pregnancy: Azithromycin PO (1 g single dose) is the antibiotic of choice [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "CDC 2010 and Merck 2024: 2-4 mg/kg single dose (children under 12; CDC footnote: 'Doxycycline is safe for treatment of cholera in children at the recommended dose'); MSF cholera 2018 table 5.4: 4 mg/kg single dose (top of the same range). No source prints a maximum for children."
+  ],
+  "status": "Verified",
+  "alternative_doses": [
+   {
+    "label": "MSF cholera guideline",
+    "when": "children",
+    "dose_mg_per_kg": [
+     4,
+     4
+    ],
+    "frequency": "single dose",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-800-en.pdf",
+    "quote": "doxycycline PO 4 mg/kg single dose",
+    "min_age_years": null,
+    "max_age_years": 11.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     1,
+     1
+    ]
+   }
+  ],
+  "field_notes": [
+   "Verified: CDC + Merck agree 2-4 mg/kg; MSF 4 mg/kg is inside the range.",
+   "Newborns: CDC covers children <12 months with no lower limit, but no source names newborns; newborn_ok false for main and MSF alt - vetter to decide.",
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - CDC 2010 + Merck 2024 2-4 mg/kg (MSF 4). Other figures shown are labelled with their source."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "doxycycline_cholera_adult",
+  "name": "Doxycycline",
+  "alternative_names": [
+   "Vibramycin",
+   "Doxy"
+  ],
+  "route": "oral",
+  "indication": "cholera: 12 years and over and adults, single dose",
+  "dose_mg_per_kg": null,
+  "frequency": "single dose",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 300,
+  "adult_dose": null,
+  "fixed_dose": "12 years and over and adults: 300 mg as one single dose (CDC, Merck, MSF).",
+  "duration": "one dose",
+  "strengths": [
+   "100 mg tablet"
+  ],
+  "contraindications": [
+   "Pregnancy: CDC 2010 lists only azithromycin or erythromycin; MSF: azithromycin is the antibiotic of choice in pregnancy; Merck: doxycycline 300 mg 'including pregnant patients'.",
+   "Cross-reference (vetted live entry doxycycline_general, MSF doxycycline): avoid in 2nd/3rd trimester; single dose OK. This cholera use is a single dose.",
+   "MSF Management of a Cholera Epidemic (2018) section 5.1.6: 'the usual contraindications for certain antibiotics (e.g. doxycycline in children and pregnant women) are relative' in an epidemic; follow national recommendations. Section 5.7.3: azithromycin 1 g single dose is the antibiotic of choice in pregnancy."
+  ],
+  "warnings": [
+   "Rehydration (ORS, IV fluids) is the main treatment; antibiotics only shorten it. MSF: for some or severe dehydration, within the first 4 hours. CDC 2010: moderately and severely ill, all hospitalised; not for people without symptoms."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "CDC, Defeating Cholera: Clinical Presentation and Management for Haiti Cholera Outbreak (Dec 2010)",
+    "url": "https://stacks.cdc.gov/view/cdc/21854/cdc_21854_DS1.pdf",
+    "quote": "Adults: Doxycycline: 300 mg by mouth in one dose; Azithromycin: 1 gram in a single dose; Tetracycline: 500 mg 4 times a day for 3 days; Erythromycin: 500 mg 4 times a day for 3 days. Pregnant women: Azithromycin 1 gram in one dose; Erythromycin 500 mg 4 times a day for 3 days. Children: Azithromycin 20 mg/kg in one dose; Erythromycin 12.5 mg/kg 4 times a day for 3 days; Doxycycline 2-4 mg/kg in one dose; Tetracycline 12.5 mg/kg 4 times a day for 3 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "Merck Manual Professional, Cholera (full review Jun 2024)",
+    "url": "https://www.merckmanuals.com/professional/infectious-diseases/gram-negative-bacilli/cholera",
+    "quote": "Doxycycline is recommended as first-line treatment for adults (including pregnant patients) and children. >= 12 years incl. pregnant: 1 single dose of 300 mg; children < 12: 1 single dose of 2 to 4 mg/kg. Azithromycin / ciprofloxacin (if doxycycline resistance): >= 12 incl. pregnant 1 single dose of 1 g; < 12: 1 single dose of 20 mg/kg (maximum 1 g) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 2,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF, Management of a Cholera Epidemic (2018 ed.), Table 5.4 p.94, p.97, p.108",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-800-en.pdf",
+    "quote": "doxycycline PO 4 mg/kg single dose 300 mg single dose; azithromycin PO 20 mg/kg single dose 1 g single dose; ciprofloxacin PO 20 mg/kg single dose 1 g single dose. Ciprofloxacin should not be used unless there is resistance to doxycycline and azithromycin. Pregnancy: Azithromycin PO (1 g single dose) is the antibiotic of choice [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Verified",
+  "alternative_doses": [],
+  "field_notes": [
+   "Three sources agree on 300 mg single dose. min_age 12 from Merck (CDC: 'adults'; MSF: 'adults').",
+   "Vetter A2 2026-12-17: avoid_in_pregnancy KEPT: MSF cholera guideline 5.1.6 names doxycycline in pregnant women as a usual (relative) contraindication; Merck gives it 'including pregnant patients'; CDC omits it. All shown; calculator warns.",
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - CDC + Merck + MSF 300 mg. Other figures shown are labelled with their source."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ],
+  "avoid_in_pregnancy": true
+ },
+ {
+  "id": "azithromycin_cholera",
+  "name": "Azithromycin",
+  "alternative_names": [
+   "Zithromax"
+  ],
+  "route": "oral",
+  "indication": "cholera: child under 12 years, single dose",
+  "dose_mg_per_kg": [
+   20,
+   20
+  ],
+  "frequency": "single dose",
+  "max_single_dose_mg": 1000,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": 11.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "one dose",
+  "strengths": [
+   "250 mg tablet",
+   "200 mg/5 ml suspension"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Rehydration (ORS, IV fluids) is the main treatment; antibiotics only shorten it. MSF: for some or severe dehydration, within the first 4 hours. CDC 2010: moderately and severely ill, all hospitalised; not for people without symptoms."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "CDC, Defeating Cholera: Clinical Presentation and Management for Haiti Cholera Outbreak (Dec 2010)",
+    "url": "https://stacks.cdc.gov/view/cdc/21854/cdc_21854_DS1.pdf",
+    "quote": "Adults: Doxycycline: 300 mg by mouth in one dose; Azithromycin: 1 gram in a single dose; Tetracycline: 500 mg 4 times a day for 3 days; Erythromycin: 500 mg 4 times a day for 3 days. Pregnant women: Azithromycin 1 gram in one dose; Erythromycin 500 mg 4 times a day for 3 days. Children: Azithromycin 20 mg/kg in one dose; Erythromycin 12.5 mg/kg 4 times a day for 3 days; Doxycycline 2-4 mg/kg in one dose; Tetracycline 12.5 mg/kg 4 times a day for 3 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "Merck Manual Professional, Cholera (full review Jun 2024)",
+    "url": "https://www.merckmanuals.com/professional/infectious-diseases/gram-negative-bacilli/cholera",
+    "quote": "Doxycycline is recommended as first-line treatment for adults (including pregnant patients) and children. >= 12 years incl. pregnant: 1 single dose of 300 mg; children < 12: 1 single dose of 2 to 4 mg/kg. Azithromycin / ciprofloxacin (if doxycycline resistance): >= 12 incl. pregnant 1 single dose of 1 g; < 12: 1 single dose of 20 mg/kg (maximum 1 g) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 2,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF, Management of a Cholera Epidemic (2018 ed.), Table 5.4 p.94, p.97, p.108",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-800-en.pdf",
+    "quote": "doxycycline PO 4 mg/kg single dose 300 mg single dose; azithromycin PO 20 mg/kg single dose 1 g single dose; ciprofloxacin PO 20 mg/kg single dose 1 g single dose. Ciprofloxacin should not be used unless there is resistance to doxycycline and azithromycin. Pregnancy: Azithromycin PO (1 g single dose) is the antibiotic of choice [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Max 1 g from Merck only; CDC and MSF give 20 mg/kg without a stated max."
+  ],
+  "status": "Verified",
+  "alternative_doses": [],
+  "field_notes": [
+   "Newborns: CDC covers '<12 months' with no lower limit; newborn_ok false - vetter to decide.",
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - CDC + Merck + MSF 20 mg/kg (Merck max 1 g). Other figures shown are labelled with their source."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "azithromycin_cholera_adult",
+  "name": "Azithromycin",
+  "alternative_names": [
+   "Zithromax"
+  ],
+  "route": "oral",
+  "indication": "cholera: 12 years and over and adults incl. pregnancy, single dose",
+  "dose_mg_per_kg": null,
+  "frequency": "single dose",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 1000,
+  "adult_dose": null,
+  "fixed_dose": "12 years and over, adults and pregnant women: 1 g as one single dose (CDC, Merck, MSF; MSF: antibiotic of choice in pregnancy).",
+  "duration": "one dose",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Rehydration (ORS, IV fluids) is the main treatment; antibiotics only shorten it. MSF: for some or severe dehydration, within the first 4 hours. CDC 2010: moderately and severely ill, all hospitalised; not for people without symptoms."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "CDC, Defeating Cholera: Clinical Presentation and Management for Haiti Cholera Outbreak (Dec 2010)",
+    "url": "https://stacks.cdc.gov/view/cdc/21854/cdc_21854_DS1.pdf",
+    "quote": "Adults: Doxycycline: 300 mg by mouth in one dose; Azithromycin: 1 gram in a single dose; Tetracycline: 500 mg 4 times a day for 3 days; Erythromycin: 500 mg 4 times a day for 3 days. Pregnant women: Azithromycin 1 gram in one dose; Erythromycin 500 mg 4 times a day for 3 days. Children: Azithromycin 20 mg/kg in one dose; Erythromycin 12.5 mg/kg 4 times a day for 3 days; Doxycycline 2-4 mg/kg in one dose; Tetracycline 12.5 mg/kg 4 times a day for 3 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "Merck Manual Professional, Cholera (full review Jun 2024)",
+    "url": "https://www.merckmanuals.com/professional/infectious-diseases/gram-negative-bacilli/cholera",
+    "quote": "Doxycycline is recommended as first-line treatment for adults (including pregnant patients) and children. >= 12 years incl. pregnant: 1 single dose of 300 mg; children < 12: 1 single dose of 2 to 4 mg/kg. Azithromycin / ciprofloxacin (if doxycycline resistance): >= 12 incl. pregnant 1 single dose of 1 g; < 12: 1 single dose of 20 mg/kg (maximum 1 g) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 2,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF, Management of a Cholera Epidemic (2018 ed.), Table 5.4 p.94, p.97, p.108",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-800-en.pdf",
+    "quote": "doxycycline PO 4 mg/kg single dose 300 mg single dose; azithromycin PO 20 mg/kg single dose 1 g single dose; ciprofloxacin PO 20 mg/kg single dose 1 g single dose. Ciprofloxacin should not be used unless there is resistance to doxycycline and azithromycin. Pregnancy: Azithromycin PO (1 g single dose) is the antibiotic of choice [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Verified",
+  "alternative_doses": [],
+  "field_notes": [
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - CDC + Merck + MSF 1 g. Other figures shown are labelled with their source."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "ciprofloxacin_cholera",
+  "name": "Ciprofloxacin",
+  "alternative_names": [
+   "Cipro",
+   "Ciproxin"
+  ],
+  "route": "oral",
+  "indication": "cholera: child under 12 years, single dose, ONLY if resistant to doxycycline and azithromycin",
+  "dose_mg_per_kg": [
+   20,
+   20
+  ],
+  "frequency": "single dose",
+  "max_single_dose_mg": 1000,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": 11.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "one dose",
+  "strengths": [],
+  "contraindications": [
+   "Previous allergy or serious side effect (e.g. tendon inflammation or rupture) from any fluoroquinolone (MSF).",
+   "Pregnancy: MSF EssDr - reserved for severe infections when there is no alternative; MSF shigellosis page - avoid in pregnant women, but may be used if ceftriaxone is not available; Merck (cholera) - single 1 g dose given 'including pregnant patients'."
+  ],
+  "warnings": [
+   "Rehydration (ORS, IV fluids) is the main treatment; antibiotics only shorten it. MSF: for some or severe dehydration, within the first 4 hours. CDC 2010: moderately and severely ill, all hospitalised; not for people without symptoms.",
+   "MSF: do not use ciprofloxacin unless there is resistance to doxycycline and azithromycin. Merck: alternative if doxycycline resistance is documented.",
+   "Caution: epilepsy, older people, high blood pressure, heart disease; halve the dose in kidney impairment (MSF).",
+   "Do not combine with QT-prolonging medicines (amiodarone, chloroquine, co-artemether, fluconazole, haloperidol, mefloquine, ondansetron, pentamidine, quinine) (MSF).",
+   "MSF cholera guideline table 5.4 footnote: 'Ciprofloxacin should not be used unless there is resistance to doxycycline and azithromycin.' CDC 2010 does not list ciprofloxacin."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF, Management of a Cholera Epidemic (2018 ed.), Table 5.4 p.94, p.97, p.108",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-800-en.pdf",
+    "quote": "doxycycline PO 4 mg/kg single dose 300 mg single dose; azithromycin PO 20 mg/kg single dose 1 g single dose; ciprofloxacin PO 20 mg/kg single dose 1 g single dose. Ciprofloxacin should not be used unless there is resistance to doxycycline and azithromycin. Pregnancy: Azithromycin PO (1 g single dose) is the antibiotic of choice [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "Merck Manual Professional, Cholera (full review Jun 2024)",
+    "url": "https://www.merckmanuals.com/professional/infectious-diseases/gram-negative-bacilli/cholera",
+    "quote": "Doxycycline is recommended as first-line treatment for adults (including pregnant patients) and children. >= 12 years incl. pregnant: 1 single dose of 300 mg; children < 12: 1 single dose of 2 to 4 mg/kg. Azithromycin / ciprofloxacin (if doxycycline resistance): >= 12 incl. pregnant 1 single dose of 1 g; < 12: 1 single dose of 20 mg/kg (maximum 1 g) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 2,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Max 1 g from Merck; MSF gives none for children."
+  ],
+  "status": "Verified",
+  "alternative_doses": [],
+  "field_notes": [
+   "MSF + Merck agree on 20 mg/kg single dose. CDC 2010 does not list ciprofloxacin.",
+   "Vetter A: avoid_in_pregnancy set to match siblings; basis = writer-recorded MSF shigellosis wording 'Ciprofloxacin should be avoided in pregnant women' (calculator warns, still gives dose). Not re-opened by vetter A.",
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - Merck + MSF 20 mg/kg (Merck max 1 g). Other figures shown are labelled with their source."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ],
+  "avoid_in_pregnancy": true
+ },
+ {
+  "id": "ciprofloxacin_cholera_adult",
+  "name": "Ciprofloxacin",
+  "alternative_names": [
+   "Cipro",
+   "Ciproxin"
+  ],
+  "route": "oral",
+  "indication": "cholera: 12 years and over and adults, single dose, ONLY if resistant to doxycycline and azithromycin",
+  "dose_mg_per_kg": null,
+  "frequency": "single dose",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 1000,
+  "adult_dose": null,
+  "fixed_dose": "12 years and over and adults: 1 g as one single dose (MSF, Merck; Merck: 'including pregnant patients').",
+  "duration": "one dose",
+  "strengths": [],
+  "contraindications": [
+   "Previous allergy or serious side effect (e.g. tendon inflammation or rupture) from any fluoroquinolone (MSF).",
+   "Pregnancy: MSF EssDr - reserved for severe infections when there is no alternative; MSF shigellosis page - avoid in pregnant women, but may be used if ceftriaxone is not available; Merck (cholera) - single 1 g dose given 'including pregnant patients'."
+  ],
+  "warnings": [
+   "Rehydration (ORS, IV fluids) is the main treatment; antibiotics only shorten it. MSF: for some or severe dehydration, within the first 4 hours. CDC 2010: moderately and severely ill, all hospitalised; not for people without symptoms.",
+   "MSF: only if resistance to doxycycline and azithromycin.",
+   "MSF cholera guideline table 5.4 footnote: 'Ciprofloxacin should not be used unless there is resistance to doxycycline and azithromycin.' CDC 2010 does not list ciprofloxacin."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF, Management of a Cholera Epidemic (2018 ed.), Table 5.4 p.94, p.97, p.108",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-800-en.pdf",
+    "quote": "doxycycline PO 4 mg/kg single dose 300 mg single dose; azithromycin PO 20 mg/kg single dose 1 g single dose; ciprofloxacin PO 20 mg/kg single dose 1 g single dose. Ciprofloxacin should not be used unless there is resistance to doxycycline and azithromycin. Pregnancy: Azithromycin PO (1 g single dose) is the antibiotic of choice [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "Merck Manual Professional, Cholera (full review Jun 2024)",
+    "url": "https://www.merckmanuals.com/professional/infectious-diseases/gram-negative-bacilli/cholera",
+    "quote": "Doxycycline is recommended as first-line treatment for adults (including pregnant patients) and children. >= 12 years incl. pregnant: 1 single dose of 300 mg; children < 12: 1 single dose of 2 to 4 mg/kg. Azithromycin / ciprofloxacin (if doxycycline resistance): >= 12 incl. pregnant 1 single dose of 1 g; < 12: 1 single dose of 20 mg/kg (maximum 1 g) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 2,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Verified",
+  "alternative_doses": [],
+  "field_notes": [
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - Merck + MSF 1 g. Other figures shown are labelled with their source."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ],
+  "avoid_in_pregnancy": true
+ },
+ {
+  "id": "erythromycin_cholera",
+  "name": "Erythromycin",
+  "alternative_names": [
+   "Erythrocin",
+   "Ery-Tab"
+  ],
+  "route": "oral",
+  "indication": "cholera: child (CDC 2010)",
+  "dose_mg_per_kg": [
+   12.5,
+   12.5
+  ],
+  "frequency": "4 times a day",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": 11.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "3 days",
+  "strengths": [
+   "250 mg tablet",
+   "oral suspension"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Rehydration (ORS, IV fluids) is the main treatment; antibiotics only shorten it. MSF: for some or severe dehydration, within the first 4 hours. CDC 2010: moderately and severely ill, all hospitalised; not for people without symptoms.",
+   "MSF erythromycin page: avoid or give with caution under 6 months, particularly neonates under 2 weeks.",
+   "Avoid with QT-prolonging medicines (MSF)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "CDC, Defeating Cholera: Clinical Presentation and Management for Haiti Cholera Outbreak (Dec 2010)",
+    "url": "https://stacks.cdc.gov/view/cdc/21854/cdc_21854_DS1.pdf",
+    "quote": "Adults: Doxycycline: 300 mg by mouth in one dose; Azithromycin: 1 gram in a single dose; Tetracycline: 500 mg 4 times a day for 3 days; Erythromycin: 500 mg 4 times a day for 3 days. Pregnant women: Azithromycin 1 gram in one dose; Erythromycin 500 mg 4 times a day for 3 days. Children: Azithromycin 20 mg/kg in one dose; Erythromycin 12.5 mg/kg 4 times a day for 3 days; Doxycycline 2-4 mg/kg in one dose; Tetracycline 12.5 mg/kg 4 times a day for 3 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source (CDC 2010). max_age 11.99 is a writer choice so that 12+ get the adult entry (CDC says 'children')."
+  ],
+  "doses_per_day": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "erythromycin_cholera_adult",
+  "name": "Erythromycin",
+  "alternative_names": [
+   "Erythrocin",
+   "Ery-Tab"
+  ],
+  "route": "oral",
+  "indication": "cholera: adults incl. pregnant women (CDC 2010)",
+  "dose_mg_per_kg": null,
+  "frequency": "4 times a day",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 500,
+  "adult_dose": null,
+  "fixed_dose": "12 years and over, adults and pregnant women: 500 mg 4 times a day for 3 days (CDC 2010).",
+  "duration": "3 days",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Rehydration (ORS, IV fluids) is the main treatment; antibiotics only shorten it. MSF: for some or severe dehydration, within the first 4 hours. CDC 2010: moderately and severely ill, all hospitalised; not for people without symptoms."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "CDC, Defeating Cholera: Clinical Presentation and Management for Haiti Cholera Outbreak (Dec 2010)",
+    "url": "https://stacks.cdc.gov/view/cdc/21854/cdc_21854_DS1.pdf",
+    "quote": "Adults: Doxycycline: 300 mg by mouth in one dose; Azithromycin: 1 gram in a single dose; Tetracycline: 500 mg 4 times a day for 3 days; Erythromycin: 500 mg 4 times a day for 3 days. Pregnant women: Azithromycin 1 gram in one dose; Erythromycin 500 mg 4 times a day for 3 days. Children: Azithromycin 20 mg/kg in one dose; Erythromycin 12.5 mg/kg 4 times a day for 3 days; Doxycycline 2-4 mg/kg in one dose; Tetracycline 12.5 mg/kg 4 times a day for 3 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source. Band start 12 years is a writer choice matching the other cholera entries."
+  ],
+  "doses_per_day": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "tetracycline_cholera",
+  "name": "Tetracycline",
+  "alternative_names": [
+   "tetracycline hydrochloride"
+  ],
+  "route": "oral",
+  "indication": "cholera: child (CDC 2010)",
+  "dose_mg_per_kg": [
+   12.5,
+   12.5
+  ],
+  "frequency": "4 times a day",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": 11.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "3 days",
+  "strengths": [],
+  "contraindications": [
+   "CDC 2010 does not list tetracycline for pregnant women."
+  ],
+  "warnings": [
+   "Rehydration (ORS, IV fluids) is the main treatment; antibiotics only shorten it. MSF: for some or severe dehydration, within the first 4 hours. CDC 2010: moderately and severely ill, all hospitalised; not for people without symptoms."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "CDC, Defeating Cholera: Clinical Presentation and Management for Haiti Cholera Outbreak (Dec 2010)",
+    "url": "https://stacks.cdc.gov/view/cdc/21854/cdc_21854_DS1.pdf",
+    "quote": "Adults: Doxycycline: 300 mg by mouth in one dose; Azithromycin: 1 gram in a single dose; Tetracycline: 500 mg 4 times a day for 3 days; Erythromycin: 500 mg 4 times a day for 3 days. Pregnant women: Azithromycin 1 gram in one dose; Erythromycin 500 mg 4 times a day for 3 days. Children: Azithromycin 20 mg/kg in one dose; Erythromycin 12.5 mg/kg 4 times a day for 3 days; Doxycycline 2-4 mg/kg in one dose; Tetracycline 12.5 mg/kg 4 times a day for 3 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source (CDC 2010)."
+  ],
+  "doses_per_day": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "tetracycline_cholera_adult",
+  "name": "Tetracycline",
+  "alternative_names": [
+   "tetracycline hydrochloride"
+  ],
+  "route": "oral",
+  "indication": "cholera: adults, not pregnant (CDC 2010)",
+  "dose_mg_per_kg": null,
+  "frequency": "4 times a day",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 500,
+  "adult_dose": null,
+  "fixed_dose": "12 years and over and adults (not pregnant): 500 mg 4 times a day for 3 days (CDC 2010).",
+  "duration": "3 days",
+  "strengths": [],
+  "contraindications": [
+   "Pregnancy: CDC 2010 lists only azithromycin (first) and erythromycin (second) for pregnant women; tetracycline is listed for non-pregnant adults only. No opened source says 'avoid' in words. MSF cholera guideline: azithromycin 1 g single dose is the antibiotic of choice in pregnancy."
+  ],
+  "warnings": [
+   "Rehydration (ORS, IV fluids) is the main treatment; antibiotics only shorten it. MSF: for some or severe dehydration, within the first 4 hours. CDC 2010: moderately and severely ill, all hospitalised; not for people without symptoms."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "CDC, Defeating Cholera: Clinical Presentation and Management for Haiti Cholera Outbreak (Dec 2010)",
+    "url": "https://stacks.cdc.gov/view/cdc/21854/cdc_21854_DS1.pdf",
+    "quote": "Adults: Doxycycline: 300 mg by mouth in one dose; Azithromycin: 1 gram in a single dose; Tetracycline: 500 mg 4 times a day for 3 days; Erythromycin: 500 mg 4 times a day for 3 days. Pregnant women: Azithromycin 1 gram in one dose; Erythromycin 500 mg 4 times a day for 3 days. Children: Azithromycin 20 mg/kg in one dose; Erythromycin 12.5 mg/kg 4 times a day for 3 days; Doxycycline 2-4 mg/kg in one dose; Tetracycline 12.5 mg/kg 4 times a day for 3 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Vetter A2 2026-12-17: avoid_in_pregnancy CLEARED: no opened page says 'avoid' (CDC 2010 omits it for pregnancy; MSF cholera 2018 and Merck 2024 do not mention tetracycline). The omission is kept as a contraindication line. Open issue: a tetracycline pregnancy source (e.g. MSF EssDr tetracycline oral) was not opened."
+  ],
+  "doses_per_day": [
+   4,
+   4
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "ampicillin_severe_newborn_0to7d",
+  "name": "Ampicillin",
+  "alternative_names": [
+   "Penbritin"
+  ],
+  "route": "IV or IM",
+  "indication": "severe bacterial infection (sepsis; meningitis; pneumonia): newborn 0 to 7 days",
+  "dose_mg_per_kg": [
+   50,
+   100
+  ],
+  "frequency": "every 12 hours",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0,
+  "max_age_years": 0.0218,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": true,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "WHO: at least 7-10 days for the most serious newborn infections; MSF: by indication and response",
+  "strengths": [
+   "500 mg and 1 g powder vials"
+  ],
+  "contraindications": [
+   "Penicillin allergy; infectious mononucleosis (rash) (MSF).",
+   "Caution: cephalosporin allergy (cross-sensitivity); severe kidney impairment - reduce dose (MSF)."
+  ],
+  "warnings": [
+   "Given with gentamicin for severe infection in newborns and children (WHO, MSF). Do not mix with another drug in the same syringe or infusion (MSF).",
+   "Change to oral amoxicillin as soon as possible (MSF). Do not combine with methotrexate (MSF).",
+   "Pregnancy and breast-feeding: no contra-indication (MSF).",
+   "Duration (WHO Pocket Book ch.3): serious newborn infections at least 7-10 days (section 3.8); neonatal MENINGITIS: ampicillin and gentamicin for 3 weeks (section 3.9). Not improving within 2-3 days: change treatment or refer (3.8)."
+  ],
+  "seek_help": [
+   "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, AMPICILLIN injectable (content updated Jul 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/ampicillin-injectable-16682442.html",
+    "quote": "Neonate: 0 to 7 days: 50 to 100 mg/kg every 12 hours; 8 days to < 1 month: 50 to 100 mg/kg every 8 hours; Child 1 month and over: 50 to 100 mg/kg (max. 2 g) every 8 hours; Adult: 1 to 2 g every 6 to 8 hours (2 g every 4 hours in meningitis) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book of Hospital Care for Children 2013, Ch.3 neonatal drug table pp.69-72",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [vetter A2 2026-12-17: re-checked against the clean NCBI chapter 3 HTML (section 3.14 table): all cells match; the PDF itself now returns a captcha]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book 2013, p.55 serious bacterial infection in newborns",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
+    "quote": "give ampicillin (or penicillin) and gentamicin as first-line antibiotic treatment ... The most serious bacterial infections in newborns should be treated with antibiotics for at least 7-10 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "MSF 50-100 mg/kg; WHO table 50 mg/kg (same frequency). Main shows MSF range; WHO 50 mg/kg is its low end. MSF notes some protocols dose newborns in week 1 by gestational age/weight."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "WHO Pocket Book neonatal table (re-checked vetter A2 2026-12-17)",
+    "when": "newborn 0 to 7 days",
+    "dose_mg_per_kg": [
+     50,
+     50
+    ],
+    "frequency": "every 12 h",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "Ampicillin IM/IV 50 mg/kg; first week of life: every 12 h (WHO Pocket Book 2013, section 3.14 neonatal dose table) [vetter A2 2026-12-17: read on the clean NCBI HTML of chapter 3, fetch-tool summary with short quotes; matches the writer cells]",
+    "min_age_years": 0,
+    "max_age_years": 0.0218,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     2,
+     2
+    ]
+   }
+  ],
+  "field_notes": [
+   "Band edges (writer arithmetic): 7 days = 0.0192 y, 8 days = 0.0219 y; band 0-7 days ends 0.0218; 8 days-<1 month = 0.0219-0.0829; child band starts 0.083 (1 month, live convention).",
+   "Provisional: WHO cells read from a garbled table extraction; MSF upper limit 100 mg/kg is MSF only.",
+   "Vetter A2 2026-12-17: MSF EssDr page and WHO ch3 (NCBI HTML) re-opened; every main and WHO figure matches. Status stays Provisional: alternatives are single-source figures that differ from the main."
+  ],
+  "doses_per_day": [
+   2,
+   2
+  ]
+ },
+ {
+  "id": "ampicillin_severe_newborn_8to28d",
+  "name": "Ampicillin",
+  "alternative_names": [
+   "Penbritin"
+  ],
+  "route": "IV or IM",
+  "indication": "severe bacterial infection (sepsis; meningitis; pneumonia): newborn 8 days to under 1 month",
+  "dose_mg_per_kg": [
+   50,
+   100
+  ],
+  "frequency": "every 8 hours",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.0219,
+  "max_age_years": 0.0829,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": true,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "WHO: at least 7-10 days for the most serious newborn infections; MSF: by indication and response",
+  "strengths": [
+   "500 mg and 1 g powder vials"
+  ],
+  "contraindications": [
+   "Penicillin allergy; infectious mononucleosis (rash) (MSF).",
+   "Caution: cephalosporin allergy (cross-sensitivity); severe kidney impairment - reduce dose (MSF)."
+  ],
+  "warnings": [
+   "Given with gentamicin for severe infection in newborns and children (WHO, MSF). Do not mix with another drug in the same syringe or infusion (MSF).",
+   "Change to oral amoxicillin as soon as possible (MSF). Do not combine with methotrexate (MSF).",
+   "Pregnancy and breast-feeding: no contra-indication (MSF).",
+   "Duration (WHO Pocket Book ch.3): serious newborn infections at least 7-10 days (section 3.8); neonatal MENINGITIS: ampicillin and gentamicin for 3 weeks (section 3.9). Not improving within 2-3 days: change treatment or refer (3.8)."
+  ],
+  "seek_help": [
+   "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, AMPICILLIN injectable (content updated Jul 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/ampicillin-injectable-16682442.html",
+    "quote": "Neonate: 0 to 7 days: 50 to 100 mg/kg every 12 hours; 8 days to < 1 month: 50 to 100 mg/kg every 8 hours; Child 1 month and over: 50 to 100 mg/kg (max. 2 g) every 8 hours; Adult: 1 to 2 g every 6 to 8 hours (2 g every 4 hours in meningitis) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book of Hospital Care for Children 2013, Ch.3 neonatal drug table pp.69-72",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [vetter A2 2026-12-17: re-checked against the clean NCBI chapter 3 HTML (section 3.14 table): all cells match; the PDF itself now returns a captcha]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book 2013, p.55 serious bacterial infection in newborns",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
+    "quote": "give ampicillin (or penicillin) and gentamicin as first-line antibiotic treatment ... The most serious bacterial infections in newborns should be treated with antibiotics for at least 7-10 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "MSF 50-100 mg/kg; WHO table 50 mg/kg (same frequency). Main shows MSF range; WHO 50 mg/kg is its low end. MSF notes some protocols dose newborns in week 1 by gestational age/weight."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "WHO Pocket Book neonatal table (re-checked vetter A2 2026-12-17)",
+    "when": "newborn 8 days to under 1 month",
+    "dose_mg_per_kg": [
+     50,
+     50
+    ],
+    "frequency": "every 8 h",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "Ampicillin IM/IV 50 mg/kg; weeks 2-4 of life: every 8 h (section 3.14 table) [vetter A2 2026-12-17: read on the clean NCBI HTML of chapter 3, fetch-tool summary with short quotes; matches the writer cells]",
+    "min_age_years": 0.0219,
+    "max_age_years": 0.0829,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     3,
+     3
+    ]
+   }
+  ],
+  "field_notes": [
+   "Band edges (writer arithmetic): 7 days = 0.0192 y, 8 days = 0.0219 y; band 0-7 days ends 0.0218; 8 days-<1 month = 0.0219-0.0829; child band starts 0.083 (1 month, live convention).",
+   "Provisional: WHO cells read from a garbled table extraction; MSF upper limit 100 mg/kg is MSF only.",
+   "Vetter A2 2026-12-17: MSF EssDr page and WHO ch3 (NCBI HTML) re-opened; every main and WHO figure matches. Status stays Provisional: alternatives are single-source figures that differ from the main."
+  ],
+  "doses_per_day": [
+   3,
+   3
+  ]
+ },
+ {
+  "id": "ampicillin_severe_child",
+  "name": "Ampicillin",
+  "alternative_names": [
+   "Penbritin"
+  ],
+  "route": "IV or IM",
+  "indication": "severe bacterial infection (sepsis; meningitis; pneumonia): child 1 month to 17 years",
+  "dose_mg_per_kg": [
+   50,
+   100
+  ],
+  "frequency": "every 8 hours",
+  "max_single_dose_mg": 2000,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "WHO septicaemia: 7-10 days; meningitis 10 days; MSF: by indication and response",
+  "strengths": [
+   "500 mg and 1 g powder vials"
+  ],
+  "contraindications": [
+   "Penicillin allergy; infectious mononucleosis (rash) (MSF).",
+   "Caution: cephalosporin allergy (cross-sensitivity); severe kidney impairment - reduce dose (MSF)."
+  ],
+  "warnings": [
+   "Given with gentamicin for severe infection in newborns and children (WHO, MSF). Do not mix with another drug in the same syringe or infusion (MSF).",
+   "Change to oral amoxicillin as soon as possible (MSF). Do not combine with methotrexate (MSF).",
+   "Pregnancy and breast-feeding: no contra-indication (MSF).",
+   "WHO ch.6 meningitis: chloramphenicol 25 mg/kg every 6 h + ampicillin 50 mg/kg every 6 h, 10 days (where no significant resistance). Septicaemia: ampicillin 50 mg/kg every 6 h + gentamicin 7.5 mg/kg once daily, 7-10 days."
+  ],
+  "seek_help": [
+   "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, AMPICILLIN injectable (content updated Jul 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/ampicillin-injectable-16682442.html",
+    "quote": "Neonate: 0 to 7 days: 50 to 100 mg/kg every 12 hours; 8 days to < 1 month: 50 to 100 mg/kg every 8 hours; Child 1 month and over: 50 to 100 mg/kg (max. 2 g) every 8 hours; Adult: 1 to 2 g every 6 to 8 hours (2 g every 4 hours in meningitis) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book 2013, p.180 septicaemia (children)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
+    "quote": "Give IV ampicillin at 50 mg/kg every 6 h plus IV gentamicin 7.5 mg/kg once a day for 7-10 days; ... When staphylococcal infection is strongly suspected, give flucloxacillin at 50 mg/kg every 6 h IV plus IV gentamicin at 7.5 mg/kg once a day [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book 2013, p.169 meningitis",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
+    "quote": "Cefotaxime: 50 mg/kg per dose IM or IV every 6 h for 7-10 days. Chloramphenicol: 25 mg/kg IM or IV every 6 h plus ampicillin: 50 mg/kg IM or IV every 6 h for 10 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use, different schedule, NOT ranked: MSF 50-100 mg/kg (max 2 g) every 8 h (150-300 mg/kg/day); WHO 50 mg/kg every 6 h IV (200 mg/kg/day) with gentamicin for septicaemia, and with chloramphenicol for meningitis. MSF sits in the main slot only because the calculator needs one."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "WHO Pocket Book septicaemia/meningitis",
+    "when": "children",
+    "dose_mg_per_kg": [
+     50,
+     50
+    ],
+    "frequency": "every 6 h",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "7-10 days (septicaemia); 10 days (meningitis)",
+    "fixed_dose": null,
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
+    "quote": "Give IV ampicillin at 50 mg/kg every 6 h plus IV gentamicin 7.5 mg/kg once a day for 7-10 days",
+    "min_age_years": 0.083,
+    "max_age_years": 17.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     4,
+     4
+    ]
+   }
+  ],
+  "field_notes": [
+   "max_age 17.99: writer choice (MSF 'child' vs 'adult' with no age). WHO gives no max per dose."
+  ],
+  "doses_per_day": [
+   3,
+   3
+  ]
+ },
+ {
+  "id": "ampicillin_severe_adult",
+  "name": "Ampicillin",
+  "alternative_names": [
+   "Penbritin"
+  ],
+  "route": "IV or IM",
+  "indication": "severe bacterial infection (sepsis; meningitis; pneumonia): adults",
+  "dose_mg_per_kg": null,
+  "frequency": "every 6 to 8 hours",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 1000,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 1 to 2 g every 6 to 8 hours; meningitis 2 g every 4 hours (MSF).",
+  "duration": "by indication and response; change to oral as soon as possible (MSF)",
+  "strengths": [],
+  "contraindications": [
+   "Penicillin allergy; infectious mononucleosis (rash) (MSF).",
+   "Caution: cephalosporin allergy (cross-sensitivity); severe kidney impairment - reduce dose (MSF)."
+  ],
+  "warnings": [
+   "Given with gentamicin for severe infection in newborns and children (WHO, MSF). Do not mix with another drug in the same syringe or infusion (MSF).",
+   "Change to oral amoxicillin as soon as possible (MSF). Do not combine with methotrexate (MSF).",
+   "Pregnancy and breast-feeding: no contra-indication (MSF)."
+  ],
+  "seek_help": [
+   "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, AMPICILLIN injectable (content updated Jul 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/ampicillin-injectable-16682442.html",
+    "quote": "Neonate: 0 to 7 days: 50 to 100 mg/kg every 12 hours; 8 days to < 1 month: 50 to 100 mg/kg every 8 hours; Child 1 month and over: 50 to 100 mg/kg (max. 2 g) every 8 hours; Adult: 1 to 2 g every 6 to 8 hours (2 g every 4 hours in meningitis) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source (MSF)."
+  ],
+  "doses_per_day": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "gentamicin_severe_newborn_0to7d",
+  "name": "Gentamicin",
+  "alternative_names": [
+   "Garamycin"
+  ],
+  "route": "IV or IM",
+  "indication": "severe bacterial infection (sepsis; meningitis; pneumonia) with ampicillin: newborn 0 to 7 days, 2 kg and over",
+  "dose_mg_per_kg": [
+   5,
+   5
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0,
+  "max_age_years": 0.0218,
+  "min_weight_kg": 2,
+  "max_weight_kg": null,
+  "newborn_ok": true,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "WHO: at least 7-10 days (serious newborn infection)",
+  "strengths": [],
+  "contraindications": [
+   "Allergy to aminoglycosides (MSF).",
+   "Pregnancy: only if clearly needed - risk of deafness in the baby (MSF)."
+  ],
+  "warnings": [
+   "Can cause permanent deafness/dizziness and kidney damage; stop if dizziness, ringing in the ears or hearing loss (MSF). Caution and lower dose in kidney problems (MSF).",
+   "Do not combine with another aminoglycoside; avoid or monitor with furosemide, amphotericin B, vancomycin (MSF).",
+   "Do not mix in the same syringe; penicillins and cephalosporins inactivate it - flush the line between drugs (MSF).",
+   "Breast-feeding: no contra-indication; watch the baby for diarrhoea or blood in stool (MSF).",
+   "Duration (WHO Pocket Book ch.3): serious newborn infections at least 7-10 days (section 3.8); neonatal MENINGITIS: ampicillin and gentamicin for 3 weeks (section 3.9). Not improving within 2-3 days: change treatment or refer (3.8)."
+  ],
+  "seek_help": [
+   "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, GENTAMICIN injectable (content updated Jul 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/gentamicin-injectable-16682735.html",
+    "quote": "Neonates < 2 kg 0-7 days: 5 mg/kg every 36 hours by IV injection or infusion; 0-7 days >= 2 kg and 8 days to < 1 month: 5 mg/kg once daily. Meningitis 1-3 months: 2.5 mg/kg every 8 hours. Other severe infections: children from 1 month 4.5-7.5 mg/kg once daily; adults 5-6 mg/kg once daily [paraphrase] [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book of Hospital Care for Children 2013, Ch.3 neonatal drug table pp.69-72",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [vetter A2 2026-12-17: re-checked against the clean NCBI chapter 3 HTML (section 3.14 table): all cells match; the PDF itself now returns a captcha]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book 2013, p.55 serious bacterial infection in newborns",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
+    "quote": "give ampicillin (or penicillin) and gentamicin as first-line antibiotic treatment ... The most serious bacterial infections in newborns should be treated with antibiotics for at least 7-10 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Normal weight: MSF and WHO table agree 5 mg/kg once daily. Under 2 kg: MSF 5 mg/kg every 36 h; WHO table 3 mg/kg once daily (low birth weight) - different schedules, both shown, not ranked.",
+   "WHO's own book defines low birth weight two ways (< 2000 g in the hypothermia text and section 3.11.2; < 2.5 kg in the jaundice table footnote). For a 2.0-2.5 kg baby in week 1: MSF 5 mg/kg once daily; WHO 3 mg/kg (if counted as low birth weight) or 5 mg/kg (normal weight) once daily. Both shown, not ranked."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "MSF under 2 kg",
+    "when": "0-7 days, under 2 kg",
+    "dose_mg_per_kg": [
+     5,
+     5
+    ],
+    "frequency": "every 36 hours",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/gentamicin-injectable-16682735.html",
+    "quote": "Neonates < 2 kg 0-7 days: 5 mg/kg every 36 hours by IV injection or infusion",
+    "min_age_years": 0,
+    "max_age_years": 0.0218,
+    "min_weight_kg": null,
+    "max_weight_kg": 2,
+    "covers_outside_main": true,
+    "doses_per_day": [
+     0.667,
+     0.667
+    ]
+   },
+   {
+    "label": "WHO table low birth weight (re-checked vetter A2 2026-12-17)",
+    "when": "first week, low birth weight",
+    "dose_mg_per_kg": [
+     3,
+     3
+    ],
+    "frequency": "once daily",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "Gentamicin first week: Low-birth-weight infants: IM/IV 3 mg/kg once a day; Normal birth weight: IM/IV 5 mg/kg per dose once a day (section 3.14 table) [vetter A2 2026-12-17: read on the clean NCBI HTML of chapter 3, fetch-tool summary with short quotes; matches the writer cells]",
+    "min_age_years": 0,
+    "max_age_years": 0.0218,
+    "min_weight_kg": null,
+    "max_weight_kg": 2,
+    "covers_outside_main": true,
+    "doses_per_day": [
+     1,
+     1
+    ]
+   }
+  ],
+  "field_notes": [
+   "Band edges (writer arithmetic): 7 days = 0.0192 y, 8 days = 0.0219 y; band 0-7 days ends 0.0218; 8 days-<1 month = 0.0219-0.0829; child band starts 0.083 (1 month, live convention).",
+   "Vetter A2 2026-12-17: MSF EssDr page and WHO ch3 (NCBI HTML) re-opened; every main and WHO figure matches. Status stays Provisional: alternatives are single-source figures that differ from the main.",
+   "Vetter A2 2026-12-17: WHO 'low birth weight' on the opened chapter 3: hypothermia text 'Low-birth-weight neonates (weighing < 2000 g)' and section 3.11.2 '< 2.0 kg' support the writer's under-2 kg mapping; BUT the jaundice table footnote uses '< 2.5 kg at birth or born before 37 weeks'. Both definitions appear in the same book; the alternative uses under 2 kg. Babies 2.0-2.5 kg: WHO table could mean 3 mg/kg (if LBW = <2.5 kg) or 5 mg/kg; MSF gives 5 mg/kg once daily for >= 2 kg."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "gentamicin_severe_newborn_8to28d",
+  "name": "Gentamicin",
+  "alternative_names": [
+   "Garamycin"
+  ],
+  "route": "IV or IM",
+  "indication": "severe bacterial infection (sepsis; meningitis; pneumonia) with ampicillin: newborn 8 days to under 1 month",
+  "dose_mg_per_kg": [
+   5,
+   5
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.0219,
+  "max_age_years": 0.0829,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": true,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "WHO: at least 7-10 days",
+  "strengths": [],
+  "contraindications": [
+   "Allergy to aminoglycosides (MSF).",
+   "Pregnancy: only if clearly needed - risk of deafness in the baby (MSF)."
+  ],
+  "warnings": [
+   "Can cause permanent deafness/dizziness and kidney damage; stop if dizziness, ringing in the ears or hearing loss (MSF). Caution and lower dose in kidney problems (MSF).",
+   "Do not combine with another aminoglycoside; avoid or monitor with furosemide, amphotericin B, vancomycin (MSF).",
+   "Do not mix in the same syringe; penicillins and cephalosporins inactivate it - flush the line between drugs (MSF).",
+   "Breast-feeding: no contra-indication; watch the baby for diarrhoea or blood in stool (MSF).",
+   "Duration (WHO Pocket Book ch.3): serious newborn infections at least 7-10 days (section 3.8); neonatal MENINGITIS: ampicillin and gentamicin for 3 weeks (section 3.9). Not improving within 2-3 days: change treatment or refer (3.8)."
+  ],
+  "seek_help": [
+   "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, GENTAMICIN injectable (content updated Jul 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/gentamicin-injectable-16682735.html",
+    "quote": "Neonates < 2 kg 0-7 days: 5 mg/kg every 36 hours by IV injection or infusion; 0-7 days >= 2 kg and 8 days to < 1 month: 5 mg/kg once daily. Meningitis 1-3 months: 2.5 mg/kg every 8 hours. Other severe infections: children from 1 month 4.5-7.5 mg/kg once daily; adults 5-6 mg/kg once daily [paraphrase] [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book of Hospital Care for Children 2013, Ch.3 neonatal drug table pp.69-72",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [vetter A2 2026-12-17: re-checked against the clean NCBI chapter 3 HTML (section 3.14 table): all cells match; the PDF itself now returns a captcha]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use, same quantity: MSF 5 mg/kg once daily vs WHO table 7.5 mg/kg once daily (weeks 2-4) -> main MSF 5 mg/kg (stricter); WHO shown."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "WHO table weeks 2-4 (re-checked vetter A2 2026-12-17)",
+    "when": "weeks 2-4 of life",
+    "dose_mg_per_kg": [
+     7.5,
+     7.5
+    ],
+    "frequency": "once daily",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "Gentamicin weeks 2-4: IM/IV 7.5 mg/kg once a day (one dose, no low-birth-weight split) (section 3.14 table) [vetter A2 2026-12-17: read on the clean NCBI HTML of chapter 3, fetch-tool summary with short quotes; matches the writer cells]",
+    "min_age_years": 0.0219,
+    "max_age_years": 0.0829,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     1,
+     1
+    ]
+   }
+  ],
+  "field_notes": [
+   "Band edges (writer arithmetic): 7 days = 0.0192 y, 8 days = 0.0219 y; band 0-7 days ends 0.0218; 8 days-<1 month = 0.0219-0.0829; child band starts 0.083 (1 month, live convention).",
+   "Vetter A2 2026-12-17: MSF EssDr page and WHO ch3 (NCBI HTML) re-opened; every main and WHO figure matches. Status stays Provisional: alternatives are single-source figures that differ from the main."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "gentamicin_severe_child",
+  "name": "Gentamicin",
+  "alternative_names": [
+   "Garamycin"
+  ],
+  "route": "IV or IM",
+  "indication": "severe bacterial infection (sepsis; meningitis; pneumonia) with ampicillin: child 1 month to 17 years",
+  "dose_mg_per_kg": [
+   4.5,
+   7.5
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "WHO septicaemia 7-10 days; malnutrition 7 days; MSF by indication",
+  "strengths": [],
+  "contraindications": [
+   "Allergy to aminoglycosides (MSF).",
+   "Pregnancy: MSF 'administer only if clearly needed (risk of fetal ototoxicity)' - not an 'avoid'. Severe infection in pregnancy: weigh the baby's hearing risk against the infection."
+  ],
+  "warnings": [
+   "Can cause permanent deafness/dizziness and kidney damage; stop if dizziness, ringing in the ears or hearing loss (MSF). Caution and lower dose in kidney problems (MSF).",
+   "Do not combine with another aminoglycoside; avoid or monitor with furosemide, amphotericin B, vancomycin (MSF).",
+   "Do not mix in the same syringe; penicillins and cephalosporins inactivate it - flush the line between drugs (MSF).",
+   "Breast-feeding: no contra-indication; watch the baby for diarrhoea or blood in stool (MSF).",
+   "MSF meningitis in infants 1-3 months: 2.5 mg/kg every 8 hours (with ampicillin or cloxacillin)."
+  ],
+  "seek_help": [
+   "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, GENTAMICIN injectable (content updated Jul 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/gentamicin-injectable-16682735.html",
+    "quote": "Neonates < 2 kg 0-7 days: 5 mg/kg every 36 hours by IV injection or infusion; 0-7 days >= 2 kg and 8 days to < 1 month: 5 mg/kg once daily. Meningitis 1-3 months: 2.5 mg/kg every 8 hours. Other severe infections: children from 1 month 4.5-7.5 mg/kg once daily; adults 5-6 mg/kg once daily [paraphrase] [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book 2013, p.180 septicaemia (children)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
+    "quote": "Give IV ampicillin at 50 mg/kg every 6 h plus IV gentamicin 7.5 mg/kg once a day for 7-10 days; ... When staphylococcal infection is strongly suspected, give flucloxacillin at 50 mg/kg every 6 h IV plus IV gentamicin at 7.5 mg/kg once a day [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "MSF 4.5-7.5 mg/kg once daily; WHO 7.5 mg/kg once daily (top of the MSF range)."
+  ],
+  "status": "Verified",
+  "alternative_doses": [
+   {
+    "label": "WHO Pocket Book septicaemia",
+    "when": "children",
+    "dose_mg_per_kg": [
+     7.5,
+     7.5
+    ],
+    "frequency": "once a day",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "7-10 days",
+    "fixed_dose": null,
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
+    "quote": "IV gentamicin 7.5 mg/kg once a day for 7-10 days",
+    "min_age_years": 0.083,
+    "max_age_years": 17.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     1,
+     1
+    ]
+   }
+  ],
+  "field_notes": [
+   "Verified on 7.5 mg/kg once daily (MSF upper end = WHO). Lower 4.5 is MSF only.",
+   "max_age 17.99 writer choice.",
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - MSF 4.5-7.5 mg/kg + WHO ch.6 7.5 mg/kg once daily. Other figures shown are labelled with their source."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "gentamicin_severe_adult",
+  "name": "Gentamicin",
+  "alternative_names": [
+   "Garamycin"
+  ],
+  "route": "IV or IM",
+  "indication": "severe bacterial infection (sepsis; meningitis; pneumonia) with ampicillin: adults",
+  "dose_mg_per_kg": [
+   5,
+   6
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "by indication and response (MSF)",
+  "strengths": [],
+  "contraindications": [
+   "Allergy to aminoglycosides (MSF).",
+   "Pregnancy: MSF 'administer only if clearly needed (risk of fetal ototoxicity)' - not an 'avoid'. Severe infection in pregnancy: weigh the baby's hearing risk against the infection."
+  ],
+  "warnings": [
+   "Can cause permanent deafness/dizziness and kidney damage; stop if dizziness, ringing in the ears or hearing loss (MSF). Caution and lower dose in kidney problems (MSF).",
+   "Do not combine with another aminoglycoside; avoid or monitor with furosemide, amphotericin B, vancomycin (MSF).",
+   "Do not mix in the same syringe; penicillins and cephalosporins inactivate it - flush the line between drugs (MSF).",
+   "Breast-feeding: no contra-indication; watch the baby for diarrhoea or blood in stool (MSF)."
+  ],
+  "seek_help": [
+   "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, GENTAMICIN injectable (content updated Jul 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/gentamicin-injectable-16682735.html",
+    "quote": "Neonates < 2 kg 0-7 days: 5 mg/kg every 36 hours by IV injection or infusion; 0-7 days >= 2 kg and 8 days to < 1 month: 5 mg/kg once daily. Meningitis 1-3 months: 2.5 mg/kg every 8 hours. Other severe infections: children from 1 month 4.5-7.5 mg/kg once daily; adults 5-6 mg/kg once daily [paraphrase] [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source (MSF).",
+   "Vetter A2 2026-12-17: avoid_in_pregnancy CLEARED (was true): MSF exact wording is 'administer only if clearly needed (risk of fetal ototoxicity)', not 'avoid'; now consistent with the child entry. Wording kept in contraindications."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "cefotaxime_severe_newborn_0to7d",
+  "name": "Cefotaxime",
+  "alternative_names": [
+   "Claforan"
+  ],
+  "route": "IV or IM",
+  "indication": "severe bacterial infection (meningitis; pneumonia; urinary infection): newborn 0 to 7 days",
+  "dose_mg_per_kg": [
+   50,
+   50
+  ],
+  "frequency": "every 12 hours",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0,
+  "max_age_years": 0.0218,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": true,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "by indication and response (MSF)",
+  "strengths": [],
+  "contraindications": [
+   "Allergy to cephalosporins or penicillins (MSF)."
+  ],
+  "warnings": [
+   "Reduce dose in kidney impairment; caution with amphotericin B, aminoglycosides, pentamidine (MSF).",
+   "Heart rhythm problems if given IV too fast (MSF). Do not mix with other drugs (MSF).",
+   "Pregnancy and breast-feeding: no contra-indication (MSF).",
+   "Duration (WHO Pocket Book ch.3): serious newborn infections at least 7-10 days (section 3.8); neonatal MENINGITIS: ampicillin and gentamicin for 3 weeks (section 3.9). Not improving within 2-3 days: change treatment or refer (3.8).",
+   "Route: MSF IV, or IM if IV not possible; WHO 3.14 table lists cefotaxime as IV only."
+  ],
+  "seek_help": [
+   "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, CEFOTAXIME injectable (content updated Jul 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/cefotaxime-injectable-16682521.html",
+    "quote": "0 to 7 days: 50 mg/kg every 12 hours; 8 days to < 1 month: 50 mg/kg every 8 hours; Child 1 month and over, and adults: 50 mg/kg (max. 2 g) every 8 hours. Gonococcal conjunctivitis: 100 mg/kg IM single dose [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book of Hospital Care for Children 2013, Ch.3 neonatal drug table pp.69-72",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [vetter A2 2026-12-17: re-checked against the clean NCBI chapter 3 HTML (section 3.14 table): all cells match; the PDF itself now returns a captcha]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book of Hospital Care for Children 2013, ch.3 section 3.9 (NCBI HTML)",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "Cefotaxime: 50 mg/kg every 12 h if < 7 days or every 6-8 h if > 7 days of age [fetch-tool short quote], with gentamicin for 3 weeks",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same dose (50 mg/kg), different frequency: MSF every 12 hours; WHO table every 8 h (every 12 h if preterm). Same use and quantity -> MSF (fewer doses) main as stricter; WHO shown.",
+   "WHO Pocket Book section 3.9 (neonatal meningitis) gives a different schedule from its own 3.14 table: cefotaxime 50 mg/kg every 12 h if < 7 days, every 6-8 h if > 7 days, plus gentamicin for 3 weeks. MSF (every 12 h week 1, every 8 h after) agrees with section 3.9. Table and section 3.9 both shown."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "WHO Pocket Book neonatal table, IV (re-checked vetter A2 2026-12-17)",
+    "when": "newborn 0 to 7 days",
+    "dose_mg_per_kg": [
+     50,
+     50
+    ],
+    "frequency": "every 8 h (every 12 h if preterm)",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "Cefotaxime IV 50 mg/kg: premature infants every 12 h; first week of life every 8 h; weeks 2-4 every 6 h (section 3.14 table; route IV only in the table) [vetter A2 2026-12-17: read on the clean NCBI HTML of chapter 3, fetch-tool summary with short quotes; matches the writer cells]",
+    "min_age_years": 0,
+    "max_age_years": 0.0218,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     2,
+     3
+    ]
+   }
+  ],
+  "field_notes": [
+   "Band edges (writer arithmetic): 7 days = 0.0192 y, 8 days = 0.0219 y; band 0-7 days ends 0.0218; 8 days-<1 month = 0.0219-0.0829; child band starts 0.083 (1 month, live convention).",
+   "Vetter A2 2026-12-17: MSF EssDr page and WHO ch3 (NCBI HTML) re-opened; every main and WHO figure matches. Status stays Provisional: alternatives are single-source figures that differ from the main."
+  ],
+  "doses_per_day": [
+   2,
+   2
+  ]
+ },
+ {
+  "id": "cefotaxime_severe_newborn_8to28d",
+  "name": "Cefotaxime",
+  "alternative_names": [
+   "Claforan"
+  ],
+  "route": "IV or IM",
+  "indication": "severe bacterial infection (meningitis; pneumonia; urinary infection): newborn 8 days to under 1 month",
+  "dose_mg_per_kg": [
+   50,
+   50
+  ],
+  "frequency": "every 8 hours",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.0219,
+  "max_age_years": 0.0829,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": true,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "by indication and response (MSF)",
+  "strengths": [],
+  "contraindications": [
+   "Allergy to cephalosporins or penicillins (MSF)."
+  ],
+  "warnings": [
+   "Reduce dose in kidney impairment; caution with amphotericin B, aminoglycosides, pentamidine (MSF).",
+   "Heart rhythm problems if given IV too fast (MSF). Do not mix with other drugs (MSF).",
+   "Pregnancy and breast-feeding: no contra-indication (MSF).",
+   "Duration (WHO Pocket Book ch.3): serious newborn infections at least 7-10 days (section 3.8); neonatal MENINGITIS: ampicillin and gentamicin for 3 weeks (section 3.9). Not improving within 2-3 days: change treatment or refer (3.8).",
+   "Route: MSF IV, or IM if IV not possible; WHO 3.14 table lists cefotaxime as IV only."
+  ],
+  "seek_help": [
+   "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, CEFOTAXIME injectable (content updated Jul 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/cefotaxime-injectable-16682521.html",
+    "quote": "0 to 7 days: 50 mg/kg every 12 hours; 8 days to < 1 month: 50 mg/kg every 8 hours; Child 1 month and over, and adults: 50 mg/kg (max. 2 g) every 8 hours. Gonococcal conjunctivitis: 100 mg/kg IM single dose [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book of Hospital Care for Children 2013, Ch.3 neonatal drug table pp.69-72",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [vetter A2 2026-12-17: re-checked against the clean NCBI chapter 3 HTML (section 3.14 table): all cells match; the PDF itself now returns a captcha]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book of Hospital Care for Children 2013, ch.3 section 3.9 (NCBI HTML)",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "Cefotaxime: 50 mg/kg every 12 h if < 7 days or every 6-8 h if > 7 days of age [fetch-tool short quote], with gentamicin for 3 weeks",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same dose (50 mg/kg), different frequency: MSF every 8 hours; WHO table every 6 h. Same use and quantity -> MSF (fewer doses) main as stricter; WHO shown.",
+   "WHO Pocket Book section 3.9 (neonatal meningitis) gives a different schedule from its own 3.14 table: cefotaxime 50 mg/kg every 12 h if < 7 days, every 6-8 h if > 7 days, plus gentamicin for 3 weeks. MSF (every 12 h week 1, every 8 h after) agrees with section 3.9. Table and section 3.9 both shown."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "WHO Pocket Book neonatal table, IV (re-checked vetter A2 2026-12-17)",
+    "when": "newborn 8 days to under 1 month",
+    "dose_mg_per_kg": [
+     50,
+     50
+    ],
+    "frequency": "every 6 h",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "Cefotaxime IV 50 mg/kg: weeks 2-4 every 6 h (section 3.14 table; route IV only) [vetter A2 2026-12-17: read on the clean NCBI HTML of chapter 3, fetch-tool summary with short quotes; matches the writer cells]",
+    "min_age_years": 0.0219,
+    "max_age_years": 0.0829,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     4,
+     4
+    ]
+   }
+  ],
+  "field_notes": [
+   "Band edges (writer arithmetic): 7 days = 0.0192 y, 8 days = 0.0219 y; band 0-7 days ends 0.0218; 8 days-<1 month = 0.0219-0.0829; child band starts 0.083 (1 month, live convention).",
+   "Vetter A2 2026-12-17: MSF EssDr page and WHO ch3 (NCBI HTML) re-opened; every main and WHO figure matches. Status stays Provisional: alternatives are single-source figures that differ from the main."
+  ],
+  "doses_per_day": [
+   3,
+   3
+  ]
+ },
+ {
+  "id": "cefotaxime_severe",
+  "name": "Cefotaxime",
+  "alternative_names": [
+   "Claforan"
+  ],
+  "route": "IV or IM",
+  "indication": "severe bacterial infection (meningitis; pneumonia; urinary infection): child 1 month and over and adults",
+  "dose_mg_per_kg": [
+   50,
+   50
+  ],
+  "frequency": "every 8 hours",
+  "max_single_dose_mg": 2000,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "WHO meningitis 7-10 days; MSF by indication and response",
+  "strengths": [],
+  "contraindications": [
+   "Allergy to cephalosporins or penicillins (MSF)."
+  ],
+  "warnings": [
+   "Reduce dose in kidney impairment; caution with amphotericin B, aminoglycosides, pentamidine (MSF).",
+   "Heart rhythm problems if given IV too fast (MSF). Do not mix with other drugs (MSF).",
+   "Pregnancy and breast-feeding: no contra-indication (MSF)."
+  ],
+  "seek_help": [
+   "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, CEFOTAXIME injectable (content updated Jul 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/cefotaxime-injectable-16682521.html",
+    "quote": "0 to 7 days: 50 mg/kg every 12 hours; 8 days to < 1 month: 50 mg/kg every 8 hours; Child 1 month and over, and adults: 50 mg/kg (max. 2 g) every 8 hours. Gonococcal conjunctivitis: 100 mg/kg IM single dose [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book 2013, p.169 meningitis",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
+    "quote": "Cefotaxime: 50 mg/kg per dose IM or IV every 6 h for 7-10 days. Chloramphenicol: 25 mg/kg IM or IV every 6 h plus ampicillin: 50 mg/kg IM or IV every 6 h for 10 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Meningitis: WHO 50 mg/kg every 6 h; MSF 50 mg/kg (max 2 g) every 8 h. Same use and quantity -> MSF main (stricter); WHO shown."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "WHO Pocket Book meningitis (children)",
+    "when": "children with meningitis",
+    "dose_mg_per_kg": [
+     50,
+     50
+    ],
+    "frequency": "every 6 h",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "7-10 days",
+    "fixed_dose": null,
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
+    "quote": "Cefotaxime: 50 mg/kg per dose IM or IV every 6 h for 7-10 days",
+    "min_age_years": 0.083,
+    "max_age_years": 17.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     4,
+     4
+    ]
+   }
+  ],
+  "field_notes": [
+   "MSF gives one formula for child 1 month+ AND adults (max 2 g per dose = 6 g/day)."
+  ],
+  "doses_per_day": [
+   3,
+   3
+  ]
+ },
+ {
+  "id": "cefotaxime_newborn_eye",
+  "name": "Cefotaxime",
+  "alternative_names": [
+   "Claforan"
+  ],
+  "route": "IM",
+  "indication": "gonococcal eye infection in a newborn (pus from the eyes in the first weeks), if ceftriaxone is unavailable or contra-indicated",
+  "dose_mg_per_kg": [
+   100,
+   100
+  ],
+  "frequency": "single dose",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0,
+  "max_age_years": 0.0829,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": true,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "one dose",
+  "strengths": [],
+  "contraindications": [
+   "Allergy to cephalosporins or penicillins (MSF)."
+  ],
+  "warnings": [
+   "Also wash the eyes and apply tetracycline eye ointment every hour until systemic treatment is available (MSF tetracycline page).",
+   "WHO Pocket Book ch.3 uses CEFTRIAXONE (not cefotaxime) for newborn pus from the eye, with two different caps in the same book: table 3.14 \"50 mg/kg once IM (max. 125 mg)\"; section 3.12.2 \"50 mg/kg up to a maximum total dose of 150 mg IM once\" (or kanamycin 25 mg/kg, max 75 mg IM once). Different medicine; both WHO figures shown."
+  ],
+  "seek_help": [
+   "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, CEFOTAXIME injectable (content updated Jul 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/cefotaxime-injectable-16682521.html",
+    "quote": "0 to 7 days: 50 mg/kg every 12 hours; 8 days to < 1 month: 50 mg/kg every 8 hours; Child 1 month and over, and adults: 50 mg/kg (max. 2 g) every 8 hours. Gonococcal conjunctivitis: 100 mg/kg IM single dose [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source (MSF)."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "cloxacillin_iv_newborn_0to7d",
+  "name": "Cloxacillin",
+  "alternative_names": [
+   "Orbenin",
+   "flucloxacillin (WHO gives the same dose for either)"
+  ],
+  "route": "IV",
+  "indication": "severe staphylococcal infection (skin; bone; joint; septicaemia): newborn 0 to 7 days, 2 kg and over",
+  "dose_mg_per_kg": [
+   50,
+   50
+  ],
+  "frequency": "every 8 hours",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0,
+  "max_age_years": 0.0218,
+  "min_weight_kg": 2,
+  "max_weight_kg": null,
+  "newborn_ok": true,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "by indication; switch to oral as soon as possible (MSF)",
+  "strengths": [],
+  "contraindications": [
+   "Penicillin allergy (MSF).",
+   "Caution: cephalosporin allergy; reduce dose in severe kidney impairment (MSF)."
+  ],
+  "warnings": [
+   "Erysipelas and cellulitis: HALF the dose (MSF).",
+   "Give IV over 60 minutes; dilute (MSF). Switch to oral (co-amoxiclav or cefalexin) as soon as possible (MSF).",
+   "Pregnancy and breast-feeding: no contra-indication listed (MSF).",
+   "WHO 3.14 table gives cloxacillin 25 mg/kg or 50 mg/kg per dose and names no route; MSF: IV infusion over 60 minutes, diluted in 5 ml/kg in children under 20 kg."
+  ],
+  "seek_help": [
+   "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, CLOXACILLIN injectable (last updated Sept 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/cloxacillin-injectable-16682609.html",
+    "quote": "Neonate 0-7 days < 2 kg: 50 mg/kg every 12 hours; 0-7 days >= 2 kg: 50 mg/kg every 8 hours; 8 days to < 1 month < 2 kg: 50 mg/kg every 8 hours; >= 2 kg: 50 mg/kg every 6 hours; Child 1 month and over: 25 to 50 mg/kg (max. 2 g) every 6 hours; Adult: 2 g every 6 hours. Erysipelas and cellulitis: half the above dose [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book of Hospital Care for Children 2013, Ch.3 neonatal drug table pp.69-72",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [vetter A2 2026-12-17: re-checked against the clean NCBI chapter 3 HTML (section 3.14 table): all cells match; the PDF itself now returns a captcha]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "MSF 50 mg/kg every 8 hours (2 kg+) or every 12 hours (under 2 kg); WHO table 25-50 mg/kg every 12 h (no weight split). Different weight bands -> both shown, not ranked."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "MSF under 2 kg",
+    "when": "newborn 0 to 7 days, under 2 kg",
+    "dose_mg_per_kg": [
+     50,
+     50
+    ],
+    "frequency": "every 12 hours",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/cloxacillin-injectable-16682609.html",
+    "quote": "50 mg/kg every 12 hours (under 2 kg)",
+    "min_age_years": 0,
+    "max_age_years": 0.0218,
+    "min_weight_kg": null,
+    "max_weight_kg": 2,
+    "covers_outside_main": true,
+    "doses_per_day": [
+     2,
+     2
+    ]
+   },
+   {
+    "label": "WHO Pocket Book neonatal table (re-checked vetter A2 2026-12-17)",
+    "when": "newborn 0 to 7 days",
+    "dose_mg_per_kg": [
+     25,
+     50
+    ],
+    "frequency": "every 12 h",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "Cloxacillin 25 mg/kg or 50 mg/kg per dose; first week every 12 h (section 3.14 table; no route given in the row) [vetter A2 2026-12-17: read on the clean NCBI HTML of chapter 3, fetch-tool summary with short quotes; matches the writer cells]",
+    "min_age_years": 0,
+    "max_age_years": 0.0218,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": true,
+    "doses_per_day": [
+     2,
+     2
+    ]
+   }
+  ],
+  "field_notes": [
+   "Band edges (writer arithmetic): 7 days = 0.0192 y, 8 days = 0.0219 y; band 0-7 days ends 0.0218; 8 days-<1 month = 0.0219-0.0829; child band starts 0.083 (1 month, live convention).",
+   "Vetter A2 2026-12-17: MSF EssDr page and WHO ch3 (NCBI HTML) re-opened; every main and WHO figure matches. Status stays Provisional: alternatives are single-source figures that differ from the main."
+  ],
+  "doses_per_day": [
+   3,
+   3
+  ]
+ },
+ {
+  "id": "cloxacillin_iv_newborn_8to28d",
+  "name": "Cloxacillin",
+  "alternative_names": [
+   "Orbenin",
+   "flucloxacillin (WHO gives the same dose for either)"
+  ],
+  "route": "IV",
+  "indication": "severe staphylococcal infection (skin; bone; joint; septicaemia): newborn 8 days to under 1 month, 2 kg and over",
+  "dose_mg_per_kg": [
+   50,
+   50
+  ],
+  "frequency": "every 6 hours",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.0219,
+  "max_age_years": 0.0829,
+  "min_weight_kg": 2,
+  "max_weight_kg": null,
+  "newborn_ok": true,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "by indication; switch to oral as soon as possible (MSF)",
+  "strengths": [],
+  "contraindications": [
+   "Penicillin allergy (MSF).",
+   "Caution: cephalosporin allergy; reduce dose in severe kidney impairment (MSF)."
+  ],
+  "warnings": [
+   "Erysipelas and cellulitis: HALF the dose (MSF).",
+   "Give IV over 60 minutes; dilute (MSF). Switch to oral (co-amoxiclav or cefalexin) as soon as possible (MSF).",
+   "Pregnancy and breast-feeding: no contra-indication listed (MSF).",
+   "WHO 3.14 table gives cloxacillin 25 mg/kg or 50 mg/kg per dose and names no route; MSF: IV infusion over 60 minutes, diluted in 5 ml/kg in children under 20 kg."
+  ],
+  "seek_help": [
+   "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, CLOXACILLIN injectable (last updated Sept 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/cloxacillin-injectable-16682609.html",
+    "quote": "Neonate 0-7 days < 2 kg: 50 mg/kg every 12 hours; 0-7 days >= 2 kg: 50 mg/kg every 8 hours; 8 days to < 1 month < 2 kg: 50 mg/kg every 8 hours; >= 2 kg: 50 mg/kg every 6 hours; Child 1 month and over: 25 to 50 mg/kg (max. 2 g) every 6 hours; Adult: 2 g every 6 hours. Erysipelas and cellulitis: half the above dose [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book of Hospital Care for Children 2013, Ch.3 neonatal drug table pp.69-72",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [vetter A2 2026-12-17: re-checked against the clean NCBI chapter 3 HTML (section 3.14 table): all cells match; the PDF itself now returns a captcha]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "MSF 50 mg/kg every 6 hours (2 kg+) or every 8 hours (under 2 kg); WHO table 25-50 mg/kg every 8 h (no weight split). Different weight bands -> both shown, not ranked."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "MSF under 2 kg",
+    "when": "newborn 8 days to under 1 month, under 2 kg",
+    "dose_mg_per_kg": [
+     50,
+     50
+    ],
+    "frequency": "every 8 hours",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/cloxacillin-injectable-16682609.html",
+    "quote": "50 mg/kg every 8 hours (under 2 kg)",
+    "min_age_years": 0.0219,
+    "max_age_years": 0.0829,
+    "min_weight_kg": null,
+    "max_weight_kg": 2,
+    "covers_outside_main": true,
+    "doses_per_day": [
+     3,
+     3
+    ]
+   },
+   {
+    "label": "WHO Pocket Book neonatal table (re-checked vetter A2 2026-12-17)",
+    "when": "newborn 8 days to under 1 month",
+    "dose_mg_per_kg": [
+     25,
+     50
+    ],
+    "frequency": "every 8 h",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "Cloxacillin 25 mg/kg or 50 mg/kg per dose; weeks 2-4 every 8 h (section 3.14 table; no route given in the row) [vetter A2 2026-12-17: read on the clean NCBI HTML of chapter 3, fetch-tool summary with short quotes; matches the writer cells]",
+    "min_age_years": 0.0219,
+    "max_age_years": 0.0829,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": true,
+    "doses_per_day": [
+     3,
+     3
+    ]
+   }
+  ],
+  "field_notes": [
+   "Band edges (writer arithmetic): 7 days = 0.0192 y, 8 days = 0.0219 y; band 0-7 days ends 0.0218; 8 days-<1 month = 0.0219-0.0829; child band starts 0.083 (1 month, live convention).",
+   "Vetter A2 2026-12-17: MSF EssDr page and WHO ch3 (NCBI HTML) re-opened; every main and WHO figure matches. Status stays Provisional: alternatives are single-source figures that differ from the main."
+  ],
+  "doses_per_day": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "cloxacillin_iv_child",
+  "name": "Cloxacillin",
+  "alternative_names": [
+   "Orbenin",
+   "flucloxacillin (WHO gives the same dose for either)"
+  ],
+  "route": "IV",
+  "indication": "severe staphylococcal infection (skin; bone; joint; septicaemia): child 1 month to 17 years",
+  "dose_mg_per_kg": [
+   25,
+   50
+  ],
+  "frequency": "every 6 hours",
+  "max_single_dose_mg": 2000,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "WHO mastoiditis 10 days total; by indication (MSF)",
+  "strengths": [],
+  "contraindications": [
+   "Penicillin allergy (MSF).",
+   "Caution: cephalosporin allergy; reduce dose in severe kidney impairment (MSF)."
+  ],
+  "warnings": [
+   "Erysipelas and cellulitis: HALF the dose (MSF).",
+   "Give IV over 60 minutes; dilute (MSF). Switch to oral (co-amoxiclav or cefalexin) as soon as possible (MSF).",
+   "Pregnancy and breast-feeding: no contra-indication listed (MSF).",
+   "WHO ch.6: mastoiditis cloxacillin/flucloxacillin 50 mg/kg every 6 h IV or IM, 10 days total; septic arthritis/osteomyelitis 50 mg/kg every 6 h IM or IV (children over 3 years), then oral to 3 weeks (arthritis) or 5 weeks (osteomyelitis); septicaemia with suspected staphylococcus: flucloxacillin 50 mg/kg every 6 h IV + gentamicin 7.5 mg/kg once daily."
+  ],
+  "seek_help": [
+   "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, CLOXACILLIN injectable (last updated Sept 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/cloxacillin-injectable-16682609.html",
+    "quote": "Neonate 0-7 days < 2 kg: 50 mg/kg every 12 hours; 0-7 days >= 2 kg: 50 mg/kg every 8 hours; 8 days to < 1 month < 2 kg: 50 mg/kg every 8 hours; >= 2 kg: 50 mg/kg every 6 hours; Child 1 month and over: 25 to 50 mg/kg (max. 2 g) every 6 hours; Adult: 2 g every 6 hours. Erysipelas and cellulitis: half the above dose [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book 2013, p.182 mastoiditis and p.187 septic arthritis/osteomyelitis",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
+    "quote": "Give IV or IM cloxacillin or flucloxacillin at 50 mg/kg every 6 h ... for a total course of 10 days. Treat with IM or IV cloxacillin or flucloxacillin (50 mg/kg every 6 h) for children aged > 3 years [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book 2013, p.180 septicaemia (children)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
+    "quote": "Give IV ampicillin at 50 mg/kg every 6 h plus IV gentamicin 7.5 mg/kg once a day for 7-10 days; ... When staphylococcal infection is strongly suspected, give flucloxacillin at 50 mg/kg every 6 h IV plus IV gentamicin at 7.5 mg/kg once a day [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "MSF 25-50 mg/kg (max 2 g) every 6 h; WHO 50 mg/kg every 6 h (top of MSF range). Agree on 50 mg/kg every 6 h."
+  ],
+  "status": "Verified",
+  "alternative_doses": [],
+  "field_notes": [
+   "Verified on 50 mg/kg every 6 h (MSF + WHO). Max 2 g MSF only. MSF weight table: 12 years/38 kg and over = adult 2 g dose.",
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - MSF 25-50 mg/kg (max 2 g) every 6 h + WHO ch.6 50 mg/kg every 6 h. Other figures shown are labelled with their source."
+  ],
+  "doses_per_day": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "cloxacillin_iv_adult",
+  "name": "Cloxacillin",
+  "alternative_names": [
+   "Orbenin"
+  ],
+  "route": "IV",
+  "indication": "severe staphylococcal infection (skin; bone; joint; septicaemia): adults",
+  "dose_mg_per_kg": null,
+  "frequency": "every 6 hours",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 2000,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 2 g every 6 hours IV (MSF); cellulitis: half (1 g every 6 hours).",
+  "duration": null,
+  "strengths": [],
+  "contraindications": [
+   "Penicillin allergy (MSF).",
+   "Caution: cephalosporin allergy; reduce dose in severe kidney impairment (MSF)."
+  ],
+  "warnings": [
+   "Erysipelas and cellulitis: HALF the dose (MSF).",
+   "Give IV over 60 minutes; dilute (MSF). Switch to oral (co-amoxiclav or cefalexin) as soon as possible (MSF).",
+   "Pregnancy and breast-feeding: no contra-indication listed (MSF)."
+  ],
+  "seek_help": [
+   "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, CLOXACILLIN injectable (last updated Sept 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/cloxacillin-injectable-16682609.html",
+    "quote": "Neonate 0-7 days < 2 kg: 50 mg/kg every 12 hours; 0-7 days >= 2 kg: 50 mg/kg every 8 hours; 8 days to < 1 month < 2 kg: 50 mg/kg every 8 hours; >= 2 kg: 50 mg/kg every 6 hours; Child 1 month and over: 25 to 50 mg/kg (max. 2 g) every 6 hours; Adult: 2 g every 6 hours. Erysipelas and cellulitis: half the above dose [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source (MSF)."
+  ],
+  "doses_per_day": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "cloxacillin_impetigo",
+  "name": "Cloxacillin",
+  "alternative_names": [
+   "Orbenin"
+  ],
+  "route": "oral",
+  "indication": "impetigo (crusted skin sores): child over 10 years (MSF prefers cefalexin)",
+  "dose_mg_per_kg": [
+   15,
+   15
+  ],
+  "frequency": "3 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": 3000,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 10,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "7 days",
+  "strengths": [
+   "250 mg and 500 mg capsules",
+   "125 mg/5 ml powder for oral solution"
+  ],
+  "contraindications": [
+   "Penicillin allergy (MSF)."
+  ],
+  "warnings": [
+   "MSF prefers cefalexin for impetigo (cefalexin_skin).",
+   "Take between meals (MSF). Diarrhoea is common (MSF).",
+   "Pregnancy and breast-feeding: no contra-indication (MSF).",
+   "MSF weight table (3 times daily, 7 days): 10 to < 13 years (30 to < 45 kg) 500 mg; 13 to < 15 years (45 to < 55 kg) 750 mg; adult (55 kg and over) 1 g."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, CLOXACILLIN oral (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/cloxacillin-oral-16683395.html",
+    "quote": "Impetigo (preferably use cefalexin for this indication). Child over 10 years: 15 mg/kg 3 times daily for 7 days (max. 3 g daily). Adult: 1 g 3 times daily for 7 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source. MSF gives no oral cloxacillin dose under 10 years.",
+   "Vetter A2 2026-12-17: min_age 10 confirmed: MSF weight table row '10 to < 13 years (30 to < 45 kg)' includes age 10 (text says 'over 10'). MSF table: 13 to < 15 years (45 to < 55 kg) 750 mg x3; adults (55 kg+) 1 g x3."
+  ],
+  "doses_per_day": [
+   3,
+   3
+  ]
+ },
+ {
+  "id": "cloxacillin_impetigo_adult",
+  "name": "Cloxacillin",
+  "alternative_names": [
+   "Orbenin"
+  ],
+  "route": "oral",
+  "indication": "impetigo (crusted skin sores): adults",
+  "dose_mg_per_kg": null,
+  "frequency": "3 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 1000,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 1 g 3 times daily for 7 days (MSF).",
+  "duration": "7 days",
+  "strengths": [],
+  "contraindications": [
+   "Penicillin allergy (MSF)."
+  ],
+  "warnings": [],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, CLOXACILLIN oral (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/cloxacillin-oral-16683395.html",
+    "quote": "Impetigo (preferably use cefalexin for this indication). Child over 10 years: 15 mg/kg 3 times daily for 7 days (max. 3 g daily). Adult: 1 g 3 times daily for 7 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [],
+  "doses_per_day": [
+   3,
+   3
+  ]
+ },
+ {
+  "id": "flucloxacillin_mastitis",
+  "name": "Flucloxacillin",
+  "alternative_names": [
+   "Floxapen"
+  ],
+  "route": "oral",
+  "indication": "mastitis (breast infection while breastfeeding): adult women",
+  "dose_mg_per_kg": null,
+  "frequency": "4 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 500,
+  "adult_dose": null,
+  "fixed_dose": "Breastfeeding women: 500 mg every 6 hours (4 times daily) for 7 days (NHS Forth Valley); HSE: 500 mg to 1 g every 6 hours for 5 to 10 days.",
+  "duration": "7 days (NHS FV); 5-10 days (HSE)",
+  "strengths": [],
+  "contraindications": [
+   "Penicillin allergy - use cefalexin (non-severe allergy) or clarithromycin/clindamycin (NHS FV, HSE)."
+  ],
+  "warnings": [
+   "Keep breastfeeding or expressing from the affected breast (HSE, NHS Forth Valley, AAFP); safe for the baby.",
+   "Reassess after 5 days (HSE). A painful fluctuant lump = abscess: needs drainage or needle aspiration (AAFP).",
+   "HSE: 'Low dose i.e., 250mg or 8-hourly dosing may result in treatment failure.' If improving but not fully resolved at 5 days, extend the course (HSE)."
+  ],
+  "seek_help": [
+   "High fever, spreading redness, a lump that does not settle, or no better in 48-72 h: get help."
+  ],
+  "sources": [
+   {
+    "source": "NHS Forth Valley antimicrobial guidance (Right Decisions, NHS Scotland), Mastitis (undated, (c) 2026)",
+    "url": "https://www.rightdecisions.scot.nhs.uk/antimicrobial-prescribing-nhs-forth-valley/primary-care-guidance/skin-infections/mastitis",
+    "quote": "Flucoxacillin [sic] 500mg QDS 7 days; Non severe penicillin allergy: Cefalexin 1g TDS 7 days; Severe penicillin allergy: Clarithromycin 500mg BD 7 days. Patient should continue breastfeeding if possible, including from infected breast [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "HSE Ireland, Lactational mastitis antibiotic guidance (reviewed May 2022, minor update Apr 2024)",
+    "url": "https://www.hse.ie/eng/services/list/2/gp/antibiotic-prescribing/conditions-and-treatments/pregnancy-infections/mastitis",
+    "quote": "Flucloxacillin 500mg-1g every 6 hours, 5 to 10 days. Penicillin allergy: clindamycin 300mg-450mg every 6 hours, 5 to 10 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use: NHS FV 500 mg x4/day; HSE 500 mg-1 g x4/day -> main 500 mg (stricter; both include it); HSE upper 1 g shown."
+  ],
+  "status": "Verified",
+  "alternative_doses": [
+   {
+    "label": "HSE upper dose",
+    "when": "mastitis",
+    "dose_mg_per_kg": null,
+    "frequency": "every 6 hours",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "500 mg to 1 g every 6 hours for 5 to 10 days",
+    "source_url": "https://www.hse.ie/eng/services/list/2/gp/antibiotic-prescribing/conditions-and-treatments/pregnancy-infections/mastitis",
+    "quote": "500mg-1g every 6 hours, 5 to 10 days",
+    "min_age_years": 12,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     4,
+     4
+    ]
+   }
+  ],
+  "field_notes": [
+   "min_age 12 is a writer choice so a breastfeeding teenager is not refused; no source gives an age.",
+   "Vetter A2 2026-12-17: NHS Forth Valley table re-read: row 1 flucloxacillin 500 mg QDS 7 days (no allergy qualifier); row 2 non-severe penicillin allergy: cefalexin 1 g TDS 7 days; row 3 severe penicillin allergy: clarithromycin 500 mg BD 7 days. Clindamycin not on that page.",
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - NHS FV 500 mg QDS + HSE 500 mg-1 g every 6 h. Other figures shown are labelled with their source."
+  ],
+  "doses_per_day": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "dicloxacillin_mastitis",
+  "name": "Dicloxacillin",
+  "alternative_names": [
+   "Dynapen"
+  ],
+  "route": "oral",
+  "indication": "mastitis (breast infection while breastfeeding): adult women",
+  "dose_mg_per_kg": null,
+  "frequency": "four times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 500,
+  "adult_dose": null,
+  "fixed_dose": "Breastfeeding women: 500 mg four times daily; usual course 10 to 14 days (AAFP 2008).",
+  "duration": "10-14 days",
+  "strengths": [],
+  "contraindications": [
+   "Penicillin allergy."
+  ],
+  "warnings": [
+   "Keep breastfeeding or expressing from the affected breast (HSE, NHS Forth Valley, AAFP); safe for the baby.",
+   "Reassess after 5 days (HSE). A painful fluctuant lump = abscess: needs drainage or needle aspiration (AAFP).",
+   "AAFP 2008: dicloxacillin brand Dynapen no longer available in the US; dicloxacillin and cloxacillin no longer available in the US. AAFP notes a more recent AFP mastitis article exists (not opened)."
+  ],
+  "seek_help": [
+   "High fever, spreading redness, a lump that does not settle, or no better in 48-72 h: get help."
+  ],
+  "sources": [
+   {
+    "source": "AAFP, Management of Mastitis in Breastfeeding Women, Am Fam Physician 2008;78(6):727 (Table 2)",
+    "url": "https://www.aafp.org/pubs/afp/2008/0915/p727.html",
+    "quote": "Cephalexin (Keflex), 500 mg four times daily; Clindamycin (Cleocin), 300 mg four times daily; Dicloxacillin, 500 mg four times daily. Usual courses 10 to 14 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 2,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source (AAFP, Tier 2). Same drug class as flucloxacillin/cloxacillin."
+  ],
+  "doses_per_day": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "cefalexin_mastitis",
+  "name": "Cefalexin",
+  "alternative_names": [
+   "cephalexin",
+   "Keflex"
+  ],
+  "route": "oral",
+  "indication": "mastitis (breast infection while breastfeeding): adult women",
+  "dose_mg_per_kg": null,
+  "frequency": "four times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 500,
+  "adult_dose": null,
+  "fixed_dose": "Breastfeeding women: 500 mg four times daily (AAFP 2008); NHS Forth Valley (non-severe penicillin allergy): 1 g three times daily for 7 days.",
+  "duration": "10-14 days (AAFP); 7 days (NHS FV)",
+  "strengths": [],
+  "contraindications": [
+   "Severe penicillin allergy (anaphylaxis): NHS FV uses clarithromycin instead."
+  ],
+  "warnings": [
+   "Keep breastfeeding or expressing from the affected breast (HSE, NHS Forth Valley, AAFP); safe for the baby.",
+   "Reassess after 5 days (HSE). A painful fluctuant lump = abscess: needs drainage or needle aspiration (AAFP)."
+  ],
+  "seek_help": [
+   "High fever, spreading redness, a lump that does not settle, or no better in 48-72 h: get help."
+  ],
+  "sources": [
+   {
+    "source": "AAFP, Management of Mastitis in Breastfeeding Women, Am Fam Physician 2008;78(6):727 (Table 2)",
+    "url": "https://www.aafp.org/pubs/afp/2008/0915/p727.html",
+    "quote": "Cephalexin (Keflex), 500 mg four times daily; Clindamycin (Cleocin), 300 mg four times daily; Dicloxacillin, 500 mg four times daily. Usual courses 10 to 14 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 2,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "NHS Forth Valley antimicrobial guidance (Right Decisions, NHS Scotland), Mastitis (undated, (c) 2026)",
+    "url": "https://www.rightdecisions.scot.nhs.uk/antimicrobial-prescribing-nhs-forth-valley/primary-care-guidance/skin-infections/mastitis",
+    "quote": "Flucoxacillin [sic] 500mg QDS 7 days; Non severe penicillin allergy: Cefalexin 1g TDS 7 days; Severe penicillin allergy: Clarithromycin 500mg BD 7 days. Patient should continue breastfeeding if possible, including from infected breast [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use: AAFP 500 mg x4 (2 g/day) vs NHS FV 1 g x3 (3 g/day) -> main AAFP (stricter); NHS FV shown."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "NHS Forth Valley",
+    "when": "non-severe penicillin allergy",
+    "dose_mg_per_kg": null,
+    "frequency": "three times daily",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "1 g three times daily for 7 days",
+    "source_url": "https://www.rightdecisions.scot.nhs.uk/antimicrobial-prescribing-nhs-forth-valley/primary-care-guidance/skin-infections/mastitis",
+    "quote": "Cefalexin 1g TDS 7 days",
+    "min_age_years": 12,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     3,
+     3
+    ]
+   }
+  ],
+  "field_notes": [
+   "Sources disagree -> Provisional.",
+   "Vetter A2 2026-12-17: NHS Forth Valley table re-read: row 1 flucloxacillin 500 mg QDS 7 days (no allergy qualifier); row 2 non-severe penicillin allergy: cefalexin 1 g TDS 7 days; row 3 severe penicillin allergy: clarithromycin 500 mg BD 7 days. Clindamycin not on that page."
+  ],
+  "doses_per_day": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "clindamycin_mastitis",
+  "name": "Clindamycin",
+  "alternative_names": [
+   "Cleocin",
+   "Dalacin C"
+  ],
+  "route": "oral",
+  "indication": "mastitis (breast infection while breastfeeding), penicillin allergy: adult women",
+  "dose_mg_per_kg": null,
+  "frequency": "four times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 300,
+  "adult_dose": null,
+  "fixed_dose": "Breastfeeding women: 300 mg four times daily (AAFP; HSE 300-450 mg every 6 hours for 5 to 10 days).",
+  "duration": "5-10 days (HSE); 10-14 days (AAFP)",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Keep breastfeeding or expressing from the affected breast (HSE, NHS Forth Valley, AAFP); safe for the baby.",
+   "Reassess after 5 days (HSE). A painful fluctuant lump = abscess: needs drainage or needle aspiration (AAFP).",
+   "HSE: low or 8-hourly dosing may result in treatment failure. AAFP: clindamycin often effective against MRSA."
+  ],
+  "seek_help": [
+   "High fever, spreading redness, a lump that does not settle, or no better in 48-72 h: get help."
+  ],
+  "sources": [
+   {
+    "source": "HSE Ireland, Lactational mastitis antibiotic guidance (reviewed May 2022, minor update Apr 2024)",
+    "url": "https://www.hse.ie/eng/services/list/2/gp/antibiotic-prescribing/conditions-and-treatments/pregnancy-infections/mastitis",
+    "quote": "Flucloxacillin 500mg-1g every 6 hours, 5 to 10 days. Penicillin allergy: clindamycin 300mg-450mg every 6 hours, 5 to 10 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "AAFP, Management of Mastitis in Breastfeeding Women, Am Fam Physician 2008;78(6):727 (Table 2)",
+    "url": "https://www.aafp.org/pubs/afp/2008/0915/p727.html",
+    "quote": "Cephalexin (Keflex), 500 mg four times daily; Clindamycin (Cleocin), 300 mg four times daily; Dicloxacillin, 500 mg four times daily. Usual courses 10 to 14 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 2,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use: AAFP 300 mg x4; HSE 300-450 mg x4 -> main 300 mg (stricter; both include it); HSE 450 shown."
+  ],
+  "status": "Verified",
+  "alternative_doses": [
+   {
+    "label": "HSE upper dose",
+    "when": "penicillin allergy",
+    "dose_mg_per_kg": null,
+    "frequency": "every 6 hours",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "300 mg to 450 mg every 6 hours for 5 to 10 days",
+    "source_url": "https://www.hse.ie/eng/services/list/2/gp/antibiotic-prescribing/conditions-and-treatments/pregnancy-infections/mastitis",
+    "quote": "clindamycin 300mg-450mg every 6 hours, 5 to 10 days",
+    "min_age_years": 12,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     4,
+     4
+    ]
+   }
+  ],
+  "field_notes": [
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - AAFP 300 mg x4 + HSE 300-450 mg every 6 h. Other figures shown are labelled with their source."
+  ],
+  "doses_per_day": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "clarithromycin_mastitis",
+  "name": "Clarithromycin",
+  "alternative_names": [
+   "Klacid",
+   "Biaxin"
+  ],
+  "route": "oral",
+  "indication": "mastitis (breast infection while breastfeeding), severe penicillin allergy: adult women",
+  "dose_mg_per_kg": null,
+  "frequency": "twice daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 500,
+  "adult_dose": null,
+  "fixed_dose": "Breastfeeding women with severe penicillin allergy: 500 mg twice daily for 7 days (NHS Forth Valley).",
+  "duration": "7 days",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Keep breastfeeding or expressing from the affected breast (HSE, NHS Forth Valley, AAFP); safe for the baby.",
+   "Reassess after 5 days (HSE). A painful fluctuant lump = abscess: needs drainage or needle aspiration (AAFP)."
+  ],
+  "seek_help": [
+   "High fever, spreading redness, a lump that does not settle, or no better in 48-72 h: get help."
+  ],
+  "sources": [
+   {
+    "source": "NHS Forth Valley antimicrobial guidance (Right Decisions, NHS Scotland), Mastitis (undated, (c) 2026)",
+    "url": "https://www.rightdecisions.scot.nhs.uk/antimicrobial-prescribing-nhs-forth-valley/primary-care-guidance/skin-infections/mastitis",
+    "quote": "Flucoxacillin [sic] 500mg QDS 7 days; Non severe penicillin allergy: Cefalexin 1g TDS 7 days; Severe penicillin allergy: Clarithromycin 500mg BD 7 days. Patient should continue breastfeeding if possible, including from infected breast [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source. Erythromycin for mastitis was asked for but no opened source gives it (gap).",
+   "Vetter A2 2026-12-17: NHS Forth Valley table re-read: row 1 flucloxacillin 500 mg QDS 7 days (no allergy qualifier); row 2 non-severe penicillin allergy: cefalexin 1 g TDS 7 days; row 3 severe penicillin allergy: clarithromycin 500 mg BD 7 days. Clindamycin not on that page."
+  ],
+  "doses_per_day": [
+   2,
+   2
+  ]
+ },
+ {
+  "id": "nystatin_thrush_infant",
+  "name": "Nystatin",
+  "alternative_names": [
+   "Mycostatin",
+   "Nystan"
+  ],
+  "route": "oral (into the mouth)",
+  "indication": "oral thrush (white patches in the mouth; candidiasis): baby under 1 year including newborns",
+  "dose_mg_per_kg": null,
+  "frequency": "4 times a day",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0,
+  "max_age_years": 0.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": true,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "1 ml (100,000 units) of 100,000 units/ml suspension into the mouth 4 times a day for 7 days (MSF child dose; SmPC children; DailyMed premature/low-birth-weight infants; WHO 1-2 ml).",
+  "duration": "7 days (MSF, WHO); at least 48 h after symptoms go (labels)",
+  "strengths": [
+   "100,000 units/ml oral suspension"
+  ],
+  "contraindications": [
+   "Allergy to any ingredient (labels)."
+  ],
+  "warnings": [
+   "Keep in the mouth as long as possible before swallowing; in babies put half in each side of the mouth / on the tongue and inside the cheeks; no feeding for 5-10 minutes (DailyMed, MSF).",
+   "Continue at least 48 hours after symptoms go (DailyMed, SmPC); MSF/WHO: 7 days. Worse or not better after 14 days: reassess (SmPC). Moderate-severe or oesophageal thrush: MSF uses fluconazole.",
+   "Pregnancy: MSF no contra-indication; DailyMed/SmPC - only if clearly needed. Breast-feeding: MSF no contra-indication; labels - caution, excretion unknown."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, NYSTATIN oral (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/nystatin-oral-16684364.html",
+    "quote": "Mild oropharyngeal candidiasis: Child and adult: 100 000 IU 4 times daily (1 ml of the oral suspension 4 times daily) for 7 days. Pregnancy: no contra-indication. Breast-feeding: no contra-indication [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "emc SmPC, Nystan 100,000 units/ml Oral Suspension (Vygoris; SmPC rev. Jul 2023; product marked discontinued)",
+    "url": "https://www.medicines.org.uk/emc/product/408/smpc",
+    "quote": "Adults: 1 ml of the suspension should be dropped into the mouth four times daily. Children: 1 ml should be dropped into the mouth four times a day. For prophylaxis in the newborn the suggested dose is 1 ml once daily. Continue for at least 48 hours after symptoms have disappeared [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 2,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book 2013, p.246 oral thrush (HIV chapter) and p.252",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
+    "quote": "Treat oral thrush with nystatin (100 000 U/ml) suspension. Give 1-2 ml into the mouth four times a day for 7 days. (palliative care p.252: 1 ml nystatin suspension four times a day for 7 days) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "DailyMed, Nystatin oral suspension (PAI Pharma, updated Jul 2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=28b4e26e-206a-4e8a-abfe-774b780e91c3",
+    "quote": "INFANTS: 2 mL (200,000 units) four times daily ... Limited clinical studies in premature and low birth weight infants indicate that 1 mL four times daily is effective. Children and adults: 4 to 6 mL (400,000 to 600,000 units) four times daily. Continue treatment for at least 48 hours after perioral symptoms have disappeared [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use, same measure: MSF/SmPC 1 ml x4; WHO 1-2 ml x4; DailyMed infants 2 ml x4 (premature/LBW 1 ml x4) -> main 1 ml (stricter). SmPC newborn PREVENTION: 1 ml once daily (different use)."
+  ],
+  "status": "Verified",
+  "alternative_doses": [
+   {
+    "label": "DailyMed US label, infants",
+    "when": "infants",
+    "dose_mg_per_kg": null,
+    "frequency": "four times daily",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "2 ml (200,000 units) four times daily",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=28b4e26e-206a-4e8a-abfe-774b780e91c3",
+    "quote": "INFANTS: 2 mL (200,000 units) four times daily",
+    "min_age_years": 0,
+    "max_age_years": 0.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     4,
+     4
+    ]
+   },
+   {
+    "label": "WHO Pocket Book (not re-opened by vetter A2)",
+    "when": "children",
+    "dose_mg_per_kg": null,
+    "frequency": "four times a day",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "7 days",
+    "fixed_dose": "1-2 ml four times a day for 7 days",
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
+    "quote": "Give 1-2 ml into the mouth four times a day for 7 days",
+    "min_age_years": 0,
+    "max_age_years": 0.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     4,
+     4
+    ]
+   }
+  ],
+  "field_notes": [
+   "Verified on 1 ml x4 (MSF + SmPC + DailyMed preterm). Units, not mg: calculator returns text.",
+   "MSF does not name newborns; SmPC and DailyMed (premature infants) do -> newborn_ok true.",
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - MSF child + SmPC children 1 ml x4 (DailyMed premature 1 ml x4). Other figures shown are labelled with their source."
+  ],
+  "doses_per_day": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "nystatin_thrush",
+  "name": "Nystatin",
+  "alternative_names": [
+   "Mycostatin",
+   "Nystan"
+  ],
+  "route": "oral (into the mouth)",
+  "indication": "oral thrush (white patches in the mouth; candidiasis): child 1 year and over and adults",
+  "dose_mg_per_kg": null,
+  "frequency": "4 times a day",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 1,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "1 ml (100,000 units) of 100,000 units/ml suspension into the mouth 4 times a day for 7 days (MSF child and adult; SmPC adults and children).",
+  "duration": "7 days (MSF); at least 48 h after symptoms go (labels)",
+  "strengths": [
+   "100,000 units/ml oral suspension",
+   "100,000 IU lozenges (MSF)"
+  ],
+  "contraindications": [
+   "Allergy to any ingredient (labels)."
+  ],
+  "warnings": [
+   "Keep in the mouth as long as possible before swallowing; in babies put half in each side of the mouth / on the tongue and inside the cheeks; no feeding for 5-10 minutes (DailyMed, MSF).",
+   "Continue at least 48 hours after symptoms go (DailyMed, SmPC); MSF/WHO: 7 days. Worse or not better after 14 days: reassess (SmPC). Moderate-severe or oesophageal thrush: MSF uses fluconazole.",
+   "Pregnancy: MSF no contra-indication; DailyMed/SmPC - only if clearly needed. Breast-feeding: MSF no contra-indication; labels - caution, excretion unknown."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, NYSTATIN oral (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/nystatin-oral-16684364.html",
+    "quote": "Mild oropharyngeal candidiasis: Child and adult: 100 000 IU 4 times daily (1 ml of the oral suspension 4 times daily) for 7 days. Pregnancy: no contra-indication. Breast-feeding: no contra-indication [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "emc SmPC, Nystan 100,000 units/ml Oral Suspension (Vygoris; SmPC rev. Jul 2023; product marked discontinued)",
+    "url": "https://www.medicines.org.uk/emc/product/408/smpc",
+    "quote": "Adults: 1 ml of the suspension should be dropped into the mouth four times daily. Children: 1 ml should be dropped into the mouth four times a day. For prophylaxis in the newborn the suggested dose is 1 ml once daily. Continue for at least 48 hours after symptoms have disappeared [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 2,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "DailyMed, Nystatin oral suspension (PAI Pharma, updated Jul 2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=28b4e26e-206a-4e8a-abfe-774b780e91c3",
+    "quote": "INFANTS: 2 mL (200,000 units) four times daily ... Limited clinical studies in premature and low birth weight infants indicate that 1 mL four times daily is effective. Children and adults: 4 to 6 mL (400,000 to 600,000 units) four times daily. Continue treatment for at least 48 hours after perioral symptoms have disappeared [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book 2013, p.246 oral thrush (HIV chapter) and p.252",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
+    "quote": "Treat oral thrush with nystatin (100 000 U/ml) suspension. Give 1-2 ml into the mouth four times a day for 7 days. (palliative care p.252: 1 ml nystatin suspension four times a day for 7 days) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use, same measure: MSF/SmPC 1 ml x4; WHO 1-2 ml x4 (children); DailyMed children and adults 4-6 ml x4 -> main 1 ml (stricter); others shown."
+  ],
+  "status": "Verified",
+  "alternative_doses": [
+   {
+    "label": "DailyMed US label",
+    "when": "children and adults",
+    "dose_mg_per_kg": null,
+    "frequency": "four times daily",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "4 to 6 ml (400,000 to 600,000 units) four times daily",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=28b4e26e-206a-4e8a-abfe-774b780e91c3",
+    "quote": "4 to 6 mL (400,000 to 600,000 units) four times daily",
+    "min_age_years": 1,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     4,
+     4
+    ]
+   },
+   {
+    "label": "WHO Pocket Book",
+    "when": "children",
+    "dose_mg_per_kg": null,
+    "frequency": "four times a day",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "7 days",
+    "fixed_dose": "1-2 ml four times a day for 7 days",
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
+    "quote": "Give 1-2 ml into the mouth four times a day for 7 days",
+    "min_age_years": 1,
+    "max_age_years": 17.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     4,
+     4
+    ]
+   }
+  ],
+  "field_notes": [
+   "Verified on 1 ml x4 (MSF + SmPC). DailyMed 4-6 ml is 4-6x higher for the same use.",
+   "min_age 1: writer split at 1 year to separate DailyMed 'infants' from 'children'.",
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - MSF + SmPC 1 ml x4. Other figures shown are labelled with their source."
+  ],
+  "doses_per_day": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "tetracycline_eye_newborn",
+  "name": "Tetracycline eye ointment",
+  "alternative_names": [
+   "tetracycline 1% eye ointment",
+   "tetracycline ophthalmic"
+  ],
+  "route": "eye (ointment)",
+  "indication": "newborn eye infection prevention: single application right after birth",
+  "dose_mg_per_kg": null,
+  "frequency": "once",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0,
+  "max_age_years": 0.0829,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": true,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Newborn: one application of tetracycline 1% EYE ointment into both eyes, once, immediately after birth (MSF; WHO: once, e.g. tetracycline ointment).",
+  "duration": "one application",
+  "strengths": [
+   "1% eye ointment"
+  ],
+  "contraindications": [
+   "Allergy to tetracyclines (MSF)."
+  ],
+  "warnings": [
+   "Only EYE ointment - skin (dermal) ointment must never go in the eyes (MSF).",
+   "This is prevention only. A newborn with pus or swollen eyelids needs systemic antibiotics (MSF): see cefotaxime_newborn_eye / ceftriaxone; apply tetracycline eye ointment every hour until they are available (MSF)."
+  ],
+  "seek_help": [
+   "Red, swollen, pus-filled eyes in a newborn: urgent - get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, TETRACYCLINE eye ointment (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/tetracycline-eye-ointment-16687976.html",
+    "quote": "Prevention of neonatal conjunctivitis: one single application immediately after birth. Apply tetracycline 1% into the conjunctival sac of both eyes. Neonatal conjunctivitis must be treated with systemic antibiotic therapy [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book 2013, p.50 newborn care",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
+    "quote": "Apply antiseptic eye drops or ointment (e.g. tetracycline ointment) to both eyes once, according to national guidelines [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Verified",
+  "alternative_doses": [],
+  "field_notes": [
+   "MSF + WHO agree: single application, both eyes, at birth. Strength 1% from MSF; WHO says 'e.g. tetracycline ointment ... according to national guidelines'.",
+   "Not mg-based: text only.",
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - MSF + WHO ch.3: one application at birth. Other figures shown are labelled with their source."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "permethrin_scabies",
+  "name": "Permethrin",
+  "alternative_names": [
+   "permethrin 5% cream",
+   "Lyclear",
+   "Elimite"
+  ],
+  "route": "topical (skin)",
+  "indication": "scabies: 2 months and over",
+  "dose_mg_per_kg": null,
+  "frequency": "once, repeated after 7 days",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.167,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Permethrin 5% cream over the whole body (MSF: including scalp, not the face; CDC: neck down), especially skin creases; leave on at least 8 hours (MSF; CDC 8-14 hours), then wash off. Repeat after 7 days (MSF; CDC: 2 or more applications about a week apart may be needed).",
+  "duration": "2 applications 7 days apart",
+  "strengths": [
+   "5% cream"
+  ],
+  "contraindications": [
+   "Under 2 months (MSF, CDC). CDC: sulfur 5-10% ointment is considered safe under 2 months."
+  ],
+  "warnings": [
+   "Not on face, mucous membranes or broken skin; children under 2: wrap the hands (MSF).",
+   "Pregnancy and breast-feeding: no contra-indication; do not apply to the breasts when breast-feeding (MSF).",
+   "Treat all close contacts at the same time; wash clothes and bedding at 60 C or more and dry in the sun, or seal in a plastic bag for 72 hours (MSF).",
+   "Itching can last up to 4 weeks after treatment; do not re-treat in that time unless burrows remain (MSF)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, PERMETHRIN 5% cream (page undated)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/permethrin-5-cream-16687201.html",
+    "quote": "Leave on for at least 8 hours (e.g. overnight) ... Repeat the application after 7 days. Do not use in children under 2 months. Pregnancy: no contra-indication; breast-feeding: no contra-indication (do not apply to the breasts) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Clinical Care of Scabies (last reviewed 18 Dec 2023)",
+    "url": "https://www.cdc.gov/scabies/hcp/clinical-care/index.html",
+    "quote": "Permethrin 5% cream: FDA-approved for people at least 2 months old; apply from the neck down and wash off after 8-14 hours; two or more applications about a week apart may be needed. Oral ivermectin: two doses of 200 ug/kg, with food, 7-14 days apart; safety not established in children under 15 kg or pregnant women [paraphrase] [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Contact time: MSF at least 8 h; CDC 8-14 h. Body area: MSF includes scalp; CDC neck down."
+  ],
+  "status": "Verified",
+  "alternative_doses": [],
+  "field_notes": [
+   "min_age 0.167 = 2 months (writer arithmetic 2/12).",
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - MSF + CDC: 2 months+, 8 h+, repeat about 1 week. Other figures shown are labelled with their source."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "permethrin_head_lice",
+  "name": "Permethrin",
+  "alternative_names": [
+   "permethrin 1% lotion",
+   "Nix"
+  ],
+  "route": "topical (scalp)",
+  "indication": "head lice: 2 months and over",
+  "dose_mg_per_kg": null,
+  "frequency": "once, repeated after 7 days",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.167,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Permethrin 1% lotion on the scalp and whole hair length (behind ears, nape); leave 10 minutes, rinse; repeat after 7 days (MSF). Under 6 months: only with caution and medical supervision (MSF).",
+  "duration": "2 applications 7 days apart",
+  "strengths": [
+   "1% lotion"
+  ],
+  "contraindications": [
+   "Pregnancy and breast-feeding: MSF 'prefer dimeticone' (not an 'avoid')."
+  ],
+  "warnings": [
+   "Treat only people with live lice or nits (MSF). Wash combs; wash headwear and bedding at 60 C, or seal in a bag for 2 weeks (MSF). Lotion is preferred over shampoo (MSF)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, PERMETHRIN 1% lotion (page undated)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/permethrin-1-lotion-16687190.html",
+    "quote": "Head lice: children 2 months and over and adults (under 6 months: only with caution and under medical supervision). Leave on for 10 minutes, then rinse. Reapply after 7 days. Pregnancy and breast-feeding: use dimeticone instead [paraphrase] [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source (MSF). MSF page covers head lice only (not body or pubic lice).",
+   "Vetter A2 2026-12-17: avoid_in_pregnancy CLEARED: MSF wording is 'Pregnancy and breast-feeding: prefer dimeticone', not 'avoid'. Under 6 months: 'Use with caution and under medical supervision'; MSF gives no wording for under 2 months beyond 'Child 2 months and over'."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "benzyl_benzoate_scabies_pregnancy",
+  "name": "Benzyl benzoate",
+  "alternative_names": [
+   "benzyl benzoate 25% lotion",
+   "Ascabiol"
+  ],
+  "route": "topical (skin)",
+  "indication": "scabies: pregnant women",
+  "dose_mg_per_kg": null,
+  "frequency": "once",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Pregnant women: UNDILUTED 25% lotion over the whole body including scalp; leave 12 hours, then rinse; ONE application only (MSF).",
+  "duration": "one application",
+  "strengths": [],
+  "contraindications": [
+   "Not on broken skin, face or mucous membranes (MSF)."
+  ],
+  "warnings": [
+   "Prefer permethrin 5% cream (MSF). Shake well; make dilutions in glass (MSF). Can burn; repeated use can cause dermatitis; seizures if much is absorbed (MSF). Children under 2: wrap the hands (MSF).",
+   "Breast-feeding: do not apply to the breasts (MSF).",
+   "Treat all close contacts at the same time; wash clothes and bedding at 60 C or more and dry in the sun, or seal in a plastic bag for 72 hours (MSF).",
+   "Itching can last up to 4 weeks after treatment; do not re-treat in that time unless burrows remain (MSF)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, BENZYL BENZOATE lotion (page undated)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/benzyl-benzoate-lotion-16687167.html",
+    "quote": "Under 2 years: 1 part of 25% lotion + 3 parts of water, 12 hours (6 hours under 6 months), one application. 2 to 12 years: 1 part of 25% lotion + 1 part of water, 24 hours. Over 12 years and adults: undiluted 25% lotion, 24 hours, two applications. Pregnant women: undiluted 25% lotion, 12 hours, one application only [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source. min_age 12 is a writer choice (MSF gives no age for pregnant women)."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ],
+  "pregnancy_only": true
+ },
+ {
+  "id": "benzyl_benzoate_scabies_under2",
+  "name": "Benzyl benzoate",
+  "alternative_names": [
+   "benzyl benzoate 25% lotion",
+   "Ascabiol"
+  ],
+  "route": "topical (skin)",
+  "indication": "scabies: child under 2 years",
+  "dose_mg_per_kg": null,
+  "frequency": "once or twice (see dose)",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0,
+  "max_age_years": 1.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": true,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Under 2 years: 1 part 25% lotion + 3 parts water; leave 12 hours (6 hours under 6 months), then rinse; ONE application only (MSF).",
+  "duration": "see dose",
+  "strengths": [],
+  "contraindications": [
+   "Not on broken skin, face or mucous membranes (MSF)."
+  ],
+  "warnings": [
+   "Prefer permethrin 5% cream (MSF). Shake well; make dilutions in glass (MSF). Can burn; repeated use can cause dermatitis; seizures if much is absorbed (MSF). Children under 2: wrap the hands (MSF).",
+   "Breast-feeding: do not apply to the breasts (MSF).",
+   "Treat all close contacts at the same time; wash clothes and bedding at 60 C or more and dry in the sun, or seal in a plastic bag for 72 hours (MSF).",
+   "Itching can last up to 4 weeks after treatment; do not re-treat in that time unless burrows remain (MSF)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, BENZYL BENZOATE lotion (page undated)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/benzyl-benzoate-lotion-16687167.html",
+    "quote": "Under 2 years: 1 part of 25% lotion + 3 parts of water, 12 hours (6 hours under 6 months), one application. 2 to 12 years: 1 part of 25% lotion + 1 part of water, 24 hours. Over 12 years and adults: undiluted 25% lotion, 24 hours, two applications. Pregnant women: undiluted 25% lotion, 12 hours, one application only [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source (MSF). Band edges 1.99/12.99/13 are writer readings of MSF '2 to 12 years' / 'over 12 years'.",
+   "newborn_ok true: MSF gives a contact time for under 6 months and no lower age limit; CDC prefers sulfur under 2 months - vetter to decide."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "benzyl_benzoate_scabies_2to12",
+  "name": "Benzyl benzoate",
+  "alternative_names": [
+   "benzyl benzoate 25% lotion",
+   "Ascabiol"
+  ],
+  "route": "topical (skin)",
+  "indication": "scabies: child 2 to 12 years",
+  "dose_mg_per_kg": null,
+  "frequency": "once or twice (see dose)",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 2,
+  "max_age_years": 12.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "2 to 12 years: 1 part 25% lotion + 1 part water; leave 24 hours, rinse; TWO applications: either 24 hours apart with a rinse between, or two applications 10 minutes apart (when the first has dried), then rinse after 24 hours (MSF).",
+  "duration": "see dose",
+  "strengths": [],
+  "contraindications": [
+   "Not on broken skin, face or mucous membranes (MSF)."
+  ],
+  "warnings": [
+   "Prefer permethrin 5% cream (MSF). Shake well; make dilutions in glass (MSF). Can burn; repeated use can cause dermatitis; seizures if much is absorbed (MSF). Children under 2: wrap the hands (MSF).",
+   "Breast-feeding: do not apply to the breasts (MSF).",
+   "Treat all close contacts at the same time; wash clothes and bedding at 60 C or more and dry in the sun, or seal in a plastic bag for 72 hours (MSF).",
+   "Itching can last up to 4 weeks after treatment; do not re-treat in that time unless burrows remain (MSF)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, BENZYL BENZOATE lotion (page undated)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/benzyl-benzoate-lotion-16687167.html",
+    "quote": "Under 2 years: 1 part of 25% lotion + 3 parts of water, 12 hours (6 hours under 6 months), one application. 2 to 12 years: 1 part of 25% lotion + 1 part of water, 24 hours. Over 12 years and adults: undiluted 25% lotion, 24 hours, two applications. Pregnant women: undiluted 25% lotion, 12 hours, one application only [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, BENZYL BENZOATE 25% lotion (re-opened)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/benzyl-benzoate-lotion-16687167.html",
+    "quote": "Two applications (e.g. 24 hours apart, with a rinse between the two applications; or two successive applications 10 minutes apart, when the first application has dried, then rinse after 24 hours) [fetch-tool exact quote]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source (MSF). Band edges 1.99/12.99/13 are writer readings of MSF '2 to 12 years' / 'over 12 years'.",
+   "Vetter A2 2026-12-17: MSF page re-opened: two applications and both interval options confirmed for 2-12 years; [unverified] markers removed."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "benzyl_benzoate_scabies_adult",
+  "name": "Benzyl benzoate",
+  "alternative_names": [
+   "benzyl benzoate 25% lotion",
+   "Ascabiol"
+  ],
+  "route": "topical (skin)",
+  "indication": "scabies: over 12 years and adults",
+  "dose_mg_per_kg": null,
+  "frequency": "once or twice (see dose)",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 13,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Over 12 years and adults: UNDILUTED 25% lotion; leave 24 hours, rinse; TWO applications: either 24 hours apart with a rinse between, or two applications 10 minutes apart (when the first has dried), then rinse after 24 hours (MSF) [vetter A2: the schedule wording sits in the 2-12 column; it appears to span the over-12 column, not stated explicitly]. Pregnant: one application of 12 hours only (benzyl_benzoate_scabies_pregnancy).",
+  "duration": "see dose",
+  "strengths": [],
+  "contraindications": [
+   "Not on broken skin, face or mucous membranes (MSF).",
+   "Pregnant women: NOT this regimen - MSF gives undiluted 25% lotion, 12 hours, ONE application only (see benzyl_benzoate_scabies_pregnancy). [vetter A: added because the calculator gives this entry's dose to a pregnant person when this id is named]"
+  ],
+  "warnings": [
+   "Prefer permethrin 5% cream (MSF). Shake well; make dilutions in glass (MSF). Can burn; repeated use can cause dermatitis; seizures if much is absorbed (MSF). Children under 2: wrap the hands (MSF).",
+   "Breast-feeding: do not apply to the breasts (MSF).",
+   "Treat all close contacts at the same time; wash clothes and bedding at 60 C or more and dry in the sun, or seal in a plastic bag for 72 hours (MSF).",
+   "Itching can last up to 4 weeks after treatment; do not re-treat in that time unless burrows remain (MSF)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, BENZYL BENZOATE lotion (page undated)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/benzyl-benzoate-lotion-16687167.html",
+    "quote": "Under 2 years: 1 part of 25% lotion + 3 parts of water, 12 hours (6 hours under 6 months), one application. 2 to 12 years: 1 part of 25% lotion + 1 part of water, 24 hours. Over 12 years and adults: undiluted 25% lotion, 24 hours, two applications. Pregnant women: undiluted 25% lotion, 12 hours, one application only [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, BENZYL BENZOATE 25% lotion (re-opened)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/benzyl-benzoate-lotion-16687167.html",
+    "quote": "Two applications (e.g. 24 hours apart, with a rinse between the two applications; or two successive applications 10 minutes apart, when the first application has dried, then rinse after 24 hours) [fetch-tool exact quote]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source (MSF). Band edges 1.99/12.99/13 are writer readings of MSF '2 to 12 years' / 'over 12 years'.",
+   "Vetter A2 2026-12-17: MSF page re-opened: two applications and both interval options confirmed for 2-12 years; [unverified] markers removed."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "ivermectin_scabies",
+  "name": "Ivermectin",
+  "alternative_names": [
+   "Stromectol"
+  ],
+  "route": "oral",
+  "indication": "scabies (ordinary; crusted): 15 kg and over",
+  "dose_mg_per_kg": [
+   0.2,
+   0.2
+  ],
+  "frequency": "single dose, repeated after 7 days (CDC 7-14 days)",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": 15,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "2 doses one week apart (CDC: 7-14 days apart; MSF: 2nd dose reduces failure)",
+  "strengths": [
+   "3 mg tablet"
+  ],
+  "contraindications": [
+   "Under 15 kg (MSF gives no dose; CDC: safety not established).",
+   "Pregnancy: MSF - avoid (safety not established); CDC - safety not established."
+  ],
+  "warnings": [
+   "MSF: take on an empty stomach; CDC: experts advise with a meal to improve absorption.",
+   "Where Loa loa (African eye worm) is common: risk of severe brain reaction (MSF).",
+   "Crusted scabies: MSF 2 doses 1 week apart plus a skin scabicide and keratolytic; CDC 3, 5 or 7 doses (days 1,2,8 / +9,15 / +22,29) by severity, with permethrin.",
+   "May increase itching (MSF). Breast-feeding: no contra-indication (MSF).",
+   "Treat all close contacts at the same time; wash clothes and bedding at 60 C or more and dry in the sun, or seal in a plastic bag for 72 hours (MSF).",
+   "Itching can last up to 4 weeks after treatment; do not re-treat in that time unless burrows remain (MSF)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, IVERMECTIN oral (page undated)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/ivermectin-oral-16683965.html",
+    "quote": "Ordinary scabies: Child over 15 kg and adult: 200 micrograms/kg single dose; a 2nd dose one week later reduces the risk of treatment failure. Crusted scabies: 2 doses of 200 micrograms/kg one week apart. Pregnancy: avoid (safety is not established). Breast-feeding: no contra-indication [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Clinical Care of Scabies (last reviewed 18 Dec 2023)",
+    "url": "https://www.cdc.gov/scabies/hcp/clinical-care/index.html",
+    "quote": "Permethrin 5% cream: FDA-approved for people at least 2 months old; apply from the neck down and wash off after 8-14 hours; two or more applications about a week apart may be needed. Oral ivermectin: two doses of 200 ug/kg, with food, 7-14 days apart; safety not established in children under 15 kg or pregnant women [paraphrase] [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Dose agrees: 200 micrograms/kg (0.2 mg/kg). Timing of 2nd dose: MSF one week; CDC 7-14 days. Food: MSF empty stomach; CDC with food."
+  ],
+  "status": "Verified",
+  "alternative_doses": [],
+  "field_notes": [
+   "200 micrograms/kg = 0.2 mg/kg (unit conversion).",
+   "Vetter A2 2026-12-17: MSF wording is 'Child over 15 kg'; CDC 'less than 15 kg ... not established'. min_weight 15 includes exactly 15 kg (CDC reading).",
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - MSF + CDC 200 micrograms/kg. Other figures shown are labelled with their source."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ],
+  "avoid_in_pregnancy": true
+ },
+ {
+  "id": "metronidazole_amoebic",
+  "name": "Metronidazole",
+  "alternative_names": [
+   "Flagyl"
+  ],
+  "route": "oral",
+  "indication": "amoebic dysentery (intestinal amoebiasis; also amoebic liver abscess): child 1 month to 17 years",
+  "dose_mg_per_kg": [
+   10,
+   10
+  ],
+  "frequency": "three times a day",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "5 days (intestinal); liver: 5-10 days (MSF)",
+  "strengths": [
+   "250 mg tablet",
+   "200 mg/5 ml suspension"
+  ],
+  "contraindications": [
+   "Allergy to metronidazole or another nitroimidazole (tinidazole, secnidazole) (MSF)."
+  ],
+  "warnings": [
+   "No alcohol (antabuse-like reaction) (MSF).",
+   "Pregnancy: no contra-indication; divide into smaller doses, avoid prolonged use (MSF). Breast-feeding: passes into milk; divide doses, avoid prolonged use (MSF)."
+  ],
+  "seek_help": [
+   "Fever with pain or tenderness under the right ribs (possible liver abscess): get help."
+  ],
+  "sources": [
+   {
+    "source": "WHO Pocket Book 2013, p.139 and p.145",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
+    "quote": "Give oral metronidazole at 10 mg/kg three times a day for 5 days only if ... If amoebiasis is possible, give metronidazole at 10 mg/kg three times a day for 5 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Clinical guidelines, Amoebiasis (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/viewport/CG/english/amoebiasis-16689599.html",
+    "quote": "Metronidazole: Children: 15 mg/kg 3 times daily for 5 days; Adults: 500 mg 3 times daily for 5 days. Tinidazole: Children: 50 mg/kg once daily for 3 days (max. 2 g daily); Adults: 2 g once daily for 3 days. Liver abscess: tinidazole same for 5 days; metronidazole same for 5 to 10 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, METRONIDAZOLE oral (page undated) - same publisher as the MSF amoebiasis page",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/metronidazole-oral-16684146.html",
+    "quote": "Amoebiasis: Child: 15 mg/kg 3 times daily; Adult: 500 mg 3 times daily. The treatment lasts 5 days in intestinal amoebiasis and 5 to 10 days in hepatic amoebiasis. Pregnancy: no contra-indication; divide into smaller doses, avoid prolonged use [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use, same measure: WHO 10 mg/kg x3/day for 5 days vs MSF 15 mg/kg x3/day for 5 days -> main WHO 10 mg/kg (stricter); MSF shown."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "MSF amoebiasis",
+    "when": "children",
+    "dose_mg_per_kg": [
+     15,
+     15
+    ],
+    "frequency": "3 times daily",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "5 days (liver: 5-10 days)",
+    "fixed_dose": null,
+    "source_url": "https://medicalguidelines.msf.org/viewport/CG/english/amoebiasis-16689599.html",
+    "quote": "Children: 15 mg/kg 3 times daily for 5 days",
+    "min_age_years": 0.083,
+    "max_age_years": 17.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     3,
+     3
+    ]
+   }
+  ],
+  "field_notes": [
+   "Sources disagree -> Provisional. No source gives a child max dose; at 50 kg WHO gives 500 mg (= MSF adult). min_age 0.083 writer choice (live metronidazole convention).",
+   "Vetter A2 2026-12-17: WHO 10 mg/kg (main) NOT re-opened: the WHO PDF now returns a captcha and the diarrhoea chapter HTML was not found within budget. MSF 15 mg/kg x3, 5 days (liver 5-10 days), no max: confirmed on MSF EssDr and MSF CG."
+  ],
+  "doses_per_day": [
+   3,
+   3
+  ]
+ },
+ {
+  "id": "metronidazole_amoebic_adult",
+  "name": "Metronidazole",
+  "alternative_names": [
+   "Flagyl"
+  ],
+  "route": "oral",
+  "indication": "amoebic dysentery (intestinal amoebiasis; also amoebic liver abscess): adults",
+  "dose_mg_per_kg": null,
+  "frequency": "3 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 500,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 500 mg 3 times daily for 5 days; liver abscess 5 to 10 days (MSF).",
+  "duration": "5 days; liver 5-10 days",
+  "strengths": [],
+  "contraindications": [
+   "Allergy to nitroimidazoles (MSF)."
+  ],
+  "warnings": [
+   "No alcohol (antabuse-like reaction) (MSF).",
+   "Pregnancy: no contra-indication; divide into smaller doses, avoid prolonged use (MSF). Breast-feeding: passes into milk; divide doses, avoid prolonged use (MSF)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Amoebiasis (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/viewport/CG/english/amoebiasis-16689599.html",
+    "quote": "Metronidazole: Children: 15 mg/kg 3 times daily for 5 days; Adults: 500 mg 3 times daily for 5 days. Tinidazole: Children: 50 mg/kg once daily for 3 days (max. 2 g daily); Adults: 2 g once daily for 3 days. Liver abscess: tinidazole same for 5 days; metronidazole same for 5 to 10 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, METRONIDAZOLE oral (page undated) - same publisher as the MSF amoebiasis page",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/metronidazole-oral-16684146.html",
+    "quote": "Amoebiasis: Child: 15 mg/kg 3 times daily; Adult: 500 mg 3 times daily. The treatment lasts 5 days in intestinal amoebiasis and 5 to 10 days in hepatic amoebiasis. Pregnancy: no contra-indication; divide into smaller doses, avoid prolonged use [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Two MSF books = one source -> Provisional."
+  ],
+  "doses_per_day": [
+   3,
+   3
+  ]
+ },
+ {
+  "id": "tinidazole_amoebic",
+  "name": "Tinidazole",
+  "alternative_names": [
+   "Fasigyn",
+   "Tindamax"
+  ],
+  "route": "oral",
+  "indication": "amoebic dysentery (intestinal amoebiasis; also amoebic liver abscess): child 1 month to 17 years",
+  "dose_mg_per_kg": [
+   50,
+   50
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": 2000,
+  "max_daily_mg": 2000,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "3 days (liver abscess 5 days)",
+  "strengths": [],
+  "contraindications": [
+   "Allergy to tinidazole or another nitroimidazole (metronidazole, secnidazole) (MSF EssDr)."
+  ],
+  "warnings": [
+   "Pregnancy: no contra-indication; divide into smaller doses, avoid prolonged use (MSF EssDr). Breast-feeding: significantly excreted in milk (risk of stomach/bowel upset in the baby); divide doses, avoid prolonged use (MSF EssDr).",
+   "No alcohol: antabuse-type reaction (MSF EssDr). Caution with oral anticoagulants (bleeding), lithium and phenytoin (raised levels) (MSF EssDr).",
+   "Side effects: stomach/bowel upset; rarely allergy, brownish urine, headache, dizziness (MSF EssDr)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Amoebiasis (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/viewport/CG/english/amoebiasis-16689599.html",
+    "quote": "Metronidazole: Children: 15 mg/kg 3 times daily for 5 days; Adults: 500 mg 3 times daily for 5 days. Tinidazole: Children: 50 mg/kg once daily for 3 days (max. 2 g daily); Adults: 2 g once daily for 3 days. Liver abscess: tinidazole same for 5 days; metronidazole same for 5 to 10 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, TINIDAZOLE oral",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/tinidazole-oral-16684715.html",
+    "quote": "Amoebiasis: child 50 mg/kg once daily (max. 2 g daily); adult 2 g once daily; 3 days intestinal, 5 days hepatic. Pregnancy: no contra-indication; divide doses, avoid prolonged use. Alcohol: antabuse reaction [fetch-tool paraphrase]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source (MSF CG). MSF tinidazole EssDr page not opened. min_age 0.083 writer choice.",
+   "Vetter A2 2026-12-17: MSF tinidazole EssDr opened: dose, max and durations match MSF CG; pregnancy (no contra-indication), alcohol and interactions now sourced. MSF CG + MSF EssDr are one publisher -> Provisional."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "id": "tinidazole_amoebic_adult",
+  "name": "Tinidazole",
+  "alternative_names": [
+   "Fasigyn",
+   "Tindamax"
+  ],
+  "route": "oral",
+  "indication": "amoebic dysentery (intestinal amoebiasis; also amoebic liver abscess): adults",
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 2000,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 2 g once daily for 3 days; liver abscess 5 days (MSF).",
+  "duration": "3 days; liver 5 days",
+  "strengths": [],
+  "contraindications": [
+   "Allergy to tinidazole or another nitroimidazole (metronidazole, secnidazole) (MSF EssDr)."
+  ],
+  "warnings": [
+   "Pregnancy: no contra-indication; divide into smaller doses, avoid prolonged use (MSF EssDr). Breast-feeding: significantly excreted in milk (risk of stomach/bowel upset in the baby); divide doses, avoid prolonged use (MSF EssDr).",
+   "No alcohol: antabuse-type reaction (MSF EssDr). Caution with oral anticoagulants (bleeding), lithium and phenytoin (raised levels) (MSF EssDr).",
+   "Side effects: stomach/bowel upset; rarely allergy, brownish urine, headache, dizziness (MSF EssDr)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Amoebiasis (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/viewport/CG/english/amoebiasis-16689599.html",
+    "quote": "Metronidazole: Children: 15 mg/kg 3 times daily for 5 days; Adults: 500 mg 3 times daily for 5 days. Tinidazole: Children: 50 mg/kg once daily for 3 days (max. 2 g daily); Adults: 2 g once daily for 3 days. Liver abscess: tinidazole same for 5 days; metronidazole same for 5 to 10 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, TINIDAZOLE oral",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/tinidazole-oral-16684715.html",
+    "quote": "Amoebiasis: child 50 mg/kg once daily (max. 2 g daily); adult 2 g once daily; 3 days intestinal, 5 days hepatic. Pregnancy: no contra-indication; divide doses, avoid prolonged use. Alcohol: antabuse reaction [fetch-tool paraphrase]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source (MSF CG).",
+   "Vetter A2 2026-12-17: MSF tinidazole EssDr opened: dose, max and durations match MSF CG; pregnancy (no contra-indication), alcohol and interactions now sourced. MSF CG + MSF EssDr are one publisher -> Provisional."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ]
+ }
+]
