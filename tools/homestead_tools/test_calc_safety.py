@@ -1,0 +1,237 @@
+"""Tests for calc_safety.drug_dose using FAKE test data only.
+
+Run:  PYTHONPATH=tools python3 tools/homestead_tools/test_calc_safety.py
+"""
+import os
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+os.environ["HOMESTEAD_TOOLDATA"] = os.path.join(HERE, "test_data")
+
+from homestead_tools import calc_safety as cs  # noqa: E402
+from homestead_tools.calc_safety import drug_dose  # noqa: E402
+
+
+def test_data_is_fake():
+    t = cs.load_table()
+    assert t["entries"], "test data missing"
+    for e in t["entries"]:
+        assert e["id"].startswith("TEST-"), e["id"]
+        assert e["name"] in ("testamol", "testacillin"), e["name"]
+
+
+def test_name_and_alt_names():
+    a = drug_dose("testamol", 10, 30, indication="fever", route="Oral")
+    b = drug_dose("  TestAMOL ", 10, 30, indication="fever", route="Oral")
+    c = drug_dose("test a mol", 10, 30, indication="fever", route="Oral")
+    d = drug_dose("TM-BRAND", 10, 30, indication="fever", route="Oral")
+    for r in (a, b, c, d):
+        assert r.get("id") == "TEST-testamol-oral", r
+    assert "error" in drug_dose("nothingamol", 10, 30)
+
+
+def test_route_filter():
+    r = drug_dose("testamol", 10, 30, indication="fever", route="rectal")
+    assert r["id"] == "TEST-testamol-rectal", r
+    r = drug_dose("testamol", 10, 30, indication="fever", route="IV")
+    assert "error" in r and "Listed routes" in r["error"], r
+    # no route: oral and rectal share a use -> must choose
+    r = drug_dose("testamol", 10, 30, indication="fever")
+    assert "choose" in r and {c["route"] for c in r["choose"]} == {"oral", "rectal"}, r
+    r = drug_dose("testamol", 10, 30, indication="fever or pain")
+    assert "choose" in r, r  # two routes for the same use
+
+
+def test_choose_list_radiation_first():
+    r = drug_dose("testamol", 10, 30, route="oral")
+    assert "choose" in r, r
+    assert "radiation" in r["choose"][0]["use"].lower(), r["choose"]
+    r = drug_dose("testacillin", 10, 30)
+    assert "choose" in r and len(r["choose"]) >= 4, r
+    uses = {c["use"] for c in r["choose"]}
+    assert "bladder infection in women" in uses and "ear infection" in uses
+    # 'bladder infection' matches two different main uses -> choose
+    r = drug_dose("testacillin", 3, 14, indication="bladder infection")
+    assert "choose" in r and len(r["choose"]) == 2, r
+
+
+def test_exact_id_match():
+    r = drug_dose("testacillin", 3, 14, indication="TEST-testacillin-bladder-women")
+    assert r["id"] == "TEST-testacillin-bladder-women", r
+
+
+def test_whole_word_fallback():
+    r = drug_dose("testacillin", 30, 70, indication="malaria prevention")
+    assert "error" in r and "No vetted testacillin entry for 'malaria prevention'" in r["error"], r
+    assert "Listed uses" in r["error"]
+    r = drug_dose("testacillin", 30, 70, indication="prevention after a tick bite")
+    assert r.get("id") == "TEST-testacillin-tick", r
+    r = drug_dose("testacillin", 30, 70, indication="bladder infection in men")
+    assert r.get("id") == "TEST-testacillin-bladder-men", r
+    r = drug_dose("testacillin", 30, 70, indication="men with bladder infection")
+    assert r.get("id") == "TEST-testacillin-bladder-men", r
+    r = drug_dose("testacillin", 3, 14, indication="women's bladder infection")
+    assert r.get("id") == "TEST-testacillin-bladder-women", r
+    # women entry must never be picked for men, even when men entry is the only one tried
+    t = cs.load_table()
+    only_women = [e for e in t["entries"] if e["id"] == "TEST-testacillin-bladder-women"]
+    assert cs._match_indication(only_women, "bladder infection in men") == []
+    assert cs._match_indication(only_women, "men bladder infection") == []
+    # ids are not scored in fallback
+    assert cs._match_indication(only_women, "testacillin bladder") == []
+    # stopwords only -> no match
+    assert cs._match_indication(t["entries"], "dose for child") == []
+
+
+def test_dose_arithmetic_and_caps():
+    r = drug_dose("testamol", 10, 30, indication="TEST-testamol-oral")
+    d = r["dose"]
+    assert d["mg_low"] == 300 and d["mg_high"] == 450, d
+    assert "10-15 mg/kg x 30 kg = 300-450 mg" in r["arithmetic"], r["arithmetic"]
+    assert d["capped_at_max_single_dose"] is False
+    # single-dose cap: 15 x 80 = 1200 -> 1000
+    r = drug_dose("testamol", 30, 80, indication="TEST-testamol-oral")
+    assert r["dose"]["mg_high"] == 1000 and r["dose"]["mg_low"] == 800, r["dose"]
+    assert r["dose"]["capped_at_max_single_dose"] is True
+    assert "capped" in r["arithmetic"]
+    # daily: 1000 x 4 = 4000 vs min(4000, 50*80=4000) -> ok
+    assert r["dose"]["daily_limit_reached"] is False, r["dose"]
+    # daily per-kg cap: 15 x 30 = 450 x 4 = 1800 > 50*30 = 1500
+    r = drug_dose("testamol", 10, 30, indication="TEST-testamol-oral")
+    assert r["dose"]["max_daily_mg_for_this_person"] == 1500
+    assert r["dose"]["daily_limit_reached"] is True and "1500" in r["dose"]["daily_limit_note"]
+    # daily mg cap: weight 100 -> per-kg 5000, max_daily_mg 4000 wins
+    r = drug_dose("testamol", 30, 100, indication="TEST-testamol-oral")
+    assert r["dose"]["max_daily_mg_for_this_person"] == 4000
+
+
+def test_ml_and_tablets():
+    r = drug_dose("testamol", 10, 30, indication="TEST-testamol-oral", strength_per_ml=20)
+    assert r["dose"]["give_ml"] == [15.0, 22.5], r["dose"]
+    # 40 kg: 400-600 mg, 500 mg tablet -> 0.8 -> 0.5, 1.2 -> 1.0
+    r = drug_dose("testamol", 12, 40, indication="TEST-testamol-oral", strength_mg=500)
+    assert r["dose"]["give_tablets"] == [0.5, 1.0], r["dose"]
+    assert r["dose"]["tablet_mg"] == [250, 500]
+    assert "rounded DOWN to the nearest half tablet" in r["arithmetic"]
+    # tablet too strong
+    r = drug_dose("testamol", 1, 10, indication="TEST-testamol-oral", strength_mg=500)
+    assert r["dose"]["give_tablets"][1] == 0 and "too strong" in r["dose"]["tablet_note"]
+
+
+def test_always_included_fields():
+    r = drug_dose("testamol", 10, 30, indication="TEST-testamol-oral")
+    for k in ("status", "warnings", "contraindications", "seek_help", "disagreements", "sources"):
+        assert k in r, k
+    assert r["sources"][0]["url"]
+
+
+def test_other_doses_listed():
+    r = drug_dose("testamol", 10, 30, indication="TEST-testamol-oral")
+    od = r["other_doses"]
+    assert len(od) == 2
+    assert od[0]["applies"] is True and od[0]["mg_low"] == 600 and od[0]["mg_high"] == 600
+    assert od[1]["applies"] is False and "12" in od[1]["not_for_this_person"]
+    # alternative uses its own cap (900), not the main one
+    r = drug_dose("testamol", 30, 80, indication="TEST-testamol-oral")
+    assert r["other_doses"][0]["mg_high"] == 900
+
+
+def test_over_max_edge():
+    assert cs._over_max(5.995, 5.99) is False
+    assert cs._over_max(5.99, 5.99) is False
+    assert cs._over_max(6.0, 5.99) is True
+    assert cs._over_max(5.5, 5.5) is False
+    assert cs._over_max(5.51, 5.5) is True
+    assert cs._over_max(10, None) is False
+    r = drug_dose("testacillin", 5.995, 20, indication="TEST-testacillin-bladder-women")
+    assert "dose" in r, r
+    r = drug_dose("testacillin", 6.0, 20, indication="TEST-testacillin-bladder-women")
+    assert "error" in r and "above age" in r["error"], r
+
+
+def test_min_age():
+    r = drug_dose("testacillin", 0.5, 7, indication="TEST-testacillin-bladder-women")
+    assert "error" in r and "under age" in r["error"], r
+
+
+def test_max_weight_and_sibling_pointer():
+    r = drug_dose("testacillin", 14, 50, indication="TEST-testacillin-ear-child")
+    assert "error" in r and "under 40 kg" in r["error"], r
+    assert "Another vetted entry covers this age and weight" in r["error"]
+    assert [s["id"] for s in r["use_instead"]] == ["TEST-testacillin-ear-adult"]
+    # exactly at max_weight is excluded
+    r = drug_dose("testacillin", 14, 40, indication="TEST-testacillin-ear-child")
+    assert "use_instead" in r, r
+    # by main use, the covering entry is chosen automatically
+    r = drug_dose("testacillin", 14, 50, indication="ear infection")
+    assert r["id"] == "TEST-testacillin-ear-adult", r
+    assert r["dose"]["mg_high"] == 500  # 10 x 50 capped at 500
+    r = drug_dose("testacillin", 3, 14, indication="ear infection")
+    assert r["id"] == "TEST-testacillin-ear-child", r
+    # no sibling covers -> plain error with seek_help
+    r = drug_dose("testacillin", 0.2, 5, indication="ear infection")
+    assert "error" in r and "use_instead" not in r and r["seek_help"], r
+
+
+def test_covers_outside_main():
+    r = drug_dose("testacillin", 0.5, 7, indication="wound infection")
+    assert r.get("main_dose_withheld") and "under age 1" in r["main_dose_withheld"], r
+    assert r["sources_disagree_on_limit"] == cs.SOURCES_DISAGREE_TEXT
+    assert "stricter" not in r["sources_disagree_on_limit"].lower()
+    assert len(r["doses"]) == 1 and r["doses"][0]["label"].startswith("TEST source B")
+    assert r["doses"][0]["mg_low"] == 56
+    assert "dose" not in r
+    # alternative's own limits respected: newborn below alt min age -> error
+    r = drug_dose("testacillin", 0.02, 3.5, indication="wound infection")
+    assert "error" in r and "doses" not in r, r
+    # main covers -> main dose, alternative B not for this person (over 0.99 -> under 1)
+    r = drug_dose("testacillin", 2, 12, indication="wound infection")
+    assert r["dose"]["mg_low"] == 120
+    assert r["other_doses"][0]["applies"] is False
+    assert r["other_doses"][1]["applies"] is True
+
+
+def test_adult_only_fixed_dose():
+    r = drug_dose("testacillin", 17.9, 60, indication="tick bite")
+    assert "error" in r and "adult-only" in r["error"], r
+    r = drug_dose("testacillin", 18, 60, indication="tick bite")
+    assert r.get("fixed_dose", "").startswith("adult"), r
+    assert r["dose"]["mg_high"] == 200 and r["adult_dose_mg"] == 200
+
+
+def test_newborn_refusal():
+    r = drug_dose("testamol", 0.05, 3.5, indication="TEST-testamol-oral")
+    assert "error" in r and "Newborn" in r["error"], r
+    r = drug_dose("testamol", 0.1, 4, indication="TEST-testamol-oral")
+    assert "dose" in r, r
+    # newborn_ok entry allowed
+    r = drug_dose("testamol", 0.01, 3.5, indication="radiation")
+    assert r["id"] == "TEST-testamol-radiation" and "dose" in r, r
+    # min_age set replaces newborn rule (rectal min 0.25 -> refused by min age, not newborn text)
+    r = drug_dose("testamol", 0.05, 3.5, indication="fever", route="rectal")
+    assert "error" in r and "under age" in r["error"], r
+
+
+def test_bad_input():
+    assert "error" in drug_dose("testamol", "x", 30)
+    assert "error" in drug_dose("testamol", 5, 0)
+
+
+def test_frequency_parsing():
+    f = cs._doses_per_day
+    assert f({"frequency": "every 6 hours"}) == [4, 4]
+    assert f({"frequency": "every 4-6 hours"}) == [4, 6]
+    assert f({"frequency": "twice a day"}) == [2, 2]
+    assert f({"frequency": "3 times a day"}) == [3, 3]
+    assert f({"frequency": "once"}) == [1, 1]
+    assert f({"frequency": "as needed"}) is None
+    assert f({"doses_per_day": [2, 3]}) == [2, 3]
+
+
+if __name__ == "__main__":
+    n = 0
+    for name, fn in sorted(globals().items()):
+        if name.startswith("test_") and callable(fn):
+            fn()
+            n += 1
+            print("ok", name)
+    print("%d tests passed" % n)

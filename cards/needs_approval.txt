@@ -1,0 +1,9 @@
+# Format: batch | topic | domain | url | why
+rebuild | med | medicalguidelines.msf.org | https://medicalguidelines.msf.org/ | MSF Essential Drugs/Clinical Guidelines: main Tier 1 source for epinephrine age bands, paracetamol, ibuprofen, diazepam, zinc, ORS doses
+rebuild | med | who.int | https://www.who.int/ | WHO Model Formulary / IMCI / ORS+zinc guidance and aspirin 300 mg heart-attack dose
+rebuild | med | dailymed.nlm.nih.gov | https://dailymed.nlm.nih.gov/ | US FDA drug labels (lidocaine, Diastat rectal diazepam, Actidose charcoal, ThyroShield/iOSAT KI)
+rebuild | med | cdc.gov | https://www.cdc.gov/ | CDC radiation emergency KI dosing and diarrhoea/ORS guidance
+rebuild | med | nhs.uk | https://www.nhs.uk/ | NHS medicine pages (paracetamol, ibuprofen, aspirin children warning)
+rebuild | med | nice.org.uk | https://www.nice.org.uk/ | NICE/BNF and BNFc doses (bnf.nice.org.uk)
+rebuild | med | fda.gov | https://www.fda.gov/ | FDA KI age-band guidance and aspirin heart-attack labeling (162-325 mg)
+rebuild | med | medlineplus.gov | https://medlineplus.gov/ | NIH drug information (patient doses, warnings)

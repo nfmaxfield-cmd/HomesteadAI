@@ -1,0 +1,41 @@
+{
+ "schema_version": 1,
+ "field_notes": {
+  "id": "Unique entry id, e.g. 'amoxicillin-oral-ear-child'. Entries for the same medicine and use but different age/weight bands get different ids. Ids starting 'TEST-' are allowed only in the test fixture file.",
+  "name": "Medicine's main (generic) name, lower case.",
+  "alternative_names": "List of other names (brand names, UK/US spellings) the calculator also accepts. Matching ignores case and spaces.",
+  "route": "How it is given: oral, rectal, IM (into muscle), IV, topical, etc. The calculator can filter on it.",
+  "indication": "What it is for. The MAIN USE is the text before the first ':' or ','; anything after is detail (e.g. 'ear infection: child dose'). Indication matching on whole words only looks at the main use.",
+  "dose_mg_per_kg": "[low, high] mg per kg of body weight per dose, or null when the dose is fixed (not weight-based). low must be <= high.",
+  "doses_per_day": "Optional [low, high] number of doses in 24 h. If absent, the calculator reads it from 'frequency' ('every 6 hours', 'twice a day', 'three times a day', 'once').",
+  "frequency": "How often, as written by the source, e.g. 'every 6 hours'.",
+  "max_single_dose_mg": "Largest single dose in mg, or null if the source gives none. The weight-based dose is capped at this.",
+  "max_daily_mg": "Largest total in 24 h in mg, or null.",
+  "max_daily_mg_per_kg": "Largest total in 24 h in mg per kg, or null. The lower of this x weight and max_daily_mg applies.",
+  "min_age_years": "Youngest age covered, in years (e.g. 0.25 = 3 months), or null. If set (even 0) it also replaces the newborn rule.",
+  "max_age_years": "Oldest age covered, or null. A value ending in .98 or .99 (e.g. 5.99) means 'under the next whole year' (under 6): someone 5.995 years old is covered, 6.0 is not. Otherwise age above the value is over.",
+  "min_weight_kg": "Lightest weight covered, or null.",
+  "max_weight_kg": "Weight limit, or null. Weight equal to or above it is NOT covered (use it for 'under 40 kg').",
+  "newborn_ok": "true if the source covers newborns (under 1 month). If false and min_age_years is null, under-1-month is refused.",
+  "adult_dose_mg": "Adult dose in mg as given by the source, or null.",
+  "adult_dose": "Adult dose as the source words it, or null.",
+  "fixed_dose": "Text for a fixed (not weight-based) dose, or null. If it starts with 'adult' and dose_mg_per_kg is null, the dose is refused under 18.",
+  "duration": "How long to give it, as the source says.",
+  "strengths": "Forms and strengths commonly stocked, as text (e.g. '500 mg tablet; 250 mg/5 ml liquid').",
+  "contraindications": "List: do NOT give when...",
+  "warnings": "List: cautions, side effects, interactions.",
+  "seek_help": "List: signs that need a clinician or a different plan.",
+  "sources": "List of {source, url, quote, tier (1, 2 or 3), date (YYYY-MM-DD opened)}. The quote is the exact words the numbers were read from. Tier 3 is never the only support.",
+  "disagreements": "List of text notes where sources disagree (both values shown, which is main and why, or the owner's 'both and notate the difference').",
+  "status": "Verified, Provisional or Unverified (see status_meanings).",
+  "alternative_doses": "List of other doses from other sources: {label, when, dose_mg_per_kg, frequency, max_single_dose_mg, max_daily_mg, max_daily_mg_per_kg, duration, fixed_dose, source_url, quote, min_age_years, max_age_years, min_weight_kg, max_weight_kg, covers_outside_main}. Each alternative uses only its OWN limits (nothing is inherited from the main dose, so no number is mixed between sources). covers_outside_main=true means this source covers ages/weights the main source refuses; it is shown, with a note that the sources disagree, when the main dose is withheld.",
+  "field_notes": "Optional, per entry: free-text notes on how this entry's fields were filled (e.g. which source a limit came from)."
+ },
+ "status_meanings": {
+  "Verified": "Every critical number has two agreeing Tier 1/2 sources that were opened, with quotes.",
+  "Provisional": "Only one source, or sources disagree and both are shown. Use with care.",
+  "Unverified": "Not yet checked against opened sources. The calculator still shows it but flags it."
+ },
+ "excluded": "Opioids and other controlled substances are not in this table on purpose (benzodiazepines: only rectal diazepam for seizures). See docs/EXCLUDED_TOPICS.md.",
+ "entries": []
+}

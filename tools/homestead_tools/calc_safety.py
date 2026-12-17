@@ -1,0 +1,414 @@
+"""Medicine dose calculator for the homestead AI (Python 3 stdlib only).
+
+All numbers come from tools/data/drug_doses.json (schema documented in that
+file's "field_notes"). This module never contains a dose of its own.
+
+Data directory: env HOMESTEAD_TOOLDATA, else tools/data next to this package.
+Main entry point: drug_dose(...), which returns a dict (never raises for bad
+input; problems come back as {"error": ...} or {"choose": [...]}).
+"""
+
+import json
+import math
+import os
+import re
+
+NEWBORN_YEARS = 1.0 / 12.0
+ADULT_YEARS = 18
+
+STOPWORDS = {
+    "after", "with", "from", "that", "this", "when", "have", "been", "child",
+    "children", "adult", "adults", "person", "people", "year", "years", "dose",
+    "doses", "treat", "treatment", "tablet", "tablets", "give", "the", "and",
+    "for", "not", "old", "day", "per", "any", "use", "get", "has", "had", "who",
+    "his", "her",
+}
+
+SOURCES_DISAGREE_TEXT = (
+    "The sources disagree on whether this age or weight is covered. The main "
+    "source says no; the dose(s) below come from a source that does cover it. "
+    "Tell the caregiver both facts."
+)
+
+_WORD_NUMBERS = {"once": 1, "one": 1, "twice": 2, "two": 2, "three": 3,
+                 "four": 4, "five": 5, "six": 6}
+
+
+# ---------------------------------------------------------------- data
+def _data_dir():
+    d = os.environ.get("HOMESTEAD_TOOLDATA")
+    if d:
+        return d
+    return os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
+
+
+def load_table(path=None):
+    path = path or os.path.join(_data_dir(), "drug_doses.json")
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+# ---------------------------------------------------------------- text helpers
+def _n(s):
+    """Case- and space-insensitive key."""
+    return re.sub(r"\s+", "", str(s or "")).lower()
+
+
+def _base_use(indication):
+    """Main use = indication text before the first ':' or ','."""
+    return re.split(r"[:,]", str(indication or ""), maxsplit=1)[0].strip()
+
+
+def _words(s):
+    return re.findall(r"[a-z0-9]+", str(s or "").lower())
+
+
+def _content_words(s):
+    return [w for w in re.findall(r"[a-z]+", str(s or "").lower())
+            if len(w) >= 3 and w not in STOPWORDS]
+
+
+def _is_emergency(use):
+    u = use.lower()
+    return "radiation" in u or "emergency" in u
+
+
+def _fmt(x):
+    if x is None:
+        return "None"
+    x = round(float(x), 2)
+    return str(int(x)) if x == int(x) else ("%g" % x)
+
+
+# ---------------------------------------------------------------- limits
+def _over_max(age, mx):
+    """True if age is above the maximum age mx.
+
+    A maximum with a fractional part >= .98 (e.g. 5.99) means 'under the next
+    whole year': age >= ceil(mx) is over, so 5.995 is still covered.
+    """
+    if mx is None or age is None:
+        return False
+    if mx - math.floor(mx) >= 0.98 - 1e-9:
+        return age >= math.ceil(mx)
+    return age > mx
+
+
+def _adult_only_fixed(spec):
+    fd = spec.get("fixed_dose")
+    return (spec.get("dose_mg_per_kg") is None and isinstance(fd, str)
+            and fd.strip().lower().startswith("adult"))
+
+
+def _refusal(spec, age, weight, newborn_ok=False):
+    """Return a reason string if spec (entry or alternative) does not cover
+    this age/weight, else None. Uses only spec's own limits."""
+    mn = spec.get("min_age_years")
+    if mn is not None and age < mn - 1e-9:
+        return "Not covered under age %s years (person is %s)." % (_fmt(mn), _fmt(age))
+    mx = spec.get("max_age_years")
+    if _over_max(age, mx):
+        return "Not covered above age %s years (person is %s)." % (_fmt(mx), _fmt(age))
+    mw = spec.get("min_weight_kg")
+    if mw is not None and weight < mw - 1e-9:
+        return "Not covered under %s kg (person is %s kg)." % (_fmt(mw), _fmt(weight))
+    xw = spec.get("max_weight_kg")
+    if xw is not None and weight >= xw:
+        return "Only covers weight under %s kg (person is %s kg)." % (_fmt(xw), _fmt(weight))
+    if _adult_only_fixed(spec) and age < ADULT_YEARS:
+        return "This is an adult-only fixed dose; the source gives no dose under 18 (person is %s)." % _fmt(age)
+    if age < NEWBORN_YEARS and not newborn_ok and mn is None:
+        return "Newborns (under 1 month) are not covered by this source."
+    return None
+
+
+def _entry_refusal(e, age, weight):
+    return _refusal(e, age, weight, newborn_ok=bool(e.get("newborn_ok")))
+
+
+# ---------------------------------------------------------------- arithmetic
+def _doses_per_day(spec):
+    """[low, high] doses in 24 h from doses_per_day or frequency text, or None."""
+    dpd = spec.get("doses_per_day")
+    if isinstance(dpd, (list, tuple)) and len(dpd) == 2:
+        return [float(dpd[0]), float(dpd[1])]
+    if isinstance(dpd, (int, float)):
+        return [float(dpd), float(dpd)]
+    f = str(spec.get("frequency") or "").lower()
+    m = re.search(r"every\s+(\d+(?:\.\d+)?)\s*(?:(?:-|to)\s*(\d+(?:\.\d+)?))?\s*h", f)
+    if m:
+        a = float(m.group(1))
+        b = float(m.group(2)) if m.group(2) else a
+        return [24.0 / max(a, b), 24.0 / min(a, b)]
+    m = re.search(r"(\d+|once|one|twice|two|three|four|five|six)\s*(?:times?\s*)?(?:a|per|each)\s*day", f)
+    if m:
+        g = m.group(1)
+        k = float(g) if g.isdigit() else float(_WORD_NUMBERS[g])
+        return [k, k]
+    if re.search(r"\b(once|single dose|one dose)\b", f) or re.search(r"\bdaily\b", f):
+        return [1.0, 1.0]
+    return None
+
+
+def _tablets(mg, strength_mg):
+    """Round DOWN to the nearest half tablet."""
+    t = math.floor((mg / strength_mg) * 2 + 1e-9) / 2.0
+    return t
+
+
+def _compute(spec, age, weight, strength_mg=None, strength_per_ml=None):
+    """Dose block for an entry or an alternative (its own numbers only)."""
+    out = {"frequency": spec.get("frequency"), "duration": spec.get("duration")}
+    lines = []
+    per_kg = spec.get("dose_mg_per_kg")
+    if per_kg is None:
+        out["fixed_dose"] = spec.get("fixed_dose")
+        if spec.get("adult_dose_mg") is not None:
+            out["adult_dose_mg"] = spec.get("adult_dose_mg")
+        if spec.get("adult_dose"):
+            out["adult_dose"] = spec.get("adult_dose")
+        out["arithmetic"] = "Fixed dose (not weight-based): %s" % (spec.get("fixed_dose") or spec.get("adult_dose"))
+        mg_low = mg_high = spec.get("adult_dose_mg") if _adult_only_fixed(spec) else None
+        if mg_high is not None:
+            out["mg_low"] = out["mg_high"] = mg_high
+    else:
+        lo, hi = float(per_kg[0]), float(per_kg[1])
+        mg_low, mg_high = lo * weight, hi * weight
+        lines.append("%s-%s mg/kg x %s kg = %s-%s mg per dose" % (
+            _fmt(lo), _fmt(hi), _fmt(weight), _fmt(mg_low), _fmt(mg_high)))
+        cap = spec.get("max_single_dose_mg")
+        out["capped_at_max_single_dose"] = False
+        if cap is not None and (mg_high > cap or mg_low > cap):
+            out["capped_at_max_single_dose"] = True
+            lines.append("capped at the maximum single dose of %s mg" % _fmt(cap))
+            mg_low, mg_high = min(mg_low, cap), min(mg_high, cap)
+        out["mg_per_kg"] = [lo, hi]
+        out["mg_low"] = round(mg_low, 1)
+        out["mg_high"] = round(mg_high, 1)
+
+    # daily totals
+    limits = []
+    if spec.get("max_daily_mg") is not None:
+        limits.append(float(spec["max_daily_mg"]))
+    if spec.get("max_daily_mg_per_kg") is not None:
+        v = float(spec["max_daily_mg_per_kg"]) * weight
+        limits.append(v)
+        lines.append("daily maximum %s mg/kg x %s kg = %s mg" % (
+            _fmt(spec["max_daily_mg_per_kg"]), _fmt(weight), _fmt(v)))
+    daily_max = min(limits) if limits else None
+    out["max_daily_mg_for_this_person"] = round(daily_max, 1) if daily_max is not None else None
+    dpd = _doses_per_day(spec)
+    out["doses_per_day"] = dpd
+    out["daily_limit_reached"] = False
+    if mg_high is not None and dpd:
+        total_hi = mg_high * dpd[1]
+        total_lo = (mg_low or 0) * dpd[1]
+        out["daily_total_mg_at_top_dose"] = round(total_hi, 1)
+        lines.append("%s mg x %s doses a day = %s mg a day" % (_fmt(mg_high), _fmt(dpd[1]), _fmt(total_hi)))
+        if daily_max is not None and total_hi > daily_max + 1e-9:
+            out["daily_limit_reached"] = True
+            out["daily_limit_note"] = (
+                "Giving %s mg %s times a day (%s mg) would go over the daily maximum of %s mg. "
+                "Keep the 24-hour total at or under %s mg (about %s mg per dose at %s doses a day)." % (
+                    _fmt(mg_high), _fmt(dpd[1]), _fmt(total_hi), _fmt(daily_max), _fmt(daily_max),
+                    _fmt(math.floor(daily_max / dpd[1] * 10) / 10), _fmt(dpd[1])))
+            if total_lo > daily_max + 1e-9:
+                out["daily_limit_note"] += " Even the low dose goes over: check with a clinician."
+    elif daily_max is not None:
+        out["daily_limit_note"] = ("Do not go over %s mg in 24 hours (doses per day could not be read "
+                                   "from the frequency)." % _fmt(daily_max))
+
+    # measuring
+    if mg_high is not None and mg_low is not None:
+        if strength_per_ml:
+            ml_lo = math.floor(mg_low / strength_per_ml * 10 + 1e-9) / 10
+            ml_hi = math.floor(mg_high / strength_per_ml * 10 + 1e-9) / 10
+            out["give_ml"] = [ml_lo, ml_hi]
+            lines.append("%s-%s mg / %s mg per ml = %s-%s ml (rounded down to 0.1 ml)" % (
+                _fmt(mg_low), _fmt(mg_high), _fmt(strength_per_ml), _fmt(ml_lo), _fmt(ml_hi)))
+        if strength_mg:
+            t_lo, t_hi = _tablets(mg_low, strength_mg), _tablets(mg_high, strength_mg)
+            out["give_tablets"] = [t_lo, t_hi]
+            out["tablet_mg"] = [t_lo * strength_mg, t_hi * strength_mg]
+            note = ("%s-%s mg / %s mg tablet = %s-%s tablets, rounded DOWN to the nearest half tablet "
+                    "(%s-%s mg)" % (_fmt(mg_low), _fmt(mg_high), _fmt(strength_mg),
+                                    _fmt(mg_low / strength_mg), _fmt(mg_high / strength_mg),
+                                    _fmt(t_lo), _fmt(t_hi)))
+            note = note.replace("(%s-%s mg)" % (_fmt(t_lo), _fmt(t_hi)),
+                                "(%s-%s tablets = %s-%s mg)" % (_fmt(t_lo), _fmt(t_hi),
+                                                                _fmt(t_lo * strength_mg), _fmt(t_hi * strength_mg)))
+            lines.append(note)
+            out["tablet_note"] = "Rounded down to the nearest half tablet."
+            if t_hi == 0:
+                out["tablet_note"] += " The tablet is too strong for this dose: use a liquid or smaller tablet."
+    if lines:
+        out["arithmetic"] = "; ".join(lines)
+    return out
+
+
+def _alt_block(alt, age, weight, newborn_ok, strength_mg, strength_per_ml):
+    b = {"label": alt.get("label"), "when": alt.get("when"),
+         "source_url": alt.get("source_url"), "quote": alt.get("quote")}
+    r = _refusal(alt, age, weight, newborn_ok=newborn_ok)
+    if r:
+        b["applies"] = False
+        b["not_for_this_person"] = r
+        return b
+    b["applies"] = True
+    b.update(_compute(alt, age, weight, strength_mg, strength_per_ml))
+    return b
+
+
+def _common(e):
+    return {
+        "id": e.get("id"), "name": e.get("name"), "route": e.get("route"),
+        "indication": e.get("indication"), "status": e.get("status"),
+        "strengths": e.get("strengths"),
+        "contraindications": list(e.get("contraindications") or []),
+        "warnings": list(e.get("warnings") or []),
+        "seek_help": list(e.get("seek_help") or []),
+        "disagreements": list(e.get("disagreements") or []),
+        "sources": list(e.get("sources") or []),
+    }
+
+
+# ---------------------------------------------------------------- matching
+def _uses_list(entries):
+    seen = {}
+    for e in entries:
+        key = (_base_use(e.get("indication")), e.get("route"))
+        seen.setdefault(key, []).append(e.get("id"))
+    items = [{"use": u, "route": r, "ids": ids} for (u, r), ids in seen.items()]
+    items.sort(key=lambda it: 0 if _is_emergency(it["use"]) else 1)  # stable
+    return items
+
+
+def _match_indication(cands, indication):
+    q = " ".join(str(indication).lower().split())
+    exact = [e for e in cands if str(e.get("id", "")).lower() == q]
+    if exact:
+        return exact
+    sub = [e for e in cands
+           if q in " ".join(str(e.get("indication", "")).lower().split())
+           or q in str(e.get("id", "")).lower()]
+    if sub:
+        return sub
+    words = _content_words(q)
+    if not words:
+        return []
+    return [e for e in cands
+            if all(w in set(_words(_base_use(e.get("indication")))) for w in words)]
+
+
+# ---------------------------------------------------------------- main API
+def drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
+              strength_mg=None, strength_per_ml=None):
+    try:
+        age = float(age_years)
+        weight = float(weight_kg)
+    except (TypeError, ValueError):
+        return {"error": "age_years and weight_kg must be numbers."}
+    if age < 0 or weight <= 0:
+        return {"error": "age_years must be 0 or more and weight_kg more than 0."}
+
+    table = load_table()
+    entries = table.get("entries", [])
+    key = _n(medicine)
+    cands = [e for e in entries
+             if _n(e.get("name")) == key or key in {_n(a) for a in e.get("alternative_names") or []}]
+    if not cands:
+        return {"error": "No vetted entry for medicine '%s'. It is not in the dose table; "
+                         "do not guess a dose." % medicine,
+                "excluded": table.get("excluded")}
+    name = cands[0].get("name")
+    if route:
+        rc = [e for e in cands if _n(e.get("route")) == _n(route)]
+        if not rc:
+            return {"error": "No vetted %s entry for route '%s'. Listed routes: %s" % (
+                name, route, ", ".join(sorted({str(e.get('route')) for e in cands})))}
+        cands = rc
+
+    if indication:
+        matched = _match_indication(cands, indication)
+        if not matched:
+            return {"error": "No vetted %s entry for '%s'. Listed uses: %s" % (
+                name, indication, "; ".join(
+                    "%s (%s)" % (it["use"], ", ".join(it["ids"])) for it in _uses_list(cands)))}
+    else:
+        matched = cands
+    uses = _uses_list(matched)
+    if len({u["use"].lower() for u in uses}) > 1 or len({u["route"] for u in uses}) > 1:
+        return {"choose": uses,
+                "message": "%s has several vetted uses/routes. Call again with indication set to "
+                           "one of the uses or ids (and route if needed)." % name}
+
+    # same main use and route: prefer the first entry that covers the person
+    chosen = None
+    for e in matched:
+        if _entry_refusal(e, age, weight) is None:
+            chosen = e
+            break
+    e = chosen or matched[0]
+    reason = _entry_refusal(e, age, weight)
+    res = _common(e)
+    res.update({"medicine": medicine, "age_years": age, "weight_kg": weight})
+    if e.get("status") != "Verified":
+        res["status_note"] = (table.get("status_meanings") or {}).get(e.get("status"), "")
+
+    alts = e.get("alternative_doses") or []
+    newborn_ok = bool(e.get("newborn_ok"))
+    if reason:
+        covering = []
+        for a in alts:
+            if a.get("covers_outside_main"):
+                b = _alt_block(a, age, weight, newborn_ok, strength_mg, strength_per_ml)
+                if b["applies"]:
+                    covering.append(b)
+        if covering:
+            res["main_dose_withheld"] = reason
+            res["sources_disagree_on_limit"] = SOURCES_DISAGREE_TEXT
+            res["doses"] = covering
+            return res
+        # sibling pointer
+        sibs = []
+        for s in entries:
+            if s is e or s.get("id") == e.get("id"):
+                continue
+            if (_n(s.get("name")) == _n(e.get("name"))
+                    and _base_use(s.get("indication")).lower() == _base_use(e.get("indication")).lower()
+                    and _n(s.get("route")) == _n(e.get("route"))
+                    and _entry_refusal(s, age, weight) is None):
+                sibs.append({"id": s.get("id"), "indication": s.get("indication")})
+        if sibs:
+            return {"error": reason + " Another vetted entry covers this age and weight; "
+                                      "call again with indication set to its id.",
+                    "use_instead": sibs, "id": e.get("id")}
+        return {"error": reason + " No vetted dose covers this person; get help.",
+                "id": e.get("id"), "seek_help": res["seek_help"],
+                "warnings": res["warnings"], "sources": res["sources"]}
+
+    res["dose"] = _compute(e, age, weight, strength_mg, strength_per_ml)
+    res["arithmetic"] = res["dose"].get("arithmetic")
+    if e.get("adult_dose_mg") is not None or e.get("adult_dose"):
+        res["adult_dose_mg"] = e.get("adult_dose_mg")
+        res["adult_dose"] = e.get("adult_dose")
+    if e.get("fixed_dose"):
+        res["fixed_dose"] = e.get("fixed_dose")
+    res["duration"] = e.get("duration")
+    res["other_doses"] = [_alt_block(a, age, weight, newborn_ok, strength_mg, strength_per_ml)
+                          for a in alts]
+    if res["other_doses"]:
+        res["other_doses_note"] = ("Other sources give these doses. They are shown alongside the main "
+                                   "dose; see disagreements for how they differ.")
+    return res
+
+
+if __name__ == "__main__":
+    import sys
+    args = sys.argv[1:]
+    if len(args) < 3:
+        print("usage: calc_safety.py MEDICINE AGE_YEARS WEIGHT_KG [INDICATION] [ROUTE]")
+        sys.exit(2)
+    print(json.dumps(drug_dose(args[0], args[1], args[2],
+                               args[3] if len(args) > 3 else None,
+                               args[4] if len(args) > 4 else None), indent=1))
