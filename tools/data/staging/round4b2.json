@@ -21,33 +21,38 @@
   "newborn_ok": false,
   "adult_dose_mg": null,
   "adult_dose": null,
-  "fixed_dose": "16 and over: one 500 mg vaginal tablet (pessary) once at bedtime, OR 100 mg every night for 6 nights (MSF, NHS); NHS also 200 mg every night for 3 nights.",
-  "duration": "500 mg: single dose; 100 mg: 6 nights; 200 mg: 3 nights",
+  "fixed_dose": "16 and over: one 500 mg vaginal tablet (pessary) once at bedtime, OR 100 mg every night for 6 nights (MSF, NHS); NHS also: 100 mg - 2 pessaries a night for 3 nights in a row; 200 mg every night for 3 nights; 10% internal cream as a single dose at bedtime with the applicator.",
+  "duration": "500 mg: single dose; 100 mg: 6 nights (or 2 pessaries a night for 3 nights, NHS); 200 mg: 3 nights; 10% cream: single dose",
   "strengths": [
-   "500 mg vaginal tablet with applicator",
-   "100 mg and 200 mg pessaries"
+   "500 mg vaginal tablet with applicator (MSF)",
+   "100 mg vaginal tablet (MSF, NHS)",
+   "200 mg pessary (NHS)",
+   "10% internal (vaginal) cream, single dose (NHS)",
+   "1% or 2% external cream for thrush on the vulva (NHS)"
   ],
   "contraindications": [],
   "warnings": [
    "Latex condoms and diaphragms may not work as well during treatment and for at least 5 days after finishing (NHS); oil-based tablet may damage latex (MSF).",
    "Pregnancy: can be used, but do NOT use the applicator - insert by hand, to avoid damaging the cervix (MSF); NHS: usually fine but check with a pharmacist or doctor first.",
-   "Do not stop during a period (MSF)."
+   "Do not stop during a period (MSF).",
+   "Side effects: local irritation, allergic reactions (MSF).",
+   "Breast-feeding: no contra-indication (MSF); NHS: usually fine, check with a pharmacist or doctor; wash cream off the breasts with warm water before feeding."
   ],
   "seek_help": [
-   "Not better after 7 days (NHS); 15 or younger, over 60, or thrush more than 2 times in 6 months (NHS: may not be suitable): get help. Fever or pelvic pain: get help (writer adaptation)."
+   "Not better after 7 days (NHS); 15 or younger, over 60, or thrush more than 2 times in 6 months, or ever had a sexually transmitted infection (NHS: may not be suitable): get help. Fever or pelvic pain: get help (writer adaptation)."
   ],
   "sources": [
    {
     "source": "MSF Essential Drugs, CLOTRIMAZOLE vaginal tablet (no update date shown)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/clotrimazole-vaginal-tablet-16687079.html",
-    "quote": "Vaginal candidiasis. Adult: one vaginal tablet [500 mg] single dose, at bedtime, preferably lying down; 100 mg tablet: once daily at bedtime for 6 days. Do not interrupt treatment during menstruation. Oil-based tablet may damage latex condoms/diaphragms. Pregnancy: no contra-indication, but do not use the applicator (to avoid damaging the cervix). Breast-feeding: no contra-indication. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Vaginal candidiasis. Adult: one vaginal tablet [500 mg] single dose, at bedtime, preferably lying down; 100 mg tablet: once daily at bedtime for 6 days. Do not interrupt treatment during menstruation. Oil-based tablet may damage latex condoms/diaphragms. Pregnancy: no contra-indication, but do not use the applicator (to avoid damaging the cervix). Breast-feeding: no contra-indication. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Adverse effects: local irritation, allergic reactions. 100 mg vaginal tablets listed under Remarks. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "NHS, Clotrimazole (page last reviewed 8 Jul 2026)",
     "url": "https://www.nhs.uk/medicines/clotrimazole/?hl=ar-001",
-    "quote": "100mg pessary: 1 nightly for 6 nights, or 2 pessaries for 3 nights; 200mg: 1 nightly for 3 nights; 500mg: 1 pessary for 1 night only. Skin: 1% cream 2 or 3 times a day for 2 to 4 weeks, depending on the condition. Thrush may not be suitable if 15 or younger, over 60, or thrush more than 2 times in the last 6 months. If symptoms have not improved after 7 days, see a doctor. Condoms and diaphragms may not work as well for at least 5 days after finishing treatment. Most adults and children can use it (ringworm, athlete's foot, nappy rash). [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "100mg pessary: 1 nightly for 6 nights, or 2 pessaries for 3 nights; 200mg: 1 nightly for 3 nights; 500mg: 1 pessary for 1 night only. Skin: 1% cream 2 or 3 times a day for 2 to 4 weeks, depending on the condition. Thrush may not be suitable if 15 or younger, over 60, or thrush more than 2 times in the last 6 months. If symptoms have not improved after 7 days, see a doctor. Condoms and diaphragms may not work as well for at least 5 days after finishing treatment. Most adults and children can use it (ringworm, athlete's foot, nappy rash). [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | 100mg pessary - 1 pessary every night for 6 nights in a row or 2 pessaries for 3 nights in a row. 10% cream: single dose inside the vagina with an applicator, at bedtime. 1% or 2% external cream for thrush on the vulva. May not be suitable if ever had an STI. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -85,11 +90,16 @@
   "fixed_dose": "Cream 1%: apply thinly 2 or 3 times a day for 2 to 4 weeks, depending on the condition; about half a centimetre on a fingertip covers a palm-sized area (NHS).",
   "duration": "2 to 4 weeks",
   "strengths": [
-   "1% cream"
+   "1% cream (skin infections, NHS)",
+   "1% solution and 1% spray (skin; solution also ear) (NHS)",
+   "1% or 2% external cream: thrush on the vulva (NHS) - 2% is NOT given for ringworm/athlete's foot"
   ],
   "contraindications": [],
   "warnings": [
-   "On the genitals: latex condoms and diaphragms may not work as well for at least 5 days after finishing (NHS)."
+   "On the genitals: latex condoms and diaphragms may not work as well for at least 5 days after finishing (NHS).",
+   "NHS solution (1%) and spray (1%): 2 or 3 times a day for at least 2 weeks after the infection clears, up to 4 weeks.",
+   "Breast-feeding: if used on the breasts, wash off with warm water before feeding (NHS).",
+   "Babies: NHS lists nappy rash among uses and says most adults and children can use it, but gives no age limit or baby amount. Newborns are refused here (no opened band)."
   ],
   "seek_help": [
    "Not better after 7 days (NHS). Scalp or nail fungus, spreading redness or fever: get help (writer adaptation)."
@@ -98,7 +108,7 @@
    {
     "source": "NHS, Clotrimazole (page last reviewed 8 Jul 2026)",
     "url": "https://www.nhs.uk/medicines/clotrimazole/?hl=ar-001",
-    "quote": "100mg pessary: 1 nightly for 6 nights, or 2 pessaries for 3 nights; 200mg: 1 nightly for 3 nights; 500mg: 1 pessary for 1 night only. Skin: 1% cream 2 or 3 times a day for 2 to 4 weeks, depending on the condition. Thrush may not be suitable if 15 or younger, over 60, or thrush more than 2 times in the last 6 months. If symptoms have not improved after 7 days, see a doctor. Condoms and diaphragms may not work as well for at least 5 days after finishing treatment. Most adults and children can use it (ringworm, athlete's foot, nappy rash). [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "100mg pessary: 1 nightly for 6 nights, or 2 pessaries for 3 nights; 200mg: 1 nightly for 3 nights; 500mg: 1 pessary for 1 night only. Skin: 1% cream 2 or 3 times a day for 2 to 4 weeks, depending on the condition. Thrush may not be suitable if 15 or younger, over 60, or thrush more than 2 times in the last 6 months. If symptoms have not improved after 7 days, see a doctor. Condoms and diaphragms may not work as well for at least 5 days after finishing treatment. Most adults and children can use it (ringworm, athlete's foot, nappy rash). [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Put the cream onto your fingertip - half a centimetre is enough to treat an area the size of the palm of your hand; thin layer, rub in gently. 1% cream also for fungal infections on your skin; 1% solution skin or ear; 1% spray skin. 1% or 2% external cream for thrush on the vulva. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -107,7 +117,8 @@
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
-   "Single source (NHS) -> Provisional. NHS: 'Most adults and children can use' - no age given; newborns refused (chosen, cautious)."
+   "Single source (NHS) -> Provisional. NHS: 'Most adults and children can use' - no age given; newborns refused (chosen, cautious).",
+   "Vetter B 2026-12-17: fingertip amount confirmed on NHS. Clotrimazole cream for babies: NHS (current and 'clotrimazole-old' page, nhs.uk) lists nappy rash, no age band -> newborn refusal kept (owner question). MSF Essential Drugs has no clotrimazole cream page found (1 search)."
   ]
  },
  {
@@ -141,13 +152,19 @@
   ],
   "contraindications": [
    "Under 8: use co-trimoxazole + rifampicin (MSF)",
-   "Pregnancy/breast-feeding: rifampicin only (MSF)"
+   "Pregnancy/breast-feeding: rifampicin only (MSF)",
+   "Pregnancy: calculator refuses; MSF brucellosis regimen for pregnant/breast-feeding women is rifampicin alone; MSF doxycycline: avoid in 2nd and 3rd trimester."
   ],
   "warnings": [
    "Brucellosis needs TWO medicines together for 6 weeks (MSF; CDC 6-8 weeks): 8 and over - doxycycline + rifampicin; under 8 - co-trimoxazole + rifampicin; pregnant/breast-feeding - rifampicin (MSF). Bone/joint or other localised forms: 6 weeks to 4 months (MSF).",
    "Do not combine with vitamin A or oral retinoids (Medsafe, quoted in doxycycline_general).",
    "Give iron, zinc, calcium or antacids 2 hours apart (MSF doxycycline page, re-opened by vetter A).",
-   "Rifampicin lowers doxycycline's effect - 'monitor combination' (MSF doxycycline page); MSF still names doxycycline + rifampicin as the brucellosis regimen."
+   "Rifampicin lowers doxycycline's effect - 'monitor combination' (MSF doxycycline page); MSF still names doxycycline + rifampicin as the brucellosis regimen.",
+   "Pregnancy: calculator refuses (avoid_in_pregnancy). MSF: avoid doxycycline in the 2nd and 3rd trimester. MSF brucellosis: pregnant or breast-feeding women get rifampicin alone (rifampicin_brucellosis_adult).",
+   "Breast-feeding (MSF): avoid doxycycline if possible, or no more than 10 days if no alternative.",
+   "Allergy to tetracyclines (cyclines): do not use (MSF). Take sitting/standing up with a full glass of water, with a meal, at least 1 hour before lying down (MSF).",
+   "Other partner drugs MSF lists (not in this table): gentamicin IM 5 mg/kg once daily for 2 weeks (children and adults) instead of rifampicin; adults also streptomycin IM 1 g once daily for 2 weeks (MSF CG). MSD: doxycycline 6 weeks + streptomycin or gentamicin 14 days lowers relapse; rifampicin 6 weeks can replace the aminoglycoside in uncomplicated cases; fluoroquinolone regimens not preferred.",
+   "Relapse 5 to 15% even with treatment: follow up for 1 year (MSD)."
   ],
   "seek_help": [
    "Back/joint pain with fever, heart or nerve symptoms: localised or complicated brucellosis - get help (longer treatment, often 3 medicines)."
@@ -156,7 +173,7 @@
    {
     "source": "MSF Clinical guidelines, Brucellosis (last updated Sep 2022)",
     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/brucellosis-16689930.html",
-    "quote": "Regimens: children <8 y co-trimoxazole + rifampicin (or + gentamicin); children >=8 y doxycycline + rifampicin (or + gentamicin); adults doxycycline + rifampicin (or + streptomycin/gentamicin); pregnant or breast-feeding women: rifampicin. Doxycycline PO 6 weeks: children >=8 y and <45 kg 2 to 2.2 mg/kg 2 times daily (max 100 mg); children >=45 kg and adults 100 mg 2 times daily. Rifampicin PO 6 weeks: children 15 to 20 mg/kg once daily (max 600 mg); adults 600 to 900 mg once daily. Co-trimoxazole PO 6 weeks, children <8 y: 20 mg SMX + 4 mg TMP/kg 2 times daily (max 800 mg SMX + 160 mg TMP). Localised forms: same combinations, 6 weeks to 4 months depending on site. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Regimens: children <8 y co-trimoxazole + rifampicin (or + gentamicin); children >=8 y doxycycline + rifampicin (or + gentamicin); adults doxycycline + rifampicin (or + streptomycin/gentamicin); pregnant or breast-feeding women: rifampicin. Doxycycline PO 6 weeks: children >=8 y and <45 kg 2 to 2.2 mg/kg 2 times daily (max 100 mg); children >=45 kg and adults 100 mg 2 times daily. Rifampicin PO 6 weeks: children 15 to 20 mg/kg once daily (max 600 mg); adults 600 to 900 mg once daily. Co-trimoxazole PO 6 weeks, children <8 y: 20 mg SMX + 4 mg TMP/kg 2 times daily (max 800 mg SMX + 160 mg TMP). Localised forms: same combinations, 6 weeks to 4 months depending on site. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Gentamicin IM 2 weeks: children and adults 5 mg/kg once daily. Streptomycin IM 2 weeks: adults 1 g once daily. Check national recommendations first. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    },
@@ -170,14 +187,14 @@
    {
     "source": "MSD Manual Professional, Brucellosis (full review Jun 2024)",
     "url": "https://www.msdmanuals.com/professional/infectious-diseases/gram-negative-bacilli/brucellosis",
-    "quote": "Patients >8 y: doxycycline plus rifampin, an aminoglycoside or a fluoroquinolone; children <8 y: TMP/SMX plus rifampin, 4 to 6 weeks have been used. Neurobrucellosis and endocarditis need prolonged treatment; three antibiotics commonly given. About 5 to 15% relapse; follow up for 1 year. [no mg doses on page] [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Patients >8 y: doxycycline plus rifampin, an aminoglycoside or a fluoroquinolone; children <8 y: TMP/SMX plus rifampin, 4 to 6 weeks have been used. Neurobrucellosis and endocarditis need prolonged treatment; three antibiotics commonly given. About 5 to 15% relapse; follow up for 1 year. [no mg doses on page] [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Doxycycline 6 weeks plus streptomycin or gentamicin 14 days lowers relapse; for uncomplicated cases rifampin 6 weeks can replace the aminoglycoside; fluoroquinolone regimens (14-42 days) not preferred. Last updated Sept 2026. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 2,
     "date": "2026-12-17"
    },
    {
     "source": "MSF Essential Drugs, DOXYCYCLINE oral (last updated Sep 2023)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/doxycycline-oral-16683506.html",
-    "quote": "Enzyme inducers (rifampicin, phenobarbital, phenytoin, carbamazepine) reduce doxycycline efficacy: monitor combination. Do not give simultaneously with ferrous salts, zinc sulfate, calcium carbonate, antacids: administer 2 hours apart. Do not administer treatments longer than 21 days in children under 8 years. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Enzyme inducers (rifampicin, phenobarbital, phenytoin, carbamazepine) reduce doxycycline efficacy: monitor combination. Do not give simultaneously with ferrous salts, zinc sulfate, calcium carbonate, antacids: administer 2 hours apart. Do not administer treatments longer than 21 days in children under 8 years. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Pregnancy: 'avoid during the 2nd and 3rd trimester (risk of discolouration and malformation of teeth)'; use only for severe infections where it is the most effective option; single dose: no contra-indication. Breast-feeding: 'avoid if possible (risk of infant teeth discolouration) or do not exceed 10 days of treatment if there is no alternative'. Contra-indication: allergy to cyclines. Take upright with a full glass of water, during meals, at least 1 hour before bed. Caution in liver or kidney impairment. Adverse: GI upset, allergy, photosensitivity, oesophageal ulcers. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -194,7 +211,8 @@
   "doses_per_day": [
    2,
    2
-  ]
+  ],
+  "avoid_in_pregnancy": true
  },
  {
   "id": "doxycycline_brucellosis_adult",
@@ -223,11 +241,17 @@
    "100 mg tablet"
   ],
   "contraindications": [
-   "Pregnancy/breast-feeding: rifampicin only (MSF)"
+   "Pregnancy/breast-feeding: rifampicin only (MSF)",
+   "Pregnancy: calculator refuses; MSF brucellosis regimen for pregnant/breast-feeding women is rifampicin alone; MSF doxycycline: avoid in 2nd and 3rd trimester."
   ],
   "warnings": [
    "Brucellosis needs TWO medicines together for 6 weeks (MSF; CDC 6-8 weeks): 8 and over - doxycycline + rifampicin; under 8 - co-trimoxazole + rifampicin; pregnant/breast-feeding - rifampicin (MSF). Bone/joint or other localised forms: 6 weeks to 4 months (MSF).",
-   "Rifampicin lowers doxycycline's effect - 'monitor combination' (MSF doxycycline page); MSF still names doxycycline + rifampicin as the brucellosis regimen."
+   "Rifampicin lowers doxycycline's effect - 'monitor combination' (MSF doxycycline page); MSF still names doxycycline + rifampicin as the brucellosis regimen.",
+   "Pregnancy: calculator refuses (avoid_in_pregnancy). MSF: avoid doxycycline in the 2nd and 3rd trimester. MSF brucellosis: pregnant or breast-feeding women get rifampicin alone (rifampicin_brucellosis_adult).",
+   "Breast-feeding (MSF): avoid doxycycline if possible, or no more than 10 days if no alternative.",
+   "Allergy to tetracyclines (cyclines): do not use (MSF). Take sitting/standing up with a full glass of water, with a meal, at least 1 hour before lying down (MSF).",
+   "Other partner drugs MSF lists (not in this table): gentamicin IM 5 mg/kg once daily for 2 weeks (children and adults) instead of rifampicin; adults also streptomycin IM 1 g once daily for 2 weeks (MSF CG). MSD: doxycycline 6 weeks + streptomycin or gentamicin 14 days lowers relapse; rifampicin 6 weeks can replace the aminoglycoside in uncomplicated cases; fluoroquinolone regimens not preferred.",
+   "Relapse 5 to 15% even with treatment: follow up for 1 year (MSD)."
   ],
   "seek_help": [
    "Back/joint pain with fever, heart or nerve symptoms: localised or complicated brucellosis - get help (longer treatment, often 3 medicines)."
@@ -236,7 +260,7 @@
    {
     "source": "MSF Clinical guidelines, Brucellosis (last updated Sep 2022)",
     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/brucellosis-16689930.html",
-    "quote": "Regimens: children <8 y co-trimoxazole + rifampicin (or + gentamicin); children >=8 y doxycycline + rifampicin (or + gentamicin); adults doxycycline + rifampicin (or + streptomycin/gentamicin); pregnant or breast-feeding women: rifampicin. Doxycycline PO 6 weeks: children >=8 y and <45 kg 2 to 2.2 mg/kg 2 times daily (max 100 mg); children >=45 kg and adults 100 mg 2 times daily. Rifampicin PO 6 weeks: children 15 to 20 mg/kg once daily (max 600 mg); adults 600 to 900 mg once daily. Co-trimoxazole PO 6 weeks, children <8 y: 20 mg SMX + 4 mg TMP/kg 2 times daily (max 800 mg SMX + 160 mg TMP). Localised forms: same combinations, 6 weeks to 4 months depending on site. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Regimens: children <8 y co-trimoxazole + rifampicin (or + gentamicin); children >=8 y doxycycline + rifampicin (or + gentamicin); adults doxycycline + rifampicin (or + streptomycin/gentamicin); pregnant or breast-feeding women: rifampicin. Doxycycline PO 6 weeks: children >=8 y and <45 kg 2 to 2.2 mg/kg 2 times daily (max 100 mg); children >=45 kg and adults 100 mg 2 times daily. Rifampicin PO 6 weeks: children 15 to 20 mg/kg once daily (max 600 mg); adults 600 to 900 mg once daily. Co-trimoxazole PO 6 weeks, children <8 y: 20 mg SMX + 4 mg TMP/kg 2 times daily (max 800 mg SMX + 160 mg TMP). Localised forms: same combinations, 6 weeks to 4 months depending on site. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Gentamicin IM 2 weeks: children and adults 5 mg/kg once daily. Streptomycin IM 2 weeks: adults 1 g once daily. Check national recommendations first. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    },
@@ -250,14 +274,14 @@
    {
     "source": "MSD Manual Professional, Brucellosis (full review Jun 2024)",
     "url": "https://www.msdmanuals.com/professional/infectious-diseases/gram-negative-bacilli/brucellosis",
-    "quote": "Patients >8 y: doxycycline plus rifampin, an aminoglycoside or a fluoroquinolone; children <8 y: TMP/SMX plus rifampin, 4 to 6 weeks have been used. Neurobrucellosis and endocarditis need prolonged treatment; three antibiotics commonly given. About 5 to 15% relapse; follow up for 1 year. [no mg doses on page] [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Patients >8 y: doxycycline plus rifampin, an aminoglycoside or a fluoroquinolone; children <8 y: TMP/SMX plus rifampin, 4 to 6 weeks have been used. Neurobrucellosis and endocarditis need prolonged treatment; three antibiotics commonly given. About 5 to 15% relapse; follow up for 1 year. [no mg doses on page] [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Doxycycline 6 weeks plus streptomycin or gentamicin 14 days lowers relapse; for uncomplicated cases rifampin 6 weeks can replace the aminoglycoside; fluoroquinolone regimens (14-42 days) not preferred. Last updated Sept 2026. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 2,
     "date": "2026-12-17"
    },
    {
     "source": "MSF Essential Drugs, DOXYCYCLINE oral (last updated Sep 2023)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/doxycycline-oral-16683506.html",
-    "quote": "Enzyme inducers (rifampicin, phenobarbital, phenytoin, carbamazepine) reduce doxycycline efficacy: monitor combination. Do not give simultaneously with ferrous salts, zinc sulfate, calcium carbonate, antacids: administer 2 hours apart. Do not administer treatments longer than 21 days in children under 8 years. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Enzyme inducers (rifampicin, phenobarbital, phenytoin, carbamazepine) reduce doxycycline efficacy: monitor combination. Do not give simultaneously with ferrous salts, zinc sulfate, calcium carbonate, antacids: administer 2 hours apart. Do not administer treatments longer than 21 days in children under 8 years. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Pregnancy: 'avoid during the 2nd and 3rd trimester (risk of discolouration and malformation of teeth)'; use only for severe infections where it is the most effective option; single dose: no contra-indication. Breast-feeding: 'avoid if possible (risk of infant teeth discolouration) or do not exceed 10 days of treatment if there is no alternative'. Contra-indication: allergy to cyclines. Take upright with a full glass of water, during meals, at least 1 hour before bed. Caution in liver or kidney impairment. Adverse: GI upset, allergy, photosensitivity, oesophageal ulcers. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -269,7 +293,8 @@
   "doses_per_day": [
    2,
    2
-  ]
+  ],
+  "avoid_in_pregnancy": true
  },
  {
   "id": "rifampicin_brucellosis",
@@ -298,7 +323,8 @@
   "fixed_dose": null,
   "duration": "6 weeks (MSF)",
   "strengths": [
-   "150 mg and 300 mg capsules/tablets"
+   "150 mg tablet",
+   "300 mg capsule"
   ],
   "contraindications": [
    "Jaundice; allergy to rifampicin/rifamycins; past severe blood disorder (low platelets, purpura) on an earlier rifamycin course (MSF)."
@@ -307,7 +333,9 @@
    "Brucellosis needs TWO medicines together for 6 weeks (MSF; CDC 6-8 weeks): 8 and over - doxycycline + rifampicin; under 8 - co-trimoxazole + rifampicin; pregnant/breast-feeding - rifampicin (MSF). Bone/joint or other localised forms: 6 weeks to 4 months (MSF).",
    "Turns urine, tears, saliva, sputum and sweat orange-red - harmless (MSF).",
    "Weakens many medicines, including hormonal contraceptives: use a contraceptive injection (medroxyprogesterone) or an IUD (MSF). Also warfarin, phenytoin, diabetes medicines, steroids (MSF).",
-   "Liver damage possible: yellow skin or eyes - stop and get help (MSF). Take on an empty stomach (MSF)."
+   "Liver damage possible: yellow skin or eyes - stop and get help (MSF). Take on an empty stomach (MSF).",
+   "Other side effects (MSF): stomach upset (a little food may help), headache, drowsiness, flu-like illness, low platelets, allergic reactions. Stop if jaundice until it clears.",
+   "With fluconazole: rifampicin in the morning, fluconazole in the evening, 12 hours apart. With nevirapine, lopinavir/ritonavir or atazanavir/ritonavir: MSF uses rifabutin instead (MSF)."
   ],
   "seek_help": [
    "Back/joint pain with fever, heart or nerve symptoms: localised or complicated brucellosis - get help (longer treatment, often 3 medicines)."
@@ -323,7 +351,7 @@
    {
     "source": "MSF Essential Drugs, RIFAMPICIN = R oral (last updated Jun 2021)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/rifampicin-r-oral-16684593.html",
-    "quote": "Brucellosis, in combination with another antibacterial: child 15 to 20 mg/kg once daily (max. 600 mg daily); adult 600 to 900 mg once daily, on an empty stomach. Contra-indications: jaundice, hypersensitivity to rifamycins, history of severe haematological disorders during earlier rifamycin treatment. Harmless orange-red discoloration of body secretions (urine, tears, saliva, sputum, sweat). Hepatotoxicity: stop if jaundice. Reduces effect of many drugs (hormones, antidiabetics, corticosteroids, phenytoin, warfarin, antiretrovirals); contraception: use injectable medroxyprogesterone or an IUD. Pregnancy: no contra-indication; risk of maternal and neonatal bleeding in late pregnancy - give phytomenadione (vitamin K) to mother and neonate. Breast-feeding: no contra-indication. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Brucellosis, in combination with another antibacterial: child 15 to 20 mg/kg once daily (max. 600 mg daily); adult 600 to 900 mg once daily, on an empty stomach. Contra-indications: jaundice, hypersensitivity to rifamycins, history of severe haematological disorders during earlier rifamycin treatment. Harmless orange-red discoloration of body secretions (urine, tears, saliva, sputum, sweat). Hepatotoxicity: stop if jaundice. Reduces effect of many drugs (hormones, antidiabetics, corticosteroids, phenytoin, warfarin, antiretrovirals); contraception: use injectable medroxyprogesterone or an IUD. Pregnancy: no contra-indication; risk of maternal and neonatal bleeding in late pregnancy - give phytomenadione (vitamin K) to mother and neonate. Breast-feeding: no contra-indication. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Forms: 150 mg tablet; 300 mg capsule. Adverse: GI disturbances (small amount of food may help), headache, drowsiness, hepatotoxicity, flu-like syndrome, thrombocytopenia, hypersensitivity. With fluconazole: 12 hours apart. With nevirapine, lopinavir/ritonavir, atazanavir/ritonavir: use rifabutin. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -365,7 +393,8 @@
   "fixed_dose": "Adults: 600 to 900 mg once daily for 6 weeks, with doxycycline; pregnant or breast-feeding women: rifampicin (MSF).",
   "duration": "6 weeks",
   "strengths": [
-   "150 mg and 300 mg capsules/tablets"
+   "150 mg tablet",
+   "300 mg capsule"
   ],
   "contraindications": [
    "Jaundice; allergy to rifampicin/rifamycins; past severe blood disorder (low platelets, purpura) on an earlier rifamycin course (MSF)."
@@ -375,7 +404,9 @@
    "Turns urine, tears, saliva, sputum and sweat orange-red - harmless (MSF).",
    "Weakens many medicines, including hormonal contraceptives: use a contraceptive injection (medroxyprogesterone) or an IUD (MSF). Also warfarin, phenytoin, diabetes medicines, steroids (MSF).",
    "Liver damage possible: yellow skin or eyes - stop and get help (MSF). Take on an empty stomach (MSF).",
-   "Late pregnancy: risk of bleeding in mother and newborn - MSF says give vitamin K (phytomenadione) to mother and newborn (dose not on this page: get help)."
+   "Late pregnancy: risk of bleeding in mother and newborn - MSF says give vitamin K (phytomenadione) to mother and newborn (dose not on this page: get help).",
+   "Other side effects (MSF): stomach upset (a little food may help), headache, drowsiness, flu-like illness, low platelets, allergic reactions. Stop if jaundice until it clears.",
+   "With fluconazole: rifampicin in the morning, fluconazole in the evening, 12 hours apart. With nevirapine, lopinavir/ritonavir or atazanavir/ritonavir: MSF uses rifabutin instead (MSF)."
   ],
   "seek_help": [
    "Back/joint pain with fever, heart or nerve symptoms: localised or complicated brucellosis - get help (longer treatment, often 3 medicines)."
@@ -391,7 +422,7 @@
    {
     "source": "MSF Essential Drugs, RIFAMPICIN = R oral (last updated Jun 2021)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/rifampicin-r-oral-16684593.html",
-    "quote": "Brucellosis, in combination with another antibacterial: child 15 to 20 mg/kg once daily (max. 600 mg daily); adult 600 to 900 mg once daily, on an empty stomach. Contra-indications: jaundice, hypersensitivity to rifamycins, history of severe haematological disorders during earlier rifamycin treatment. Harmless orange-red discoloration of body secretions (urine, tears, saliva, sputum, sweat). Hepatotoxicity: stop if jaundice. Reduces effect of many drugs (hormones, antidiabetics, corticosteroids, phenytoin, warfarin, antiretrovirals); contraception: use injectable medroxyprogesterone or an IUD. Pregnancy: no contra-indication; risk of maternal and neonatal bleeding in late pregnancy - give phytomenadione (vitamin K) to mother and neonate. Breast-feeding: no contra-indication. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Brucellosis, in combination with another antibacterial: child 15 to 20 mg/kg once daily (max. 600 mg daily); adult 600 to 900 mg once daily, on an empty stomach. Contra-indications: jaundice, hypersensitivity to rifamycins, history of severe haematological disorders during earlier rifamycin treatment. Harmless orange-red discoloration of body secretions (urine, tears, saliva, sputum, sweat). Hepatotoxicity: stop if jaundice. Reduces effect of many drugs (hormones, antidiabetics, corticosteroids, phenytoin, warfarin, antiretrovirals); contraception: use injectable medroxyprogesterone or an IUD. Pregnancy: no contra-indication; risk of maternal and neonatal bleeding in late pregnancy - give phytomenadione (vitamin K) to mother and neonate. Breast-feeding: no contra-indication. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Forms: 150 mg tablet; 300 mg capsule. Adverse: GI disturbances (small amount of food may help), headache, drowsiness, hepatotoxicity, flu-like syndrome, thrombocytopenia, hypersensitivity. With fluconazole: 12 hours apart. With nevirapine, lopinavir/ritonavir, atazanavir/ritonavir: use rifabutin. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -508,28 +539,32 @@
    "100 mg tablet"
   ],
   "contraindications": [
-   "Pregnancy: co-trimoxazole instead (cotrimoxazole_q_fever_pregnancy)"
+   "Pregnancy: calculator refuses; CDC gives co-trimoxazole in pregnancy (cotrimoxazole_q_fever_pregnancy); MSF doxycycline: avoid in 2nd and 3rd trimester."
   ],
   "warnings": [
    "Do not combine with vitamin A or oral retinoids (Medsafe, quoted in live entry doxycycline_general; not re-opened by vetter A).",
    "Give iron, zinc, calcium or antacids 2 hours apart (MSF doxycycline page, re-opened by vetter A).",
-   "Under 8 with mild illness still feverish after 5 days: CDC switches to trimethoprim/sulfamethoxazole (not in this table - get help)."
+   "Pregnancy: calculator refuses (avoid_in_pregnancy). MSF: avoid doxycycline in the 2nd and 3rd trimester. CDC: pregnant women get co-trimoxazole instead (cotrimoxazole_q_fever_pregnancy).",
+   "Breast-feeding (MSF): avoid doxycycline if possible, or no more than 10 days if no alternative.",
+   "Allergy to tetracyclines (cyclines): do not use (MSF). Take sitting/standing up with a full glass of water, with a meal, at least 1 hour before lying down (MSF).",
+   "Under 8: CDC gives 14 days if high risk (in hospital, severe illness, heart-valve or congenital heart disease, weak immune system, or treatment delayed more than 2 weeks); otherwise 5 days. Still feverish after 5 days: CDC switches to trimethoprim/sulfamethoxazole 4-20 mg/kg per 24 hours (TMP part) in equal doses every 12 hours, max 320 mg TMP per 24 hours (CDC; not a calculator entry - get help)."
   ],
   "seek_help": [
-   "Q fever in pregnancy, heart-valve disease, or symptoms lasting months: get help (chronic Q fever: doxycycline + hydroxychloroquine for at least 18 months, CDC)."
+   "Q fever in pregnancy, heart-valve disease, or symptoms lasting months: get help (chronic Q fever: doxycycline + hydroxychloroquine for at least 18 months, CDC).",
+   "Chronic Q fever (CDC): endocarditis/vascular - doxycycline 100 mg every 12 h + hydroxychloroquine 200 mg every 8 h for at least 18 months; postpartum with high titres over 12 months after delivery - same for 12 months; pregnant women and children - no current CDC recommendation (specialist)."
   ],
   "sources": [
    {
     "source": "CDC, Clinical Guidance for Q fever (last reviewed 23 Nov 2026)",
     "url": "https://www.cdc.gov/q-fever/hcp/clinical-guidance/",
-    "quote": "Adults: doxycycline 100 mg every 12 hours for 14 days. Children 8 years or older: doxycycline 2.2 mg/kg (up to 100 mg) every 12 hours for 14 days. Children under 8 with high-risk criteria: same, 14 days; mild or uncomplicated: same dose for 5 days; if still febrile after 5 days: trimethoprim/sulfamethoxazole 4-20 mg/kg/24 hours (TMP component) in equally divided doses every 12 hours (maximum 320 mg trimethoprim per 24 hours). Pregnant women: trimethoprim/sulfamethoxazole 160 mg/800 mg every 12 hours throughout pregnancy but not beyond 32 weeks gestation; beyond 32 weeks consult a specialist in infectious disease. Chronic (endocarditis/vascular): doxycycline 100 mg every 12 hours + hydroxychloroquine 200 mg every 8 hours for at least 18 months. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Adults: doxycycline 100 mg every 12 hours for 14 days. Children 8 years or older: doxycycline 2.2 mg/kg (up to 100 mg) every 12 hours for 14 days. Children under 8 with high-risk criteria: same, 14 days; mild or uncomplicated: same dose for 5 days; if still febrile after 5 days: trimethoprim/sulfamethoxazole 4-20 mg/kg/24 hours (TMP component) in equally divided doses every 12 hours (maximum 320 mg trimethoprim per 24 hours). Pregnant women: trimethoprim/sulfamethoxazole 160 mg/800 mg every 12 hours throughout pregnancy but not beyond 32 weeks gestation; beyond 32 weeks consult a specialist in infectious disease. Chronic (endocarditis/vascular): doxycycline 100 mg every 12 hours + hydroxychloroquine 200 mg every 8 hours for at least 18 months. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Under 8 high-risk: hospitalized, severe illness, preexisting valve or congenital heart disease, immunocompromised, or treatment delayed >2 weeks. Chronic: non-cardiac organ disease same combination; postpartum elevated titers >12 months after delivery: same for 12 months; pregnant women and children: no current recommendations. Page does not state a recommendation about doxycycline in pregnancy. Last updated 5 Mar 2025, reviewed 23 Nov 2026. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "MSF Essential Drugs, DOXYCYCLINE oral (last updated Sep 2023)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/doxycycline-oral-16683506.html",
-    "quote": "In children under 8 years, doxycycline can be used in treatments no longer than 21 days. Do not give simultaneously with ferrous salts, zinc sulfate, calcium carbonate, antacids: administer 2 hours apart. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "In children under 8 years, doxycycline can be used in treatments no longer than 21 days. Do not give simultaneously with ferrous salts, zinc sulfate, calcium carbonate, antacids: administer 2 hours apart. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Pregnancy: 'avoid during the 2nd and 3rd trimester (risk of discolouration and malformation of teeth)'; use only for severe infections where it is the most effective option; single dose: no contra-indication. Breast-feeding: 'avoid if possible (risk of infant teeth discolouration) or do not exceed 10 days of treatment if there is no alternative'. Contra-indication: allergy to cyclines. Take upright with a full glass of water, during meals, at least 1 hour before bed. Caution in liver or kidney impairment. Adverse: GI upset, allergy, photosensitivity, oesophageal ulcers. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -545,7 +580,8 @@
   "doses_per_day": [
    2,
    2
-  ]
+  ],
+  "avoid_in_pregnancy": true
  },
  {
   "id": "doxycycline_q_fever_adult",
@@ -574,17 +610,29 @@
    "100 mg tablet"
   ],
   "contraindications": [
-   "Pregnancy: co-trimoxazole instead (cotrimoxazole_q_fever_pregnancy)"
+   "Pregnancy: calculator refuses; CDC gives co-trimoxazole in pregnancy (cotrimoxazole_q_fever_pregnancy); MSF doxycycline: avoid in 2nd and 3rd trimester."
   ],
-  "warnings": [],
+  "warnings": [
+   "Pregnancy: calculator refuses (avoid_in_pregnancy). MSF: avoid doxycycline in the 2nd and 3rd trimester. CDC: pregnant women get co-trimoxazole instead (cotrimoxazole_q_fever_pregnancy).",
+   "Breast-feeding (MSF): avoid doxycycline if possible, or no more than 10 days if no alternative.",
+   "Allergy to tetracyclines (cyclines): do not use (MSF). Take sitting/standing up with a full glass of water, with a meal, at least 1 hour before lying down (MSF)."
+  ],
   "seek_help": [
-   "Q fever in pregnancy, heart-valve disease, or symptoms lasting months: get help (chronic Q fever: doxycycline + hydroxychloroquine for at least 18 months, CDC)."
+   "Q fever in pregnancy, heart-valve disease, or symptoms lasting months: get help (chronic Q fever: doxycycline + hydroxychloroquine for at least 18 months, CDC).",
+   "Chronic Q fever (CDC): endocarditis/vascular - doxycycline 100 mg every 12 h + hydroxychloroquine 200 mg every 8 h for at least 18 months; postpartum with high titres over 12 months after delivery - same for 12 months; pregnant women and children - no current CDC recommendation (specialist)."
   ],
   "sources": [
    {
     "source": "CDC, Clinical Guidance for Q fever (last reviewed 23 Nov 2026)",
     "url": "https://www.cdc.gov/q-fever/hcp/clinical-guidance/",
-    "quote": "Adults: doxycycline 100 mg every 12 hours for 14 days. Children 8 years or older: doxycycline 2.2 mg/kg (up to 100 mg) every 12 hours for 14 days. Children under 8 with high-risk criteria: same, 14 days; mild or uncomplicated: same dose for 5 days; if still febrile after 5 days: trimethoprim/sulfamethoxazole 4-20 mg/kg/24 hours (TMP component) in equally divided doses every 12 hours (maximum 320 mg trimethoprim per 24 hours). Pregnant women: trimethoprim/sulfamethoxazole 160 mg/800 mg every 12 hours throughout pregnancy but not beyond 32 weeks gestation; beyond 32 weeks consult a specialist in infectious disease. Chronic (endocarditis/vascular): doxycycline 100 mg every 12 hours + hydroxychloroquine 200 mg every 8 hours for at least 18 months. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Adults: doxycycline 100 mg every 12 hours for 14 days. Children 8 years or older: doxycycline 2.2 mg/kg (up to 100 mg) every 12 hours for 14 days. Children under 8 with high-risk criteria: same, 14 days; mild or uncomplicated: same dose for 5 days; if still febrile after 5 days: trimethoprim/sulfamethoxazole 4-20 mg/kg/24 hours (TMP component) in equally divided doses every 12 hours (maximum 320 mg trimethoprim per 24 hours). Pregnant women: trimethoprim/sulfamethoxazole 160 mg/800 mg every 12 hours throughout pregnancy but not beyond 32 weeks gestation; beyond 32 weeks consult a specialist in infectious disease. Chronic (endocarditis/vascular): doxycycline 100 mg every 12 hours + hydroxychloroquine 200 mg every 8 hours for at least 18 months. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Under 8 high-risk: hospitalized, severe illness, preexisting valve or congenital heart disease, immunocompromised, or treatment delayed >2 weeks. Chronic: non-cardiac organ disease same combination; postpartum elevated titers >12 months after delivery: same for 12 months; pregnant women and children: no current recommendations. Page does not state a recommendation about doxycycline in pregnancy. Last updated 5 Mar 2025, reviewed 23 Nov 2026. [vetter B re-opened 2026-12-17; fetch-tool summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, DOXYCYCLINE oral (last updated Sep 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/doxycycline-oral-16683506.html",
+    "quote": "Pregnancy: 'avoid during the 2nd and 3rd trimester (risk of discolouration and malformation of teeth)'; use only for severe infections where it is the most effective option; single dose: no contra-indication. Breast-feeding: 'avoid if possible (risk of infant teeth discolouration) or do not exceed 10 days of treatment if there is no alternative'. Contra-indication: allergy to cyclines. Take upright with a full glass of water, during meals, at least 1 hour before bed. Caution in liver or kidney impairment. Adverse: GI upset, allergy, photosensitivity, oesophageal ulcers. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -596,7 +644,8 @@
   "doses_per_day": [
    2,
    2
-  ]
+  ],
+  "avoid_in_pregnancy": true
  },
  {
   "id": "cotrimoxazole_q_fever_pregnancy",
@@ -634,13 +683,14 @@
    "adult_dose_mg 800 = sulfamethoxazole part."
   ],
   "seek_help": [
-   "Q fever in pregnancy, heart-valve disease, or symptoms lasting months: get help (chronic Q fever: doxycycline + hydroxychloroquine for at least 18 months, CDC)."
+   "Q fever in pregnancy, heart-valve disease, or symptoms lasting months: get help (chronic Q fever: doxycycline + hydroxychloroquine for at least 18 months, CDC).",
+   "Chronic Q fever (CDC): endocarditis/vascular - doxycycline 100 mg every 12 h + hydroxychloroquine 200 mg every 8 h for at least 18 months; postpartum with high titres over 12 months after delivery - same for 12 months; pregnant women and children - no current CDC recommendation (specialist)."
   ],
   "sources": [
    {
     "source": "CDC, Clinical Guidance for Q fever (last reviewed 23 Nov 2026)",
     "url": "https://www.cdc.gov/q-fever/hcp/clinical-guidance/",
-    "quote": "Adults: doxycycline 100 mg every 12 hours for 14 days. Children 8 years or older: doxycycline 2.2 mg/kg (up to 100 mg) every 12 hours for 14 days. Children under 8 with high-risk criteria: same, 14 days; mild or uncomplicated: same dose for 5 days; if still febrile after 5 days: trimethoprim/sulfamethoxazole 4-20 mg/kg/24 hours (TMP component) in equally divided doses every 12 hours (maximum 320 mg trimethoprim per 24 hours). Pregnant women: trimethoprim/sulfamethoxazole 160 mg/800 mg every 12 hours throughout pregnancy but not beyond 32 weeks gestation; beyond 32 weeks consult a specialist in infectious disease. Chronic (endocarditis/vascular): doxycycline 100 mg every 12 hours + hydroxychloroquine 200 mg every 8 hours for at least 18 months. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Adults: doxycycline 100 mg every 12 hours for 14 days. Children 8 years or older: doxycycline 2.2 mg/kg (up to 100 mg) every 12 hours for 14 days. Children under 8 with high-risk criteria: same, 14 days; mild or uncomplicated: same dose for 5 days; if still febrile after 5 days: trimethoprim/sulfamethoxazole 4-20 mg/kg/24 hours (TMP component) in equally divided doses every 12 hours (maximum 320 mg trimethoprim per 24 hours). Pregnant women: trimethoprim/sulfamethoxazole 160 mg/800 mg every 12 hours throughout pregnancy but not beyond 32 weeks gestation; beyond 32 weeks consult a specialist in infectious disease. Chronic (endocarditis/vascular): doxycycline 100 mg every 12 hours + hydroxychloroquine 200 mg every 8 hours for at least 18 months. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Under 8 high-risk: hospitalized, severe illness, preexisting valve or congenital heart disease, immunocompromised, or treatment delayed >2 weeks. Chronic: non-cardiac organ disease same combination; postpartum elevated titers >12 months after delivery: same for 12 months; pregnant women and children: no current recommendations. Page does not state a recommendation about doxycycline in pregnancy. Last updated 5 Mar 2025, reviewed 23 Nov 2026. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -687,7 +737,8 @@
   "contraindications": [],
   "warnings": [
    "High doses only for scurvy signs (bleeding gums, bruising, poor wound healing). Over 1 g a day: stomach upset, kidney stones (MSF).",
-   "Pregnancy: no contra-indication, do not exceed 1 g daily (MSF)."
+   "Pregnancy: no contra-indication, do not exceed 1 g daily (MSF).",
+   "2 g a day or more may upset blood and urine sugar tests (MSF). Breast-feeding: no contra-indication (MSF)."
   ],
   "seek_help": [
    "Bleeding, very swollen gums, painful legs and refusing to walk in a child: get help."
@@ -788,7 +839,8 @@
   "contraindications": [],
   "warnings": [
    "High doses only for scurvy signs (bleeding gums, bruising, poor wound healing). Over 1 g a day: stomach upset, kidney stones (MSF).",
-   "Pregnancy: no contra-indication, do not exceed 1 g daily (MSF)."
+   "Pregnancy: no contra-indication, do not exceed 1 g daily (MSF).",
+   "2 g a day or more may upset blood and urine sugar tests (MSF). Breast-feeding: no contra-indication (MSF)."
   ],
   "seek_help": [],
   "sources": [
@@ -861,7 +913,8 @@
   ],
   "contraindications": [],
   "warnings": [
-   "Pregnancy: no contra-indication, do not exceed 1 g daily (MSF)."
+   "Pregnancy: no contra-indication, do not exceed 1 g daily (MSF).",
+   "2 g a day or more may upset blood and urine sugar tests (MSF). Breast-feeding: no contra-indication (MSF)."
   ],
   "seek_help": [],
   "sources": [
@@ -911,8 +964,9 @@
   "fixed_dose": "Under 3 months: 2,000 IU once daily for 3 months (MSF). Then maintenance 400 IU daily under 12 months, 600 IU daily from 12 months, as long as needed.",
   "duration": "3 months, then maintenance as long as the situation requires (MSF)",
   "strengths": [
-   "colecalciferol 100,000 IU/2 ml ampoule (oral)",
-   "drops (IU per drop varies by brand)"
+   "10,000 IU/ml oral solution, 10 ml vial (MSF)",
+   "50,000 IU/ml oral solution, 2 ml ampoule = 100,000 IU (MSF)",
+   "IU per drop varies by manufacturer - check the instructions (MSF); opened vials keep 6 months (MSF)"
   ],
   "contraindications": [
    "High calcium in blood or urine, calcium kidney stones, severe kidney impairment (MSF)"
@@ -933,7 +987,7 @@
    {
     "source": "MSF Essential Drugs, COLECALCIFEROL = VITAMIN D3 oral (no update date shown)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/colecalciferol-vitamin-d3-oral-16686762.html",
-    "quote": "Prevention: term neonates 400 to 800 IU once daily until 6 months (high-prevalence settings 600 to 1,200 IU); pregnant women 100,000 IU single dose (one 2 ml ampoule) in the 6th or 7th month. Treatment: <3 months 2,000 IU once daily for 3 months; 3 to <12 months 2,000 IU once daily for 3 months or 50,000 IU single dose; 12 months to <12 years 3,000 to 6,000 IU once daily for 3 months or 150,000 IU single dose; >=12 years and adults 6,000 IU once daily for 3 months or 300,000 IU single dose. Then maintenance: <12 months 400 IU daily; >=12 months and adults 600 IU daily. Do not exceed 600,000 IU yearly. First 3 months of curative treatment: calcium 500 mg once daily. Contra-indications: hypercalcaemia, hypercalciuria, calcic lithiasis, severe renal impairment. Stop if headache, anorexia, nausea, vomiting, increased thirst, polyuria. Avoid thiazides. Breast-feeding: no contra-indication; when curative treatment is given to the mother, do not give vitamin D to the child. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Prevention: term neonates 400 to 800 IU once daily until 6 months (high-prevalence settings 600 to 1,200 IU); pregnant women 100,000 IU single dose (one 2 ml ampoule) in the 6th or 7th month. Treatment: <3 months 2,000 IU once daily for 3 months; 3 to <12 months 2,000 IU once daily for 3 months or 50,000 IU single dose; 12 months to <12 years 3,000 to 6,000 IU once daily for 3 months or 150,000 IU single dose; >=12 years and adults 6,000 IU once daily for 3 months or 300,000 IU single dose. Then maintenance: <12 months 400 IU daily; >=12 months and adults 600 IU daily. Do not exceed 600,000 IU yearly. First 3 months of curative treatment: calcium 500 mg once daily. Contra-indications: hypercalcaemia, hypercalciuria, calcic lithiasis, severe renal impairment. Stop if headache, anorexia, nausea, vomiting, increased thirst, polyuria. Avoid thiazides. Breast-feeding: no contra-indication; when curative treatment is given to the mother, do not give vitamin D to the child. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Forms: 10,000 IU/ml oral solution 10 ml vial; 50,000 IU/ml oral solution 2 ml ampoule (100,000 IU). IU per drop varies by manufacturer. Opened vial keeps 6 months. Store below 25 C. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -973,8 +1027,9 @@
   "fixed_dose": "3 to 11 months: 2,000 IU once daily for 3 months, OR 50,000 IU as a single dose (MSF). Then maintenance 400 IU daily under 12 months, 600 IU daily from 12 months, as long as needed.",
   "duration": "3 months, then maintenance as long as the situation requires (MSF)",
   "strengths": [
-   "colecalciferol 100,000 IU/2 ml ampoule (oral)",
-   "drops (IU per drop varies by brand)"
+   "10,000 IU/ml oral solution, 10 ml vial (MSF)",
+   "50,000 IU/ml oral solution, 2 ml ampoule = 100,000 IU (MSF)",
+   "IU per drop varies by manufacturer - check the instructions (MSF); opened vials keep 6 months (MSF)"
   ],
   "contraindications": [
    "High calcium in blood or urine, calcium kidney stones, severe kidney impairment (MSF)"
@@ -995,7 +1050,7 @@
    {
     "source": "MSF Essential Drugs, COLECALCIFEROL = VITAMIN D3 oral (no update date shown)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/colecalciferol-vitamin-d3-oral-16686762.html",
-    "quote": "Prevention: term neonates 400 to 800 IU once daily until 6 months (high-prevalence settings 600 to 1,200 IU); pregnant women 100,000 IU single dose (one 2 ml ampoule) in the 6th or 7th month. Treatment: <3 months 2,000 IU once daily for 3 months; 3 to <12 months 2,000 IU once daily for 3 months or 50,000 IU single dose; 12 months to <12 years 3,000 to 6,000 IU once daily for 3 months or 150,000 IU single dose; >=12 years and adults 6,000 IU once daily for 3 months or 300,000 IU single dose. Then maintenance: <12 months 400 IU daily; >=12 months and adults 600 IU daily. Do not exceed 600,000 IU yearly. First 3 months of curative treatment: calcium 500 mg once daily. Contra-indications: hypercalcaemia, hypercalciuria, calcic lithiasis, severe renal impairment. Stop if headache, anorexia, nausea, vomiting, increased thirst, polyuria. Avoid thiazides. Breast-feeding: no contra-indication; when curative treatment is given to the mother, do not give vitamin D to the child. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Prevention: term neonates 400 to 800 IU once daily until 6 months (high-prevalence settings 600 to 1,200 IU); pregnant women 100,000 IU single dose (one 2 ml ampoule) in the 6th or 7th month. Treatment: <3 months 2,000 IU once daily for 3 months; 3 to <12 months 2,000 IU once daily for 3 months or 50,000 IU single dose; 12 months to <12 years 3,000 to 6,000 IU once daily for 3 months or 150,000 IU single dose; >=12 years and adults 6,000 IU once daily for 3 months or 300,000 IU single dose. Then maintenance: <12 months 400 IU daily; >=12 months and adults 600 IU daily. Do not exceed 600,000 IU yearly. First 3 months of curative treatment: calcium 500 mg once daily. Contra-indications: hypercalcaemia, hypercalciuria, calcic lithiasis, severe renal impairment. Stop if headache, anorexia, nausea, vomiting, increased thirst, polyuria. Avoid thiazides. Breast-feeding: no contra-indication; when curative treatment is given to the mother, do not give vitamin D to the child. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Forms: 10,000 IU/ml oral solution 10 ml vial; 50,000 IU/ml oral solution 2 ml ampoule (100,000 IU). IU per drop varies by manufacturer. Opened vial keeps 6 months. Store below 25 C. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1035,8 +1090,9 @@
   "fixed_dose": "1 to 11 years: 3,000 to 6,000 IU once daily for 3 months, OR 150,000 IU as a single dose (MSF). Then maintenance 400 IU daily under 12 months, 600 IU daily from 12 months, as long as needed.",
   "duration": "3 months, then maintenance as long as the situation requires (MSF)",
   "strengths": [
-   "colecalciferol 100,000 IU/2 ml ampoule (oral)",
-   "drops (IU per drop varies by brand)"
+   "10,000 IU/ml oral solution, 10 ml vial (MSF)",
+   "50,000 IU/ml oral solution, 2 ml ampoule = 100,000 IU (MSF)",
+   "IU per drop varies by manufacturer - check the instructions (MSF); opened vials keep 6 months (MSF)"
   ],
   "contraindications": [
    "High calcium in blood or urine, calcium kidney stones, severe kidney impairment (MSF)"
@@ -1057,7 +1113,7 @@
    {
     "source": "MSF Essential Drugs, COLECALCIFEROL = VITAMIN D3 oral (no update date shown)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/colecalciferol-vitamin-d3-oral-16686762.html",
-    "quote": "Prevention: term neonates 400 to 800 IU once daily until 6 months (high-prevalence settings 600 to 1,200 IU); pregnant women 100,000 IU single dose (one 2 ml ampoule) in the 6th or 7th month. Treatment: <3 months 2,000 IU once daily for 3 months; 3 to <12 months 2,000 IU once daily for 3 months or 50,000 IU single dose; 12 months to <12 years 3,000 to 6,000 IU once daily for 3 months or 150,000 IU single dose; >=12 years and adults 6,000 IU once daily for 3 months or 300,000 IU single dose. Then maintenance: <12 months 400 IU daily; >=12 months and adults 600 IU daily. Do not exceed 600,000 IU yearly. First 3 months of curative treatment: calcium 500 mg once daily. Contra-indications: hypercalcaemia, hypercalciuria, calcic lithiasis, severe renal impairment. Stop if headache, anorexia, nausea, vomiting, increased thirst, polyuria. Avoid thiazides. Breast-feeding: no contra-indication; when curative treatment is given to the mother, do not give vitamin D to the child. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Prevention: term neonates 400 to 800 IU once daily until 6 months (high-prevalence settings 600 to 1,200 IU); pregnant women 100,000 IU single dose (one 2 ml ampoule) in the 6th or 7th month. Treatment: <3 months 2,000 IU once daily for 3 months; 3 to <12 months 2,000 IU once daily for 3 months or 50,000 IU single dose; 12 months to <12 years 3,000 to 6,000 IU once daily for 3 months or 150,000 IU single dose; >=12 years and adults 6,000 IU once daily for 3 months or 300,000 IU single dose. Then maintenance: <12 months 400 IU daily; >=12 months and adults 600 IU daily. Do not exceed 600,000 IU yearly. First 3 months of curative treatment: calcium 500 mg once daily. Contra-indications: hypercalcaemia, hypercalciuria, calcic lithiasis, severe renal impairment. Stop if headache, anorexia, nausea, vomiting, increased thirst, polyuria. Avoid thiazides. Breast-feeding: no contra-indication; when curative treatment is given to the mother, do not give vitamin D to the child. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Forms: 10,000 IU/ml oral solution 10 ml vial; 50,000 IU/ml oral solution 2 ml ampoule (100,000 IU). IU per drop varies by manufacturer. Opened vial keeps 6 months. Store below 25 C. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1097,8 +1153,9 @@
   "fixed_dose": "12 years and over and adults: 6,000 IU once daily for 3 months, OR 300,000 IU as a single dose (MSF). Then maintenance 400 IU daily under 12 months, 600 IU daily from 12 months, as long as needed.",
   "duration": "3 months, then maintenance as long as the situation requires (MSF)",
   "strengths": [
-   "colecalciferol 100,000 IU/2 ml ampoule (oral)",
-   "drops (IU per drop varies by brand)"
+   "10,000 IU/ml oral solution, 10 ml vial (MSF)",
+   "50,000 IU/ml oral solution, 2 ml ampoule = 100,000 IU (MSF)",
+   "IU per drop varies by manufacturer - check the instructions (MSF); opened vials keep 6 months (MSF)"
   ],
   "contraindications": [
    "High calcium in blood or urine, calcium kidney stones, severe kidney impairment (MSF)"
@@ -1119,7 +1176,7 @@
    {
     "source": "MSF Essential Drugs, COLECALCIFEROL = VITAMIN D3 oral (no update date shown)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/colecalciferol-vitamin-d3-oral-16686762.html",
-    "quote": "Prevention: term neonates 400 to 800 IU once daily until 6 months (high-prevalence settings 600 to 1,200 IU); pregnant women 100,000 IU single dose (one 2 ml ampoule) in the 6th or 7th month. Treatment: <3 months 2,000 IU once daily for 3 months; 3 to <12 months 2,000 IU once daily for 3 months or 50,000 IU single dose; 12 months to <12 years 3,000 to 6,000 IU once daily for 3 months or 150,000 IU single dose; >=12 years and adults 6,000 IU once daily for 3 months or 300,000 IU single dose. Then maintenance: <12 months 400 IU daily; >=12 months and adults 600 IU daily. Do not exceed 600,000 IU yearly. First 3 months of curative treatment: calcium 500 mg once daily. Contra-indications: hypercalcaemia, hypercalciuria, calcic lithiasis, severe renal impairment. Stop if headache, anorexia, nausea, vomiting, increased thirst, polyuria. Avoid thiazides. Breast-feeding: no contra-indication; when curative treatment is given to the mother, do not give vitamin D to the child. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Prevention: term neonates 400 to 800 IU once daily until 6 months (high-prevalence settings 600 to 1,200 IU); pregnant women 100,000 IU single dose (one 2 ml ampoule) in the 6th or 7th month. Treatment: <3 months 2,000 IU once daily for 3 months; 3 to <12 months 2,000 IU once daily for 3 months or 50,000 IU single dose; 12 months to <12 years 3,000 to 6,000 IU once daily for 3 months or 150,000 IU single dose; >=12 years and adults 6,000 IU once daily for 3 months or 300,000 IU single dose. Then maintenance: <12 months 400 IU daily; >=12 months and adults 600 IU daily. Do not exceed 600,000 IU yearly. First 3 months of curative treatment: calcium 500 mg once daily. Contra-indications: hypercalcaemia, hypercalciuria, calcic lithiasis, severe renal impairment. Stop if headache, anorexia, nausea, vomiting, increased thirst, polyuria. Avoid thiazides. Breast-feeding: no contra-indication; when curative treatment is given to the mother, do not give vitamin D to the child. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Forms: 10,000 IU/ml oral solution 10 ml vial; 50,000 IU/ml oral solution 2 ml ampoule (100,000 IU). IU per drop varies by manufacturer. Opened vial keeps 6 months. Store below 25 C. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1159,7 +1216,9 @@
   "fixed_dose": "Term newborn until 6 months: 400 to 800 IU once daily; where vitamin D deficiency is common: 600 to 1,200 IU once daily (MSF).",
   "duration": "until 6 months of age",
   "strengths": [
-   "drops (IU per drop varies by brand)"
+   "10,000 IU/ml oral solution, 10 ml vial (MSF)",
+   "50,000 IU/ml oral solution, 2 ml ampoule = 100,000 IU (MSF)",
+   "IU per drop varies by manufacturer - check the instructions (MSF); opened vials keep 6 months (MSF)"
   ],
   "contraindications": [
    "High calcium in blood or urine, calcium kidney stones, severe kidney impairment (MSF)"
@@ -1176,7 +1235,7 @@
    {
     "source": "MSF Essential Drugs, COLECALCIFEROL = VITAMIN D3 oral (no update date shown)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/colecalciferol-vitamin-d3-oral-16686762.html",
-    "quote": "Prevention: term neonates 400 to 800 IU once daily until 6 months (high-prevalence settings 600 to 1,200 IU); pregnant women 100,000 IU single dose (one 2 ml ampoule) in the 6th or 7th month. Treatment: <3 months 2,000 IU once daily for 3 months; 3 to <12 months 2,000 IU once daily for 3 months or 50,000 IU single dose; 12 months to <12 years 3,000 to 6,000 IU once daily for 3 months or 150,000 IU single dose; >=12 years and adults 6,000 IU once daily for 3 months or 300,000 IU single dose. Then maintenance: <12 months 400 IU daily; >=12 months and adults 600 IU daily. Do not exceed 600,000 IU yearly. First 3 months of curative treatment: calcium 500 mg once daily. Contra-indications: hypercalcaemia, hypercalciuria, calcic lithiasis, severe renal impairment. Stop if headache, anorexia, nausea, vomiting, increased thirst, polyuria. Avoid thiazides. Breast-feeding: no contra-indication; when curative treatment is given to the mother, do not give vitamin D to the child. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Prevention: term neonates 400 to 800 IU once daily until 6 months (high-prevalence settings 600 to 1,200 IU); pregnant women 100,000 IU single dose (one 2 ml ampoule) in the 6th or 7th month. Treatment: <3 months 2,000 IU once daily for 3 months; 3 to <12 months 2,000 IU once daily for 3 months or 50,000 IU single dose; 12 months to <12 years 3,000 to 6,000 IU once daily for 3 months or 150,000 IU single dose; >=12 years and adults 6,000 IU once daily for 3 months or 300,000 IU single dose. Then maintenance: <12 months 400 IU daily; >=12 months and adults 600 IU daily. Do not exceed 600,000 IU yearly. First 3 months of curative treatment: calcium 500 mg once daily. Contra-indications: hypercalcaemia, hypercalciuria, calcic lithiasis, severe renal impairment. Stop if headache, anorexia, nausea, vomiting, increased thirst, polyuria. Avoid thiazides. Breast-feeding: no contra-indication; when curative treatment is given to the mother, do not give vitamin D to the child. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Forms: 10,000 IU/ml oral solution 10 ml vial; 50,000 IU/ml oral solution 2 ml ampoule (100,000 IU). IU per drop varies by manufacturer. Opened vial keeps 6 months. Store below 25 C. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1219,7 +1278,9 @@
   "fixed_dose": "Adult pregnant women: 100,000 IU as a single dose (one 2 ml ampoule, by mouth) in the 6th or 7th month of pregnancy (MSF).",
   "duration": "single dose",
   "strengths": [
-   "100,000 IU/2 ml ampoule"
+   "10,000 IU/ml oral solution, 10 ml vial (MSF)",
+   "50,000 IU/ml oral solution, 2 ml ampoule = 100,000 IU (MSF)",
+   "IU per drop varies by manufacturer - check the instructions (MSF); opened vials keep 6 months (MSF)"
   ],
   "contraindications": [
    "High calcium in blood or urine, calcium kidney stones, severe kidney impairment (MSF)"
@@ -1234,7 +1295,7 @@
    {
     "source": "MSF Essential Drugs, COLECALCIFEROL = VITAMIN D3 oral (no update date shown)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/colecalciferol-vitamin-d3-oral-16686762.html",
-    "quote": "Prevention: term neonates 400 to 800 IU once daily until 6 months (high-prevalence settings 600 to 1,200 IU); pregnant women 100,000 IU single dose (one 2 ml ampoule) in the 6th or 7th month. Treatment: <3 months 2,000 IU once daily for 3 months; 3 to <12 months 2,000 IU once daily for 3 months or 50,000 IU single dose; 12 months to <12 years 3,000 to 6,000 IU once daily for 3 months or 150,000 IU single dose; >=12 years and adults 6,000 IU once daily for 3 months or 300,000 IU single dose. Then maintenance: <12 months 400 IU daily; >=12 months and adults 600 IU daily. Do not exceed 600,000 IU yearly. First 3 months of curative treatment: calcium 500 mg once daily. Contra-indications: hypercalcaemia, hypercalciuria, calcic lithiasis, severe renal impairment. Stop if headache, anorexia, nausea, vomiting, increased thirst, polyuria. Avoid thiazides. Breast-feeding: no contra-indication; when curative treatment is given to the mother, do not give vitamin D to the child. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Prevention: term neonates 400 to 800 IU once daily until 6 months (high-prevalence settings 600 to 1,200 IU); pregnant women 100,000 IU single dose (one 2 ml ampoule) in the 6th or 7th month. Treatment: <3 months 2,000 IU once daily for 3 months; 3 to <12 months 2,000 IU once daily for 3 months or 50,000 IU single dose; 12 months to <12 years 3,000 to 6,000 IU once daily for 3 months or 150,000 IU single dose; >=12 years and adults 6,000 IU once daily for 3 months or 300,000 IU single dose. Then maintenance: <12 months 400 IU daily; >=12 months and adults 600 IU daily. Do not exceed 600,000 IU yearly. First 3 months of curative treatment: calcium 500 mg once daily. Contra-indications: hypercalcaemia, hypercalciuria, calcic lithiasis, severe renal impairment. Stop if headache, anorexia, nausea, vomiting, increased thirst, polyuria. Avoid thiazides. Breast-feeding: no contra-indication; when curative treatment is given to the mother, do not give vitamin D to the child. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Forms: 10,000 IU/ml oral solution 10 ml vial; 50,000 IU/ml oral solution 2 ml ampoule (100,000 IU). IU per drop varies by manufacturer. Opened vial keeps 6 months. Store below 25 C. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1256,7 +1317,7 @@
    "aneurine"
   ],
   "route": "oral",
-  "indication": "beriberi (vitamin B1 deficiency): child and adult",
+  "indication": "beriberi or vitamin B1 deficiency (also alcoholic neuritis, MSF): child and adult",
   "dose_mg_per_kg": null,
   "frequency": "see dose text",
   "max_single_dose_mg": null,
@@ -1280,7 +1341,8 @@
   ],
   "warnings": [
    "Severe cases (heart failure, breathing trouble, confusion): injectable thiamine to correct quickly (MSF) - see thiamine_wernicke for the WHO injected dose.",
-   "Often comes with other B-vitamin deficiency, especially in heavy drinkers (MSF)."
+   "Often comes with other B-vitamin deficiency, especially in heavy drinkers (MSF).",
+   "Injectable thiamine is for severe forms only, and not once symptoms have improved (MSF)."
   ],
   "seek_help": [
    "Baby with hoarse/weak cry, vomiting, fast breathing, swelling, or adult with breathlessness or swollen legs: get help urgently (wet beriberi)."
@@ -1468,7 +1530,8 @@
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
-   "Single source (MSF). Newborns refused (chosen, cautious). 'niacin' listed as a lookup name only so a search finds this; warning says it is a different chemical."
+   "Single source (MSF). Newborns refused (chosen, cautious). 'niacin' listed as a lookup name only so a search finds this; warning says it is a different chemical.",
+   "Vetter B 2026-12-17: avoid_in_pregnancy not set: MSF pregnancy wording is 'avoid, except if clearly needed (safety is not established)' - conditional, not a flat 'do not use'."
   ],
   "doses_per_day": [
    3,
@@ -1508,7 +1571,8 @@
   "warnings": [
    "NOT the same as potassium iodide for a radiation emergency - different use and dose (see potassium_iodide entries).",
    "Once a YEAR only. May cause allergic reactions, thyroid upset (MSF).",
-   "Small children: open the capsule and empty it into the mouth (MSF)."
+   "Small children: open the capsule and empty it into the mouth (MSF).",
+   "MSF also lists an injectable form (10 ml ampoules, 480 mg/ml, IM with a glass syringe) - no injected dose in this table."
   ],
   "seek_help": [
    "Goitre (neck swelling) with breathing or swallowing trouble, or a baby with poor feeding and floppiness: get help."
@@ -1564,7 +1628,8 @@
   "warnings": [
    "NOT the same as potassium iodide for a radiation emergency - different use and dose (see potassium_iodide entries).",
    "Once a YEAR only. May cause allergic reactions, thyroid upset (MSF).",
-   "Small children: open the capsule and empty it into the mouth (MSF)."
+   "Small children: open the capsule and empty it into the mouth (MSF).",
+   "MSF also lists an injectable form (10 ml ampoules, 480 mg/ml, IM with a glass syringe) - no injected dose in this table."
   ],
   "seek_help": [
    "Goitre (neck swelling) with breathing or swallowing trouble, or a baby with poor feeding and floppiness: get help."
@@ -1620,7 +1685,8 @@
   "warnings": [
    "NOT the same as potassium iodide for a radiation emergency - different use and dose (see potassium_iodide entries).",
    "Once a YEAR only. May cause allergic reactions, thyroid upset (MSF).",
-   "Small children: open the capsule and empty it into the mouth (MSF)."
+   "Small children: open the capsule and empty it into the mouth (MSF).",
+   "MSF also lists an injectable form (10 ml ampoules, 480 mg/ml, IM with a glass syringe) - no injected dose in this table."
   ],
   "seek_help": [
    "Goitre (neck swelling) with breathing or swallowing trouble, or a baby with poor feeding and floppiness: get help."
@@ -1677,7 +1743,8 @@
    "NOT the same as potassium iodide for a radiation emergency - different use and dose (see potassium_iodide entries).",
    "Once a YEAR only. May cause allergic reactions, thyroid upset (MSF).",
    "Small children: open the capsule and empty it into the mouth (MSF).",
-   "Pregnancy and breast-feeding: no contra-indication (MSF)."
+   "Pregnancy and breast-feeding: no contra-indication (MSF).",
+   "MSF also lists an injectable form (10 ml ampoules, 480 mg/ml, IM with a glass syringe) - no injected dose in this table."
   ],
   "seek_help": [
    "Goitre (neck swelling) with breathing or swallowing trouble, or a baby with poor feeding and floppiness: get help."
@@ -1735,15 +1802,16 @@
   ],
   "warnings": [
    "Doses are ELEMENTAL iron, not tablet weight (MSF: 200 mg tablet = about 65 mg iron; syrup 140 mg ferrous fumarate per 5 ml = about 45 mg iron per 5 ml).",
-   "Overdose: 20 mg/kg elemental iron is toxic (MSF) - store out of children's reach.",
-   "Give doxycycline, ciprofloxacin, antacids or zinc at least 2 hours apart from iron (MSF). Black stools are expected (MSF)."
+   "Overdose: more than 20 mg/kg ELEMENTAL iron (60 mg/kg ferrous fumarate or sulfate) is toxic; children must not exceed the recommended dose (MSF) - store out of reach.",
+   "Give doxycycline, ciprofloxacin, dolutegravir, antacids, levodopa or zinc at least 2 hours apart from iron (MSF). Black stools are expected (MSF).",
+   "Take with meals and increase gradually; vitamin C increases absorption; side effects: stomach pain, nausea, vomiting, diarrhoea or constipation (MSF). Rinse mouth after syrup (tooth staining) (MSF)."
   ],
   "seek_help": [],
   "sources": [
    {
     "source": "MSF Essential Drugs, FERROUS SALTS oral (page undated)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/ferrous-salts-16683659.html",
-    "quote": "Child 6 to <12 years: 65 mg 2 times daily (6 to <12 years, 20 to <40 kg: 1 tablet x 2). Treatment 3 months. Strengths: 200 mg ferrous fumarate or sulfate tablet (about 65 mg elemental iron); 140 mg/5 ml ferrous fumarate syrup (about 45 mg/5 ml elemental iron). 20 mg/kg elemental iron is considered toxic. Do not give with doxycycline, ciprofloxacin, antacids, zinc: separate by at least 2 hours. Contra-indication: other forms of anaemia. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Child 6 to <12 years: 65 mg 2 times daily (6 to <12 years, 20 to <40 kg: 1 tablet x 2). Treatment 3 months. Strengths: 200 mg ferrous fumarate or sulfate tablet (about 65 mg elemental iron); 140 mg/5 ml ferrous fumarate syrup (about 45 mg/5 ml elemental iron). 20 mg/kg elemental iron is considered toxic. Do not give with doxycycline, ciprofloxacin, antacids, zinc: separate by at least 2 hours. Contra-indication: other forms of anaemia. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Above 20 mg/kg elemental iron (60 mg/kg ferrous fumarate or sulfate) is toxic. Interactions also dolutegravir, levodopa. Take with meals; vitamin C increases absorption; 6 to <12 years (20 to <40 kg): 1 tablet (65 mg) twice daily. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1786,7 +1854,8 @@
    "25 mg tablet"
   ],
   "contraindications": [
-   "Recent heart attack, irregular heartbeat, closed-angle glaucoma, prostate disorders (MSF)",
+   "MSF contra-indications: recent heart attack (myocardial infarction), irregular heartbeat (arrhythmia), closed-angle glaucoma, prostate disorders.",
+   "WHO mhGAP (STRICTER on the heart, same medicine): do NOT prescribe to people with cardiovascular (heart) disease (p.28); avoid in cardiac disease, history of seizures, overactive thyroid, urinary retention, narrow-angle glaucoma, bipolar disorder (can trigger mania) (Table 1 p.29). MSF only says 'caution' in epilepsy and bipolar.",
    "Children and adolescents: do not use (WHO mhGAP)"
   ],
   "warnings": [
@@ -1795,7 +1864,11 @@
    "No alcohol (MSF). Caution in epilepsy, bipolar disorder, kidney/liver disease (halve dose) (MSF).",
    "Pregnancy: reassess need; taken in the last 3 months of pregnancy - watch the newborn for the first days (agitation, tremor, floppiness, breathing trouble) (MSF). Starting depression treatment in pregnancy: MSF prefers sertraline. Breast-feeding: watch the baby for sleepiness (MSF).",
    "Interactions (MSF): other sedatives and opioids, antihistamines, antipsychotics, mefloquine, SSRIs/tramadol/ondansetron (serotonin), blood-pressure medicines. mhGAP: quinine/antimalarials may raise its level.",
-   "Heart disease, seizures, bipolar disorder: MSF says contra-indicated only for recent heart attack/arrhythmia and 'caution' in epilepsy and bipolar; WHO mhGAP says do NOT prescribe in heart disease and avoid in seizure history, overactive thyroid, urinary retention, bipolar disorder (different strictness, both shown)."
+   "Serious side effects (mhGAP): heart-tracing (ECG/QTc) changes, heart rhythm problems, more seizures. Overdose (mhGAP): seizures, heart rhythm problems, low blood pressure, coma, death.",
+   "Older adults: avoid if possible (mhGAP); halve the dose (MSF); mhGAP elderly max 100 mg/day. Kidney or liver disease: halve the dose (MSF).",
+   "mhGAP pregnancy/breast-feeding (p.28): avoid antidepressants if possible. For adults with suicidal thoughts, mhGAP makes SSRIs first choice because TCA overdose may be fatal.",
+   "Other side effects (MSF): sexual problems, fast heartbeat, trouble passing urine; (mhGAP) nausea, weight gain.",
+   "Stopping: taper over 4 weeks; if relapse or withdrawal signs, raise the dose again and taper more slowly (MSF)."
   ],
   "seek_help": [
    "Thoughts of suicide, or someone may have taken too many: emergency."
@@ -1811,13 +1884,14 @@
    {
     "source": "WHO mhGAP Intervention Guide version 2.0 (2016), DEP Table 1 p.29",
     "url": "https://www.afro.who.int/sites/default/files/2017-06/9789241549790-eng.pdf",
-    "quote": "Amitriptyline: start 25 mg at bedtime; increase by 25-50 mg per week to 100-150 mg daily (maximum 300 mg); minimum effective adult dose 75 mg. Older/medically ill: start 25 mg at bedtime to 50-75 mg daily (maximum 100 mg); avoid if possible. Children/adolescents: do not use. Do NOT prescribe in cardiovascular disease; avoid in seizure history, hyperthyroidism, urinary retention, narrow-angle glaucoma, bipolar disorder. TCA overdose may be fatal; if imminent risk of self-harm give a limited supply (e.g. one week at a time) and have carers keep and monitor the medication. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Amitriptyline: start 25 mg at bedtime; increase by 25-50 mg per week to 100-150 mg daily (maximum 300 mg); minimum effective adult dose 75 mg. Older/medically ill: start 25 mg at bedtime to 50-75 mg daily (maximum 100 mg); avoid if possible. Children/adolescents: do not use. Do NOT prescribe in cardiovascular disease; avoid in seizure history, hyperthyroidism, urinary retention, narrow-angle glaucoma, bipolar disorder. TCA overdose may be fatal; if imminent risk of self-harm give a limited supply (e.g. one week at a time) and have carers keep and monitor the medication. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | p.28: avoid in older adults if possible; do not prescribe to people with cardiovascular disease; SSRIs first choice with suicidal thoughts; avoid antidepressants in pregnancy/breastfeeding if possible. Table 1: serious - ECG changes (QTc), arrhythmia, increased seizure risk; overdose - seizures, arrhythmias, hypotension, coma, death; avoid in cardiac disease, seizure history, hyperthyroidism, urinary retention, narrow-angle glaucoma, bipolar disorder. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
   ],
   "disagreements": [
-   "Same use, same measure: daily maximum MSF 150 mg vs WHO mhGAP 300 mg -> main 150 mg (stricter). Usual dose: MSF up to 75 mg; mhGAP 100-150 mg (minimum effective 75 mg). Elderly: MSF half dose; mhGAP max 100 mg. Starting dose 25 mg agrees."
+   "Same use, same measure: daily maximum MSF 150 mg vs WHO mhGAP 300 mg -> main 150 mg (stricter). Usual dose: MSF up to 75 mg; mhGAP 100-150 mg (minimum effective 75 mg). Elderly: MSF half dose; mhGAP max 100 mg. Starting dose 25 mg agrees.",
+   "Heart disease: MSF contraindicates recent heart attack and arrhythmia only; WHO mhGAP says do NOT prescribe in any cardiovascular disease (stricter, same medicine). Both kept in contraindications."
   ],
   "status": "Provisional",
   "alternative_doses": [
@@ -1876,7 +1950,8 @@
    "25 mg tablet"
   ],
   "contraindications": [
-   "Recent heart attack, irregular heartbeat, closed-angle glaucoma, prostate disorders (MSF)"
+   "MSF contra-indications: recent heart attack (myocardial infarction), irregular heartbeat (arrhythmia), closed-angle glaucoma, prostate disorders.",
+   "WHO mhGAP (STRICTER on the heart, same medicine): do NOT prescribe to people with cardiovascular (heart) disease (p.28); avoid in cardiac disease, history of seizures, overactive thyroid, urinary retention, narrow-angle glaucoma, bipolar disorder (can trigger mania) (Table 1 p.29). MSF only says 'caution' in epilepsy and bipolar."
   ],
   "warnings": [
    "Overdose can be fatal (WHO mhGAP: TCA overdose). If someone may harm themselves: hand out a small supply (e.g. one week at a time) and have a carer keep the rest (mhGAP).",
@@ -1884,7 +1959,10 @@
    "No alcohol (MSF). Caution in epilepsy, bipolar disorder, kidney/liver disease (halve dose) (MSF).",
    "Pregnancy: reassess need; taken in the last 3 months of pregnancy - watch the newborn for the first days (agitation, tremor, floppiness, breathing trouble) (MSF). Starting depression treatment in pregnancy: MSF prefers sertraline. Breast-feeding: watch the baby for sleepiness (MSF).",
    "Interactions (MSF): other sedatives and opioids, antihistamines, antipsychotics, mefloquine, SSRIs/tramadol/ondansetron (serotonin), blood-pressure medicines. mhGAP: quinine/antimalarials may raise its level.",
-   "Heart disease, seizures, bipolar disorder: MSF says contra-indicated only for recent heart attack/arrhythmia and 'caution' in epilepsy and bipolar; WHO mhGAP says do NOT prescribe in heart disease and avoid in seizure history, overactive thyroid, urinary retention, bipolar disorder (different strictness, both shown)."
+   "Serious side effects (mhGAP): heart-tracing (ECG/QTc) changes, heart rhythm problems, more seizures. Overdose (mhGAP): seizures, heart rhythm problems, low blood pressure, coma, death.",
+   "Older adults: avoid if possible (mhGAP); halve the dose (MSF); mhGAP elderly max 100 mg/day. Kidney or liver disease: halve the dose (MSF).",
+   "mhGAP pregnancy/breast-feeding (p.28): avoid antidepressants if possible. For adults with suicidal thoughts, mhGAP makes SSRIs first choice because TCA overdose may be fatal.",
+   "Other side effects (MSF): sexual problems, fast heartbeat, trouble passing urine; (mhGAP) nausea, weight gain."
   ],
   "seek_help": [],
   "sources": [
@@ -1898,12 +1976,14 @@
    {
     "source": "WHO mhGAP Intervention Guide version 2.0 (2016), DEP module (warnings only; no nerve-pain dose)",
     "url": "https://www.afro.who.int/sites/default/files/2017-06/9789241549790-eng.pdf",
-    "quote": "Amitriptyline: start 25 mg at bedtime; increase by 25-50 mg per week to 100-150 mg daily (maximum 300 mg); minimum effective adult dose 75 mg. Older/medically ill: start 25 mg at bedtime to 50-75 mg daily (maximum 100 mg); avoid if possible. Children/adolescents: do not use. Do NOT prescribe in cardiovascular disease; avoid in seizure history, hyperthyroidism, urinary retention, narrow-angle glaucoma, bipolar disorder. TCA overdose may be fatal; if imminent risk of self-harm give a limited supply (e.g. one week at a time) and have carers keep and monitor the medication. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Amitriptyline: start 25 mg at bedtime; increase by 25-50 mg per week to 100-150 mg daily (maximum 300 mg); minimum effective adult dose 75 mg. Older/medically ill: start 25 mg at bedtime to 50-75 mg daily (maximum 100 mg); avoid if possible. Children/adolescents: do not use. Do NOT prescribe in cardiovascular disease; avoid in seizure history, hyperthyroidism, urinary retention, narrow-angle glaucoma, bipolar disorder. TCA overdose may be fatal; if imminent risk of self-harm give a limited supply (e.g. one week at a time) and have carers keep and monitor the medication. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | p.28: avoid in older adults if possible; do not prescribe to people with cardiovascular disease; SSRIs first choice with suicidal thoughts; avoid antidepressants in pregnancy/breastfeeding if possible. Table 1: serious - ECG changes (QTc), arrhythmia, increased seizure risk; overdose - seizures, arrhythmias, hypotension, coma, death; avoid in cardiac disease, seizure history, hyperthyroidism, urinary retention, narrow-angle glaucoma, bipolar disorder. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
   ],
-  "disagreements": [],
+  "disagreements": [
+   "Heart disease: MSF contraindicates recent heart attack and arrhythmia only; WHO mhGAP says do NOT prescribe in any cardiovascular disease (stricter, same medicine). Both kept in contraindications."
+  ],
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
@@ -1955,7 +2035,11 @@
    "Many interactions: makes implants and contraceptive pills fail (MSF: use injection or IUD); erythromycin, isoniazid, fluoxetine, omeprazole, fluconazole, valproate raise its toxicity; rifampicin and mefloquine weaken it; it weakens doxycycline, diazepam, warfarin, steroids and others (MSF).",
    "Blood tests if possible: blood count, liver tests and sodium before starting and regularly during treatment (MSF; mhGAP: blood count, blood chemistry, liver function).",
    "Overdose: no opened page gives overdose signs or a toxic amount - store safely (GAP).",
-   "Not for absence, myoclonic or atonic seizures - may make them worse (MSF)."
+   "Not for absence, myoclonic or atonic seizures - may make them worse (MSF).",
+   "Use with caution (MSF): glaucoma, urinary retention, liver or kidney impairment, heart failure, blood disorders, older people. mhGAP: caution with history of blood, kidney, liver or heart disease.",
+   "Serious (mhGAP): liver damage, heart conduction delay, low sodium. Common (MSF): headache, dizziness, confusion and agitation (older people), drowsiness, stomach and vision upset, vitamin D deficiency, bone thinning, low white cells, rash. Rare (MSF): pancreatitis, hepatitis, heart conduction defects - stop.",
+   "More drowsiness with alcohol, benzodiazepines, opioids, antipsychotics, older antihistamines, antidepressants, other seizure medicines (MSF). Protease inhibitors raise its toxicity; it also weakens midazolam, tricyclics, antipsychotics, itraconazole, tramadol (MSF). mhGAP: dose may need adjusting after 2 weeks (it speeds up its own breakdown).",
+   "Pregnancy (MSF): birth-defect risks (neural tube, heart, face, hypospadias); carbamazepine levels may fall in pregnancy - watch seizure control; return to usual dose after delivery and watch the newborn for withdrawal for a few days. mhGAP: avoid several seizure medicines together (more birth-defect risk); with HIV medicines avoid carbamazepine when possible."
   ],
   "seek_help": [
    "Seizure lasting over 5 minutes: rectal diazepam (diazepam_rectal_status_child) and get help."
@@ -1964,14 +2048,14 @@
    {
     "source": "MSF Essential Drugs, CARBAMAZEPINE oral (last updated Oct 2024)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/carbamazepine-oral-16685480.html",
-    "quote": "Epilepsy, child 1 month to 11 years: 5 mg/kg once daily or 2.5 mg/kg 2 times daily, increase by 2.5 to 5 mg/kg daily every 3 to 7 days up to 5 mg/kg 2 or 3 times daily if needed, max 20 mg/kg daily. Child 12 years and over: 100 to 200 mg once daily or 50 to 100 mg 2 times daily, increase by 100 to 200 mg weekly up to 200 to 400 mg 2 or 3 times daily, max 1800 mg daily. Adult: same start, up to 400 mg 2 or 3 times daily, max 2 g daily. Neuropathic pain (adult): 200 mg once daily at bedtime week 1, 200 mg 2 times daily week 2, then 200 mg 3 times daily. Bipolar (adult): 100 mg 2 times daily, increase by 200 mg weekly up to 200 mg 2 or 3 times daily, max 1200 mg daily. Contra-indications: AV block, history of bone marrow depression. If possible check FBC, liver enzymes, serum sodium at baseline then regularly. Rare: blood disorders, SJS/Lyell/DRESS, pancreatitis, hepatitis - stop; fever, rash, mouth ulcers, bleeding need immediate attention; skin reactions more common in people from China and Southeast Asia. Rifampicin, mefloquine reduce CBZ; erythromycin, isoniazid, fluoxetine, omeprazole, fluconazole, valproic acid increase toxicity. Reduces implants and oral contraceptives: use injectable medroxyprogesterone or IUD. Pregnancy (epilepsy, bipolar): avoid if possible; prefer levetiracetam; if CBZ only option lowest effective dose; folic acid 5 mg daily in first trimester. Neuropathic pain: not recommended in pregnancy. Breast-feeding: caution; monitor child for drowsiness, poor feeding, transient liver impairment. Avoid alcohol. Not for myoclonic, atonic, absence seizures. Forms: 200 mg tablet; 100 mg/5 ml oral solution. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Epilepsy, child 1 month to 11 years: 5 mg/kg once daily or 2.5 mg/kg 2 times daily, increase by 2.5 to 5 mg/kg daily every 3 to 7 days up to 5 mg/kg 2 or 3 times daily if needed, max 20 mg/kg daily. Child 12 years and over: 100 to 200 mg once daily or 50 to 100 mg 2 times daily, increase by 100 to 200 mg weekly up to 200 to 400 mg 2 or 3 times daily, max 1800 mg daily. Adult: same start, up to 400 mg 2 or 3 times daily, max 2 g daily. Neuropathic pain (adult): 200 mg once daily at bedtime week 1, 200 mg 2 times daily week 2, then 200 mg 3 times daily. Bipolar (adult): 100 mg 2 times daily, increase by 200 mg weekly up to 200 mg 2 or 3 times daily, max 1200 mg daily. Contra-indications: AV block, history of bone marrow depression. If possible check FBC, liver enzymes, serum sodium at baseline then regularly. Rare: blood disorders, SJS/Lyell/DRESS, pancreatitis, hepatitis - stop; fever, rash, mouth ulcers, bleeding need immediate attention; skin reactions more common in people from China and Southeast Asia. Rifampicin, mefloquine reduce CBZ; erythromycin, isoniazid, fluoxetine, omeprazole, fluconazole, valproic acid increase toxicity. Reduces implants and oral contraceptives: use injectable medroxyprogesterone or IUD. Pregnancy (epilepsy, bipolar): avoid if possible; prefer levetiracetam; if CBZ only option lowest effective dose; folic acid 5 mg daily in first trimester. Neuropathic pain: not recommended in pregnancy. Breast-feeding: caution; monitor child for drowsiness, poor feeding, transient liver impairment. Avoid alcohol. Not for myoclonic, atonic, absence seizures. Forms: 200 mg tablet; 100 mg/5 ml oral solution. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Caution: glaucoma, urinary retention, hepatic/renal impairment, heart failure, blood disorders, elderly. Common: headache, dizziness, confusion/agitation (elderly), drowsiness, GI and visual disturbances, vitamin D deficiency, osteoporosis, leucopenia, rash. Sedation increased with alcohol, benzodiazepines, opioids, antipsychotics, first-generation antihistamines, antidepressants, other antiseizure drugs. Protease inhibitors increase toxicity; CBZ reduces midazolam, tricyclics, antipsychotics, protease inhibitors, itraconazole, tramadol. Pregnancy: risks neural tube, cardiac, facial defects, hypospadias; CBZ levels may fall - monitor; return to usual dose after delivery; watch newborn for withdrawal. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "WHO mhGAP Intervention Guide version 2.0 (2016), EPI Table 1 p.65 and BPD Table 3 p.43",
     "url": "https://www.afro.who.int/sites/default/files/2017-06/9789241549790-eng.pdf",
-    "quote": "Epilepsy: Adults: start 100-200 mg daily in 2-3 divided doses; increase by 200 mg each week (max 1400 mg daily). Children: start 5 mg/kg daily in 2-3 divided doses; increase by 5 mg/kg daily each week (max 40 mg/kg daily OR 1400 mg daily). Cautions: history of blood, kidney, liver or cardiac disease; may need dose adjustment after 2 weeks (induces own metabolism). Consider monitoring blood count, blood chemistry and liver function if available. Pregnancy and breastfeeding: use with caution (epilepsy table); if breastfeeding carbamazepine preferred. Folate 5 mg/day for all women of childbearing age. Bipolar: start 200 mg daily, increase by 200 mg weekly to 400-600 mg daily in two divided doses (maximum 1200 mg daily); avoid valproate, lithium and carbamazepine in pregnancy and breastfeeding. Reduces effect of hormonal contraceptives. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Epilepsy: Adults: start 100-200 mg daily in 2-3 divided doses; increase by 200 mg each week (max 1400 mg daily). Children: start 5 mg/kg daily in 2-3 divided doses; increase by 5 mg/kg daily each week (max 40 mg/kg daily OR 1400 mg daily). Cautions: history of blood, kidney, liver or cardiac disease; may need dose adjustment after 2 weeks (induces own metabolism). Consider monitoring blood count, blood chemistry and liver function if available. Pregnancy and breastfeeding: use with caution (epilepsy table); if breastfeeding carbamazepine preferred. Folate 5 mg/day for all women of childbearing age. Bipolar: start 200 mg daily, increase by 200 mg weekly to 400-600 mg daily in two divided doses (maximum 1200 mg daily); avoid valproate, lithium and carbamazepine in pregnancy and breastfeeding. Reduces effect of hormonal contraceptives. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | EPI Table 1 p.65: Serious: hepatotoxicity, cardiac conduction delay, low sodium levels. Caution in history of blood disorders, kidney, liver or cardiac disease. p.63: If breastfeeding, carbamazepine preferred to other medication; folate 5 mg/day in ALL women of childbearing age; avoid polytherapy; with HIV medicines avoid phenytoin and carbamazepine when possible. BPD: avoid carbamazepine, valproate, lithium in pregnancy and breastfeeding (p.38); contraindications history of blood disorders, kidney, liver or cardiac disease (Table 3 p.43). [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -2038,7 +2122,7 @@
   "newborn_ok": false,
   "adult_dose_mg": null,
   "adult_dose": null,
-  "fixed_dose": "12 years and over and adults: start 100 to 200 mg a day (once, or split in 2-3 doses); increase each week (mhGAP: by 200 mg; MSF: by 100 to 200 mg) until seizures are controlled; maximum 1,400 mg a day (WHO mhGAP; MSF max 1,800 mg for children 12 and over, 2,000 mg for adults).",
+  "fixed_dose": "12 years and over and adults: start 100 to 200 mg a day (once, or split in 2-3 doses); increase each week (mhGAP: by 200 mg; MSF: by 100 to 200 mg) until seizures are controlled; maximum 1,400 mg a day (WHO mhGAP; MSF max 1,800 mg for children 12 and over, 2,000 mg for adults). Usual target (MSF): 12-17 years 200 to 400 mg 2 or 3 times daily; adults up to 400 mg 2 or 3 times daily.",
   "duration": "long term; never stop suddenly (MSF)",
   "strengths": [
    "200 mg tablet",
@@ -2056,7 +2140,11 @@
    "Blood tests if possible: blood count, liver tests and sodium before starting and regularly during treatment (MSF; mhGAP: blood count, blood chemistry, liver function).",
    "Overdose: no opened page gives overdose signs or a toxic amount - store safely (GAP).",
    "Not for absence, myoclonic or atonic seizures - may make them worse (MSF).",
-   "Breast-feeding: MSF - use with caution, watch the baby for sleepiness, poor feeding, liver upset. mhGAP differs by use: epilepsy - carbamazepine preferred if breastfeeding; bipolar - avoid (different uses, both shown)."
+   "Breast-feeding: MSF - use with caution, watch the baby for sleepiness, poor feeding, liver upset. mhGAP differs by use: epilepsy - carbamazepine preferred if breastfeeding; bipolar - avoid (different uses, both shown).",
+   "Use with caution (MSF): glaucoma, urinary retention, liver or kidney impairment, heart failure, blood disorders, older people. mhGAP: caution with history of blood, kidney, liver or heart disease.",
+   "Serious (mhGAP): liver damage, heart conduction delay, low sodium. Common (MSF): headache, dizziness, confusion and agitation (older people), drowsiness, stomach and vision upset, vitamin D deficiency, bone thinning, low white cells, rash. Rare (MSF): pancreatitis, hepatitis, heart conduction defects - stop.",
+   "More drowsiness with alcohol, benzodiazepines, opioids, antipsychotics, older antihistamines, antidepressants, other seizure medicines (MSF). Protease inhibitors raise its toxicity; it also weakens midazolam, tricyclics, antipsychotics, itraconazole, tramadol (MSF). mhGAP: dose may need adjusting after 2 weeks (it speeds up its own breakdown).",
+   "Pregnancy (MSF): birth-defect risks (neural tube, heart, face, hypospadias); carbamazepine levels may fall in pregnancy - watch seizure control; return to usual dose after delivery and watch the newborn for withdrawal for a few days. mhGAP: avoid several seizure medicines together (more birth-defect risk); with HIV medicines avoid carbamazepine when possible."
   ],
   "seek_help": [
    "Seizure lasting over 5 minutes: rectal diazepam and get help."
@@ -2065,14 +2153,14 @@
    {
     "source": "MSF Essential Drugs, CARBAMAZEPINE oral (last updated Oct 2024)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/carbamazepine-oral-16685480.html",
-    "quote": "Epilepsy, child 1 month to 11 years: 5 mg/kg once daily or 2.5 mg/kg 2 times daily, increase by 2.5 to 5 mg/kg daily every 3 to 7 days up to 5 mg/kg 2 or 3 times daily if needed, max 20 mg/kg daily. Child 12 years and over: 100 to 200 mg once daily or 50 to 100 mg 2 times daily, increase by 100 to 200 mg weekly up to 200 to 400 mg 2 or 3 times daily, max 1800 mg daily. Adult: same start, up to 400 mg 2 or 3 times daily, max 2 g daily. Neuropathic pain (adult): 200 mg once daily at bedtime week 1, 200 mg 2 times daily week 2, then 200 mg 3 times daily. Bipolar (adult): 100 mg 2 times daily, increase by 200 mg weekly up to 200 mg 2 or 3 times daily, max 1200 mg daily. Contra-indications: AV block, history of bone marrow depression. If possible check FBC, liver enzymes, serum sodium at baseline then regularly. Rare: blood disorders, SJS/Lyell/DRESS, pancreatitis, hepatitis - stop; fever, rash, mouth ulcers, bleeding need immediate attention; skin reactions more common in people from China and Southeast Asia. Rifampicin, mefloquine reduce CBZ; erythromycin, isoniazid, fluoxetine, omeprazole, fluconazole, valproic acid increase toxicity. Reduces implants and oral contraceptives: use injectable medroxyprogesterone or IUD. Pregnancy (epilepsy, bipolar): avoid if possible; prefer levetiracetam; if CBZ only option lowest effective dose; folic acid 5 mg daily in first trimester. Neuropathic pain: not recommended in pregnancy. Breast-feeding: caution; monitor child for drowsiness, poor feeding, transient liver impairment. Avoid alcohol. Not for myoclonic, atonic, absence seizures. Forms: 200 mg tablet; 100 mg/5 ml oral solution. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Epilepsy, child 1 month to 11 years: 5 mg/kg once daily or 2.5 mg/kg 2 times daily, increase by 2.5 to 5 mg/kg daily every 3 to 7 days up to 5 mg/kg 2 or 3 times daily if needed, max 20 mg/kg daily. Child 12 years and over: 100 to 200 mg once daily or 50 to 100 mg 2 times daily, increase by 100 to 200 mg weekly up to 200 to 400 mg 2 or 3 times daily, max 1800 mg daily. Adult: same start, up to 400 mg 2 or 3 times daily, max 2 g daily. Neuropathic pain (adult): 200 mg once daily at bedtime week 1, 200 mg 2 times daily week 2, then 200 mg 3 times daily. Bipolar (adult): 100 mg 2 times daily, increase by 200 mg weekly up to 200 mg 2 or 3 times daily, max 1200 mg daily. Contra-indications: AV block, history of bone marrow depression. If possible check FBC, liver enzymes, serum sodium at baseline then regularly. Rare: blood disorders, SJS/Lyell/DRESS, pancreatitis, hepatitis - stop; fever, rash, mouth ulcers, bleeding need immediate attention; skin reactions more common in people from China and Southeast Asia. Rifampicin, mefloquine reduce CBZ; erythromycin, isoniazid, fluoxetine, omeprazole, fluconazole, valproic acid increase toxicity. Reduces implants and oral contraceptives: use injectable medroxyprogesterone or IUD. Pregnancy (epilepsy, bipolar): avoid if possible; prefer levetiracetam; if CBZ only option lowest effective dose; folic acid 5 mg daily in first trimester. Neuropathic pain: not recommended in pregnancy. Breast-feeding: caution; monitor child for drowsiness, poor feeding, transient liver impairment. Avoid alcohol. Not for myoclonic, atonic, absence seizures. Forms: 200 mg tablet; 100 mg/5 ml oral solution. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Caution: glaucoma, urinary retention, hepatic/renal impairment, heart failure, blood disorders, elderly. Common: headache, dizziness, confusion/agitation (elderly), drowsiness, GI and visual disturbances, vitamin D deficiency, osteoporosis, leucopenia, rash. Sedation increased with alcohol, benzodiazepines, opioids, antipsychotics, first-generation antihistamines, antidepressants, other antiseizure drugs. Protease inhibitors increase toxicity; CBZ reduces midazolam, tricyclics, antipsychotics, protease inhibitors, itraconazole, tramadol. Pregnancy: risks neural tube, cardiac, facial defects, hypospadias; CBZ levels may fall - monitor; return to usual dose after delivery; watch newborn for withdrawal. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "WHO mhGAP Intervention Guide version 2.0 (2016), EPI Table 1 p.65 and BPD Table 3 p.43",
     "url": "https://www.afro.who.int/sites/default/files/2017-06/9789241549790-eng.pdf",
-    "quote": "Epilepsy: Adults: start 100-200 mg daily in 2-3 divided doses; increase by 200 mg each week (max 1400 mg daily). Children: start 5 mg/kg daily in 2-3 divided doses; increase by 5 mg/kg daily each week (max 40 mg/kg daily OR 1400 mg daily). Cautions: history of blood, kidney, liver or cardiac disease; may need dose adjustment after 2 weeks (induces own metabolism). Consider monitoring blood count, blood chemistry and liver function if available. Pregnancy and breastfeeding: use with caution (epilepsy table); if breastfeeding carbamazepine preferred. Folate 5 mg/day for all women of childbearing age. Bipolar: start 200 mg daily, increase by 200 mg weekly to 400-600 mg daily in two divided doses (maximum 1200 mg daily); avoid valproate, lithium and carbamazepine in pregnancy and breastfeeding. Reduces effect of hormonal contraceptives. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Epilepsy: Adults: start 100-200 mg daily in 2-3 divided doses; increase by 200 mg each week (max 1400 mg daily). Children: start 5 mg/kg daily in 2-3 divided doses; increase by 5 mg/kg daily each week (max 40 mg/kg daily OR 1400 mg daily). Cautions: history of blood, kidney, liver or cardiac disease; may need dose adjustment after 2 weeks (induces own metabolism). Consider monitoring blood count, blood chemistry and liver function if available. Pregnancy and breastfeeding: use with caution (epilepsy table); if breastfeeding carbamazepine preferred. Folate 5 mg/day for all women of childbearing age. Bipolar: start 200 mg daily, increase by 200 mg weekly to 400-600 mg daily in two divided doses (maximum 1200 mg daily); avoid valproate, lithium and carbamazepine in pregnancy and breastfeeding. Reduces effect of hormonal contraceptives. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | EPI Table 1 p.65: Serious: hepatotoxicity, cardiac conduction delay, low sodium levels. Caution in history of blood disorders, kidney, liver or cardiac disease. p.63: If breastfeeding, carbamazepine preferred to other medication; folate 5 mg/day in ALL women of childbearing age; avoid polytherapy; with HIV medicines avoid phenytoin and carbamazepine when possible. BPD: avoid carbamazepine, valproate, lithium in pregnancy and breastfeeding (p.38); contraindications history of blood disorders, kidney, liver or cardiac disease (Table 3 p.43). [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -2101,7 +2189,9 @@
     "covers_outside_main": false
    }
   ],
-  "field_notes": []
+  "field_notes": [
+   "Vetter B 2026-12-17: avoid_in_pregnancy NOT set: MSF 'avoid if possible ... if only option lowest effective dose'; mhGAP epilepsy 'use with caution'."
+  ]
  },
  {
   "id": "carbamazepine_bipolar",
@@ -2131,7 +2221,8 @@
    "100 mg/5 ml oral solution"
   ],
   "contraindications": [
-   "Heart block (atrioventricular block); past bone-marrow suppression (MSF)"
+   "Heart block (atrioventricular block); past bone-marrow suppression (MSF)",
+   "Pregnancy: calculator refuses (mhGAP p.38: avoid carbamazepine, valproate and lithium in pregnancy and breastfeeding (birth defects); MSF: avoid if possible in bipolar disorder)."
   ],
   "warnings": [
    "Never stop suddenly, even when switching medicines (MSF).",
@@ -2142,21 +2233,24 @@
    "Blood tests if possible: blood count, liver tests and sodium before starting and regularly during treatment (MSF; mhGAP: blood count, blood chemistry, liver function).",
    "Overdose: no opened page gives overdose signs or a toxic amount - store safely (GAP).",
    "Breast-feeding: MSF - use with caution, watch the baby for sleepiness, poor feeding, liver upset. mhGAP differs by use: epilepsy - carbamazepine preferred if breastfeeding; bipolar - avoid (different uses, both shown).",
-   "mhGAP: do not use with a history of blood disorders, kidney, liver or heart disease; dose may need adjusting after 2 weeks."
+   "mhGAP: do not use with a history of blood disorders, kidney, liver or heart disease; dose may need adjusting after 2 weeks.",
+   "Use with caution (MSF): glaucoma, urinary retention, liver or kidney impairment, heart failure, blood disorders, older people. mhGAP: caution with history of blood, kidney, liver or heart disease.",
+   "Serious (mhGAP): liver damage, heart conduction delay, low sodium. Common (MSF): headache, dizziness, confusion and agitation (older people), drowsiness, stomach and vision upset, vitamin D deficiency, bone thinning, low white cells, rash. Rare (MSF): pancreatitis, hepatitis, heart conduction defects - stop.",
+   "More drowsiness with alcohol, benzodiazepines, opioids, antipsychotics, older antihistamines, antidepressants, other seizure medicines (MSF). Protease inhibitors raise its toxicity; it also weakens midazolam, tricyclics, antipsychotics, itraconazole, tramadol (MSF). mhGAP: dose may need adjusting after 2 weeks (it speeds up its own breakdown)."
   ],
   "seek_help": [],
   "sources": [
    {
     "source": "MSF Essential Drugs, CARBAMAZEPINE oral (last updated Oct 2024)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/carbamazepine-oral-16685480.html",
-    "quote": "Epilepsy, child 1 month to 11 years: 5 mg/kg once daily or 2.5 mg/kg 2 times daily, increase by 2.5 to 5 mg/kg daily every 3 to 7 days up to 5 mg/kg 2 or 3 times daily if needed, max 20 mg/kg daily. Child 12 years and over: 100 to 200 mg once daily or 50 to 100 mg 2 times daily, increase by 100 to 200 mg weekly up to 200 to 400 mg 2 or 3 times daily, max 1800 mg daily. Adult: same start, up to 400 mg 2 or 3 times daily, max 2 g daily. Neuropathic pain (adult): 200 mg once daily at bedtime week 1, 200 mg 2 times daily week 2, then 200 mg 3 times daily. Bipolar (adult): 100 mg 2 times daily, increase by 200 mg weekly up to 200 mg 2 or 3 times daily, max 1200 mg daily. Contra-indications: AV block, history of bone marrow depression. If possible check FBC, liver enzymes, serum sodium at baseline then regularly. Rare: blood disorders, SJS/Lyell/DRESS, pancreatitis, hepatitis - stop; fever, rash, mouth ulcers, bleeding need immediate attention; skin reactions more common in people from China and Southeast Asia. Rifampicin, mefloquine reduce CBZ; erythromycin, isoniazid, fluoxetine, omeprazole, fluconazole, valproic acid increase toxicity. Reduces implants and oral contraceptives: use injectable medroxyprogesterone or IUD. Pregnancy (epilepsy, bipolar): avoid if possible; prefer levetiracetam; if CBZ only option lowest effective dose; folic acid 5 mg daily in first trimester. Neuropathic pain: not recommended in pregnancy. Breast-feeding: caution; monitor child for drowsiness, poor feeding, transient liver impairment. Avoid alcohol. Not for myoclonic, atonic, absence seizures. Forms: 200 mg tablet; 100 mg/5 ml oral solution. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Epilepsy, child 1 month to 11 years: 5 mg/kg once daily or 2.5 mg/kg 2 times daily, increase by 2.5 to 5 mg/kg daily every 3 to 7 days up to 5 mg/kg 2 or 3 times daily if needed, max 20 mg/kg daily. Child 12 years and over: 100 to 200 mg once daily or 50 to 100 mg 2 times daily, increase by 100 to 200 mg weekly up to 200 to 400 mg 2 or 3 times daily, max 1800 mg daily. Adult: same start, up to 400 mg 2 or 3 times daily, max 2 g daily. Neuropathic pain (adult): 200 mg once daily at bedtime week 1, 200 mg 2 times daily week 2, then 200 mg 3 times daily. Bipolar (adult): 100 mg 2 times daily, increase by 200 mg weekly up to 200 mg 2 or 3 times daily, max 1200 mg daily. Contra-indications: AV block, history of bone marrow depression. If possible check FBC, liver enzymes, serum sodium at baseline then regularly. Rare: blood disorders, SJS/Lyell/DRESS, pancreatitis, hepatitis - stop; fever, rash, mouth ulcers, bleeding need immediate attention; skin reactions more common in people from China and Southeast Asia. Rifampicin, mefloquine reduce CBZ; erythromycin, isoniazid, fluoxetine, omeprazole, fluconazole, valproic acid increase toxicity. Reduces implants and oral contraceptives: use injectable medroxyprogesterone or IUD. Pregnancy (epilepsy, bipolar): avoid if possible; prefer levetiracetam; if CBZ only option lowest effective dose; folic acid 5 mg daily in first trimester. Neuropathic pain: not recommended in pregnancy. Breast-feeding: caution; monitor child for drowsiness, poor feeding, transient liver impairment. Avoid alcohol. Not for myoclonic, atonic, absence seizures. Forms: 200 mg tablet; 100 mg/5 ml oral solution. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Caution: glaucoma, urinary retention, hepatic/renal impairment, heart failure, blood disorders, elderly. Common: headache, dizziness, confusion/agitation (elderly), drowsiness, GI and visual disturbances, vitamin D deficiency, osteoporosis, leucopenia, rash. Sedation increased with alcohol, benzodiazepines, opioids, antipsychotics, first-generation antihistamines, antidepressants, other antiseizure drugs. Protease inhibitors increase toxicity; CBZ reduces midazolam, tricyclics, antipsychotics, protease inhibitors, itraconazole, tramadol. Pregnancy: risks neural tube, cardiac, facial defects, hypospadias; CBZ levels may fall - monitor; return to usual dose after delivery; watch newborn for withdrawal. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "WHO mhGAP Intervention Guide version 2.0 (2016), EPI Table 1 p.65 and BPD Table 3 p.43",
     "url": "https://www.afro.who.int/sites/default/files/2017-06/9789241549790-eng.pdf",
-    "quote": "Epilepsy: Adults: start 100-200 mg daily in 2-3 divided doses; increase by 200 mg each week (max 1400 mg daily). Children: start 5 mg/kg daily in 2-3 divided doses; increase by 5 mg/kg daily each week (max 40 mg/kg daily OR 1400 mg daily). Cautions: history of blood, kidney, liver or cardiac disease; may need dose adjustment after 2 weeks (induces own metabolism). Consider monitoring blood count, blood chemistry and liver function if available. Pregnancy and breastfeeding: use with caution (epilepsy table); if breastfeeding carbamazepine preferred. Folate 5 mg/day for all women of childbearing age. Bipolar: start 200 mg daily, increase by 200 mg weekly to 400-600 mg daily in two divided doses (maximum 1200 mg daily); avoid valproate, lithium and carbamazepine in pregnancy and breastfeeding. Reduces effect of hormonal contraceptives. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Epilepsy: Adults: start 100-200 mg daily in 2-3 divided doses; increase by 200 mg each week (max 1400 mg daily). Children: start 5 mg/kg daily in 2-3 divided doses; increase by 5 mg/kg daily each week (max 40 mg/kg daily OR 1400 mg daily). Cautions: history of blood, kidney, liver or cardiac disease; may need dose adjustment after 2 weeks (induces own metabolism). Consider monitoring blood count, blood chemistry and liver function if available. Pregnancy and breastfeeding: use with caution (epilepsy table); if breastfeeding carbamazepine preferred. Folate 5 mg/day for all women of childbearing age. Bipolar: start 200 mg daily, increase by 200 mg weekly to 400-600 mg daily in two divided doses (maximum 1200 mg daily); avoid valproate, lithium and carbamazepine in pregnancy and breastfeeding. Reduces effect of hormonal contraceptives. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | EPI Table 1 p.65: Serious: hepatotoxicity, cardiac conduction delay, low sodium levels. Caution in history of blood disorders, kidney, liver or cardiac disease. p.63: If breastfeeding, carbamazepine preferred to other medication; folate 5 mg/day in ALL women of childbearing age; avoid polytherapy; with HIV medicines avoid phenytoin and carbamazepine when possible. BPD: avoid carbamazepine, valproate, lithium in pregnancy and breastfeeding (p.38); contraindications history of blood disorders, kidney, liver or cardiac disease (Table 3 p.43). [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -2166,11 +2260,14 @@
   ],
   "status": "Verified",
   "alternative_doses": [],
-  "field_notes": [],
+  "field_notes": [
+   "Vetter B 2026-12-17: avoid_in_pregnancy set from mhGAP p.38 ('avoid ... during pregnancy and breastfeeding'); mhGAP Table 3 header and MSF say 'avoid if possible'. Never stop suddenly: a pregnant woman already on it needs help, not a sudden stop."
+  ],
   "doses_per_day": [
    2,
    2
-  ]
+  ],
+  "avoid_in_pregnancy": true
  },
  {
   "id": "carbamazepine_nerve_pain",
@@ -2200,7 +2297,8 @@
    "100 mg/5 ml oral solution"
   ],
   "contraindications": [
-   "Heart block (atrioventricular block); past bone-marrow suppression (MSF)"
+   "Heart block (atrioventricular block); past bone-marrow suppression (MSF)",
+   "Pregnancy: calculator refuses (MSF: neuropathic pain - 'not recommended' in pregnancy)."
   ],
   "warnings": [
    "Never stop suddenly, even when switching medicines (MSF).",
@@ -2208,14 +2306,17 @@
    "Many interactions: makes implants and contraceptive pills fail (MSF: use injection or IUD); erythromycin, isoniazid, fluoxetine, omeprazole, fluconazole, valproate raise its toxicity; rifampicin and mefloquine weaken it; it weakens doxycycline, diazepam, warfarin, steroids and others (MSF).",
    "Pregnancy: not recommended for nerve pain (MSF).",
    "Blood tests if possible: blood count, liver tests and sodium before starting and regularly during treatment (MSF; mhGAP: blood count, blood chemistry, liver function).",
-   "Overdose: no opened page gives overdose signs or a toxic amount - store safely (GAP)."
+   "Overdose: no opened page gives overdose signs or a toxic amount - store safely (GAP).",
+   "Use with caution (MSF): glaucoma, urinary retention, liver or kidney impairment, heart failure, blood disorders, older people. mhGAP: caution with history of blood, kidney, liver or heart disease.",
+   "Serious (mhGAP): liver damage, heart conduction delay, low sodium. Common (MSF): headache, dizziness, confusion and agitation (older people), drowsiness, stomach and vision upset, vitamin D deficiency, bone thinning, low white cells, rash. Rare (MSF): pancreatitis, hepatitis, heart conduction defects - stop.",
+   "More drowsiness with alcohol, benzodiazepines, opioids, antipsychotics, older antihistamines, antidepressants, other seizure medicines (MSF). Protease inhibitors raise its toxicity; it also weakens midazolam, tricyclics, antipsychotics, itraconazole, tramadol (MSF). mhGAP: dose may need adjusting after 2 weeks (it speeds up its own breakdown)."
   ],
   "seek_help": [],
   "sources": [
    {
     "source": "MSF Essential Drugs, CARBAMAZEPINE oral (last updated Oct 2024)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/carbamazepine-oral-16685480.html",
-    "quote": "Epilepsy, child 1 month to 11 years: 5 mg/kg once daily or 2.5 mg/kg 2 times daily, increase by 2.5 to 5 mg/kg daily every 3 to 7 days up to 5 mg/kg 2 or 3 times daily if needed, max 20 mg/kg daily. Child 12 years and over: 100 to 200 mg once daily or 50 to 100 mg 2 times daily, increase by 100 to 200 mg weekly up to 200 to 400 mg 2 or 3 times daily, max 1800 mg daily. Adult: same start, up to 400 mg 2 or 3 times daily, max 2 g daily. Neuropathic pain (adult): 200 mg once daily at bedtime week 1, 200 mg 2 times daily week 2, then 200 mg 3 times daily. Bipolar (adult): 100 mg 2 times daily, increase by 200 mg weekly up to 200 mg 2 or 3 times daily, max 1200 mg daily. Contra-indications: AV block, history of bone marrow depression. If possible check FBC, liver enzymes, serum sodium at baseline then regularly. Rare: blood disorders, SJS/Lyell/DRESS, pancreatitis, hepatitis - stop; fever, rash, mouth ulcers, bleeding need immediate attention; skin reactions more common in people from China and Southeast Asia. Rifampicin, mefloquine reduce CBZ; erythromycin, isoniazid, fluoxetine, omeprazole, fluconazole, valproic acid increase toxicity. Reduces implants and oral contraceptives: use injectable medroxyprogesterone or IUD. Pregnancy (epilepsy, bipolar): avoid if possible; prefer levetiracetam; if CBZ only option lowest effective dose; folic acid 5 mg daily in first trimester. Neuropathic pain: not recommended in pregnancy. Breast-feeding: caution; monitor child for drowsiness, poor feeding, transient liver impairment. Avoid alcohol. Not for myoclonic, atonic, absence seizures. Forms: 200 mg tablet; 100 mg/5 ml oral solution. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Epilepsy, child 1 month to 11 years: 5 mg/kg once daily or 2.5 mg/kg 2 times daily, increase by 2.5 to 5 mg/kg daily every 3 to 7 days up to 5 mg/kg 2 or 3 times daily if needed, max 20 mg/kg daily. Child 12 years and over: 100 to 200 mg once daily or 50 to 100 mg 2 times daily, increase by 100 to 200 mg weekly up to 200 to 400 mg 2 or 3 times daily, max 1800 mg daily. Adult: same start, up to 400 mg 2 or 3 times daily, max 2 g daily. Neuropathic pain (adult): 200 mg once daily at bedtime week 1, 200 mg 2 times daily week 2, then 200 mg 3 times daily. Bipolar (adult): 100 mg 2 times daily, increase by 200 mg weekly up to 200 mg 2 or 3 times daily, max 1200 mg daily. Contra-indications: AV block, history of bone marrow depression. If possible check FBC, liver enzymes, serum sodium at baseline then regularly. Rare: blood disorders, SJS/Lyell/DRESS, pancreatitis, hepatitis - stop; fever, rash, mouth ulcers, bleeding need immediate attention; skin reactions more common in people from China and Southeast Asia. Rifampicin, mefloquine reduce CBZ; erythromycin, isoniazid, fluoxetine, omeprazole, fluconazole, valproic acid increase toxicity. Reduces implants and oral contraceptives: use injectable medroxyprogesterone or IUD. Pregnancy (epilepsy, bipolar): avoid if possible; prefer levetiracetam; if CBZ only option lowest effective dose; folic acid 5 mg daily in first trimester. Neuropathic pain: not recommended in pregnancy. Breast-feeding: caution; monitor child for drowsiness, poor feeding, transient liver impairment. Avoid alcohol. Not for myoclonic, atonic, absence seizures. Forms: 200 mg tablet; 100 mg/5 ml oral solution. [vetter A re-opened 2026-12-17; fetch-tool summary, not raw page text] | Caution: glaucoma, urinary retention, hepatic/renal impairment, heart failure, blood disorders, elderly. Common: headache, dizziness, confusion/agitation (elderly), drowsiness, GI and visual disturbances, vitamin D deficiency, osteoporosis, leucopenia, rash. Sedation increased with alcohol, benzodiazepines, opioids, antipsychotics, first-generation antihistamines, antidepressants, other antiseizure drugs. Protease inhibitors increase toxicity; CBZ reduces midazolam, tricyclics, antipsychotics, protease inhibitors, itraconazole, tramadol. Pregnancy: risks neural tube, cardiac, facial defects, hypospadias; CBZ levels may fall - monitor; return to usual dose after delivery; watch newborn for withdrawal. [vetter B re-opened 2026-12-17; fetch-tool summary]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -2226,6 +2327,7 @@
   "field_notes": [
    "Single source (MSF).",
    "Vetter A 2026-12-17: indication example 'trigeminal neuralgia' is not on the MSF page - removed."
-  ]
+  ],
+  "avoid_in_pregnancy": true
  }
 ]
