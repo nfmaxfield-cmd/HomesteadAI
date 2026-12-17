@@ -1,0 +1,310 @@
+MED_VET_4b2_A calc run, 2026-12-17. Merged temp copy: drug_doses.json (53) + round4b2.json (34).
+validate() errors: []
+
+=== clotrimazole_vaginal (Verified) | vaginal thrush (vaginal yeast infection; candidiasis): 16 and over
+  newborn 0.02y 3kg        REFUSED: Not covered under age 16 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 16 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 16 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 16 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 16 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: 16 and over: one 500 mg vaginal tablet (pessary) once at bedtime, OR 100 mg every night for 6 nights (MSF, NHS); NHS also 200 mg every night for 3 nights.
+  pregnant adult 30y 70kg  FIXED: 16 and over: one 500 mg vaginal tablet (pessary) once at bedtime, OR 100 mg every night for 6 nights (MSF, NHS); NHS also 200 mg every night for 3 nights.
+
+=== clotrimazole_skin (Provisional) | fungal skin infection (ringworm; athlete's foot; jock itch; candida rash): cream
+  newborn 0.02y 3kg        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg                  FIXED: Cream 1%: apply thinly 2 or 3 times a day for 2 to 4 weeks, depending on the condition; about half a centimetre on a fingertip covers a palm-sized area (NHS).
+  5y 18kg                  FIXED: Cream 1%: apply thinly 2 or 3 times a day for 2 to 4 weeks, depending on the condition; about half a centimetre on a fingertip covers a palm-sized area (NHS).
+  10y 30kg                 FIXED: Cream 1%: apply thinly 2 or 3 times a day for 2 to 4 weeks, depending on the condition; about half a centimetre on a fingertip covers a palm-sized area (NHS).
+  15y 50kg                 FIXED: Cream 1%: apply thinly 2 or 3 times a day for 2 to 4 weeks, depending on the condition; about half a centimetre on a fingertip covers a palm-sized area (NHS).
+  adult 30y 70kg           FIXED: Cream 1%: apply thinly 2 or 3 times a day for 2 to 4 weeks, depending on the condition; about half a centimetre on a fingertip covers a palm-sized area (NHS).
+  pregnant adult 30y 70kg  FIXED: Cream 1%: apply thinly 2 or 3 times a day for 2 to 4 weeks, depending on the condition; about half a centimetre on a fingertip covers a palm-sized area (NHS).
+
+=== doxycycline_brucellosis (Provisional) | brucellosis (undulant fever; from raw milk or livestock): child 8 years and over, under 45 kg (with rifampicin)
+  newborn 0.02y 3kg        REFUSED: Not covered under age 8 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 8 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 8 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 60.0-66.0 mg per dose, 2 times daily; daily top 132.0 mg
+  15y 50kg                 REFUSED: Only covers weight under 45 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id.
+  adult 30y 70kg           REFUSED: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id.
+  pregnant adult 30y 70kg  REFUSED: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id.
+
+=== doxycycline_brucellosis_adult (Provisional) | brucellosis (undulant fever; from raw milk or livestock): 45 kg and over and adults (with rifampicin)
+  newborn 0.02y 3kg        REFUSED: Not covered under age 8 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 8 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 8 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under 45 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id.
+  15y 50kg                 FIXED: 45 kg and over and adults: 100 mg 2 times daily for 6 weeks, with rifampicin (MSF).
+  adult 30y 70kg           FIXED: 45 kg and over and adults: 100 mg 2 times daily for 6 weeks, with rifampicin (MSF).
+  pregnant adult 30y 70kg  FIXED: 45 kg and over and adults: 100 mg 2 times daily for 6 weeks, with rifampicin (MSF).
+
+=== rifampicin_brucellosis (Provisional) | brucellosis (undulant fever): child (with doxycycline from 8 years; with co-trimoxazole under 8)
+  newborn 0.02y 3kg        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg                  150.0-200.0 mg per dose, once daily; daily top 200.0 mg
+  5y 18kg                  270.0-360.0 mg per dose, once daily; daily top 360.0 mg
+  10y 30kg                 450.0-600.0 mg per dose, once daily; daily top 600.0 mg
+  15y 50kg                 600-600 mg per dose, once daily; daily top 600.0 mg [capped at max single]
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+
+=== rifampicin_brucellosis_adult (Provisional) | brucellosis (undulant fever): adults, including pregnant or breast-feeding women (rifampicin alone in pregnancy)
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id.
+  adult 30y 70kg           600-600 mg per dose, once daily; daily top 600.0 mg
+  pregnant adult 30y 70kg  600-600 mg per dose, once daily; daily top 600.0 mg
+
+=== cotrimoxazole_brucellosis (Provisional) | brucellosis (undulant fever): child under 8 years (with rifampicin)
+  newborn 0.02y 3kg        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg                  200.0-200.0 mg per dose, 2 times daily; daily top 400.0 mg
+  5y 18kg                  360.0-360.0 mg per dose, 2 times daily; daily top 720.0 mg
+  10y 30kg                 REFUSED: Not covered above age 7.99 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered above age 7.99 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Not covered above age 7.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 7.99 years (person is 30). No vetted dose covers this person; get help.
+
+=== doxycycline_q_fever (Provisional) | Q fever (acute; from goats; sheep; cattle; birthing fluids): child
+  newborn 0.02y 3kg        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg                  22.0-22.0 mg per dose, every 12 hours; daily top 44.0 mg
+  5y 18kg                  39.6-39.6 mg per dose, every 12 hours; daily top 79.2 mg
+  10y 30kg                 66.0-66.0 mg per dose, every 12 hours; daily top 132.0 mg
+  15y 50kg                 100-100 mg per dose, every 12 hours; daily top 200.0 mg [capped at max single]
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+
+=== doxycycline_q_fever_adult (Provisional) | Q fever (acute; from goats; sheep; cattle; birthing fluids): adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id.
+  adult 30y 70kg           100-100 mg per dose, every 12 hours; daily top 200.0 mg
+  pregnant adult 30y 70kg  100-100 mg per dose, every 12 hours; daily top 200.0 mg
+
+=== cotrimoxazole_q_fever_pregnancy (Provisional) | Q fever in pregnancy: pregnant women (until 32 weeks)
+  newborn 0.02y 3kg        REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y 10kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y 18kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 30kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y 50kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 30y 70kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult 30y 70kg  800-800 mg per dose, every 12 hours; daily top 1600.0 mg
+
+=== vitamin_c_scurvy_child (Provisional) | scurvy (vitamin C deficiency) treatment: child 1 month to 11 years, ONLY with signs of scurvy
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  FIXED: Child 1 month to 11 years: 100 mg 3 times daily (MSF option 1).
+  5y 18kg                  FIXED: Child 1 month to 11 years: 100 mg 3 times daily (MSF option 1).
+  10y 30kg                 FIXED: Child 1 month to 11 years: 100 mg 3 times daily (MSF option 1).
+  15y 50kg                 REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id.
+  adult 30y 70kg           REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+
+=== vitamin_c_scurvy_adult (Provisional) | scurvy (vitamin C deficiency) treatment: 12 years and over and adults, ONLY with signs of scurvy
+  newborn 0.02y 3kg        REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id.
+  5y 18kg                  REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id.
+  10y 30kg                 REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id.
+  15y 50kg                 FIXED: 12 years and over and adults: 250 mg 3 times daily (MSF option 1).
+  adult 30y 70kg           FIXED: 12 years and over and adults: 250 mg 3 times daily (MSF option 1).
+  pregnant adult 30y 70kg  FIXED: 12 years and over and adults: 250 mg 3 times daily (MSF option 1).
+
+=== vitamin_c_scurvy_prevention (Provisional) | scurvy prevention (when fresh food is not available): child and adult
+  newborn 0.02y 3kg        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg                  FIXED: Child and adult: 50 mg once daily, as long as the situation requires (MSF).
+  5y 18kg                  FIXED: Child and adult: 50 mg once daily, as long as the situation requires (MSF).
+  10y 30kg                 FIXED: Child and adult: 50 mg once daily, as long as the situation requires (MSF).
+  15y 50kg                 FIXED: Child and adult: 50 mg once daily, as long as the situation requires (MSF).
+  adult 30y 70kg           FIXED: Child and adult: 50 mg once daily, as long as the situation requires (MSF).
+  pregnant adult 30y 70kg  FIXED: Child and adult: 50 mg once daily, as long as the situation requires (MSF).
+
+=== vitamin_d_rickets_under3m (Provisional) | rickets or vitamin D deficiency treatment (also osteomalacia): under 3 months, including newborns
+  newborn 0.02y 3kg        FIXED: Under 3 months: 2,000 IU once daily for 3 months (MSF). Then maintenance 400 IU daily under 12 months, 600 IU daily from 12 months, as long as needed.
+  1y 10kg                  REFUSED: Not covered above age 0.25 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id.
+  5y 18kg                  REFUSED: Not covered above age 0.25 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id.
+  10y 30kg                 REFUSED: Not covered above age 0.25 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id.
+  15y 50kg                 REFUSED: Not covered above age 0.25 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id.
+  adult 30y 70kg           REFUSED: Not covered above age 0.25 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 0.25 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+
+=== vitamin_d_rickets_3to11m (Provisional) | rickets or vitamin D deficiency treatment (also osteomalacia): 3 to 11 months
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.25 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id.
+  1y 10kg                  REFUSED: Not covered above age 0.99 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id.
+  5y 18kg                  REFUSED: Not covered above age 0.99 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id.
+  10y 30kg                 REFUSED: Not covered above age 0.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id.
+  15y 50kg                 REFUSED: Not covered above age 0.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id.
+  adult 30y 70kg           REFUSED: Not covered above age 0.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 0.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+
+=== vitamin_d_rickets_1to11y (Provisional) | rickets or vitamin D deficiency treatment (also osteomalacia): 1 to 11 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 1 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id.
+  1y 10kg                  FIXED: 1 to 11 years: 3,000 to 6,000 IU once daily for 3 months, OR 150,000 IU as a single dose (MSF). Then maintenance 400 IU daily under 12 months, 600 IU daily from 12 months, as long as needed.
+  5y 18kg                  FIXED: 1 to 11 years: 3,000 to 6,000 IU once daily for 3 months, OR 150,000 IU as a single dose (MSF). Then maintenance 400 IU daily under 12 months, 600 IU daily from 12 months, as long as needed.
+  10y 30kg                 FIXED: 1 to 11 years: 3,000 to 6,000 IU once daily for 3 months, OR 150,000 IU as a single dose (MSF). Then maintenance 400 IU daily under 12 months, 600 IU daily from 12 months, as long as needed.
+  15y 50kg                 REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id.
+  adult 30y 70kg           REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+
+=== vitamin_d_rickets_12plus (Provisional) | rickets or vitamin D deficiency treatment (also osteomalacia): 12 years and over and adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 12 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id.
+  1y 10kg                  REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id.
+  5y 18kg                  REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id.
+  10y 30kg                 REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id.
+  15y 50kg                 FIXED: 12 years and over and adults: 6,000 IU once daily for 3 months, OR 300,000 IU as a single dose (MSF). Then maintenance 400 IU daily under 12 months, 600 IU daily from 12 months, as long as needed.
+  adult 30y 70kg           FIXED: 12 years and over and adults: 6,000 IU once daily for 3 months, OR 300,000 IU as a single dose (MSF). Then maintenance 400 IU daily under 12 months, 600 IU daily from 12 months, as long as needed.
+  pregnant adult 30y 70kg  FIXED: 12 years and over and adults: 6,000 IU once daily for 3 months, OR 300,000 IU as a single dose (MSF). Then maintenance 400 IU daily under 12 months, 600 IU daily from 12 months, as long as needed.
+
+=== vitamin_d_prevention_infant (Provisional) | vitamin D prevention for babies: term newborn to 6 months
+  newborn 0.02y 3kg        FIXED: Term newborn until 6 months: 400 to 800 IU once daily; where vitamin D deficiency is common: 600 to 1,200 IU once daily (MSF).
+  1y 10kg                  REFUSED: Not covered above age 0.5 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered above age 0.5 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered above age 0.5 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered above age 0.5 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Not covered above age 0.5 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 0.5 years (person is 30). No vetted dose covers this person; get help.
+
+=== vitamin_d_prevention_pregnancy (Provisional) | vitamin D prevention in pregnancy: pregnant women
+  newborn 0.02y 3kg        REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y 10kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y 18kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 30kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y 50kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 30y 70kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult 30y 70kg  FIXED: Adult pregnant women: 100,000 IU as a single dose (one 2 ml ampoule, by mouth) in the 6th or 7th month of pregnancy (MSF).
+
+=== thiamine_beriberi (Provisional) | beriberi (vitamin B1 deficiency): child and adult
+  newborn 0.02y 3kg        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg                  FIXED: Acute beriberi: 50 mg 3 times daily for a few days until better, then 10 mg once daily until full recovery (several weeks). Infantile beriberi: 10 mg once daily until full recovery (3 to 4 weeks). Mild long-term deficien
+  5y 18kg                  FIXED: Acute beriberi: 50 mg 3 times daily for a few days until better, then 10 mg once daily until full recovery (several weeks). Infantile beriberi: 10 mg once daily until full recovery (3 to 4 weeks). Mild long-term deficien
+  10y 30kg                 FIXED: Acute beriberi: 50 mg 3 times daily for a few days until better, then 10 mg once daily until full recovery (several weeks). Infantile beriberi: 10 mg once daily until full recovery (3 to 4 weeks). Mild long-term deficien
+  15y 50kg                 FIXED: Acute beriberi: 50 mg 3 times daily for a few days until better, then 10 mg once daily until full recovery (several weeks). Infantile beriberi: 10 mg once daily until full recovery (3 to 4 weeks). Mild long-term deficien
+  adult 30y 70kg           FIXED: Acute beriberi: 50 mg 3 times daily for a few days until better, then 10 mg once daily until full recovery (several weeks). Infantile beriberi: 10 mg once daily until full recovery (3 to 4 weeks). Mild long-term deficien
+  pregnant adult 30y 70kg  FIXED: Acute beriberi: 50 mg 3 times daily for a few days until better, then 10 mg once daily until full recovery (several weeks). Infantile beriberi: 10 mg once daily until full recovery (3 to 4 weeks). Mild long-term deficien
+
+=== thiamine_alcohol (Provisional) | alcohol withdrawal (heavy drinker stopping): adults
+  newborn 0.02y 3kg        REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           100-100 mg per dose, once daily; daily top 100.0 mg
+  pregnant adult 30y 70kg  100-100 mg per dose, once daily; daily top 100.0 mg
+
+=== thiamine_wernicke (Provisional) | Wernicke encephalopathy (confusion; unsteady gait; eye-movement problems in a heavy drinker): adults
+  newborn 0.02y 3kg        REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           100-100 mg per dose, 2 to 3 times daily; daily top 300.0 mg
+  pregnant adult 30y 70kg  100-100 mg per dose, 2 to 3 times daily; daily top 300.0 mg
+
+=== nicotinamide_pellagra (Provisional) | pellagra (vitamin B3 deficiency - rash on sun-exposed skin; diarrhoea; confusion): child and adult
+  newborn 0.02y 3kg        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg                  FIXED: Child and adult: 100 mg 3 times daily, with a protein-rich diet, until fully cured (MSF).
+  5y 18kg                  FIXED: Child and adult: 100 mg 3 times daily, with a protein-rich diet, until fully cured (MSF).
+  10y 30kg                 FIXED: Child and adult: 100 mg 3 times daily, with a protein-rich diet, until fully cured (MSF).
+  15y 50kg                 FIXED: Child and adult: 100 mg 3 times daily, with a protein-rich diet, until fully cured (MSF).
+  adult 30y 70kg           FIXED: Child and adult: 100 mg 3 times daily, with a protein-rich diet, until fully cured (MSF).
+  pregnant adult 30y 70kg  FIXED: Child and adult: 100 mg 3 times daily, with a protein-rich diet, until fully cured (MSF).
+
+=== iodized_oil_under1 (Provisional) | severe iodine deficiency (goitre; cretinism), prevention and treatment where it is common: child under 1 year
+  newborn 0.02y 3kg        FIXED: Child under 1 year: 1 capsule (190 mg iodine) once a year (MSF).
+  1y 10kg                  REFUSED: Not covered above age 0.99 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id.
+  5y 18kg                  REFUSED: Not covered above age 0.99 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id.
+  10y 30kg                 REFUSED: Not covered above age 0.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id.
+  15y 50kg                 REFUSED: Not covered above age 0.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id.
+  adult 30y 70kg           REFUSED: Not covered above age 0.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 0.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+
+=== iodized_oil_1to5 (Provisional) | severe iodine deficiency (goitre; cretinism), prevention and treatment where it is common: child 1 to 5 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 1 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id.
+  1y 10kg                  FIXED: Child 1 to under 6 years: 2 capsules (380 mg iodine) once a year (MSF).
+  5y 18kg                  FIXED: Child 1 to under 6 years: 2 capsules (380 mg iodine) once a year (MSF).
+  10y 30kg                 REFUSED: Not covered above age 5.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id.
+  15y 50kg                 REFUSED: Not covered above age 5.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id.
+  adult 30y 70kg           REFUSED: Not covered above age 5.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 5.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+
+=== iodized_oil_6to15 (Provisional) | severe iodine deficiency (goitre; cretinism), prevention and treatment where it is common: child 6 to 15 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 6 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id.
+  1y 10kg                  REFUSED: Not covered under age 6 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id.
+  5y 18kg                  REFUSED: Not covered under age 6 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id.
+  10y 30kg                 FIXED: Child 6 to 15 years: 3 capsules (570 mg iodine) once a year (MSF).
+  15y 50kg                 FIXED: Child 6 to 15 years: 3 capsules (570 mg iodine) once a year (MSF).
+  adult 30y 70kg           REFUSED: Not covered above age 15.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 15.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+
+=== iodized_oil_women (Provisional) | severe iodine deficiency (goitre; cretinism), prevention and treatment where it is common: women of childbearing age and pregnant women, 16 to 45
+  newborn 0.02y 3kg        REFUSED: Not covered under age 16 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id.
+  1y 10kg                  REFUSED: Not covered under age 16 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id.
+  5y 18kg                  REFUSED: Not covered under age 16 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id.
+  10y 30kg                 REFUSED: Not covered under age 16 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id.
+  15y 50kg                 REFUSED: Not covered under age 16 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id.
+  adult 30y 70kg           FIXED: Pregnant women or women of childbearing age: 2 capsules (380 mg iodine) once a year (MSF). MSF gives NO dose for men, and none over 45.
+  pregnant adult 30y 70kg  FIXED: Pregnant women or women of childbearing age: 2 capsules (380 mg iodine) once a year (MSF). MSF gives NO dose for men, and none over 45.
+
+=== iron_anaemia_6to11 (Provisional) | iron-deficiency anaemia: child 6 to under 12 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 6 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 6 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id.
+  5y 18kg                  REFUSED: Not covered under age 6 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id.
+  10y 30kg                 FIXED: Child 6 to under 12 years: 65 mg ELEMENTAL iron 2 times daily for 3 months (MSF).
+  15y 50kg                 REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id.
+  adult 30y 70kg           REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+
+=== amitriptyline_depression (Provisional) | depression (major depression): adults
+  newborn 0.02y 3kg        REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           25-25 mg per dose, once daily at bedtime; daily top 25.0 mg
+  pregnant adult 30y 70kg  25-25 mg per dose, once daily at bedtime; daily top 25.0 mg
+
+=== amitriptyline_nerve_pain (Provisional) | nerve pain (neuropathic pain): adults
+  newborn 0.02y 3kg        REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           25-25 mg per dose, once daily at bedtime; daily top 25.0 mg
+  pregnant adult 30y 70kg  25-25 mg per dose, once daily at bedtime; daily top 25.0 mg
+
+=== carbamazepine_epilepsy_child (Provisional) | epilepsy (generalised tonic-clonic or focal seizures; long-term prevention): child 1 month to 11 years
+  newborn 0.02y 3kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  25.0-25.0 mg per dose, twice daily STARTING dose (or 5 mg/kg once daily); increase in steps every 3 to 7 days; daily top 50.0 mg
+  5y 18kg                  45.0-45.0 mg per dose, twice daily STARTING dose (or 5 mg/kg once daily); increase in steps every 3 to 7 days; daily top 90.0 mg
+  10y 30kg                 75.0-75.0 mg per dose, twice daily STARTING dose (or 5 mg/kg once daily); increase in steps every 3 to 7 days; daily top 150.0 mg
+  15y 50kg                 REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id.
+  adult 30y 70kg           REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+
+=== carbamazepine_epilepsy_12plus (Provisional) | epilepsy (generalised tonic-clonic or focal seizures; long-term prevention): 12 years and over and adults
+  newborn 0.02y 3kg        REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id.
+  5y 18kg                  REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id.
+  10y 30kg                 REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id.
+  15y 50kg                 FIXED: 12 years and over and adults: start 100 to 200 mg a day (once, or split in 2-3 doses); increase each week (mhGAP: by 200 mg; MSF: by 100 to 200 mg) until seizures are controlled; maximum 1,400 mg a day (WHO mhGAP; MSF ma
+  adult 30y 70kg           FIXED: 12 years and over and adults: start 100 to 200 mg a day (once, or split in 2-3 doses); increase each week (mhGAP: by 200 mg; MSF: by 100 to 200 mg) until seizures are controlled; maximum 1,400 mg a day (WHO mhGAP; MSF ma
+  pregnant adult 30y 70kg  FIXED: 12 years and over and adults: start 100 to 200 mg a day (once, or split in 2-3 doses); increase each week (mhGAP: by 200 mg; MSF: by 100 to 200 mg) until seizures are controlled; maximum 1,400 mg a day (WHO mhGAP; MSF ma
+
+=== carbamazepine_bipolar (Verified) | bipolar disorder (preventing relapse): adults
+  newborn 0.02y 3kg        REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           100-100 mg per dose, twice daily; daily top 200.0 mg
+  pregnant adult 30y 70kg  100-100 mg per dose, twice daily; daily top 200.0 mg
+
+=== carbamazepine_nerve_pain (Provisional) | nerve pain (neuropathic pain; alone or with amitriptyline): adults
+  newborn 0.02y 3kg        REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           200-200 mg per dose, 1 to 3 times daily; daily top 600.0 mg
+  pregnant adult 30y 70kg  200-200 mg per dose, 1 to 3 times daily; daily top 600.0 mg
+
+pytest (repo, tools/): 24 passed. pytest with HOMESTEAD_TOOLDATA=merged copy: 24 passed.
