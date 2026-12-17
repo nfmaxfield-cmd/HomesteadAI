@@ -140,11 +140,13 @@ def _doses_per_day(spec):
         a = float(m.group(1))
         b = float(m.group(2)) if m.group(2) else a
         return [24.0 / max(a, b), 24.0 / min(a, b)]
-    m = re.search(r"(\d+|once|one|twice|two|three|four|five|six)\s*(?:times?\s*)?(?:a|per|each)\s*day", f)
+    W = r"(\d+|once|one|twice|two|three|four|five|six)"
+    # "2 or 3 times daily", "3-4 times a day", "twice daily", "3 times per day" (fixed 2026-12-17: "daily" forms were read as once a day)
+    m = re.search(W + r"(?:\s*(?:or|to|-)\s*" + W + r")?\s*(?:times?\s*)?(?:(?:a|per|each)\s*day|daily)\b", f)
     if m:
-        g = m.group(1)
-        k = float(g) if g.isdigit() else float(_WORD_NUMBERS[g])
-        return [k, k]
+        num = lambda g: float(g) if g.isdigit() else float(_WORD_NUMBERS[g])
+        a = num(m.group(1)); b = num(m.group(2)) if m.group(2) else a
+        return [min(a, b), max(a, b)]
     if re.search(r"\b(once|single dose|one dose)\b", f) or re.search(r"\bdaily\b", f):
         return [1.0, 1.0]
     return None

@@ -235,3 +235,18 @@ if __name__ == "__main__":
             n += 1
             print("ok", name)
     print("%d tests passed" % n)
+
+
+def test_frequency_daily_forms():
+    """'twice daily' and 'N times daily' were read as once a day (found by med vet 2026-12-17)."""
+    from homestead_tools.calc_safety import _doses_per_day as d
+    assert d({"frequency": "twice daily"}) == [2.0, 2.0]
+    assert d({"frequency": "3 times daily"}) == [3.0, 3.0]
+    assert d({"frequency": "2 or 3 times daily"}) == [2.0, 3.0]
+    assert d({"frequency": "3-4 times a day"}) == [3.0, 4.0]
+    assert d({"frequency": "once daily"}) == [1.0, 1.0]
+    print("frequency daily forms ok")
+
+
+if __name__ == "__main__":
+    test_frequency_daily_forms()
