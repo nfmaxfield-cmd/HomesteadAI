@@ -1261,7 +1261,7 @@
   "status": "Verified",
   "alternative_doses": [
    {
-    "label": "MSF twice-daily dose (all ages; under 8 only up to 21 days)",
+    "label": "MSF twice-daily dose (all ages; under 8 only up to 21 days) (newborns excluded: coordinator 2026-12-17)",
     "when": "leptospirosis 7 days, rickettsiosis 5-7 days, other indications (MSF)",
     "dose_mg_per_kg": [
      2,
@@ -1275,7 +1275,7 @@
     "fixed_dose": null,
     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/doxycycline-oral-16683506.html",
     "quote": "Child under 45 kg: 2 to 2.2 mg/kg (max. 100 mg) 2 times daily",
-    "min_age_years": 0,
+    "min_age_years": 0.0834,
     "max_age_years": null,
     "min_weight_kg": null,
     "max_weight_kg": 45,
@@ -1307,12 +1307,7 @@
     "covers_outside_main": false
    }
   ],
-  "field_notes": [
-   "Verified: US label (Tier 1) + HSE (Tier 1) agree; quotes partly paraphrased -> re-check at vetting.",
-   "Leptospirosis duration from MSF (7 days).",
-   "max_single 100 mg = adult 100 mg every 12 h (US label, MSF max).",
-   "doses_per_day [1,2]: 1 after day 1 (usual), 2 on day 1 or for severe infection."
-  ],
+  "field_notes": "['Verified: US label (Tier 1) + HSE (Tier 1) agree; quotes partly paraphrased -> re-check at vetting.', 'Leptospirosis duration from MSF (7 days).', 'max_single 100 mg = adult 100 mg every 12 h (US label, MSF max).', 'doses_per_day [1,2]: 1 after day 1 (usual), 2 on day 1 or for severe infection.'] | COORDINATOR 2026-12-17: MSF alternative given min_age 1 month (chosen, cautious): no opened source names a newborn dose for general doxycycline use; the tick-borne entry covers newborns explicitly per CDC.",
   "doses_per_day": [
    1,
    2

@@ -2752,9 +2752,2907 @@
    ],
    "status": "Verified",
    "field_notes": "VETTER A: two FDA-approved labels (Diastat 2005 on accessdata.fda.gov; Navinta generic on DailyMed 2026) agree on 0.2 mg/kg. Both fetches were paraphrased by the fetch tool. max_single 20 mg = largest unit dose (FDA). CONVERTED: \"2-5\" -> max_age 5.99 etc. VETTER B: re-read Diastat label (accessdata 2005, rev 9/05) and Navinta generic (DailyMed, updated 2026-05-28): ages '2 through 5' 0.5, '6 through 11' 0.3, '12 and older' 0.2 mg/kg; round up to next unit dose; 2nd dose 4-12 h; max 5 episodes/month and 1 per 5 days; not recommended under 6 months; not established under 2 years; elderly adjust downward - all match. Added label weight table as a warning and min_weight_kg 14 = first row of the label table (calculator mg, e.g. 14 mg at 70 kg, is below the 15 mg the table gives)."
+  },
+  {
+   "id": "amoxicillin_mild",
+   "name": "Amoxicillin",
+   "alternative_names": [
+    "amoxycillin",
+    "Amoxil",
+    "Alphamox"
+   ],
+   "route": "oral",
+   "indication": "mild infections: ear/nose/throat, skin and urinary infections (US label wording, mild/moderate), children under 40 kg",
+   "dose_mg_per_kg": [
+    6.667,
+    6.667
+   ],
+   "frequency": "every 8 hours (20 mg/kg/day split into 3 doses)",
+   "max_single_dose_mg": null,
+   "max_daily_mg": 6000,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0.25,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": 40,
+   "newborn_ok": false,
+   "adult_dose_mg": 250,
+   "adult_dose": "250 mg every 8 hours (or 500 mg every 12 hours, US label)",
+   "fixed_dose": null,
+   "duration": null,
+   "strengths": [
+    "125 mg/5 mL suspension",
+    "250 mg/5 mL suspension"
+   ],
+   "contraindications": [
+    "Previous severe immediate allergy (anaphylaxis) to a penicillin, cephalosporin or other beta-lactam (Medsafe 4.3)"
+   ],
+   "warnings": [
+    "Babies 12 weeks and under: US label upper dose 30 mg/kg/day split every 12 hours - not this entry."
+   ],
+   "seek_help": [
+    "Swelling of face/lips, wheeze or widespread rash after a dose: stop and get help."
+   ],
+   "sources": [
+    {
+     "source": "DailyMed, Amoxicillin for oral suspension (NuCare repackager label, rev. 3/2015)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5c60cb1c-3baf-3af2-e053-2a91aa0ae208",
+     "quote": "mild/moderate: 25 mg/kg/day in divided doses every 12 hours or 20 mg/kg/day in divided doses every 8 hours; severe and lower respiratory tract: 45 mg/kg/day in divided doses every 12 hours or 40 mg/kg/day in divided doses every 8 hours; Children weighing 40 kg or more should be dosed according to the adult recommendations",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet, Alphamox suspension (rev. 12 Aug 2024)",
+     "url": "https://www.Medsafe.govt.nz/profs/Datasheet/a/Alphamoxsusp.pdf",
+     "quote": "Adults: 250 mg every 8 hours. / 25 mg/kg/day in equally divided doses every 8 hours. / maximum recommended oral dose is 6 g daily [paraphrase]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Same use, child: US label 20 mg/kg/day in 3 doses (or 25/day in 2) vs Medsafe 25 mg/kg/day in 3 doses. Adults agree: 250 mg every 8 h. Main = lower US 8-hourly dose per owner rule; others shown."
+   ],
+   "status": "Provisional",
+   "alternative_doses": [
+    {
+     "label": "US label 12-hourly option",
+     "when": "same use, child over 3 months under 40 kg",
+     "dose_mg_per_kg": [
+      12.5,
+      12.5
+     ],
+     "frequency": "every 12 hours",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": null,
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5c60cb1c-3baf-3af2-e053-2a91aa0ae208",
+     "quote": "25 mg/kg/day in divided doses every 12 hours",
+     "min_age_years": 0.25,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": 40,
+     "covers_outside_main": false
+    },
+    {
+     "label": "Medsafe NZ label",
+     "when": "same use, child under 20 kg",
+     "dose_mg_per_kg": [
+      8.333,
+      8.333
+     ],
+     "frequency": "every 8 hours",
+     "max_single_dose_mg": null,
+     "max_daily_mg": 6000,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": null,
+     "source_url": "https://www.Medsafe.govt.nz/profs/Datasheet/a/Alphamoxsusp.pdf",
+     "quote": "25 mg/kg/day in equally divided doses every 8 hours [paraphrase]",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": 20,
+     "covers_outside_main": false
+    },
+    {
+     "label": "MSF usual dose (page examples: leptospirosis, tonsillitis, H. pylori)",
+     "when": "different scope: MSF gives a usual and a high dose by example disease, not a 'mild infection' category",
+     "dose_mg_per_kg": [
+      25,
+      25
+     ],
+     "frequency": "twice daily",
+     "max_single_dose_mg": 1000,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": null,
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/amoxicillin-oral-16685094.html",
+     "quote": "Usual dosage (e.g. leptospirosis, tonsillitis, infection due to H. pylori): Child 25 mg/kg (max. 1 g) 2 times daily",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": true,
+     "doses_per_day": [
+      2,
+      2
+     ]
+    }
+   ],
+   "field_notes": [
+    "Adult dose 250 mg 8-hourly: two Tier 1 agree (US label, Medsafe). Child per-dose differs -> Provisional.",
+    "6.667 = 20/3 mg/kg (writer arithmetic).",
+    "max_weight_kg 40 and min_age 3 months from US label; Medsafe band edge 20 kg kept in its alternative.",
+    "Vetter B 2026-12-17: MSF usual-dose label corrected: MSF lists pneumonia under its HIGH dose and its otitis guideline uses 30 mg/kg 3 times daily, so neither is a 'usual dose' use."
+   ]
+  },
+  {
+   "id": "amoxicillin_mild_adult",
+   "name": "Amoxicillin",
+   "alternative_names": [
+    "amoxycillin",
+    "Amoxil",
+    "Alphamox"
+   ],
+   "route": "oral",
+   "indication": "mild infections: adults and children 40 kg and over",
+   "dose_mg_per_kg": null,
+   "frequency": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": 40,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 250,
+   "adult_dose": "250 mg every 8 hours (or 500 mg every 12 hours, US label)",
+   "fixed_dose": "40 kg and over and adults: 250 mg every 8 hours, or 500 mg every 12 hours (US label). Medsafe: 250 mg every 8 hours.",
+   "duration": null,
+   "strengths": [
+    "125 mg/5 mL suspension",
+    "250 mg/5 mL suspension"
+   ],
+   "contraindications": [
+    "Previous severe immediate allergy (anaphylaxis) to a penicillin, cephalosporin or other beta-lactam (Medsafe 4.3)"
+   ],
+   "warnings": [
+    "Babies 12 weeks and under: US label upper dose 30 mg/kg/day split every 12 hours - not this entry."
+   ],
+   "seek_help": [
+    "Swelling of face/lips, wheeze or widespread rash after a dose: stop and get help."
+   ],
+   "sources": [
+    {
+     "source": "DailyMed, Amoxicillin for oral suspension (NuCare repackager label, rev. 3/2015)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5c60cb1c-3baf-3af2-e053-2a91aa0ae208",
+     "quote": "mild/moderate: 25 mg/kg/day in divided doses every 12 hours or 20 mg/kg/day in divided doses every 8 hours; severe and lower respiratory tract: 45 mg/kg/day in divided doses every 12 hours or 40 mg/kg/day in divided doses every 8 hours; Children weighing 40 kg or more should be dosed according to the adult recommendations",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet, Alphamox suspension (rev. 12 Aug 2024)",
+     "url": "https://www.Medsafe.govt.nz/profs/Datasheet/a/Alphamoxsusp.pdf",
+     "quote": "Adults: 250 mg every 8 hours. / 25 mg/kg/day in equally divided doses every 8 hours. / maximum recommended oral dose is 6 g daily [paraphrase]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "US label and Medsafe agree on 250 mg every 8 hours; US label also allows 500 mg every 12 hours. MSF usual dose (e.g. tonsillitis) 1 g twice daily - larger, different scope (by example disease)."
+   ],
+   "status": "Verified",
+   "alternative_doses": [],
+   "field_notes": [
+    "Vetter A 2026-12-17: separate adult/heavier band entry added because the calculator refused adults (child entry's max weight/age) although the sources give an adult dose; numbers copied from quotes already in the child entry."
+   ]
+  },
+  {
+   "id": "amoxicillin_severe",
+   "name": "Amoxicillin",
+   "alternative_names": [
+    "amoxycillin"
+   ],
+   "route": "oral",
+   "indication": "pneumonia and severe infections: lower respiratory tract, children under 40 kg",
+   "dose_mg_per_kg": [
+    13.333,
+    13.333
+   ],
+   "frequency": "every 8 hours (40 mg/kg/day split into 3 doses)",
+   "max_single_dose_mg": null,
+   "max_daily_mg": 6000,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0.25,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": 40,
+   "newborn_ok": false,
+   "adult_dose_mg": 500,
+   "adult_dose": "500 mg every 8 hours (or 875 mg every 12 hours, US label)",
+   "fixed_dose": null,
+   "duration": null,
+   "strengths": [
+    "125 mg/5 mL",
+    "250 mg/5 mL suspension"
+   ],
+   "contraindications": [
+    "Previous severe immediate allergy (anaphylaxis) to a penicillin, cephalosporin or other beta-lactam (Medsafe 4.3)"
+   ],
+   "warnings": [
+    "Four sources, four child doses per day: US label 40 (in 3 doses) or 45 (in 2), Medsafe 50, Solomon Islands STM 80, MSF 90 mg/kg/day (30 mg/kg 3 times daily). All shown."
+   ],
+   "seek_help": [
+    "Infant <1 yr: breathing rate >70/min, grunting, pauses in breathing, feeding < 2/3 normal. Child >1 yr: breathing rate >50/min, grunting, dehydration. Blue lips. (HSE pneumonia guideline red flags, v2.0 Jun 2026; not a dose source)"
+   ],
+   "sources": [
+    {
+     "source": "DailyMed, Amoxicillin for oral suspension (NuCare repackager label, rev. 3/2015)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5c60cb1c-3baf-3af2-e053-2a91aa0ae208",
+     "quote": "mild/moderate: 25 mg/kg/day in divided doses every 12 hours or 20 mg/kg/day in divided doses every 8 hours; severe and lower respiratory tract: 45 mg/kg/day in divided doses every 12 hours or 40 mg/kg/day in divided doses every 8 hours; Children weighing 40 kg or more should be dosed according to the adult recommendations",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet, Alphamox suspension (rev. 12 Aug 2024)",
+     "url": "https://www.Medsafe.govt.nz/profs/Datasheet/a/Alphamoxsusp.pdf",
+     "quote": "Lower respiratory tract infections: Adults: 500 mg every 8 hours ... children under 20 kg 50 mg/kg/day divided every 8 hours [paraphrase]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed. 2017 (hosted by UNICEF Pacific)",
+     "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "Amoxycillin 40mg/kg (max 1g) orally every 12 hours for 7 days (p.88, mild pneumonia)",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Clinical guidelines, Pneumonia in children under 5 years of age",
+     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/pneumonia-in-children-under-5-years-of-age-16689531.html",
+     "quote": "From 2 months to 5 years, no signs of severity: amoxicillin PO: 30 mg/kg 3 times daily for 5 days. Under 2 months: admit, treat as severe [vetter B, fetched excerpt]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Clinical guidelines, Pneumonia in children over 5 years and adults",
+     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/pneumonia-in-children-over-5-years-and-adults-16689537.html",
+     "quote": "30 mg/kg 3 times daily (max. 3 g daily) for 5 days / Adults: 1 g 3 times daily for 5 days [vetter B, fetched excerpt]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Essential Drugs, AMOXICILLIN oral",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/amoxicillin-oral-16685094.html",
+     "quote": "Usual dosage (e.g. leptospirosis, tonsillitis, infection due to H. pylori): Child 25 mg/kg (max. 1 g) 2 times daily; Adult 1 g 2 times daily. High dosage (e.g. pneumonia, typhoid fever, resistant pneumococcal infections, cutaneous anthrax): Child 30 mg/kg (max. 1 g) 3 times daily; Adult 1 g 3 times daily. Duration: otitis media, bronchitis, pneumonia 5 days [vetter B, fetched excerpts]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "OWNER DECISION 2026-12-17 11:50: lowest source dose (US label 40-45 mg/kg/day) is MAIN; others shown as alternatives. The decision named 'Medsafe/MSF 50'; vetter B found MSF pneumonia = 90 mg/kg/day (30 mg/kg 3 times daily) - MSF 50 was its usual dose, not its pneumonia dose. Medsafe 50 not re-opened by vetter B. Main unchanged (US label).",
+    "Same use (pneumonia/lower respiratory): US label 40 mg/kg/day in 3 doses (or 45 in 2); Medsafe 50/day in 3 (under 20 kg); Solomon Islands STM 80/day in 2 (max 1 g/dose, 7 days); MSF 90/day in 3 (30 mg/kg, max 1 g/dose and 3 g/day, 5 days, from 2 months). Adults: US label and Medsafe 500 mg every 8 h; MSF 1 g 3 times daily. Main = lowest (US label) per owner rule."
+   ],
+   "status": "Provisional",
+   "alternative_doses": [
+    {
+     "label": "US label 12-hourly option",
+     "when": "same use, child over 3 months under 40 kg",
+     "dose_mg_per_kg": [
+      22.5,
+      22.5
+     ],
+     "frequency": "every 12 hours",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": null,
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5c60cb1c-3baf-3af2-e053-2a91aa0ae208",
+     "quote": "45 mg/kg/day in divided doses every 12 hours",
+     "min_age_years": 0.25,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": 40,
+     "covers_outside_main": false
+    },
+    {
+     "label": "Medsafe NZ label",
+     "when": "same use, child under 20 kg",
+     "dose_mg_per_kg": [
+      16.667,
+      16.667
+     ],
+     "frequency": "every 8 hours",
+     "max_single_dose_mg": null,
+     "max_daily_mg": 6000,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": null,
+     "source_url": "https://www.Medsafe.govt.nz/profs/Datasheet/a/Alphamoxsusp.pdf",
+     "quote": "children under 20 kg 50 mg/kg/day divided every 8 hours [paraphrase]",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": 20,
+     "covers_outside_main": false
+    },
+    {
+     "label": "MSF pneumonia without signs of severity (MSF 'high dosage')",
+     "when": "pneumonia without signs of severity, child 2 months and over, 5 days (MSF clinical guidelines)",
+     "dose_mg_per_kg": [
+      30,
+      30
+     ],
+     "frequency": "3 times daily",
+     "max_single_dose_mg": 1000,
+     "max_daily_mg": 3000,
+     "max_daily_mg_per_kg": null,
+     "duration": "5 days",
+     "fixed_dose": null,
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/CG/english/pneumonia-in-children-under-5-years-of-age-16689531.html",
+     "quote": "amoxicillin PO: 30 mg/kg 3 times daily for 5 days (2 months to 5 years) / over 5: 30 mg/kg 3 times daily (max. 3 g daily) for 5 days / measles appendix: 30 mg/kg (max. 1 g), 3 times daily, 5 days",
+     "min_age_years": 0.167,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": true,
+     "doses_per_day": [
+      3,
+      3
+     ]
+    },
+    {
+     "label": "Solomon Islands STM pneumonia dose",
+     "when": "mild pneumonia in children 2 months and over",
+     "dose_mg_per_kg": [
+      40,
+      40
+     ],
+     "frequency": "every 12 hours",
+     "max_single_dose_mg": 1000,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": "7 days",
+     "fixed_dose": null,
+     "source_url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "Amoxycillin 40mg/kg (max 1g) orally every 12 hours for 7 days",
+     "min_age_years": 0.167,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": true
+    }
+   ],
+   "field_notes": [
+    "Adult 500 mg 8-hourly: two Tier 1 agree. Child dose: no two sources agree -> Provisional.",
+    "13.333 = 40/3 (writer arithmetic).",
+    "Vetter A: STM mild-pneumonia dose is for children 2 months and over (STM text) -> alt min_age 0.167 (= 2 months, vetter arithmetic). Main max_daily_mg 6000 comes from Medsafe (US label gives no child daily cap).",
+    "Vetter B 2026-12-17: previous MSF alternatives were wrong: 'usual 25 mg/kg twice daily for pneumonia' is not MSF's pneumonia dose. MSF pneumonia = 30 mg/kg 3 times daily, 5 days, from 2 months (MSF clinical guidelines + Essential Drugs 'high dosage (e.g. pneumonia...)'). Alternative max 1 g/dose (measles appendix and Essential Drugs) and 3 g/day (MSF over-5 page); min age 0.167 = 2 months (vetter arithmetic).",
+    "Vetter B 2026-12-17: owner decision applied (US label main). Owner informed that MSF's pneumonia figure is 90, not 50, mg/kg/day."
+   ]
+  },
+  {
+   "id": "amoxicillin_severe_adult",
+   "name": "Amoxicillin",
+   "alternative_names": [
+    "amoxycillin"
+   ],
+   "route": "oral",
+   "indication": "pneumonia and severe infections: adults and children 40 kg and over",
+   "dose_mg_per_kg": null,
+   "frequency": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": 40,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 500,
+   "adult_dose": "500 mg every 8 hours (or 875 mg every 12 hours, US label)",
+   "fixed_dose": "40 kg and over and adults: 500 mg every 8 hours, or 875 mg every 12 hours (US label). Medsafe lower respiratory tract: 500 mg every 8 hours.",
+   "duration": null,
+   "strengths": [
+    "125 mg/5 mL",
+    "250 mg/5 mL suspension"
+   ],
+   "contraindications": [
+    "Previous severe immediate allergy (anaphylaxis) to a penicillin, cephalosporin or other beta-lactam (Medsafe 4.3)"
+   ],
+   "warnings": [
+    "Four sources, four child doses per day: US label 40 (in 3 doses) or 45 (in 2), Medsafe 50, MSF 50 (high 90), Solomon Islands STM 80 mg/kg/day. All shown."
+   ],
+   "seek_help": [
+    "Infant <1 yr: breathing rate >70/min, grunting, pauses in breathing, feeding < 2/3 normal. Child >1 yr: breathing rate >50/min, grunting, dehydration. Blue lips. (HSE pneumonia guideline red flags, v2.0 Jun 2026; not a dose source)"
+   ],
+   "sources": [
+    {
+     "source": "DailyMed, Amoxicillin for oral suspension (NuCare repackager label, rev. 3/2015)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5c60cb1c-3baf-3af2-e053-2a91aa0ae208",
+     "quote": "mild/moderate: 25 mg/kg/day in divided doses every 12 hours or 20 mg/kg/day in divided doses every 8 hours; severe and lower respiratory tract: 45 mg/kg/day in divided doses every 12 hours or 40 mg/kg/day in divided doses every 8 hours; Children weighing 40 kg or more should be dosed according to the adult recommendations",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet, Alphamox suspension (rev. 12 Aug 2024)",
+     "url": "https://www.Medsafe.govt.nz/profs/Datasheet/a/Alphamoxsusp.pdf",
+     "quote": "Lower respiratory tract infections: Adults: 500 mg every 8 hours ... children under 20 kg 50 mg/kg/day divided every 8 hours [paraphrase]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Clinical guidelines, Pneumonia in children over 5 years and adults",
+     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/pneumonia-in-children-over-5-years-and-adults-16689537.html",
+     "quote": "Adults: 1 g 3 times daily for 5 days [vetter B, fetched excerpt]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "US label and Medsafe agree on 500 mg every 8 hours. MSF pneumonia: 1 g 3 times daily for 5 days - alternative, larger."
+   ],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "MSF pneumonia without signs of severity, adult",
+     "when": "pneumonia, 5 days",
+     "dose_mg_per_kg": null,
+     "frequency": "3 times daily",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": "5 days",
+     "fixed_dose": "1 g 3 times daily",
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/CG/english/pneumonia-in-children-over-5-years-and-adults-16689537.html",
+     "quote": "Adults: 1 g 3 times daily for 5 days",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": 40,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": [
+    "Vetter A 2026-12-17: separate adult/heavier band entry added because the calculator refused adults (child entry's max weight/age) although the sources give an adult dose; numbers copied from quotes already in the child entry.",
+    "Vetter B 2026-12-17: MSF adult alternative corrected: '1 g twice daily (usual)' is not MSF's pneumonia dose; MSF pneumonia adult = 1 g 3 times daily, 5 days."
+   ]
+  },
+  {
+   "id": "amoxicillin_ear",
+   "name": "Amoxicillin",
+   "alternative_names": [
+    "amoxycillin"
+   ],
+   "route": "oral",
+   "indication": "ear infection (acute otitis media) in children",
+   "dose_mg_per_kg": [
+    30,
+    30
+   ],
+   "frequency": "3 times daily",
+   "max_single_dose_mg": 1000,
+   "max_daily_mg": 3000,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 1000,
+   "adult_dose": "1 g 3 times daily for 5 days (MSF)",
+   "fixed_dose": null,
+   "duration": "5 days (MSF)",
+   "strengths": [
+    "125 mg/5 mL",
+    "250 mg/5 mL suspension"
+   ],
+   "contraindications": [
+    "Previous severe immediate allergy (anaphylaxis) to a penicillin, cephalosporin or other beta-lactam (Medsafe 4.3)"
+   ],
+   "warnings": [
+    "MSF gives antibiotics for ear infection to children under 2 years, children with severe signs (vomiting, fever over 39 C, severe pain) or at risk (malnutrition, immunodeficiency, ear malformation); if another child can be re-examined in 48-72 hours, MSF prefers to delay antibiotics.",
+    "Medsafe Alphamox label gives no ear-infection dose and says amoxicillin is not suitable for severe ear/nose/throat infections unless the germ is known to be susceptible."
+   ],
+   "seek_help": [
+    "Fever and/or ear pain still there after 48 hours of antibiotics: MSF calls this failure and switches to amoxicillin-clavulanate (STM: after 72 hours)."
+   ],
+   "sources": [
+    {
+     "source": "MSF Clinical guidelines, Acute otitis media (AOM)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/acute-otitis-media-aom-16689234.html",
+     "quote": "amoxicillin PO for 5 days / Children: 30 mg/kg 3 times daily (max. 3 g daily) / Adults: 1 g 3 times daily [vetter B, fetched excerpt]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Measles epidemic guide, Appendix 13 Case management",
+     "url": "https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-13-case-management-32408224.html",
+     "quote": "Amoxicillin PO: 30 mg/kg 3 times daily for 5 days (otitis, complicated case) [vetter B, fetched excerpt]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "DailyMed, Amoxicillin for oral suspension (NuCare repackager label, rev. 3/2015)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5c60cb1c-3baf-3af2-e053-2a91aa0ae208",
+     "quote": "mild/moderate: 25 mg/kg/day in divided doses every 12 hours or 20 mg/kg/day in divided doses every 8 hours; severe and lower respiratory tract: 45 mg/kg/day in divided doses every 12 hours or 40 mg/kg/day in divided doses every 8 hours; Children weighing 40 kg or more should be dosed according to the adult recommendations",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed. 2017 (hosted by UNICEF Pacific)",
+     "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "Without perforation, 40 mg/kg (max 1 g) orally every 12 hours for 5 days ... With perforation ... for 14 days (p.83) [paraphrase]",
+     "tier": 2,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "OWNER DECISION 2026-12-17 11:50: MSF otitis media dose is MAIN because MSF is the only source naming otitis; US label ENT row and STM are alternatives. The decision was worded with '25 mg/kg twice daily'; vetter B found MSF's otitis guideline gives 30 mg/kg 3 times daily (max 3 g/day), 5 days - the 25 mg/kg twice-daily figure is MSF's 'usual dose', which MSF does not tie to otitis. Main = MSF otitis numbers as read; OWNER TO RE-CONFIRM.",
+    "MSF names acute otitis media: 30 mg/kg 3 times daily (90/day, max 3 g/day), 5 days. Solomon Islands STM: 40 mg/kg twice daily (80/day, max 1 g/dose). US label gives only a combined 'ear/nose/throat' category: 25/day (mild) or 45/day (severe) in 2 doses. Treated as different scope (label category vs named disease): main = MSF (names otitis); label and STM shown. Owner may decide."
+   ],
+   "status": "Provisional",
+   "alternative_doses": [
+    {
+     "label": "US label ear/nose/throat, mild/moderate",
+     "when": "label groups ear, nose and throat infections together (not otitis-specific)",
+     "dose_mg_per_kg": [
+      12.5,
+      12.5
+     ],
+     "frequency": "every 12 hours",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": null,
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5c60cb1c-3baf-3af2-e053-2a91aa0ae208",
+     "quote": "25 mg/kg/day in divided doses every 12 hours",
+     "min_age_years": 0.25,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": 40,
+     "covers_outside_main": false
+    },
+    {
+     "label": "US label ear/nose/throat, severe",
+     "when": "label groups ear, nose and throat infections together (not otitis-specific)",
+     "dose_mg_per_kg": [
+      22.5,
+      22.5
+     ],
+     "frequency": "every 12 hours",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": null,
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5c60cb1c-3baf-3af2-e053-2a91aa0ae208",
+     "quote": "45 mg/kg/day in divided doses every 12 hours",
+     "min_age_years": 0.25,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": 40,
+     "covers_outside_main": false
+    },
+    {
+     "label": "Solomon Islands STM",
+     "when": "ear infection, 5 days (14 if eardrum perforated)",
+     "dose_mg_per_kg": [
+      40,
+      40
+     ],
+     "frequency": "every 12 hours",
+     "max_single_dose_mg": 1000,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": "5 days (14 days if eardrum perforated)",
+     "fixed_dose": null,
+     "source_url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "Without perforation, 40 mg/kg (max 1 g) orally every 12 hours for 5 days ... With perforation ... for 14 days (p.83) [paraphrase]",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": [
+    "Single Tier 1 organisation (MSF, two documents) for the otitis-specific dose -> Provisional.",
+    "Owner question: is the US label's 'ear/nose/throat' the same use as otitis media? If yes, the stricter label dose (25 mg/kg/day) would become main.",
+    "Vetter B 2026-12-17: main dose corrected from 25 mg/kg twice daily (MSF 'usual dose', which MSF does not tie to otitis) to MSF otitis guideline 30 mg/kg 3 times daily, max 3 g daily; adult 1 g 3 times daily. max_single 1000 = 3 g/day / 3 doses (vetter arithmetic) = MSF adult 1 g and MSF 'max. 1 g' per dose.",
+    "Vetter B 2026-12-17: owner decision applied by its rule (MSF-named otitis dose = main) with the numbers actually on the MSF otitis page; owner re-confirmation requested."
+   ],
+   "doses_per_day": [
+    3,
+    3
+   ]
+  },
+  {
+   "id": "amoxicillin_clavulanate_bites",
+   "name": "Amoxicillin-clavulanate",
+   "alternative_names": [
+    "co-amoxiclav",
+    "Augmentin"
+   ],
+   "route": "oral",
+   "indication": "animal bites: treatment or prophylaxis when antibiotics are clearly indicated (MSF)",
+   "dose_mg_per_kg": [
+    25,
+    25
+   ],
+   "frequency": "twice daily (dose as amoxicillin)",
+   "max_single_dose_mg": 1000,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": 40,
+   "newborn_ok": false,
+   "adult_dose_mg": 875,
+   "adult_dose": "40 kg and over: 875/125 mg twice daily (7:1), or two 500/62.5 mg tablets twice daily (8:1)",
+   "fixed_dose": null,
+   "duration": "prevention (clean wound that meets MSF criteria) 5 to 7 days; treatment of infected bite 7 days (local, not severe) or 14 days (severe local or generalised) (MSF rabies guideline)",
+   "strengths": [
+    "125/31.25 mg per 5 mL",
+    "250/62.5 mg per 5 mL",
+    "500/125 mg tablet"
+   ],
+   "contraindications": [
+    "Allergy to beta-lactams (penicillins, cephalosporins)",
+    "Previous Augmentin-associated jaundice/liver problems"
+   ],
+   "warnings": [
+    "Doses are expressed as amoxicillin.",
+    "Clavulanic acid must not exceed 12.5 mg/kg/day or 375 mg/day (MSF); pick a formulation (7:1 or 8:1) that keeps it under.",
+    "Jaundice/cholestatic hepatitis with courses over 10-15 days (MSF).",
+    "MSF: no preventive antibiotic for a bite wound more than 24-48 hours old that is not infected."
+   ],
+   "seek_help": [
+    "Bite on hand/face/joint, deep puncture, spreading redness, fever: get help. Rabies risk is a separate decision (not covered here)."
+   ],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs, AMOXICILLIN/CLAVULANIC acid = CO-AMOXICLAV oral",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/amoxicillin-clavulanic-acid-co-amoxiclav-oral-16685119.html",
+     "quote": "Indications: animal bites... Dosage (amoxicillin): child < 40 kg: 25 mg/kg 2 times daily; >= 40 kg and adult: 875/125 mg 2 times daily (7:1) or 2 x 500/62.5 mg 2 times daily (8:1). Animal bites: 5 to 7 days [paraphrase]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet, Augmentin (v14.0, rev. 19 Nov 2025)",
+     "url": "https://www.Medsafe.govt.nz/profs/Datasheet/a/Augmentintabsusp.pdf",
+     "quote": "20/5 to 40/10 mg/kg/day given as 3 divided doses ... recommended for infections such as skin and soft tissue",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Clinical guidelines, Rabies (bite wound antibiotics)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/rabies-16689982.html",
+     "quote": "same dose for treatment and prophylaxis: children under 40 kg 25 mg/kg twice daily; 40 kg and over and adults 8:1 2000 mg daily or 7:1 1750 mg daily. Treatment 7 days (local non-severe) or 14 days (severe/generalised); prophylaxis 5 to 7 days; none for wounds over 24-48 hours old [vetter B, fetched excerpt]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "MSF bite dose 25 mg/kg twice daily (50 mg/kg/day) vs Medsafe skin/soft-tissue 20-40 mg/kg/day in 3 doses (bites not named on label). Different scope: main = MSF (names bites)."
+   ],
+   "status": "Provisional",
+   "alternative_doses": [
+    {
+     "label": "Medsafe label skin and soft-tissue dose (bites not named)",
+     "when": "child under 40 kg, skin/soft-tissue infection",
+     "dose_mg_per_kg": [
+      6.667,
+      13.333
+     ],
+     "frequency": "every 8 hours (20-40 mg/kg/day amoxicillin in 3 doses)",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": null,
+     "source_url": "https://www.Medsafe.govt.nz/profs/Datasheet/a/Augmentintabsusp.pdf",
+     "quote": "20/5 to 40/10 mg/kg/day given as 3 divided doses",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": 40,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": [
+    "Only MSF names bites -> single source -> Provisional.",
+    "max_single_dose_mg 1000 = writer adaptation from MSF adult 2 x 500 mg twice daily (25 mg/kg x 40 kg = 1000).",
+    "max_weight_kg 40 from MSF 'child < 40 kg'.",
+    "Vetter A: Medsafe alternative max_single_dose_mg 500 removed - not on the label for children under 40 kg (unlabelled writer cap that could under-dose children over 25 kg).",
+    "Vetter B 2026-12-17: durations re-read on MSF rabies guideline: 5-7 days is prevention only; infected bites 7 or 14 days. Still MSF-only (two MSF documents) -> Provisional."
+   ],
+   "doses_per_day": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "amoxicillin_clavulanate_bites_adult",
+   "name": "Amoxicillin-clavulanate",
+   "alternative_names": [
+    "co-amoxiclav",
+    "Augmentin"
+   ],
+   "route": "oral",
+   "indication": "animal bites: 40 kg and over and adults",
+   "dose_mg_per_kg": null,
+   "frequency": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": 40,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 875,
+   "adult_dose": "40 kg and over: 875/125 mg twice daily (7:1), or two 500/62.5 mg tablets twice daily (8:1)",
+   "fixed_dose": "40 kg and over and adults: 875/125 mg twice daily (7:1 tablets), or two 500/62.5 mg tablets twice daily (8:1) (MSF). Clavulanic acid max 375 mg/day.",
+   "duration": "prevention (clean wound that meets MSF criteria) 5 to 7 days; treatment of infected bite 7 days (local, not severe) or 14 days (severe local or generalised) (MSF rabies guideline)",
+   "strengths": [
+    "125/31.25 mg per 5 mL",
+    "250/62.5 mg per 5 mL",
+    "500/125 mg tablet"
+   ],
+   "contraindications": [
+    "Allergy to beta-lactams (penicillins, cephalosporins)",
+    "Previous Augmentin-associated jaundice/liver problems"
+   ],
+   "warnings": [
+    "Doses are expressed as amoxicillin.",
+    "Clavulanic acid must not exceed 12.5 mg/kg/day or 375 mg/day (MSF); pick a formulation (7:1 or 8:1) that keeps it under.",
+    "Jaundice/cholestatic hepatitis with courses over 10-15 days (MSF).",
+    "MSF: no preventive antibiotic for a bite wound more than 24-48 hours old that is not infected."
+   ],
+   "seek_help": [
+    "Bite on hand/face/joint, deep puncture, spreading redness, fever: get help. Rabies risk is a separate decision (not covered here)."
+   ],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs, AMOXICILLIN/CLAVULANIC acid = CO-AMOXICLAV oral",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/amoxicillin-clavulanic-acid-co-amoxiclav-oral-16685119.html",
+     "quote": "Indications: animal bites... Dosage (amoxicillin): child < 40 kg: 25 mg/kg 2 times daily; >= 40 kg and adult: 875/125 mg 2 times daily (7:1) or 2 x 500/62.5 mg 2 times daily (8:1). Animal bites: 5 to 7 days [paraphrase]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Clinical guidelines, Rabies (bite wound antibiotics)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/rabies-16689982.html",
+     "quote": "same dose for treatment and prophylaxis: children under 40 kg 25 mg/kg twice daily; 40 kg and over and adults 8:1 2000 mg daily or 7:1 1750 mg daily. Treatment 7 days (local non-severe) or 14 days (severe/generalised); prophylaxis 5 to 7 days; none for wounds over 24-48 hours old [vetter B, fetched excerpt]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Only MSF gives this adult dose for this use (Medsafe adult: 'one tablet twice daily' mild-moderate, strength not read) -> Provisional."
+   ],
+   "status": "Provisional",
+   "alternative_doses": [],
+   "field_notes": [
+    "Vetter A 2026-12-17: separate adult/heavier band entry added because the calculator refused adults (child entry's max weight/age) although the sources give an adult dose; numbers copied from quotes already in the child entry.",
+    "Vetter B 2026-12-17: durations re-read on MSF rabies guideline: 5-7 days is prevention only; infected bites 7 or 14 days. Still MSF-only (two MSF documents) -> Provisional."
+   ]
+  },
+  {
+   "id": "amoxicillin_clavulanate_ear_sinus",
+   "name": "Amoxicillin-clavulanate",
+   "alternative_names": [
+    "co-amoxiclav",
+    "Augmentin"
+   ],
+   "route": "oral",
+   "indication": "second-line ear infection and sinusitis after high-dose amoxicillin failed: children under 40 kg",
+   "dose_mg_per_kg": [
+    25,
+    25
+   ],
+   "frequency": "twice daily (dose as amoxicillin)",
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": 40,
+   "newborn_ok": false,
+   "adult_dose_mg": 875,
+   "adult_dose": "40 kg and over: 875/125 mg twice daily (7:1), or two 500/62.5 mg tablets twice daily (8:1) (MSF)",
+   "fixed_dose": null,
+   "duration": "otitis 5 days; sinusitis 7 to 10 days (MSF)",
+   "strengths": [
+    "125/31.25 mg per 5 mL",
+    "250/62.5 mg per 5 mL",
+    "500/125 mg tablet"
+   ],
+   "contraindications": [
+    "Allergy to beta-lactams",
+    "Previous Augmentin-associated jaundice/liver problems"
+   ],
+   "warnings": [
+    "Label: no clinical data for doses above 40/10 mg/kg/day in children under 2 years.",
+    "Doses are amoxicillin/clavulanate.",
+    "Clavulanic acid max 12.5 mg/kg/day or 375 mg/day (MSF)."
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs, AMOXICILLIN/CLAVULANIC acid = CO-AMOXICLAV oral",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/amoxicillin-clavulanic-acid-co-amoxiclav-oral-16685119.html",
+     "quote": "Indications: animal bites... Dosage (amoxicillin): child < 40 kg: 25 mg/kg 2 times daily; >= 40 kg and adult: 875/125 mg 2 times daily (7:1) or 2 x 500/62.5 mg 2 times daily (8:1). Animal bites: 5 to 7 days [paraphrase]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet, Augmentin (v14.0, rev. 19 Nov 2025)",
+     "url": "https://www.Medsafe.govt.nz/profs/Datasheet/a/Augmentintabsusp.pdf",
+     "quote": "40/10 to 60/15 mg/kg/day given as 3 divided doses ... recommended for infections such as otitis media, sinusitis",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed. 2017 (hosted by UNICEF Pacific)",
+     "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "Amoxicillin-clavulanate 25 mg/kg every 12 hours (otitis media, no response at 72 h, p.83) [paraphrase]",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Clinical guidelines, Acute otitis media (AOM)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/acute-otitis-media-aom-16689234.html",
+     "quote": "second-line treatment, in the case of treatment failure (persistence of fever and/or ear pain after 48 hours of antibiotic treatment): Children < 40 kg: 25 mg/kg 2 times daily; 8:1 2000 mg daily; 7:1 1750 mg daily; PO for 5 days [vetter B, fetched excerpt]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "MSF and Solomon Islands STM agree: 25 mg/kg every 12 h. Medsafe label 40-60 mg/kg/day in 3 doses shown as alternative."
+   ],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "Medsafe NZ label",
+     "when": "same use, child under 40 kg",
+     "dose_mg_per_kg": [
+      13.333,
+      20.0
+     ],
+     "frequency": "every 8 hours",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": null,
+     "source_url": "https://www.Medsafe.govt.nz/profs/Datasheet/a/Augmentintabsusp.pdf",
+     "quote": "40/10 to 60/15 mg/kg/day in 3 divided doses [paraphrase of previous staging]",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": 40,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": [
+    "Verified: MSF (Tier 1) + STM (Tier 2) agree on 25 mg/kg twice daily; STM quote is a paraphrase -> re-check STM PDF at vetting.",
+    "max_weight_kg 40 per MSF and label 'under 40 kg'.",
+    "Vetter A: Medsafe alternative max_single_dose_mg 500 removed - not on the label for children under 40 kg (unlabelled writer cap that could under-dose children over 25 kg).",
+    "Vetter B 2026-12-17: MSF AOM guideline agrees: 25 mg/kg twice daily under 40 kg, 875/125 or 2 x 500/62.5 twice daily from 40 kg, 5 days for otitis; failure = fever/ear pain after 48 h."
+   ],
+   "doses_per_day": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "amoxicillin_clavulanate_ear_sinus_adult",
+   "name": "Amoxicillin-clavulanate",
+   "alternative_names": [
+    "co-amoxiclav",
+    "Augmentin"
+   ],
+   "route": "oral",
+   "indication": "second-line ear infection and sinusitis after high-dose amoxicillin failed: 40 kg and over and adults",
+   "dose_mg_per_kg": null,
+   "frequency": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": 40,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 875,
+   "adult_dose": "40 kg and over: 875/125 mg twice daily (7:1), or two 500/62.5 mg tablets twice daily (8:1) (MSF)",
+   "fixed_dose": "40 kg and over and adults: 875/125 mg twice daily (7:1 tablets), or two 500/62.5 mg tablets twice daily (8:1) (MSF). Clavulanic acid max 375 mg/day.",
+   "duration": "otitis 5 days; sinusitis 7 to 10 days (MSF)",
+   "strengths": [
+    "125/31.25 mg per 5 mL",
+    "250/62.5 mg per 5 mL",
+    "500/125 mg tablet"
+   ],
+   "contraindications": [
+    "Allergy to beta-lactams",
+    "Previous Augmentin-associated jaundice/liver problems"
+   ],
+   "warnings": [
+    "Label: no clinical data for doses above 40/10 mg/kg/day in children under 2 years.",
+    "Doses are amoxicillin/clavulanate.",
+    "Clavulanic acid max 12.5 mg/kg/day or 375 mg/day (MSF)."
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs, AMOXICILLIN/CLAVULANIC acid = CO-AMOXICLAV oral",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/amoxicillin-clavulanic-acid-co-amoxiclav-oral-16685119.html",
+     "quote": "Indications: animal bites... Dosage (amoxicillin): child < 40 kg: 25 mg/kg 2 times daily; >= 40 kg and adult: 875/125 mg 2 times daily (7:1) or 2 x 500/62.5 mg 2 times daily (8:1). Animal bites: 5 to 7 days [paraphrase]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Clinical guidelines, Acute otitis media (AOM)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/acute-otitis-media-aom-16689234.html",
+     "quote": "second-line treatment, in the case of treatment failure (persistence of fever and/or ear pain after 48 hours of antibiotic treatment): Children < 40 kg: 25 mg/kg 2 times daily; 8:1 2000 mg daily; 7:1 1750 mg daily; PO for 5 days [vetter B, fetched excerpt]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Only MSF gives this adult dose for this use (Medsafe adult: 'one tablet twice daily' mild-moderate, strength not read) -> Provisional."
+   ],
+   "status": "Provisional",
+   "alternative_doses": [],
+   "field_notes": [
+    "Vetter A 2026-12-17: separate adult/heavier band entry added because the calculator refused adults (child entry's max weight/age) although the sources give an adult dose; numbers copied from quotes already in the child entry.",
+    "Vetter B 2026-12-17: MSF AOM guideline agrees: 25 mg/kg twice daily under 40 kg, 875/125 or 2 x 500/62.5 twice daily from 40 kg, 5 days for otitis; failure = fever/ear pain after 48 h."
+   ]
+  },
+  {
+   "id": "cefalexin_skin",
+   "name": "Cefalexin",
+   "alternative_names": [
+    "cephalexin",
+    "Keflex"
+   ],
+   "route": "oral",
+   "indication": "skin infection: impetigo, cellulitis, skin-structure, child 1 month to under 12 years",
+   "dose_mg_per_kg": [
+    12.5,
+    25.0
+   ],
+   "frequency": "twice daily (25-50 mg/kg/day)",
+   "max_single_dose_mg": null,
+   "max_daily_mg": 4000,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0.083,
+   "max_age_years": 11.99,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 500,
+   "adult_dose": "12 years and over (MSF band) and adults: 500 mg every 12 hours (US label: adults and 15 years+; Medsafe: 12-hourly option for skin); MSF gives 1 g twice daily",
+   "fixed_dose": null,
+   "duration": "impetigo/furuncle 7 days; erysipelas/cellulitis 7-10 days (MSF); strep at least 10 days (labels)",
+   "strengths": [
+    "125 mg/5 mL",
+    "250 mg/5 mL suspension",
+    "250 mg and 500 mg capsules (HSE)"
+   ],
+   "contraindications": [
+    "Previous major allergy/anaphylaxis to a cephalosporin or penicillin"
+   ],
+   "warnings": [
+    "Severe infections: label says dose may be doubled (no child max given). HSE maximum: 17 mg/kg per dose 3 times daily."
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs, CEFALEXIN oral (last updated Jan 2024)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/cefalexin-oral-16683247.html",
+     "quote": "Child 1 month to < 12 years: 12.5 to 25 mg/kg 2 times daily; >= 12 years and adult: 1 g 2 times daily [paraphrase]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "DailyMed, Cephalexin for oral suspension (A-S Medication/Lupin, rev. 4/2023)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a24b6e5-6f13-44b4-93f4-47c86945cad2",
+     "quote": "Pediatric: usual total daily dose 25 to 50 mg/kg in equal divided doses; adults 500 mg every 12 hours may be given; up to 4 g daily [paraphrase]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet, cefalexin suspension (rev. 19 Jul 2024)",
+     "url": "https://www.medsafe.govt.nz/Profs/datasheet/c/cefalexinsusp.pdf",
+     "quote": "The usual recommended daily dosage for children is 25 to 50 mg/kg in divided doses. / The adult dosage ranges from 1 to 4 g daily",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "HSE Ireland paediatric dosing table, cefalexin (date not on page)",
+     "url": "https://www.hse.ie/eng/services/list/2/gp/antibiotic-prescribing/prescribing-for-children/prescribing-files/cefalexin.pdf",
+     "quote": "17mg/kg/per dose to be given 3 times daily (maximum, ages 1 month-11 years)",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Child: MSF 12.5-25 mg/kg twice daily, US label and Medsafe 25-50 mg/kg/day divided -> agree on daily total.",
+    "Adult: US label/Medsafe 500 mg every 12 h vs MSF 1 g twice daily; main = lower.",
+    "HSE table (no indication stated) caps at 17 mg/kg per dose 3 times daily (~51 mg/kg/day); 12-17 yrs 500 mg 3 times daily, max 1 g 4 times daily. Medsafe adult max 4 g/day. Limits shown both.",
+    "US label min age 1 year; MSF from 1 month (newborn dose also MSF only)."
+   ],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "HSE age-band dosing",
+     "when": "1 month-11 years",
+     "dose_mg_per_kg": null,
+     "frequency": "3 times daily",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "1-11 months 75-125 mg; 1-4 yrs 125 mg; 5-11 yrs 250 mg per dose 3 times daily; max 17 mg/kg/dose",
+     "source_url": "https://www.hse.ie/eng/services/list/2/gp/antibiotic-prescribing/prescribing-for-children/prescribing-files/cefalexin.pdf",
+     "quote": "17mg/kg/per dose to be given 3 times daily",
+     "min_age_years": 0.083,
+     "max_age_years": 11.99,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false,
+     "doses_per_day": [
+      3,
+      3
+     ]
+    },
+    {
+     "label": "MSF newborn dose",
+     "when": "newborn under 1 month (MSF only)",
+     "dose_mg_per_kg": [
+      25,
+      25
+     ],
+     "frequency": "2 times daily (<7 days) or 3 times daily (7-28 days)",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": null,
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/cefalexin-oral-16683247.html",
+     "quote": "Neonate < 7 days: 25 mg/kg 2 times daily; 7 to 28 days: 25 mg/kg 3 times daily [paraphrase]",
+     "min_age_years": 0,
+     "max_age_years": 0.08,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": true,
+     "doses_per_day": [
+      2,
+      3
+     ]
+    }
+   ],
+   "field_notes": [
+    "Verified: MSF + US label + Medsafe agree on 25-50 mg/kg/day; 12-hourly split from MSF (Medsafe allows 12-hourly for skin).",
+    "max_age 11.99 = MSF band 'under 12 years' (adult dose from 12)."
+   ],
+   "doses_per_day": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "cefalexin_skin_adult",
+   "name": "Cefalexin",
+   "alternative_names": [
+    "cephalexin",
+    "Keflex"
+   ],
+   "route": "oral",
+   "indication": "skin infection: 12 years and over and adults",
+   "dose_mg_per_kg": null,
+   "frequency": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 12,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 500,
+   "adult_dose": "12 years and over (MSF band) and adults: 500 mg every 12 hours (US label: adults and 15 years+; Medsafe: 12-hourly option for skin); MSF gives 1 g twice daily",
+   "fixed_dose": "12 years and over and adults: 500 mg every 12 hours (US label: adults and 15 years and over; Medsafe: 12-hourly option for skin).",
+   "duration": "impetigo/furuncle 7 days; erysipelas/cellulitis 7-10 days (MSF); strep at least 10 days (labels)",
+   "strengths": [
+    "125 mg/5 mL",
+    "250 mg/5 mL suspension",
+    "250 mg and 500 mg capsules (HSE)"
+   ],
+   "contraindications": [
+    "Previous major allergy/anaphylaxis to a cephalosporin or penicillin"
+   ],
+   "warnings": [
+    "Severe infections: label says dose may be doubled (no child max given). HSE maximum: 17 mg/kg per dose 3 times daily."
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs, CEFALEXIN oral (last updated Jan 2024)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/cefalexin-oral-16683247.html",
+     "quote": "Child 1 month to < 12 years: 12.5 to 25 mg/kg 2 times daily; >= 12 years and adult: 1 g 2 times daily [paraphrase]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "DailyMed, Cephalexin for oral suspension (A-S Medication/Lupin, rev. 4/2023)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a24b6e5-6f13-44b4-93f4-47c86945cad2",
+     "quote": "Pediatric: usual total daily dose 25 to 50 mg/kg in equal divided doses; adults 500 mg every 12 hours may be given; up to 4 g daily [paraphrase]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet, cefalexin suspension (rev. 19 Jul 2024)",
+     "url": "https://www.medsafe.govt.nz/Profs/datasheet/c/cefalexinsusp.pdf",
+     "quote": "The usual recommended daily dosage for children is 25 to 50 mg/kg in divided doses. / The adult dosage ranges from 1 to 4 g daily",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "US label and Medsafe agree on 500 mg every 12 hours for skin. MSF gives 1 g twice daily (larger) - alternative. US label adult band starts at 15 years; MSF adult band at 12."
+   ],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "MSF 12 years and over / adult",
+     "when": "same use",
+     "dose_mg_per_kg": null,
+     "frequency": "twice daily",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": "impetigo/furuncle 7 days; erysipelas/cellulitis 7-10 days",
+     "fixed_dose": "1 g twice daily",
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/cefalexin-oral-16683247.html",
+     "quote": "Child 12 years and over and adult: 1 g 2 times daily",
+     "min_age_years": 12,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": [
+    "Vetter A 2026-12-17: separate adult/heavier band entry added because the calculator refused adults (child entry's max weight/age) although the sources give an adult dose; numbers copied from quotes already in the child entry."
+   ]
+  },
+  {
+   "id": "doxycycline_general",
+   "name": "Doxycycline",
+   "alternative_names": [
+    "Vibramycin",
+    "Doxine"
+   ],
+   "route": "oral",
+   "indication": "general doxycycline dosing: leptospirosis, rickettsial and other susceptible infections, age 8 and over, under 45 kg",
+   "dose_mg_per_kg": [
+    2.2,
+    2.2
+   ],
+   "frequency": "day 1: 2.2 mg/kg twice (4.4 mg/kg/day); then 2.2 mg/kg once daily (severe: 2.2 mg/kg every 12 hours)",
+   "max_single_dose_mg": 100,
+   "max_daily_mg": 200,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 8,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": 45,
+   "newborn_ok": false,
+   "adult_dose_mg": 100,
+   "adult_dose": "200 mg on day 1 (100 mg every 12 h), then 100 mg/day; severe: 100 mg every 12 hours",
+   "fixed_dose": null,
+   "duration": null,
+   "strengths": [
+    "100 mg tablet",
+    "50 mg capsules/tablets (HSE)"
+   ],
+   "contraindications": [
+    "Allergy to any tetracycline",
+    "Pregnancy 2nd/3rd trimester (MSF: avoid; single dose OK)",
+    "Medsafe NZ: children under 12 (see alternative)"
+   ],
+   "warnings": [
+    "Tooth discolouration if given while teeth develop; MSF: under 8 years no course longer than 21 days.",
+    "Do not combine with vitamin A or oral retinoids (Medsafe).",
+    "Give iron, zinc, calcium or antacids 2 hours apart (MSF)."
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "Pfizer US prescribing information, Vibramycin (rev. 12/2024)",
+     "url": "https://pfizermedicalinformation.com/vibramycin",
+     "quote": "4.4 mg/kg of body weight divided into two doses on the first day of treatment, then 2.2 mg/kg daily [paraphrase]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "HSE Ireland Doxycycline Paediatric Dosing Table v3.0 (reviewed Jun 2026)",
+     "url": "https://assets.hse.ie/media/documents/Doxycycline_Paediatric_Dosing_Table.pdf",
+     "quote": "Day 1 4.4 mg/kg/day, from day 2 2.2 mg/kg/day, in 1-2 divided doses (ages 8-11, under 45 kg) [paraphrase]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Essential Drugs, DOXYCYCLINE oral (last updated Sep 2023)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/doxycycline-oral-16683506.html",
+     "quote": "Other indications: Child under 45 kg: 2 to 2.2 mg/kg (max. 100 mg) 2 times daily. Child 45 kg and over and adult: 100 mg 2 times daily. In children under 8 years, doxycycline can be used in treatments no longer than 21 days.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet, Doxine tablets (rev. 5 May 2026)",
+     "url": "https://www.medsafe.govt.nz/Profs/DataSheet/d/Doxinetab.pdf",
+     "quote": "4 mg/kg on day 1, then 2 mg/kg daily (under 50 kg) / contraindicated 'Children under 12 years of age' [paraphrase+quote]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "US label and HSE agree: 4.4 mg/kg day 1 in 2 doses then 2.2 mg/kg daily, from age 8, under 45 kg. MSF 2-2.2 mg/kg twice daily any age (under 8 max 21 days). Medsafe 4 then 2 mg/kg, age 12+, under 50 kg. Main = US/HSE (two agreeing); others shown."
+   ],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "MSF twice-daily dose (all ages; under 8 only up to 21 days) (newborns excluded: coordinator 2026-12-17)",
+     "when": "leptospirosis 7 days, rickettsiosis 5-7 days, other indications (MSF)",
+     "dose_mg_per_kg": [
+      2,
+      2.2
+     ],
+     "frequency": "twice daily",
+     "max_single_dose_mg": 100,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": "leptospirosis 7 days; rickettsiosis 5-7 days or until 3 days after fever gone",
+     "fixed_dose": null,
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/doxycycline-oral-16683506.html",
+     "quote": "Child under 45 kg: 2 to 2.2 mg/kg (max. 100 mg) 2 times daily",
+     "min_age_years": 0.0834,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": 45,
+     "covers_outside_main": true,
+     "doses_per_day": [
+      2,
+      2
+     ]
+    },
+    {
+     "label": "Medsafe NZ label (from age 12)",
+     "when": "age 12 and over, under 50 kg",
+     "dose_mg_per_kg": [
+      2,
+      2
+     ],
+     "frequency": "day 1: 4 mg/kg; then 2 mg/kg once daily",
+     "max_single_dose_mg": null,
+     "max_daily_mg": 200,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": null,
+     "source_url": "https://www.medsafe.govt.nz/Profs/DataSheet/d/Doxinetab.pdf",
+     "quote": "4 mg/kg day 1, then 2 mg/kg daily [paraphrase of previous staging]",
+     "min_age_years": 12,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": 50,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": "['Verified: US label (Tier 1) + HSE (Tier 1) agree; quotes partly paraphrased -> re-check at vetting.', 'Leptospirosis duration from MSF (7 days).', 'max_single 100 mg = adult 100 mg every 12 h (US label, MSF max).', 'doses_per_day [1,2]: 1 after day 1 (usual), 2 on day 1 or for severe infection.'] | COORDINATOR 2026-12-17: MSF alternative given min_age 1 month (chosen, cautious): no opened source names a newborn dose for general doxycycline use; the tick-borne entry covers newborns explicitly per CDC.",
+   "doses_per_day": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "doxycycline_general_adult",
+   "name": "Doxycycline",
+   "alternative_names": [
+    "Vibramycin",
+    "Doxine"
+   ],
+   "route": "oral",
+   "indication": "general doxycycline dosing: 45 kg and over and adults",
+   "dose_mg_per_kg": null,
+   "frequency": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 8,
+   "max_age_years": null,
+   "min_weight_kg": 45,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 100,
+   "adult_dose": "200 mg on day 1 (100 mg every 12 h), then 100 mg/day; severe: 100 mg every 12 hours",
+   "fixed_dose": "45 kg and over and adults: 200 mg on day 1 (100 mg every 12 hours), then 100 mg once daily; severe infection: 100 mg every 12 hours (US label). Medsafe: 200 mg day 1 then 100 mg/day.",
+   "duration": null,
+   "strengths": [
+    "100 mg tablet",
+    "50 mg capsules/tablets (HSE)"
+   ],
+   "contraindications": [
+    "Allergy to any tetracycline",
+    "Pregnancy 2nd/3rd trimester (MSF: avoid; single dose OK)",
+    "Medsafe NZ: children under 12 (see alternative)"
+   ],
+   "warnings": [
+    "Tooth discolouration if given while teeth develop; MSF: under 8 years no course longer than 21 days.",
+    "Do not combine with vitamin A or oral retinoids (Medsafe).",
+    "Give iron, zinc, calcium or antacids 2 hours apart (MSF)."
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "Pfizer US prescribing information, Vibramycin (rev. 12/2024)",
+     "url": "https://pfizermedicalinformation.com/vibramycin",
+     "quote": "4.4 mg/kg of body weight divided into two doses on the first day of treatment, then 2.2 mg/kg daily [paraphrase]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "HSE Ireland Doxycycline Paediatric Dosing Table v3.0 (reviewed Jun 2026)",
+     "url": "https://assets.hse.ie/media/documents/Doxycycline_Paediatric_Dosing_Table.pdf",
+     "quote": "Day 1 4.4 mg/kg/day, from day 2 2.2 mg/kg/day, in 1-2 divided doses (ages 8-11, under 45 kg) [paraphrase]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Essential Drugs, DOXYCYCLINE oral (last updated Sep 2023)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/doxycycline-oral-16683506.html",
+     "quote": "Other indications: Child under 45 kg: 2 to 2.2 mg/kg (max. 100 mg) 2 times daily. Child 45 kg and over and adult: 100 mg 2 times daily. In children under 8 years, doxycycline can be used in treatments no longer than 21 days.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet, Doxine tablets (rev. 5 May 2026)",
+     "url": "https://www.medsafe.govt.nz/Profs/DataSheet/d/Doxinetab.pdf",
+     "quote": "4 mg/kg on day 1, then 2 mg/kg daily (under 50 kg) / contraindicated 'Children under 12 years of age' [paraphrase+quote]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "US label, HSE (12-17 y, 8-11 y 45 kg+) and Medsafe agree: 200 mg day 1 then 100 mg/day. MSF: 100 mg twice daily (other indications) - alternative."
+   ],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "MSF 45 kg and over / adult",
+     "when": "MSF other indications",
+     "dose_mg_per_kg": null,
+     "frequency": "twice daily",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": "leptospirosis 7 days; rickettsiosis 5-7 days",
+     "fixed_dose": "100 mg twice daily",
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/doxycycline-oral-16683506.html",
+     "quote": "Child 45 kg and over and adult: 100 mg 2 times daily.",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": 45,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": [
+    "Vetter A 2026-12-17: separate adult/heavier band entry added because the calculator refused adults (child entry's max weight/age) although the sources give an adult dose; numbers copied from quotes already in the child entry."
+   ]
+  },
+  {
+   "id": "doxycycline_tickborne",
+   "name": "Doxycycline",
+   "alternative_names": [
+    "Vibramycin"
+   ],
+   "route": "oral",
+   "indication": "tick-borne rickettsial illness incl. Rocky Mountain spotted fever: any age including newborns, under 45 kg",
+   "dose_mg_per_kg": [
+    2.2,
+    2.2
+   ],
+   "frequency": "every 12 hours",
+   "max_single_dose_mg": 100,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": 45,
+   "newborn_ok": true,
+   "adult_dose_mg": 100,
+   "adult_dose": "45 kg or more: 100 mg every 12 hours",
+   "fixed_dose": null,
+   "duration": "at least 3 days after fever goes and clear improvement; minimum 5 to 7 days (CDC, MSF)",
+   "strengths": [],
+   "contraindications": [
+    "Allergy to any tetracycline"
+   ],
+   "warnings": [
+    "Short courses (5-10 days) did not stain permanent teeth (CDC). MSF: under 8 years, no course over 21 days.",
+    "Do not combine with vitamin A or oral retinoids (Medsafe).",
+    "Pregnancy: CDC recommends doxycycline for presumptive treatment in pregnant women too; evidence says substantial teratogenic effects are unlikely but risk cannot be ruled out - discuss risks vs benefits. (MSF: avoid in 2nd/3rd trimester unless severe infection where it is the most effective option.)"
+   ],
+   "seek_help": [
+    "Fever, headache, rash after a tick bite: start promptly and get help."
+   ],
+   "sources": [
+    {
+     "source": "CDC, Clinical Care of Rocky Mountain Spotted Fever (reviewed 18 Nov 2026)",
+     "url": "https://www.cdc.gov/rocky-mountain-spotted-fever/hcp/clinical-care/",
+     "quote": "Adults: 100 mg every 12 hours. Children under 45 kg (100 lbs): 2.2 mg/kg body weight given twice a day. Recommended for presumptive treatment in patients of all ages, including those under 8 years old. Minimum course of treatment is 5 to 7 days.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Essential Drugs, DOXYCYCLINE oral (last updated Sep 2023)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/doxycycline-oral-16683506.html",
+     "quote": "Other indications: Child under 45 kg: 2 to 2.2 mg/kg (max. 100 mg) 2 times daily. Child 45 kg and over and adult: 100 mg 2 times daily. In children under 8 years, doxycycline can be used in treatments no longer than 21 days.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Pfizer US prescribing information, Vibramycin (rev. 12/2024)",
+     "url": "https://pfizermedicalinformation.com/vibramycin",
+     "quote": "4.4 mg/kg of body weight divided into two doses on the first day of treatment, then 2.2 mg/kg daily [paraphrase]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Medsafe NZ label contraindicates under 12; CDC (all ages) and US label (RMSF) allow any age. This entry follows CDC/US label for this use only. MSF: under 8 years no course over 21 days."
+   ],
+   "status": "Verified",
+   "alternative_doses": [],
+   "field_notes": [
+    "Verified: CDC + MSF agree on 2.2 mg/kg every 12 h (max 100 mg) under 45 kg; US label agrees for severe infections.",
+    "max_single 100 mg: MSF 'max. 100 mg'.",
+    "Vetter B 2026-12-17: newborn_ok set true and min_age 0 to match CDC: 'recommended for presumptive treatment in patients of all ages, including those under 8 years old and pregnant women'. CDC page does not name newborns separately; 'all ages' is read as including them. Previously newborn_ok false contradicted min_age 0 (the calculator already gave newborns a dose). Re-read CDC page and MSF doxycycline page 2026-12-17."
+   ]
+  },
+  {
+   "id": "doxycycline_tickborne_adult",
+   "name": "Doxycycline",
+   "alternative_names": [
+    "Vibramycin"
+   ],
+   "route": "oral",
+   "indication": "tick-borne rickettsial illness incl. Rocky Mountain spotted fever: 45 kg and over and adults",
+   "dose_mg_per_kg": null,
+   "frequency": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": 45,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 100,
+   "adult_dose": "45 kg or more: 100 mg every 12 hours",
+   "fixed_dose": "45 kg and over and adults: 100 mg every 12 hours (CDC, MSF).",
+   "duration": "at least 3 days after fever goes and clear improvement; minimum 5 to 7 days (CDC, MSF)",
+   "strengths": [],
+   "contraindications": [
+    "Allergy to any tetracycline"
+   ],
+   "warnings": [
+    "Short courses (5-10 days) did not stain permanent teeth (CDC). MSF: under 8 years, no course over 21 days.",
+    "Do not combine with vitamin A or oral retinoids (Medsafe).",
+    "Pregnancy: CDC recommends doxycycline for presumptive treatment in pregnant women too; evidence says substantial teratogenic effects are unlikely but risk cannot be ruled out - discuss risks vs benefits. (MSF: avoid in 2nd/3rd trimester unless severe infection where it is the most effective option.)"
+   ],
+   "seek_help": [
+    "Fever, headache, rash after a tick bite: start promptly and get help."
+   ],
+   "sources": [
+    {
+     "source": "CDC, Clinical Care of Rocky Mountain Spotted Fever (reviewed 18 Nov 2026)",
+     "url": "https://www.cdc.gov/rocky-mountain-spotted-fever/hcp/clinical-care/",
+     "quote": "Adults: 100 mg every 12 hours. Children under 45 kg (100 lbs): 2.2 mg/kg body weight given twice a day. Recommended for presumptive treatment in patients of all ages, including those under 8 years old. Minimum course of treatment is 5 to 7 days.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Essential Drugs, DOXYCYCLINE oral (last updated Sep 2023)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/doxycycline-oral-16683506.html",
+     "quote": "Other indications: Child under 45 kg: 2 to 2.2 mg/kg (max. 100 mg) 2 times daily. Child 45 kg and over and adult: 100 mg 2 times daily. In children under 8 years, doxycycline can be used in treatments no longer than 21 days.",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "CDC and MSF agree: 100 mg every 12 hours."
+   ],
+   "status": "Verified",
+   "alternative_doses": [],
+   "field_notes": [
+    "Vetter A 2026-12-17: separate adult/heavier band entry added because the calculator refused adults (child entry's max weight/age) although the sources give an adult dose; numbers copied from quotes already in the child entry."
+   ]
+  },
+  {
+   "id": "metronidazole_anaerobic",
+   "name": "Metronidazole",
+   "alternative_names": [
+    "Flagyl"
+   ],
+   "route": "oral",
+   "indication": "anaerobic infections (established)",
+   "dose_mg_per_kg": [
+    7.5,
+    7.5
+   ],
+   "frequency": "every 8 hours",
+   "max_single_dose_mg": 400,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 400,
+   "adult_dose": "800 mg first dose, then 400 mg every 8 hours",
+   "fixed_dose": null,
+   "duration": null,
+   "strengths": [
+    "200 mg/5 mL suspension",
+    "500 mg suppository"
+   ],
+   "contraindications": [
+    "Blood disorders",
+    "Active central nervous system disease",
+    "Allergy to imidazoles",
+    "Cockayne syndrome"
+   ],
+   "warnings": [
+    "No alcohol during treatment and for at least a day after."
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "Medsafe NZ data sheet, Flagyl/Flagyl-S (rev. 27 Oct 2025)",
+     "url": "https://www.medsafe.govt.nz/profs/Datasheet/f/Flagylsuppossusp.pdf",
+     "quote": "Established infection, children: \"7.5 mg/kg 8-hourly.\" Adults: \"800 mg followed by 400 mg 8-hourly.\"",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Essential Drugs, METRONIDAZOLE oral (page undated)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/metronidazole-oral-16684146.html",
+     "quote": "Anaerobic infections: Child: 10 mg/kg 3 times daily. Adult: 500 mg 3 times daily",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Same use: Medsafe 7.5 mg/kg every 8 h (adult 800 then 400 mg) vs MSF 10 mg/kg 3 times daily (adult 500 mg). Main = lower Medsafe per owner rule."
+   ],
+   "status": "Provisional",
+   "alternative_doses": [
+    {
+     "label": "MSF",
+     "when": "same use (anaerobic infections)",
+     "dose_mg_per_kg": [
+      10,
+      10
+     ],
+     "frequency": "3 times daily",
+     "max_single_dose_mg": 500,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": null,
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/metronidazole-oral-16684146.html",
+     "quote": "Child: 10 mg/kg 3 times daily; Adult: 500 mg 3 times daily",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false,
+     "doses_per_day": [
+      3,
+      3
+     ]
+    }
+   ],
+   "field_notes": [
+    "Two Tier 1 disagree -> Provisional.",
+    "max_single_dose_mg 400 is a writer choice (Medsafe adult maintenance); MSF alt max_single 500 = MSF adult dose (writer choice)."
+   ]
+  },
+  {
+   "id": "metronidazole_giardia",
+   "name": "Metronidazole",
+   "alternative_names": [
+    "Flagyl"
+   ],
+   "route": "oral",
+   "indication": "giardia (giardiasis)",
+   "dose_mg_per_kg": [
+    10,
+    10
+   ],
+   "frequency": "every 8 hours",
+   "max_single_dose_mg": 400,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": 17.99,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": "7-day regimen: no adult line in STM. 3-day regimen: 2 g once daily for 3 days (MSF, Medsafe)",
+   "fixed_dose": null,
+   "duration": "7 days",
+   "strengths": [],
+   "contraindications": [
+    "Blood disorders",
+    "Active CNS disease",
+    "Allergy to imidazoles"
+   ],
+   "warnings": [
+    "No alcohol during and for at least a day after.",
+    "Two equal regimens - pick one and finish it; do not mix."
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs, METRONIDAZOLE oral (page undated)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/metronidazole-oral-16684146.html",
+     "quote": "Giardiasis: Child: 30 mg/kg once daily for 3 days. Adult: 2 g once daily for 3 days",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed. 2017 (hosted by UNICEF Pacific)",
+     "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "10 mg/kg (max 400 mg) orally every 8 hours for 7 days (p.116)",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet, Flagyl/Flagyl-S (rev. 27 Oct 2025)",
+     "url": "https://www.medsafe.govt.nz/profs/Datasheet/f/Flagylsuppossusp.pdf",
+     "quote": "Giardiasis 3 days once daily: 1-3 yrs 500 mg; 3-7 yrs 600-800 mg; 7-10 yrs 1.0 g; adults and over 10: 2.0 g [paraphrase]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "OWNER RULE 'both and notate': two regimens shown, NEITHER ranked. (a) 10 mg/kg (max 400 mg) 3 times daily for 7 days (Solomon Islands STM): smaller single and daily dose, longer course, total about 210 mg/kg. (b) once daily for 3 days: MSF 30 mg/kg (max 2 g; adult 2 g) or Medsafe age bands (1-3 y 500 mg ... over 10 y 2 g): bigger single dose, shorter course, total about 90 mg/kg. The 7-day course sits in the main slot only because the schema needs one; it is not preferred."
+   ],
+   "status": "Provisional",
+   "alternative_doses": [
+    {
+     "label": "MSF 3-day once-daily course (equal option, not ranked)",
+     "when": "giardia, any age covered by MSF",
+     "dose_mg_per_kg": [
+      30,
+      30
+     ],
+     "frequency": "once daily",
+     "max_single_dose_mg": 2000,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": "3 days",
+     "fixed_dose": null,
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/metronidazole-oral-16684146.html",
+     "quote": "Child: 30 mg/kg once daily for 3 days. Adult: 2 g once daily for 3 days",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": true
+    },
+    {
+     "label": "Medsafe NZ label, 3-day once-daily by age (equal option, not ranked)",
+     "when": "age 1 and over",
+     "dose_mg_per_kg": null,
+     "frequency": "once daily for 3 days",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": "3 days",
+     "fixed_dose": "1-3 yrs 500 mg; 3-7 yrs 600-800 mg; 7-10 yrs 1 g; over 10 and adults 2 g",
+     "source_url": "https://www.medsafe.govt.nz/profs/Datasheet/f/Flagylsuppossusp.pdf",
+     "quote": "Adults and children over 10: 2.0 g once daily [paraphrase]",
+     "min_age_years": 1,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": [
+    "Each regimen rests on one guideline (STM; MSF) plus a label for (b) with different numbers -> Provisional.",
+    "Totals 210 and 90 mg/kg are writer arithmetic (10x3x7; 30x3).",
+    "Vetter A: max_age 17.99 added - the 7-day 10 mg/kg regimen is from a children's manual (no adult line); calculator was giving adults 400 mg x3 for 7 days. Adults now get the MSF 3-day course."
+   ]
+  },
+  {
+   "id": "azithromycin_pertussis",
+   "name": "Azithromycin",
+   "alternative_names": [
+    "Zithromax"
+   ],
+   "route": "oral",
+   "indication": "whooping cough (pertussis): infants under 6 months, including newborns",
+   "dose_mg_per_kg": [
+    10,
+    10
+   ],
+   "frequency": "once daily",
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0,
+   "max_age_years": 0.5,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": true,
+   "adult_dose_mg": 500,
+   "adult_dose": "500 mg on day 1, then 250 mg once daily days 2-5 (MSF, CDC)",
+   "fixed_dose": null,
+   "duration": "5 days",
+   "strengths": [
+    "200 mg/5 mL suspension",
+    "250 mg, 500 mg, 600 mg tablets"
+   ],
+   "contraindications": [],
+   "warnings": [
+    "Babies under 1 month: azithromycin is still the drug of choice (CDC), but watch for pyloric stenosis - forceful vomiting after feeds or irritability with feeding: get help.",
+    "MSF: use with caution under 6 weeks (pyloric stenosis). MSF pertussis guideline: admit infants up to 3 months for 24-hour monitoring (apnoea risk).",
+    "QT prolongation risk (can be fatal)."
+   ],
+   "seek_help": [
+    "Any baby under 6 months with whooping cough: STM admits to hospital."
+   ],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs, AZITHROMYCIN oral (last updated Jun 2025)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/azithromycin-oral-16685286.html",
+     "quote": "Pertussis: Child under 6 months: 10 mg/kg once daily for 5 days. Child 6 months and over: 10 mg/kg (max. 500 mg) on D1 then 5 mg/kg (max. 250 mg) once daily from D2 to D5. Adult: 500 mg on D1 then 250 mg once daily from D2 to D5",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "CDC MMWR 2005;54(RR-14) Recommended antimicrobial agents for pertussis (linked from CDC clinical care page, reviewed 2 Dec 2025)",
+     "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5414a1.htm",
+     "quote": "Azithromycin preferred under 1 month; infants under 6 months 10 mg/kg per day for 5 days; 6 months+ 10 mg/kg (max 500 mg) day 1 then 5 mg/kg (max 250 mg) days 2-5 [paraphrase; table is an image]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "CDC, Treatment of Pertussis (clinical care, reviewed 2 Dec 2025)",
+     "url": "https://www.cdc.gov/pertussis/hcp/clinical-care/index.html",
+     "quote": "azithromycin is still the drug of choice for treating or preventing pertussis in very young infants; monitor infants under 1 month for IHPS [paraphrase]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "AAFP, CDC releases guidelines on antimicrobial agents for pertussis, Am Fam Physician 2006;74(2):333",
+     "url": "https://www.aafp.org/pubs/afp/issues/2006/0715/p333.html",
+     "quote": "Under 1 month: 10 mg/kg/day as a single dose for 5 days (recommended agent) [paraphrase]",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed. 2017 (hosted by UNICEF Pacific)",
+     "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "Azithromycin is 10 mg/kg (max 500 mg) once daily for 5 days (p.86) [paraphrase]",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet, Zithromax (rev. 4 Nov 2025)",
+     "url": "https://www.Medsafe.govt.nz/profs/Datasheet/z/Zithromaxtabsusp.pdf",
+     "quote": "Infantile hypertrophic pyloric stenosis (IHPS) has been reported following the use of azithromycin in neonates",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Clinical guidelines, Pertussis (whooping cough)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/whooping-cough-pertussis-16689506.html",
+     "quote": "Azithromycin PO 5 days: Children < 6 months: 10 mg/kg once daily; Children >= 6 months: 10 mg/kg (max. 500 mg) on D1 then 5 mg/kg (max. 250 mg) once daily from D2 to D5; Adults: 500 mg on D1 then 250 mg once daily from D2 to D5",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Age 6 months+: MSF/CDC 10 then 5 mg/kg vs STM 10 mg/kg daily all 5 days (max 500). Shown as alternatives."
+   ],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "Age 6 months and over, DAY 1 (MSF, CDC)",
+     "when": "child 6 months and over, first day only",
+     "dose_mg_per_kg": [
+      10,
+      10
+     ],
+     "frequency": "once daily",
+     "max_single_dose_mg": 500,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": "day 1 only; then the days 2-5 dose",
+     "fixed_dose": null,
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/azithromycin-oral-16685286.html",
+     "quote": "Child 6 months and over: 10 mg/kg (max. 500 mg) on D1 then 5 mg/kg (max. 250 mg) once daily from D2 to D5",
+     "min_age_years": 0.5,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": true,
+     "doses_per_day": [
+      1,
+      1
+     ]
+    },
+    {
+     "label": "Age 6 months and over, DAYS 2-5 (MSF, CDC)",
+     "when": "child 6 months and over, days 2 to 5",
+     "dose_mg_per_kg": [
+      5,
+      5
+     ],
+     "frequency": "once daily",
+     "max_single_dose_mg": 250,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": "days 2 to 5 (4 days)",
+     "fixed_dose": null,
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/azithromycin-oral-16685286.html",
+     "quote": "Child 6 months and over: 10 mg/kg (max. 500 mg) on D1 then 5 mg/kg (max. 250 mg) once daily from D2 to D5",
+     "min_age_years": 0.5,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": true,
+     "doses_per_day": [
+      1,
+      1
+     ]
+    },
+    {
+     "label": "Solomon Islands STM",
+     "when": "child, any age over 1 month",
+     "dose_mg_per_kg": [
+      10,
+      10
+     ],
+     "frequency": "once daily",
+     "max_single_dose_mg": 500,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": "5 days",
+     "fixed_dose": null,
+     "source_url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "10 mg/kg (max 500 mg) once daily for 5 days [previous staging]",
+     "min_age_years": 0.083,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": true
+    }
+   ],
+   "field_notes": [
+    "Verified: MSF + CDC (MMWR) agree for under 6 months incl. newborns; AAFP restates CDC.",
+    "max_age 0.5 = MSF band edge 'under 6 months'; older children use the 6 months+ alternative.",
+    "Vetter B 2026-12-17: 6-months-plus alternative split into day 1 (10 mg/kg, max 500 mg) and days 2-5 (5 mg/kg, max 250 mg): the single alternative capped both days at 500 mg, so children over 50 kg were shown more than 250 mg for days 2-5. Caps from MSF (Essential Drugs + pertussis guideline) and CDC MMWR."
+   ]
+  },
+  {
+   "id": "azithromycin_pertussis_adult",
+   "name": "Azithromycin",
+   "alternative_names": [
+    "Zithromax"
+   ],
+   "route": "oral",
+   "indication": "whooping cough (pertussis): adults",
+   "dose_mg_per_kg": null,
+   "frequency": "once daily",
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 18,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 500,
+   "adult_dose": "500 mg on day 1, then 250 mg once daily days 2-5 (MSF, CDC)",
+   "fixed_dose": "Adults: 500 mg on day 1, then 250 mg once daily on days 2 to 5 (MSF, CDC).",
+   "duration": "5 days",
+   "strengths": [
+    "200 mg/5 mL suspension",
+    "250 mg, 500 mg, 600 mg tablets"
+   ],
+   "contraindications": [],
+   "warnings": [
+    "QT prolongation risk (can be fatal)."
+   ],
+   "seek_help": [
+    "Any baby under 6 months with whooping cough: STM admits to hospital."
+   ],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs, AZITHROMYCIN oral (last updated Jun 2025)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/azithromycin-oral-16685286.html",
+     "quote": "Pertussis: Child under 6 months: 10 mg/kg once daily for 5 days. Child 6 months and over: 10 mg/kg (max. 500 mg) on D1 then 5 mg/kg (max. 250 mg) once daily from D2 to D5. Adult: 500 mg on D1 then 250 mg once daily from D2 to D5",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "CDC MMWR 2005;54(RR-14) Recommended antimicrobial agents for pertussis (linked from CDC clinical care page, reviewed 2 Dec 2025)",
+     "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5414a1.htm",
+     "quote": "Azithromycin preferred under 1 month; infants under 6 months 10 mg/kg per day for 5 days; 6 months+ 10 mg/kg (max 500 mg) day 1 then 5 mg/kg (max 250 mg) days 2-5 [paraphrase; table is an image]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "AAFP, CDC releases guidelines on antimicrobial agents for pertussis, Am Fam Physician 2006;74(2):333",
+     "url": "https://www.aafp.org/pubs/afp/issues/2006/0715/p333.html",
+     "quote": "Under 1 month: 10 mg/kg/day as a single dose for 5 days (recommended agent) [paraphrase]",
+     "tier": 2,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "MSF and CDC (MMWR) agree; AAFP restates CDC."
+   ],
+   "status": "Verified",
+   "alternative_doses": [],
+   "field_notes": [
+    "Vetter A 2026-12-17: adult entry added - adults only reached the 6-months+ alternative, which showed 350-500 mg (5-10 mg/kg x 70 kg, max 500) and lost the 250 mg cap for days 2-5."
+   ]
+  },
+  {
+   "id": "erythromycin_pertussis",
+   "name": "Erythromycin",
+   "alternative_names": [
+    "E-Mycin",
+    "erythromycin ethylsuccinate"
+   ],
+   "route": "oral",
+   "indication": "whooping cough (pertussis)",
+   "dose_mg_per_kg": [
+    10,
+    12.5
+   ],
+   "frequency": "every 6 hours (40-50 mg/kg/day)",
+   "max_single_dose_mg": 500,
+   "max_daily_mg": 2000,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0.083,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 500,
+   "adult_dose": "2 g/day in 4 divided doses (500 mg every 6 hours) (CDC, MSF)",
+   "fixed_dose": null,
+   "duration": "14 days (CDC); 7 days (MSF); 10 days (STM); label 5-14",
+   "strengths": [
+    "200 mg/5 mL",
+    "400 mg/5 mL",
+    "400 mg tablet"
+   ],
+   "contraindications": [
+    "Severe liver impairment",
+    "QT prolongation",
+    "Allergy to macrolides",
+    "With simvastatin/lovastatin/atorvastatin, ergotamine, cisapride"
+   ],
+   "warnings": [
+    "Second choice: azithromycin is preferred, especially under 1 month (pyloric stenosis with erythromycin; CDC 'not preferred').",
+    "MSF: avoid or use with caution under 6 months, especially newborns under 2 weeks (pyloric stenosis).",
+    "Under 1 month only if azithromycin unavailable: 40-50 mg/kg/day in 4 doses with IHPS watch (CDC) - not this entry.",
+    "Pyloric stenosis in infants: 5% of 157 newborns given erythromycin for pertussis prophylaxis needed surgery (Medsafe).",
+    "Dose is for the erythromycin salt on the label; ethylsuccinate 400 mg tablets are not the same as 500 mg base (check label)."
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "CDC MMWR 2005;54(RR-14) Recommended antimicrobial agents for pertussis (linked from CDC clinical care page, reviewed 2 Dec 2025)",
+     "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5414a1.htm",
+     "quote": "Infants aged >1 month and older children: 40--50 mg/kg per day (maximum: 2 g per day) in 4 divided doses for 14 days. Adults: 2 g per day in 4 divided doses for 14 days. Infants aged <1 month: not preferred because of risk for IHPS [vetter A: corrected; previous quote was the azithromycin text]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "AAFP, CDC releases guidelines on antimicrobial agents for pertussis, Am Fam Physician 2006;74(2):333",
+     "url": "https://www.aafp.org/pubs/afp/issues/2006/0715/p333.html",
+     "quote": "Erythromycin: under 1 month not preferred (IHPS), if azithromycin unavailable 40-50 mg/kg/day in 4 divided doses for 14 days; 1-5 months and 6 months+ 40-50 mg/kg/day in 4 divided doses for 14 days (max 2 g/day); adults 2 g/day in 4 divided doses for 14 days [paraphrase of table; vetter A: corrected, previous quote was azithromycin]",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Essential Drugs, ERYTHROMYCIN oral (last updated Jan 2024)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/erythromycin-oral-16683551.html",
+     "quote": "Other indications: Child 30 to 50 mg/kg daily in divided doses; Adult 500 mg 4 times daily or 1 g 2 to 3 times daily. Duration: pertussis 7 days. Avoid or use with caution under 6 months, especially neonates under 2 weeks (pyloric stenosis) [vetter B, fetched excerpts]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet, E-Mycin (rev. 13 Aug 2025)",
+     "url": "https://medsafe.govt.nz/Profs/datasheet/e/E-Mycintabsus.pdf",
+     "quote": "doses of erythromycin utilized in reported clinical studies were 40 to 50 mg/kg/day",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed. 2017 (hosted by UNICEF Pacific)",
+     "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "Erythromycin (>1 month) is 10 mg/kg every 6 hours for 10 days (p.86) [paraphrase]",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Clinical guidelines, Pertussis (whooping cough)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/whooping-cough-pertussis-16689506.html",
+     "quote": "Erythromycin (alternative) PO 7 days: Children: 15 mg/kg 3 times daily; Adults: 1 g 3 times daily",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Max/day, same use: CDC 2 g (4 doses of up to 500 mg) vs MSF pertussis 3 g (1 g 3 times daily) vs Medsafe label adult up to 4 g -> main = CDC 2 g (stricter).",
+    "Child daily: CDC/Medsafe 40-50 mg/kg in 4 doses; MSF pertussis 45 mg/kg (15 mg/kg 3 times daily); MSF Essential Drugs 30-50 mg/kg/day.",
+    "Duration: CDC 14, MSF 7, STM 10, label 5-14 days."
+   ],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "MSF pertussis guideline (alternative to azithromycin)",
+     "when": "same use; MSF 3-times-daily regimen, 7 days",
+     "dose_mg_per_kg": [
+      15,
+      15
+     ],
+     "frequency": "3 times daily",
+     "max_single_dose_mg": 1000,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": "7 days",
+     "fixed_dose": null,
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/CG/english/whooping-cough-pertussis-16689506.html",
+     "quote": "Children: 15 mg/kg 3 times daily; Adults: 1 g 3 times daily (7 days)",
+     "min_age_years": 0.083,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false,
+     "doses_per_day": [
+      3,
+      3
+     ]
+    }
+   ],
+   "field_notes": [
+    "Verified: CDC (MMWR) + Medsafe agree on 40-50 mg/kg/day in 4 doses.",
+    "min_age 1 month kept (writer choice): CDC/AAFP call erythromycin 'not preferred' under 1 month; AAFP table gives 40-50 mg/kg/day x 14 days if azithromycin unavailable (shown in warnings, not as a dose here). [vetter A corrected: 'CDC gives no duration' was inaccurate]",
+    "Vetter B 2026-12-17: max_single_dose_mg 500 re-derived: CDC MMWR 'maximum 2 g per day in 4 divided doses' -> 2000/4 = 500 mg (vetter arithmetic); CDC adult 2 g/day in 4 doses gives the same. It is a CDC-regimen cap, NOT an MSF cap: MSF Essential Drugs allows adult 1 g 2-3 times daily and the MSF pertussis guideline gives 1 g 3 times daily (now an alternative, cap 1 g = MSF adult dose)."
+   ]
+  },
+  {
+   "id": "albendazole_worms",
+   "name": "Albendazole",
+   "alternative_names": [
+    "Zentel",
+    "Eskazole"
+   ],
+   "route": "oral",
+   "indication": "worms (intestinal roundworm/hookworm/pinworm), single dose",
+   "dose_mg_per_kg": null,
+   "frequency": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0.5,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 400,
+   "adult_dose": "400 mg single dose",
+   "fixed_dose": "Single dose: child over 6 months under 10 kg 200 mg; 10 kg and over (and adults) 400 mg. Not under 6 months.",
+   "duration": null,
+   "strengths": [],
+   "contraindications": [
+    "Children under 6 months (MSF, STM)",
+    "Eye cysticercosis (MSF)"
+   ],
+   "warnings": [
+    "Pregnancy: avoid during the first trimester (MSF).",
+    "Pinworm (enterobiasis): a second dose may be given after 2 to 4 weeks (MSF)."
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs, ALBENDAZOLE oral (page undated)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/albendazole-oral-16684993.html",
+     "quote": "Child over 6 months and adult: 400 mg single dose. Child over 6 months but under 10 kg: 200 mg single dose. Do not administer to children under 6 months.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed. 2017 (hosted by UNICEF Pacific)",
+     "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "Under 10 kg is 200 mg, over 10 kg is 400 mg ... \"Not recommended in infants under 6 months.\" (p.115)",
+     "tier": 2,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "STM persistent diarrhoea course (different use)",
+     "when": "persistent diarrhoea, age 6 months+",
+     "dose_mg_per_kg": null,
+     "frequency": "once daily for 3 days",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": "3 days",
+     "fixed_dose": "under 10 kg 200 mg; over 10 kg 400 mg",
+     "source_url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "Albendazole once daily for 3 days (do not give to children < 6 months of age)",
+     "min_age_years": 0.5,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    },
+    {
+     "label": "MSF whipworm/strongyloides course",
+     "when": "trichuriasis, strongyloidiasis",
+     "dose_mg_per_kg": null,
+     "frequency": "once daily",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": "3 days",
+     "fixed_dose": "under 10 kg 200 mg; 10 kg and over 400 mg; once daily 3 days",
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/albendazole-oral-16684993.html",
+     "quote": "Child over 6 months and adult: 400 mg once daily for 3 days. Child over 6 months but under 10 kg: 200 mg once daily for 3 days",
+     "min_age_years": 0.5,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": [
+    "Verified: MSF (Tier 1) + STM (Tier 2) agree.",
+    "Pregnancy guidance read by vetter A: MSF 'avoid during the first trimester'."
+   ]
+  },
+  {
+   "id": "folic_acid",
+   "name": "Folic acid",
+   "alternative_names": [
+    "vitamin B9"
+   ],
+   "route": "oral",
+   "indication": "megaloblastic (folate-deficiency) anaemia",
+   "dose_mg_per_kg": null,
+   "frequency": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 1,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 5,
+   "adult_dose": "5 mg once daily for 4 months",
+   "fixed_dose": "Age 1 year and over and adults: 5 mg once daily for 4 months (up to 15 mg daily in malabsorption).",
+   "duration": "4 months",
+   "strengths": [
+    "5 mg tablet"
+   ],
+   "contraindications": [
+    "Untreated vitamin B12 deficiency / pernicious anaemia unless B12 also given"
+   ],
+   "warnings": [
+    "Giving folic acid alone when B12 is low can hide B12 deficiency (label)."
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs, FOLIC ACID = VITAMIN B9 oral (page undated)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/folic-acid-vitamin-b9-oral-16683704.html",
+     "quote": "Child under 1 year: 0.5 mg/kg once daily for 4 months. Child over 1 year and adult: 5 mg once daily for 4 months; 15 mg once daily in malabsorption states",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "UK SmPC Folic Acid Tablets BP 5 mg, Flamingo Pharma (rev. 20 May 2026)",
+     "url": "https://www.medicines.org.uk/emc/product/14604/smpc",
+     "quote": "5mg daily for 4 months; up to 15mg daily may be necessary for malabsorption states. Child 1-18 years 5mg daily for 4 months",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "UK SmPC Folic Acid 5mg Tablets, Wockhardt (rev. 4 Jul 2018)",
+     "url": "https://www.medicines.org.uk/emc/product/6998/smpc",
+     "quote": "Up to 1 year: 500µg/kg daily",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet, Folic Acid Mylan 5 mg (rev. 22 Nov 2023)",
+     "url": "https://www.medsafe.govt.nz/Profs/Datasheet/f/FolicAcidMylantab.pdf",
+     "quote": "An initial dosage of 10-20mg folic acid daily for 14 days is recommended / Children ... 5 to 15mg daily according to the severity of the deficiency",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "MSF and UK SmPC agree: 5 mg daily for 4 months. Medsafe 10-20 mg daily for 14 days then 2.5-10 mg; main = lower agreeing dose."
+   ],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "Under 1 year (MSF, UK SmPC)",
+     "when": "baby under 1 year",
+     "dose_mg_per_kg": [
+      0.5,
+      0.5
+     ],
+     "frequency": "once daily",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": "4 months",
+     "fixed_dose": null,
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/folic-acid-vitamin-b9-oral-16683704.html",
+     "quote": "Child under 1 year: 0.5 mg/kg once daily for 4 months",
+     "min_age_years": 0.083,
+     "max_age_years": 0.99,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": true
+    },
+    {
+     "label": "Medsafe NZ label (higher)",
+     "when": "same use, adults",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": "14 days then maintenance",
+     "fixed_dose": "Adults 10-20 mg daily for 14 days, then 2.5-10 mg daily; children 5-15 mg daily",
+     "source_url": "https://www.medsafe.govt.nz/Profs/Datasheet/f/FolicAcidMylantab.pdf",
+     "quote": "10-20 mg daily for 14 days, maintenance 2.5-10 mg daily [previous staging]",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    },
+    {
+     "label": "Neural-tube defect prevention (different use)",
+     "when": "planning pregnancy with previous neural-tube defect",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "5 mg daily from before conception through first trimester",
+     "source_url": "https://www.medicines.org.uk/emc/product/14604/smpc",
+     "quote": "5mg daily started before conception and continued throughout the first trimester",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": [
+    "Verified: MSF + UK SmPC agree.",
+    "Under-1 alternative min_age 1 month is a writer choice (newborn not covered by opened pages).",
+    "Vetter B 2026-12-17: neural-tube prevention alternative set covers_outside_main false - it was being offered as a replacement dose to babies under 1 year (different use, for a woman planning pregnancy). MSF folic acid page gives no prevention amount; that dose rests on the UK SmPC quote only."
+   ]
+  },
+  {
+   "id": "iron_anaemia",
+   "name": "Iron (ferrous sulfate/elemental iron)",
+   "alternative_names": [
+    "ferrous sulphate",
+    "ferrous mixture",
+    "iron",
+    "ferrous fumarate",
+    "ferrous salts",
+    "ferrous sulfate"
+   ],
+   "route": "oral",
+   "indication": "iron-deficiency anaemia: child 1 month to under 6 years",
+   "dose_mg_per_kg": [
+    1.5,
+    3
+   ],
+   "frequency": "twice daily (3-6 mg/kg/day elemental iron)",
+   "max_single_dose_mg": null,
+   "max_daily_mg": 180,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0.083,
+   "max_age_years": 5.99,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 65,
+   "adult_dose": "65 mg elemental iron 2 to 3 times daily (MSF)",
+   "fixed_dose": null,
+   "duration": "3 months (MSF, STM)",
+   "strengths": [
+    "ferrous fumarate 140 mg/5 mL syrup (45 mg iron/5 mL, UK)",
+    "ferrous mixture 20 mg/mL elemental iron (STM)"
+   ],
+   "contraindications": [],
+   "warnings": [
+    "Doses are ELEMENTAL iron, not tablet weight (ferrous fumarate 140 mg = about 45 mg iron).",
+    "Overdose: 20 mg/kg elemental iron is toxic (MSF) - store out of children's reach.",
+    "Severe malnutrition: start iron only once clinically stable (STM)."
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs, FERROUS SALTS oral (page undated)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/ferrous-salts-16683659.html",
+     "quote": "Child 1 month to < 6 years: 1.5 to 3 mg/kg 2 times daily. Child 6 to < 12 years: 65 mg 2 times daily. Child >= 12 years and adult: 65 mg 2 to 3 times daily. Treatment: 3 months",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "UK SmPC Fersamal / Ferrous fumarate 140mg/5ml syrup (rev. 23 Jul 2026)",
+     "url": "https://www.medicines.org.uk/emc/product/2822/smpc",
+     "quote": "Full term infants and children: 3 to 6 mg elemental iron/Kg/day given in 2 to 3 divided doses. Total daily dose should not exceed 180 mg elemental iron.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "UK SmPC Galfer Syrup (rev. 19 Feb 2026)",
+     "url": "https://www.medicines.org.uk/emc/product/4852/smpc",
+     "quote": "The maximum total daily dose should not exceed 20ml (180mg elemental iron).",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed. 2017 (hosted by UNICEF Pacific)",
+     "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "Dose: 2 – 6 mg/kg/day elemental iron (max 200mg) ... continue oral iron replacement for 3 months, recheck Hb (pp.18-19)",
+     "tier": 2,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Max/day: UK SmPC 180 mg vs STM 200 mg -> main 180 (stricter).",
+    "STM 2-6 mg/kg/day vs MSF/UK 3-6."
+   ],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "MSF age 6 to under 12",
+     "when": "child 6 to under 12 years",
+     "dose_mg_per_kg": null,
+     "frequency": "twice daily",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": "3 months",
+     "fixed_dose": "65 mg elemental iron twice daily",
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/ferrous-salts-16683659.html",
+     "quote": "Child 6 to < 12 years: 65 mg 2 times daily",
+     "min_age_years": 6,
+     "max_age_years": 11.99,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": true,
+     "doses_per_day": [
+      2,
+      2
+     ]
+    },
+    {
+     "label": "MSF newborn",
+     "when": "newborn",
+     "dose_mg_per_kg": [
+      1,
+      2
+     ],
+     "frequency": "twice daily",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": "3 months",
+     "fixed_dose": null,
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/ferrous-salts-16683659.html",
+     "quote": "Neonate: 1 to 2 mg/kg 2 times daily",
+     "min_age_years": 0,
+     "max_age_years": 0.08,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": true,
+     "doses_per_day": [
+      2,
+      2
+     ]
+    },
+    {
+     "label": "Solomon Islands STM",
+     "when": "child",
+     "dose_mg_per_kg": [
+      2,
+      6
+     ],
+     "frequency": "per day",
+     "max_single_dose_mg": null,
+     "max_daily_mg": 200,
+     "max_daily_mg_per_kg": null,
+     "duration": "3 months",
+     "fixed_dose": null,
+     "source_url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "2-6 mg/kg/day elemental iron, max 200 mg, 3 months [previous staging]",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": [
+    "Verified: MSF + UK SmPC agree on 3-6 mg/kg/day in 2 doses.",
+    "max_age 5.99 = MSF band 'under 6 years'."
+   ],
+   "doses_per_day": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "iron_anaemia_adult",
+   "name": "Iron (ferrous sulfate/elemental iron)",
+   "alternative_names": [
+    "ferrous sulphate",
+    "ferrous mixture",
+    "iron",
+    "ferrous fumarate",
+    "ferrous salts",
+    "ferrous sulfate"
+   ],
+   "route": "oral",
+   "indication": "iron-deficiency anaemia: 12 years and over and adults",
+   "dose_mg_per_kg": null,
+   "frequency": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 12,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 65,
+   "adult_dose": "65 mg elemental iron 2 to 3 times daily (MSF)",
+   "fixed_dose": "12 years and over and adults: 65 mg elemental iron 2 to 3 times daily for 3 months (MSF).",
+   "duration": "3 months (MSF)",
+   "strengths": [
+    "ferrous fumarate 140 mg/5 mL syrup (45 mg iron/5 mL, UK)",
+    "ferrous mixture 20 mg/mL elemental iron (STM)"
+   ],
+   "contraindications": [],
+   "warnings": [
+    "Doses are ELEMENTAL iron, not tablet weight (ferrous fumarate 140 mg = about 45 mg iron).",
+    "Overdose: 20 mg/kg elemental iron is toxic (MSF) - store out of children's reach.",
+    "Severe malnutrition: start iron only once clinically stable (STM)."
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs, FERROUS SALTS oral (page undated)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/ferrous-salts-16683659.html",
+     "quote": "Child 1 month to < 6 years: 1.5 to 3 mg/kg 2 times daily. Child 6 to < 12 years: 65 mg 2 times daily. Child >= 12 years and adult: 65 mg 2 to 3 times daily. Treatment: 3 months",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "UK SmPC Fersamal / Ferrous fumarate 140mg/5ml syrup (rev. 23 Jul 2026)",
+     "url": "https://www.medicines.org.uk/emc/product/2822/smpc",
+     "quote": "Full term infants and children: 3 to 6 mg elemental iron/Kg/day given in 2 to 3 divided doses. Total daily dose should not exceed 180 mg elemental iron.",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "MSF 65 mg elemental iron 2-3 times daily vs UK Fersamal adult 'two 5 ml spoonfuls twice a day' (= about 90 mg elemental iron twice daily; vetter arithmetic from 45 mg per 5 ml). Same use; both shown; main = MSF (smaller)."
+   ],
+   "status": "Provisional",
+   "alternative_doses": [
+    {
+     "label": "UK Fersamal syrup adult",
+     "when": "adults, same use",
+     "dose_mg_per_kg": null,
+     "frequency": "twice a day",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "two 5 ml spoonfuls (about 90 mg elemental iron; vetter arithmetic) twice a day",
+     "source_url": "https://www.medicines.org.uk/emc/product/2822/smpc",
+     "quote": "Fersamal syrup two 5 ml spoonfuls twice a day / Each 5 ml ... approximates to 45 mg of elemental iron",
+     "min_age_years": 18,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": [
+    "Vetter A 2026-12-17: separate adult/heavier band entry added because the calculator refused adults (child entry's max weight/age) although the sources give an adult dose; numbers copied from quotes already in the child entry."
+   ]
+  },
+  {
+   "id": "vitamin_a_measles_under6m",
+   "name": "Vitamin A",
+   "alternative_names": [
+    "retinol"
+   ],
+   "route": "oral",
+   "indication": "measles or eye signs of vitamin A deficiency ONLY: under 6 months, including newborns",
+   "dose_mg_per_kg": null,
+   "frequency": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0,
+   "max_age_years": 0.499,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": true,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "Under 6 months (from birth): 50,000 IU by mouth on day 1 and day 2. Third dose ONLY if eye signs of vitamin A deficiency.",
+   "duration": "2 days (third dose only with eye signs)",
+   "strengths": [],
+   "contraindications": [
+    "Not for routine use or prevention in this table (WHO restriction copied: measles or eye signs only).",
+    "Pregnancy: not these doses except corneal lesions (MSF: night blindness/Bitot's 10,000 IU daily or 25,000 IU once weekly, for at least 4 weeks)."
+   ],
+   "warnings": [
+    "Units are IU (international units), not mg.",
+    "High doses only for measles or eye signs - not for routine use.",
+    "Do not give with doxycycline/tetracyclines (Medsafe Doxine contraindication).",
+    "Do not exceed indicated doses: headache, raised pressure in the skull, harm to an unborn baby (MSF)."
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs, RETINOL = VITAMIN A oral (page undated)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/retinol-vitamin-a-oral-16684581.html",
+     "quote": "Treatment (xerophthalmia), once daily on D1, D2 and D8 (or D15): under 6 months 50 000 IU; 6 to 12 months 100 000 IU; over 1 year and adult 200 000 IU. Measles: administer routinely 2 doses (D1 and D2) [amounts not restated for measles on this page; vetter B, fetched excerpts]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "WHO Measles fact sheet (27 Nov 2026)",
+     "url": "https://who.int/en/news-room/fact-sheets/detail/measles",
+     "quote": "children with measles: two doses, first at diagnosis and second the next day; third dose only with eye signs of vitamin A deficiency, 4-6 weeks later [paraphrase; no IU amounts on page]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed. 2017 (hosted by UNICEF Pacific)",
+     "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "Daily for 2 days. Give 3rd dose 2-4 weeks later if eye signs suggestive of Vit A deficiency (p.63)",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Management of a measles epidemic, Appendix 13 Case management",
+     "url": "https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-13-case-management-32408224.html",
+     "quote": "vitamin A one dose on D1 and D2: < 6 months 50 000 IU; 6 to 11 months 100 000 IU; 1 year and more 200 000 IU; pregnant women: give lower dose 25 000 IU once weekly for 4 weeks; Bitot's spots/corneal lesions: 3rd dose 4 to 6 weeks later [vetter B, fetched excerpt]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Third dose timing (eye signs only): MSF day 8 (or 15); STM 2-4 weeks; WHO fact sheet 4-6 weeks after the second. All shown; only matters with eye signs.",
+    "MSF also lists routine prevention doses - deliberately left out (owner/WHO restriction).",
+    "Age band edge: MSF Essential Drugs '6 to 12 months' vs MSF measles appendix '6 to 11 months' (both then 200,000 IU from 1 year) - same amounts."
+   ],
+   "status": "Verified",
+   "alternative_doses": [],
+   "field_notes": [
+    "Verified: MSF (Tier 1) + STM (Tier 2) agree on amounts and day 1 + day 2; WHO fact sheet gives the restriction, no amounts.",
+    "WHO fact sheet wording is for children under 5.",
+    "Vetter B 2026-12-17: one all-ages entry split into three age bands so the calculator shows only the band's amount (it previously showed every band to any age, including newborns). Newborns: MSF band 'under 6 months' starts at birth -> min_age 0, newborn_ok true on that band only. 0.499 / 0.99 = 'under 6 months' / 'under 1 year' (vetter arithmetic).",
+    "Vetter B 2026-12-17: MSF retinol page does not restate the amounts for measles; amounts confirmed by MSF measles Appendix 13 (same three bands, D1 and D2)."
+   ]
+  },
+  {
+   "id": "vitamin_a_measles_6to11m",
+   "name": "Vitamin A",
+   "alternative_names": [
+    "retinol"
+   ],
+   "route": "oral",
+   "indication": "measles or eye signs of vitamin A deficiency ONLY: 6 to 11 months",
+   "dose_mg_per_kg": null,
+   "frequency": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0.5,
+   "max_age_years": 0.99,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "6 to 11 months: 100,000 IU by mouth on day 1 and day 2. Third dose ONLY if eye signs of vitamin A deficiency.",
+   "duration": "2 days (third dose only with eye signs)",
+   "strengths": [],
+   "contraindications": [
+    "Not for routine use or prevention in this table (WHO restriction copied: measles or eye signs only).",
+    "Pregnancy: not these doses except corneal lesions (MSF: night blindness/Bitot's 10,000 IU daily or 25,000 IU once weekly, for at least 4 weeks)."
+   ],
+   "warnings": [
+    "Units are IU (international units), not mg.",
+    "High doses only for measles or eye signs - not for routine use.",
+    "Do not give with doxycycline/tetracyclines (Medsafe Doxine contraindication).",
+    "Do not exceed indicated doses: headache, raised pressure in the skull, harm to an unborn baby (MSF)."
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs, RETINOL = VITAMIN A oral (page undated)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/retinol-vitamin-a-oral-16684581.html",
+     "quote": "Treatment (xerophthalmia), once daily on D1, D2 and D8 (or D15): under 6 months 50 000 IU; 6 to 12 months 100 000 IU; over 1 year and adult 200 000 IU. Measles: administer routinely 2 doses (D1 and D2) [amounts not restated for measles on this page; vetter B, fetched excerpts]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "WHO Measles fact sheet (27 Nov 2026)",
+     "url": "https://who.int/en/news-room/fact-sheets/detail/measles",
+     "quote": "children with measles: two doses, first at diagnosis and second the next day; third dose only with eye signs of vitamin A deficiency, 4-6 weeks later [paraphrase; no IU amounts on page]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed. 2017 (hosted by UNICEF Pacific)",
+     "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "Daily for 2 days. Give 3rd dose 2-4 weeks later if eye signs suggestive of Vit A deficiency (p.63)",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Management of a measles epidemic, Appendix 13 Case management",
+     "url": "https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-13-case-management-32408224.html",
+     "quote": "vitamin A one dose on D1 and D2: < 6 months 50 000 IU; 6 to 11 months 100 000 IU; 1 year and more 200 000 IU; pregnant women: give lower dose 25 000 IU once weekly for 4 weeks; Bitot's spots/corneal lesions: 3rd dose 4 to 6 weeks later [vetter B, fetched excerpt]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Third dose timing (eye signs only): MSF day 8 (or 15); STM 2-4 weeks; WHO fact sheet 4-6 weeks after the second. All shown; only matters with eye signs.",
+    "MSF also lists routine prevention doses - deliberately left out (owner/WHO restriction).",
+    "Age band edge: MSF Essential Drugs '6 to 12 months' vs MSF measles appendix '6 to 11 months' (both then 200,000 IU from 1 year) - same amounts."
+   ],
+   "status": "Verified",
+   "alternative_doses": [],
+   "field_notes": [
+    "Verified: MSF (Tier 1) + STM (Tier 2) agree on amounts and day 1 + day 2; WHO fact sheet gives the restriction, no amounts.",
+    "WHO fact sheet wording is for children under 5.",
+    "Vetter B 2026-12-17: one all-ages entry split into three age bands so the calculator shows only the band's amount (it previously showed every band to any age, including newborns). Newborns: MSF band 'under 6 months' starts at birth -> min_age 0, newborn_ok true on that band only. 0.499 / 0.99 = 'under 6 months' / 'under 1 year' (vetter arithmetic).",
+    "Vetter B 2026-12-17: MSF retinol page does not restate the amounts for measles; amounts confirmed by MSF measles Appendix 13 (same three bands, D1 and D2)."
+   ]
+  },
+  {
+   "id": "vitamin_a_measles",
+   "name": "Vitamin A",
+   "alternative_names": [
+    "retinol"
+   ],
+   "route": "oral",
+   "indication": "measles or eye signs of vitamin A deficiency ONLY: 1 year and over (not pregnant)",
+   "dose_mg_per_kg": null,
+   "frequency": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 1,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "1 year and over and adults (not pregnant): 200,000 IU by mouth on day 1 and day 2. Third dose ONLY if eye signs of vitamin A deficiency.",
+   "duration": "2 days (third dose only with eye signs)",
+   "strengths": [],
+   "contraindications": [
+    "Not for routine use or prevention in this table (WHO restriction copied: measles or eye signs only).",
+    "Pregnancy: not the 200,000 IU measles doses. MSF measles appendix: 25,000 IU once weekly for 4 weeks. MSF retinol page: night blindness/Bitot's spots 10,000 IU daily or 25,000 IU once weekly for at least 4 weeks; corneal lesion 200,000 IU on D1, D2 and D8 (or D15)."
+   ],
+   "warnings": [
+    "Units are IU (international units), not mg.",
+    "High doses only for measles or eye signs - not for routine use.",
+    "Do not give with doxycycline/tetracyclines (Medsafe Doxine contraindication).",
+    "Do not exceed indicated doses: headache, raised pressure in the skull, harm to an unborn baby (MSF)."
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs, RETINOL = VITAMIN A oral (page undated)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/retinol-vitamin-a-oral-16684581.html",
+     "quote": "Treatment (xerophthalmia), once daily on D1, D2 and D8 (or D15): under 6 months 50 000 IU; 6 to 12 months 100 000 IU; over 1 year and adult 200 000 IU. Measles: administer routinely 2 doses (D1 and D2) [amounts not restated for measles on this page; vetter B, fetched excerpts]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "WHO Measles fact sheet (27 Nov 2026)",
+     "url": "https://who.int/en/news-room/fact-sheets/detail/measles",
+     "quote": "children with measles: two doses, first at diagnosis and second the next day; third dose only with eye signs of vitamin A deficiency, 4-6 weeks later [paraphrase; no IU amounts on page]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed. 2017 (hosted by UNICEF Pacific)",
+     "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "Daily for 2 days. Give 3rd dose 2-4 weeks later if eye signs suggestive of Vit A deficiency (p.63)",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Management of a measles epidemic, Appendix 13 Case management",
+     "url": "https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-13-case-management-32408224.html",
+     "quote": "vitamin A one dose on D1 and D2: < 6 months 50 000 IU; 6 to 11 months 100 000 IU; 1 year and more 200 000 IU; pregnant women: give lower dose 25 000 IU once weekly for 4 weeks; Bitot's spots/corneal lesions: 3rd dose 4 to 6 weeks later [vetter B, fetched excerpt]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Third dose timing (eye signs only): MSF day 8 (or 15); STM 2-4 weeks; WHO fact sheet 4-6 weeks after the second. All shown; only matters with eye signs.",
+    "MSF also lists routine prevention doses - deliberately left out (owner/WHO restriction).",
+    "Age band edge: MSF Essential Drugs '6 to 12 months' vs MSF measles appendix '6 to 11 months' (both then 200,000 IU from 1 year) - same amounts."
+   ],
+   "status": "Verified",
+   "alternative_doses": [],
+   "field_notes": [
+    "Verified: MSF (Tier 1) + STM (Tier 2) agree on amounts and day 1 + day 2; WHO fact sheet gives the restriction, no amounts.",
+    "WHO fact sheet wording is for children under 5.",
+    "Vetter B 2026-12-17: one all-ages entry split into three age bands so the calculator shows only the band's amount (it previously showed every band to any age, including newborns). Newborns: MSF band 'under 6 months' starts at birth -> min_age 0, newborn_ok true on that band only. 0.499 / 0.99 = 'under 6 months' / 'under 1 year' (vetter arithmetic).",
+    "Vetter B 2026-12-17: MSF retinol page does not restate the amounts for measles; amounts confirmed by MSF measles Appendix 13 (same three bands, D1 and D2)."
+   ]
+  },
+  {
+   "id": "misoprostol_pph",
+   "name": "Misoprostol",
+   "alternative_names": [
+    "Cytotec"
+   ],
+   "route": "sublingual (treatment) / oral (prevention)",
+   "indication": "heavy bleeding after birth (postpartum haemorrhage from a soft uterus) when oxytocin injection is unavailable or not working",
+   "dose_mg_per_kg": null,
+   "frequency": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": "800 micrograms sublingual, single dose",
+   "fixed_dose": "800 micrograms (four 200 mcg tablets) under the tongue, single dose. If under the tongue is not possible, MSF says use the rectal route (the MSF page gives no separate rectal dose).",
+   "duration": null,
+   "strengths": [],
+   "contraindications": [
+    "Never before the baby is born for this use (writer note).",
+    "Only for a woman or girl who has just given birth; the sources give no age limit and no dose for anyone else (vetter B note).",
+    "MSF: do not give at the same time as oxytocin; MSF says to wait at least 4 hours after the last misoprostol dose before starting oxytocin (page wording; the 4-hour rule sits with the labour-induction precautions)."
+   ],
+   "warnings": [
+    "Units are micrograms (mcg), not mg.",
+    "Shivering, fever, diarrhoea, vomiting are common (MSF; dose-dependent).",
+    "If prevention dose already given, treatment dose guidance not read (GAP)."
+   ],
+   "seek_help": [
+    "Heavy bleeding after birth is an emergency: get help."
+   ],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs, MISOPROSTOL oral (last updated Dec 2024)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/misoprostol-oral-16684219.html",
+     "quote": "Indication: postpartum haemorrhage due to uterine atony when injectable oxytocics are unavailable or ineffective. Postpartum haemorrhage: 800 micrograms single dose sublingually; rectal route if sublingual not possible (remarks). Do not administer simultaneously with oxytocin [vetter B, fetched excerpts]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Int J Women's Health 2016, Efficacy of misoprostol for treatment of PPH (review)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4973720",
+     "quote": "FIGO: one dose of 800 μg sublingually when IV oxytocin isn't immediately available [paraphrase]",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Int J Women's Health 2013;5:737, Prevention of PPH in low-resource settings (review)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3833941",
+     "quote": "600 μg oral (WHO recommendation where oxytocin is unavailable) [paraphrase]",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "BMC Pregnancy & Childbirth 2015;15:219, MamaMiso RCT Uganda (research trial)",
+     "url": "https://bmcpregnancychildbirth.biomedcentral.com/articles/10.1186/s12884-015-0650-9",
+     "quote": "600 mcg of oral misoprostol reduces the incidence of postpartum haemorrhage",
+     "tier": 2,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "Prevention (different use)",
+     "when": "right after the baby is born, when oxytocin is unavailable",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "600 micrograms by mouth (three 200 mcg tablets), once",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3833941",
+     "quote": "600 μg oral (WHO recommendation where oxytocin is unavailable) [paraphrase]",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": true
+    }
+   ],
+   "field_notes": [
+    "Verified: MSF (Tier 1) + FIGO via peer-reviewed review (Tier 2) agree on 800 mcg sublingual. Trial-only 600 mcg sublingual add-on dose removed.",
+    "WHO PPH PDFs could not be opened (iris.who.int errors); WHO 600 mcg prevention dose read only via review (Tier 2) + MamaMiso trial.",
+    "Vetter B 2026-12-17: 'oxytocin not working' IS covered: MSF indication reads 'postpartum haemorrhage due to uterine atony when injectable oxytocics are unavailable or ineffective'. So use after oxytocin failure is sourced (MSF); FIGO review covers 'oxytocin not immediately available'. The simultaneous-use precaution means not giving both together; WHO PPH guideline itself still not opened.",
+    "Vetter B 2026-12-17: age: no opened source gives an age limit (the user is any woman after birth). newborn_ok false + min_age null refuses under 1 month; older children are not excluded by number - handled by the contraindication text instead of an invented age."
+   ]
   }
  ],
  "merge_log": [
-  "2026-12-17: merged rebuild_A1 (+A1b rectal diazepam) after vet A (MED_VET_A1r.md) and vet B (MED_VET_B1r.md). Owner 2026-12-17 'yes to all': ibuprofen lower limit (MSF) is main; activated charcoal MSF 25 g main."
+  "2026-12-17: merged rebuild_A1 (+A1b rectal diazepam) after vet A (MED_VET_A1r.md) and vet B (MED_VET_B1r.md). Owner 2026-12-17 'yes to all': ibuprofen lower limit (MSF) is main; activated charcoal MSF 25 g main.",
+  "2026-12-17: merged rebuild_A2 (28 entries) after redo + vet A (MED_VET_A2r.md) + vet B (MED_VET_B2r.md). Owner decisions 11:50: amoxicillin ear = MSF otitis dose main (MSF prints 30 mg/kg 3x daily, not the 25 mg/kg 2x quoted to the owner); pneumonia US label 40-45 mg/kg/day main. Coordinator: doxycycline_general MSF alt excludes newborns."
  ]
 }
