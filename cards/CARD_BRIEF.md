@@ -8,7 +8,7 @@ Read /home/claude/homesteadai/CLAUDE.md first: its card format, status rules, ow
 - Shape of a good card (about 30-70 records): ASKS (questions a family would ask that this card answers), the PRIMARY method and the BACKUP, FACT/STEP records with planning numbers, WARN/STOP/DONT for every danger, NEED (gear and supplies), DECIDE (choices with the rule for choosing), EXAMPLE (a worked example), GAP (what no opened source covers), SEE (related cards by ID or topic), SRC list ([1], [2] ... with title, publisher, year, URL, tier).
 - Tiers: 1 = government, WHO/MSF, university extension, peer-reviewed; 2 = established professional bodies, manufacturers' manuals, recognised field manuals; 3 = everything else (lead only, never sole support).
 - Every number and every STOP/DONT must cite a source you opened, with the figure as printed. Your own reasoning is labelled "writer adaptation".
-- Sources disagree: show both; name the stricter one ONLY for the same use and same quantity.
+- Sources disagree: show ALL of them (owner 12-17: the reader is the offline AI, so include all info even when it conflicts), each with source, use and a note on the difference; label the stricter one ONLY for the same use and same quantity. Never drop a sourced figure to resolve a conflict.
 - Medicines: the dose table is being rebuilt. Write `TOOL | drug_dose | <medicine>, <use> | dose from the table only` and never a dose number on the card.
 - "(Regional)" rows: cover US and Canadian regions; where rules differ by state/province say so.
 - Realism: this is for a family on an off-grid homestead after a rule-of-law breakdown. Say what actually feeds, protects or heals them, and what is marginal.
