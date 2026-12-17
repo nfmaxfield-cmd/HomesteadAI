@@ -7,3 +7,14 @@ rebuild | med | nhs.uk | https://www.nhs.uk/ | NHS medicine pages (paracetamol, 
 rebuild | med | nice.org.uk | https://www.nice.org.uk/ | NICE/BNF and BNFc doses (bnf.nice.org.uk)
 rebuild | med | fda.gov | https://www.fda.gov/ | FDA KI age-band guidance and aspirin heart-attack labeling (162-325 mg)
 rebuild | med | medlineplus.gov | https://medlineplus.gov/ | NIH drug information (patient doses, warnings)
+rebuild | med | medicalguidelines.msf.org | https://medicalguidelines.msf.org/viewport/EssDr/english/cefalexin-oral-16683247.html | MSF Essential Drugs: amoxicillin ear, amox-clav <40 kg, albendazole small children, ferrous salts, folic acid, misoprostol (also .../doxycycline-oral-16683506.html, .../metronidazole-oral-16684146.html, .../ferrous-salts-16683659.html, .../folic-acid-vitamin-b9-oral-16683704.html, .../misoprostol-oral-16684219.html)
+rebuild | med | who.int | https://extranet.who.int/prequal/sites/default/files/whopar_files/RH039part3v2.pdf | WHO misoprostol PPH dose; WHO vitamin A high-dose restriction; albendazole by age
+rebuild | med | dailymed.nlm.nih.gov | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6f98d3c-5a20-4cbf-9a9c-abef10b9e465 | US labels (doxycycline, amoxicillin otitis dose)
+rebuild | med | fda.gov | https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/050784s040lbl.pdf | FDA labels: azithromycin, amoxicillin ear-infection dose
+rebuild | med | cdc.gov | (no URL returned by search this round) | pertussis infant azithromycin dose (<1 month); RMSF doxycycline any age
+rebuild | med | nhs.uk | https://www.nhs.uk/medicines/ferrous-sulfate/how-and-when-to-take-ferrous-sulfate/ | iron dosing second source
+rebuild | med | nice.org.uk | (no URL returned by search this round) | animal bite antibiotic choice/dose
+rebuild | med | medlineplus.gov | (no URL returned by search this round) | consumer second source for all
+rebuild | med | ncbi.nlm.nih.gov | https://pmc.ncbi.nlm.nih.gov/articles/PMC4861987/table/T5 | pertussis antibiotic table by age (CDC 2005 guideline reproduced)
+rebuild | med | aafp.org | https://www.aafp.org/pubs/afp/issues/2006/0715/p333.html | CDC pertussis treatment by age summary
+rebuild | med | medicines.org.uk | https://www.medicines.org.uk/emc/product/3006/smpc | UK SmPCs (Tier 1 labels) as second agreeing source
