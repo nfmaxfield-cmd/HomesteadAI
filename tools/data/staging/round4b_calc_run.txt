@@ -1,0 +1,414 @@
+round4b spot calls on merged temp copy (HOMESTEAD_TOOLDATA=/home/claude/scratch/m4b/data). Pregnant adult = adult call; pregnancy text is in warnings/contraindications.
+
+## doxycycline_lyme
+  1 y 10 kg              22.0-22.0 mg/dose x [2.0, 2.0]/day, daily max None
+  7 y 22 kg              48.4-48.4 mg/dose x [2.0, 2.0]/day, daily max None
+  10 y 30 kg             66.0-66.0 mg/dose x [2.0, 2.0]/day, daily max None | alts: NICE 9 to 12 years (owner: shown alongside CDC, neither ranked)
+  adult 70 kg            REFUSED: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again  -> doxycycline_lyme_adult
+  pregnant adult 60 kg   REFUSED: Only covers weight under 45 kg (person is 60 kg). Another vetted entry covers this age and weight; call again  -> doxycycline_lyme_adult
+
+## doxycycline_lyme_adult
+  1 y 10 kg              REFUSED: Not covered under 45 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with in -> doxycycline_lyme
+  7 y 22 kg              REFUSED: Not covered under 45 kg (person is 22 kg). Another vetted entry covers this age and weight; call again with in -> doxycycline_lyme
+  10 y 30 kg             REFUSED: Not covered under 45 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with in -> doxycycline_lyme
+  adult 70 kg            TEXT: 45 kg and over and adults: 100 mg twice daily for 10-14 days (CDC; AAFP/IDSA 10 days; NICE 21 days, or 200 mg 
+  pregnant adult 60 kg   TEXT: 45 kg and over and adults: 100 mg twice daily for 10-14 days (CDC; AAFP/IDSA 10 days; NICE 21 days, or 200 mg 
+
+## doxycycline_lyme_prophylaxis
+  1 y 10 kg              44.0-44.0 mg/dose x [1.0, 1.0]/day, daily max None
+  7 y 22 kg              96.8-96.8 mg/dose x [1.0, 1.0]/day, daily max None
+  10 y 30 kg             132.0-132.0 mg/dose x [1.0, 1.0]/day, daily max None
+  adult 70 kg            REFUSED: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again  -> doxycycline_lyme_prophylaxis_adult
+  pregnant adult 60 kg   REFUSED: Only covers weight under 45 kg (person is 60 kg). Another vetted entry covers this age and weight; call again  -> doxycycline_lyme_prophylaxis_adult
+
+## doxycycline_lyme_prophylaxis_adult
+  1 y 10 kg              REFUSED: Not covered under 45 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with in -> doxycycline_lyme_prophylaxis
+  7 y 22 kg              REFUSED: Not covered under 45 kg (person is 22 kg). Another vetted entry covers this age and weight; call again with in -> doxycycline_lyme_prophylaxis
+  10 y 30 kg             REFUSED: Not covered under 45 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with in -> doxycycline_lyme_prophylaxis
+  adult 70 kg            TEXT: 45 kg and over and adults: 200 mg as a single dose within 72 hours of tick removal (CDC, AAFP/IDSA).
+  pregnant adult 60 kg   TEXT: 45 kg and over and adults: 200 mg as a single dose within 72 hours of tick removal (CDC, AAFP/IDSA).
+
+## amoxicillin_lyme
+  1 y 10 kg              166.7-166.7 mg/dose x [3.0, 3.0]/day, daily max 500.0 | alts: NICE children 33 kg and under
+  7 y 22 kg              366.7-366.7 mg/dose x [3.0, 3.0]/day, daily max 1100.0 | alts: NICE children 33 kg and under
+  10 y 30 kg             500.0-500.0 mg/dose x [3.0, 3.0]/day, daily max 1500.0 | alts: NICE children 33 kg and under
+  adult 70 kg            REFUSED: Not covered above age 17.99 years (person is 35). Another vetted entry covers this age and weight; call again  -> amoxicillin_lyme_adult
+  pregnant adult 60 kg   REFUSED: Not covered above age 17.99 years (person is 28). Another vetted entry covers this age and weight; call again  -> amoxicillin_lyme_adult
+
+## amoxicillin_lyme_adult
+  1 y 10 kg              REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with -> amoxicillin_lyme
+  7 y 22 kg              REFUSED: Not covered under age 18 years (person is 7). Another vetted entry covers this age and weight; call again with -> amoxicillin_lyme
+  10 y 30 kg             REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again wit -> amoxicillin_lyme
+  adult 70 kg            500-500 mg/dose x [3.0, 3.0]/day, daily max None | alts: NICE adults and young people 12+
+  pregnant adult 60 kg   500-500 mg/dose x [3.0, 3.0]/day, daily max None | alts: NICE adults and young people 12+
+
+## penicillin_v_strep_under1
+  1 y 10 kg              REFUSED: Not covered above age 0.99 years (person is 1). Another vetted entry covers this age and weight; call again wi -> penicillin_v_strep_1to5
+  7 y 22 kg              REFUSED: Not covered above age 0.99 years (person is 7). Another vetted entry covers this age and weight; call again wi -> penicillin_v_strep_6to11
+  10 y 30 kg             REFUSED: Not covered above age 0.99 years (person is 10). Another vetted entry covers this age and weight; call again w -> penicillin_v_strep_6to11
+  adult 70 kg            REFUSED: Not covered above age 0.99 years (person is 35). Another vetted entry covers this age and weight; call again w -> penicillin_v_strep_12plus
+  pregnant adult 60 kg   REFUSED: Not covered above age 0.99 years (person is 28). Another vetted entry covers this age and weight; call again w -> penicillin_v_strep_12plus
+
+## penicillin_v_strep_1to5
+  1 y 10 kg              TEXT: 1 to 5 years (10 to under 21 kg): 250 mg twice daily (MSF, NICE; NICE also 125 mg four times daily).
+  7 y 22 kg              REFUSED: Not covered above age 5.99 years (person is 7). Another vetted entry covers this age and weight; call again wi -> penicillin_v_strep_6to11
+  10 y 30 kg             REFUSED: Not covered above age 5.99 years (person is 10). Another vetted entry covers this age and weight; call again w -> penicillin_v_strep_6to11
+  adult 70 kg            REFUSED: Not covered above age 5.99 years (person is 35). Another vetted entry covers this age and weight; call again w -> penicillin_v_strep_12plus
+  pregnant adult 60 kg   REFUSED: Not covered above age 5.99 years (person is 28). Another vetted entry covers this age and weight; call again w -> penicillin_v_strep_12plus
+
+## penicillin_v_strep_6to11
+  1 y 10 kg              REFUSED: Not covered under age 6 years (person is 1). Another vetted entry covers this age and weight; call again with  -> penicillin_v_strep_1to5
+  7 y 22 kg              TEXT: 6 to 11 years (21 to under 39 kg): 500 mg twice daily (MSF, NICE; NICE also 250 mg four times daily).
+  10 y 30 kg             TEXT: 6 to 11 years (21 to under 39 kg): 500 mg twice daily (MSF, NICE; NICE also 250 mg four times daily).
+  adult 70 kg            REFUSED: Not covered above age 11.99 years (person is 35). Another vetted entry covers this age and weight; call again  -> penicillin_v_strep_12plus
+  pregnant adult 60 kg   REFUSED: Not covered above age 11.99 years (person is 28). Another vetted entry covers this age and weight; call again  -> penicillin_v_strep_12plus
+
+## penicillin_v_strep_12plus
+  1 y 10 kg              REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with -> penicillin_v_strep_1to5
+  7 y 22 kg              REFUSED: Not covered under age 12 years (person is 7). Another vetted entry covers this age and weight; call again with -> penicillin_v_strep_6to11
+  10 y 30 kg             REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again wit -> penicillin_v_strep_6to11
+  adult 70 kg            TEXT: 12 years and over and adults (39 kg and over): 1 g twice daily (MSF, NICE; NICE also 500 mg four times daily).
+  pregnant adult 60 kg   TEXT: 12 years and over and adults (39 kg and over): 1 g twice daily (MSF, NICE; NICE also 500 mg four times daily).
+
+## nitrofurantoin_cystitis_child
+  1 y 10 kg              7.5-7.5 mg/dose x [4.0, 4.0]/day, daily max None
+  7 y 22 kg              16.5-16.5 mg/dose x [4.0, 4.0]/day, daily max None
+  10 y 30 kg             22.5-22.5 mg/dose x [4.0, 4.0]/day, daily max None
+  adult 70 kg            REFUSED: Not covered above age 11.99 years (person is 35). Another vetted entry covers this age and weight; call again  -> nitrofurantoin_cystitis_adult
+  pregnant adult 60 kg   REFUSED: Not covered above age 11.99 years (person is 28). Another vetted entry covers this age and weight; call again  -> nitrofurantoin_cystitis_adult
+
+## nitrofurantoin_cystitis_12to15
+  1 y 10 kg              REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with -> nitrofurantoin_cystitis_child
+  7 y 22 kg              REFUSED: Not covered under age 12 years (person is 7). Another vetted entry covers this age and weight; call again with -> nitrofurantoin_cystitis_child
+  10 y 30 kg             REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again wit -> nitrofurantoin_cystitis_child
+  adult 70 kg            REFUSED: Not covered above age 15.99 years (person is 35). Another vetted entry covers this age and weight; call again  -> nitrofurantoin_cystitis_adult
+  pregnant adult 60 kg   REFUSED: Not covered above age 15.99 years (person is 28). Another vetted entry covers this age and weight; call again  -> nitrofurantoin_cystitis_adult
+
+## nitrofurantoin_cystitis_adult
+  1 y 10 kg              REFUSED: Not covered under age 16 years (person is 1). Another vetted entry covers this age and weight; call again with -> nitrofurantoin_cystitis_child
+  7 y 22 kg              REFUSED: Not covered under age 16 years (person is 7). Another vetted entry covers this age and weight; call again with -> nitrofurantoin_cystitis_child
+  10 y 30 kg             REFUSED: Not covered under age 16 years (person is 10). Another vetted entry covers this age and weight; call again wit -> nitrofurantoin_cystitis_child
+  adult 70 kg            TEXT: 16 and over: 100 mg modified-release twice a day (or 50 mg four times a day) - women 3 days; men and pregnant  | alts: MSF adult
+  pregnant adult 60 kg   TEXT: 16 and over: 100 mg modified-release twice a day (or 50 mg four times a day) - women 3 days; men and pregnant  | alts: MSF adult
+
+## fosfomycin_cystitis
+  1 y 10 kg              REFUSED: Not covered under age 16 years (person is 1). No vetted dose covers this person; get help.
+  7 y 22 kg              REFUSED: Not covered under age 16 years (person is 7). No vetted dose covers this person; get help.
+  10 y 30 kg             REFUSED: Not covered under age 16 years (person is 10). No vetted dose covers this person; get help.
+  adult 70 kg            TEXT: Women 16 and over: 3 g as a single dose (one sachet) (MSF, NICE).
+  pregnant adult 60 kg   TEXT: Women 16 and over: 3 g as a single dose (one sachet) (MSF, NICE).
+
+## clindamycin_skin
+  1 y 10 kg              100.0-130.0 mg/dose x [3.0, 3.0]/day, daily max None
+  7 y 22 kg              220.0-286.0 mg/dose x [3.0, 3.0]/day, daily max None
+  10 y 30 kg             300.0-390.0 mg/dose x [3.0, 3.0]/day, daily max None
+  adult 70 kg            REFUSED: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again  -> clindamycin_skin_adult
+  pregnant adult 60 kg   REFUSED: Only covers weight under 45 kg (person is 60 kg). Another vetted entry covers this age and weight; call again  -> clindamycin_skin_adult
+
+## clindamycin_skin_adult
+  1 y 10 kg              REFUSED: Not covered under 45 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with in -> clindamycin_skin
+  7 y 22 kg              REFUSED: Not covered under 45 kg (person is 22 kg). Another vetted entry covers this age and weight; call again with in -> clindamycin_skin
+  10 y 30 kg             REFUSED: Not covered under 45 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with in -> clindamycin_skin
+  adult 70 kg            TEXT: 45 kg and over (13 years and over) and adults: 600 mg 3 times daily for 7 to 10 days (MSF).
+  pregnant adult 60 kg   TEXT: 45 kg and over (13 years and over) and adults: 600 mg 3 times daily for 7 to 10 days (MSF).
+
+## ceftriaxone_severe_newborn
+  1 y 10 kg              REFUSED: Not covered above age 0.08 years (person is 1). Another vetted entry covers this age and weight; call again wi -> ceftriaxone_severe_child
+  7 y 22 kg              REFUSED: Not covered above age 0.08 years (person is 7). Another vetted entry covers this age and weight; call again wi -> ceftriaxone_severe_child
+  10 y 30 kg             REFUSED: Not covered above age 0.08 years (person is 10). Another vetted entry covers this age and weight; call again w -> ceftriaxone_severe_child
+  adult 70 kg            REFUSED: Not covered above age 0.08 years (person is 35). Another vetted entry covers this age and weight; call again w -> ceftriaxone_severe_adult
+  pregnant adult 60 kg   REFUSED: Not covered above age 0.08 years (person is 28). Another vetted entry covers this age and weight; call again w -> ceftriaxone_severe_adult
+
+## ceftriaxone_severe_child
+  1 y 10 kg              500.0-1000.0 mg/dose x [1.0, 1.0]/day, daily max 4000.0
+  7 y 22 kg              1100.0-2200.0 mg/dose x [1.0, 1.0]/day, daily max 4000.0
+  10 y 30 kg             1500.0-3000.0 mg/dose x [1.0, 1.0]/day, daily max 4000.0
+  adult 70 kg            REFUSED: Only covers weight under 50 kg (person is 70 kg). Another vetted entry covers this age and weight; call again  -> ceftriaxone_severe_adult
+  pregnant adult 60 kg   REFUSED: Only covers weight under 50 kg (person is 60 kg). Another vetted entry covers this age and weight; call again  -> ceftriaxone_severe_adult
+
+## ceftriaxone_severe_adult
+  1 y 10 kg              REFUSED: Not covered under 50 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with in -> ceftriaxone_severe_child
+  7 y 22 kg              REFUSED: Not covered under 50 kg (person is 22 kg). Another vetted entry covers this age and weight; call again with in -> ceftriaxone_severe_child
+  10 y 30 kg             REFUSED: Not covered under 50 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with in -> ceftriaxone_severe_child
+  adult 70 kg            TEXT: 50 kg and over and adults: 1 to 2 g once daily (meningitis: up to 2 g twice daily or 4 g once daily) (MSF).
+  pregnant adult 60 kg   TEXT: 50 kg and over and adults: 1 to 2 g once daily (meningitis: up to 2 g twice daily or 4 g once daily) (MSF).
+
+## ceftriaxone_gonorrhoea
+  1 y 10 kg              TEXT: Child under 45 kg: 125 mg IM single dose (MSF).
+  7 y 22 kg              TEXT: Child under 45 kg: 125 mg IM single dose (MSF).
+  10 y 30 kg             TEXT: Child under 45 kg: 125 mg IM single dose (MSF).
+  adult 70 kg            REFUSED: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again  -> ceftriaxone_gonorrhoea_adult
+  pregnant adult 60 kg   REFUSED: Only covers weight under 45 kg (person is 60 kg). Another vetted entry covers this age and weight; call again  -> ceftriaxone_gonorrhoea_adult
+
+## ceftriaxone_gonorrhoea_adult
+  1 y 10 kg              REFUSED: Not covered under 45 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with in -> ceftriaxone_gonorrhoea
+  7 y 22 kg              REFUSED: Not covered under 45 kg (person is 22 kg). Another vetted entry covers this age and weight; call again with in -> ceftriaxone_gonorrhoea
+  10 y 30 kg             REFUSED: Not covered under 45 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with in -> ceftriaxone_gonorrhoea
+  adult 70 kg            TEXT: 45 kg and over and adults: 500 mg IM single dose (MSF).
+  pregnant adult 60 kg   TEXT: 45 kg and over and adults: 500 mg IM single dose (MSF).
+
+## ceftriaxone_pelvic
+  1 y 10 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this 
+  7 y 22 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 7). No vetted dose covers this 
+  10 y 30 kg             REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this
+  adult 70 kg            500-500 mg/dose x [1.0, 1.0]/day, daily max None | alts: HSE Ireland
+  pregnant adult 60 kg   500-500 mg/dose x [1.0, 1.0]/day, daily max None | alts: HSE Ireland
+
+## doxycycline_pelvic
+  1 y 10 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this 
+  7 y 22 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 7). No vetted dose covers this 
+  10 y 30 kg             REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this
+  adult 70 kg            100-100 mg/dose x [2.0, 2.0]/day, daily max None
+  pregnant adult 60 kg   100-100 mg/dose x [2.0, 2.0]/day, daily max None
+
+## metronidazole_pelvic
+  1 y 10 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this 
+  7 y 22 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 7). No vetted dose covers this 
+  10 y 30 kg             REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this
+  adult 70 kg            500-500 mg/dose x [2.0, 2.0]/day, daily max None | alts: HSE Ireland
+  pregnant adult 60 kg   500-500 mg/dose x [2.0, 2.0]/day, daily max None | alts: HSE Ireland
+
+## erythromycin_pelvic
+  1 y 10 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this 
+  7 y 22 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 7). No vetted dose covers this 
+  10 y 30 kg             REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this
+  adult 70 kg            1000-1000 mg/dose x [2.0, 2.0]/day, daily max None
+  pregnant adult 60 kg   1000-1000 mg/dose x [2.0, 2.0]/day, daily max None
+
+## clotrimazole_vaginal
+  1 y 10 kg              REFUSED: Not covered under age 16 years (person is 1). No vetted dose covers this person; get help.
+  7 y 22 kg              REFUSED: Not covered under age 16 years (person is 7). No vetted dose covers this person; get help.
+  10 y 30 kg             REFUSED: Not covered under age 16 years (person is 10). No vetted dose covers this person; get help.
+  adult 70 kg            TEXT: 16 and over: one 500 mg vaginal tablet (pessary) once at bedtime, OR 100 mg every night for 6 nights (MSF, NHS
+  pregnant adult 60 kg   TEXT: 16 and over: one 500 mg vaginal tablet (pessary) once at bedtime, OR 100 mg every night for 6 nights (MSF, NHS
+
+## clotrimazole_skin
+  1 y 10 kg              TEXT: Cream 1% (or 2%): apply thinly 2 or 3 times a day for 2 to 4 weeks, depending on what it is for (NHS).
+  7 y 22 kg              TEXT: Cream 1% (or 2%): apply thinly 2 or 3 times a day for 2 to 4 weeks, depending on what it is for (NHS).
+  10 y 30 kg             TEXT: Cream 1% (or 2%): apply thinly 2 or 3 times a day for 2 to 4 weeks, depending on what it is for (NHS).
+  adult 70 kg            TEXT: Cream 1% (or 2%): apply thinly 2 or 3 times a day for 2 to 4 weeks, depending on what it is for (NHS).
+  pregnant adult 60 kg   TEXT: Cream 1% (or 2%): apply thinly 2 or 3 times a day for 2 to 4 weeks, depending on what it is for (NHS).
+
+## doxycycline_brucellosis
+  1 y 10 kg              REFUSED: Not covered under age 8 years (person is 1). No vetted dose covers this person; get help.
+  7 y 22 kg              REFUSED: Not covered under age 8 years (person is 7). No vetted dose covers this person; get help.
+  10 y 30 kg             60.0-66.0 mg/dose x [2.0, 2.0]/day, daily max None
+  adult 70 kg            REFUSED: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again  -> doxycycline_brucellosis_adult
+  pregnant adult 60 kg   REFUSED: Only covers weight under 45 kg (person is 60 kg). Another vetted entry covers this age and weight; call again  -> doxycycline_brucellosis_adult
+
+## doxycycline_brucellosis_adult
+  1 y 10 kg              REFUSED: Not covered under age 8 years (person is 1). No vetted dose covers this person; get help.
+  7 y 22 kg              REFUSED: Not covered under age 8 years (person is 7). No vetted dose covers this person; get help.
+  10 y 30 kg             REFUSED: Not covered under 45 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with in -> doxycycline_brucellosis
+  adult 70 kg            TEXT: 45 kg and over and adults: 100 mg 2 times daily for 6 weeks, with rifampicin (MSF).
+  pregnant adult 60 kg   TEXT: 45 kg and over and adults: 100 mg 2 times daily for 6 weeks, with rifampicin (MSF).
+
+## rifampicin_brucellosis
+  1 y 10 kg              150.0-200.0 mg/dose x [1.0, 1.0]/day, daily max 600.0
+  7 y 22 kg              330.0-440.0 mg/dose x [1.0, 1.0]/day, daily max 600.0
+  10 y 30 kg             450.0-600.0 mg/dose x [1.0, 1.0]/day, daily max 600.0
+  adult 70 kg            REFUSED: Not covered above age 17.99 years (person is 35). Another vetted entry covers this age and weight; call again  -> rifampicin_brucellosis_adult
+  pregnant adult 60 kg   REFUSED: Not covered above age 17.99 years (person is 28). Another vetted entry covers this age and weight; call again  -> rifampicin_brucellosis_adult
+
+## rifampicin_brucellosis_adult
+  1 y 10 kg              REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with -> rifampicin_brucellosis
+  7 y 22 kg              REFUSED: Not covered under age 18 years (person is 7). Another vetted entry covers this age and weight; call again with -> rifampicin_brucellosis
+  10 y 30 kg             REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again wit -> rifampicin_brucellosis
+  adult 70 kg            600-600 mg/dose x [1.0, 1.0]/day, daily max None
+  pregnant adult 60 kg   600-600 mg/dose x [1.0, 1.0]/day, daily max None
+
+## cotrimoxazole_brucellosis
+  1 y 10 kg              200.0-200.0 mg/dose x [2.0, 2.0]/day, daily max None
+  7 y 22 kg              440.0-440.0 mg/dose x [2.0, 2.0]/day, daily max None
+  10 y 30 kg             REFUSED: Not covered above age 7.99 years (person is 10). No vetted dose covers this person; get help.
+  adult 70 kg            REFUSED: Not covered above age 7.99 years (person is 35). No vetted dose covers this person; get help.
+  pregnant adult 60 kg   REFUSED: Not covered above age 7.99 years (person is 28). No vetted dose covers this person; get help.
+
+## doxycycline_q_fever
+  1 y 10 kg              22.0-22.0 mg/dose x [2.0, 2.0]/day, daily max None
+  7 y 22 kg              48.4-48.4 mg/dose x [2.0, 2.0]/day, daily max None
+  10 y 30 kg             66.0-66.0 mg/dose x [2.0, 2.0]/day, daily max None
+  adult 70 kg            REFUSED: Not covered above age 17.99 years (person is 35). Another vetted entry covers this age and weight; call again  -> doxycycline_q_fever_adult
+  pregnant adult 60 kg   REFUSED: Not covered above age 17.99 years (person is 28). Another vetted entry covers this age and weight; call again  -> doxycycline_q_fever_adult
+
+## doxycycline_q_fever_adult
+  1 y 10 kg              REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with -> doxycycline_q_fever
+  7 y 22 kg              REFUSED: Not covered under age 18 years (person is 7). Another vetted entry covers this age and weight; call again with -> doxycycline_q_fever
+  10 y 30 kg             REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again wit -> doxycycline_q_fever
+  adult 70 kg            100-100 mg/dose x [2.0, 2.0]/day, daily max None
+  pregnant adult 60 kg   100-100 mg/dose x [2.0, 2.0]/day, daily max None
+
+## cotrimoxazole_q_fever_pregnancy
+  1 y 10 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this 
+  7 y 22 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 7). No vetted dose covers this 
+  10 y 30 kg             REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this
+  adult 70 kg            800-800 mg/dose x [2.0, 2.0]/day, daily max None
+  pregnant adult 60 kg   800-800 mg/dose x [2.0, 2.0]/day, daily max None
+
+## vitamin_c_scurvy_child
+  1 y 10 kg              TEXT: Child 1 month to 11 years: 100 mg 3 times daily (MSF option 1). | alts: MSF option 2: 1 month to 3 years
+  7 y 22 kg              TEXT: Child 1 month to 11 years: 100 mg 3 times daily (MSF option 1). | alts: MSF option 2: 4 to 11 years
+  10 y 30 kg             TEXT: Child 1 month to 11 years: 100 mg 3 times daily (MSF option 1). | alts: MSF option 2: 4 to 11 years
+  adult 70 kg            REFUSED: Not covered above age 11.99 years (person is 35). Another vetted entry covers this age and weight; call again  -> vitamin_c_scurvy_adult
+  pregnant adult 60 kg   REFUSED: Not covered above age 11.99 years (person is 28). Another vetted entry covers this age and weight; call again  -> vitamin_c_scurvy_adult
+
+## vitamin_c_scurvy_adult
+  1 y 10 kg              REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with -> vitamin_c_scurvy_child
+  7 y 22 kg              REFUSED: Not covered under age 12 years (person is 7). Another vetted entry covers this age and weight; call again with -> vitamin_c_scurvy_child
+  10 y 30 kg             REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again wit -> vitamin_c_scurvy_child
+  adult 70 kg            TEXT: 12 years and over and adults: 250 mg 3 times daily (MSF option 1). | alts: MSF option 2
+  pregnant adult 60 kg   TEXT: 12 years and over and adults: 250 mg 3 times daily (MSF option 1). | alts: MSF option 2
+
+## vitamin_c_scurvy_prevention
+  1 y 10 kg              TEXT: Child and adult: 50 mg once daily, as long as the situation requires (MSF).
+  7 y 22 kg              TEXT: Child and adult: 50 mg once daily, as long as the situation requires (MSF).
+  10 y 30 kg             TEXT: Child and adult: 50 mg once daily, as long as the situation requires (MSF).
+  adult 70 kg            TEXT: Child and adult: 50 mg once daily, as long as the situation requires (MSF).
+  pregnant adult 60 kg   TEXT: Child and adult: 50 mg once daily, as long as the situation requires (MSF).
+
+## vitamin_d_rickets_under3m
+  1 y 10 kg              REFUSED: Not covered above age 0.25 years (person is 1). Another vetted entry covers this age and weight; call again wi -> vitamin_d_rickets_1to11y
+  7 y 22 kg              REFUSED: Not covered above age 0.25 years (person is 7). Another vetted entry covers this age and weight; call again wi -> vitamin_d_rickets_1to11y
+  10 y 30 kg             REFUSED: Not covered above age 0.25 years (person is 10). Another vetted entry covers this age and weight; call again w -> vitamin_d_rickets_1to11y
+  adult 70 kg            REFUSED: Not covered above age 0.25 years (person is 35). Another vetted entry covers this age and weight; call again w -> vitamin_d_rickets_12plus
+  pregnant adult 60 kg   REFUSED: Not covered above age 0.25 years (person is 28). Another vetted entry covers this age and weight; call again w -> vitamin_d_rickets_12plus
+
+## vitamin_d_rickets_3to11m
+  1 y 10 kg              REFUSED: Not covered above age 0.99 years (person is 1). Another vetted entry covers this age and weight; call again wi -> vitamin_d_rickets_1to11y
+  7 y 22 kg              REFUSED: Not covered above age 0.99 years (person is 7). Another vetted entry covers this age and weight; call again wi -> vitamin_d_rickets_1to11y
+  10 y 30 kg             REFUSED: Not covered above age 0.99 years (person is 10). Another vetted entry covers this age and weight; call again w -> vitamin_d_rickets_1to11y
+  adult 70 kg            REFUSED: Not covered above age 0.99 years (person is 35). Another vetted entry covers this age and weight; call again w -> vitamin_d_rickets_12plus
+  pregnant adult 60 kg   REFUSED: Not covered above age 0.99 years (person is 28). Another vetted entry covers this age and weight; call again w -> vitamin_d_rickets_12plus
+
+## vitamin_d_rickets_1to11y
+  1 y 10 kg              TEXT: 1 to 11 years: 3,000 to 6,000 IU once daily for 3 months, OR 150,000 IU as a single dose (MSF). Then maintenan
+  7 y 22 kg              TEXT: 1 to 11 years: 3,000 to 6,000 IU once daily for 3 months, OR 150,000 IU as a single dose (MSF). Then maintenan
+  10 y 30 kg             TEXT: 1 to 11 years: 3,000 to 6,000 IU once daily for 3 months, OR 150,000 IU as a single dose (MSF). Then maintenan
+  adult 70 kg            REFUSED: Not covered above age 11.99 years (person is 35). Another vetted entry covers this age and weight; call again  -> vitamin_d_rickets_12plus
+  pregnant adult 60 kg   REFUSED: Not covered above age 11.99 years (person is 28). Another vetted entry covers this age and weight; call again  -> vitamin_d_rickets_12plus
+
+## vitamin_d_rickets_12plus
+  1 y 10 kg              REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with -> vitamin_d_rickets_1to11y
+  7 y 22 kg              REFUSED: Not covered under age 12 years (person is 7). Another vetted entry covers this age and weight; call again with -> vitamin_d_rickets_1to11y
+  10 y 30 kg             REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again wit -> vitamin_d_rickets_1to11y
+  adult 70 kg            TEXT: 12 years and over and adults: 6,000 IU once daily for 3 months, OR 300,000 IU as a single dose (MSF). Then mai
+  pregnant adult 60 kg   TEXT: 12 years and over and adults: 6,000 IU once daily for 3 months, OR 300,000 IU as a single dose (MSF). Then mai
+
+## vitamin_d_prevention_infant
+  1 y 10 kg              REFUSED: Not covered above age 0.5 years (person is 1). No vetted dose covers this person; get help.
+  7 y 22 kg              REFUSED: Not covered above age 0.5 years (person is 7). No vetted dose covers this person; get help.
+  10 y 30 kg             REFUSED: Not covered above age 0.5 years (person is 10). No vetted dose covers this person; get help.
+  adult 70 kg            REFUSED: Not covered above age 0.5 years (person is 35). No vetted dose covers this person; get help.
+  pregnant adult 60 kg   REFUSED: Not covered above age 0.5 years (person is 28). No vetted dose covers this person; get help.
+
+## vitamin_d_prevention_pregnancy
+  1 y 10 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this 
+  7 y 22 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 7). No vetted dose covers this 
+  10 y 30 kg             REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this
+  adult 70 kg            TEXT: Adult pregnant women: 100,000 IU as a single dose (one 2 ml ampoule, by mouth) in the 6th or 7th month of preg
+  pregnant adult 60 kg   TEXT: Adult pregnant women: 100,000 IU as a single dose (one 2 ml ampoule, by mouth) in the 6th or 7th month of preg
+
+## thiamine_beriberi
+  1 y 10 kg              TEXT: Acute beriberi: 50 mg 3 times daily for a few days until better, then 10 mg once daily until full recovery (se
+  7 y 22 kg              TEXT: Acute beriberi: 50 mg 3 times daily for a few days until better, then 10 mg once daily until full recovery (se
+  10 y 30 kg             TEXT: Acute beriberi: 50 mg 3 times daily for a few days until better, then 10 mg once daily until full recovery (se
+  adult 70 kg            TEXT: Acute beriberi: 50 mg 3 times daily for a few days until better, then 10 mg once daily until full recovery (se
+  pregnant adult 60 kg   TEXT: Acute beriberi: 50 mg 3 times daily for a few days until better, then 10 mg once daily until full recovery (se
+
+## thiamine_alcohol
+  1 y 10 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this 
+  7 y 22 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 7). No vetted dose covers this 
+  10 y 30 kg             REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this
+  adult 70 kg            100-100 mg/dose x [1.0, 1.0]/day, daily max None
+  pregnant adult 60 kg   100-100 mg/dose x [1.0, 1.0]/day, daily max None
+
+## thiamine_wernicke
+  1 y 10 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this 
+  7 y 22 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 7). No vetted dose covers this 
+  10 y 30 kg             REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this
+  adult 70 kg            100-100 mg/dose x [2.0, 3.0]/day, daily max None
+  pregnant adult 60 kg   100-100 mg/dose x [2.0, 3.0]/day, daily max None
+
+## nicotinamide_pellagra
+  1 y 10 kg              TEXT: Child and adult: 100 mg 3 times daily, with a protein-rich diet, until fully cured (MSF).
+  7 y 22 kg              TEXT: Child and adult: 100 mg 3 times daily, with a protein-rich diet, until fully cured (MSF).
+  10 y 30 kg             TEXT: Child and adult: 100 mg 3 times daily, with a protein-rich diet, until fully cured (MSF).
+  adult 70 kg            TEXT: Child and adult: 100 mg 3 times daily, with a protein-rich diet, until fully cured (MSF).
+  pregnant adult 60 kg   TEXT: Child and adult: 100 mg 3 times daily, with a protein-rich diet, until fully cured (MSF).
+
+## iodized_oil_under1
+  1 y 10 kg              REFUSED: Not covered above age 0.99 years (person is 1). Another vetted entry covers this age and weight; call again wi -> iodized_oil_1to5
+  7 y 22 kg              REFUSED: Not covered above age 0.99 years (person is 7). Another vetted entry covers this age and weight; call again wi -> iodized_oil_6to15
+  10 y 30 kg             REFUSED: Not covered above age 0.99 years (person is 10). Another vetted entry covers this age and weight; call again w -> iodized_oil_6to15
+  adult 70 kg            REFUSED: Not covered above age 0.99 years (person is 35). Another vetted entry covers this age and weight; call again w -> iodized_oil_women
+  pregnant adult 60 kg   REFUSED: Not covered above age 0.99 years (person is 28). Another vetted entry covers this age and weight; call again w -> iodized_oil_women
+
+## iodized_oil_1to5
+  1 y 10 kg              TEXT: Child 1 to under 6 years: 2 capsules (380 mg iodine) once a year (MSF).
+  7 y 22 kg              REFUSED: Not covered above age 5.99 years (person is 7). Another vetted entry covers this age and weight; call again wi -> iodized_oil_6to15
+  10 y 30 kg             REFUSED: Not covered above age 5.99 years (person is 10). Another vetted entry covers this age and weight; call again w -> iodized_oil_6to15
+  adult 70 kg            REFUSED: Not covered above age 5.99 years (person is 35). Another vetted entry covers this age and weight; call again w -> iodized_oil_women
+  pregnant adult 60 kg   REFUSED: Not covered above age 5.99 years (person is 28). Another vetted entry covers this age and weight; call again w -> iodized_oil_women
+
+## iodized_oil_6to15
+  1 y 10 kg              REFUSED: Not covered under age 6 years (person is 1). Another vetted entry covers this age and weight; call again with  -> iodized_oil_1to5
+  7 y 22 kg              TEXT: Child 6 to 15 years: 3 capsules (570 mg iodine) once a year (MSF).
+  10 y 30 kg             TEXT: Child 6 to 15 years: 3 capsules (570 mg iodine) once a year (MSF).
+  adult 70 kg            REFUSED: Not covered above age 15.99 years (person is 35). Another vetted entry covers this age and weight; call again  -> iodized_oil_women
+  pregnant adult 60 kg   REFUSED: Not covered above age 15.99 years (person is 28). Another vetted entry covers this age and weight; call again  -> iodized_oil_women
+
+## iodized_oil_women
+  1 y 10 kg              REFUSED: Not covered under age 16 years (person is 1). Another vetted entry covers this age and weight; call again with -> iodized_oil_1to5
+  7 y 22 kg              REFUSED: Not covered under age 16 years (person is 7). Another vetted entry covers this age and weight; call again with -> iodized_oil_6to15
+  10 y 30 kg             REFUSED: Not covered under age 16 years (person is 10). Another vetted entry covers this age and weight; call again wit -> iodized_oil_6to15
+  adult 70 kg            TEXT: Pregnant women or women of childbearing age: 2 capsules (380 mg iodine) once a year (MSF). MSF gives NO dose f
+  pregnant adult 60 kg   TEXT: Pregnant women or women of childbearing age: 2 capsules (380 mg iodine) once a year (MSF). MSF gives NO dose f
+
+## iron_anaemia_6to11
+  1 y 10 kg              REFUSED: Not covered under age 6 years (person is 1). Another vetted entry covers this age and weight; call again with  -> iron_anaemia
+  7 y 22 kg              TEXT: Child 6 to under 12 years: 65 mg ELEMENTAL iron 2 times daily for 3 months (MSF).
+  10 y 30 kg             TEXT: Child 6 to under 12 years: 65 mg ELEMENTAL iron 2 times daily for 3 months (MSF).
+  adult 70 kg            REFUSED: Not covered above age 11.99 years (person is 35). Another vetted entry covers this age and weight; call again  -> iron_anaemia_adult
+  pregnant adult 60 kg   REFUSED: Not covered above age 11.99 years (person is 28). Another vetted entry covers this age and weight; call again  -> iron_anaemia_adult
+
+## amitriptyline_depression
+  1 y 10 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this 
+  7 y 22 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 7). No vetted dose covers this 
+  10 y 30 kg             REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this
+  adult 70 kg            25-25 mg/dose x [1.0, 1.0]/day, daily max 150.0 | alts: WHO mhGAP
+  pregnant adult 60 kg   25-25 mg/dose x [1.0, 1.0]/day, daily max 150.0 | alts: WHO mhGAP
+
+## amitriptyline_nerve_pain
+  1 y 10 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this 
+  7 y 22 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 7). No vetted dose covers this 
+  10 y 30 kg             REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this
+  adult 70 kg            25-25 mg/dose x [1.0, 1.0]/day, daily max 150.0
+  pregnant adult 60 kg   25-25 mg/dose x [1.0, 1.0]/day, daily max 150.0
+
+## carbamazepine_epilepsy_child
+  1 y 10 kg              25.0-25.0 mg/dose x [2.0, 2.0]/day, daily max 200.0 | alts: WHO mhGAP children
+  7 y 22 kg              55.0-55.0 mg/dose x [2.0, 2.0]/day, daily max 440.0 | alts: WHO mhGAP children
+  10 y 30 kg             75.0-75.0 mg/dose x [2.0, 2.0]/day, daily max 600.0 | alts: WHO mhGAP children
+  adult 70 kg            REFUSED: Not covered above age 11.99 years (person is 35). Another vetted entry covers this age and weight; call again  -> carbamazepine_epilepsy_12plus
+  pregnant adult 60 kg   REFUSED: Not covered above age 11.99 years (person is 28). Another vetted entry covers this age and weight; call again  -> carbamazepine_epilepsy_12plus
+
+## carbamazepine_epilepsy_12plus
+  1 y 10 kg              REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with -> carbamazepine_epilepsy_child
+  7 y 22 kg              REFUSED: Not covered under age 12 years (person is 7). Another vetted entry covers this age and weight; call again with -> carbamazepine_epilepsy_child
+  10 y 30 kg             REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again wit -> carbamazepine_epilepsy_child
+  adult 70 kg            TEXT: 12 years and over and adults: start 100 to 200 mg a day (once, or split in 2-3 doses); increase by 100 to 200  | alts: MSF maximum
+  pregnant adult 60 kg   TEXT: 12 years and over and adults: start 100 to 200 mg a day (once, or split in 2-3 doses); increase by 100 to 200  | alts: MSF maximum
+
+## carbamazepine_bipolar
+  1 y 10 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this 
+  7 y 22 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 7). No vetted dose covers this 
+  10 y 30 kg             REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this
+  adult 70 kg            100-100 mg/dose x [2.0, 2.0]/day, daily max 1200.0
+  pregnant adult 60 kg   100-100 mg/dose x [2.0, 2.0]/day, daily max 1200.0
+
+## carbamazepine_nerve_pain
+  1 y 10 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this 
+  7 y 22 kg              REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 7). No vetted dose covers this 
+  10 y 30 kg             REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this
+  adult 70 kg            200-200 mg/dose x [1.0, 3.0]/day, daily max None
+  pregnant adult 60 kg   200-200 mg/dose x [1.0, 3.0]/day, daily max None
