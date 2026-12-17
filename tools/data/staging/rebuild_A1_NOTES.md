@@ -60,3 +60,11 @@ All opened 2026-12-17.
 - newborn_ok=false for adrenaline and lidocaine.
 - Schema note: lidocaine's per-procedure mg/kg cap is stored in `max_daily_mg_per_kg`.
 - Design of experiment: not applicable. These are clinical limits taken from sources.
+
+## Vetter A (2026-12-17) — see MED_VET_A1r.md
+Now 18 entries (ibuprofen 30 kg+ child, epinephrine split by 30 kg, KI newborn split). Rectal diazepam: `rebuild_A1b.json` (6 entries).
+
+### Owner "both and notate" candidates
+- **Ibuprofen adult daily max 1200 vs 2400 mg.** Same use (pain/fever; the NZ labels list pain and fever as well as inflammation). So the lower 1200 (MSF) is main now; 2400 (Brufen + NZ suspension label) is the alternative. The main is single-source, so the entry is Provisional.
+- **Ibuprofen child 20 vs 30 mg/kg/day.** Same use (pain/fever). The lower 20 (Brufen) is main and 30 (MSF + NZ suspension label) is the alternative. The main is single-source, and the Brufen tablets it comes from are "not recommended under 12".
+- **Activated charcoal, child 1-12 (MSF 25 g once vs STM 3-19.5 g in 3 split doses) and adult (MSF 50 g vs FDA OTC 20-30 g).** Same use. MSF is kept as main because a lower charcoal dose is not clearly the stricter or safer one.

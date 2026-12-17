@@ -1,0 +1,78 @@
+paracetamol        newborn    paracetamol_oral_child | Verified | WITHHELD->alts: Newborn under 1 month (MSF) 35.0
+paracetamol        1y         paracetamol_oral_child | Verified | mg 150.0-150.0 daily_max 600.0 | fixed  | alts applying: Lower dose (Sweden, Al
+paracetamol        5y         paracetamol_oral_child | Verified | mg 270.0-270.0 daily_max 1080.0 | fixed  | alts applying: Lower dose (Sweden, Al
+paracetamol        30kg child paracetamol_oral_child | Verified | mg 450.0-450.0 daily_max 1800.0 | fixed  | alts applying: Lower dose (Sweden, Al
+paracetamol        adult      paracetamol_oral_adult | Verified | mg None-None daily_max 4000.0 | fixed 1-2 tablets (500-1000 mg) every 4-6 hours; max 8 t | alts applying: 
+paracetamol        70y        paracetamol_oral_adult | Verified | mg None-None daily_max 4000.0 | fixed 1-2 tablets (500-1000 mg) every 4-6 hours; max 8 t | alts applying: 
+ibuprofen          newborn    ERR Not covered under age 0.25 years (person is 0.02). No vetted dose covers this person; get help.
+ibuprofen          1y         ibuprofen_oral_child | Provisional | mg 50.0-100.0 daily_max 200.0 | fixed  | alts applying: MSF / suspension-label
+ibuprofen          5y         ibuprofen_oral_child | Provisional | mg 90.0-180.0 daily_max 360.0 | fixed  | alts applying: MSF / suspension-label
+ibuprofen          30kg child ibuprofen_oral_child_30kg | Provisional | mg 150.0-300.0 daily_max 600.0 | fixed  | alts applying: MSF daily total 30 mg/
+ibuprofen          adult      ibuprofen_oral_adult | Provisional | mg None-None daily_max 1200.0 | fixed 200-400 mg 3 to 4 times daily; max 1200 mg a day ( | alts applying: NZ data sheet adult ra,Period pain (Brufen)
+ibuprofen          70y        ibuprofen_oral_adult | Provisional | mg None-None daily_max 1200.0 | fixed 200-400 mg 3 to 4 times daily; max 1200 mg a day ( | alts applying: NZ data sheet adult ra,Period pain (Brufen)
+aspirin/heart attack newborn    ERR Not covered under age 16 years (person is 0.02). No vetted dose covers this person; get help.
+aspirin/heart attack 1y         ERR Not covered under age 16 years (person is 1). No vetted dose covers this person; get help.
+aspirin/heart attack 5y         ERR Not covered under age 16 years (person is 5). No vetted dose covers this person; get help.
+aspirin/heart attack 30kg child ERR Not covered under age 16 years (person is 9). No vetted dose covers this person; get help.
+aspirin/heart attack adult      aspirin_oral_heart_attack | Verified | mg None-None daily_max None | fixed 300 mg once | alts applying: US range (StatPearls)
+aspirin/heart attack 70y        aspirin_oral_heart_attack | Verified | mg None-None daily_max None | fixed 300 mg once | alts applying: US range (StatPearls)
+aspirin/pain       newborn    ERR Not covered under age 16 years (person is 0.02). No vetted dose covers this person; get help.
+aspirin/pain       1y         ERR Not covered under age 16 years (person is 1). No vetted dose covers this person; get help.
+aspirin/pain       5y         ERR Not covered under age 16 years (person is 5). No vetted dose covers this person; get help.
+aspirin/pain       30kg child ERR Not covered under age 16 years (person is 9). No vetted dose covers this person; get help.
+aspirin/pain       adult      aspirin_oral_pain_adult | Verified | mg None-None daily_max 3600.0 | fixed 300-900 mg (1-3 x 300 mg tablets), with or after f | alts applying: 
+aspirin/pain       70y        aspirin_oral_pain_adult | Verified | mg None-None daily_max 3600.0 | fixed 300-900 mg (1-3 x 300 mg tablets), with or after f | alts applying: 
+epinephrine        newborn    epinephrine_im_anaphylaxis_child | Provisional | WITHHELD->alts: MSF under 6 months 0.1-0.15 mg (0.1-0.15 mL of 1 mg/mL); Infant under 1 year (DBL) 0.05 mg (0.05 mL of 1:1,000)
+epinephrine        1y         epinephrine_im_anaphylaxis_child | Provisional | mg 0.1-0.1 daily_max None | fixed  | alts applying: Aspen NZ label cap 0.5,MSF 6 months to 5 year,Infant under 1 year (D,STM age bands (Solomon
+epinephrine        5y         epinephrine_im_anaphylaxis_child | Provisional | mg 0.2-0.2 daily_max None | fixed  | alts applying: Aspen NZ label cap 0.5,MSF 6 months to 5 year,Autoinjector 15 to und,STM age bands (Solomon
+epinephrine        30kg child epinephrine_im_anaphylaxis_30kg | Verified | mg None-None daily_max None | fixed 0.3-0.5 mg (0.3-0.5 mL of 1 mg/mL) IM, outer mid-t | alts applying: Autoinjector 30 kg and
+epinephrine        adult      epinephrine_im_anaphylaxis_30kg | Verified | mg None-None daily_max None | fixed 0.3-0.5 mg (0.3-0.5 mL of 1 mg/mL) IM, outer mid-t | alts applying: MSF over 12 and adult,Severe reaction, adult,Autoinjector 30 kg and
+epinephrine        70y        epinephrine_im_anaphylaxis_30kg | Verified | mg None-None daily_max None | fixed 0.3-0.5 mg (0.3-0.5 mL of 1 mg/mL) IM, outer mid-t | alts applying: MSF over 12 and adult,Severe reaction, adult,Autoinjector 30 kg and
+lidocaine          newborn    ERR Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+lidocaine          1y         lidocaine_local_infiltration | Provisional | mg None-None daily_max 45.0 | fixed Maximum per procedure: 4.5 mg/kg (FDA label) and n | alts applying: FDA label (plain lidoc,MSF child,NZ Xylocaine table
+lidocaine          5y         lidocaine_local_infiltration | Provisional | mg None-None daily_max 81.0 | fixed Maximum per procedure: 4.5 mg/kg (FDA label) and n | alts applying: FDA label (plain lidoc,MSF child,NZ Xylocaine table
+lidocaine          30kg child lidocaine_local_infiltration | Provisional | mg None-None daily_max 135.0 | fixed Maximum per procedure: 4.5 mg/kg (FDA label) and n | alts applying: FDA label (plain lidoc,MSF child,NZ Xylocaine table
+lidocaine          adult      lidocaine_local_infiltration | Provisional | mg None-None daily_max 200.0 | fixed Maximum per procedure: 4.5 mg/kg (FDA label) and n | alts applying: FDA label (plain lidoc,NZ Xylocaine table
+lidocaine          70y        lidocaine_local_infiltration | Provisional | mg None-None daily_max 200.0 | fixed Maximum per procedure: 4.5 mg/kg (FDA label) and n | alts applying: FDA label (plain lidoc,NZ Xylocaine table
+activated charcoal newborn    ERR Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+activated charcoal 1y         activated_charcoal_oral | Provisional | mg None-None daily_max None | fixed GRAMS, not mg. MSF: under 1 year 1 g per kg; 1-12  | alts applying: FDA OTC label (Actidos,STM child table (Solom,Emergency-room dose (P,MSF repeated doses (la
+activated charcoal 5y         activated_charcoal_oral | Provisional | mg None-None daily_max None | fixed GRAMS, not mg. MSF: under 1 year 1 g per kg; 1-12  | alts applying: FDA OTC label (Actidos,STM child table (Solom,Emergency-room dose (P,MSF repeated doses (la
+activated charcoal 30kg child activated_charcoal_oral | Provisional | mg None-None daily_max None | fixed GRAMS, not mg. MSF: under 1 year 1 g per kg; 1-12  | alts applying: FDA OTC label (Actidos,STM child table (Solom,Emergency-room dose (P,MSF repeated doses (la
+activated charcoal adult      activated_charcoal_oral | Provisional | mg None-None daily_max None | fixed GRAMS, not mg. MSF: under 1 year 1 g per kg; 1-12  | alts applying: FDA OTC label (Actidos,Emergency-room dose (P,MSF repeated doses (la
+activated charcoal 70y        activated_charcoal_oral | Provisional | mg None-None daily_max None | fixed GRAMS, not mg. MSF: under 1 year 1 g per kg; 1-12  | alts applying: FDA OTC label (Actidos,Emergency-room dose (P,MSF repeated doses (la
+potassium iodide   newborn    potassium_iodide_newborn | Verified | mg None-None daily_max 16.0 | fixed 16 mg (1/8 of a 130 mg tablet or 1/4 of a 65 mg ta | alts applying: 
+potassium iodide   1y         potassium_iodide_baby | Verified | mg None-None daily_max 32.0 | fixed 32 mg once a day (1/4 of a 130 mg tablet or 1/2 of | alts applying: 
+potassium iodide   5y         potassium_iodide_child | Verified | mg None-None daily_max 65.0 | fixed 65 mg (1 x 65 mg tablet or half a 130 mg tablet) | alts applying: 
+potassium iodide   30kg child potassium_iodide_child | Verified | mg None-None daily_max 65.0 | fixed 65 mg (1 x 65 mg tablet or half a 130 mg tablet) | alts applying: 
+potassium iodide   adult      potassium_iodide_adult | Verified | mg None-None daily_max 130.0 | fixed 130 mg | alts applying: 
+potassium iodide   70y        potassium_iodide_adult | Verified | mg None-None daily_max 130.0 | fixed 130 mg | alts applying: 
+ORS/dehydration    newborn    CHOOSE ['Some (moderate) dehydration fr', 'Diarrhoea without dehydration']
+ORS/dehydration    1y         CHOOSE ['Some (moderate) dehydration fr', 'Diarrhoea without dehydration']
+ORS/dehydration    5y         CHOOSE ['Some (moderate) dehydration fr', 'Diarrhoea without dehydration']
+ORS/dehydration    30kg child CHOOSE ['Some (moderate) dehydration fr', 'Diarrhoea without dehydration']
+ORS/dehydration    adult      CHOOSE ['Some (moderate) dehydration fr', 'Diarrhoea without dehydration']
+ORS/dehydration    70y        CHOOSE ['Some (moderate) dehydration fr', 'Diarrhoea without dehydration']
+ORS/loose          newborn    ors_plan_a_no_dehydration | Provisional | mg None-None daily_max None | fixed mL, not mg. After each loose stool: <5 kg 50 mL; 5 | alts applying: 
+ORS/loose          1y         ors_plan_a_no_dehydration | Provisional | mg None-None daily_max None | fixed mL, not mg. After each loose stool: <5 kg 50 mL; 5 | alts applying: 
+ORS/loose          5y         ors_plan_a_no_dehydration | Provisional | mg None-None daily_max None | fixed mL, not mg. After each loose stool: <5 kg 50 mL; 5 | alts applying: 
+ORS/loose          30kg child ors_plan_a_no_dehydration | Provisional | mg None-None daily_max None | fixed mL, not mg. After each loose stool: <5 kg 50 mL; 5 | alts applying: 
+ORS/loose          adult      ors_plan_a_no_dehydration | Provisional | mg None-None daily_max None | fixed mL, not mg. After each loose stool: <5 kg 50 mL; 5 | alts applying: 
+ORS/loose          70y        ors_plan_a_no_dehydration | Provisional | mg None-None daily_max None | fixed mL, not mg. After each loose stool: <5 kg 50 mL; 5 | alts applying: 
+zinc               newborn    zinc_oral_diarrhoea_child | Verified | WITHHELD->alts: Infant under 6 months 10 mg once a day for 10-14 days; Newborn under 4 weeks (STM) 3.5
+zinc               1y         zinc_oral_diarrhoea_child | Verified | mg None-None daily_max 20.0 | fixed 20 mg elemental zinc once a day for 10-14 days (ag | alts applying: 
+zinc               5y         zinc_oral_diarrhoea_child | Verified | mg None-None daily_max 20.0 | fixed 20 mg elemental zinc once a day for 10-14 days (ag | alts applying: 
+zinc               30kg child ERR Not covered above age 5 years (person is 9). No vetted dose covers this person; get help.
+zinc               adult      ERR Not covered above age 5 years (person is 35). No vetted dose covers this person; get help.
+zinc               70y        ERR Not covered above age 5 years (person is 70). No vetted dose covers this person; get help.
+diazepam/status    newborn    ERR Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+diazepam/status    1y         diazepam_rectal_status_child | Provisional | mg 5.0-5.0 daily_max None | fixed  | alts applying: 
+diazepam/status    5y         diazepam_rectal_status_child | Provisional | mg 9.0-9.0 daily_max None | fixed  | alts applying: 
+diazepam/status    30kg child diazepam_rectal_status_child | Provisional | mg 10-10 daily_max None | fixed  | alts applying: 
+diazepam/status    adult      diazepam_rectal_status_adult | Provisional | mg None-None daily_max None | fixed 10-20 mg (2-4 mL of 5 mg/mL) rectally | alts applying: 
+diazepam/status    70y        diazepam_rectal_status_older | Provisional | mg None-None daily_max None | fixed 10 mg (2 mL of 5 mg/mL) rectally | alts applying: 
+diazepam/clusters  newborn    ERR Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+diazepam/clusters  1y         ERR Not covered under age 2 years (person is 1). No vetted dose covers this person; get help.
+diazepam/clusters  5y         diazepam_rectal_cluster_2_5 | Verified | mg 9.0-9.0 daily_max None | fixed  | alts applying: 
+diazepam/clusters  30kg child diazepam_rectal_cluster_6_11 | Verified | mg 9.0-9.0 daily_max None | fixed  | alts applying: 
+diazepam/clusters  adult      diazepam_rectal_cluster_12_plus | Verified | mg 14.0-14.0 daily_max None | fixed  | alts applying: 
+diazepam/clusters  70y        diazepam_rectal_cluster_12_plus | Verified | mg 14.0-14.0 daily_max None | fixed  | alts applying: 
