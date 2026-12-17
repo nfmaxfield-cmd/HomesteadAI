@@ -15,6 +15,7 @@ Read /home/claude/homesteadai/CLAUDE.md first: its card format, status rules, ow
 - Library limits: no weapon-making, explosives, illegal modification, traps meant to injure people, reloading load data, powder or primers. Community defence = organisation, communication, de-escalation and law only.
 
 ## Web
+**HARD RULE (broken twice on 12-17): before EVERY fetch, check the domain is in cards/approved_sites.txt (`grep -i <domain> cards/approved_sites.txt`). Not there = do NOT open it, not even a copy or mirror of an approved document. Log it to needs_approval and move on. Facts from an unapproved page may not appear on a card, even as a GAP note.**
 WebSearch first, then fetch the URL exactly as the search returned it. Approved domains only (cards/approved_sites.txt, subdomains of an approved domain count). For any needed but unapproved site, append `<batch> | <ID> | <domain> | <url> | <why>` to cards/needs_approval.txt and move on. Never curl. Stay within your search budget; fetches of URLs you already have are free.
 
 ## Output and backup
