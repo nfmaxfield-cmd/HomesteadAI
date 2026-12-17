@@ -1540,7 +1540,7 @@
   "max_single_dose_mg": 130,
   "max_daily_mg": 130,
   "max_daily_mg_per_kg": null,
-  "min_age_years": 18,
+  "min_age_years": 19,
   "max_age_years": null,
   "min_weight_kg": null,
   "max_weight_kg": null,
@@ -1616,7 +1616,7 @@
     "covers_outside_main": true
    }
   ],
-  "field_notes": "Verified: FDA, NC DHHS and Illinois agree on 130 mg for adults and for teens over 70 kg / 150 lb. CONVERTED 150 lb = 68 kg (FDA gives both 150 lb and 70 kg). VETTER A: re-opened FDA FAQ (2022-03-24): table also lists \"Adults over 40: 130 mg\". Match."
+  "field_notes": "Verified: FDA, NC DHHS and Illinois agree on 130 mg for adults and for teens over 70 kg / 150 lb. CONVERTED 150 lb = 68 kg (FDA gives both 150 lb and 70 kg). VETTER A: re-opened FDA FAQ (2022-03-24): table also lists \"Adults over 40: 130 mg\". Match. | COORDINATOR 2026-12-17: min_age 19 so 18-year-olds use the teen band (see teen entry)."
  },
  {
   "id": "potassium_iodide_newborn",
@@ -1851,7 +1851,7 @@
   "max_daily_mg": 65,
   "max_daily_mg_per_kg": null,
   "min_age_years": 12,
-  "max_age_years": 18,
+  "max_age_years": 18.99,
   "min_weight_kg": null,
   "max_weight_kg": 68,
   "newborn_ok": false,
@@ -1904,7 +1904,7 @@
   ],
   "status": "Verified",
   "alternative_doses": [],
-  "field_notes": "VETTER B ADDED (split from potassium_iodide_child): adolescents 12 through 18 = 65 mg (FDA, NC); 68 kg and over get the adult 130 mg via the adult entry's 'Large teen' alternative. CHOSEN: 68 kg = 150 lb (Illinois); FDA/NC say over 70 kg."
+  "field_notes": "VETTER B ADDED (split from potassium_iodide_child): adolescents 12 through 18 = 65 mg (FDA, NC); 68 kg and over get the adult 130 mg via the adult entry's 'Large teen' alternative. CHOSEN: 68 kg = 150 lb (Illinois); FDA/NC say over 70 kg. | COORDINATOR 2026-12-17: FDA says 12 through 18 = teen band and adults \"over 18\"; an 18-year-old is kept in the teen band (max_age 18.99 = under 19). Chosen reading, the cautious one (65 mg if under 68 kg)."
  },
  {
   "id": "ors_plan_b_some_dehydration",

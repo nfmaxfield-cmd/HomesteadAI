@@ -250,3 +250,15 @@ def test_frequency_daily_forms():
 
 if __name__ == "__main__":
     test_frequency_daily_forms()
+
+
+def test_small_dose_rounding():
+    """Small doses must not round to 0 or up (vet B 2026-12-17: 3 kg newborn epinephrine showed 0.0 mg)."""
+    from homestead_tools.calc_safety import _r_mg, _floor_ml
+    assert _r_mg(0.03) == 0.03 and _r_mg(0.075) == 0.075 and _r_mg(14.06) == 14.1
+    assert _floor_ml(0.075) == 0.07 and _floor_ml(0.03) == 0.03 and _floor_ml(2.37) == 2.3
+    print("small dose rounding ok")
+
+
+if __name__ == "__main__":
+    test_small_dose_rounding()

@@ -126,6 +126,20 @@ def _entry_refusal(e, age, weight):
     return _refusal(e, age, weight, newborn_ok=bool(e.get("newborn_ok")))
 
 
+
+def _r_mg(x):
+    """Round mg for display without losing small doses (fixed 2026-12-17: 0.075 mg epinephrine showed as 0.1, 0.03 mg as 0.0)."""
+    if x is None: return None
+    if x < 1: return round(x, 3)
+    if x < 10: return round(x, 2)
+    return round(x, 1)
+
+
+def _floor_ml(v):
+    """Round mL DOWN (never above the dose): to 0.01 mL under 1 mL, else 0.1 mL."""
+    if v < 1: return math.floor(v * 100 + 1e-9) / 100
+    return math.floor(v * 10 + 1e-9) / 10
+
 # ---------------------------------------------------------------- arithmetic
 def _doses_per_day(spec):
     """[low, high] doses in 24 h from doses_per_day or frequency text, or None."""
@@ -185,8 +199,8 @@ def _compute(spec, age, weight, strength_mg=None, strength_per_ml=None):
             lines.append("capped at the maximum single dose of %s mg" % _fmt(cap))
             mg_low, mg_high = min(mg_low, cap), min(mg_high, cap)
         out["mg_per_kg"] = [lo, hi]
-        out["mg_low"] = round(mg_low, 1)
-        out["mg_high"] = round(mg_high, 1)
+        out["mg_low"] = _r_mg(mg_low)
+        out["mg_high"] = _r_mg(mg_high)
 
     # daily totals
     limits = []
@@ -223,10 +237,10 @@ def _compute(spec, age, weight, strength_mg=None, strength_per_ml=None):
     # measuring
     if mg_high is not None and mg_low is not None:
         if strength_per_ml:
-            ml_lo = math.floor(mg_low / strength_per_ml * 10 + 1e-9) / 10
-            ml_hi = math.floor(mg_high / strength_per_ml * 10 + 1e-9) / 10
+            ml_lo = _floor_ml(mg_low / strength_per_ml)
+            ml_hi = _floor_ml(mg_high / strength_per_ml)
             out["give_ml"] = [ml_lo, ml_hi]
-            lines.append("%s-%s mg / %s mg per ml = %s-%s ml (rounded down to 0.1 ml)" % (
+            lines.append("%s-%s mg / %s mg per ml = %s-%s ml (rounded down: to 0.01 ml under 1 ml, else 0.1 ml)" % (
                 _fmt(mg_low), _fmt(mg_high), _fmt(strength_per_ml), _fmt(ml_lo), _fmt(ml_hi)))
         if strength_mg:
             t_lo, t_hi = _tablets(mg_low, strength_mg), _tablets(mg_high, strength_mg)
