@@ -1,0 +1,238 @@
+# MED_VET_4a_A calculator run — vetter A, 2026-12-17 (final, after the 13:06 include-all rule)
+# Merged temp copy /home/claude/scratch/vet4a/data (53 + 27 = 80 entries). validate(): 0 errors. pytest homestead_tools: 25 passed (repo data and merged copy).
+# Each entry called with indication=<id>, route=<route>; people: newborn 0.02 y 3 kg, 1 y 10 kg, 5 y 18 kg, 10 y 30 kg, 15 y 50 kg, adult 30 y 70 kg, pregnant adult (pregnant=True); extra pregnant 13 y / 15 y rows at the end.
+
+==================== oxytocin_pph_prevention | Verified | pregnancy_only
+  newborn         REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  1y              REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  5y              REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  10y             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  15y             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  adult           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  pregnant adult  DOSE: Fixed dose (not weight-based): 5 to 10 IU by IM injection or slow IV injection, once, before or after the placenta is delivered (MSF, vaginal birth). WHO: 10 IU IM, or IV diluted and given slowly over 1-2 minutes. Both sources inc | +1 alt applies
+==================== oxytocin_pph_treatment | Provisional | pregnancy_only
+  newborn         REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  1y              REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  5y              REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  10y             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  15y             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  adult           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  pregnant adult  DOSE: Fixed dose (not weight-based): Treatment, both sources shown: WHO: 10 IU IV (diluted, slowly over 1-2 minutes) or IM, then 20 IU in 1 litre IV over 4 hours, continued at least 1 hour after bleeding stops. MSF: 5 to 10 IU by slow I
+==================== tranexamic_acid_pph | Provisional | pregnancy_only
+  newborn         REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  1y              REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  5y              REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  10y             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  15y             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  adult           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  pregnant adult  DOSE: Fixed dose (not weight-based): 15 years and over: 1 g (1000 mg) IV. MSF: over 15 minutes, in the first litre used for fluid resuscitation or in 100 ml of 0.9% sodium chloride, within 3 hours of the birth; second dose in 100 ml of 
+==================== tranexamic_acid_trauma_child | Verified 
+  newborn         REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y              DOSE: 15-15 mg/kg x 10 kg = 150-150 mg per dose; 150 mg x 1 doses a day = 150 mg a day | mg 150.0-150.0
+  5y              DOSE: 15-15 mg/kg x 18 kg = 270-270 mg per dose; 270 mg x 1 doses a day = 270 mg a day | mg 270.0-270.0
+  10y             DOSE: 15-15 mg/kg x 30 kg = 450-450 mg per dose; 450 mg x 1 doses a day = 450 mg a day | mg 450.0-450.0
+  15y             SIBLING -> ['tranexamic_acid_trauma_adult']
+  adult           SIBLING -> ['tranexamic_acid_trauma_adult']
+  pregnant adult  SIBLING -> ['tranexamic_acid_trauma_adult']
+==================== tranexamic_acid_trauma_adult | Provisional 
+  newborn         REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              SIBLING -> ['tranexamic_acid_trauma_child']
+  5y              SIBLING -> ['tranexamic_acid_trauma_child']
+  10y             SIBLING -> ['tranexamic_acid_trauma_child']
+  15y             DOSE: Fixed dose (not weight-based): 12 years and over and adults: 1 g IV over 10 minutes (in 100 ml 0.9% sodium chloride, MSF) within 3 hours of the injury, then 1 g by IV drip over 8 hours (SickKids table; MSF: 'second dose over 8 hou | +1 alt applies
+  adult           DOSE: Fixed dose (not weight-based): 12 years and over and adults: 1 g IV over 10 minutes (in 100 ml 0.9% sodium chloride, MSF) within 3 hours of the injury, then 1 g by IV drip over 8 hours (SickKids table; MSF: 'second dose over 8 hou
+  pregnant adult  DOSE: Fixed dose (not weight-based): 12 years and over and adults: 1 g IV over 10 minutes (in 100 ml 0.9% sodium chloride, MSF) within 3 hours of the injury, then 1 g by IV drip over 8 hours (SickKids table; MSF: 'second dose over 8 hou
+==================== vitamin_k_newborn_term | Verified 
+  newborn         DOSE: Fixed dose (not weight-based): 1 mg IM once, on the day of birth (MSF) / within the first 6 hours (CPS). | +2 alt applies
+  1y              REFUSED: Not covered above age 0.08 years (person is 1). No vetted dose covers this person; get help.
+  5y              REFUSED: Not covered above age 0.08 years (person is 5). No vetted dose covers this person; get help.
+  10y             REFUSED: Not covered above age 0.08 years (person is 10). No vetted dose covers this person; get help.
+  15y             REFUSED: Not covered above age 0.08 years (person is 15). No vetted dose covers this person; get help.
+  adult           REFUSED: Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult  REFUSED: Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+==================== vitamin_k_newborn_preterm | Verified 
+  newborn         SIBLING -> ['vitamin_k_newborn_term']
+  1y              REFUSED: Not covered above age 0.08 years (person is 1). No vetted dose covers this person; get help.
+  5y              REFUSED: Not covered above age 0.08 years (person is 5). No vetted dose covers this person; get help.
+  10y             REFUSED: Not covered above age 0.08 years (person is 10). No vetted dose covers this person; get help.
+  15y             REFUSED: Not covered above age 0.08 years (person is 15). No vetted dose covers this person; get help.
+  adult           REFUSED: Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult  REFUSED: Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+==================== glucose_low_sugar_newborn | Provisional 
+  newborn         DOSE: Fixed dose (not weight-based): Glucose 10%: 2 ml per kg IV, slowly (MSF: over 2-3 minutes; Merck: over 10 minutes). No IV: 5 ml per kg of glucose 10% by mouth or by gastric tube over 5-10 minutes (MSF). Only if no IV and no tube: 
+  1y              SIBLING -> ['glucose_low_sugar_child']
+  5y              SIBLING -> ['glucose_low_sugar_child']
+  10y             SIBLING -> ['glucose_low_sugar_child']
+  15y             SIBLING -> ['glucose_low_sugar_adult']
+  adult           SIBLING -> ['glucose_low_sugar_adult']
+  pregnant adult  SIBLING -> ['glucose_low_sugar_adult']
+==================== glucose_low_sugar_child | Provisional 
+  newborn         SIBLING -> ['glucose_low_sugar_newborn']
+  1y              DOSE: Fixed dose (not weight-based): Awake and able to swallow: 1 teaspoon of sugar in a few ml of water, or 50 ml of fruit juice, or milk, or 10 ml per kg of glucose 10% by mouth or gastric tube (MSF). Drowsy, unconscious or fitting: 2
+  5y              DOSE: Fixed dose (not weight-based): Awake and able to swallow: 1 teaspoon of sugar in a few ml of water, or 50 ml of fruit juice, or milk, or 10 ml per kg of glucose 10% by mouth or gastric tube (MSF). Drowsy, unconscious or fitting: 2
+  10y             DOSE: Fixed dose (not weight-based): Awake and able to swallow: 1 teaspoon of sugar in a few ml of water, or 50 ml of fruit juice, or milk, or 10 ml per kg of glucose 10% by mouth or gastric tube (MSF). Drowsy, unconscious or fitting: 2
+  15y             SIBLING -> ['glucose_low_sugar_adult']
+  adult           SIBLING -> ['glucose_low_sugar_adult']
+  pregnant adult  SIBLING -> ['glucose_low_sugar_adult']
+==================== glucose_low_sugar_adult | Provisional 
+  newborn         SIBLING -> ['glucose_low_sugar_newborn']
+  1y              SIBLING -> ['glucose_low_sugar_child']
+  5y              SIBLING -> ['glucose_low_sugar_child']
+  10y             SIBLING -> ['glucose_low_sugar_child']
+  15y             DOSE: Fixed dose (not weight-based): Awake and able to swallow: 15 to 20 g of sugar (3 or 4 cubes) or sugar water, fruit juice, soda (MSF). Drowsy, unconscious or fitting: glucose 50%, 1 ml per kg by slow IV over 3-5 minutes, into a lar
+  adult           DOSE: Fixed dose (not weight-based): Awake and able to swallow: 15 to 20 g of sugar (3 or 4 cubes) or sugar water, fruit juice, soda (MSF). Drowsy, unconscious or fitting: glucose 50%, 1 ml per kg by slow IV over 3-5 minutes, into a lar
+  pregnant adult  DOSE: Fixed dose (not weight-based): Awake and able to swallow: 15 to 20 g of sugar (3 or 4 cubes) or sugar water, fruit juice, soda (MSF). Drowsy, unconscious or fitting: glucose 50%, 1 ml per kg by slow IV over 3-5 minutes, into a lar
+==================== magnesium_sulfate_eclampsia | Verified | pregnancy_only
+  newborn         REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  1y              REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  5y              REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  10y             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  15y             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  adult           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  pregnant adult  DOSE: Fixed dose (not weight-based): IV regimen (MSF and NICE): loading 4 g IV in 100 ml 0.9% sodium chloride over 15 to 20 minutes (MSF; NICE: over 5 to 15 minutes), then 1 g per hour by continuous IV drip, for 24 hours after the birth | +1 alt applies
+==================== aspirin_preeclampsia_prevention | Verified | pregnancy_only
+  newborn         REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  1y              REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  5y              REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  10y             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  15y             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  adult           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  pregnant adult  DOSE: Fixed dose (not weight-based): 75 to 150 mg by mouth once a day, from 12 weeks of pregnancy. MSF: until 36 weeks, stopping 5 to 10 days before the expected birth. NICE: until the birth. Do not go over 150 mg a day (MSF).
+==================== calcium_preeclampsia_prevention | Provisional | pregnancy_only
+  newborn         REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  1y              REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  5y              REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  10y             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  15y             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  adult           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  pregnant adult  DOSE: Fixed dose (not weight-based): 1.5 g to 2.0 g of ELEMENTAL calcium by mouth per day (WHO). Trials behind it started from 20 weeks of pregnancy (BJOG review).
+==================== iron_folic_acid_pregnancy | Provisional | pregnancy_only
+  newborn         REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  1y              REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  5y              REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  10y             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  15y             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  adult           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted d
+  pregnant adult  DOSE: Fixed dose (not weight-based): 30 mg to 60 mg ELEMENTAL iron plus 400 micrograms (0.4 mg) folic acid, by mouth, once a day through pregnancy (WHO). Start folic acid as early as possible, ideally before conception (WHO). MSF combin | +1 alt applies
+==================== tetanus_immune_globulin_wound | Provisional 
+  newborn         REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y              DOSE: Fixed dose (not weight-based): OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; MSF; WHO; Alberta Health Services "all ages"). (b) 500 IU IM, single dose - MSF trigger: more than 24 hours si | +2 alt applies
+  5y              DOSE: Fixed dose (not weight-based): OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; MSF; WHO; Alberta Health Services "all ages"). (b) 500 IU IM, single dose - MSF trigger: more than 24 hours si | +2 alt applies
+  10y             DOSE: Fixed dose (not weight-based): OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; MSF; WHO; Alberta Health Services "all ages"). (b) 500 IU IM, single dose - MSF trigger: more than 24 hours si | +2 alt applies
+  15y             DOSE: Fixed dose (not weight-based): OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; MSF; WHO; Alberta Health Services "all ages"). (b) 500 IU IM, single dose - MSF trigger: more than 24 hours si | +2 alt applies
+  adult           DOSE: Fixed dose (not weight-based): OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; MSF; WHO; Alberta Health Services "all ages"). (b) 500 IU IM, single dose - MSF trigger: more than 24 hours si | +2 alt applies
+  pregnant adult  DOSE: Fixed dose (not weight-based): OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; MSF; WHO; Alberta Health Services "all ages"). (b) 500 IU IM, single dose - MSF trigger: more than 24 hours si | +2 alt applies
+==================== tetanus_immune_globulin_treatment | Verified 
+  newborn         DOSE: Fixed dose (not weight-based): 500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same for newborn, child and adult (MSF).
+  1y              DOSE: Fixed dose (not weight-based): 500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same for newborn, child and adult (MSF).
+  5y              DOSE: Fixed dose (not weight-based): 500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same for newborn, child and adult (MSF).
+  10y             DOSE: Fixed dose (not weight-based): 500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same for newborn, child and adult (MSF).
+  15y             DOSE: Fixed dose (not weight-based): 500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same for newborn, child and adult (MSF).
+  adult           DOSE: Fixed dose (not weight-based): 500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same for newborn, child and adult (MSF).
+  pregnant adult  DOSE: Fixed dose (not weight-based): 500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same for newborn, child and adult (MSF).
+==================== rabies_vaccine_pep | Verified 
+  newborn         DOSE: Fixed dose (not weight-based): Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the deltoid; for children the front-outer thigh is acceptable. MSF Essen 1-1-1-1-0 over 14 to 28 days; MSF IM dose 0.5 | +6 alt applies
+  1y              DOSE: Fixed dose (not weight-based): Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the deltoid; for children the front-outer thigh is acceptable. MSF Essen 1-1-1-1-0 over 14 to 28 days; MSF IM dose 0.5 | +6 alt applies
+  5y              DOSE: Fixed dose (not weight-based): Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the deltoid; for children the front-outer thigh is acceptable. MSF Essen 1-1-1-1-0 over 14 to 28 days; MSF IM dose 0.5 | +6 alt applies
+  10y             DOSE: Fixed dose (not weight-based): Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the deltoid; for children the front-outer thigh is acceptable. MSF Essen 1-1-1-1-0 over 14 to 28 days; MSF IM dose 0.5 | +6 alt applies
+  15y             DOSE: Fixed dose (not weight-based): Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the deltoid; for children the front-outer thigh is acceptable. MSF Essen 1-1-1-1-0 over 14 to 28 days; MSF IM dose 0.5 | +6 alt applies
+  adult           DOSE: Fixed dose (not weight-based): Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the deltoid; for children the front-outer thigh is acceptable. MSF Essen 1-1-1-1-0 over 14 to 28 days; MSF IM dose 0.5 | +6 alt applies
+  pregnant adult  DOSE: Fixed dose (not weight-based): Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the deltoid; for children the front-outer thigh is acceptable. MSF Essen 1-1-1-1-0 over 14 to 28 days; MSF IM dose 0.5 | +6 alt applies
+==================== rabies_immune_globulin | Verified 
+  newborn         DOSE: Fixed dose (not weight-based): Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the first vaccine dose (CDC, MSF). Infiltrate as much as possible into and around the washed wound(s); CDC: give any | +1 alt applies
+  1y              DOSE: Fixed dose (not weight-based): Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the first vaccine dose (CDC, MSF). Infiltrate as much as possible into and around the washed wound(s); CDC: give any | +1 alt applies
+  5y              DOSE: Fixed dose (not weight-based): Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the first vaccine dose (CDC, MSF). Infiltrate as much as possible into and around the washed wound(s); CDC: give any | +1 alt applies
+  10y             DOSE: Fixed dose (not weight-based): Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the first vaccine dose (CDC, MSF). Infiltrate as much as possible into and around the washed wound(s); CDC: give any | +1 alt applies
+  15y             DOSE: Fixed dose (not weight-based): Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the first vaccine dose (CDC, MSF). Infiltrate as much as possible into and around the washed wound(s); CDC: give any | +1 alt applies
+  adult           DOSE: Fixed dose (not weight-based): Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the first vaccine dose (CDC, MSF). Infiltrate as much as possible into and around the washed wound(s); CDC: give any | +1 alt applies
+  pregnant adult  DOSE: Fixed dose (not weight-based): Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the first vaccine dose (CDC, MSF). Infiltrate as much as possible into and around the washed wound(s); CDC: give any | +1 alt applies
+==================== chlorphenamine_allergy_adult | Verified 
+  newborn         REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              REFUSED: Not covered under age 12 years (person is 1). No vetted dose covers this person; get help.
+  5y              REFUSED: Not covered under age 12 years (person is 5). No vetted dose covers this person; get help.
+  10y             SIBLING -> ['chlorphenamine_allergy_child']
+  15y             DOSE: Fixed dose (not weight-based): 12 years and over and adults: 4 mg (1 tablet) every 4 to 6 hours; no more than 24 mg (6 tablets) in 24 hours (NHS, UK SmPC). Frail older adults: 4 mg every 6 to 8 hours, max 3 tablets (12 mg) in 24 h
+  adult           DOSE: Fixed dose (not weight-based): 12 years and over and adults: 4 mg (1 tablet) every 4 to 6 hours; no more than 24 mg (6 tablets) in 24 hours (NHS, UK SmPC). Frail older adults: 4 mg every 6 to 8 hours, max 3 tablets (12 mg) in 24 h
+  pregnant adult  DOSE: Fixed dose (not weight-based): 12 years and over and adults: 4 mg (1 tablet) every 4 to 6 hours; no more than 24 mg (6 tablets) in 24 hours (NHS, UK SmPC). Frail older adults: 4 mg every 6 to 8 hours, max 3 tablets (12 mg) in 24 h
+==================== chlorphenamine_allergy_child | Provisional 
+  newborn         REFUSED: Not covered under age 6 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              REFUSED: Not covered under age 6 years (person is 1). No vetted dose covers this person; get help.
+  5y              REFUSED: Not covered under age 6 years (person is 5). No vetted dose covers this person; get help.
+  10y             DOSE: Fixed dose (not weight-based): Child 6 to 11 years: 2 mg (half a 4 mg tablet) every 4 to 6 hours, no more than 12 mg in 24 hours (UK SmPC). Under 6: tablets not recommended (UK SmPC) - no dose in this table (syrup label not read: 
+  15y             SIBLING -> ['chlorphenamine_allergy_adult']
+  adult           SIBLING -> ['chlorphenamine_allergy_adult']
+  pregnant adult  SIBLING -> ['chlorphenamine_allergy_adult']
+==================== loratadine_allergy_child | Provisional 
+  newborn         REFUSED: Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              REFUSED: Not covered under age 2 years (person is 1). No vetted dose covers this person; get help.
+  5y              DOSE: Fixed dose (not weight-based): Child over 2 years and under 30 kg: 5 mg (5 ml of 5 mg/5 ml syrup) once a day, for a few days (MSF). Under 2 years: no dose (MSF gives none).
+  10y             SIBLING -> ['loratadine_allergy_30kg']
+  15y             SIBLING -> ['loratadine_allergy_30kg']
+  adult           SIBLING -> ['loratadine_allergy_30kg']
+  pregnant adult  SIBLING -> ['loratadine_allergy_30kg']
+==================== loratadine_allergy_30kg | Provisional 
+  newborn         REFUSED: Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              REFUSED: Not covered under age 2 years (person is 1). No vetted dose covers this person; get help.
+  5y              SIBLING -> ['loratadine_allergy_child']
+  10y             DOSE: Fixed dose (not weight-based): Child over 30 kg and adult: 10 mg (1 tablet) once a day, for a few days (MSF).
+  15y             DOSE: Fixed dose (not weight-based): Child over 30 kg and adult: 10 mg (1 tablet) once a day, for a few days (MSF).
+  adult           DOSE: Fixed dose (not weight-based): Child over 30 kg and adult: 10 mg (1 tablet) once a day, for a few days (MSF).
+  pregnant adult  DOSE: Fixed dose (not weight-based): Child over 30 kg and adult: 10 mg (1 tablet) once a day, for a few days (MSF).
+==================== prednisolone_allergic_inflammatory | Provisional 
+  newborn         REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y              DOSE: 0.5-2 mg/kg x 10 kg = 5-20 mg per dose; 20 mg x 1 doses a day = 20 mg a day | mg 5.0-20.0
+  5y              DOSE: 0.5-2 mg/kg x 18 kg = 9-36 mg per dose; 36 mg x 1 doses a day = 36 mg a day | mg 9.0-36.0
+  10y             DOSE: 0.5-2 mg/kg x 30 kg = 15-60 mg per dose; 60 mg x 1 doses a day = 60 mg a day | mg 15.0-60.0
+  15y             DOSE: 0.5-2 mg/kg x 50 kg = 25-100 mg per dose; capped at the maximum single dose of 80 mg; 80 mg x 1 doses a day = 80 mg a day | mg 25.0-80
+  adult           DOSE: 0.5-2 mg/kg x 70 kg = 35-140 mg per dose; capped at the maximum single dose of 80 mg; 80 mg x 1 doses a day = 80 mg a day | mg 35.0-80
+  pregnant adult  DOSE: 0.5-2 mg/kg x 70 kg = 35-140 mg per dose; capped at the maximum single dose of 80 mg; 80 mg x 1 doses a day = 80 mg a day | mg 35.0-80
+==================== hydrocortisone_severe_allergic_child | Provisional 
+  newborn         REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              DOSE: 4-4 mg/kg x 10 kg = 40-40 mg per dose; 40 mg x 4 doses a day = 160 mg a day | mg 40.0-40.0
+  5y              DOSE: 4-4 mg/kg x 18 kg = 72-72 mg per dose; 72 mg x 4 doses a day = 288 mg a day | mg 72.0-72.0
+  10y             DOSE: 4-4 mg/kg x 30 kg = 120-120 mg per dose; capped at the maximum single dose of 100 mg; 100 mg x 4 doses a day = 400 mg a day | mg 100-100
+  15y             SIBLING -> ['hydrocortisone_severe_allergic_adult']
+  adult           SIBLING -> ['hydrocortisone_severe_allergic_adult']
+  pregnant adult  SIBLING -> ['hydrocortisone_severe_allergic_adult']
+==================== hydrocortisone_severe_allergic_adult | Provisional 
+  newborn         REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              SIBLING -> ['hydrocortisone_severe_allergic_child']
+  5y              SIBLING -> ['hydrocortisone_severe_allergic_child']
+  10y             SIBLING -> ['hydrocortisone_severe_allergic_child']
+  15y             DOSE: Fixed dose (not weight-based): 12 years and over and adults: 100 to 200 mg IM or slow IV; may repeat every 6 or 8 hours, up to 3 or 4 times (MSF).
+  adult           DOSE: Fixed dose (not weight-based): 12 years and over and adults: 100 to 200 mg IM or slow IV; may repeat every 6 or 8 hours, up to 3 or 4 times (MSF).
+  pregnant adult  DOSE: Fixed dose (not weight-based): 12 years and over and adults: 100 to 200 mg IM or slow IV; may repeat every 6 or 8 hours, up to 3 or 4 times (MSF).
+==================== ringer_lactate_severe_dehydration_infant | Provisional 
+  newborn         DOSE: Fixed dose (not weight-based): Under 12 months: 30 ml per kg over 1 hour, then 70 ml per kg over 5 hours (total 100 ml/kg in 6 hours). Repeat the first 30 ml/kg once if the pulse at the wrist stays weak or absent. No Ringer lactat
+  1y              SIBLING -> ['ringer_lactate_severe_dehydration']
+  5y              SIBLING -> ['ringer_lactate_severe_dehydration']
+  10y             SIBLING -> ['ringer_lactate_severe_dehydration']
+  15y             SIBLING -> ['ringer_lactate_severe_dehydration']
+  adult           SIBLING -> ['ringer_lactate_severe_dehydration']
+  pregnant adult  SIBLING -> ['ringer_lactate_severe_dehydration']
+==================== ringer_lactate_severe_dehydration | Provisional 
+  newborn         SIBLING -> ['ringer_lactate_severe_dehydration_infant']
+  1y              DOSE: Fixed dose (not weight-based): 12 months and over and adults: 30 ml per kg over 30 minutes, then 70 ml per kg over 2 1/2 hours (total 100 ml/kg in 3 hours). Repeat the first 30 ml/kg once if the pulse at the wrist stays weak or ab
+  5y              DOSE: Fixed dose (not weight-based): 12 months and over and adults: 30 ml per kg over 30 minutes, then 70 ml per kg over 2 1/2 hours (total 100 ml/kg in 3 hours). Repeat the first 30 ml/kg once if the pulse at the wrist stays weak or ab
+  10y             DOSE: Fixed dose (not weight-based): 12 months and over and adults: 30 ml per kg over 30 minutes, then 70 ml per kg over 2 1/2 hours (total 100 ml/kg in 3 hours). Repeat the first 30 ml/kg once if the pulse at the wrist stays weak or ab
+  15y             DOSE: Fixed dose (not weight-based): 12 months and over and adults: 30 ml per kg over 30 minutes, then 70 ml per kg over 2 1/2 hours (total 100 ml/kg in 3 hours). Repeat the first 30 ml/kg once if the pulse at the wrist stays weak or ab
+  adult           DOSE: Fixed dose (not weight-based): 12 months and over and adults: 30 ml per kg over 30 minutes, then 70 ml per kg over 2 1/2 hours (total 100 ml/kg in 3 hours). Repeat the first 30 ml/kg once if the pulse at the wrist stays weak or ab | +1 alt applies
+  pregnant adult  DOSE: Fixed dose (not weight-based): 12 months and over and adults: 30 ml per kg over 30 minutes, then 70 ml per kg over 2 1/2 hours (total 100 ml/kg in 3 hours). Repeat the first 30 ml/kg once if the pulse at the wrist stays weak or ab | +1 alt applies
+
+PROBLEMS: []
+
+=== Extra: pregnant teenagers (pregnant=True) for the 7 pregnancy_only entries ===
+  oxytocin_pph_prevention      pregnant 13y 40kg  DOSE: Fixed dose (not weight-based): 5 to 10 IU by IM injection or slow IV injection, once, before or after the placenta is delivered (MSF, vaginal birth). 
+  oxytocin_pph_prevention      pregnant 15y 50kg  DOSE: Fixed dose (not weight-based): 5 to 10 IU by IM injection or slow IV injection, once, before or after the placenta is delivered (MSF, vaginal birth). 
+  oxytocin_pph_treatment       pregnant 13y 40kg  DOSE: Fixed dose (not weight-based): Treatment, both sources shown: WHO: 10 IU IV (diluted, slowly over 1-2 minutes) or IM, then 20 IU in 1 litre IV over 4 
+  oxytocin_pph_treatment       pregnant 15y 50kg  DOSE: Fixed dose (not weight-based): Treatment, both sources shown: WHO: 10 IU IV (diluted, slowly over 1-2 minutes) or IM, then 20 IU in 1 litre IV over 4 
+  tranexamic_acid_pph          pregnant 13y 40kg  MAIN WITHHELD (Not covered under age 15 years (person is 13).) -> ALT: 15-15 mg/kg x 40 kg = 600-600 mg per dose; 600 mg x 1 doses a day = 600 mg a day; Fixed dose (not weight-based): 1 g IV over 10 minutes in 200 ml crystalloid; repeat 1 g 30 minutes after the first dose (WHO card). Note: for under 15
+  tranexamic_acid_pph          pregnant 15y 50kg  DOSE: Fixed dose (not weight-based): 15 years and over: 1 g (1000 mg) IV. MSF: over 15 minutes, in the first litre used for fluid resuscitation or in 100 ml
+  magnesium_sulfate_eclampsia  pregnant 13y 40kg  DOSE: Fixed dose (not weight-based): IV regimen (MSF and NICE): loading 4 g IV in 100 ml 0.9% sodium chloride over 15 to 20 minutes (MSF; NICE: over 5 to 15
+  magnesium_sulfate_eclampsia  pregnant 15y 50kg  DOSE: Fixed dose (not weight-based): IV regimen (MSF and NICE): loading 4 g IV in 100 ml 0.9% sodium chloride over 15 to 20 minutes (MSF; NICE: over 5 to 15
+  aspirin_preeclampsia_prevention pregnant 13y 40kg  DOSE: Fixed dose (not weight-based): 75 to 150 mg by mouth once a day, from 12 weeks of pregnancy. MSF: until 36 weeks, stopping 5 to 10 days before the exp
+  aspirin_preeclampsia_prevention pregnant 15y 50kg  DOSE: Fixed dose (not weight-based): 75 to 150 mg by mouth once a day, from 12 weeks of pregnancy. MSF: until 36 weeks, stopping 5 to 10 days before the exp
+  calcium_preeclampsia_prevention pregnant 13y 40kg  DOSE: Fixed dose (not weight-based): 1.5 g to 2.0 g of ELEMENTAL calcium by mouth per day (WHO). Trials behind it started from 20 weeks of pregnancy (BJOG r
+  calcium_preeclampsia_prevention pregnant 15y 50kg  DOSE: Fixed dose (not weight-based): 1.5 g to 2.0 g of ELEMENTAL calcium by mouth per day (WHO). Trials behind it started from 20 weeks of pregnancy (BJOG r
+  iron_folic_acid_pregnancy    pregnant 13y 40kg  DOSE: Fixed dose (not weight-based): 30 mg to 60 mg ELEMENTAL iron plus 400 micrograms (0.4 mg) folic acid, by mouth, once a day through pregnancy (WHO). St
+  iron_folic_acid_pregnancy    pregnant 15y 50kg  DOSE: Fixed dose (not weight-based): 30 mg to 60 mg ELEMENTAL iron plus 400 micrograms (0.4 mg) folic acid, by mouth, once a day through pregnancy (WHO). St
