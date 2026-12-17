@@ -627,6 +627,115 @@
    "alternative_doses": [],
    "pregnancy_only": false,
    "avoid_in_pregnancy": true
+  },
+  {
+   "id": "TEST-nb-early",
+   "name": "testpreg",
+   "alternative_names": [],
+   "route": "oral",
+   "indication": "TEST newborn: 0-7 days",
+   "dose_mg_per_kg": null,
+   "frequency": "every 6 hours",
+   "max_single_dose_mg": 1000,
+   "max_daily_mg": 4000,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0,
+   "max_age_years": 0.019,
+   "min_weight_kg": 2,
+   "max_weight_kg": null,
+   "newborn_ok": true,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "TEST 1 tablet",
+   "duration": "TEST 3 days",
+   "strengths": "TEST 500 mg tablet; 100 mg/5 ml liquid",
+   "contraindications": [
+    "TEST contraindication"
+   ],
+   "warnings": [
+    "TEST warning: fake data"
+   ],
+   "seek_help": [
+    "TEST seek help sign"
+   ],
+   "sources": [
+    {
+     "source": "TEST source A (fake)",
+     "url": "https://example.invalid/test-a",
+     "quote": "TEST quote, not a real dose",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [],
+   "status": "Provisional",
+   "alternative_doses": [
+    {
+     "label": "TEST alt under 2 kg",
+     "when": "TEST under 2 kg",
+     "dose_mg_per_kg": null,
+     "frequency": "every 8 hours",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "TEST 1 tablet",
+     "source_url": "https://example.invalid/test-b",
+     "quote": "TEST quote B",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": 1,
+     "max_weight_kg": null,
+     "covers_outside_main": true
+    }
+   ],
+   "pregnancy_only": false,
+   "avoid_in_pregnancy": false
+  },
+  {
+   "id": "TEST-nb-late",
+   "name": "testpreg",
+   "alternative_names": [],
+   "route": "oral",
+   "indication": "TEST newborn: 8-28 days",
+   "dose_mg_per_kg": null,
+   "frequency": "every 6 hours",
+   "max_single_dose_mg": 1000,
+   "max_daily_mg": 4000,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0.02,
+   "max_age_years": 0.08,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": true,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "TEST 1 tablet",
+   "duration": "TEST 3 days",
+   "strengths": "TEST 500 mg tablet; 100 mg/5 ml liquid",
+   "contraindications": [
+    "TEST contraindication"
+   ],
+   "warnings": [
+    "TEST warning: fake data"
+   ],
+   "seek_help": [
+    "TEST seek help sign"
+   ],
+   "sources": [
+    {
+     "source": "TEST source A (fake)",
+     "url": "https://example.invalid/test-a",
+     "quote": "TEST quote, not a real dose",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [],
+   "status": "Provisional",
+   "alternative_doses": [],
+   "pregnancy_only": false,
+   "avoid_in_pregnancy": false
   }
  ]
 }

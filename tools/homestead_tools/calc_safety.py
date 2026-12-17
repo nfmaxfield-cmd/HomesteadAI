@@ -288,6 +288,17 @@ def _alt_block(alt, age, weight, newborn_ok, strength_mg, strength_per_ml):
     return b
 
 
+def _alt_covers(e, age, weight, pregnant=None):
+    """True if an entry's covers_outside_main alternative covers this person."""
+    if e.get("pregnancy_only") and pregnant is not True:
+        return False
+    for a in e.get("alternative_doses") or []:
+        if a.get("covers_outside_main") and _refusal(a, age, weight,
+                                                     newborn_ok=bool(e.get("newborn_ok"))) is None:
+            return True
+    return False
+
+
 def _common(e):
     return {
         "id": e.get("id"), "name": e.get("name"), "route": e.get("route"),
@@ -421,7 +432,8 @@ def _drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
             if (_n(s.get("name")) == _n(e.get("name"))
                     and _base_use(s.get("indication")).lower() == _base_use(e.get("indication")).lower()
                     and _n(s.get("route")) == _n(e.get("route"))
-                    and _entry_refusal(s, age, weight, pregnant) is None):
+                    and (_entry_refusal(s, age, weight, pregnant) is None
+                         or _alt_covers(s, age, weight, pregnant))):
                 sibs.append({"id": s.get("id"), "indication": s.get("indication")})
         if sibs:
             return {"error": reason + " Another vetted entry covers this age and weight; "

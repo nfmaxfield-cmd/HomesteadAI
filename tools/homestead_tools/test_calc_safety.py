@@ -282,3 +282,8 @@ def test_avoid_in_pregnancy_warns_when_pregnant():
 
 def test_small_daily_totals_not_rounded_away():
     assert cs._r_mg(0.15) == 0.15 and cs._r_mg(0.075) == 0.075
+
+
+def test_sibling_pointer_counts_alternatives():
+    r = drug_dose("testpreg", 0.008, 1.5, indication="TEST-nb-late")
+    assert "use_instead" in r and any(x["id"] == "TEST-nb-early" for x in r["use_instead"]), r
