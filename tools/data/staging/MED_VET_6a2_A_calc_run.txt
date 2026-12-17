@@ -1,0 +1,816 @@
+Vetter A calculator run, round6a2 (entries 45-87) merged onto drug_doses.json (temp copy /home/claude/scratch/vet6a2/data), 2026-12-17
+duplicate ids with live table: []
+validate(): 0 errors []
+
+=== gentamicin_obstetric_infection (Gentamicin; pelvic infection after abortion, miscarriage or birth (septic abortion; postpart)
+  newborn 0.02y 3kg: REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult:          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult: id=gentamicin_obstetric_infection status=Provisional
+    arithmetic: 5-5 mg/kg x 70 kg = 350-350 mg per dose; 350 mg x 1 doses a day = 350 mg a day
+    frequency: once daily
+    duration: see warnings (septic abortion vs endometritis)
+
+=== amoxicillin_clavulanate_obstetric_infection_oral (Amoxicillin-clavulanate; pelvic infection after abortion, miscarriage or birth (septic abortion; postpart)
+  newborn 0.02y 3kg: REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult:          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult: id=amoxicillin_clavulanate_obstetric_infection_oral status=Provisional
+    arithmetic: Fixed dose (not weight-based): Ratio 8:1: 3000 mg a day (2 tablets of 500/62.5 mg 3 times daily) OR ratio 7:1: 2625 mg a day (1 tablet of 875/125 mg 3 times daily) (MSF).
+    frequency: 3 times daily
+    duration: septic abortion: after IV, by mouth to complete 5 days (10 days if perforated uterus/peritonitis); early minor endometritis (no fever, minor pain): 5 to 7 days; suspected retained placenta: 5 days (MSF 11.4)
+
+=== amoxicillin_obstetric_infection_oral (Amoxicillin; pelvic infection after abortion, miscarriage or birth (septic abortion; postpart)
+  newborn 0.02y 3kg: REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult:          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult: id=amoxicillin_obstetric_infection_oral status=Provisional
+    arithmetic: Fixed dose (not weight-based): 1 g 3 times daily WITH metronidazole 500 mg 3 times daily, 5 days (MSF).
+    frequency: 3 times daily
+    duration: septic abortion: by mouth to complete 5 days after IV (10 days if perforated uterus/peritonitis); suspected retained placenta: 5 days
+
+=== metronidazole_obstetric_infection_oral (Metronidazole; pelvic infection after abortion, miscarriage or birth (septic abortion; postpart)
+  newborn 0.02y 3kg: REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult:          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult: id=metronidazole_obstetric_infection_oral status=Provisional
+    arithmetic: Fixed dose (not weight-based): 500 mg 3 times daily WITH amoxicillin 1 g 3 times daily, 5 days (MSF).
+    frequency: 3 times daily
+    duration: septic abortion: by mouth to complete 5 days after IV (10 days if perforated uterus/peritonitis); suspected retained placenta: 5 days
+
+=== amoxicillin_dental_abscess (Amoxicillin; dental abscess spreading into bone/tissue (dento-alveolar abscess), after draina)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=amoxicillin_dental_abscess status=Provisional
+    arithmetic: 25-25 mg/kg x 10 kg = 250-250 mg per dose; 250 mg x 2 doses a day = 500 mg a day
+    frequency: 2 times daily
+    duration: 5 days
+  5y:             id=amoxicillin_dental_abscess status=Provisional
+    arithmetic: 25-25 mg/kg x 18 kg = 450-450 mg per dose; 450 mg x 2 doses a day = 900 mg a day
+    frequency: 2 times daily
+    duration: 5 days
+  10y:            id=amoxicillin_dental_abscess status=Provisional
+    arithmetic: 25-25 mg/kg x 30 kg = 750-750 mg per dose; 750 mg x 2 doses a day = 1500 mg a day
+    frequency: 2 times daily
+    duration: 5 days
+  15y:            id=amoxicillin_dental_abscess status=Provisional
+    arithmetic: 25-25 mg/kg x 50 kg = 1250-1250 mg per dose; capped at the maximum single dose of 1000 mg; 1000 mg x 2 doses a day = 2000 mg a day
+    frequency: 2 times daily
+    duration: 5 days
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_dental_abscess_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_dental_abscess_adult']
+
+=== amoxicillin_dental_abscess_adult (Amoxicillin; dental abscess spreading into bone/tissue (dento-alveolar abscess), after draina)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_dental_abscess']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_dental_abscess']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_dental_abscess']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_dental_abscess']
+  adult:          id=amoxicillin_dental_abscess_adult status=Provisional
+    arithmetic: 1000 mg x 2 doses a day = 2000 mg a day
+    frequency: 2 times daily
+    duration: 5 days
+  pregnant adult: id=amoxicillin_dental_abscess_adult status=Provisional
+    arithmetic: 1000 mg x 2 doses a day = 2000 mg a day
+    frequency: 2 times daily
+    duration: 5 days
+
+=== metronidazole_tetanus_newborn_0to7d (Metronidazole; tetanus: newborn 0 to 7 days)
+  newborn 0.02y 3kg: id=metronidazole_tetanus_newborn_0to7d status=Provisional
+    arithmetic: 7.5-7.5 mg/kg x 3 kg = 22.5-22.5 mg per dose; 22.5 mg x 2 doses a day = 45 mg a day
+    frequency: every 12 hours (from 24 h after the day-1 dose)
+    duration: 7 days
+      ALT [day-1 dose (MSF)] 15-15 mg/kg x 3 kg = 45-45 mg per dose; 45 mg x 1 doses a day = 45 mg a day | once | day 1
+  1y:             REFUSED: Not covered above age 0.02 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_child']
+  5y:             REFUSED: Not covered above age 0.02 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_child']
+  10y:            REFUSED: Not covered above age 0.02 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_child']
+  15y:            REFUSED: Not covered above age 0.02 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_child']
+  adult:          REFUSED: Not covered above age 0.02 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_adult']
+  pregnant adult: REFUSED: Not covered above age 0.02 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_adult']
+
+=== metronidazole_tetanus_newborn_8to28d (Metronidazole; tetanus: newborn 8 days to under 1 month)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.02 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_newborn_0to7d']
+  1y:             REFUSED: Not covered above age 0.08 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_child']
+  5y:             REFUSED: Not covered above age 0.08 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_child']
+  10y:            REFUSED: Not covered above age 0.08 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_child']
+  15y:            REFUSED: Not covered above age 0.08 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_child']
+  adult:          REFUSED: Not covered above age 0.08 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_adult']
+  pregnant adult: REFUSED: Not covered above age 0.08 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_adult']
+
+=== metronidazole_tetanus_child (Metronidazole; tetanus: child 1 month to 17 years)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_newborn_0to7d']
+  1y:             id=metronidazole_tetanus_child status=Provisional
+    arithmetic: 10-10 mg/kg x 10 kg = 100-100 mg per dose; 100 mg x 3 doses a day = 300 mg a day
+    frequency: every 8 hours
+    duration: 7 days
+  5y:             id=metronidazole_tetanus_child status=Provisional
+    arithmetic: 10-10 mg/kg x 18 kg = 180-180 mg per dose; 180 mg x 3 doses a day = 540 mg a day
+    frequency: every 8 hours
+    duration: 7 days
+  10y:            id=metronidazole_tetanus_child status=Provisional
+    arithmetic: 10-10 mg/kg x 30 kg = 300-300 mg per dose; 300 mg x 3 doses a day = 900 mg a day
+    frequency: every 8 hours
+    duration: 7 days
+  15y:            id=metronidazole_tetanus_child status=Provisional
+    arithmetic: 10-10 mg/kg x 50 kg = 500-500 mg per dose; 500 mg x 3 doses a day = 1500 mg a day
+    frequency: every 8 hours
+    duration: 7 days
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_adult']
+
+=== metronidazole_tetanus_adult (Metronidazole; tetanus: adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_newborn_0to7d']
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_child']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_child']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_child']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['metronidazole_tetanus_child']
+  adult:          id=metronidazole_tetanus_adult status=Provisional
+    arithmetic: 500 mg x 3 doses a day = 1500 mg a day
+    frequency: every 8 hours
+    duration: 7 days
+  pregnant adult: id=metronidazole_tetanus_adult status=Provisional
+    arithmetic: 500 mg x 3 doses a day = 1500 mg a day
+    frequency: every 8 hours
+    duration: 7 days
+
+=== chloramphenicol_eye_corneal_abrasion (chloramphenicol eye ointment; scratched eye surface (corneal abrasion))
+  newborn 0.02y 3kg: REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y:             id=chloramphenicol_eye_corneal_abrasion status=Provisional
+    arithmetic: Fixed dose (not weight-based): Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).
+    frequency: four times a day
+    duration: 5 days
+  5y:             id=chloramphenicol_eye_corneal_abrasion status=Provisional
+    arithmetic: Fixed dose (not weight-based): Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).
+    frequency: four times a day
+    duration: 5 days
+  10y:            id=chloramphenicol_eye_corneal_abrasion status=Provisional
+    arithmetic: Fixed dose (not weight-based): Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).
+    frequency: four times a day
+    duration: 5 days
+  15y:            id=chloramphenicol_eye_corneal_abrasion status=Provisional
+    arithmetic: Fixed dose (not weight-based): Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).
+    frequency: four times a day
+    duration: 5 days
+  adult:          id=chloramphenicol_eye_corneal_abrasion status=Provisional
+    arithmetic: Fixed dose (not weight-based): Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).
+    frequency: four times a day
+    duration: 5 days
+  pregnant adult: id=chloramphenicol_eye_corneal_abrasion status=Provisional
+    arithmetic: Fixed dose (not weight-based): Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).
+    frequency: four times a day
+    duration: 5 days
+
+=== mebendazole_worms (Mebendazole; worms (whipworm; roundworm; hookworm), 3-day course: 10 kg and over (over 6 mont)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.5 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=mebendazole_worms status=Verified
+    arithmetic: Fixed dose (not weight-based): 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).
+    frequency: 2 times daily
+    duration: 3 days
+      ALT [500 mg single dose (CDC)] Fixed dose (not weight-based): 500 mg once | once | None
+      ALT [pinworm single dose (MSF)] Fixed dose (not weight-based): 100 mg once; a second dose may be given after 2 to 4 weeks | once | None
+  5y:             id=mebendazole_worms status=Verified
+    arithmetic: Fixed dose (not weight-based): 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).
+    frequency: 2 times daily
+    duration: 3 days
+      ALT [500 mg single dose (CDC)] Fixed dose (not weight-based): 500 mg once | once | None
+      ALT [pinworm single dose (MSF)] Fixed dose (not weight-based): 100 mg once; a second dose may be given after 2 to 4 weeks | once | None
+  10y:            id=mebendazole_worms status=Verified
+    arithmetic: Fixed dose (not weight-based): 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).
+    frequency: 2 times daily
+    duration: 3 days
+      ALT [500 mg single dose (CDC)] Fixed dose (not weight-based): 500 mg once | once | None
+      ALT [pinworm single dose (MSF)] Fixed dose (not weight-based): 100 mg once; a second dose may be given after 2 to 4 weeks | once | None
+  15y:            id=mebendazole_worms status=Verified
+    arithmetic: Fixed dose (not weight-based): 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).
+    frequency: 2 times daily
+    duration: 3 days
+      ALT [500 mg single dose (CDC)] Fixed dose (not weight-based): 500 mg once | once | None
+      ALT [pinworm single dose (MSF)] Fixed dose (not weight-based): 100 mg once; a second dose may be given after 2 to 4 weeks | once | None
+  adult:          id=mebendazole_worms status=Verified
+    arithmetic: Fixed dose (not weight-based): 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).
+    frequency: 2 times daily
+    duration: 3 days
+      ALT [500 mg single dose (CDC)] Fixed dose (not weight-based): 500 mg once | once | None
+      ALT [pinworm single dose (MSF)] Fixed dose (not weight-based): 100 mg once; a second dose may be given after 2 to 4 weeks | once | None
+  pregnant adult: id=mebendazole_worms status=Verified
+    arithmetic: Fixed dose (not weight-based): 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).
+    frequency: 2 times daily
+    duration: 3 days
+      ALT [500 mg single dose (CDC)] Fixed dose (not weight-based): 500 mg once | once | None
+      ALT [pinworm single dose (MSF)] Fixed dose (not weight-based): 100 mg once; a second dose may be given after 2 to 4 weeks | once | None
+
+=== mebendazole_worms_under10kg (Mebendazole; worms (whipworm; roundworm; hookworm), 3-day course: child over 6 months, under )
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.5 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Only covers weight under 10 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['mebendazole_worms']
+  5y:             REFUSED: Only covers weight under 10 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['mebendazole_worms']
+  10y:            REFUSED: Only covers weight under 10 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['mebendazole_worms']
+  15y:            REFUSED: Only covers weight under 10 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['mebendazole_worms']
+  adult:          REFUSED: Only covers weight under 10 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['mebendazole_worms']
+  pregnant adult: REFUSED: Only covers weight under 10 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['mebendazole_worms']
+
+=== albendazole_whipworm (Albendazole; whipworm (trichuriasis), 3-day course: 10 kg and over (over 6 months))
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.5 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=albendazole_whipworm status=Verified
+    arithmetic: Fixed dose (not weight-based): 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).
+    frequency: once daily
+    duration: 3 days
+  5y:             id=albendazole_whipworm status=Verified
+    arithmetic: Fixed dose (not weight-based): 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).
+    frequency: once daily
+    duration: 3 days
+  10y:            id=albendazole_whipworm status=Verified
+    arithmetic: Fixed dose (not weight-based): 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).
+    frequency: once daily
+    duration: 3 days
+  15y:            id=albendazole_whipworm status=Verified
+    arithmetic: Fixed dose (not weight-based): 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).
+    frequency: once daily
+    duration: 3 days
+  adult:          id=albendazole_whipworm status=Verified
+    arithmetic: Fixed dose (not weight-based): 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).
+    frequency: once daily
+    duration: 3 days
+  pregnant adult: id=albendazole_whipworm status=Verified
+    arithmetic: Fixed dose (not weight-based): 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).
+    frequency: once daily
+    duration: 3 days
+
+=== albendazole_whipworm_under10kg (Albendazole; whipworm (trichuriasis), 3-day course: child over 6 months, under 10 kg)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.5 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Only covers weight under 10 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['albendazole_whipworm']
+  5y:             REFUSED: Only covers weight under 10 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['albendazole_whipworm']
+  10y:            REFUSED: Only covers weight under 10 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['albendazole_whipworm']
+  15y:            REFUSED: Only covers weight under 10 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['albendazole_whipworm']
+  adult:          REFUSED: Only covers weight under 10 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['albendazole_whipworm']
+  pregnant adult: REFUSED: Only covers weight under 10 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['albendazole_whipworm']
+
+=== ivermectin_whipworm (Ivermectin; whipworm (trichuriasis), 3-day course: 15 kg and over)
+  newborn 0.02y 3kg: REFUSED: Not covered under 15 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under 15 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5y:             id=ivermectin_whipworm status=Provisional
+    arithmetic: 0.2-0.2 mg/kg x 18 kg = 3.6-3.6 mg per dose; 3.6 mg x 1 doses a day = 3.6 mg a day
+    frequency: once daily
+    duration: 3 days
+  10y:            id=ivermectin_whipworm status=Provisional
+    arithmetic: 0.2-0.2 mg/kg x 30 kg = 6-6 mg per dose; 6 mg x 1 doses a day = 6 mg a day
+    frequency: once daily
+    duration: 3 days
+  15y:            id=ivermectin_whipworm status=Provisional
+    arithmetic: 0.2-0.2 mg/kg x 50 kg = 10-10 mg per dose; 10 mg x 1 doses a day = 10 mg a day
+    frequency: once daily
+    duration: 3 days
+  adult:          id=ivermectin_whipworm status=Provisional
+    arithmetic: 0.2-0.2 mg/kg x 70 kg = 14-14 mg per dose; 14 mg x 1 doses a day = 14 mg a day
+    frequency: once daily
+    duration: 3 days
+  pregnant adult: id=ivermectin_whipworm status=Provisional
+    arithmetic: 0.2-0.2 mg/kg x 70 kg = 14-14 mg per dose; 14 mg x 1 doses a day = 14 mg a day
+    frequency: once daily
+    duration: 3 days
+
+=== albendazole_trichinellosis (Albendazole; trichinellosis (trichinosis; from undercooked pork, bear or wild game): child 2 )
+  newborn 0.02y 3kg: REFUSED: Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 2 years (person is 1). No vetted dose covers this person; get help.
+  5y:             id=albendazole_trichinellosis status=Provisional
+    arithmetic: 5-5 mg/kg x 18 kg = 90-90 mg per dose; 90 mg x 2 doses a day = 180 mg a day
+    frequency: 2 times daily
+    duration: 10 to 15 days (MSF)
+      ALT [CDC adult and pediatric dose] Fixed dose (not weight-based): 400 mg twice a day for 8-14 days | twice a day | 8 to 14 days
+  10y:            id=albendazole_trichinellosis status=Provisional
+    arithmetic: 5-5 mg/kg x 30 kg = 150-150 mg per dose; 150 mg x 2 doses a day = 300 mg a day
+    frequency: 2 times daily
+    duration: 10 to 15 days (MSF)
+      ALT [CDC adult and pediatric dose] Fixed dose (not weight-based): 400 mg twice a day for 8-14 days | twice a day | 8 to 14 days
+  15y:            id=albendazole_trichinellosis status=Provisional
+    arithmetic: 5-5 mg/kg x 50 kg = 250-250 mg per dose; 250 mg x 2 doses a day = 500 mg a day
+    frequency: 2 times daily
+    duration: 10 to 15 days (MSF)
+      ALT [CDC adult and pediatric dose] Fixed dose (not weight-based): 400 mg twice a day for 8-14 days | twice a day | 8 to 14 days
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['albendazole_trichinellosis_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['albendazole_trichinellosis_adult']
+
+=== albendazole_trichinellosis_adult (Albendazole; trichinellosis (trichinosis; from undercooked pork, bear or wild game): adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['albendazole_trichinellosis']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['albendazole_trichinellosis']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['albendazole_trichinellosis']
+  adult:          id=albendazole_trichinellosis_adult status=Verified
+    arithmetic: 400 mg x 2 doses a day = 800 mg a day
+    frequency: 2 times daily
+    duration: MSF 10-15 days; CDC 8-14 days
+  pregnant adult: id=albendazole_trichinellosis_adult status=Verified
+    arithmetic: 400 mg x 2 doses a day = 800 mg a day
+    frequency: 2 times daily
+    duration: MSF 10-15 days; CDC 8-14 days
+
+=== mebendazole_trichinellosis (Mebendazole; trichinellosis (trichinosis): child 2 to 17 years)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 2 years (person is 1). No vetted dose covers this person; get help.
+  5y:             id=mebendazole_trichinellosis status=Provisional
+    arithmetic: 2.5-2.5 mg/kg x 18 kg = 45-45 mg per dose; 45 mg x 2 doses a day = 90 mg a day
+    frequency: 2 times daily
+    duration: 10 to 15 days (MSF)
+      ALT [CDC adult and pediatric dose] Fixed dose (not weight-based): 200-400 mg three times a day for 3 days, then 400-500 mg three times a day for 10 days | three times a day | 13 days
+  10y:            id=mebendazole_trichinellosis status=Provisional
+    arithmetic: 2.5-2.5 mg/kg x 30 kg = 75-75 mg per dose; 75 mg x 2 doses a day = 150 mg a day
+    frequency: 2 times daily
+    duration: 10 to 15 days (MSF)
+      ALT [CDC adult and pediatric dose] Fixed dose (not weight-based): 200-400 mg three times a day for 3 days, then 400-500 mg three times a day for 10 days | three times a day | 13 days
+  15y:            id=mebendazole_trichinellosis status=Provisional
+    arithmetic: 2.5-2.5 mg/kg x 50 kg = 125-125 mg per dose; 125 mg x 2 doses a day = 250 mg a day
+    frequency: 2 times daily
+    duration: 10 to 15 days (MSF)
+      ALT [CDC adult and pediatric dose] Fixed dose (not weight-based): 200-400 mg three times a day for 3 days, then 400-500 mg three times a day for 10 days | three times a day | 13 days
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['mebendazole_trichinellosis_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['mebendazole_trichinellosis_adult']
+
+=== mebendazole_trichinellosis_adult (Mebendazole; trichinellosis (trichinosis): adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['mebendazole_trichinellosis']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['mebendazole_trichinellosis']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['mebendazole_trichinellosis']
+  adult:          id=mebendazole_trichinellosis_adult status=Provisional
+    arithmetic: 200 mg x 2 doses a day = 400 mg a day
+    frequency: 2 times daily
+    duration: 10 to 15 days
+      ALT [CDC dose] Fixed dose (not weight-based): 200-400 mg three times a day for 3 days, then 400-500 mg three times a day for 10 days | three times a day | 13 days
+  pregnant adult: id=mebendazole_trichinellosis_adult status=Provisional
+    arithmetic: 200 mg x 2 doses a day = 400 mg a day
+    frequency: 2 times daily
+    duration: 10 to 15 days
+      ALT [CDC dose] Fixed dose (not weight-based): 200-400 mg three times a day for 3 days, then 400-500 mg three times a day for 10 days | three times a day | 13 days
+
+=== prednisolone_trichinellosis (prednisolone; trichinellosis (trichinosis), with albendazole or mebendazole: child over 2 year)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 2 years (person is 1). No vetted dose covers this person; get help.
+  5y:             id=prednisolone_trichinellosis status=Provisional
+    arithmetic: 0.5-1 mg/kg x 18 kg = 9-18 mg per dose; 18 mg x 1 doses a day = 18 mg a day
+    frequency: once daily
+    duration: for the whole anthelmintic course (10 to 15 days) (MSF)
+  10y:            id=prednisolone_trichinellosis status=Provisional
+    arithmetic: 0.5-1 mg/kg x 30 kg = 15-30 mg per dose; 30 mg x 1 doses a day = 30 mg a day
+    frequency: once daily
+    duration: for the whole anthelmintic course (10 to 15 days) (MSF)
+  15y:            id=prednisolone_trichinellosis status=Provisional
+    arithmetic: 0.5-1 mg/kg x 50 kg = 25-50 mg per dose; 50 mg x 1 doses a day = 50 mg a day
+    frequency: once daily
+    duration: for the whole anthelmintic course (10 to 15 days) (MSF)
+  adult:          id=prednisolone_trichinellosis status=Provisional
+    arithmetic: 0.5-1 mg/kg x 70 kg = 35-70 mg per dose; 70 mg x 1 doses a day = 70 mg a day
+    frequency: once daily
+    duration: for the whole anthelmintic course (10 to 15 days) (MSF)
+  pregnant adult: id=prednisolone_trichinellosis status=Provisional
+    arithmetic: 0.5-1 mg/kg x 70 kg = 35-70 mg per dose; 70 mg x 1 doses a day = 70 mg a day
+    frequency: once daily
+    duration: for the whole anthelmintic course (10 to 15 days) (MSF)
+
+=== mupirocin_impetigo (Mupirocin; impetigo (crusted skin sores), few lesions)
+  newborn 0.02y 3kg: REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y:             id=mupirocin_impetigo status=Provisional
+    arithmetic: Fixed dose (not weight-based): 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).
+    frequency: 3 times daily
+    duration: 7 days
+  5y:             id=mupirocin_impetigo status=Provisional
+    arithmetic: Fixed dose (not weight-based): 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).
+    frequency: 3 times daily
+    duration: 7 days
+  10y:            id=mupirocin_impetigo status=Provisional
+    arithmetic: Fixed dose (not weight-based): 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).
+    frequency: 3 times daily
+    duration: 7 days
+  15y:            id=mupirocin_impetigo status=Provisional
+    arithmetic: Fixed dose (not weight-based): 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).
+    frequency: 3 times daily
+    duration: 7 days
+  adult:          id=mupirocin_impetigo status=Provisional
+    arithmetic: Fixed dose (not weight-based): 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).
+    frequency: 3 times daily
+    duration: 7 days
+  pregnant adult: id=mupirocin_impetigo status=Provisional
+    arithmetic: Fixed dose (not weight-based): 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).
+    frequency: 3 times daily
+    duration: 7 days
+
+=== miconazole_skin (Miconazole; fungal skin infection (ringworm; skin-fold candidiasis))
+  newborn 0.02y 3kg: REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y:             id=miconazole_skin status=Provisional
+    arithmetic: Fixed dose (not weight-based): Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).
+    frequency: 2 times daily
+    duration: 2 to 4 weeks
+  5y:             id=miconazole_skin status=Provisional
+    arithmetic: Fixed dose (not weight-based): Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).
+    frequency: 2 times daily
+    duration: 2 to 4 weeks
+  10y:            id=miconazole_skin status=Provisional
+    arithmetic: Fixed dose (not weight-based): Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).
+    frequency: 2 times daily
+    duration: 2 to 4 weeks
+  15y:            id=miconazole_skin status=Provisional
+    arithmetic: Fixed dose (not weight-based): Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).
+    frequency: 2 times daily
+    duration: 2 to 4 weeks
+  adult:          id=miconazole_skin status=Provisional
+    arithmetic: Fixed dose (not weight-based): Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).
+    frequency: 2 times daily
+    duration: 2 to 4 weeks
+  pregnant adult: id=miconazole_skin status=Provisional
+    arithmetic: Fixed dose (not weight-based): Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).
+    frequency: 2 times daily
+    duration: 2 to 4 weeks
+
+=== griseofulvin_scalp_ringworm (Griseofulvin; scalp ringworm (tinea capitis): child 1 to 11 years)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 1 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=griseofulvin_scalp_ringworm status=Provisional
+    arithmetic: 10-20 mg/kg x 10 kg = 100-200 mg per dose; 200 mg x 1 doses a day = 200 mg a day
+    frequency: once daily
+    duration: 6 weeks minimum (up to 8 to 12 weeks)
+  5y:             id=griseofulvin_scalp_ringworm status=Provisional
+    arithmetic: 10-20 mg/kg x 18 kg = 180-360 mg per dose; 360 mg x 1 doses a day = 360 mg a day
+    frequency: once daily
+    duration: 6 weeks minimum (up to 8 to 12 weeks)
+  10y:            id=griseofulvin_scalp_ringworm status=Provisional
+    arithmetic: 10-20 mg/kg x 30 kg = 300-600 mg per dose; capped at the maximum single dose of 500 mg; 500 mg x 1 doses a day = 500 mg a day
+    frequency: once daily
+    duration: 6 weeks minimum (up to 8 to 12 weeks)
+  15y:            REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['griseofulvin_scalp_ringworm_12plus']
+  adult:          REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['griseofulvin_scalp_ringworm_12plus']
+  pregnant adult: REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['griseofulvin_scalp_ringworm_12plus']
+
+=== griseofulvin_scalp_ringworm_12plus (Griseofulvin; scalp ringworm (tinea capitis): 12 years and over and adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['griseofulvin_scalp_ringworm']
+  5y:             REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['griseofulvin_scalp_ringworm']
+  10y:            REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['griseofulvin_scalp_ringworm']
+  15y:            id=griseofulvin_scalp_ringworm_12plus status=Provisional
+    arithmetic: Fixed dose (not weight-based): 500 mg to 1 g once daily, depending on severity, for 6 weeks minimum (up to 8 to 12 weeks) (MSF).
+    frequency: once daily
+    duration: 6 weeks minimum (up to 8 to 12 weeks)
+  adult:          id=griseofulvin_scalp_ringworm_12plus status=Provisional
+    arithmetic: Fixed dose (not weight-based): 500 mg to 1 g once daily, depending on severity, for 6 weeks minimum (up to 8 to 12 weeks) (MSF).
+    frequency: once daily
+    duration: 6 weeks minimum (up to 8 to 12 weeks)
+  pregnant adult: id=griseofulvin_scalp_ringworm_12plus status=Provisional
+    arithmetic: Fixed dose (not weight-based): 500 mg to 1 g once daily, depending on severity, for 6 weeks minimum (up to 8 to 12 weeks) (MSF).
+    frequency: once daily
+    duration: 6 weeks minimum (up to 8 to 12 weeks)
+    PREGNANCY WARNING (1 cautions shown)
+
+=== itraconazole_scalp_ringworm (Itraconazole; scalp ringworm (tinea capitis): child)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 1 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=itraconazole_scalp_ringworm status=Provisional
+    arithmetic: 3-5 mg/kg x 10 kg = 30-50 mg per dose; 50 mg x 1 doses a day = 50 mg a day
+    frequency: once daily
+    duration: 4 to 6 weeks
+  5y:             id=itraconazole_scalp_ringworm status=Provisional
+    arithmetic: 3-5 mg/kg x 18 kg = 54-90 mg per dose; 90 mg x 1 doses a day = 90 mg a day
+    frequency: once daily
+    duration: 4 to 6 weeks
+  10y:            id=itraconazole_scalp_ringworm status=Provisional
+    arithmetic: 3-5 mg/kg x 30 kg = 90-150 mg per dose; 150 mg x 1 doses a day = 150 mg a day
+    frequency: once daily
+    duration: 4 to 6 weeks
+  15y:            id=itraconazole_scalp_ringworm status=Provisional
+    arithmetic: 3-5 mg/kg x 50 kg = 150-250 mg per dose; capped at the maximum single dose of 200 mg; 200 mg x 1 doses a day = 200 mg a day
+    frequency: once daily
+    duration: 4 to 6 weeks
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['itraconazole_scalp_ringworm_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['itraconazole_scalp_ringworm_adult']
+
+=== itraconazole_scalp_ringworm_adult (Itraconazole; scalp ringworm (tinea capitis): adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['itraconazole_scalp_ringworm']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['itraconazole_scalp_ringworm']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['itraconazole_scalp_ringworm']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['itraconazole_scalp_ringworm']
+  adult:          id=itraconazole_scalp_ringworm_adult status=Provisional
+    arithmetic: 200 mg x 1 doses a day = 200 mg a day
+    frequency: once daily
+    duration: 2 to 4 weeks
+  pregnant adult: id=itraconazole_scalp_ringworm_adult status=Provisional
+    arithmetic: 200 mg x 1 doses a day = 200 mg a day
+    frequency: once daily
+    duration: 2 to 4 weeks
+    PREGNANCY WARNING (1 cautions shown)
+
+=== azithromycin_leptospirosis (Azithromycin; leptospirosis, mild (MSF: 'particularly in pregnant women'): child 1 month to 17)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=azithromycin_leptospirosis status=Provisional
+    arithmetic: 10-10 mg/kg x 10 kg = 100-100 mg per dose; 100 mg x 1 doses a day = 100 mg a day
+    frequency: once daily
+    duration: 3 days: 10 mg/kg (max 500 mg) day 1, then 5 mg/kg (max 250 mg) days 2 and 3
+      ALT [days 2 and 3 (MSF)] 5-5 mg/kg x 10 kg = 50-50 mg per dose; 50 mg x 1 doses a day = 50 mg a day | once daily | days 2 and 3
+  5y:             id=azithromycin_leptospirosis status=Provisional
+    arithmetic: 10-10 mg/kg x 18 kg = 180-180 mg per dose; 180 mg x 1 doses a day = 180 mg a day
+    frequency: once daily
+    duration: 3 days: 10 mg/kg (max 500 mg) day 1, then 5 mg/kg (max 250 mg) days 2 and 3
+      ALT [days 2 and 3 (MSF)] 5-5 mg/kg x 18 kg = 90-90 mg per dose; 90 mg x 1 doses a day = 90 mg a day | once daily | days 2 and 3
+  10y:            id=azithromycin_leptospirosis status=Provisional
+    arithmetic: 10-10 mg/kg x 30 kg = 300-300 mg per dose; 300 mg x 1 doses a day = 300 mg a day
+    frequency: once daily
+    duration: 3 days: 10 mg/kg (max 500 mg) day 1, then 5 mg/kg (max 250 mg) days 2 and 3
+      ALT [days 2 and 3 (MSF)] 5-5 mg/kg x 30 kg = 150-150 mg per dose; 150 mg x 1 doses a day = 150 mg a day | once daily | days 2 and 3
+  15y:            id=azithromycin_leptospirosis status=Provisional
+    arithmetic: 10-10 mg/kg x 50 kg = 500-500 mg per dose; 500 mg x 1 doses a day = 500 mg a day
+    frequency: once daily
+    duration: 3 days: 10 mg/kg (max 500 mg) day 1, then 5 mg/kg (max 250 mg) days 2 and 3
+      ALT [days 2 and 3 (MSF)] 5-5 mg/kg x 50 kg = 250-250 mg per dose; 250 mg x 1 doses a day = 250 mg a day | once daily | days 2 and 3
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['azithromycin_leptospirosis_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['azithromycin_leptospirosis_adult']
+
+=== azithromycin_leptospirosis_adult (Azithromycin; leptospirosis, mild (MSF: 'particularly in pregnant women'): adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['azithromycin_leptospirosis']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['azithromycin_leptospirosis']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['azithromycin_leptospirosis']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['azithromycin_leptospirosis']
+  adult:          id=azithromycin_leptospirosis_adult status=Provisional
+    arithmetic: 1000 mg x 1 doses a day = 1000 mg a day
+    frequency: once daily
+    duration: 3 days
+  pregnant adult: id=azithromycin_leptospirosis_adult status=Provisional
+    arithmetic: 1000 mg x 1 doses a day = 1000 mg a day
+    frequency: once daily
+    duration: 3 days
+
+=== amoxicillin_leptospirosis (Amoxicillin; leptospirosis, mild, if azithromycin is not available: child 1 month to 17 years)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=amoxicillin_leptospirosis status=Provisional
+    arithmetic: 25-25 mg/kg x 10 kg = 250-250 mg per dose; 250 mg x 2 doses a day = 500 mg a day
+    frequency: 2 times daily
+    duration: 7 days
+  5y:             id=amoxicillin_leptospirosis status=Provisional
+    arithmetic: 25-25 mg/kg x 18 kg = 450-450 mg per dose; 450 mg x 2 doses a day = 900 mg a day
+    frequency: 2 times daily
+    duration: 7 days
+  10y:            id=amoxicillin_leptospirosis status=Provisional
+    arithmetic: 25-25 mg/kg x 30 kg = 750-750 mg per dose; 750 mg x 2 doses a day = 1500 mg a day
+    frequency: 2 times daily
+    duration: 7 days
+  15y:            id=amoxicillin_leptospirosis status=Provisional
+    arithmetic: 25-25 mg/kg x 50 kg = 1250-1250 mg per dose; capped at the maximum single dose of 1000 mg; 1000 mg x 2 doses a day = 2000 mg a day
+    frequency: 2 times daily
+    duration: 7 days
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_leptospirosis_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_leptospirosis_adult']
+
+=== amoxicillin_leptospirosis_adult (Amoxicillin; leptospirosis, mild, if azithromycin is not available: adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_leptospirosis']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_leptospirosis']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_leptospirosis']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_leptospirosis']
+  adult:          id=amoxicillin_leptospirosis_adult status=Provisional
+    arithmetic: 1000 mg x 2 doses a day = 2000 mg a day
+    frequency: 2 times daily
+    duration: 7 days
+  pregnant adult: id=amoxicillin_leptospirosis_adult status=Provisional
+    arithmetic: 1000 mg x 2 doses a day = 2000 mg a day
+    frequency: 2 times daily
+    duration: 7 days
+
+=== ceftriaxone_leptospirosis (Ceftriaxone; leptospirosis, severe: child 1 month to 17 years)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=ceftriaxone_leptospirosis status=Provisional
+    arithmetic: 80-100 mg/kg x 10 kg = 800-1000 mg per dose; 1000 mg x 1 doses a day = 1000 mg a day
+    frequency: once daily
+    duration: 7 days
+  5y:             id=ceftriaxone_leptospirosis status=Provisional
+    arithmetic: 80-100 mg/kg x 18 kg = 1440-1800 mg per dose; 1800 mg x 1 doses a day = 1800 mg a day
+    frequency: once daily
+    duration: 7 days
+  10y:            id=ceftriaxone_leptospirosis status=Provisional
+    arithmetic: 80-100 mg/kg x 30 kg = 2400-3000 mg per dose; capped at the maximum single dose of 2000 mg; 2000 mg x 1 doses a day = 2000 mg a day
+    frequency: once daily
+    duration: 7 days
+  15y:            id=ceftriaxone_leptospirosis status=Provisional
+    arithmetic: 80-100 mg/kg x 50 kg = 4000-5000 mg per dose; capped at the maximum single dose of 2000 mg; 2000 mg x 1 doses a day = 2000 mg a day
+    frequency: once daily
+    duration: 7 days
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_leptospirosis_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_leptospirosis_adult']
+
+=== ceftriaxone_leptospirosis_adult (Ceftriaxone; leptospirosis, severe: adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_leptospirosis']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_leptospirosis']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_leptospirosis']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_leptospirosis']
+  adult:          id=ceftriaxone_leptospirosis_adult status=Provisional
+    arithmetic: 2000 mg x 1 doses a day = 2000 mg a day
+    frequency: once daily
+    duration: 7 days
+  pregnant adult: id=ceftriaxone_leptospirosis_adult status=Provisional
+    arithmetic: 2000 mg x 1 doses a day = 2000 mg a day
+    frequency: once daily
+    duration: 7 days
+
+=== benzylpenicillin_leptospirosis (Benzylpenicillin; leptospirosis, severe (alternative to ceftriaxone): child 1 month to 17 years)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=benzylpenicillin_leptospirosis status=Provisional
+    arithmetic: 30-30 mg/kg x 10 kg = 300-300 mg per dose; 300 mg x 4 doses a day = 1200 mg a day
+    frequency: every 6 hours
+    duration: 7 days
+  5y:             id=benzylpenicillin_leptospirosis status=Provisional
+    arithmetic: 30-30 mg/kg x 18 kg = 540-540 mg per dose; 540 mg x 4 doses a day = 2160 mg a day
+    frequency: every 6 hours
+    duration: 7 days
+  10y:            id=benzylpenicillin_leptospirosis status=Provisional
+    arithmetic: 30-30 mg/kg x 30 kg = 900-900 mg per dose; 900 mg x 4 doses a day = 3600 mg a day
+    frequency: every 6 hours
+    duration: 7 days
+  15y:            id=benzylpenicillin_leptospirosis status=Provisional
+    arithmetic: 30-30 mg/kg x 50 kg = 1500-1500 mg per dose; capped at the maximum single dose of 1200 mg; 1200 mg x 4 doses a day = 4800 mg a day
+    frequency: every 6 hours
+    duration: 7 days
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['benzylpenicillin_leptospirosis_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['benzylpenicillin_leptospirosis_adult']
+
+=== benzylpenicillin_leptospirosis_adult (Benzylpenicillin; leptospirosis, severe (alternative to ceftriaxone): adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['benzylpenicillin_leptospirosis']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['benzylpenicillin_leptospirosis']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['benzylpenicillin_leptospirosis']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['benzylpenicillin_leptospirosis']
+  adult:          id=benzylpenicillin_leptospirosis_adult status=Provisional
+    arithmetic: 1200 mg x 4 doses a day = 4800 mg a day
+    frequency: every 6 hours
+    duration: 7 days
+  pregnant adult: id=benzylpenicillin_leptospirosis_adult status=Provisional
+    arithmetic: 1200 mg x 4 doses a day = 4800 mg a day
+    frequency: every 6 hours
+    duration: 7 days
+
+=== cefixime_typhoid (Cefixime; typhoid fever (enteric fever), uncomplicated: child 1 month to 17 years)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=cefixime_typhoid status=Provisional
+    arithmetic: 10-10 mg/kg x 10 kg = 100-100 mg per dose; 100 mg x 2 doses a day = 200 mg a day
+    frequency: 2 times daily
+    duration: 10 to 14 days
+  5y:             id=cefixime_typhoid status=Provisional
+    arithmetic: 10-10 mg/kg x 18 kg = 180-180 mg per dose; 180 mg x 2 doses a day = 360 mg a day
+    frequency: 2 times daily
+    duration: 10 to 14 days
+  10y:            id=cefixime_typhoid status=Provisional
+    arithmetic: 10-10 mg/kg x 30 kg = 300-300 mg per dose; capped at the maximum single dose of 200 mg; 200 mg x 2 doses a day = 400 mg a day
+    frequency: 2 times daily
+    duration: 10 to 14 days
+  15y:            id=cefixime_typhoid status=Provisional
+    arithmetic: 10-10 mg/kg x 50 kg = 500-500 mg per dose; capped at the maximum single dose of 200 mg; 200 mg x 2 doses a day = 400 mg a day
+    frequency: 2 times daily
+    duration: 10 to 14 days
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefixime_typhoid_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefixime_typhoid_adult']
+
+=== cefixime_typhoid_adult (Cefixime; typhoid fever (enteric fever), uncomplicated: adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefixime_typhoid']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefixime_typhoid']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefixime_typhoid']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefixime_typhoid']
+  adult:          id=cefixime_typhoid_adult status=Provisional
+    arithmetic: 200 mg x 2 doses a day = 400 mg a day
+    frequency: 2 times daily
+    duration: 10 to 14 days
+  pregnant adult: id=cefixime_typhoid_adult status=Provisional
+    arithmetic: 200 mg x 2 doses a day = 400 mg a day
+    frequency: 2 times daily
+    duration: 10 to 14 days
+
+=== amoxicillin_typhoid (Amoxicillin; typhoid fever (enteric fever), only if known susceptible: child 1 month to 17 ye)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=amoxicillin_typhoid status=Provisional
+    arithmetic: 30-30 mg/kg x 10 kg = 300-300 mg per dose; 300 mg x 3 doses a day = 900 mg a day
+    frequency: 3 times daily
+    duration: 14 days
+  5y:             id=amoxicillin_typhoid status=Provisional
+    arithmetic: 30-30 mg/kg x 18 kg = 540-540 mg per dose; 540 mg x 3 doses a day = 1620 mg a day
+    frequency: 3 times daily
+    duration: 14 days
+  10y:            id=amoxicillin_typhoid status=Provisional
+    arithmetic: 30-30 mg/kg x 30 kg = 900-900 mg per dose; 900 mg x 3 doses a day = 2700 mg a day
+    frequency: 3 times daily
+    duration: 14 days
+  15y:            id=amoxicillin_typhoid status=Provisional
+    arithmetic: 30-30 mg/kg x 50 kg = 1500-1500 mg per dose; capped at the maximum single dose of 1000 mg; 1000 mg x 3 doses a day = 3000 mg a day
+    frequency: 3 times daily
+    duration: 14 days
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_typhoid_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_typhoid_adult']
+
+=== amoxicillin_typhoid_adult (Amoxicillin; typhoid fever (enteric fever), only if known susceptible: adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_typhoid']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_typhoid']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_typhoid']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_typhoid']
+  adult:          id=amoxicillin_typhoid_adult status=Provisional
+    arithmetic: 1000 mg x 3 doses a day = 3000 mg a day
+    frequency: 3 times daily
+    duration: 14 days
+  pregnant adult: id=amoxicillin_typhoid_adult status=Provisional
+    arithmetic: 1000 mg x 3 doses a day = 3000 mg a day
+    frequency: 3 times daily
+    duration: 14 days
+
+=== cotrimoxazole_typhoid (Co-trimoxazole; typhoid fever (enteric fever), only if known susceptible: child 1 month to 17 ye)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=cotrimoxazole_typhoid status=Provisional
+    arithmetic: 20-20 mg/kg x 10 kg = 200-200 mg per dose; 200 mg x 2 doses a day = 400 mg a day
+    frequency: 2 times daily
+    duration: 14 days
+  5y:             id=cotrimoxazole_typhoid status=Provisional
+    arithmetic: 20-20 mg/kg x 18 kg = 360-360 mg per dose; 360 mg x 2 doses a day = 720 mg a day
+    frequency: 2 times daily
+    duration: 14 days
+  10y:            id=cotrimoxazole_typhoid status=Provisional
+    arithmetic: 20-20 mg/kg x 30 kg = 600-600 mg per dose; 600 mg x 2 doses a day = 1200 mg a day
+    frequency: 2 times daily
+    duration: 14 days
+  15y:            id=cotrimoxazole_typhoid status=Provisional
+    arithmetic: 20-20 mg/kg x 50 kg = 1000-1000 mg per dose; capped at the maximum single dose of 800 mg; 800 mg x 2 doses a day = 1600 mg a day
+    frequency: 2 times daily
+    duration: 14 days
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cotrimoxazole_typhoid_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cotrimoxazole_typhoid_adult']
+
+=== cotrimoxazole_typhoid_adult (Co-trimoxazole; typhoid fever (enteric fever), only if known susceptible: adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cotrimoxazole_typhoid']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cotrimoxazole_typhoid']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cotrimoxazole_typhoid']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cotrimoxazole_typhoid']
+  adult:          id=cotrimoxazole_typhoid_adult status=Provisional
+    arithmetic: 800 mg x 2 doses a day = 1600 mg a day
+    frequency: 2 times daily
+    duration: 14 days
+  pregnant adult: id=cotrimoxazole_typhoid_adult status=Provisional
+    arithmetic: 800 mg x 2 doses a day = 1600 mg a day
+    frequency: 2 times daily
+    duration: 14 days
+
+=== hepatitis_a_vaccine_pep (hepatitis A vaccine; hepatitis A post-exposure (after contact with a case): unvaccinated, 12 months a)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 1 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=hepatitis_a_vaccine_pep status=Provisional
+    arithmetic: Fixed dose (not weight-based): ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).
+    frequency: once
+    duration: one dose (finish the 2-dose series later)
+  5y:             id=hepatitis_a_vaccine_pep status=Provisional
+    arithmetic: Fixed dose (not weight-based): ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).
+    frequency: once
+    duration: one dose (finish the 2-dose series later)
+  10y:            id=hepatitis_a_vaccine_pep status=Provisional
+    arithmetic: Fixed dose (not weight-based): ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).
+    frequency: once
+    duration: one dose (finish the 2-dose series later)
+  15y:            id=hepatitis_a_vaccine_pep status=Provisional
+    arithmetic: Fixed dose (not weight-based): ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).
+    frequency: once
+    duration: one dose (finish the 2-dose series later)
+  adult:          id=hepatitis_a_vaccine_pep status=Provisional
+    arithmetic: Fixed dose (not weight-based): ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).
+    frequency: once
+    duration: one dose (finish the 2-dose series later)
+  pregnant adult: id=hepatitis_a_vaccine_pep status=Provisional
+    arithmetic: Fixed dose (not weight-based): ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).
+    frequency: once
+    duration: one dose (finish the 2-dose series later)
+
+=== hepatitis_a_immune_globulin_pep (hepatitis A immune globulin; hepatitis A post-exposure (after contact with a case): IG)
+  newborn 0.02y 3kg: REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y:             id=hepatitis_a_immune_globulin_pep status=Provisional
+    arithmetic: Fixed dose (not weight-based): GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).
+    frequency: once
+    duration: one dose
+  5y:             id=hepatitis_a_immune_globulin_pep status=Provisional
+    arithmetic: Fixed dose (not weight-based): GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).
+    frequency: once
+    duration: one dose
+  10y:            id=hepatitis_a_immune_globulin_pep status=Provisional
+    arithmetic: Fixed dose (not weight-based): GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).
+    frequency: once
+    duration: one dose
+  15y:            id=hepatitis_a_immune_globulin_pep status=Provisional
+    arithmetic: Fixed dose (not weight-based): GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).
+    frequency: once
+    duration: one dose
+  adult:          id=hepatitis_a_immune_globulin_pep status=Provisional
+    arithmetic: Fixed dose (not weight-based): GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).
+    frequency: once
+    duration: one dose
+  pregnant adult: id=hepatitis_a_immune_globulin_pep status=Provisional
+    arithmetic: Fixed dose (not weight-based): GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).
+    frequency: once
+    duration: one dose
