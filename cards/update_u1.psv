@@ -1,0 +1,12 @@
+ID|field|old|new|source
+H043|eer (adult)|NAP 2005 equations only; example 2,907 / 2,291 kcal/day|kept; added Health Canada 2023 equations; example (chosen 80 kg/178 cm, 65 kg/165 cm) 3,059 / 2,346 kcal/day; both shown, not ranked|https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/equations-estimate-energy-requirement.html
+H043|kcal per food|GAP (no values)|potato baked 93 kcal/100 g, 2.50 g protein (FDC 170093); boiled 86 kcal, 1.71 g (FDC 170440); HG-72 potato 202 g 220 kcal; beans, cornmeal, whole-wheat flour, squash, egg, milk, lard, oil values as printed|FDC 170093, FDC 170440, USDA HG-72 2002
+H043|potato 1,000 lb kcal|GAP|about 420,000 kcal (writer arithmetic, cooked value on harvest weight: unverified)|FDC 170093
+H043|corn grain yield|none on card|1920s US average 26.4 bu/acre (benchmark); overstated Tier 3 75-100 bu/acre is on H098 (not edited)|https://passel2.unl.edu/view/lesson/c3ded390efbf/7
+H101|potato kcal|NDSU ~100 calories (weight unreadable)|kept; added FDC 93 kcal/100 g baked, 86 boiled; HG-72 220 kcal/202 g|FDC 170093, 170440, HG-72
+H103|potato kcal|NDSU ~100 calories|kept; added FDC and HG-72 as H101|FDC 170093, HG-72
+H102|kcal per crop|GAP|HG-72 potato, squash, cabbage, tomato, carrot, snap bean, pinto; FDC potato; per-100-ft kcal arithmetic|HG-72, FDC 170093
+H184|bean/pea kcal|GAP|cooked: pinto 234 kcal/171 g, black 227/172, kidney 225/177, navy 258/182, great northern 209/177, split pea 231/196|HG-72
+H186|winter squash kcal|GAP|80 kcal per cup baked (205 g); butternut 94 kcal/240 g|HG-72
+H157|fat kcal per gram|9 kcal/g unsourced|kept; HG-72 lard 1,849 kcal/205 g (9.02/g), oil 1,927/218 g (8.84/g)|HG-72
+H042|device encryption|GAP|Home = Device Encryption (auto-on with Microsoft account, key in that account; local account = not auto); Pro = BitLocker; key locations and aka.ms/myrecoverykey steps|support.microsoft.com/en-us/help/4502379; find-your-bitlocker-recovery-key
