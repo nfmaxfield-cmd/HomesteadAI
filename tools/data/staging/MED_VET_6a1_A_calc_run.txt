@@ -1,0 +1,790 @@
+Vetter A calculator run, round6a1 (44 entries) merged onto drug_doses.json (temp copy /home/claude/scratch/vet6a1/data), 2026-12-17
+duplicate ids with live table: []
+validate(): 0 errors []
+
+=== azithromycin_shigellosis (Azithromycin; shigellosis (bloody diarrhoea; bacillary dysentery), second line: child 1 month )
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=azithromycin_shigellosis status=Provisional
+    arithmetic: 12-12 mg/kg x 10 kg = 120-120 mg per dose; 120 mg x 1 doses a day = 120 mg a day
+    frequency: once daily
+    duration: 5 days: 12 mg/kg on day 1, then 6 mg/kg once daily on days 2 to 5
+      ALT [days 2 to 5 (MSF)] 6-6 mg/kg x 10 kg = 60-60 mg per dose; 60 mg x 1 doses a day = 60 mg a day | once daily | days 2 to 5
+  5y:             id=azithromycin_shigellosis status=Provisional
+    arithmetic: 12-12 mg/kg x 18 kg = 216-216 mg per dose; 216 mg x 1 doses a day = 216 mg a day
+    frequency: once daily
+    duration: 5 days: 12 mg/kg on day 1, then 6 mg/kg once daily on days 2 to 5
+      ALT [days 2 to 5 (MSF)] 6-6 mg/kg x 18 kg = 108-108 mg per dose; 108 mg x 1 doses a day = 108 mg a day | once daily | days 2 to 5
+  10y:            id=azithromycin_shigellosis status=Provisional
+    arithmetic: 12-12 mg/kg x 30 kg = 360-360 mg per dose; 360 mg x 1 doses a day = 360 mg a day
+    frequency: once daily
+    duration: 5 days: 12 mg/kg on day 1, then 6 mg/kg once daily on days 2 to 5
+      ALT [days 2 to 5 (MSF)] 6-6 mg/kg x 30 kg = 180-180 mg per dose; 180 mg x 1 doses a day = 180 mg a day | once daily | days 2 to 5
+  15y:            id=azithromycin_shigellosis status=Provisional
+    arithmetic: 12-12 mg/kg x 50 kg = 600-600 mg per dose; capped at the maximum single dose of 500 mg; 500 mg x 1 doses a day = 500 mg a day
+    frequency: once daily
+    duration: 5 days: 12 mg/kg on day 1, then 6 mg/kg once daily on days 2 to 5
+      ALT [days 2 to 5 (MSF)] 6-6 mg/kg x 50 kg = 300-300 mg per dose; capped at the maximum single dose of 250 mg; 250 mg x 1 doses a day = 250 mg a day | once daily | days 2 to 5
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['azithromycin_shigellosis_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['azithromycin_shigellosis_adult']
+
+=== azithromycin_shigellosis_adult (Azithromycin; shigellosis (bloody diarrhoea; bacillary dysentery), second line: adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['azithromycin_shigellosis']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['azithromycin_shigellosis']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['azithromycin_shigellosis']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['azithromycin_shigellosis']
+  adult:          id=azithromycin_shigellosis_adult status=Provisional
+    arithmetic: 500 mg x 1 doses a day = 500 mg a day
+    frequency: once daily
+    duration: 5 days
+  pregnant adult: id=azithromycin_shigellosis_adult status=Provisional
+    arithmetic: 500 mg x 1 doses a day = 500 mg a day
+    frequency: once daily
+    duration: 5 days
+
+=== cefixime_shigellosis (Cefixime; shigellosis (bloody diarrhoea; bacillary dysentery), second line: child 1 month )
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=cefixime_shigellosis status=Provisional
+    arithmetic: 8-8 mg/kg x 10 kg = 80-80 mg per dose; 80 mg x 1 doses a day = 80 mg a day
+    frequency: once daily
+    duration: 5 days
+  5y:             id=cefixime_shigellosis status=Provisional
+    arithmetic: 8-8 mg/kg x 18 kg = 144-144 mg per dose; 144 mg x 1 doses a day = 144 mg a day
+    frequency: once daily
+    duration: 5 days
+  10y:            id=cefixime_shigellosis status=Provisional
+    arithmetic: 8-8 mg/kg x 30 kg = 240-240 mg per dose; 240 mg x 1 doses a day = 240 mg a day
+    frequency: once daily
+    duration: 5 days
+  15y:            id=cefixime_shigellosis status=Provisional
+    arithmetic: 8-8 mg/kg x 50 kg = 400-400 mg per dose; 400 mg x 1 doses a day = 400 mg a day
+    frequency: once daily
+    duration: 5 days
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefixime_shigellosis_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefixime_shigellosis_adult']
+
+=== cefixime_shigellosis_adult (Cefixime; shigellosis (bloody diarrhoea; bacillary dysentery), second line: adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefixime_shigellosis']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefixime_shigellosis']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefixime_shigellosis']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefixime_shigellosis']
+  adult:          id=cefixime_shigellosis_adult status=Provisional
+    arithmetic: 400 mg x 1 doses a day = 400 mg a day
+    frequency: once daily
+    duration: 5 days
+  pregnant adult: id=cefixime_shigellosis_adult status=Provisional
+    arithmetic: 400 mg x 1 doses a day = 400 mg a day
+    frequency: once daily
+    duration: 5 days
+
+=== ceftriaxone_shigellosis (Ceftriaxone; shigellosis (bloody diarrhoea; bacillary dysentery), severe or cannot take by mo)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=ceftriaxone_shigellosis status=Provisional
+    arithmetic: 50-100 mg/kg x 10 kg = 500-1000 mg per dose; 1000 mg x 1 doses a day = 1000 mg a day
+    frequency: once daily
+    duration: 3 days
+  5y:             id=ceftriaxone_shigellosis status=Provisional
+    arithmetic: 50-100 mg/kg x 18 kg = 900-1800 mg per dose; capped at the maximum single dose of 1000 mg; 1000 mg x 1 doses a day = 1000 mg a day
+    frequency: once daily
+    duration: 3 days
+  10y:            id=ceftriaxone_shigellosis status=Provisional
+    arithmetic: 50-100 mg/kg x 30 kg = 1500-3000 mg per dose; capped at the maximum single dose of 1000 mg; 1000 mg x 1 doses a day = 1000 mg a day
+    frequency: once daily
+    duration: 3 days
+  15y:            id=ceftriaxone_shigellosis status=Provisional
+    arithmetic: 50-100 mg/kg x 50 kg = 2500-5000 mg per dose; capped at the maximum single dose of 1000 mg; 1000 mg x 1 doses a day = 1000 mg a day
+    frequency: once daily
+    duration: 3 days
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_shigellosis_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_shigellosis_adult']
+
+=== ceftriaxone_shigellosis_adult (Ceftriaxone; shigellosis (bloody diarrhoea; bacillary dysentery), severe or cannot take by mo)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_shigellosis']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_shigellosis']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_shigellosis']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_shigellosis']
+  adult:          id=ceftriaxone_shigellosis_adult status=Provisional
+    arithmetic: 1000 mg x 1 doses a day = 1000 mg a day
+    frequency: once daily
+    duration: 3 days
+  pregnant adult: id=ceftriaxone_shigellosis_adult status=Provisional
+    arithmetic: 1000 mg x 1 doses a day = 1000 mg a day
+    frequency: once daily
+    duration: 3 days
+
+=== ciprofloxacin_pyelonephritis_adult (Ciprofloxacin; kidney infection (acute pyelonephritis), uncomplicated, outpatient: adults, afte)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y:             REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y:            REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y:            REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult:          id=ciprofloxacin_pyelonephritis_adult status=Provisional
+    arithmetic: 500 mg x 2 doses a day = 1000 mg a day
+    frequency: 2 times daily
+    duration: 7 days
+  pregnant adult: id=ciprofloxacin_pyelonephritis_adult status=Provisional
+    arithmetic: 500 mg x 2 doses a day = 1000 mg a day
+    frequency: 2 times daily
+    duration: 7 days
+    PREGNANCY WARNING (3 cautions shown)
+
+=== ciprofloxacin_cystitis_adult (Ciprofloxacin; bladder infection (acute cystitis), treatment failure or recurrent (more than 3-)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 16 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 16 years (person is 1). No vetted dose covers this person; get help.
+  5y:             REFUSED: Not covered under age 16 years (person is 5). No vetted dose covers this person; get help.
+  10y:            REFUSED: Not covered under age 16 years (person is 10). No vetted dose covers this person; get help.
+  15y:            REFUSED: Not covered under age 16 years (person is 15). No vetted dose covers this person; get help.
+  adult:          id=ciprofloxacin_cystitis_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): 500 mg 2 times daily for 3 days (MSF, young non-pregnant women, failure or recurrence).
+    frequency: 2 times daily
+    duration: 3 days
+  pregnant adult: id=ciprofloxacin_cystitis_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): 500 mg 2 times daily for 3 days (MSF, young non-pregnant women, failure or recurrence).
+    frequency: 2 times daily
+    duration: 3 days
+    PREGNANCY WARNING (3 cautions shown)
+
+=== trimethoprim_cystitis_child (Trimethoprim; bladder infection (lower urinary tract infection; cystitis): child 3 months to 1)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.25 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=trimethoprim_cystitis_child status=Provisional
+    arithmetic: 4-4 mg/kg x 10 kg = 40-40 mg per dose; 40 mg x 2 doses a day = 80 mg a day
+    frequency: twice a day
+    duration: 3 days
+      ALT [fixed dose 3-5 months (NICE)] not for this person: Not covered above age 0.49 years (person is 1).
+      ALT [fixed dose 6 months-5 years (NICE)] Fixed dose (not weight-based): 50 mg twice a day for 3 days | twice a day | None
+      ALT [fixed dose 6-11 years (NICE)] not for this person: Not covered under age 6 years (person is 1).
+  5y:             id=trimethoprim_cystitis_child status=Provisional
+    arithmetic: 4-4 mg/kg x 18 kg = 72-72 mg per dose; 72 mg x 2 doses a day = 144 mg a day
+    frequency: twice a day
+    duration: 3 days
+      ALT [fixed dose 3-5 months (NICE)] not for this person: Not covered above age 0.49 years (person is 5).
+      ALT [fixed dose 6 months-5 years (NICE)] Fixed dose (not weight-based): 50 mg twice a day for 3 days | twice a day | None
+      ALT [fixed dose 6-11 years (NICE)] not for this person: Not covered under age 6 years (person is 5).
+  10y:            id=trimethoprim_cystitis_child status=Provisional
+    arithmetic: 4-4 mg/kg x 30 kg = 120-120 mg per dose; 120 mg x 2 doses a day = 240 mg a day
+    frequency: twice a day
+    duration: 3 days
+      ALT [fixed dose 3-5 months (NICE)] not for this person: Not covered above age 0.49 years (person is 10).
+      ALT [fixed dose 6 months-5 years (NICE)] not for this person: Not covered above age 5.99 years (person is 10).
+      ALT [fixed dose 6-11 years (NICE)] Fixed dose (not weight-based): 100 mg twice a day for 3 days | twice a day | None
+  15y:            REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['trimethoprim_cystitis_12to15']
+  adult:          REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['trimethoprim_cystitis_adult']
+  pregnant adult: REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['trimethoprim_cystitis_adult']
+
+=== trimethoprim_cystitis_12to15 (Trimethoprim; bladder infection (lower urinary tract infection; cystitis): 12 to 15 years)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['trimethoprim_cystitis_child']
+  5y:             REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['trimethoprim_cystitis_child']
+  10y:            REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['trimethoprim_cystitis_child']
+  15y:            id=trimethoprim_cystitis_12to15 status=Provisional
+    arithmetic: Fixed dose (not weight-based): 200 mg twice a day for 3 days (NICE, 12-15 years).
+    frequency: twice a day
+    duration: 3 days
+  adult:          REFUSED: Not covered above age 15.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['trimethoprim_cystitis_adult']
+  pregnant adult: REFUSED: Not covered above age 15.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['trimethoprim_cystitis_adult']
+
+=== trimethoprim_cystitis_adult (Trimethoprim; bladder infection (lower urinary tract infection; cystitis): 16 and over, not pr)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 16 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 16 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['trimethoprim_cystitis_child']
+  5y:             REFUSED: Not covered under age 16 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['trimethoprim_cystitis_child']
+  10y:            REFUSED: Not covered under age 16 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['trimethoprim_cystitis_child']
+  15y:            REFUSED: Not covered under age 16 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['trimethoprim_cystitis_12to15']
+  adult:          id=trimethoprim_cystitis_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): 200 mg twice a day: women 3 days; men 7 days (NICE).
+    frequency: twice a day
+    duration: women 3 days; men 7 days
+  pregnant adult: id=trimethoprim_cystitis_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): 200 mg twice a day: women 3 days; men 7 days (NICE).
+    frequency: twice a day
+    duration: women 3 days; men 7 days
+    PREGNANCY WARNING (1 cautions shown)
+
+=== cefalexin_cystitis (Cefalexin; bladder infection (lower urinary tract infection; cystitis), second choice: chil)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.25 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=cefalexin_cystitis status=Provisional
+    arithmetic: 12.5-12.5 mg/kg x 10 kg = 125-125 mg per dose; 125 mg x 2 doses a day = 250 mg a day
+    frequency: twice a day
+    duration: 3 days
+      ALT [fixed dose 3-11 months (NICE)] not for this person: Not covered above age 0.99 years (person is 1).
+      ALT [fixed dose 1-4 years (NICE)] Fixed dose (not weight-based): 125 mg three times a day for 3 days | three times a day | None
+      ALT [fixed dose 5-11 years (NICE)] not for this person: Not covered under age 5 years (person is 1).
+  5y:             id=cefalexin_cystitis status=Provisional
+    arithmetic: 12.5-12.5 mg/kg x 18 kg = 225-225 mg per dose; 225 mg x 2 doses a day = 450 mg a day
+    frequency: twice a day
+    duration: 3 days
+      ALT [fixed dose 3-11 months (NICE)] not for this person: Not covered above age 0.99 years (person is 5).
+      ALT [fixed dose 1-4 years (NICE)] not for this person: Not covered above age 4.99 years (person is 5).
+      ALT [fixed dose 5-11 years (NICE)] Fixed dose (not weight-based): 250 mg three times a day for 3 days | three times a day | None
+  10y:            id=cefalexin_cystitis status=Provisional
+    arithmetic: 12.5-12.5 mg/kg x 30 kg = 375-375 mg per dose; 375 mg x 2 doses a day = 750 mg a day
+    frequency: twice a day
+    duration: 3 days
+      ALT [fixed dose 3-11 months (NICE)] not for this person: Not covered above age 0.99 years (person is 10).
+      ALT [fixed dose 1-4 years (NICE)] not for this person: Not covered above age 4.99 years (person is 10).
+      ALT [fixed dose 5-11 years (NICE)] Fixed dose (not weight-based): 250 mg three times a day for 3 days | three times a day | None
+  15y:            REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefalexin_cystitis_12to15']
+  adult:          REFUSED: Not covered above age 11.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult: REFUSED: Not covered above age 11.99 years (person is 30). No vetted dose covers this person; get help.
+
+=== cefalexin_cystitis_12to15 (Cefalexin; bladder infection (lower urinary tract infection; cystitis), second choice: 12 t)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefalexin_cystitis']
+  5y:             REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefalexin_cystitis']
+  10y:            REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefalexin_cystitis']
+  15y:            id=cefalexin_cystitis_12to15 status=Provisional
+    arithmetic: Fixed dose (not weight-based): 500 mg twice a day for 3 days (NICE).
+    frequency: twice a day
+    duration: 3 days
+  adult:          REFUSED: Not covered above age 15.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult: REFUSED: Not covered above age 15.99 years (person is 30). No vetted dose covers this person; get help.
+
+=== cefalexin_cystitis_pregnancy (Cefalexin; bladder infection (lower urinary tract infection; cystitis) in pregnancy: pregna)
+  newborn 0.02y 3kg: REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult:          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult: id=cefalexin_cystitis_pregnancy status=Provisional
+    arithmetic: Fixed dose (not weight-based): Pregnant women: 500 mg twice a day for 7 days (NICE second choice; first choice nitrofurantoin, avoided at term).
+    frequency: twice a day
+    duration: 7 days
+
+=== amoxicillin_cystitis_pregnancy (Amoxicillin; bladder infection (lower urinary tract infection; cystitis) in pregnancy, only i)
+  newborn 0.02y 3kg: REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult:          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult: id=amoxicillin_cystitis_pregnancy status=Provisional
+    arithmetic: Fixed dose (not weight-based): Pregnant women: 500 mg three times a day for 7 days, ONLY if culture shows susceptibility (NICE).
+    frequency: three times a day
+    duration: 7 days
+
+=== cefixime_cystitis (Cefixime; bladder infection (acute cystitis): girls 2 years and over)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 2 years (person is 1). No vetted dose covers this person; get help.
+  5y:             id=cefixime_cystitis status=Provisional
+    arithmetic: 8-8 mg/kg x 18 kg = 144-144 mg per dose; 144 mg x 1 doses a day = 144 mg a day
+    frequency: once daily
+    duration: 3 days
+  10y:            id=cefixime_cystitis status=Provisional
+    arithmetic: 8-8 mg/kg x 30 kg = 240-240 mg per dose; 240 mg x 1 doses a day = 240 mg a day
+    frequency: once daily
+    duration: 3 days
+  15y:            id=cefixime_cystitis status=Provisional
+    arithmetic: 8-8 mg/kg x 50 kg = 400-400 mg per dose; 400 mg x 1 doses a day = 400 mg a day
+    frequency: once daily
+    duration: 3 days
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefixime_cystitis_pregnancy']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefixime_cystitis_pregnancy']
+
+=== cefixime_cystitis_pregnancy (Cefixime; bladder infection (acute cystitis): pregnant or breastfeeding women)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 12 years (person is 1). No vetted dose covers this person; get help.
+  5y:             REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefixime_cystitis']
+  10y:            REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefixime_cystitis']
+  15y:            id=cefixime_cystitis_pregnancy status=Provisional
+    arithmetic: Fixed dose (not weight-based): Pregnant or breastfeeding women: 200 mg 2 times daily for 5 days (MSF).
+    frequency: 2 times daily
+    duration: 5 days
+  adult:          id=cefixime_cystitis_pregnancy status=Provisional
+    arithmetic: Fixed dose (not weight-based): Pregnant or breastfeeding women: 200 mg 2 times daily for 5 days (MSF).
+    frequency: 2 times daily
+    duration: 5 days
+  pregnant adult: id=cefixime_cystitis_pregnancy status=Provisional
+    arithmetic: Fixed dose (not weight-based): Pregnant or breastfeeding women: 200 mg 2 times daily for 5 days (MSF).
+    frequency: 2 times daily
+    duration: 5 days
+
+=== amoxicillin_clavulanate_cystitis (Amoxicillin-clavulanate; bladder infection (acute cystitis): girls 2 years and over)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 2 years (person is 1). No vetted dose covers this person; get help.
+  5y:             id=amoxicillin_clavulanate_cystitis status=Provisional
+    arithmetic: 12.5-12.5 mg/kg x 18 kg = 225-225 mg per dose; 225 mg x 2 doses a day = 450 mg a day
+    frequency: 2 times daily
+    duration: 3 days
+  10y:            id=amoxicillin_clavulanate_cystitis status=Provisional
+    arithmetic: 12.5-12.5 mg/kg x 30 kg = 375-375 mg per dose; 375 mg x 2 doses a day = 750 mg a day
+    frequency: 2 times daily
+    duration: 3 days
+  15y:            id=amoxicillin_clavulanate_cystitis status=Provisional
+    arithmetic: 12.5-12.5 mg/kg x 50 kg = 625-625 mg per dose; 625 mg x 2 doses a day = 1250 mg a day
+    frequency: 2 times daily
+    duration: 3 days
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+
+=== ceftriaxone_pyelonephritis (Ceftriaxone; kidney infection (acute pyelonephritis): child 1 month and over)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=ceftriaxone_pyelonephritis status=Provisional
+    arithmetic: 50-50 mg/kg x 10 kg = 500-500 mg per dose; 500 mg x 1 doses a day = 500 mg a day
+    frequency: once daily
+    duration: at least 3 days until better, then amoxicillin_clavulanate_pyelonephritis by mouth to complete 10 days
+  5y:             id=ceftriaxone_pyelonephritis status=Provisional
+    arithmetic: 50-50 mg/kg x 18 kg = 900-900 mg per dose; 900 mg x 1 doses a day = 900 mg a day
+    frequency: once daily
+    duration: at least 3 days until better, then amoxicillin_clavulanate_pyelonephritis by mouth to complete 10 days
+  10y:            id=ceftriaxone_pyelonephritis status=Provisional
+    arithmetic: 50-50 mg/kg x 30 kg = 1500-1500 mg per dose; capped at the maximum single dose of 1000 mg; 1000 mg x 1 doses a day = 1000 mg a day
+    frequency: once daily
+    duration: at least 3 days until better, then amoxicillin_clavulanate_pyelonephritis by mouth to complete 10 days
+  15y:            id=ceftriaxone_pyelonephritis status=Provisional
+    arithmetic: 50-50 mg/kg x 50 kg = 2500-2500 mg per dose; capped at the maximum single dose of 1000 mg; 1000 mg x 1 doses a day = 1000 mg a day
+    frequency: once daily
+    duration: at least 3 days until better, then amoxicillin_clavulanate_pyelonephritis by mouth to complete 10 days
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+
+=== ceftriaxone_pyelonephritis_adult (Ceftriaxone; kidney infection (acute pyelonephritis): adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y:             REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y:            REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y:            REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult:          id=ceftriaxone_pyelonephritis_adult status=Provisional
+    arithmetic: 1000 mg x 1 doses a day = 1000 mg a day
+    frequency: once
+    duration: single dose (outpatient) or at least 3 days (admitted)
+  pregnant adult: id=ceftriaxone_pyelonephritis_adult status=Provisional
+    arithmetic: 1000 mg x 1 doses a day = 1000 mg a day
+    frequency: once
+    duration: single dose (outpatient) or at least 3 days (admitted)
+
+=== amoxicillin_clavulanate_pyelonephritis (Amoxicillin-clavulanate; kidney infection (acute pyelonephritis), by mouth after ceftriaxone: child 1 mon)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=amoxicillin_clavulanate_pyelonephritis status=Provisional
+    arithmetic: 25-25 mg/kg x 10 kg = 250-250 mg per dose; 250 mg x 2 doses a day = 500 mg a day
+    frequency: 2 times daily
+    duration: to complete 10 days in total
+  5y:             id=amoxicillin_clavulanate_pyelonephritis status=Provisional
+    arithmetic: 25-25 mg/kg x 18 kg = 450-450 mg per dose; 450 mg x 2 doses a day = 900 mg a day
+    frequency: 2 times daily
+    duration: to complete 10 days in total
+  10y:            id=amoxicillin_clavulanate_pyelonephritis status=Provisional
+    arithmetic: 25-25 mg/kg x 30 kg = 750-750 mg per dose; 750 mg x 2 doses a day = 1500 mg a day
+    frequency: 2 times daily
+    duration: to complete 10 days in total
+  15y:            REFUSED: Only covers weight under 40 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_clavulanate_pyelonephritis_40kg']
+  adult:          REFUSED: Only covers weight under 40 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_clavulanate_pyelonephritis_40kg']
+  pregnant adult: REFUSED: Only covers weight under 40 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_clavulanate_pyelonephritis_40kg']
+
+=== amoxicillin_clavulanate_pyelonephritis_40kg (Amoxicillin-clavulanate; kidney infection (acute pyelonephritis): 40 kg and over and adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under 40 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under 40 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_clavulanate_pyelonephritis']
+  5y:             REFUSED: Not covered under 40 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_clavulanate_pyelonephritis']
+  10y:            REFUSED: Not covered under 40 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_clavulanate_pyelonephritis']
+  15y:            id=amoxicillin_clavulanate_pyelonephritis_40kg status=Provisional
+    arithmetic: Fixed dose (not weight-based): 40 kg and over: ratio 8:1 2000 mg amoxicillin a day (2 tablets of 500/62.5 mg 2 times daily), or ratio 7:1 1750 mg a day (1 tablet of 875/125 mg 2 times daily) (MSF pyelonephritis page); children to complete 10 days, adults 10 to 14 days.
+    frequency: 2 times daily
+    duration: children: to complete 10 days; adults: 10 to 14 days
+  adult:          id=amoxicillin_clavulanate_pyelonephritis_40kg status=Provisional
+    arithmetic: Fixed dose (not weight-based): 40 kg and over: ratio 8:1 2000 mg amoxicillin a day (2 tablets of 500/62.5 mg 2 times daily), or ratio 7:1 1750 mg a day (1 tablet of 875/125 mg 2 times daily) (MSF pyelonephritis page); children to complete 10 days, adults 10 to 14 days.
+    frequency: 2 times daily
+    duration: children: to complete 10 days; adults: 10 to 14 days
+  pregnant adult: id=amoxicillin_clavulanate_pyelonephritis_40kg status=Provisional
+    arithmetic: Fixed dose (not weight-based): 40 kg and over: ratio 8:1 2000 mg amoxicillin a day (2 tablets of 500/62.5 mg 2 times daily), or ratio 7:1 1750 mg a day (1 tablet of 875/125 mg 2 times daily) (MSF pyelonephritis page); children to complete 10 days, adults 10 to 14 days.
+    frequency: 2 times daily
+    duration: children: to complete 10 days; adults: 10 to 14 days
+
+=== cefixime_pyelonephritis_adult (Cefixime; kidney infection (acute pyelonephritis), uncomplicated outpatient: adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y:             REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y:            REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y:            REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult:          id=cefixime_pyelonephritis_adult status=Provisional
+    arithmetic: 400 mg x 2 doses a day = 800 mg a day
+    frequency: 2 times daily or once daily
+    duration: 10 to 14 days
+  pregnant adult: id=cefixime_pyelonephritis_adult status=Provisional
+    arithmetic: 400 mg x 2 doses a day = 800 mg a day
+    frequency: 2 times daily or once daily
+    duration: 10 to 14 days
+
+=== amoxicillin_clavulanate_cellulitis (Amoxicillin-clavulanate; skin infection (cellulitis; erysipelas), outpatient: child under 40 kg)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.25 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=amoxicillin_clavulanate_cellulitis status=Provisional
+    arithmetic: 25-25 mg/kg x 10 kg = 250-250 mg per dose; 250 mg x 2 doses a day = 500 mg a day
+    frequency: 2 times daily
+    duration: 7 to 10 days
+  5y:             id=amoxicillin_clavulanate_cellulitis status=Provisional
+    arithmetic: 25-25 mg/kg x 18 kg = 450-450 mg per dose; 450 mg x 2 doses a day = 900 mg a day
+    frequency: 2 times daily
+    duration: 7 to 10 days
+  10y:            id=amoxicillin_clavulanate_cellulitis status=Provisional
+    arithmetic: 25-25 mg/kg x 30 kg = 750-750 mg per dose; 750 mg x 2 doses a day = 1500 mg a day
+    frequency: 2 times daily
+    duration: 7 to 10 days
+  15y:            REFUSED: Only covers weight under 40 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_clavulanate_cellulitis_40kg']
+  adult:          REFUSED: Only covers weight under 40 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_clavulanate_cellulitis_40kg']
+  pregnant adult: REFUSED: Only covers weight under 40 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_clavulanate_cellulitis_40kg']
+
+=== amoxicillin_clavulanate_cellulitis_40kg (Amoxicillin-clavulanate; skin infection (cellulitis; erysipelas), outpatient: 40 kg and over and adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under 40 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under 40 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_clavulanate_cellulitis']
+  5y:             REFUSED: Not covered under 40 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_clavulanate_cellulitis']
+  10y:            REFUSED: Not covered under 40 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_clavulanate_cellulitis']
+  15y:            id=amoxicillin_clavulanate_cellulitis_40kg status=Provisional
+    arithmetic: Fixed dose (not weight-based): Ratio 8:1: 2000 mg a day (2 tablets of 500/62.5 mg 2 times daily) OR ratio 7:1: 1750 mg a day (1 tablet of 875/125 mg 2 times daily) (MSF).
+    frequency: 2 times daily
+    duration: 7 to 10 days
+  adult:          id=amoxicillin_clavulanate_cellulitis_40kg status=Provisional
+    arithmetic: Fixed dose (not weight-based): Ratio 8:1: 2000 mg a day (2 tablets of 500/62.5 mg 2 times daily) OR ratio 7:1: 1750 mg a day (1 tablet of 875/125 mg 2 times daily) (MSF).
+    frequency: 2 times daily
+    duration: 7 to 10 days
+  pregnant adult: id=amoxicillin_clavulanate_cellulitis_40kg status=Provisional
+    arithmetic: Fixed dose (not weight-based): Ratio 8:1: 2000 mg a day (2 tablets of 500/62.5 mg 2 times daily) OR ratio 7:1: 1750 mg a day (1 tablet of 875/125 mg 2 times daily) (MSF).
+    frequency: 2 times daily
+    duration: 7 to 10 days
+
+=== doxycycline_bites_penicillin_allergy (Doxycycline; animal or human bite, penicillin allergy (with metronidazole): 12 years and over)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 12 years (person is 1). No vetted dose covers this person; get help.
+  5y:             REFUSED: Not covered under age 12 years (person is 5). No vetted dose covers this person; get help.
+  10y:            REFUSED: Not covered under age 12 years (person is 10). No vetted dose covers this person; get help.
+  15y:            id=doxycycline_bites_penicillin_allergy status=Provisional
+    arithmetic: Fixed dose (not weight-based): 200 mg on the first day, then 100 mg or 200 mg once daily, WITH metronidazole 400 mg three times a day (NICE).
+    frequency: once daily
+    duration: prophylaxis 3 days; treatment 5 days
+  adult:          id=doxycycline_bites_penicillin_allergy status=Provisional
+    arithmetic: Fixed dose (not weight-based): 200 mg on the first day, then 100 mg or 200 mg once daily, WITH metronidazole 400 mg three times a day (NICE).
+    frequency: once daily
+    duration: prophylaxis 3 days; treatment 5 days
+  pregnant adult: id=doxycycline_bites_penicillin_allergy status=Provisional
+    arithmetic: Fixed dose (not weight-based): 200 mg on the first day, then 100 mg or 200 mg once daily, WITH metronidazole 400 mg three times a day (NICE).
+    frequency: once daily
+    duration: prophylaxis 3 days; treatment 5 days
+    PREGNANCY WARNING (2 cautions shown)
+
+=== metronidazole_bites_penicillin_allergy (Metronidazole; animal or human bite, penicillin allergy (with doxycycline): 12 years and over)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 12 years (person is 1). No vetted dose covers this person; get help.
+  5y:             REFUSED: Not covered under age 12 years (person is 5). No vetted dose covers this person; get help.
+  10y:            REFUSED: Not covered under age 12 years (person is 10). No vetted dose covers this person; get help.
+  15y:            id=metronidazole_bites_penicillin_allergy status=Provisional
+    arithmetic: Fixed dose (not weight-based): 400 mg three times a day, WITH doxycycline (NICE).
+    frequency: three times a day
+    duration: prophylaxis 3 days; treatment 5 days
+  adult:          id=metronidazole_bites_penicillin_allergy status=Provisional
+    arithmetic: Fixed dose (not weight-based): 400 mg three times a day, WITH doxycycline (NICE).
+    frequency: three times a day
+    duration: prophylaxis 3 days; treatment 5 days
+  pregnant adult: id=metronidazole_bites_penicillin_allergy status=Provisional
+    arithmetic: Fixed dose (not weight-based): 400 mg three times a day, WITH doxycycline (NICE).
+    frequency: three times a day
+    duration: prophylaxis 3 days; treatment 5 days
+
+=== cotrimoxazole_bites_child (Co-trimoxazole; animal or human bite when co-amoxiclav is unsuitable (penicillin allergy): child)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=cotrimoxazole_bites_child status=Provisional
+    arithmetic: 24-24 mg/kg x 10 kg = 240-240 mg per dose; 240 mg x 2 doses a day = 480 mg a day
+    frequency: twice a day
+    duration: prophylaxis 3 days; treatment 5 days
+      ALT [fixed 6 weeks-5 months (NICE)] not for this person: Not covered above age 0.49 years (person is 1).
+      ALT [fixed 6 months-5 years (NICE)] Fixed dose (not weight-based): 240 mg twice a day | twice a day | None
+      ALT [fixed 6-11 years (NICE)] not for this person: Not covered under age 6 years (person is 1).
+  5y:             id=cotrimoxazole_bites_child status=Provisional
+    arithmetic: 24-24 mg/kg x 18 kg = 432-432 mg per dose; 432 mg x 2 doses a day = 864 mg a day
+    frequency: twice a day
+    duration: prophylaxis 3 days; treatment 5 days
+      ALT [fixed 6 weeks-5 months (NICE)] not for this person: Not covered above age 0.49 years (person is 5).
+      ALT [fixed 6 months-5 years (NICE)] Fixed dose (not weight-based): 240 mg twice a day | twice a day | None
+      ALT [fixed 6-11 years (NICE)] not for this person: Not covered under age 6 years (person is 5).
+  10y:            id=cotrimoxazole_bites_child status=Provisional
+    arithmetic: 24-24 mg/kg x 30 kg = 720-720 mg per dose; 720 mg x 2 doses a day = 1440 mg a day
+    frequency: twice a day
+    duration: prophylaxis 3 days; treatment 5 days
+      ALT [fixed 6 weeks-5 months (NICE)] not for this person: Not covered above age 0.49 years (person is 10).
+      ALT [fixed 6 months-5 years (NICE)] not for this person: Not covered above age 5.99 years (person is 10).
+      ALT [fixed 6-11 years (NICE)] Fixed dose (not weight-based): 480 mg twice a day | twice a day | None
+  15y:            REFUSED: Not covered above age 11.99 years (person is 15). No vetted dose covers this person; get help.
+  adult:          REFUSED: Not covered above age 11.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult: REFUSED: Not covered above age 11.99 years (person is 30). No vetted dose covers this person; get help.
+
+=== cefazolin_burn_infection (Cefazolin; burn with systemic infection (with ciprofloxacin): child over 1 month)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=cefazolin_burn_infection status=Provisional
+    arithmetic: 25-25 mg/kg x 10 kg = 250-250 mg per dose; 250 mg x 3 doses a day = 750 mg a day
+    frequency: every 8 hours
+    duration: not stated by MSF
+  5y:             id=cefazolin_burn_infection status=Provisional
+    arithmetic: 25-25 mg/kg x 18 kg = 450-450 mg per dose; 450 mg x 3 doses a day = 1350 mg a day
+    frequency: every 8 hours
+    duration: not stated by MSF
+  10y:            id=cefazolin_burn_infection status=Provisional
+    arithmetic: 25-25 mg/kg x 30 kg = 750-750 mg per dose; 750 mg x 3 doses a day = 2250 mg a day
+    frequency: every 8 hours
+    duration: not stated by MSF
+  15y:            id=cefazolin_burn_infection status=Provisional
+    arithmetic: 25-25 mg/kg x 50 kg = 1250-1250 mg per dose; 1250 mg x 3 doses a day = 3750 mg a day
+    frequency: every 8 hours
+    duration: not stated by MSF
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefazolin_burn_infection_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefazolin_burn_infection_adult']
+
+=== cefazolin_burn_infection_adult (Cefazolin; burn with systemic infection (with ciprofloxacin): adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefazolin_burn_infection']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefazolin_burn_infection']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefazolin_burn_infection']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['cefazolin_burn_infection']
+  adult:          id=cefazolin_burn_infection_adult status=Provisional
+    arithmetic: 2000 mg x 3 doses a day = 6000 mg a day
+    frequency: every 8 hours
+    duration: not stated by MSF
+  pregnant adult: id=cefazolin_burn_infection_adult status=Provisional
+    arithmetic: 2000 mg x 3 doses a day = 6000 mg a day
+    frequency: every 8 hours
+    duration: not stated by MSF
+
+=== ciprofloxacin_burn_infection (Ciprofloxacin; burn with systemic infection (with cefazolin): child over 1 month)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=ciprofloxacin_burn_infection status=Provisional
+    arithmetic: 15-15 mg/kg x 10 kg = 150-150 mg per dose; 150 mg x 2 doses a day = 300 mg a day
+    frequency: 2 times daily
+    duration: not stated by MSF
+  5y:             id=ciprofloxacin_burn_infection status=Provisional
+    arithmetic: 15-15 mg/kg x 18 kg = 270-270 mg per dose; 270 mg x 2 doses a day = 540 mg a day
+    frequency: 2 times daily
+    duration: not stated by MSF
+  10y:            id=ciprofloxacin_burn_infection status=Provisional
+    arithmetic: 15-15 mg/kg x 30 kg = 450-450 mg per dose; 450 mg x 2 doses a day = 900 mg a day
+    frequency: 2 times daily
+    duration: not stated by MSF
+  15y:            id=ciprofloxacin_burn_infection status=Provisional
+    arithmetic: 15-15 mg/kg x 50 kg = 750-750 mg per dose; capped at the maximum single dose of 500 mg; 500 mg x 2 doses a day = 1000 mg a day
+    frequency: 2 times daily
+    duration: not stated by MSF
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ciprofloxacin_burn_infection_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ciprofloxacin_burn_infection_adult']
+
+=== ciprofloxacin_burn_infection_adult (Ciprofloxacin; burn with systemic infection (with cefazolin): adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ciprofloxacin_burn_infection']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ciprofloxacin_burn_infection']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ciprofloxacin_burn_infection']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ciprofloxacin_burn_infection']
+  adult:          id=ciprofloxacin_burn_infection_adult status=Provisional
+    arithmetic: 500 mg x 3 doses a day = 1500 mg a day
+    frequency: 3 times daily
+    duration: not stated by MSF
+  pregnant adult: id=ciprofloxacin_burn_infection_adult status=Provisional
+    arithmetic: 500 mg x 3 doses a day = 1500 mg a day
+    frequency: 3 times daily
+    duration: not stated by MSF
+    PREGNANCY WARNING (2 cautions shown)
+
+=== ciprofloxacin_tularemia (Ciprofloxacin; tularemia (rabbit fever): child 1 month to 17 years)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=ciprofloxacin_tularemia status=Provisional
+    arithmetic: 15-15 mg/kg x 10 kg = 150-150 mg per dose; 150 mg x 2 doses a day = 300 mg a day
+    frequency: every 12 hours
+    duration: 10 days
+      ALT [every 8 hours (CDC)] 15-15 mg/kg x 10 kg = 150-150 mg per dose; 150 mg x 3 doses a day = 450 mg a day | every 8 hours | 10 days
+      ALT [IV (CDC)] 10-10 mg/kg x 10 kg = 100-100 mg per dose; 100 mg x 3 doses a day = 300 mg a day | every 8 to 12 hours | 10 days
+  5y:             id=ciprofloxacin_tularemia status=Provisional
+    arithmetic: 15-15 mg/kg x 18 kg = 270-270 mg per dose; 270 mg x 2 doses a day = 540 mg a day
+    frequency: every 12 hours
+    duration: 10 days
+      ALT [every 8 hours (CDC)] 15-15 mg/kg x 18 kg = 270-270 mg per dose; 270 mg x 3 doses a day = 810 mg a day | every 8 hours | 10 days
+      ALT [IV (CDC)] 10-10 mg/kg x 18 kg = 180-180 mg per dose; 180 mg x 3 doses a day = 540 mg a day | every 8 to 12 hours | 10 days
+  10y:            id=ciprofloxacin_tularemia status=Provisional
+    arithmetic: 15-15 mg/kg x 30 kg = 450-450 mg per dose; 450 mg x 2 doses a day = 900 mg a day
+    frequency: every 12 hours
+    duration: 10 days
+      ALT [every 8 hours (CDC)] 15-15 mg/kg x 30 kg = 450-450 mg per dose; 450 mg x 3 doses a day = 1350 mg a day | every 8 hours | 10 days
+      ALT [IV (CDC)] 10-10 mg/kg x 30 kg = 300-300 mg per dose; 300 mg x 3 doses a day = 900 mg a day | every 8 to 12 hours | 10 days
+  15y:            id=ciprofloxacin_tularemia status=Provisional
+    arithmetic: 15-15 mg/kg x 50 kg = 750-750 mg per dose; 750 mg x 2 doses a day = 1500 mg a day
+    frequency: every 12 hours
+    duration: 10 days
+      ALT [every 8 hours (CDC)] 15-15 mg/kg x 50 kg = 750-750 mg per dose; capped at the maximum single dose of 500 mg; 500 mg x 3 doses a day = 1500 mg a day | every 8 hours | 10 days
+      ALT [IV (CDC)] 10-10 mg/kg x 50 kg = 500-500 mg per dose; capped at the maximum single dose of 400 mg; 400 mg x 3 doses a day = 1200 mg a day | every 8 to 12 hours | 10 days
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ciprofloxacin_tularemia_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ciprofloxacin_tularemia_adult']
+
+=== ciprofloxacin_tularemia_adult (Ciprofloxacin; tularemia (rabbit fever): adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ciprofloxacin_tularemia']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ciprofloxacin_tularemia']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ciprofloxacin_tularemia']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ciprofloxacin_tularemia']
+  adult:          id=ciprofloxacin_tularemia_adult status=Provisional
+    arithmetic: 750 mg x 2 doses a day = 1500 mg a day
+    frequency: every 12 hours
+    duration: 10 days
+  pregnant adult: id=ciprofloxacin_tularemia_adult status=Provisional
+    arithmetic: 750 mg x 2 doses a day = 1500 mg a day
+    frequency: every 12 hours
+    duration: 10 days
+    PREGNANCY WARNING (2 cautions shown)
+
+=== levofloxacin_tularemia_under5 (Levofloxacin; tularemia (rabbit fever): child 1 month to under 5 years)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=levofloxacin_tularemia_under5 status=Provisional
+    arithmetic: 10-10 mg/kg x 10 kg = 100-100 mg per dose; 100 mg x 2 doses a day = 200 mg a day
+    frequency: every 12 hours
+    duration: 10 days
+  5y:             REFUSED: Not covered above age 4.99 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['levofloxacin_tularemia_5to17']
+  10y:            REFUSED: Not covered above age 4.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['levofloxacin_tularemia_5to17']
+  15y:            REFUSED: Not covered above age 4.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['levofloxacin_tularemia_5to17']
+  adult:          REFUSED: Not covered above age 4.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['levofloxacin_tularemia_adult']
+  pregnant adult: REFUSED: Not covered above age 4.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['levofloxacin_tularemia_adult']
+
+=== levofloxacin_tularemia_5to17 (Levofloxacin; tularemia (rabbit fever): child 5 to 17 years)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 5 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 5 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['levofloxacin_tularemia_under5']
+  5y:             id=levofloxacin_tularemia_5to17 status=Provisional
+    arithmetic: 10-10 mg/kg x 18 kg = 180-180 mg per dose; 180 mg x 1 doses a day = 180 mg a day
+    frequency: every 24 hours
+    duration: 10 days
+  10y:            id=levofloxacin_tularemia_5to17 status=Provisional
+    arithmetic: 10-10 mg/kg x 30 kg = 300-300 mg per dose; 300 mg x 1 doses a day = 300 mg a day
+    frequency: every 24 hours
+    duration: 10 days
+  15y:            id=levofloxacin_tularemia_5to17 status=Provisional
+    arithmetic: 10-10 mg/kg x 50 kg = 500-500 mg per dose; 500 mg x 1 doses a day = 500 mg a day
+    frequency: every 24 hours
+    duration: 10 days
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['levofloxacin_tularemia_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['levofloxacin_tularemia_adult']
+
+=== levofloxacin_tularemia_adult (Levofloxacin; tularemia (rabbit fever): adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['levofloxacin_tularemia_under5']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['levofloxacin_tularemia_5to17']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['levofloxacin_tularemia_5to17']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['levofloxacin_tularemia_5to17']
+  adult:          id=levofloxacin_tularemia_adult status=Provisional
+    arithmetic: 750 mg x 1 doses a day = 750 mg a day
+    frequency: every 24 hours
+    duration: 10 days
+  pregnant adult: id=levofloxacin_tularemia_adult status=Provisional
+    arithmetic: 750 mg x 1 doses a day = 750 mg a day
+    frequency: every 24 hours
+    duration: 10 days
+
+=== gentamicin_tularemia (Gentamicin; tularemia (rabbit fever), incl. severe: child 1 month to 17 years)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=gentamicin_tularemia status=Provisional
+    arithmetic: 5-7.5 mg/kg x 10 kg = 50-75 mg per dose; 75 mg x 1 doses a day = 75 mg a day
+    frequency: every 24 hours
+    duration: 10 days
+      ALT [1 month to 10 years (CDC cited reference)] 7.5-7.5 mg/kg x 10 kg = 75-75 mg per dose; 75 mg x 1 doses a day = 75 mg a day | every 24 hours | 10 days
+      ALT [over 10 years (CDC cited reference)] not for this person: Not covered under age 11 years (person is 1).
+  5y:             id=gentamicin_tularemia status=Provisional
+    arithmetic: 5-7.5 mg/kg x 18 kg = 90-135 mg per dose; 135 mg x 1 doses a day = 135 mg a day
+    frequency: every 24 hours
+    duration: 10 days
+      ALT [1 month to 10 years (CDC cited reference)] 7.5-7.5 mg/kg x 18 kg = 135-135 mg per dose; 135 mg x 1 doses a day = 135 mg a day | every 24 hours | 10 days
+      ALT [over 10 years (CDC cited reference)] not for this person: Not covered under age 11 years (person is 5).
+  10y:            id=gentamicin_tularemia status=Provisional
+    arithmetic: 5-7.5 mg/kg x 30 kg = 150-225 mg per dose; 225 mg x 1 doses a day = 225 mg a day
+    frequency: every 24 hours
+    duration: 10 days
+      ALT [1 month to 10 years (CDC cited reference)] 7.5-7.5 mg/kg x 30 kg = 225-225 mg per dose; 225 mg x 1 doses a day = 225 mg a day | every 24 hours | 10 days
+      ALT [over 10 years (CDC cited reference)] not for this person: Not covered under age 11 years (person is 10).
+  15y:            id=gentamicin_tularemia status=Provisional
+    arithmetic: 5-7.5 mg/kg x 50 kg = 250-375 mg per dose; 375 mg x 1 doses a day = 375 mg a day
+    frequency: every 24 hours
+    duration: 10 days
+      ALT [1 month to 10 years (CDC cited reference)] not for this person: Not covered above age 10.99 years (person is 15).
+      ALT [over 10 years (CDC cited reference)] 6-6 mg/kg x 50 kg = 300-300 mg per dose; 300 mg x 1 doses a day = 300 mg a day | every 24 hours | 10 days
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['gentamicin_tularemia_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['gentamicin_tularemia_adult']
+
+=== gentamicin_tularemia_adult (Gentamicin; tularemia (rabbit fever), incl. severe: adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['gentamicin_tularemia']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['gentamicin_tularemia']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['gentamicin_tularemia']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['gentamicin_tularemia']
+  adult:          id=gentamicin_tularemia_adult status=Provisional
+    arithmetic: 6-6 mg/kg x 70 kg = 420-420 mg per dose; 420 mg x 1 doses a day = 420 mg a day
+    frequency: every 24 hours
+    duration: 10 days
+  pregnant adult: id=gentamicin_tularemia_adult status=Provisional
+    arithmetic: 6-6 mg/kg x 70 kg = 420-420 mg per dose; 420 mg x 1 doses a day = 420 mg a day
+    frequency: every 24 hours
+    duration: 10 days
+
+=== doxycycline_tularemia (Doxycycline; tularemia (rabbit fever), mild only: child 1 month to 17 years)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=doxycycline_tularemia status=Provisional
+    arithmetic: 2.2-2.2 mg/kg x 10 kg = 22-22 mg per dose; 22 mg x 2 doses a day = 44 mg a day
+    frequency: every 12 hours
+    duration: 14 to 21 days
+      ALT [loading dose (CDC)] 4.4-4.4 mg/kg x 10 kg = 44-44 mg per dose; 44 mg x 1 doses a day = 44 mg a day | once | first dose
+  5y:             id=doxycycline_tularemia status=Provisional
+    arithmetic: 2.2-2.2 mg/kg x 18 kg = 39.6-39.6 mg per dose; 39.6 mg x 2 doses a day = 79.2 mg a day
+    frequency: every 12 hours
+    duration: 14 to 21 days
+      ALT [loading dose (CDC)] 4.4-4.4 mg/kg x 18 kg = 79.2-79.2 mg per dose; 79.2 mg x 1 doses a day = 79.2 mg a day | once | first dose
+  10y:            id=doxycycline_tularemia status=Provisional
+    arithmetic: 2.2-2.2 mg/kg x 30 kg = 66-66 mg per dose; 66 mg x 2 doses a day = 132 mg a day
+    frequency: every 12 hours
+    duration: 14 to 21 days
+      ALT [loading dose (CDC)] 4.4-4.4 mg/kg x 30 kg = 132-132 mg per dose; 132 mg x 1 doses a day = 132 mg a day | once | first dose
+  15y:            id=doxycycline_tularemia status=Provisional
+    arithmetic: 2.2-2.2 mg/kg x 50 kg = 110-110 mg per dose; capped at the maximum single dose of 100 mg; 100 mg x 2 doses a day = 200 mg a day
+    frequency: every 12 hours
+    duration: 14 to 21 days
+      ALT [loading dose (CDC)] 4.4-4.4 mg/kg x 50 kg = 220-220 mg per dose; capped at the maximum single dose of 200 mg; 200 mg x 1 doses a day = 200 mg a day | once | first dose
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['doxycycline_tularemia_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['doxycycline_tularemia_adult']
+
+=== doxycycline_tularemia_adult (Doxycycline; tularemia (rabbit fever), mild only: adults)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['doxycycline_tularemia']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['doxycycline_tularemia']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['doxycycline_tularemia']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['doxycycline_tularemia']
+  adult:          id=doxycycline_tularemia_adult status=Provisional
+    arithmetic: 100 mg x 2 doses a day = 200 mg a day
+    frequency: every 12 hours
+    duration: 14 to 21 days
+  pregnant adult: id=doxycycline_tularemia_adult status=Provisional
+    arithmetic: 100 mg x 2 doses a day = 200 mg a day
+    frequency: every 12 hours
+    duration: 14 to 21 days
+    PREGNANCY WARNING (1 cautions shown)
+
+=== amoxicillin_clavulanate_iv_obstetric_infection (Amoxicillin-clavulanate; pelvic infection after abortion, miscarriage or birth (septic abortion; postpart)
+  newborn 0.02y 3kg: REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult:          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult: id=amoxicillin_clavulanate_iv_obstetric_infection status=Provisional
+    arithmetic: Fixed dose (not weight-based): 1000 mg IV every 8 hours (MSF) - dose expressed in amoxicillin
+    frequency: every 8 hours
+    duration: see warnings (septic abortion vs endometritis)
+
+=== ampicillin_obstetric_infection (Ampicillin; pelvic infection after abortion, miscarriage or birth (septic abortion; postpart)
+  newborn 0.02y 3kg: REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult:          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult: id=ampicillin_obstetric_infection status=Provisional
+    arithmetic: Fixed dose (not weight-based): 2000 mg IV every 8 hours (MSF)
+    frequency: every 8 hours
+    duration: see warnings (septic abortion vs endometritis)
+
+=== metronidazole_iv_obstetric_infection (Metronidazole; pelvic infection after abortion, miscarriage or birth (septic abortion; postpart)
+  newborn 0.02y 3kg: REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult:          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult: id=metronidazole_iv_obstetric_infection status=Provisional
+    arithmetic: Fixed dose (not weight-based): 500 mg IV every 8 hours (MSF)
+    frequency: every 8 hours
+    duration: see warnings (septic abortion vs endometritis)
