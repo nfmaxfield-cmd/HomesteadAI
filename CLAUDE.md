@@ -7,10 +7,11 @@ The whole library (575 cards, 90-entry dose table, tools, 615 approved sites) wa
 **Commit and push to this repo after every batch, every merge and every approval paste. Never leave work only in the cloud workspace.**
 
 ## Library limits (never cross)
-No weapon-making, explosives, illegal modification, traps meant to injure people, reloading load data, or making powder or primers. Topics left out on purpose: docs/EXCLUDED_TOPICS.md. No opioids or other controlled substances in the dose table.
+No weapon-making, explosives, illegal modification, traps meant to injure people, reloading load data, or making powder or primers. Topics left out on purpose: docs/EXCLUDED_TOPICS.md. No opioids or other controlled substances in the dose table, with one exception the owner accepted before the 2026-12-17 loss: rectal diazepam for seizures (age-banded).
 
 ## Card format (v2)
 One record per line: `TYPE | label | text | source/notes`. Types: CARD (line 1: id, title, status), ASKS, FACT, STEP, WARN, STOP, DONT, NEED, GAP, SEE, SRC, VET, VET2, WHY, VARIANT, DECIDE, ASK, EXAMPLE, TOOL. Keep records under about 300 characters.
+Tiers: 1 = government, WHO/MSF, university extension, peer-reviewed; 2 = established professional bodies, manufacturers' manuals, recognised field manuals; 3 = everything else (lead only, never sole support).
 Status: Verified (every critical fact has two agreeing Tier 1/2 sources that were opened), Provisional, Unverified. Tier 3 is never sole support. Status = weakest critical fact.
 Lead with the realistic PRIMARY method and the BACKUP, and give planning numbers the sources support.
 
