@@ -1,0 +1,43 @@
+ID|Domain|Subcategory|Covers|Priority|Best source|Notes
+H211|Home and property security|Strangers at the gate|Talking to strangers, approaching groups|P1|To identify|Regional No; evidence: reconstructed
+H212|Governance, law and conflict|Receiving newcomers and displaced groups|Health screening, quarantine, shelter, rationing, integration rules|P1|Sphere Handbook|Regional No; evidence: planning/add_expert.psv; review K459 -> P1 (screening lives in "Newcomer health screening")
+H213|Governance, law and conflict|Relations with neighbouring settlements|First contact, alliances, boundary and water agreements, trade days, preventing feuds|P1|To identify|Regional No; evidence: recovered/d08959fa-review.md gap; planning/GAP_AUDIT.md K533
+H214|Disasters and emergencies|Hazard plans|Household plans for each local hazard|P1|FEMA P-320 Taking Shelter from the Storm; FEMA Are You Ready?|Regional Yes; evidence: recovered/03a0f674-anchors_check.md 38 / Hazard plans
+H215|Disasters and emergencies|Natural hazards by region|Hurricanes, tornadoes, earthquakes, volcanoes, dust storms, tsunami|P1|FEMA Are You Ready?; NWS|Regional Yes; evidence: recovered/7becf8be-saturation2.txt old K347 named; recovered/d08959fa-review.md keep K347 drop K353
+H216|Disasters and emergencies|Floods|Flood preparation and response|P1|FEMA; NWS|Regional Yes; evidence: recovered/7becf8be-saturation2.txt old K355 inferred
+H217|Disasters and emergencies|Blizzards and extreme cold (Regional)|Preparing for storms, keeping warm, travel|P1|NWS|Regional Yes; evidence: reconstructed
+H218|Disasters and emergencies|Heat waves (Regional)|Heat waves without power|P1|CDC heat guidance|Regional Yes; evidence: reconstructed
+H219|Woodworking, forestry and lumber|Woodlot management|Sustainable firewood and timber cutting, cords per acre|P1|To identify|Regional Yes; evidence: recovered/7becf8be-saturation2.txt old K266 named (woodlot management)
+H220|Woodworking, forestry and lumber|Axe work and hand felling|Hanging handles, felling and limbing with an axe, splitting, wedges, axe injury prevention once chainsaws stop|P1|To identify|Regional No; evidence: recovered/d08959fa-review.md gap
+H221|Energy and power|Solar electric systems|Panels, charge controllers, inverters, wiring, sizing, maintenance; grid-tie without the grid|P1|Photovoltaics: Design and Installation Manual (SEI)|Regional No; evidence: recovered/7becf8be-saturation2.txt old K220 inferred
+H222|Energy and power|Batteries and storage|Lead-acid and lithium banks, BMS in cold, charging, life|P1|To identify|Regional No; evidence: recovered/7becf8be-saturation2.txt old K221/K238 inferred
+H223|Energy and power|Lighting without the grid|Lamps, candles, LED and battery lighting, fire risk|P1|To identify|Regional No; evidence: reconstructed
+H224|Energy and power|Small power systems for essentials|Powering radios, lights, medical devices, phones|P1|To identify|Regional No; evidence: reconstructed
+H225|Communications|Ham radio|Licensing, HF and VHF, antennas, operating, nets|P1|ARRL Handbook; ARRL Operating Manual|Regional No; evidence: planning/GAP_AUDIT.md old K360 named (card)
+H226|Communications|GMRS, FRS and MURS radios|Short-range family radios, ranges, channels|P1|To identify|Regional No; evidence: planning/GAP_AUDIT.md K361 inferred (backup comms)
+H227|Communications|Frequency and contact plan|Who calls whom, when, on which frequency|P1|To write ourselves|Regional No; evidence: planning/GAP_AUDIT.md old K597 named
+H228|Communications|Emergency communication plan|Family meeting places, message boards|P1|ready.gov|Regional No; evidence: reconstructed
+H229|Hunting, trapping and butchering|Hunting|Big game hunting, shot placement and range, game recovery and blood-trailing, field carries, elevated-stand safety, hunter ethics|P1|IHEA-USA hunter education standards|Regional Yes; evidence: planning/GAP_AUDIT.md old K160 named (10 audit items)
+H230|Hunting, trapping and butchering|Field dressing and butchering game|Gutting, skinning, quartering, cooling, cuts, yields|P1|Basic Butchering of Livestock and Game (Mettler)|Regional No; evidence: planning/GAP_AUDIT.md old K162 named (venison yield)
+H231|Hunting, trapping and butchering|Meat cooling and aging|Keeping carcasses cool, hanging temperatures, flies|P1|USDA FSIS|Regional No; evidence: reconstructed
+H232|Fish and aquaculture|Fishing|Hook and line, nets, traps, ice fishing, yields|P1|To identify|Regional Yes; evidence: planning/GAP_AUDIT.md old K155 named (card)
+H233|Building and construction|Emergency shelter|Tarps, tents, winter shelter for displaced families|P1|Sphere Handbook shelter chapter; Shelter Cluster|Regional No; evidence: reconstructed
+H234|Engines, vehicles and machines|Small engine repair|Chainsaws, mowers, tillers, pumps: carburettors, ignition, two-stroke mix|P1|To identify|Regional No; evidence: recovered/7becf8be-saturation2.txt old K243 inferred
+H235|Engines, vehicles and machines|Chainsaw maintenance|Chain sharpening, bar oil, carburettor, spare parts|P1|Manufacturer manuals|Regional No; evidence: recovered/7becf8be-saturation2.txt bar oil scenario
+H236|Textiles and clothing|Cold-weather clothing|Layering, wool, mittens, boots, vapour barriers|P1|US Army cold-weather manuals|Regional Yes; evidence: add_year note "base list has cold-weather only"
+H237|Textiles and clothing|Bedding and blankets|Quilts, blankets, wool, sleeping warm|P1|To identify|Regional No; evidence: reconstructed
+H238|Tools|Hand tools|Essential tool kit, use, sharpening|P1|To identify|Regional No; evidence: reconstructed
+H239|Wilderness survival and rescue|Fire starting|Ferro rods, bow drill, tinder, keeping fire in wet weather|P1|ATP 3-50.21 Survival|Regional No; evidence: reconstructed
+H240|Keeping the library alive|Using the offline AI|How to ask questions, limits of the AI, checking answers|P1|docs/build_instructions.md|Regional No; evidence: reconstructed
+H241|Death and burial|Burial|Grave digging, siting graves away from wells|P1|To identify|Regional No; evidence: recovered/d08959fa-review.md K442 -> P1; recovered/7becf8be-saturation2.txt K443
+H242|Death and burial|Confirming death and handling bodies|Signs of death, infectious bodies, mass fatality|P1|WHO; PAHO management of dead bodies|Regional No; evidence: recovered/d08959fa-review.md K447 -> P1
+H243|Economy and trade|Barter and trade|Barter rates, trade goods, markets|P1|To identify|Regional No; evidence: recovered/d08959fa-review.md K461 -> P1
+H244|Foraging and wild identification|Wild edible plants|Identification, look-alikes, seasons, yields|P1|Regional field guides; Peterson Field Guide to Edible Wild Plants|Regional Yes; evidence: recovered/d08959fa-review.md K168 -> P1
+H245|Foraging and wild identification|Poisonous plants and look-alikes|Water hemlock, poison hemlock, nightshades, toxic berries|P1|Regional guides|Regional Yes; evidence: recovered/7becf8be-saturation2.txt old K170 inferred
+H246|Weather and climate|Severe weather recognition|Tornado, thunderstorm, blizzard warning signs|P1|NWS Skywarn spotter guides|Regional Yes; evidence: reconstructed
+H247|Teeth, eyes and ears|Dentistry|Toothache, abscess, extraction, temporary fillings, dental trauma, thrush and mouth sores|P1|Where There Is No Dentist (Hesperian)|Regional No; evidence: planning/GAP_AUDIT.md old K030 named
+H248|Seeds and plant breeding|Seed saving|Isolation distances, population sizes, drying and storing seed, viability|P1|Seed to Seed (Ashworth)|Regional No; evidence: reconstructed
+H249|Firearms (lawful use and care)|Safe firearm handling and storage|Rules of safe handling, storage from children, transport|P1|IHEA hunter education; NRA safety rules|Regional No; evidence: docs/EXCLUDED_TOPICS.md old K329 named
+H250|Fencing, land and boundaries|Fencing|Wire, electric, woven and wooden fences, gates, posts|P1|To identify|Regional No; evidence: reconstructed
+H251|Water|Freeze protection of water systems|Burying lines, draining, heat tape alternatives|P1|To identify|Regional Yes; evidence: reconstructed
+H252|Sanitation and waste|Soap and hygiene supplies stock|How much to stock, making soap|P1|To identify|Regional No; evidence: reconstructed
