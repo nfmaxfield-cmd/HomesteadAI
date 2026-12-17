@@ -1,0 +1,136 @@
+## Amoxicillin mild infections
+   newborn -> amoxicillin_mild REFUSED: Not covered under age 0.25 years (person is 0.02). No vetted dose covers this person; get help.
+   3 months -> amoxicillin_mild MAIN 40.0-40.0 mg x[3.0, 3.0]/day | others applying: ['US label 12-hourly option', 'Medsafe NZ label', 'MSF usual dose (named uses: ']
+   1 y -> amoxicillin_mild MAIN 66.7-66.7 mg x[3.0, 3.0]/day | others applying: ['US label 12-hourly option', 'Medsafe NZ label', 'MSF usual dose (named uses: ']
+   5 y -> amoxicillin_mild MAIN 120.0-120.0 mg x[3.0, 3.0]/day | others applying: ['US label 12-hourly option', 'Medsafe NZ label', 'MSF usual dose (named uses: ']
+   30 kg child (9 y) -> amoxicillin_mild MAIN 200.0-200.0 mg x[3.0, 3.0]/day | others applying: ['US label 12-hourly option', 'MSF usual dose (named uses: ']
+   adult -> amoxicillin_mild_adult MAIN FIXED: 40 kg and over and adults: 250 mg every 8 hours, or 500 mg every 12 hours (US label). Medsafe: 250 mg every 8  | others applying: []
+   pregnant adult -> amoxicillin_mild_adult MAIN FIXED: 40 kg and over and adults: 250 mg every 8 hours, or 500 mg every 12 hours (US label). Medsafe: 250 mg every 8  | others applying: []
+## Amoxicillin pneumonia and severe infections
+   newborn -> amoxicillin_severe REFUSED: Not covered under age 0.25 years (person is 0.02). No vetted dose covers this person; get help.
+   3 months -> amoxicillin_severe MAIN 80.0-80.0 mg x[3.0, 3.0]/day | others applying: ['US label 12-hourly option', 'Medsafe NZ label', 'MSF pneumonia without signs ', 'MSF high dose', 'Solomon Islands STM pneumoni']
+   1 y -> amoxicillin_severe MAIN 133.3-133.3 mg x[3.0, 3.0]/day | others applying: ['US label 12-hourly option', 'Medsafe NZ label', 'MSF pneumonia without signs ', 'MSF high dose', 'Solomon Islands STM pneumoni']
+   5 y -> amoxicillin_severe MAIN 240.0-240.0 mg x[3.0, 3.0]/day | others applying: ['US label 12-hourly option', 'Medsafe NZ label', 'MSF pneumonia without signs ', 'MSF high dose', 'Solomon Islands STM pneumoni']
+   30 kg child (9 y) -> amoxicillin_severe MAIN 400.0-400.0 mg x[3.0, 3.0]/day | others applying: ['US label 12-hourly option', 'MSF pneumonia without signs ', 'MSF high dose', 'Solomon Islands STM pneumoni']
+   adult -> amoxicillin_severe_adult MAIN FIXED: 40 kg and over and adults: 500 mg every 8 hours, or 875 mg every 12 hours (US label). Medsafe lower respirator | others applying: ['MSF adult (usual / high)']
+   pregnant adult -> amoxicillin_severe_adult MAIN FIXED: 40 kg and over and adults: 500 mg every 8 hours, or 875 mg every 12 hours (US label). Medsafe lower respirator | others applying: ['MSF adult (usual / high)']
+## Amoxicillin ear infection
+   newborn -> amoxicillin_ear REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+   3 months -> amoxicillin_ear MAIN 150.0-150.0 mg x[2.0, 2.0]/day | others applying: ['US label ear/nose/throat, mi', 'US label ear/nose/throat, se', 'Solomon Islands STM']
+   1 y -> amoxicillin_ear MAIN 250.0-250.0 mg x[2.0, 2.0]/day | others applying: ['US label ear/nose/throat, mi', 'US label ear/nose/throat, se', 'Solomon Islands STM']
+   5 y -> amoxicillin_ear MAIN 450.0-450.0 mg x[2.0, 2.0]/day | others applying: ['US label ear/nose/throat, mi', 'US label ear/nose/throat, se', 'Solomon Islands STM']
+   30 kg child (9 y) -> amoxicillin_ear MAIN 750.0-750.0 mg x[2.0, 2.0]/day | others applying: ['US label ear/nose/throat, mi', 'US label ear/nose/throat, se', 'Solomon Islands STM']
+   adult -> amoxicillin_ear MAIN 1000-1000 mg x[2.0, 2.0]/day (capped) | others applying: ['Solomon Islands STM']
+   pregnant adult -> amoxicillin_ear MAIN 1000-1000 mg x[2.0, 2.0]/day (capped) | others applying: ['Solomon Islands STM']
+## Amoxicillin-clavulanate animal bites
+   newborn -> amoxicillin_clavulanate_bites REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+   3 months -> amoxicillin_clavulanate_bites MAIN 150.0-150.0 mg x[2.0, 2.0]/day | others applying: ['Medsafe label skin and soft-']
+   1 y -> amoxicillin_clavulanate_bites MAIN 250.0-250.0 mg x[2.0, 2.0]/day | others applying: ['Medsafe label skin and soft-']
+   5 y -> amoxicillin_clavulanate_bites MAIN 450.0-450.0 mg x[2.0, 2.0]/day | others applying: ['Medsafe label skin and soft-']
+   30 kg child (9 y) -> amoxicillin_clavulanate_bites MAIN 750.0-750.0 mg x[2.0, 2.0]/day | others applying: ['Medsafe label skin and soft-']
+   adult -> amoxicillin_clavulanate_bites_adult MAIN FIXED: 40 kg and over and adults: 875/125 mg twice daily (7:1 tablets), or two 500/62.5 mg tablets twice daily (8:1)  | others applying: []
+   pregnant adult -> amoxicillin_clavulanate_bites_adult MAIN FIXED: 40 kg and over and adults: 875/125 mg twice daily (7:1 tablets), or two 500/62.5 mg tablets twice daily (8:1)  | others applying: []
+## Amoxicillin-clavulanate second-line ear infection and sinusitis after high-dose amoxicillin failed
+   newborn -> amoxicillin_clavulanate_ear_sinus REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+   3 months -> amoxicillin_clavulanate_ear_sinus MAIN 150.0-150.0 mg x[2.0, 2.0]/day | others applying: ['Medsafe NZ label']
+   1 y -> amoxicillin_clavulanate_ear_sinus MAIN 250.0-250.0 mg x[2.0, 2.0]/day | others applying: ['Medsafe NZ label']
+   5 y -> amoxicillin_clavulanate_ear_sinus MAIN 450.0-450.0 mg x[2.0, 2.0]/day | others applying: ['Medsafe NZ label']
+   30 kg child (9 y) -> amoxicillin_clavulanate_ear_sinus MAIN 750.0-750.0 mg x[2.0, 2.0]/day | others applying: ['Medsafe NZ label']
+   adult -> amoxicillin_clavulanate_ear_sinus_adult MAIN FIXED: 40 kg and over and adults: 875/125 mg twice daily (7:1 tablets), or two 500/62.5 mg tablets twice daily (8:1)  | others applying: []
+   pregnant adult -> amoxicillin_clavulanate_ear_sinus_adult MAIN FIXED: 40 kg and over and adults: 875/125 mg twice daily (7:1 tablets), or two 500/62.5 mg tablets twice daily (8:1)  | others applying: []
+## Cefalexin 
+   newborn -> cefalexin_skin MAIN WITHHELD; [('MSF newborn dose', '87.5-87.5 mg x[2.0, 3.0]/day')]
+   3 months -> cefalexin_skin MAIN 75.0-150.0 mg x[2.0, 2.0]/day | others applying: ['HSE age-band dosing']
+   1 y -> cefalexin_skin MAIN 125.0-250.0 mg x[2.0, 2.0]/day | others applying: ['HSE age-band dosing']
+   5 y -> cefalexin_skin MAIN 225.0-450.0 mg x[2.0, 2.0]/day | others applying: ['HSE age-band dosing']
+   30 kg child (9 y) -> cefalexin_skin MAIN 375.0-750.0 mg x[2.0, 2.0]/day | others applying: ['HSE age-band dosing']
+   adult -> cefalexin_skin_adult MAIN FIXED: 12 years and over and adults: 500 mg every 12 hours (US label: adults and 15 years and over; Medsafe: 12-hourl | others applying: ['MSF 12 years and over / adul']
+   pregnant adult -> cefalexin_skin_adult MAIN FIXED: 12 years and over and adults: 500 mg every 12 hours (US label: adults and 15 years and over; Medsafe: 12-hourl | others applying: ['MSF 12 years and over / adul']
+## Doxycycline general doxycycline dosing
+   newborn -> doxycycline_general MAIN WITHHELD; [('MSF twice-daily dose (all ag', '7.0-7.7 mg x[2.0, 2.0]/day')]
+   3 months -> doxycycline_general MAIN WITHHELD; [('MSF twice-daily dose (all ag', '12.0-13.2 mg x[2.0, 2.0]/day')]
+   1 y -> doxycycline_general MAIN WITHHELD; [('MSF twice-daily dose (all ag', '20.0-22.0 mg x[2.0, 2.0]/day')]
+   5 y -> doxycycline_general MAIN WITHHELD; [('MSF twice-daily dose (all ag', '36.0-39.6 mg x[2.0, 2.0]/day')]
+   30 kg child (9 y) -> doxycycline_general MAIN 66.0-66.0 mg x[1.0, 2.0]/day | others applying: ['MSF twice-daily dose (all ag']
+   adult -> doxycycline_general_adult MAIN FIXED: 45 kg and over and adults: 200 mg on day 1 (100 mg every 12 hours), then 100 mg once daily; severe infection:  | others applying: ['MSF 45 kg and over / adult']
+   pregnant adult -> doxycycline_general_adult MAIN FIXED: 45 kg and over and adults: 200 mg on day 1 (100 mg every 12 hours), then 100 mg once daily; severe infection:  | others applying: ['MSF 45 kg and over / adult']
+## Doxycycline tick-borne rickettsial illness incl. Rocky Mountain spotted fever
+   newborn -> doxycycline_tickborne MAIN 7.7-7.7 mg x[2.0, 2.0]/day | others applying: []
+   3 months -> doxycycline_tickborne MAIN 13.2-13.2 mg x[2.0, 2.0]/day | others applying: []
+   1 y -> doxycycline_tickborne MAIN 22.0-22.0 mg x[2.0, 2.0]/day | others applying: []
+   5 y -> doxycycline_tickborne MAIN 39.6-39.6 mg x[2.0, 2.0]/day | others applying: []
+   30 kg child (9 y) -> doxycycline_tickborne MAIN 66.0-66.0 mg x[2.0, 2.0]/day | others applying: []
+   adult -> doxycycline_tickborne_adult MAIN FIXED: 45 kg and over and adults: 100 mg every 12 hours (CDC, MSF). | others applying: []
+   pregnant adult -> doxycycline_tickborne_adult MAIN FIXED: 45 kg and over and adults: 100 mg every 12 hours (CDC, MSF). | others applying: []
+## Metronidazole anaerobic infections
+   newborn -> metronidazole_anaerobic REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+   3 months -> metronidazole_anaerobic MAIN 45.0-45.0 mg x[3.0, 3.0]/day | others applying: ['MSF']
+   1 y -> metronidazole_anaerobic MAIN 75.0-75.0 mg x[3.0, 3.0]/day | others applying: ['MSF']
+   5 y -> metronidazole_anaerobic MAIN 135.0-135.0 mg x[3.0, 3.0]/day | others applying: ['MSF']
+   30 kg child (9 y) -> metronidazole_anaerobic MAIN 225.0-225.0 mg x[3.0, 3.0]/day | others applying: ['MSF']
+   adult -> metronidazole_anaerobic MAIN 400-400 mg x[3.0, 3.0]/day (capped) | others applying: ['MSF']
+   pregnant adult -> metronidazole_anaerobic MAIN 400-400 mg x[3.0, 3.0]/day (capped) | others applying: ['MSF']
+## Metronidazole giardia
+   newborn -> metronidazole_giardia REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+   3 months -> metronidazole_giardia MAIN 60.0-60.0 mg x[3.0, 3.0]/day | others applying: ['MSF 3-day once-daily course ']
+   1 y -> metronidazole_giardia MAIN 100.0-100.0 mg x[3.0, 3.0]/day | others applying: ['MSF 3-day once-daily course ', 'Medsafe NZ label, 3-day once']
+   5 y -> metronidazole_giardia MAIN 180.0-180.0 mg x[3.0, 3.0]/day | others applying: ['MSF 3-day once-daily course ', 'Medsafe NZ label, 3-day once']
+   30 kg child (9 y) -> metronidazole_giardia MAIN 300.0-300.0 mg x[3.0, 3.0]/day | others applying: ['MSF 3-day once-daily course ', 'Medsafe NZ label, 3-day once']
+   adult -> metronidazole_giardia MAIN WITHHELD; [('MSF 3-day once-daily course ', '2000-2000 mg x[1.0, 1.0]/day (capped)')]
+   pregnant adult -> metronidazole_giardia MAIN WITHHELD; [('MSF 3-day once-daily course ', '2000-2000 mg x[1.0, 1.0]/day (capped)')]
+## Azithromycin 
+   newborn -> azithromycin_pertussis MAIN 35.0-35.0 mg x[1.0, 1.0]/day | others applying: []
+   3 months -> azithromycin_pertussis MAIN 60.0-60.0 mg x[1.0, 1.0]/day | others applying: ['Solomon Islands STM']
+   1 y -> azithromycin_pertussis MAIN WITHHELD; [('Age 6 months and over (MSF, ', '50.0-100.0 mg x[1.0, 1.0]/day'), ('Solomon Islands STM', '100.0-100.0 mg x[1.0, 1.0]/day')]
+   5 y -> azithromycin_pertussis MAIN WITHHELD; [('Age 6 months and over (MSF, ', '90.0-180.0 mg x[1.0, 1.0]/day'), ('Solomon Islands STM', '180.0-180.0 mg x[1.0, 1.0]/day')]
+   30 kg child (9 y) -> azithromycin_pertussis MAIN WITHHELD; [('Age 6 months and over (MSF, ', '150.0-300.0 mg x[1.0, 1.0]/day'), ('Solomon Islands STM', '300.0-300.0 mg x[1.0, 1.0]/day')]
+   adult -> azithromycin_pertussis_adult MAIN FIXED: Adults: 500 mg on day 1, then 250 mg once daily on days 2 to 5 (MSF, CDC). [rerun after adult entry added]
+   pregnant adult -> azithromycin_pertussis_adult MAIN FIXED: Adults: 500 mg on day 1, then 250 mg once daily on days 2 to 5 (MSF, CDC). [rerun]
+## Erythromycin 
+   newborn -> erythromycin_pertussis REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+   3 months -> erythromycin_pertussis MAIN 60.0-75.0 mg x[4.0, 4.0]/day | others applying: []
+   1 y -> erythromycin_pertussis MAIN 100.0-125.0 mg x[4.0, 4.0]/day | others applying: []
+   5 y -> erythromycin_pertussis MAIN 180.0-225.0 mg x[4.0, 4.0]/day | others applying: []
+   30 kg child (9 y) -> erythromycin_pertussis MAIN 300.0-375.0 mg x[4.0, 4.0]/day | others applying: []
+   adult -> erythromycin_pertussis MAIN 500-500 mg x[4.0, 4.0]/day (capped) | others applying: []
+   pregnant adult -> erythromycin_pertussis MAIN 500-500 mg x[4.0, 4.0]/day (capped) | others applying: []
+## Albendazole 
+   newborn -> albendazole_worms REFUSED: Not covered under age 0.5 years (person is 0.02). No vetted dose covers this person; get help.
+   3 months -> albendazole_worms REFUSED: Not covered under age 0.5 years (person is 0.25). No vetted dose covers this person; get help.
+   1 y -> albendazole_worms MAIN FIXED: Single dose: child over 6 months under 10 kg 200 mg; 10 kg and over (and adults) 400 mg. Not under 6 months. | others applying: ['STM persistent diarrhoea cou', 'MSF whipworm/strongyloides c']
+   5 y -> albendazole_worms MAIN FIXED: Single dose: child over 6 months under 10 kg 200 mg; 10 kg and over (and adults) 400 mg. Not under 6 months. | others applying: ['STM persistent diarrhoea cou', 'MSF whipworm/strongyloides c']
+   30 kg child (9 y) -> albendazole_worms MAIN FIXED: Single dose: child over 6 months under 10 kg 200 mg; 10 kg and over (and adults) 400 mg. Not under 6 months. | others applying: ['STM persistent diarrhoea cou', 'MSF whipworm/strongyloides c']
+   adult -> albendazole_worms MAIN FIXED: Single dose: child over 6 months under 10 kg 200 mg; 10 kg and over (and adults) 400 mg. Not under 6 months. | others applying: ['STM persistent diarrhoea cou', 'MSF whipworm/strongyloides c']
+   pregnant adult -> albendazole_worms MAIN FIXED: Single dose: child over 6 months under 10 kg 200 mg; 10 kg and over (and adults) 400 mg. Not under 6 months. | others applying: ['STM persistent diarrhoea cou', 'MSF whipworm/strongyloides c']
+## Folic acid 
+   newborn -> folic_acid REFUSED: Not covered under age 1 years (person is 0.02). No vetted dose covers this person; get help.
+   3 months -> folic_acid MAIN WITHHELD; [('Under 1 year (MSF, UK SmPC)', '3.0-3.0 mg x[1.0, 1.0]/day'), ('Neural-tube defect preventio', 'FIXED: 5 mg daily from before conception through first trimester')]
+   1 y -> folic_acid MAIN FIXED: Age 1 year and over and adults: 5 mg once daily for 4 months (up to 15 mg daily in malabsorption). | others applying: ['Neural-tube defect preventio']
+   5 y -> folic_acid MAIN FIXED: Age 1 year and over and adults: 5 mg once daily for 4 months (up to 15 mg daily in malabsorption). | others applying: ['Neural-tube defect preventio']
+   30 kg child (9 y) -> folic_acid MAIN FIXED: Age 1 year and over and adults: 5 mg once daily for 4 months (up to 15 mg daily in malabsorption). | others applying: ['Neural-tube defect preventio']
+   adult -> folic_acid MAIN FIXED: Age 1 year and over and adults: 5 mg once daily for 4 months (up to 15 mg daily in malabsorption). | others applying: ['Medsafe NZ label (higher)', 'Neural-tube defect preventio']
+   pregnant adult -> folic_acid MAIN FIXED: Age 1 year and over and adults: 5 mg once daily for 4 months (up to 15 mg daily in malabsorption). | others applying: ['Medsafe NZ label (higher)', 'Neural-tube defect preventio']
+## Iron 
+   newborn -> iron_anaemia MAIN WITHHELD; [('MSF newborn', '3.5-7.0 mg x[2.0, 2.0]/day')]
+   3 months -> iron_anaemia MAIN 9.0-18.0 mg x[2.0, 2.0]/day | others applying: ['Solomon Islands STM']
+   1 y -> iron_anaemia MAIN 15.0-30.0 mg x[2.0, 2.0]/day | others applying: ['Solomon Islands STM']
+   5 y -> iron_anaemia MAIN 27.0-54.0 mg x[2.0, 2.0]/day | others applying: ['Solomon Islands STM']
+   30 kg child (9 y) -> iron_anaemia MAIN WITHHELD; [('MSF age 6 to under 12', 'FIXED: 65 mg elemental iron twice daily')]
+   adult -> iron_anaemia_adult MAIN FIXED: 12 years and over and adults: 65 mg elemental iron 2 to 3 times daily for 3 months (MSF). | others applying: ['UK Fersamal syrup adult']
+   pregnant adult -> iron_anaemia_adult MAIN FIXED: 12 years and over and adults: 65 mg elemental iron 2 to 3 times daily for 3 months (MSF). | others applying: ['UK Fersamal syrup adult']
+## Vitamin A 
+   newborn -> vitamin_a_measles REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+   3 months -> vitamin_a_measles MAIN FIXED: Under 6 months 50,000 IU; 6-12 months 100,000 IU; over 1 year 200,000 IU. One dose on day 1 and one on day 2.  | others applying: []
+   1 y -> vitamin_a_measles MAIN FIXED: Under 6 months 50,000 IU; 6-12 months 100,000 IU; over 1 year 200,000 IU. One dose on day 1 and one on day 2.  | others applying: []
+   5 y -> vitamin_a_measles MAIN FIXED: Under 6 months 50,000 IU; 6-12 months 100,000 IU; over 1 year 200,000 IU. One dose on day 1 and one on day 2.  | others applying: []
+   30 kg child (9 y) -> vitamin_a_measles MAIN FIXED: Under 6 months 50,000 IU; 6-12 months 100,000 IU; over 1 year 200,000 IU. One dose on day 1 and one on day 2.  | others applying: []
+   adult -> vitamin_a_measles MAIN FIXED: Under 6 months 50,000 IU; 6-12 months 100,000 IU; over 1 year 200,000 IU. One dose on day 1 and one on day 2.  | others applying: []
+   pregnant adult -> vitamin_a_measles MAIN FIXED: Under 6 months 50,000 IU; 6-12 months 100,000 IU; over 1 year 200,000 IU. One dose on day 1 and one on day 2.  | others applying: []
+## Misoprostol 
+   newborn -> misoprostol_pph REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+   3 months -> misoprostol_pph MAIN FIXED: 800 micrograms (four 200 mcg tablets) under the tongue, single dose. If under the tongue is not possible, MSF  | others applying: ['Prevention (different use)']
+   1 y -> misoprostol_pph MAIN FIXED: 800 micrograms (four 200 mcg tablets) under the tongue, single dose. If under the tongue is not possible, MSF  | others applying: ['Prevention (different use)']
+   5 y -> misoprostol_pph MAIN FIXED: 800 micrograms (four 200 mcg tablets) under the tongue, single dose. If under the tongue is not possible, MSF  | others applying: ['Prevention (different use)']
+   30 kg child (9 y) -> misoprostol_pph MAIN FIXED: 800 micrograms (four 200 mcg tablets) under the tongue, single dose. If under the tongue is not possible, MSF  | others applying: ['Prevention (different use)']
+   adult -> misoprostol_pph MAIN FIXED: 800 micrograms (four 200 mcg tablets) under the tongue, single dose. If under the tongue is not possible, MSF  | others applying: ['Prevention (different use)']
+   pregnant adult -> misoprostol_pph MAIN FIXED: 800 micrograms (four 200 mcg tablets) under the tongue, single dose. If under the tongue is not possible, MSF  | others applying: ['Prevention (different use)']
