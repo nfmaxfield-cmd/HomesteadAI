@@ -37,5 +37,2724 @@
   "Unverified": "Not yet checked against opened sources. The calculator still shows it but flags it."
  },
  "excluded": "Opioids and other controlled substances are not in this table on purpose (benzodiazepines: only rectal diazepam for seizures). See docs/EXCLUDED_TOPICS.md.",
- "entries": []
+ "entries": [
+  {
+   "id": "paracetamol_oral_child",
+   "name": "paracetamol",
+   "alternative_names": [
+    "acetaminophen",
+    "Tylenol",
+    "Calpol",
+    "Pamol",
+    "Panadol",
+    "paracetamol (child)"
+   ],
+   "route": "oral",
+   "indication": "Pain and fever: children 1 month to 11 years (weight-based)",
+   "dose_mg_per_kg": [
+    15,
+    15
+   ],
+   "frequency": "every 4-6 hours as needed; at least 4 hours between doses; no more than 4 doses in 24 hours",
+   "max_single_dose_mg": 1000,
+   "max_daily_mg": 4000,
+   "max_daily_mg_per_kg": 60,
+   "min_age_years": 0.08,
+   "max_age_years": 11.99,
+   "min_weight_kg": 4,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": null,
+   "duration": "no longer than 48 hours at a time without a health professional's advice",
+   "strengths": [
+    "120 mg/5 mL suspension",
+    "500 mg tablet (Pacimol data sheet)"
+   ],
+   "contraindications": [
+    "allergy to paracetamol",
+    "severe liver disease"
+   ],
+   "warnings": [
+    "Overdose can cause liver failure or death; signs often appear only 24-48 h later",
+    "Under 2 months or under 4 kg: not unless a doctor prescribed it",
+    "Age 2-3 months: no more than 2 doses in 24 hours (HSE)",
+    "Premature or small-for-age babies may need a lower dose",
+    "Never exceed the adult dose (1 g per dose, 4 g per day)",
+    "Malnourished child: 10 mg/kg, no more than 3 times in 24 hours (MSF)"
+   ],
+   "seek_help": [
+    "any suspected overdose, even without symptoms",
+    "pain lasting more than 3 days"
+   ],
+   "sources": [
+    {
+     "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed (hosted by UNICEF Pacific) [page date: 2017]",
+     "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "Dose: 15mg/kg (max 1g) every 4 to 6 hours (maximum 4 doses in 24 hours)",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Essential Drugs: Paracetamol oral [page date: last updated 2024-10]",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/paracetamol-acetaminophen-oral-16684400.html",
+     "quote": "Child 1 month and over: 15 mg/kg 3 or 4 times daily (max. 60 mg/kg daily)",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe MARC report 181: Dosing of paracetamol to obese children (quotes BPAC/NZFc, NSW TAG, Alvedon) [page date: meeting 2020-03-12]",
+     "url": "https://www.medsafe.govt.nz/committees/marc/reports/181-Dosing-of-Paracetamol.pdf",
+     "quote": "15 mg/kg every 4–6 hours to a maximum of 1 gram per dose, and no more than 4 doses in a 24-hour period.",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe MARC report 181: Dosing of paracetamol to obese children (quotes BPAC/NZFc, NSW TAG, Alvedon) [page date: meeting 2020-03-12]",
+     "url": "https://www.medsafe.govt.nz/committees/marc/reports/181-Dosing-of-Paracetamol.pdf",
+     "quote": "Alvedon (Sweden): 10-15 mg/kg bodyweight every 4-6 hours, max 4 times per 24 h ... daily maximum 60 mg/kg/day; NSW TAG: A dose of 1 g, or a total dose of 4g in 24 hours shall never be exceeded.",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet: Junior Parapaed suspension [page date: doc rev 2025-08-01]",
+     "url": "https://www.medsafe.govt.nz/profs/datasheet/J/JuniorParapaedSusp.pdf",
+     "quote": "Dose every four to six hours when required, no more than four doses in 24 hours. Minimum dosing interval: 4 hours. Do not give/take this medicine for longer than 48 hours at a time unless advised by a healthcare professional.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "HSE Ireland: How and when to give your child paracetamol [page date: reviewed 2024-07-19]",
+     "url": "https://www2.hse.ie/medicines/paracetamol-for-children/how-and-when-to-give-your-child-paracetamol/",
+     "quote": "syrup (Calpol or Paralink) - for children age 2 months or older ... weigh less than 4kg ... Do not give your child more than 2 doses in 24 hours [2-3 months] ... Do not give your child more than 4 doses in 24 hours",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Dose: 15 mg/kg (STM, BPAC via Medsafe) vs 10-15 mg/kg (Alvedon via Medsafe report) - main uses 15 mg/kg as the two primary sources state it; lower bound 10 shown as alternative.",
+    "Interval: every 4-6 h (STM, BPAC, Parapaed) vs every 6 h (NSW TAG via Medsafe report).",
+    "Daily max: 60 mg/kg/day (Alvedon) vs 60-90 mg/kg/day on ideal weight (NSW TAG) - main = stricter 60.",
+    "Infants 2-3 months: HSE limits to 2 doses in 24 h; others give 4.",
+    "Minimum age: MSF doses from 1 month (with a lower newborn dose); HSE says not under 2 months / under 4 kg unless prescribed. Main follows MSF+STM age (1 month); HSE limits kept as warnings."
+   ],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "Lower dose (Sweden, Alvedon)",
+     "when": "same use",
+     "dose_mg_per_kg": [
+      10,
+      15
+     ],
+     "frequency": "every 4-6 hours, max 4 times per 24 h",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": 60,
+     "duration": null,
+     "fixed_dose": null,
+     "source_url": "https://www.medsafe.govt.nz/committees/marc/reports/181-Dosing-of-Paracetamol.pdf",
+     "quote": "10-15 mg/kg bodyweight every 4-6 hours, max 4 times per 24 h",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false,
+     "doses_per_day": [
+      1,
+      4
+     ]
+    },
+    {
+     "label": "Infant 2-3 months (HSE)",
+     "when": "age 2 to 3 months",
+     "dose_mg_per_kg": null,
+     "frequency": "at least 4 hours apart, no more than 2 doses in 24 hours",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "Dose as on the main line, but no more than 2 doses in 24 hours (HSE, age 2-3 months)",
+     "source_url": "https://www2.hse.ie/medicines/paracetamol-for-children/how-and-when-to-give-your-child-paracetamol/",
+     "quote": "Do not give your child more than 2 doses in 24 hours",
+     "min_age_years": 0.17,
+     "max_age_years": 0.25,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false,
+     "doses_per_day": [
+      1,
+      2
+     ]
+    },
+    {
+     "label": "Newborn under 1 month (MSF)",
+     "when": "age under 1 month",
+     "dose_mg_per_kg": [
+      10,
+      10
+     ],
+     "frequency": "3 or 4 times daily",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": 40,
+     "duration": null,
+     "fixed_dose": null,
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/paracetamol-acetaminophen-oral-16684400.html",
+     "quote": "Child under 1 month: 10 mg/kg 3 or 4 times daily (max. 40 mg/kg daily)",
+     "min_age_years": 0,
+     "max_age_years": 0.08,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": true
+    },
+    {
+     "label": "Malnourished child (MSF)",
+     "when": "child with malnutrition: lower dose",
+     "dose_mg_per_kg": [
+      10,
+      10
+     ],
+     "frequency": "up to 3 times a day (no more than 3 doses in 24 hours)",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": null,
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/paracetamol-acetaminophen-oral-16684400.html",
+     "quote": "10 mg/kg up to 3 times maximum per 24 hours [malnutrition]",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": "Verified: 15 mg/kg, max 4 doses / 60 mg/kg a day agreed by two Tier 1 (STM, MSF); 1 g per dose cap from STM (+ BPAC Tier 2, MSF adult 1 g). CHOSEN/CONVERTED: min_age 0.08 y = 1 month (MSF); max_age null; 500 mg tablet strength derived from 8 tablets = 4000 mg. Newborns only via the MSF alternative (10 mg/kg, max 40 mg/kg/day). VETTER A: max_age 11.99 CHOSEN so 12+ routes to the adult entry (Pacimol/MSF adult dose from 12); 500 mg tablet strength now read on Pacimol data sheet (no longer derived); doses_per_day [3,4] set from MSF \"3 or 4 times daily\" because the frequency text parses as up to 6 a day. VETTER B: re-opened MSF (Oct 2024): 1 month+ 15 mg/kg 3-4x max 60 mg/kg; under 1 month 10 mg/kg max 40 mg/kg; match. Added MSF malnutrition reduction (was missing). VETTER B: doses_per_day set on alternatives whose frequency text was read wrongly (\"every 4-6 hours, max 4 times\" -> 6 a day; \"max 3 doses\" -> 4).",
+   "doses_per_day": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "paracetamol_oral_adult",
+   "name": "paracetamol",
+   "alternative_names": [
+    "acetaminophen",
+    "Tylenol",
+    "Calpol",
+    "Pamol",
+    "Panadol",
+    "paracetamol (adult)"
+   ],
+   "route": "oral",
+   "indication": "Pain and fever: adults and children 12 years and over",
+   "dose_mg_per_kg": null,
+   "frequency": "every 4-6 hours as needed; at least 4 hours apart",
+   "max_single_dose_mg": 1000,
+   "max_daily_mg": 4000,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 12,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 1000,
+   "adult_dose": "1-2 tablets (500-1000 mg) every 4-6 hours; max 8 tablets (4000 mg) in 24 hours",
+   "fixed_dose": null,
+   "duration": "no longer than a few days without a doctor's advice",
+   "strengths": [
+    "500 mg tablet"
+   ],
+   "contraindications": [
+    "allergy to paracetamol",
+    "severe liver disease (caution with any liver impairment - MSF)"
+   ],
+   "warnings": [
+    "Overdose can cause liver failure or death",
+    "Count paracetamol in combination cold/flu products toward the daily total",
+    "Age 12-17: no longer than 48 hours at a time without a doctor (Pacimol); adults: no longer than a few days"
+   ],
+   "seek_help": [
+    "any suspected overdose, even without symptoms"
+   ],
+   "sources": [
+    {
+     "source": "Medsafe NZ data sheet: Pacimol paracetamol tablets [page date: doc rev 2025-10]",
+     "url": "https://www.medsafe.govt.nz/profs/Datasheet/p/pacimoltab.pdf",
+     "quote": "Adults and children aged 12 years and over: 1 to 2 tablets every four to six hours as required. Maximum of 8 tablets in 24 hours. Maximum daily dose: 4000 mg.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Essential Drugs: Paracetamol oral [page date: last updated 2024-10]",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/paracetamol-acetaminophen-oral-16684400.html",
+     "quote": "Adult: 1 g 3 or 4 times daily (max. 4 g daily)",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe MARC report 181: Dosing of paracetamol to obese children (quotes BPAC/NZFc, NSW TAG, Alvedon) [page date: meeting 2020-03-12]",
+     "url": "https://www.medsafe.govt.nz/committees/marc/reports/181-Dosing-of-Paracetamol.pdf",
+     "quote": "A dose of 1 g, or a total dose of 4g in 24 hours shall never be exceeded.",
+     "tier": 2,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "Child 7-11 years, tablets (Pacimol)",
+     "when": "age 7-11, tablet form",
+     "dose_mg_per_kg": null,
+     "frequency": "every 4-6 hours, max 4 tablets in 24 h",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "half to 1 tablet (250-500 mg, derived) per dose",
+     "source_url": "https://www.medsafe.govt.nz/profs/Datasheet/p/pacimoltab.pdf",
+     "quote": "Children 7 to 11 years: ½ to 1 tablet every four to six hours as required. Maximum of 4 tablets in 24 hours.",
+     "min_age_years": 7,
+     "max_age_years": 11,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": true,
+     "doses_per_day": [
+      1,
+      4
+     ]
+    }
+   ],
+   "field_notes": "Verified: Pacimol (Medsafe) and MSF agree on 1 g per dose, 4 g a day. 500 mg per tablet READ on Pacimol (\"Paracetamol (BP) 500 mg/tablet\"); 250-500 mg for 7-11 = half to 1 tablet (derived). 'A few days' kept as label text. VETTER A: re-opened MSF (Oct 2024) and Pacimol; numbers match. VETTER B: doses_per_day set on alternatives whose frequency text was read wrongly (\"every 4-6 hours, max 4 times\" -> 6 a day; \"max 3 doses\" -> 4).",
+   "doses_per_day": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "ibuprofen_oral_child",
+   "name": "ibuprofen",
+   "alternative_names": [
+    "Brufen",
+    "Advil",
+    "Motrin",
+    "Nurofen",
+    "ibuprofen (child)"
+   ],
+   "route": "oral",
+   "indication": "Pain and fever: children 3 months to 11 years under 30 kg (weight-based)",
+   "dose_mg_per_kg": [
+    5,
+    10
+   ],
+   "frequency": "every 6-8 hours as needed (3 to 4 times daily per MSF; max 3 doses/24 h per NZ suspension label)",
+   "max_single_dose_mg": null,
+   "max_daily_mg": 500,
+   "max_daily_mg_per_kg": 20,
+   "min_age_years": 0.25,
+   "max_age_years": 11.99,
+   "min_weight_kg": 6,
+   "max_weight_kg": 30,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": null,
+   "duration": null,
+   "strengths": [
+    "100 mg/5 mL suspension"
+   ],
+   "contraindications": [
+    "asthma triggered by aspirin or NSAIDs",
+    "past stomach bleeding/perforation from NSAIDs, or recurrent ulcer",
+    "severe kidney failure",
+    "under 3 months",
+    "coagulation defects / bleeding",
+    "severe malnutrition",
+    "uncorrected dehydration"
+   ],
+   "warnings": [
+    "Use caution if dehydrated (vomiting/diarrhoea) - kidney risk",
+    "Caution with kidney problems or bleeding tendency",
+    "Under 30 kg: total no more than 500 mg in 24 hours",
+    "Lowest effective dose for the shortest time"
+   ],
+   "seek_help": [
+    "black or bloody stools or vomiting blood",
+    "little or no urine"
+   ],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs: Ibuprofen oral [page date: no page date (c) 2026]",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/ibuprofen-oral-16683877.html",
+     "quote": "Child over 3 months: 5 to 10 mg/kg 3 to 4 times daily (max. 30 mg/kg daily) ... Do not administer to children under 3 months, patients with allergy to NSAID, peptic ulcer, coagulation defects",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet: Ibuprofen (Ethics) oral suspension 100 mg/5 mL [page date: doc rev 2024-07-01]",
+     "url": "https://www.medsafe.govt.nz/profs/datasheet/i/ibuprofensuspmultichem.pdf",
+     "quote": "a daily oral dose of 10 mg/kg body weight every 6-8 hours as necessary up to a maximum of 3 doses in 24 hours ... In children weighing less than 30 kg, the total daily dose of Ibuprofen Oral Suspension should not exceed 500 mg. [table starts] 3-6 months 6-8 kg 3-4 mL",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed (hosted by UNICEF Pacific) [page date: 2017]",
+     "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "5 - 10mg/kg PO Q8hr ... Caution in children with renal impairment or bleeding tendency",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet: Brufen (ibuprofen) tablets [page date: doc rev 2025-10-13]",
+     "url": "https://www.medsafe.govt.nz/profs/datasheet/b/brufentab.pdf",
+     "quote": "The daily dosage of Brufen is 20 mg per kg of body weight in divided doses ... not recommended for children under 12 years of age",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "NHS: How and when to give ibuprofen for children [page date: last reviewed 2026-08-21]",
+     "url": "https://www.nhs.uk/medicines/ibuprofen-for-children/how-and-when-to-give-ibuprofen-for-children",
+     "quote": "Most children over 3 months old can take ibuprofen ... if they weigh over 5kg ... 100mg/5ml: 6 to 12 months 2.5ml; 1 to 3 years 5ml; 4 to 6 years 7.5ml; 7 to 9 years 10ml ... 200mg/5ml: 10 to 12 years 7.5ml ... 3 to 6 months 2.5ml up to 3 times a day ... 6 to 12 months 2.5ml 3 or 4 times a day ... aged 1 to 9 up to 3 doses a day ... every 6 to 8 hours ... 12 to 17 years 1 or 2 [200mg] tablets ... no more than 6 tablets in 24 hours [reviewed 2026-08-21]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Daily limit: Brufen 20 mg/kg/day vs 30 mg/kg/day (MSF stated; NZ suspension 10 mg/kg x 3) - main = stricter 20 per owner rule; 30 shown. Note Brufen TABLETS are not recommended under 12, so its 20 mg/kg/day comes from a product for older children.",
+    "Single dose: 10 mg/kg (suspension) vs 5-10 mg/kg (STM).",
+    "Interval: every 6-8 h (suspension) vs every 8 h (STM).",
+    "Age: suspension table starts at 3 months; Brufen TABLETS not recommended under 12.",
+    "Minimum weight: NHS over 5 kg at 3-6 months and MSF table from 5 kg vs NZ suspension table from 6 kg - main keeps the stricter 6 kg; NHS doses shown."
+   ],
+   "status": "Provisional",
+   "alternative_doses": [
+    {
+     "label": "MSF / suspension-label daily total",
+     "when": "same use (Medsafe suspension label)",
+     "dose_mg_per_kg": [
+      5,
+      10
+     ],
+     "frequency": "every 6-8 hours, max 3 doses in 24 h",
+     "max_single_dose_mg": null,
+     "max_daily_mg": 500,
+     "max_daily_mg_per_kg": 30,
+     "duration": null,
+     "fixed_dose": null,
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/ibuprofen-oral-16683877.html",
+     "quote": "MSF: Child over 3 months: 5 to 10 mg/kg 3 to 4 times daily (max. 30 mg/kg daily); NZ label: 10 mg/kg ... every 6-8 hours ... maximum of 3 doses in 24 hours",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false,
+     "doses_per_day": [
+      1,
+      3
+     ]
+    },
+    {
+     "label": "NHS age-band doses",
+     "when": "same use; fixed mg by age (UK)",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "3-6 months (over 5 kg) 50 mg up to 3 times a day; 6-12 months 50 mg 3-4 times; 1-3 y 100 mg; 4-6 y 150 mg; 7-9 y 200 mg; 10-12 y 300 mg; age 1-12 up to 3 doses a day, 6-8 hours apart [mg = mL x strength, CONVERTED]",
+     "source_url": "https://www.nhs.uk/medicines/ibuprofen-for-children/how-and-when-to-give-ibuprofen-for-children",
+     "quote": "Most children over 3 months old can take ibuprofen ... if they weigh over 5kg ... 100mg/5ml: 6 to 12 months 2.5ml; 1 to 3 years 5ml; 4 to 6 years 7.5ml; 7 to 9 years 10ml ... 200mg/5ml: 10 to 12 years 7.5ml ... 3 to 6 months 2.5ml up to 3 times a day ... 6 to 12 months 2.5ml 3 or 4 times a day ... aged 1 to 9 up to 3 doses a day ... every 6 to 8 hours ... 12 to 17 years 1 or 2 [200mg] tablets ... no more than 6 tablets in 24 hours [reviewed 2026-08-21]",
+     "min_age_years": 0.25,
+     "max_age_years": 11.99,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": "Main daily limit 20 mg/kg/day is single-source (Brufen) -> Provisional; the 30 mg/kg/day alternative has two Tier 1 (MSF stated, NZ suspension implied) - owner may want to decide 'both and notate'. min_age 0.25 y = 3 months (MSF stated); min_weight 6 kg from NZ table first row (MSF table starts at 5 kg - CHOSEN the stricter). max_weight 30 kg CHOSEN as where the 500 mg/day cap stops; above that use adult entry. VETTER A: max_age 11.99 added (adult entry from 12). A child of 30 kg+ under 12 now has its own entry (ibuprofen_oral_child_30kg) - before, 30 kg+ children under 12 got no dose. doses_per_day [3,4] (MSF). VETTER B: re-opened MSF ibuprofen (match) and NHS children's page (added as alternative). Daily limit 20 mg/kg still single-source (Brufen) -> Provisional; NHS 1-3 y 100 mg x 3 = 300 mg/day for 10 kg agrees with MSF 30 mg/kg, not with 20. VETTER B: doses_per_day set on alternatives whose frequency text was read wrongly (\"every 4-6 hours, max 4 times\" -> 6 a day; \"max 3 doses\" -> 4).",
+   "doses_per_day": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "ibuprofen_oral_child_30kg",
+   "name": "ibuprofen",
+   "alternative_names": [
+    "Brufen",
+    "Advil",
+    "Motrin",
+    "Nurofen",
+    "ibuprofen (child)"
+   ],
+   "route": "oral",
+   "indication": "Pain and fever: children 3 months to 11 years, 30 kg and over (weight-based)",
+   "dose_mg_per_kg": [
+    5,
+    10
+   ],
+   "frequency": "every 6-8 hours as needed (3 to 4 times daily per MSF; max 3 doses/24 h per NZ suspension label)",
+   "max_single_dose_mg": 400,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": 20,
+   "min_age_years": 0.25,
+   "max_age_years": 11.99,
+   "min_weight_kg": 30,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": null,
+   "duration": null,
+   "strengths": [
+    "100 mg/5 mL suspension"
+   ],
+   "contraindications": [
+    "asthma triggered by aspirin or NSAIDs",
+    "past stomach bleeding/perforation from NSAIDs, or recurrent ulcer",
+    "severe kidney failure",
+    "under 3 months",
+    "coagulation defects / bleeding",
+    "severe malnutrition",
+    "uncorrected dehydration"
+   ],
+   "warnings": [
+    "Use caution if dehydrated (vomiting/diarrhoea) - kidney risk",
+    "Caution with kidney problems or bleeding tendency",
+    "Lowest effective dose for the shortest time",
+    "Never more than 400 mg in one dose (MSF adult maximum single dose)"
+   ],
+   "seek_help": [
+    "black or bloody stools or vomiting blood",
+    "little or no urine"
+   ],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs: Ibuprofen oral [page date: no page date (c) 2026]",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/ibuprofen-oral-16683877.html",
+     "quote": "Child over 3 months: 5 to 10 mg/kg 3 to 4 times daily (max. 30 mg/kg daily) ... Do not administer to children under 3 months, patients with allergy to NSAID, peptic ulcer, coagulation defects",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet: Ibuprofen (Ethics) oral suspension 100 mg/5 mL [page date: doc rev 2024-07-01]",
+     "url": "https://www.medsafe.govt.nz/profs/datasheet/i/ibuprofensuspmultichem.pdf",
+     "quote": "a daily oral dose of 10 mg/kg body weight every 6-8 hours as necessary up to a maximum of 3 doses in 24 hours ... In children weighing less than 30 kg, the total daily dose of Ibuprofen Oral Suspension should not exceed 500 mg. [table starts] 3-6 months 6-8 kg 3-4 mL",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed (hosted by UNICEF Pacific) [page date: 2017]",
+     "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "5 - 10mg/kg PO Q8hr ... Caution in children with renal impairment or bleeding tendency",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet: Brufen (ibuprofen) tablets [page date: doc rev 2025-10-13]",
+     "url": "https://www.medsafe.govt.nz/profs/datasheet/b/brufentab.pdf",
+     "quote": "The daily dosage of Brufen is 20 mg per kg of body weight in divided doses ... not recommended for children under 12 years of age",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "NHS: How and when to give ibuprofen for children [page date: last reviewed 2026-08-21]",
+     "url": "https://www.nhs.uk/medicines/ibuprofen-for-children/how-and-when-to-give-ibuprofen-for-children",
+     "quote": "Most children over 3 months old can take ibuprofen ... if they weigh over 5kg ... 100mg/5ml: 6 to 12 months 2.5ml; 1 to 3 years 5ml; 4 to 6 years 7.5ml; 7 to 9 years 10ml ... 200mg/5ml: 10 to 12 years 7.5ml ... 3 to 6 months 2.5ml up to 3 times a day ... 6 to 12 months 2.5ml 3 or 4 times a day ... aged 1 to 9 up to 3 doses a day ... every 6 to 8 hours ... 12 to 17 years 1 or 2 [200mg] tablets ... no more than 6 tablets in 24 hours [reviewed 2026-08-21]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Daily limit: Brufen 20 mg/kg/day vs 30 mg/kg/day (MSF stated; NZ suspension 10 mg/kg x 3) - main = stricter 20 per owner rule; 30 shown. Note Brufen TABLETS are not recommended under 12, so its 20 mg/kg/day comes from a product for older children.",
+    "Single dose: 10 mg/kg (suspension) vs 5-10 mg/kg (STM).",
+    "Interval: every 6-8 h (suspension) vs every 8 h (STM).",
+    "Age: suspension table starts at 3 months; Brufen TABLETS not recommended under 12.",
+    "Minimum weight: NHS over 5 kg at 3-6 months and MSF table from 5 kg vs NZ suspension table from 6 kg - main keeps the stricter 6 kg; NHS doses shown."
+   ],
+   "status": "Provisional",
+   "alternative_doses": [
+    {
+     "label": "MSF daily total 30 mg/kg",
+     "when": "same use (Medsafe suspension label)",
+     "dose_mg_per_kg": [
+      5,
+      10
+     ],
+     "frequency": "every 6-8 hours, max 3 doses in 24 h",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": 30,
+     "duration": null,
+     "fixed_dose": null,
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/ibuprofen-oral-16683877.html",
+     "quote": "MSF: Child over 3 months: 5 to 10 mg/kg 3 to 4 times daily (max. 30 mg/kg daily); NZ label: 10 mg/kg ... every 6-8 hours ... maximum of 3 doses in 24 hours",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false,
+     "doses_per_day": [
+      1,
+      3
+     ]
+    },
+    {
+     "label": "NHS age-band doses",
+     "when": "same use; fixed mg by age (UK)",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "3-6 months (over 5 kg) 50 mg up to 3 times a day; 6-12 months 50 mg 3-4 times; 1-3 y 100 mg; 4-6 y 150 mg; 7-9 y 200 mg; 10-12 y 300 mg; age 1-12 up to 3 doses a day, 6-8 hours apart [mg = mL x strength, CONVERTED]",
+     "source_url": "https://www.nhs.uk/medicines/ibuprofen-for-children/how-and-when-to-give-ibuprofen-for-children",
+     "quote": "Most children over 3 months old can take ibuprofen ... if they weigh over 5kg ... 100mg/5ml: 6 to 12 months 2.5ml; 1 to 3 years 5ml; 4 to 6 years 7.5ml; 7 to 9 years 10ml ... 200mg/5ml: 10 to 12 years 7.5ml ... 3 to 6 months 2.5ml up to 3 times a day ... 6 to 12 months 2.5ml 3 or 4 times a day ... aged 1 to 9 up to 3 doses a day ... every 6 to 8 hours ... 12 to 17 years 1 or 2 [200mg] tablets ... no more than 6 tablets in 24 hours [reviewed 2026-08-21]",
+     "min_age_years": 0.25,
+     "max_age_years": 11.99,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": "VETTER A ADDED: same sources as ibuprofen_oral_child, for 30 kg and over and under 12 (the NZ 500 mg/day cap only applies under 30 kg). CHOSEN: max_single_dose 400 mg = MSF adult single maximum (\"200 to 400 mg\"). Main daily limit 20 mg/kg (Brufen, single source) vs 30 mg/kg (MSF, NZ suspension): same use -> stricter main; Provisional; owner \"both and notate\" candidate. VETTER B: re-opened MSF ibuprofen (match) and NHS children's page (added as alternative). Daily limit 20 mg/kg still single-source (Brufen) -> Provisional; NHS 1-3 y 100 mg x 3 = 300 mg/day for 10 kg agrees with MSF 30 mg/kg, not with 20. VETTER B: doses_per_day set on alternatives whose frequency text was read wrongly (\"every 4-6 hours, max 4 times\" -> 6 a day; \"max 3 doses\" -> 4).",
+   "doses_per_day": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "ibuprofen_oral_adult",
+   "name": "ibuprofen",
+   "alternative_names": [
+    "Brufen",
+    "Advil",
+    "Motrin",
+    "Nurofen",
+    "ibuprofen (adult)"
+   ],
+   "route": "oral",
+   "indication": "Pain and fever: adults and children 12 years and over (also inflammation)",
+   "dose_mg_per_kg": null,
+   "frequency": "3 to 4 times daily",
+   "max_single_dose_mg": 400,
+   "max_daily_mg": 1200,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 12,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 400,
+   "adult_dose": "200-400 mg 3 to 4 times daily; max 1200 mg a day (MSF). NZ labels allow 1200-1800 mg a day, up to 2400 mg (see alternative).",
+   "fixed_dose": null,
+   "duration": null,
+   "strengths": [],
+   "contraindications": [
+    "asthma triggered by aspirin or NSAIDs",
+    "past stomach bleeding/perforation from NSAIDs, or recurrent ulcer",
+    "severe kidney failure",
+    "third trimester of pregnancy"
+   ],
+   "warnings": [
+    "First and second trimester: only if benefit outweighs risk",
+    "Caution if dehydrated, elderly, or kidney problems",
+    "Pregnancy: avoid; do not use from the 6th month (MSF) - use paracetamol"
+   ],
+   "seek_help": [
+    "black or bloody stools or vomiting blood"
+   ],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs: Ibuprofen oral [page date: no page date (c) 2026]",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/ibuprofen-oral-16683877.html",
+     "quote": "Child 12 years and over and adult: 200 to 400 mg 3 to 4 times daily (max. 1200 mg daily)",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet: Brufen (ibuprofen) tablets [page date: doc rev 2025-10-13]",
+     "url": "https://www.medsafe.govt.nz/profs/datasheet/b/brufentab.pdf",
+     "quote": "The recommended initial dosage of Brufen is 1200 mg - 1800 mg daily in divided doses ... Some patients can be maintained on 600 - 1200 mg daily ... the total daily dosage does not exceed 2400 mg in divided doses.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet: Ibuprofen (Ethics) oral suspension 100 mg/5 mL [page date: doc rev 2024-07-01]",
+     "url": "https://www.medsafe.govt.nz/profs/datasheet/i/ibuprofensuspmultichem.pdf",
+     "quote": "The initial recommended dosage is 1200 - 1800 mg (60 – 90 mL) daily in divided doses ... the total daily dosage does not exceed 2400 mg (120 mL) in divided doses.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "NHS: How and when to give ibuprofen for children [page date: last reviewed 2026-08-21]",
+     "url": "https://www.nhs.uk/medicines/ibuprofen-for-children/how-and-when-to-give-ibuprofen-for-children",
+     "quote": "Most children over 3 months old can take ibuprofen ... if they weigh over 5kg ... 100mg/5ml: 6 to 12 months 2.5ml; 1 to 3 years 5ml; 4 to 6 years 7.5ml; 7 to 9 years 10ml ... 200mg/5ml: 10 to 12 years 7.5ml ... 3 to 6 months 2.5ml up to 3 times a day ... 6 to 12 months 2.5ml 3 or 4 times a day ... aged 1 to 9 up to 3 doses a day ... every 6 to 8 hours ... 12 to 17 years 1 or 2 [200mg] tablets ... no more than 6 tablets in 24 hours [reviewed 2026-08-21]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Daily max: MSF 1200 mg vs NZ data sheets 2400 mg (start 1200-1800 mg) - both for pain; main = stricter 1200 mg; 2400 shown as alternative.",
+    "NHS (12-17 years): 1-2 x 200 mg tablets, no more than 6 tablets (1200 mg) in 24 h - agrees with MSF 1200 mg for teens; for adults MSF is still the only 1200 mg source."
+   ],
+   "status": "Provisional",
+   "alternative_doses": [
+    {
+     "label": "NZ data sheet adult range",
+     "when": "same use (Medsafe Brufen and suspension labels)",
+     "dose_mg_per_kg": null,
+     "frequency": "divided doses",
+     "max_single_dose_mg": null,
+     "max_daily_mg": 2400,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "1200-1800 mg a day, max 2400 mg",
+     "source_url": "https://www.medsafe.govt.nz/profs/datasheet/b/brufentab.pdf",
+     "quote": "The recommended initial dosage of Brufen is 1200 mg - 1800 mg daily in divided doses ... the total daily dosage does not exceed 2400 mg",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    },
+    {
+     "label": "Period pain (Brufen)",
+     "when": "primary dysmenorrhoea",
+     "dose_mg_per_kg": null,
+     "frequency": "every 4-6 hours",
+     "max_single_dose_mg": 400,
+     "max_daily_mg": 1600,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "400 mg",
+     "source_url": "https://www.medsafe.govt.nz/profs/datasheet/b/brufentab.pdf",
+     "quote": "400 mg 4-6 hourly with a maximum total daily dose of 1,600 mg",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": "Main 1200 mg/day is MSF only -> Provisional (the 2400 mg alternative has two Tier 1 Medsafe labels). min_age 12 from MSF ('12 years and over') and Brufen. VETTER A: re-opened MSF, Brufen, suspension label: numbers match. doses_per_day [3,4] set because \"3 to 4 times daily\" was parsed by the calculator as once a day. 1200 (MSF, pain/fever) vs 2400 (NZ labels: pain/fever/inflammation) treated as SAME use -> 1200 main; owner \"both and notate\" candidate. VETTER B: NHS 12-17 agrees with MSF 1200 mg/day; adult part still MSF only -> Provisional kept.",
+   "doses_per_day": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "aspirin_oral_heart_attack",
+   "name": "aspirin",
+   "alternative_names": [
+    "acetylsalicylic acid",
+    "ASA",
+    "Disprin",
+    "aspirin (heart attack)"
+   ],
+   "route": "oral (chew and swallow)",
+   "indication": "Suspected heart attack: adults, single dose while getting help",
+   "dose_mg_per_kg": null,
+   "frequency": "once",
+   "max_single_dose_mg": 300,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 16,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 300,
+   "adult_dose": "1 tablet (300 mg) chewed and swallowed",
+   "fixed_dose": "300 mg once",
+   "duration": null,
+   "strengths": [],
+   "contraindications": [
+    "allergy to aspirin",
+    "children and teens under 16 (Reye's syndrome) unless a doctor prescribes it"
+   ],
+   "warnings": [
+    "Caution with stomach ulcer, asthma or bleeding disorder",
+    "Use plain (non-enteric-coated) aspirin and chew it"
+   ],
+   "seek_help": [
+    "call for emergency help immediately - aspirin does not replace hospital care"
+   ],
+   "sources": [
+    {
+     "source": "HSE Ireland: Heart attack - symptoms [page date: reviewed 2026-10-20]",
+     "url": "https://www2.hse.ie/conditions/heart-attack/",
+     "quote": "give them 1 tablet (300mg) of aspirin to chew and swallow - as long as they are not allergic to it",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "NHS: Heart attack (While you're waiting for medical help) [page date: reviewed 2026-03-31]",
+     "url": "https://www.nhs.uk/conditions/heart-attack/",
+     "quote": "Take aspirin (300mg) if you have any – do not give aspirin to someone who has an aspirin allergy.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "HSE Ireland: Low-dose aspirin [page date: reviewed 2024-06-16]",
+     "url": "https://www2.hse.ie/medicines/low-dose-aspirin/",
+     "quote": "Never give aspirin to a child under age 16, unless their GP prescribes it. Aspirin can be linked to Reye's syndrome in children.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "NCBI Bookshelf StatPearls: Acute Myocardial Infarction [page date: last update 2023-09-03]",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK459269/",
+     "quote": "nonenteric-coated, chewable aspirin with a loading dose of 162 mg to 325 mg [for all patients with STEMI and NSTEMI]",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "emc SmPC: Aspirin 300 (UK; product discontinued) [page date: text revised 2025-03]",
+     "url": "https://medicines.org.uk/emc/product/8627",
+     "quote": "Do not give to children aged under 16 years, unless specifically indicated (e.g. for Kawasaki's disease).",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Dose: HSE and NHS 300 mg vs StatPearls (NCBI, Tier 2, reflecting US guidance) 162-325 mg non-enteric-coated chewable. 300 mg sits inside the US range; US range shown as alternative.",
+    "FDA professional labeling for aspirin in suspected heart attack is in 21 CFR 343.80 (ecfr.gov / govinfo.gov) - not an approved site, NOT opened; logged for approval. No fda.gov page with the dose found."
+   ],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "US range (StatPearls)",
+     "when": "suspected heart attack, US practice",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": 325,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "162-325 mg once, non-enteric-coated, chewed",
+     "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK459269/",
+     "quote": "nonenteric-coated, chewable aspirin with a loading dose of 162 mg to 325 mg",
+     "min_age_years": 16,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": "VETTER A: Verified - HSE and NHS (two Tier 1, both re-opened 2026-12-17) agree on 300 mg. NHS does not say \"chew\"; HSE does. Age 16+ = HSE/NHS/emc \"under 16\". US 162-325 mg range is Tier 2 only (StatPearls)."
+  },
+  {
+   "id": "epinephrine_im_anaphylaxis_child",
+   "name": "epinephrine",
+   "alternative_names": [
+    "adrenaline",
+    "epinephrine 1 mg/mL",
+    "adrenaline 1:1000",
+    "EpiPen"
+   ],
+   "route": "intramuscular (outer mid-thigh; never buttock)",
+   "indication": "Anaphylaxis (severe allergic reaction): children under 30 kg, 1 mg/mL IM",
+   "dose_mg_per_kg": [
+    0.01,
+    0.01
+   ],
+   "frequency": "repeat every 5 minutes if no or poor improvement, up to 3 IM injections (MSF); FDA Adrenalin: every 5-10 minutes as necessary",
+   "max_single_dose_mg": 0.3,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": 30,
+   "newborn_ok": true,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": null,
+   "duration": null,
+   "strengths": [
+    "1 mg/mL (1:1,000) ampoule",
+    "EpiPen 0.3 mg",
+    "EpiPen Jr 0.15 mg"
+   ],
+   "contraindications": [],
+   "warnings": [
+    "Doses under 0.1 mg: the calculator rounds mg to 0.1 mg and mL DOWN to 0.1 mL, so a small child can show 0.0 or 0.1. Work it out instead: 0.01 mL of 1 mg/mL per kg (3 kg = 0.03 mL; 7.5 kg = 0.075 mL), measured with a 1 mL syringe marked in 0.01 mL.",
+    "Doses here are for the 1 mg/mL (1:1,000) strength only - 1:10,000 is a different strength",
+    "0.01 mg/kg = 10 micrograms/kg = 0.01 mL/kg of 1:1,000",
+    "Not into the buttocks",
+    "Never delay adrenaline in anaphylaxis",
+    "Small babies: measure 0.01 mL per kg with a 1 mL syringe marked in 0.01 mL (MSF technique)"
+   ],
+   "seek_help": [
+    "always - get emergency care after any adrenaline dose; symptoms can return"
+   ],
+   "sources": [
+    {
+     "source": "FDA label: Adrenalin (epinephrine injection) 1 mg/mL, Par Health (accessdata.fda.gov) [page date: revised 2026-06]",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/204640Orig1s022lbl.pdf",
+     "quote": "Adults and Children 30 kg (66 lbs) or more: 0.3 to 0.5 mg (0.3 to 0.5 mL) of undiluted Adrenalin ... up to a maximum of 0.5 mg (0.5 mL) per injection ... Children less than 30 kg (66 lbs): 0.01 mg/kg (0.01 mL/kg) of undiluted Adrenalin ... up to a maximum of 0.3 mg (0.3 mL) per injection, repeated every 5 to 10 minutes as necessary. [IM or SC, anterolateral thigh]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "FDA label: Epinephrine Injection USP 1 mg/mL, BPI Labs (accessdata.fda.gov) [page date: revised 2024-03]",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/205029Orig1s012lbl.pdf",
+     "quote": "Children less than 30 kg (66 lbs): 0.01 mg/kg (0.01 mL/kg) of undiluted epinephrine administered intramuscularly or subcutaneously in the anterolateral aspect of the thigh repeated every 5 to 10 minutes as necessary. [no separate cap stated; no minimum age - weight-based (8.4)]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Essential Drugs: Epinephrine injectable [page date: last updated 2025-06]",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/epinephrine-epn-adrenaline-injectable-16682691.html",
+     "quote": "Child under 6 months: 0.1 to 0.15 ml; Child 6 months to 5 years: 0.15 ml; Child 6 to 12 years: 0.3 ml; Child over 12 years and adult: 0.5 ml (0.3 ml if small or prepubertal child) ... Repeat after 5 minutes if no or poor clinical improvement (up to a total of 3 IM injections). [undiluted 1 mg/mL, anterolateral thigh]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet: Aspen Adrenaline injection 1 mg/mL [page date: doc rev 2019-05]",
+     "url": "https://www.medsafe.govt.nz/profs/datasheet/a/aspenadrenalineinj.pdf",
+     "quote": "[children] 10 micrograms per kg of body weight (0.01 mL of the 1:1,000 solution) ... A single paediatric dose must not exceed 500 micrograms. [given subcutaneously; IM permitted but not into the buttocks]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet: DBL Adrenaline 1:1,000 injection [page date: doc rev 2024-12-20]",
+     "url": "https://www.medsafe.govt.nz/profs/datasheet/d/dblAdrenaline1in1000inj.pdf",
+     "quote": "0.3 to 0.5 mL (0.3-0.5 mg) of DBL Adrenaline 1:1,000, administered slowly. The dose may be repeated every 10 minutes if necessary. In severe reactions the dose can be increased to 1 mL. [children] 0.1 to 0.5 mL (0.1-0.5 mg) ... depending on age ... 0.05 mL (50 micrograms (mcg) for infants under 1 year.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed (hosted by UNICEF Pacific) [page date: 2017]",
+     "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "Age < 6 years: 0.1ml (=0.1mg adrenaline) ... 6 - 12 years: 0.3ml (= 0.3mg adrenaline) ... > 12 years: 0.5ml (= 0.5mg adrenaline)",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "emc UK SmPC: EpiPen Jr 0.15 mg auto-injector (Viatris) [page date: rev 2026-07]",
+     "url": "https://www.medicines.org.uk/emc/product/4290/smpc",
+     "quote": "EpiPen Jr. auto injector 0.15 mg is recommended for children weighing 7.5 - 25 kg. For children weighing more than 25 kg, EpiPen auto injector 0.3 mg is recommended. The use in children weighing less than 7.5 kg is not recommended unless in a life-threatening situation ... (0.01 mg/kg body weight)",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Child cap per injection: FDA Adrenalin 0.3 mg vs Aspen NZ 0.5 mg vs BPI (none stated). VETTER B: under 30 kg, 0.01 mg/kg can never exceed 0.3 mg (0.01 x 29.9 = 0.299), so the caps never change the number; all three labels give the same 0.01 mg/kg.",
+    "Basis: per kg (FDA, Aspen 0.01 mg/kg) vs MSF age bands (under 6 months 0.1-0.15 mg; 6 months-5 years 0.15 mg; 6-12 years 0.3 mg) vs STM (<6 y 0.1 mg) vs DBL (under 1 year 0.05 mg). Different dosing bases, all shown; per-kg main.",
+    "Repeat interval: MSF 5 min (max 3 IM injections) vs FDA Adrenalin 5-10 min vs DBL 10 min vs EpiPen second dose from 5 min (more than 2 only under medical supervision).",
+    "STM also prints \"0.1mg/kg IM\" - ten times the 0.01 mg/kg in FDA and Aspen labels; treated as a probable misprint, NOT used.",
+    "Autoinjector bands: FDA EpiPen Jr 0.15 mg for 15 to under 30 kg vs UK EpiPen Jr 0.15 mg for 7.5-25 kg (adult 0.3 mg pen over 25 kg); UK: under 7.5 kg not recommended unless life-threatening.",
+    "Newborns/young infants: FDA labels dose by weight with no minimum age; MSF under 6 months 0.1-0.15 mg fixed (for a 3 kg newborn that is 0.033-0.05 mg/kg, 3-5 times the per-kg dose); DBL under 1 year 0.05 mg. Different bases, all shown."
+   ],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "Aspen NZ label cap 0.5 mg",
+     "when": "same use (children); higher per-injection cap - gives the same number as the main line under 30 kg",
+     "dose_mg_per_kg": [
+      0.01,
+      0.01
+     ],
+     "frequency": null,
+     "max_single_dose_mg": 0.5,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": null,
+     "source_url": "https://www.medsafe.govt.nz/profs/datasheet/a/aspenadrenalineinj.pdf",
+     "quote": "10 micrograms per kg of body weight (0.01 mL of the 1:1,000 solution) ... A single paediatric dose must not exceed 500 micrograms.",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    },
+    {
+     "label": "MSF under 6 months",
+     "when": "age under 6 months",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": 0.15,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "0.1-0.15 mg (0.1-0.15 mL of 1 mg/mL)",
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/epinephrine-epn-adrenaline-injectable-16682691.html",
+     "quote": "Child under 6 months: 0.1 to 0.15 ml",
+     "min_age_years": 0,
+     "max_age_years": 0.5,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": true
+    },
+    {
+     "label": "MSF 6 months to 5 years",
+     "when": "age 6 months-5 years",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": 0.15,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "0.15 mg (0.15 mL of 1 mg/mL)",
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/epinephrine-epn-adrenaline-injectable-16682691.html",
+     "quote": "Child 6 months to 5 years: 0.15 ml",
+     "min_age_years": 0.5,
+     "max_age_years": 5,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    },
+    {
+     "label": "MSF 6 to 12 years",
+     "when": "age 6-12",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": 0.3,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "0.3 mg (0.3 mL of 1 mg/mL)",
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/epinephrine-epn-adrenaline-injectable-16682691.html",
+     "quote": "Child 6 to 12 years: 0.3 ml",
+     "min_age_years": 6,
+     "max_age_years": 12,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    },
+    {
+     "label": "Infant under 1 year (DBL)",
+     "when": "age under 1",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": 0.05,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "0.05 mg (0.05 mL of 1:1,000)",
+     "source_url": "https://www.medsafe.govt.nz/profs/datasheet/d/dblAdrenaline1in1000inj.pdf",
+     "quote": "0.05 mL (50 micrograms (mcg) for infants under 1 year.",
+     "min_age_years": 0,
+     "max_age_years": 1,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": true
+    },
+    {
+     "label": "Autoinjector 15 to under 30 kg (FDA EpiPen Jr label)",
+     "when": "autoinjector available",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": 0.15,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "0.15 mg autoinjector",
+     "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019430Orig1s120lbl.pdf",
+     "quote": "15 kg to less than 30 kg EpiPen Jr 0.15 mg",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": 15,
+     "max_weight_kg": 30,
+     "covers_outside_main": false
+    },
+    {
+     "label": "STM age bands (Solomon Is.)",
+     "when": "alternative bands",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "<6 y 0.1 mg; 6-12 y 0.3 mg; >12 y 0.5 mg",
+     "source_url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "Age < 6 years: 0.1ml (=0.1mg adrenaline); 6 - 12 years: 0.3ml (= 0.3mg adrenaline); > 12 years: 0.5ml (= 0.5mg adrenaline)",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    },
+    {
+     "label": "UK autoinjector 7.5-25 kg (EpiPen Jr SmPC)",
+     "when": "autoinjector available; UK weight band",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": 0.15,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "0.15 mg autoinjector (EpiPen Jr), 7.5-25 kg; over 25 kg the 0.3 mg pen (UK)",
+     "source_url": "https://www.medicines.org.uk/emc/product/4290/smpc",
+     "quote": "EpiPen Jr. auto injector 0.15 mg is recommended for children weighing 7.5 - 25 kg.",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": 7.5,
+     "max_weight_kg": 25.01,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": "VETTER A: split by FDA Adrenalin weight bands (under 30 kg / 30 kg and over). 0.01 mg/kg agreed by FDA Adrenalin + Aspen (two Tier 1); 0.3 mg cap FDA only -> Provisional. MSF (Jun 2025) and FDA EpiPen label (Mar 2026) re-opened; Medsafe EpiPen paraphrase replaced by the FDA label. newborn_ok false kept (no source names newborns); under 1 month gets the MSF/DBL infant alternatives. VETTER B: re-opened FDA Adrenalin (rev 2026-06), FDA BPI epinephrine (rev 2024-03), MSF, UK EpiPen Jr SmPC 2026-12-17. Three Tier 1 labels (Adrenalin, BPI, Aspen) agree on 0.01 mg/kg under 30 kg -> Verified. newborn_ok set TRUE: FDA labels have no minimum age (8.4 'weight-based dosing ... pediatric patients'); before, a newborn got only the MSF/DBL fixed doses and not the per-kg line.",
+   "doses_per_day": null
+  },
+  {
+   "id": "epinephrine_im_anaphylaxis_30kg",
+   "name": "epinephrine",
+   "alternative_names": [
+    "adrenaline",
+    "epinephrine 1 mg/mL",
+    "adrenaline 1:1000",
+    "EpiPen"
+   ],
+   "route": "intramuscular (outer mid-thigh; never buttock)",
+   "indication": "Anaphylaxis (severe allergic reaction): adults and children 30 kg and over, 1 mg/mL IM",
+   "dose_mg_per_kg": null,
+   "frequency": "repeat every 5 minutes if no or poor improvement, up to 3 IM injections (MSF); FDA: every 5-10 minutes as necessary; DBL: every 10 minutes",
+   "max_single_dose_mg": 0.5,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": 30,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 0.5,
+   "adult_dose": "0.3-0.5 mg (0.3-0.5 mL of 1 mg/mL) IM into the outer thigh; max 0.5 mg per injection",
+   "fixed_dose": "0.3-0.5 mg (0.3-0.5 mL of 1 mg/mL) IM, outer mid-thigh",
+   "duration": null,
+   "strengths": [
+    "1 mg/mL (1:1,000) ampoule",
+    "EpiPen 0.3 mg",
+    "EpiPen Jr 0.15 mg"
+   ],
+   "contraindications": [],
+   "warnings": [
+    "Doses here are for the 1 mg/mL (1:1,000) strength only - 1:10,000 is a different strength",
+    "0.01 mg/kg = 10 micrograms/kg = 0.01 mL/kg of 1:1,000",
+    "Not into the buttocks",
+    "Never delay adrenaline in anaphylaxis"
+   ],
+   "seek_help": [
+    "always - get emergency care after any adrenaline dose; symptoms can return"
+   ],
+   "sources": [
+    {
+     "source": "FDA label: Adrenalin (epinephrine injection) 1 mg/mL, Par Health (accessdata.fda.gov) [page date: revised 2026-06]",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/204640Orig1s022lbl.pdf",
+     "quote": "Adults and Children 30 kg (66 lbs) or more: 0.3 to 0.5 mg (0.3 to 0.5 mL) of undiluted Adrenalin ... up to a maximum of 0.5 mg (0.5 mL) per injection ... Children less than 30 kg (66 lbs): 0.01 mg/kg (0.01 mL/kg) of undiluted Adrenalin ... up to a maximum of 0.3 mg (0.3 mL) per injection, repeated every 5 to 10 minutes as necessary. [IM or SC, anterolateral thigh]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Essential Drugs: Epinephrine injectable [page date: last updated 2025-06]",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/epinephrine-epn-adrenaline-injectable-16682691.html",
+     "quote": "Child under 6 months: 0.1 to 0.15 ml; Child 6 months to 5 years: 0.15 ml; Child 6 to 12 years: 0.3 ml; Child over 12 years and adult: 0.5 ml (0.3 ml if small or prepubertal child) ... Repeat after 5 minutes if no or poor clinical improvement (up to a total of 3 IM injections). [undiluted 1 mg/mL, anterolateral thigh]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet: DBL Adrenaline 1:1,000 injection [page date: doc rev 2024-12-20]",
+     "url": "https://www.medsafe.govt.nz/profs/datasheet/d/dblAdrenaline1in1000inj.pdf",
+     "quote": "0.3 to 0.5 mL (0.3-0.5 mg) of DBL Adrenaline 1:1,000, administered slowly. The dose may be repeated every 10 minutes if necessary. In severe reactions the dose can be increased to 1 mL. [children] 0.1 to 0.5 mL (0.1-0.5 mg) ... depending on age ... 0.05 mL (50 micrograms (mcg) for infants under 1 year.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "FDA label: EpiPen / EpiPen Jr (accessdata.fda.gov) [page date: revised 2026-03]",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019430Orig1s120lbl.pdf",
+     "quote": "30 kg or greater EpiPen 0.3 mg; 15 kg to less than 30 kg EpiPen Jr 0.15 mg ... a second dose ... may be administered with a second auto-injector [from 5 minutes; more than two sequential doses only under direct medical supervision; not established under 15 kg - paraphrased by fetch tool]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Max per injection: FDA Adrenalin and DBL usual 0.5 mg vs DBL \"in severe reactions ... 1 mL\" (1 mg) - same use -> main = stricter 0.5 mg; 1 mg shown.",
+    "MSF: over 12 and adult 0.5 mg, but 0.3 mg if small or prepubertal child. Autoinjector (FDA EpiPen) 0.3 mg fixed.",
+    "Repeat interval: MSF 5 min (max 3) vs FDA 5-10 min vs DBL 10 min."
+   ],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "MSF over 12 and adult",
+     "when": "over 12 / adult",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": 0.5,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "0.5 mg (0.3 mg if small or prepubertal)",
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/epinephrine-epn-adrenaline-injectable-16682691.html",
+     "quote": "Child over 12 years and adult: 0.5 ml (0.3 ml if small or prepubertal child)",
+     "min_age_years": 12,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    },
+    {
+     "label": "Severe reaction, adult (DBL)",
+     "when": "adult, severe reaction",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": 1.0,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "up to 1 mg (1 mL of 1:1,000)",
+     "source_url": "https://www.medsafe.govt.nz/profs/datasheet/d/dblAdrenaline1in1000inj.pdf",
+     "quote": "In severe reactions the dose can be increased to 1 mL.",
+     "min_age_years": 18,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    },
+    {
+     "label": "Autoinjector 30 kg and over (FDA EpiPen label)",
+     "when": "autoinjector available",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": 0.3,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "0.3 mg autoinjector",
+     "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019430Orig1s120lbl.pdf",
+     "quote": "30 kg or greater EpiPen 0.3 mg",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": 30,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": "VETTER A ADDED (split from epinephrine_im_anaphylaxis): 0.3-0.5 mg, max 0.5 mg per injection agreed by FDA Adrenalin label and DBL NZ label (two Tier 1, opened 2026-12-17) -> Verified. 30 kg cut-off from FDA."
+  },
+  {
+   "id": "lidocaine_local_infiltration",
+   "name": "lidocaine",
+   "alternative_names": [
+    "lignocaine",
+    "Xylocaine",
+    "lidocaine 1%",
+    "lidocaine 2%"
+   ],
+   "route": "local infiltration (injection into tissue)",
+   "indication": "Local anaesthesia by infiltration: wound cleaning, suturing (maximum per procedure)",
+   "dose_mg_per_kg": null,
+   "frequency": null,
+   "max_single_dose_mg": 200,
+   "max_daily_mg": 200,
+   "max_daily_mg_per_kg": 4.5,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": "up to 200 mg (20 mL of 1% or 10 mL of 2%) per MSF; FDA allows up to 4.5 mg/kg, max 300 mg; NZ table up to 400 mg",
+   "fixed_dose": "Maximum per procedure: 4.5 mg/kg (FDA label) and never more than 200 mg total (MSF adult). 1% = 10 mg/mL; 2% = 20 mg/mL. Volume depends on area.",
+   "duration": null,
+   "strengths": [
+    "5 mg/mL (0.5%)",
+    "10 mg/mL (1%)",
+    "20 mg/mL (2%)"
+   ],
+   "contraindications": [
+    "allergy to amide local anaesthetics",
+    "impaired cardiac conduction (MSF)",
+    "sulfite allergy for solutions with adrenaline"
+   ],
+   "warnings": [
+    "Maximum is per procedure: 4.5 mg/kg AND 200 mg total, whichever is lower (main = strictest of sources)",
+    "Child: MSF max 5 mg/kg per injection; FDA example: 5-year-old ~23 kg no more than about 75-100 mg (3.3-4.4 mg/kg)",
+    "No adrenaline in fingers, toes and other extremities (MSF: ischaemia and necrosis)",
+    "Do not inject into a vein; aspirate first",
+    "MSF: do not use lidocaine to open abscesses (infection may spread)",
+    "The calculator shows the 4.5 mg/kg and 200 mg limits as a 24-hour maximum; the sources give them per procedure (one injection session). Treat the number as the total for the whole procedure."
+   ],
+   "seek_help": [
+    "numb mouth/tongue, ringing ears, confusion, twitching or seizure after injection (toxicity)"
+   ],
+   "sources": [
+    {
+     "source": "DailyMed FDA label: Lidocaine HCl injection (Hikma source NDC 0143-9577, Sportpharm repackager) [page date: revised 2026-04]",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7adb9ab0-ef91-4c51-baa3-a0b7e12df077",
+     "quote": "the maximum individual dose should not exceed 4.5 mg/kg of body weight ... the maximum total dose does not exceed 300 mg ... [5-year-old ~23 kg] should not exceed approximately 75 mg to 100 mg (3.3 mg/kg to 4.4 mg/kg) ... Percutaneous | 0.5 or 1 | 1 to 60 | 5 to 300",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Pfizer US prescribing information: Lidocaine HCl injection 2% (no epinephrine) [page date: none shown]",
+     "url": "https://www.pfizermedical.com/lidocaine/dosage-admin",
+     "quote": "The maximum individual dose of lidocaine hydrochloride should not exceed 4.5 mg/kg of body weight ... in general it is recommended that the maximum total dose does not exceed 300 mg ... in a child of 5 years weighing approximately 23 kg ... should not exceed approximately 75 mg to 100 mg (3.3 mg/kg to 4.4 mg/kg).",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Essential Drugs: Lidocaine injectable [page date: no page date (c) 2026]",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/lidocaine-lignocaine-injectable-16682881.html",
+     "quote": "Do not exceed: Child: 5 mg/kg/injection; Adult: 200 mg = 20 ml of lidocaine 1% or 10 ml of lidocaine 2%",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Medsafe NZ data sheet: Xylocaine and Xylocaine with adrenaline injection [page date: doc rev 2024-08-27]",
+     "url": "https://www.medsafe.govt.nz/profs/datasheet/x/xylocaineandadrenalineinj.pdf",
+     "quote": "Table 1 Dosage Recommendations ... Infiltration 5 10 ≤80 ≤40 ≤400 ≤400 [conc. mg/ml 5 / 10; ml ≤80 / ≤40; mg ≤400 ≤400; columns 'Without adrenaline / With adrenaline']",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Per-kg cap: FDA 4.5 mg/kg vs MSF child 5 mg/kg - main = stricter 4.5.",
+    "Total cap: MSF 200 mg vs FDA 300 mg vs NZ Xylocaine 400 mg (infiltration) - main = strictest 200 mg; others shown.",
+    "FDA paediatric example implies 3.3-4.4 mg/kg for a 5-year-old (stricter than 4.5 for small children)."
+   ],
+   "status": "Provisional",
+   "alternative_doses": [
+    {
+     "label": "FDA labels (Hikma via DailyMed, Pfizer) plain lidocaine",
+     "when": "same use",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": 300,
+     "max_daily_mg": 300,
+     "max_daily_mg_per_kg": 4.5,
+     "duration": null,
+     "fixed_dose": "Maximum per procedure: 4.5 mg/kg and no more than 300 mg in total",
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7adb9ab0-ef91-4c51-baa3-a0b7e12df077",
+     "quote": "the maximum individual dose should not exceed 4.5 mg/kg of body weight ... the maximum total dose does not exceed 300 mg",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    },
+    {
+     "label": "MSF child",
+     "when": "child",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": 5,
+     "duration": null,
+     "fixed_dose": "Maximum: 5 mg/kg per injection (child)",
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/lidocaine-lignocaine-injectable-16682881.html",
+     "quote": "Child: 5 mg/kg/injection",
+     "min_age_years": null,
+     "max_age_years": 12,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    },
+    {
+     "label": "NZ Xylocaine table",
+     "when": "same use",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": 400,
+     "max_daily_mg": 400,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "Infiltration maximum: 400 mg (up to 80 mL of 0.5% or 40 mL of 1%)",
+     "source_url": "https://www.medsafe.govt.nz/profs/datasheet/x/xylocaineandadrenalineinj.pdf",
+     "quote": "Infiltration 5 10 ≤80 ≤40 ≤400 ≤400",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": "Each cap is single-source and they disagree -> Provisional. SCHEMA NOTE: max_daily_mg_per_kg is used here for the per-procedure mg/kg cap (schema has no per-dose mg/kg max field) - tool must read it as per-procedure. CHOSEN: MSF child band max_age 12 (MSF says only 'Child'). newborn_ok false CHOSEN (no neonatal source). VETTER A: re-opened DailyMed (rev 2026-04) and MSF: numbers match. MSF gives no separate limit with adrenaline. VETTER A: max_daily_mg 200 added - before, the calculator showed 4.5 mg/kg x weight only (315 mg for 70 kg) because max_single_dose_mg is not used when the dose is not weight-based. VETTER B: re-opened Pfizer lidocaine PI (matches DailyMed Hikma: 4.5 mg/kg, 300 mg). Cap math checked: 6 mo 7.5 kg 33.75 mg; 10 kg 45; 18 kg 81; 30 kg 135; 70 kg min(315,200)=200 mg. 300 mg alternative now two Tier 1; main 200 mg still MSF only -> Provisional kept."
+  },
+  {
+   "id": "activated_charcoal_oral",
+   "name": "activated charcoal",
+   "alternative_names": [
+    "charcoal",
+    "Actidose",
+    "Carbomix",
+    "medicinal charcoal"
+   ],
+   "route": "oral (or nasogastric tube)",
+   "indication": "Poisoning by swallowed substance: binds poison in the gut, best within 1 hour",
+   "dose_mg_per_kg": null,
+   "frequency": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": true,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "GRAMS, not mg. MSF: under 1 year 1 g per kg; 1-12 years 25 g; over 12 and adult 50 g; as soon as possible, preferably within 1 hour, swallowed over 15-20 minutes. Big or late (>2 h) ingestion: half or a quarter of the first dose every 4-6 hours for 24 hours (MSF). See alternatives for STM child table, FDA OTC 20-30 g and Poison Control 50-100 g.",
+   "duration": null,
+   "strengths": [],
+   "contraindications": [
+    "caustic or foaming products, or hydrocarbons (kerosene, petrol) - MSF; turpentine, corrosives (lye, strong acids), petroleum distillates - FDA label",
+    "not fully conscious (FDA label) / drowsy (aspiration risk)",
+    "gastrointestinal bleeding, bowel perforation or bowel blockage"
+   ],
+   "warnings": [
+    "UNIT IS GRAMS (g) and mL of slurry - mg fields are intentionally empty",
+    "Poison Control: do not try to treat a poisoning with activated charcoal at home - call first",
+    "Never induce vomiting after corrosives (kerosene, petrol, bleach, toilet cleaner, acid)",
+    "Burned toast and barbecue briquettes do not work",
+    "Common: nausea and vomiting",
+    "Do not give other medicines by mouth at the same time - keep 2 hours apart (MSF)",
+    "Do not give to anyone not fully conscious (FDA label)"
+   ],
+   "seek_help": [
+    "call poison control / emergency care for any poisoning",
+    "drowsy, unconscious, or burns to mouth/throat: urgent referral"
+   ],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs: Activated charcoal oral [page date: no page date (c) 2026]",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/activated-charcoal-oral-16683292.html",
+     "quote": "Child under 1 year: 1 g per kg; Child from 1 to 12 years: 25 g; Child over 12 years and adult: 50 g ... as soon as possible (preferably within one hour after ingestion of the toxic compound) ... half or a quarter of the initial dose of charcoal every 4 or 6 hours ... Do not administer in case of poisoning by caustic or foaming products, or hydrocarbons.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "US EPA: Recognition and Management of Pesticide Poisonings, 6th ed., ch. 3 General principles [page date: none stated; latest citation 2011]",
+     "url": "https://epa.gov/sites/default/files/documents/rmpp_6thed_ch3_generalprinciples.pdf",
+     "quote": "[paraphrased by fetch tool] Activated charcoal: infants up to 1 year 10-25 g or 0.5-1.0 g/kg; children 1 to 12 years 25-50 g or 0.5-1.0 g/kg; adolescents and adults 25-100 g; most effective within 60 minutes; contraindicated with unprotected airway, GI tract not anatomically intact, hydrocarbon ingestion (aspiration risk).",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "DailyMed FDA label: Actidose activated charcoal (Drug Facts) [page date: revised 2026-07]",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=76e4fe6a-afd4-4f68-b12d-0b094f750615&type=display",
+     "quote": "Oral dosage: 20 to 30 grams of activated charcoal in a minimum of 8 ounces of liquid or as directed by a health professional. Repeat dose immediately, if possible. ... Do not use in persons who are not fully conscious.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed (hosted by UNICEF Pacific) [page date: 2017]",
+     "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "Mix 5 g into 100ml of clean water & give as per dosage table (orally or NGT) ... WEIGHT (KG) 3 - 5.9 6 - 9.9 10 - 14.9 15 - 19.9 20 - 29.9 30 - 40 / CHARCOAL (ml) 20 40 60 80 100 130 ... Give 3 doses (20 mins between each dose) ... Works best if given within first few hours",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Poison Control (NCPC, US): Activated charcoal article [page date: no page date (refs accessed 2026-03-16)]",
+     "url": "https://www.poison.org/articles/activated-charcoal",
+     "quote": "Providing the same dose given in an emergency room (50–100 g) would require hundreds of tablets ... should not be taken by anyone with gastrointestinal bleeding, a bowel perforation, or a bowel blockage ... Do not try to treat a poisoning with activated charcoal at home.",
+     "tier": 2,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Child 1-12: MSF 25 g once vs STM about 1-6.5 g per dose x 3 doses 20 min apart (3-19.5 g in total, derived). SAME use (first treatment of a swallowed poison), different amount and split. Owner rule would make the lower STM dose main, but for charcoal a lower dose is not clearly safer (less poison bound); MSF kept as main pending an owner \"both and notate\" decision. The MSF half/quarter dose every 4-6 h is a separate follow-on regimen, now its own alternative.",
+    "Adult: MSF 50 g vs FDA OTC 20-30 g (repeat immediately if possible) vs Poison Control ER 50-100 g - same use; same open question as above.",
+    "Home use: MSF/STM/FDA OTC give directions; Poison Control says do not treat at home with charcoal - call first.",
+    "FDA label: give only after vomiting unless directed - MSF does not say this.",
+    "VETTER B: MSF main (under 1 y 1 g/kg; 1-12 y 25 g; over 12 50 g) sits inside the US EPA ranges (0.5-1 g/kg; 25-50 g; 25-100 g) -> two Tier 1 agree. FDA OTC 20-30 g and STM smaller split doses remain shown as alternatives."
+   ],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "FDA OTC label (Actidose)",
+     "when": "SAME use (first treatment), OTC label, age not stated; the label also says repeat the dose immediately if possible",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "20-30 g in at least 8 oz (about 240 mL) liquid; repeat immediately if possible",
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=76e4fe6a-afd4-4f68-b12d-0b094f750615&type=display",
+     "quote": "Oral dosage: 20 to 30 grams of activated charcoal in a minimum of 8 ounces of liquid",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    },
+    {
+     "label": "STM child table (Solomon Is.)",
+     "when": "SAME use as the MSF main dose (first treatment of a swallowed poison). STM gives a smaller total split into 3 doses 20 min apart (e.g. 20-29.9 kg: 3 x 100 mL of 5 g/100 mL = 15 g in total, derived, vs MSF 25 g at once). This is NOT the MSF repeated-dose regimen.",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "5 g/100 mL slurry: 20-130 mL by weight, 3 doses 20 min apart",
+     "source_url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "Mix 5 g into 100ml of clean water ... 3 - 5.9 kg 20 ml; 6 - 9.9 40; 10 - 14.9 60; 15 - 19.9 80; 20 - 29.9 100; 30 - 40 130 ... Give 3 doses (20 mins between each dose)",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": 3,
+     "max_weight_kg": 40,
+     "covers_outside_main": false
+    },
+    {
+     "label": "Emergency-room dose (Poison Control)",
+     "when": "hospital, age not stated",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "50-100 g",
+     "source_url": "https://www.poison.org/articles/activated-charcoal",
+     "quote": "the same dose given in an emergency room (50–100 g)",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    },
+    {
+     "label": "MSF repeated doses (large or late ingestion)",
+     "when": "different pattern, same poisoning: if the first dose was not fully swallowed, the amount swallowed was large, or it was more than 2 hours ago",
+     "dose_mg_per_kg": null,
+     "frequency": "every 4 or 6 hours for 24 hours",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": "24 hours after poisoning",
+     "fixed_dose": "half or a quarter of the first dose every 4 or 6 hours (grams)",
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/activated-charcoal-oral-16683292.html",
+     "quote": "follow the treatment for 24 hours after poisoning ... administering half or a quarter of the initial dose of charcoal every 4 or 6 hours",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    },
+    {
+     "label": "US EPA pesticide-poisoning manual ranges",
+     "when": "same use (first dose)",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "GRAMS: up to 1 year 10-25 g or 0.5-1 g/kg; 1-12 years 25-50 g or 0.5-1 g/kg; adolescents and adults 25-100 g",
+     "source_url": "https://epa.gov/sites/default/files/documents/rmpp_6thed_ch3_generalprinciples.pdf",
+     "quote": "[paraphrased by fetch tool] infants up to 1 year 10-25 g or 0.5-1.0 g/kg; children 1 to 12 years 25-50 g or 0.5-1.0 g/kg; adolescents and adults 25-100 g",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": "Age bands single-source (MSF) -> Provisional. 8 oz = about 240 mL CONVERTED. DERIVED: STM grams per dose from 5 g/100 mL. No source gave the FDA <1 / 1-12 / 12+ bands from the brief; MSF bands used instead (same cut-points). VETTER A: re-opened MSF and DailyMed Actidose (rev 2026-07): match. STM not re-opened (budget). VETTER B: re-opened MSF (match; no minimum age, lowest band 'under 1 year') and US EPA RMPP ch.3 (paraphrased by fetch tool). Verified: MSF numbers fall inside EPA ranges. newborn_ok set TRUE: MSF 'under 1 year' and EPA 'infants up to 1 year' set no minimum age; STM table starts at 3 kg. Agree with vetter A: MSF stays main - for charcoal less is not clearly safer, and MSF is now the doubly supported dose."
+  },
+  {
+   "id": "potassium_iodide_adult",
+   "name": "potassium iodide",
+   "alternative_names": [
+    "KI",
+    "iOSAT",
+    "ThyroSafe",
+    "ThyroShield"
+   ],
+   "route": "oral",
+   "indication": "Radiation emergency: thyroid blocking against radioactive iodine (only on official instruction)",
+   "dose_mg_per_kg": null,
+   "frequency": "once every 24 hours, daily until officials say the risk is over; newborns and pregnant women: repeat only if no other protection (FDA)",
+   "max_single_dose_mg": 130,
+   "max_daily_mg": 130,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 19,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 130,
+   "adult_dose": "130 mg once a day (1 x 130 mg or 2 x 65 mg tablets)",
+   "fixed_dose": "130 mg",
+   "duration": null,
+   "strengths": [
+    "130 mg tablet",
+    "65 mg tablet"
+   ],
+   "contraindications": [
+    "known iodine allergy",
+    "dermatitis herpetiformis or hypocomplementemic vasculitis",
+    "nodular thyroid with heart disease (FDA); caution with multinodular goitre, Graves' disease, autoimmune thyroiditis"
+   ],
+   "warnings": [
+    "Take only when public health officials say to (radioactive iodine release)",
+    "Protects the thyroid only - not the rest of the body",
+    "One dose per 24 hours; taking more increases side effects",
+    "Do NOT substitute iodine water-purification tablets or tincture of iodine",
+    "Pregnant or breastfeeding women and people on certain heart medicines: consult a physician (Illinois); pregnant women no more than one dose (NC)",
+    "Adults over 40: FDA says take KI only if predicted exposure is very high (thyroid-destroying); younger adults, pregnant and breastfeeding women take 130 mg"
+   ],
+   "seek_help": [
+    "pregnant women after taking KI: thyroid check"
+   ],
+   "sources": [
+    {
+     "source": "FDA: Frequently Asked Questions on Potassium Iodide (KI) [page date: current as of 2022-03-24]",
+     "url": "https://www.fda.gov/drugs/bioterrorism-and-drug-preparedness/frequently-asked-questions-potassium-iodide-ki",
+     "quote": "Adults over 18 through 40: 130 mg; Pregnant or lactating women: 130 mg; Adolescents 12 through 18: 65 mg; Children over 3 through 12: 65 mg; Children over 1 month through 3 years: 32 mg; Infants birth through 1 month: 16 mg ... Adolescents approaching adult size (> 150 lbs or > 70 kg) should receive the full adult dose (130 mg) ... it should be dosed daily until the risk no longer exists ... anyone over 40 years old should be treated with KI only if the predicted exposure is high enough to destroy the thyroid",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "NC DHHS Division of Public Health: Potassium iodide information sheet [page date: rev 2009-12-01]",
+     "url": "https://epi.dph.ncdhhs.gov/phpr/ki/docs/KI_info_sheet.pdf",
+     "quote": "Adults over 18 130 1 2 / Children over 3 yrs through 18 yrs* 65 ½ 1 / Over 1 month through 3 years 32 ¼ ½ / Birth through 1 month 16 1/8 ¼ [columns: KI dose mg, # 130 mg tablets, # 65 mg tablets] ... *Adolescents approaching adult size (> 70 kg) should receive the full adult dose (130 mg). ... Take one dose (according to the table below) per 24hour period.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Ready Illinois: Important information on the use of potassium iodide (KI) tablets (cites FDA) [page date: no doc date]",
+     "url": "https://ready.illinois.gov/content/dam/soi/en/web/ready/press/documents/kiinformation.pdf",
+     "quote": "Adults over 18 years | two 65 mg tablets (130 mg total); Children ages 12 to 18 years who weigh at least 150 pounds | two 65 mg tablets (130 mg total); Children over 12 years to 18 years who weigh less than 150 pounds | 1 tablet (65 mg) ...; Children over 4 years to 12 years | 1 tablet (65 mg) ...; A single dose of KI protects the thyroid gland for 24 hours.",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Teens at adult size: NC says over 70 kg; Illinois says at least 150 lb (about 68 kg, converted). Shown as an alternative band."
+   ],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "Large teen 12-18 (adult dose)",
+     "when": "teen at adult size",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": 130,
+     "max_daily_mg": 130,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "130 mg once a day",
+     "source_url": "https://ready.illinois.gov/content/dam/soi/en/web/ready/press/documents/kiinformation.pdf",
+     "quote": "Children ages 12 to 18 years who weigh at least 150 pounds | two 65 mg tablets (130 mg total)",
+     "min_age_years": 12,
+     "max_age_years": 18,
+     "min_weight_kg": 68,
+     "max_weight_kg": null,
+     "covers_outside_main": true
+    }
+   ],
+   "field_notes": "Verified: FDA, NC DHHS and Illinois agree on 130 mg for adults and for teens over 70 kg / 150 lb. CONVERTED 150 lb = 68 kg (FDA gives both 150 lb and 70 kg). VETTER A: re-opened FDA FAQ (2022-03-24): table also lists \"Adults over 40: 130 mg\". Match. | COORDINATOR 2026-12-17: min_age 19 so 18-year-olds use the teen band (see teen entry)."
+  },
+  {
+   "id": "potassium_iodide_newborn",
+   "name": "potassium iodide",
+   "alternative_names": [
+    "KI",
+    "iOSAT",
+    "ThyroSafe",
+    "ThyroShield"
+   ],
+   "route": "oral",
+   "indication": "Radiation emergency: thyroid blocking against radioactive iodine (only on official instruction)",
+   "dose_mg_per_kg": null,
+   "frequency": "one dose; repeat only if officials say so AND no other protection is available (FDA); NC: no more than one dose",
+   "max_single_dose_mg": 16,
+   "max_daily_mg": 16,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0,
+   "max_age_years": 0.08,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": true,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "16 mg (1/8 of a 130 mg tablet or 1/4 of a 65 mg tablet), birth to 1 month",
+   "duration": null,
+   "strengths": [],
+   "contraindications": [
+    "known iodine allergy",
+    "dermatitis herpetiformis or hypocomplementemic vasculitis",
+    "nodular thyroid with heart disease (FDA); caution with multinodular goitre, Graves' disease, autoimmune thyroiditis"
+   ],
+   "warnings": [
+    "Take only when public health officials say to (radioactive iodine release)",
+    "Protects the thyroid only - not the rest of the body",
+    "One dose per 24 hours; taking more increases side effects",
+    "Do NOT substitute iodine water-purification tablets or tincture of iodine",
+    "Newborns: no more than one dose, then a doctor's thyroid check",
+    "Illinois gives these ages as teaspoons of a liquid mixture with no mg stated - mixture recipe not captured"
+   ],
+   "seek_help": [
+    "any newborn given KI: thyroid function check"
+   ],
+   "sources": [
+    {
+     "source": "FDA: Frequently Asked Questions on Potassium Iodide (KI) [page date: current as of 2022-03-24]",
+     "url": "https://www.fda.gov/drugs/bioterrorism-and-drug-preparedness/frequently-asked-questions-potassium-iodide-ki",
+     "quote": "Adults over 18 through 40: 130 mg; Pregnant or lactating women: 130 mg; Adolescents 12 through 18: 65 mg; Children over 3 through 12: 65 mg; Children over 1 month through 3 years: 32 mg; Infants birth through 1 month: 16 mg ... Adolescents approaching adult size (> 150 lbs or > 70 kg) should receive the full adult dose (130 mg) ... it should be dosed daily until the risk no longer exists ... anyone over 40 years old should be treated with KI only if the predicted exposure is high enough to destroy the thyroid",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "NC DHHS Division of Public Health: Potassium iodide information sheet [page date: rev 2009-12-01]",
+     "url": "https://epi.dph.ncdhhs.gov/phpr/ki/docs/KI_info_sheet.pdf",
+     "quote": "Adults over 18 130 1 2 / Children over 3 yrs through 18 yrs* 65 ½ 1 / Over 1 month through 3 years 32 ¼ ½ / Birth through 1 month 16 1/8 ¼ [columns: KI dose mg, # 130 mg tablets, # 65 mg tablets] ... *Adolescents approaching adult size (> 70 kg) should receive the full adult dose (130 mg). ... Take one dose (according to the table below) per 24hour period.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Ready Illinois: Important information on the use of potassium iodide (KI) tablets (cites FDA) [page date: no doc date]",
+     "url": "https://ready.illinois.gov/content/dam/soi/en/web/ready/press/documents/kiinformation.pdf",
+     "quote": "Children ages 1 month to 3 years | 4 teaspoons liquid mixture; Babies less than 1 month | 2 teaspoons liquid mixture",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Repeat: NC says newborns no more than one dose; FDA allows repeat only if other protective measures are unavailable. Main follows NC (stricter): one dose."
+   ],
+   "status": "Verified",
+   "alternative_doses": [],
+   "field_notes": "VETTER A ADDED (split from potassium_iodide_baby): FDA and NC agree on 16 mg birth through 1 month -> Verified. Separate entry because the calculator only looks for covering alternatives in the first matching entry (the adult entry), so the newborn alternative was never shown. CONVERTED 1 month = 0.08 y."
+  },
+  {
+   "id": "potassium_iodide_baby",
+   "name": "potassium iodide",
+   "alternative_names": [
+    "KI",
+    "iOSAT",
+    "ThyroSafe",
+    "ThyroShield"
+   ],
+   "route": "oral",
+   "indication": "Radiation emergency: thyroid blocking against radioactive iodine (only on official instruction)",
+   "dose_mg_per_kg": null,
+   "frequency": "once every 24 hours, daily until officials say the risk is over; newborns and pregnant women: repeat only if no other protection (FDA)",
+   "max_single_dose_mg": 32,
+   "max_daily_mg": 32,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0.08,
+   "max_age_years": 3,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": true,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "32 mg once a day (1/4 of a 130 mg tablet or 1/2 of a 65 mg tablet), over 1 month to 3 years",
+   "duration": null,
+   "strengths": [],
+   "contraindications": [
+    "known iodine allergy",
+    "dermatitis herpetiformis or hypocomplementemic vasculitis",
+    "nodular thyroid with heart disease (FDA); caution with multinodular goitre, Graves' disease, autoimmune thyroiditis"
+   ],
+   "warnings": [
+    "Take only when public health officials say to (radioactive iodine release)",
+    "Protects the thyroid only - not the rest of the body",
+    "One dose per 24 hours; taking more increases side effects",
+    "Do NOT substitute iodine water-purification tablets or tincture of iodine",
+    "Newborns: no more than one dose, then a doctor's thyroid check",
+    "Illinois gives these ages as teaspoons of a liquid mixture with no mg stated - mixture recipe not captured"
+   ],
+   "seek_help": [
+    "any newborn given KI: thyroid function check"
+   ],
+   "sources": [
+    {
+     "source": "FDA: Frequently Asked Questions on Potassium Iodide (KI) [page date: current as of 2022-03-24]",
+     "url": "https://www.fda.gov/drugs/bioterrorism-and-drug-preparedness/frequently-asked-questions-potassium-iodide-ki",
+     "quote": "Adults over 18 through 40: 130 mg; Pregnant or lactating women: 130 mg; Adolescents 12 through 18: 65 mg; Children over 3 through 12: 65 mg; Children over 1 month through 3 years: 32 mg; Infants birth through 1 month: 16 mg ... Adolescents approaching adult size (> 150 lbs or > 70 kg) should receive the full adult dose (130 mg) ... it should be dosed daily until the risk no longer exists ... anyone over 40 years old should be treated with KI only if the predicted exposure is high enough to destroy the thyroid",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "NC DHHS Division of Public Health: Potassium iodide information sheet [page date: rev 2009-12-01]",
+     "url": "https://epi.dph.ncdhhs.gov/phpr/ki/docs/KI_info_sheet.pdf",
+     "quote": "Adults over 18 130 1 2 / Children over 3 yrs through 18 yrs* 65 ½ 1 / Over 1 month through 3 years 32 ¼ ½ / Birth through 1 month 16 1/8 ¼ [columns: KI dose mg, # 130 mg tablets, # 65 mg tablets] ... *Adolescents approaching adult size (> 70 kg) should receive the full adult dose (130 mg). ... Take one dose (according to the table below) per 24hour period.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Ready Illinois: Important information on the use of potassium iodide (KI) tablets (cites FDA) [page date: no doc date]",
+     "url": "https://ready.illinois.gov/content/dam/soi/en/web/ready/press/documents/kiinformation.pdf",
+     "quote": "Children ages 1 month to 3 years | 4 teaspoons liquid mixture; Babies less than 1 month | 2 teaspoons liquid mixture",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Illinois gives volumes of a home liquid mixture rather than mg; cannot be compared without the mixing recipe."
+   ],
+   "status": "Verified",
+   "alternative_doses": [],
+   "field_notes": "Verified: FDA and NC agree on 32 mg (over 1 month-3 y) and 16 mg (birth-1 month). CONVERTED: 1 month = 0.08 y. VETTER A: main starts over 1 month (min_age 0.08); newborn dose moved to its own entry potassium_iodide_newborn (before, a newborn got the 32 mg line or no dose). Baby entry placed before the child entry so age exactly 3 gets 32 mg (FDA \"over 1 month through 3 years\")."
+  },
+  {
+   "id": "potassium_iodide_child",
+   "name": "potassium iodide",
+   "alternative_names": [
+    "KI",
+    "iOSAT",
+    "ThyroSafe",
+    "ThyroShield"
+   ],
+   "route": "oral",
+   "indication": "Radiation emergency: thyroid blocking against radioactive iodine (only on official instruction)",
+   "dose_mg_per_kg": null,
+   "frequency": "once every 24 hours, daily until officials say the risk is over",
+   "max_single_dose_mg": 65,
+   "max_daily_mg": 65,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 3,
+   "max_age_years": 11.99,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "65 mg (1 x 65 mg tablet or half a 130 mg tablet)",
+   "duration": null,
+   "strengths": [
+    "65 mg tablet",
+    "130 mg tablet"
+   ],
+   "contraindications": [
+    "known iodine allergy",
+    "dermatitis herpetiformis or hypocomplementemic vasculitis",
+    "nodular thyroid with heart disease (FDA); caution with multinodular goitre, Graves' disease, autoimmune thyroiditis"
+   ],
+   "warnings": [
+    "Take only when public health officials say to (radioactive iodine release)",
+    "Protects the thyroid only - not the rest of the body",
+    "One dose per 24 hours; taking more increases side effects",
+    "Do NOT substitute iodine water-purification tablets or tincture of iodine",
+    "Teens at adult size (over 70 kg NC / 150 lb Illinois) take the adult 130 mg"
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "FDA: Frequently Asked Questions on Potassium Iodide (KI) [page date: current as of 2022-03-24]",
+     "url": "https://www.fda.gov/drugs/bioterrorism-and-drug-preparedness/frequently-asked-questions-potassium-iodide-ki",
+     "quote": "Adults over 18 through 40: 130 mg; Pregnant or lactating women: 130 mg; Adolescents 12 through 18: 65 mg; Children over 3 through 12: 65 mg; Children over 1 month through 3 years: 32 mg; Infants birth through 1 month: 16 mg ... Adolescents approaching adult size (> 150 lbs or > 70 kg) should receive the full adult dose (130 mg) ... it should be dosed daily until the risk no longer exists ... anyone over 40 years old should be treated with KI only if the predicted exposure is high enough to destroy the thyroid",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "NC DHHS Division of Public Health: Potassium iodide information sheet [page date: rev 2009-12-01]",
+     "url": "https://epi.dph.ncdhhs.gov/phpr/ki/docs/KI_info_sheet.pdf",
+     "quote": "Adults over 18 130 1 2 / Children over 3 yrs through 18 yrs* 65 ½ 1 / Over 1 month through 3 years 32 ¼ ½ / Birth through 1 month 16 1/8 ¼ [columns: KI dose mg, # 130 mg tablets, # 65 mg tablets] ... *Adolescents approaching adult size (> 70 kg) should receive the full adult dose (130 mg). ... Take one dose (according to the table below) per 24hour period.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Ready Illinois: Important information on the use of potassium iodide (KI) tablets (cites FDA) [page date: no doc date]",
+     "url": "https://ready.illinois.gov/content/dam/soi/en/web/ready/press/documents/kiinformation.pdf",
+     "quote": "Adults over 18 years | two 65 mg tablets (130 mg total); Children ages 12 to 18 years who weigh at least 150 pounds | two 65 mg tablets (130 mg total); Children over 12 years to 18 years who weigh less than 150 pounds | 1 tablet (65 mg) ...; Children over 4 years to 12 years | 1 tablet (65 mg) ...; A single dose of KI protects the thyroid gland for 24 hours.",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Lower age edge: NC gives 65 mg from over 3 years; Illinois gives 65 mg from over 4 years (its table has no row for age 3-4)."
+   ],
+   "status": "Verified",
+   "alternative_doses": [],
+   "field_notes": "Verified: FDA and NC agree on 65 mg for over 3 through 18 (Illinois gap at age 3-4 noted). CHOSEN: max_weight 68 kg (150 lb converted; FDA also says 70 kg). VETTER B: split: this entry now covers over 3 to under 12 with NO weight limit. Before, max_weight 68 kg also applied to under-12s, so a 10-year-old of 70 kg got no dose at all (FDA: children over 3 through 12 = 65 mg, no weight rule). FDA FAQ re-opened 2026-12-17 (current as of 2022-03-24): match."
+  },
+  {
+   "id": "potassium_iodide_teen",
+   "name": "potassium iodide",
+   "alternative_names": [
+    "KI",
+    "iOSAT",
+    "ThyroSafe",
+    "ThyroShield"
+   ],
+   "route": "oral",
+   "indication": "Radiation emergency: thyroid blocking against radioactive iodine (only on official instruction)",
+   "dose_mg_per_kg": null,
+   "frequency": "once every 24 hours, daily until officials say the risk is over",
+   "max_single_dose_mg": 65,
+   "max_daily_mg": 65,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 12,
+   "max_age_years": 18.99,
+   "min_weight_kg": null,
+   "max_weight_kg": 68,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "65 mg (1 x 65 mg tablet or half a 130 mg tablet)",
+   "duration": null,
+   "strengths": [
+    "65 mg tablet",
+    "130 mg tablet"
+   ],
+   "contraindications": [
+    "known iodine allergy",
+    "dermatitis herpetiformis or hypocomplementemic vasculitis",
+    "nodular thyroid with heart disease (FDA); caution with multinodular goitre, Graves' disease, autoimmune thyroiditis"
+   ],
+   "warnings": [
+    "Take only when public health officials say to (radioactive iodine release)",
+    "Protects the thyroid only - not the rest of the body",
+    "One dose per 24 hours; taking more increases side effects",
+    "Do NOT substitute iodine water-purification tablets or tincture of iodine",
+    "Teens at adult size (over 70 kg NC / 150 lb Illinois) take the adult 130 mg"
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "FDA: Frequently Asked Questions on Potassium Iodide (KI) [page date: current as of 2022-03-24]",
+     "url": "https://www.fda.gov/drugs/bioterrorism-and-drug-preparedness/frequently-asked-questions-potassium-iodide-ki",
+     "quote": "Adults over 18 through 40: 130 mg; Pregnant or lactating women: 130 mg; Adolescents 12 through 18: 65 mg; Children over 3 through 12: 65 mg; Children over 1 month through 3 years: 32 mg; Infants birth through 1 month: 16 mg ... Adolescents approaching adult size (> 150 lbs or > 70 kg) should receive the full adult dose (130 mg) ... it should be dosed daily until the risk no longer exists ... anyone over 40 years old should be treated with KI only if the predicted exposure is high enough to destroy the thyroid",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "NC DHHS Division of Public Health: Potassium iodide information sheet [page date: rev 2009-12-01]",
+     "url": "https://epi.dph.ncdhhs.gov/phpr/ki/docs/KI_info_sheet.pdf",
+     "quote": "Adults over 18 130 1 2 / Children over 3 yrs through 18 yrs* 65 ½ 1 / Over 1 month through 3 years 32 ¼ ½ / Birth through 1 month 16 1/8 ¼ [columns: KI dose mg, # 130 mg tablets, # 65 mg tablets] ... *Adolescents approaching adult size (> 70 kg) should receive the full adult dose (130 mg). ... Take one dose (according to the table below) per 24hour period.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Ready Illinois: Important information on the use of potassium iodide (KI) tablets (cites FDA) [page date: no doc date]",
+     "url": "https://ready.illinois.gov/content/dam/soi/en/web/ready/press/documents/kiinformation.pdf",
+     "quote": "Adults over 18 years | two 65 mg tablets (130 mg total); Children ages 12 to 18 years who weigh at least 150 pounds | two 65 mg tablets (130 mg total); Children over 12 years to 18 years who weigh less than 150 pounds | 1 tablet (65 mg) ...; Children over 4 years to 12 years | 1 tablet (65 mg) ...; A single dose of KI protects the thyroid gland for 24 hours.",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Lower age edge: NC gives 65 mg from over 3 years; Illinois gives 65 mg from over 4 years (its table has no row for age 3-4)."
+   ],
+   "status": "Verified",
+   "alternative_doses": [],
+   "field_notes": "VETTER B ADDED (split from potassium_iodide_child): adolescents 12 through 18 = 65 mg (FDA, NC); 68 kg and over get the adult 130 mg via the adult entry's 'Large teen' alternative. CHOSEN: 68 kg = 150 lb (Illinois); FDA/NC say over 70 kg. | COORDINATOR 2026-12-17: FDA says 12 through 18 = teen band and adults \"over 18\"; an 18-year-old is kept in the teen band (max_age 18.99 = under 19). Chosen reading, the cautious one (65 mg if under 68 kg)."
+  },
+  {
+   "id": "ors_plan_b_some_dehydration",
+   "name": "oral rehydration salts",
+   "alternative_names": [
+    "ORS",
+    "oral rehydration solution",
+    "rehydration salts"
+   ],
+   "route": "oral (teaspoon for infants, sips from a cup)",
+   "indication": "Some (moderate) dehydration from diarrhoea: 75 mL/kg over 4 hours",
+   "dose_mg_per_kg": null,
+   "frequency": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": true,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "mL, not mg. 75 mL/kg over 4 hours (MSF/WHO Plan B). Table: <6 kg 200-400 mL (50-100 mL/h); 6-<10 kg 400-700 (100-175/h); 10-<12 kg 700-900 (175-225/h); 12-<19 kg 900-1400 (225-350/h); 19-<30 kg 1400-2200 (350-550/h). STM gives the same first four rows by age (under 4 months to 5 years). 30 kg and over / 15 years and over: 2200-4000 mL over 4 hours (MSF Clinical guidelines).",
+   "duration": null,
+   "strengths": [],
+   "contraindications": [],
+   "warnings": [
+    "UNIT IS mL of solution - mg fields intentionally empty",
+    "If the child vomits, wait 10 minutes then give more slowly",
+    "Puffy eyelids: stop ORS and reassess",
+    "Keep breastfeeding and feeding"
+   ],
+   "seek_help": [
+    "severe dehydration (lethargic/unconscious, unable to drink) - Plan C, needs IV: admit",
+    "bloody diarrhoea",
+    "repeated/continuous vomiting",
+    "red or yellow MUAC (malnutrition)"
+   ],
+   "sources": [
+    {
+     "source": "MSF Management of malnutrition/Appendix 14: WHO rehydration plan [page date: no page date (c) 2026]",
+     "url": "https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html",
+     "quote": "Prescribe ORS 75 mL/kg over 4 hours. [table] < 6 kg 200-400 mL 50-100 mL/hr; 6 to < 10 kg 400-700 mL 100-175 mL/hr; 10 to < 12 kg 700-900 mL 175-225 mL/hr; 12 to < 19 kg 900-1400 mL 225-350 mL/hr; 19 to < 30 kg 1400-2200 mL 350-550 mL/hr",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Clinical guidelines: Dehydration [page date: none shown]",
+     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/dehydration-62194197.html",
+     "quote": "Administer ORS according to WHO Treatment Plan B which equates to 75 ml/kg ORS given over 4 hours. [Quantity of ORS over 4 hours] < 4 months (< 5 kg) 200 to 400 ml; 4 to 11 months (5 to 7.9 kg) 400 to 600 ml; 12 to 23 months (8 to 10.9 kg) 600 to 800 ml; 2 to 4 years (11 to 15.9 kg) 800 to 1200 ml; 5 to 14 years (16 to 29.9 kg) 1200 to 2200 ml; >= 15 years (>= 30 kg) 2200 to 4000 ml [table read via fetch tool]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed (hosted by UNICEF Pacific) [page date: 2017]",
+     "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "For moderate dehydration, give ORS (over four hours) ... [table] under 4 months 200-400 ml; 4-12 months 400-700 ml; 1-2 years 700-900 ml; 2-5 years 900-1400 ml [fetch tool reading of table] ... If the child vomits, wait 10 minutes and give the ORS more slowly ... offer as much ORS as they can drink and after every watery stool.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "WHO/UNICEF Joint Statement: Clinical management of acute diarrhoea [page date: May 2004]",
+     "url": "https://data.unicef.org/wp-content/uploads/2021/07/WHO-UNICEF_JOint-Statement_clinical-management-of-acurte-diarrhoea.pdf",
+     "quote": "Sodium chloride 2.6, glucose 13.5, potassium chloride 1.5, trisodium citrate dihydrate 2.9 [g per litre], total osmolarity 245 mOsm/l",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "IFRC Epidemic Control for Volunteers: 10. Giving ORS [page date: updated 2023-08-04]",
+     "url": "https://epidemics.ifrc.org/volunteer/action/10-giving-oral-rehydration-solution-ors",
+     "quote": "Give ORS regularly in small amounts: small spoons for children under two, sips from a cup for older people. If the person vomits, wait 10 minutes, then continue more slowly. [paraphrased by fetch tool]",
+     "tier": 2,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Table bands: MSF Appendix 14 / STM (<6 kg 200-400; 6-<10 kg 400-700; 10-<12 kg 700-900; 12-<19 kg 900-1400; 19-<30 kg 1400-2200 mL) vs MSF Clinical guidelines (<5 kg 200-400; 5-7.9 kg 400-600; 8-10.9 kg 600-800; 11-15.9 kg 800-1200; 16-29.9 kg 1200-2200; 30 kg+ 2200-4000 mL). Both are WHO Plan B = 75 mL/kg over 4 h; the bands differ, the formula does not. Not ranked (less ORS is not safer)."
+   ],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "MSF Clinical guidelines Plan B table",
+     "when": "same use; different weight bands, adds a 30 kg+ row",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "Over 4 hours: <5 kg 200-400 mL; 5-7.9 kg 400-600; 8-10.9 kg 600-800; 11-15.9 kg 800-1200; 16-29.9 kg 1200-2200; 30 kg and over 2200-4000 mL",
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/CG/english/dehydration-62194197.html",
+     "quote": "< 4 months (< 5 kg) 200 to 400 ml ... 5 to 14 years (16 to 29.9 kg) 1200 to 2200 ml; >= 15 years (>= 30 kg) 2200 to 4000 ml",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": "Verified: MSF Plan B table and STM table agree on the four shared rows. Over 30 kg: no table row - use 75 mL/kg (MSF) as a formula; DERIVED only, flagged. Malnourished children need ReSoMal, not standard ORS - not covered here. VETTER A: re-opened MSF Appendix 14: Plan B table matches. VETTER B: re-opened MSF Appendix 14 (match) and MSF Clinical guidelines Dehydration (different bands, same 75 mL/kg; adds 30 kg+ row 2200-4000 mL - replaces the DERIVED-only adult figure)."
+  },
+  {
+   "id": "zinc_oral_diarrhoea_child",
+   "name": "zinc",
+   "alternative_names": [
+    "zinc sulfate",
+    "zinc sulphate",
+    "zinc gluconate",
+    "zinc acetate",
+    "zinc tablets"
+   ],
+   "route": "oral",
+   "indication": "Diarrhoea in children: given with ORS to shorten and reduce the episode",
+   "dose_mg_per_kg": null,
+   "frequency": "once a day",
+   "max_single_dose_mg": 20,
+   "max_daily_mg": 20,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0.5,
+   "max_age_years": 5,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": true,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "20 mg elemental zinc once a day for 10-14 days (age 6 months and over)",
+   "duration": "10-14 days",
+   "strengths": [
+    "20 mg dispersible tablet"
+   ],
+   "contraindications": [],
+   "warnings": [
+    "Under 6 months: 10 mg, not 20 mg",
+    "Give with ORS, not instead of it"
+   ],
+   "seek_help": [
+    "signs of dehydration",
+    "bloody diarrhoea"
+   ],
+   "sources": [
+    {
+     "source": "WHO/UNICEF Joint Statement: Clinical management of acute diarrhoea [page date: May 2004]",
+     "url": "https://data.unicef.org/wp-content/uploads/2021/07/WHO-UNICEF_JOint-Statement_clinical-management-of-acurte-diarrhoea.pdf",
+     "quote": "Provide children with 20 mg per day of zinc supplementation for 10–14 days (10 mg per day for infants under six months old)",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed (hosted by UNICEF Pacific) [page date: 2017]",
+     "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "< 6 months give 10mg orally once daily ... > 6 months give 20mg orally once daily [14 days]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Duration: 10-14 days (WHO/UNICEF) vs 14 days (STM) - same range end; main shows 10-14.",
+    "Newborns under 4 weeks: STM gives zinc sulphate 1 mg/kg daily instead of a fixed 10 mg."
+   ],
+   "status": "Verified",
+   "alternative_doses": [
+    {
+     "label": "Infant under 6 months",
+     "when": "age under 6 months",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": 10,
+     "max_daily_mg": 10,
+     "max_daily_mg_per_kg": null,
+     "duration": "10-14 days",
+     "fixed_dose": "10 mg once a day for 10-14 days",
+     "source_url": "https://data.unicef.org/wp-content/uploads/2021/07/WHO-UNICEF_JOint-Statement_clinical-management-of-acurte-diarrhoea.pdf",
+     "quote": "10 mg per day for infants under six months old",
+     "min_age_years": null,
+     "max_age_years": 0.5,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": true
+    },
+    {
+     "label": "Newborn under 4 weeks (STM)",
+     "when": "newborn under 4 weeks",
+     "dose_mg_per_kg": [
+      1,
+      1
+     ],
+     "frequency": "once daily",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": null,
+     "source_url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "ZINC SULPHATE 1mg/kg orally once daily",
+     "min_age_years": null,
+     "max_age_years": 0.08,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": true
+    }
+   ],
+   "field_notes": "Verified: WHO/UNICEF joint statement and Solomon Is. STM agree on 20 mg (6 months+) and 10 mg (under 6 months). VETTER A: main now starts at 6 months; before, under-6-month babies and newborns got the 20 mg main dose. Elemental: WHO/UNICEF annex gives \"20 mg of elemental zinc per 5 ml\" syrup (resolved). CHOSEN: max_age 5 (statement names children; no upper age given). Newborn STM 1 mg/kg zinc sulphate: salt vs elemental not stated."
+  },
+  {
+   "id": "aspirin_oral_pain_adult",
+   "name": "aspirin",
+   "alternative_names": [
+    "acetylsalicylic acid",
+    "ASA",
+    "Disprin",
+    "aspirin (pain)"
+   ],
+   "route": "oral",
+   "indication": "Pain and fever: adults and 16+",
+   "dose_mg_per_kg": null,
+   "frequency": "every 4 hours at the shortest; no more than 4 doses in a day",
+   "max_single_dose_mg": 900,
+   "max_daily_mg": 3600,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 16,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 900,
+   "adult_dose": "300-900 mg (1-3 x 300 mg tablets), with or after food, at least 4 hours apart, max 4 doses a day",
+   "fixed_dose": null,
+   "duration": null,
+   "strengths": [
+    "300 mg tablet"
+   ],
+   "contraindications": [
+    "children and teens under 16 (Reye's syndrome) unless specifically indicated",
+    "allergy to aspirin or excipients",
+    "active or past peptic ulcer",
+    "bleeding disorders, haemophilia, cerebral haemorrhage",
+    "third trimester of pregnancy",
+    "breastfeeding"
+   ],
+   "warnings": [
+    "Elderly: more stomach side effects and ringing in the ears",
+    "Do not combine with other NSAIDs without advice"
+   ],
+   "seek_help": [
+    "black or bloody stools or vomiting blood",
+    "ringing in the ears (possible overdose)"
+   ],
+   "sources": [
+    {
+     "source": "NHS: How and when to take aspirin for pain [page date: reviewed 2026-07-03]",
+     "url": "https://www.nhs.uk/medicines/aspirin-for-pain-relief/how-and-when-to-take-aspirin-for-pain-relief/",
+     "quote": "take 1 to 3 tablets at a time (ideally with or after food) ... wait at least 4 hours between each dose ... do not take more than 4 doses in a day ... Do not give aspirin to children aged 15 years or under",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "emc SmPC: Aspirin 300 (UK; product discontinued) [page date: text revised 2025-03]",
+     "url": "https://medicines.org.uk/emc/product/8627",
+     "quote": "The usual dose of aspirin is 300-900mg repeated three to four times daily according to clinical needs ... Do not give to children aged under 16 years, unless specifically indicated (e.g. for Kawasaki's disease).",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [],
+   "status": "Verified",
+   "alternative_doses": [],
+   "field_notes": "Verified: NHS and UK SmPC agree on 300-900 mg up to 4 times a day. DERIVED: max_daily_mg 3600 = 900 mg x 4 doses (neither page states a mg daily total). Rheumatic 4-8 g/day in the SmPC deliberately NOT included (specialist use). VETTER A: re-opened NHS (2026-07-03) and emc 8627 (Mar 2025): match. doses_per_day [1,4] set because \"every 4 hours\" parses as 6 a day.",
+   "doses_per_day": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "ors_plan_a_no_dehydration",
+   "name": "oral rehydration salts",
+   "alternative_names": [
+    "ORS",
+    "oral rehydration solution",
+    "rehydration salts"
+   ],
+   "route": "oral",
+   "indication": "Diarrhoea without dehydration: replace losses after each loose stool at home",
+   "dose_mg_per_kg": null,
+   "frequency": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": true,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "mL, not mg. After each loose stool: <5 kg 50 mL; 5-<10 kg 100 mL; 10-20 kg 200 mL; >20 kg 300 mL (MSF/WHO Plan A). STM: as much as they can drink and after every watery stool.",
+   "duration": null,
+   "strengths": [],
+   "contraindications": [],
+   "warnings": [
+    "UNIT IS mL - mg fields intentionally empty",
+    "If vomiting, wait 10 minutes then give more slowly",
+    "Keep breastfeeding and feeding",
+    "Give zinc too (see zinc entry)"
+   ],
+   "seek_help": [
+    "signs of dehydration",
+    "bloody diarrhoea",
+    "repeated vomiting"
+   ],
+   "sources": [
+    {
+     "source": "MSF Management of malnutrition/Appendix 14: WHO rehydration plan [page date: no page date (c) 2026]",
+     "url": "https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html",
+     "quote": "[Plan A] < 5 kg 50 mL; 5 to < 10 kg 100 mL; 10 to 20 kg 200 mL; > 20 kg 300 mL [ORS per loose stool]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Clinical guidelines: Dehydration [page date: none shown]",
+     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/dehydration-62194197.html",
+     "quote": "Administer ORS according to WHO Treatment Plan A after any loose stool. Children < 2 years: 50 to 100 ml (10 to 20 teaspoons); Children 2 to 10 years: 100 to 200 ml (1/2 to 1 glass); Children > 10 years and adults: at least 250 ml (at least 1 glass)",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed (hosted by UNICEF Pacific) [page date: 2017]",
+     "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+     "quote": "offer as much ORS as they can drink and after every watery stool",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Per-stool volume: MSF Appendix 14 by weight (<5 kg 50; 5-<10 kg 100; 10-20 kg 200; >20 kg 300 mL) vs MSF Clinical guidelines by age (<2 y 50-100; 2-10 y 100-200; >10 y and adults at least 250 mL). Close but not identical; not ranked (less ORS is not safer) - owner 'both and notate' candidate."
+   ],
+   "status": "Provisional",
+   "alternative_doses": [
+    {
+     "label": "MSF Clinical guidelines Plan A (by age)",
+     "when": "same use; age bands instead of weight",
+     "dose_mg_per_kg": null,
+     "frequency": null,
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "After each loose stool: under 2 years 50-100 mL; 2-10 years 100-200 mL; over 10 years and adults at least 250 mL",
+     "source_url": "https://medicalguidelines.msf.org/en/viewport/CG/english/dehydration-62194197.html",
+     "quote": "Children < 2 years: 50 to 100 ml ... Children 2 to 10 years: 100 to 200 ml ... Children > 10 years and adults: at least 250 ml",
+     "min_age_years": null,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": "Per-stool volumes from MSF only -> Provisional. MSF table also lists 'ORS per day for home treatment' 1/1/2/4 but the unit (packets or litres) was not clear in the fetch - NOT used; re-open. VETTER A: re-opened MSF Appendix 14; daily home supply 1/1/2/4 still has no unit on the page - not used. VETTER B: re-opened Appendix 14 (daily row still has no unit - not used). Added MSF Clinical guidelines Plan A (by age). The two MSF pages differ -> stays Provisional."
+  },
+  {
+   "name": "diazepam",
+   "alternative_names": [
+    "diazepam rectal gel",
+    "Diastat",
+    "Diastat AcuDial",
+    "Stesolid rectal tube",
+    "rectal diazepam"
+   ],
+   "route": "rectal",
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_weight_kg": 3,
+   "max_weight_kg": null,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": null,
+   "duration": null,
+   "contraindications": [
+    "severe breathing problems (respiratory insufficiency)",
+    "severe liver disease",
+    "allergy to diazepam",
+    "newborns (MSF: product contains benzyl alcohol)"
+   ],
+   "seek_help": [
+    "breathing slows, stops or lips turn blue",
+    "seizure not stopped after the second dose",
+    "first seizure ever, or seizure with fever, head injury or poisoning",
+    "person does not wake up as expected"
+   ],
+   "alternative_doses": [],
+   "id": "diazepam_rectal_status_child",
+   "indication": "Seizure that will not stop (convulsive status epilepticus): rectal diazepam, MSF (child 1 month to 11 years)",
+   "dose_mg_per_kg": [
+    0.5,
+    0.5
+   ],
+   "frequency": "once; if the seizure has not stopped 5 minutes after the first dose, give the same dose once more (no more than 2 doses in total)",
+   "doses_per_day": [
+    1,
+    2
+   ],
+   "max_single_dose_mg": 10,
+   "min_age_years": 0.08,
+   "max_age_years": 11.99,
+   "newborn_ok": false,
+   "strengths": [
+    "5 mg/mL injection (10 mg in 2 mL), given rectally with the needle removed"
+   ],
+   "warnings": [
+    "Can slow or stop breathing - have a bag-valve mask ready and watch breathing (MSF)",
+    "Never combine with opioids or alcohol (FDA boxed warning: profound sedation, breathing stopping, death)",
+    "Lay the person on their side; hold the buttocks together for at least 1 minute after giving (MSF)",
+    "Controlled substance (US Schedule IV); owner exception in CLAUDE.md",
+    "Rectal technique (MSF): up to 1 mL use a 1 mL syringe with the needle removed, 1-3 cm into the rectum; over 1 mL use a 2 mL syringe with a cut 8 Fr nasogastric tube (2-3 cm)",
+    "MSF weight table (mL of 5 mg/mL): 3-<6 kg 0.4; 6-<10 kg 0.7; 10-<15 kg 1.2; 15-<20 kg 1.5; 20-<40 kg 2",
+    "Kidney or liver disease: halve the dose (MSF)"
+   ],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs: Diazepam injectable (rectal route) [page date: last updated 2024-10]",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/diazepam-solution-16682644.html",
+     "quote": "[paraphrased by fetch tool] Convulsive status epilepticus, rectal: child 1 month to under 12 years 0.5 mg/kg (0.1 ml/kg), max 10 mg (2 ml); child 12 years and over and adult 10 to 20 mg (2 to 4 ml); older patients 10 mg (2 ml). If seizures continue 5 minutes after the first dose, repeat once (max 2 doses). Not for neonates. Halve the dose in renal or hepatic impairment.",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Different use from the FDA rectal gel entries (seizure clusters, 0.5/0.3/0.2 mg/kg by age, second dose after 4-12 h): MSF is for a seizure that will not stop, second dose after 5 min. Not compared as stricter/looser."
+   ],
+   "status": "Provisional",
+   "field_notes": "VETTER A: single source (MSF) -> Provisional. CONVERTED: 1 month = 0.08 y; under 12 = max_age 11.99. min_weight 3 kg = first row of the MSF weight table. MSF page text was paraphrased by the fetch tool (too long to quote). VETTER B: re-opened MSF diazepam injectable (rectal): 1 month-11 y 0.5 mg/kg max 10 mg; 12+ and adult 10-20 mg; older patients 10 mg; repeat once after 5 min, max 2 doses; weight table 3-<6 kg 0.4 mL ... 30-<40 kg 2 mL; 'Do not administer to neonates (contains benzyl alcohol)' - all match. Still single source -> Provisional."
+  },
+  {
+   "name": "diazepam",
+   "alternative_names": [
+    "diazepam rectal gel",
+    "Diastat",
+    "Diastat AcuDial",
+    "Stesolid rectal tube",
+    "rectal diazepam"
+   ],
+   "route": "rectal",
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "10-20 mg (2-4 mL of 5 mg/mL) rectally",
+   "duration": null,
+   "contraindications": [
+    "severe breathing problems (respiratory insufficiency)",
+    "severe liver disease",
+    "allergy to diazepam",
+    "newborns (MSF: product contains benzyl alcohol)"
+   ],
+   "seek_help": [
+    "breathing slows, stops or lips turn blue",
+    "seizure not stopped after the second dose",
+    "first seizure ever, or seizure with fever, head injury or poisoning",
+    "person does not wake up as expected"
+   ],
+   "alternative_doses": [],
+   "id": "diazepam_rectal_status_adult",
+   "indication": "Seizure that will not stop (convulsive status epilepticus): rectal diazepam, MSF (12 to 64 years)",
+   "dose_mg_per_kg": null,
+   "frequency": "once; if the seizure has not stopped 5 minutes after the first dose, give the same dose once more (no more than 2 doses in total)",
+   "doses_per_day": [
+    1,
+    2
+   ],
+   "max_single_dose_mg": 20,
+   "min_age_years": 12,
+   "max_age_years": 64.99,
+   "newborn_ok": false,
+   "strengths": [
+    "5 mg/mL injection (10 mg in 2 mL)"
+   ],
+   "warnings": [
+    "Can slow or stop breathing - have a bag-valve mask ready and watch breathing (MSF)",
+    "Never combine with opioids or alcohol (FDA boxed warning: profound sedation, breathing stopping, death)",
+    "Lay the person on their side; hold the buttocks together for at least 1 minute after giving (MSF)",
+    "Controlled substance (US Schedule IV); owner exception in CLAUDE.md",
+    "Kidney or liver disease: halve the dose (MSF)"
+   ],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs: Diazepam injectable (rectal route) [page date: last updated 2024-10]",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/diazepam-solution-16682644.html",
+     "quote": "[paraphrased by fetch tool] Convulsive status epilepticus, rectal: child 1 month to under 12 years 0.5 mg/kg (0.1 ml/kg), max 10 mg (2 ml); child 12 years and over and adult 10 to 20 mg (2 to 4 ml); older patients 10 mg (2 ml). If seizures continue 5 minutes after the first dose, repeat once (max 2 doses). Not for neonates. Halve the dose in renal or hepatic impairment.",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Different use from the FDA rectal gel entry for 12+ (0.2 mg/kg for seizure clusters)."
+   ],
+   "status": "Provisional",
+   "field_notes": "VETTER A: single source (MSF) -> Provisional. CHOSEN: 65 as the start of \"older patients\" (MSF gives no age). A design of experiment does not apply; a clinician source with an age would replace it. VETTER B: re-opened MSF diazepam injectable (rectal): 1 month-11 y 0.5 mg/kg max 10 mg; 12+ and adult 10-20 mg; older patients 10 mg; repeat once after 5 min, max 2 doses; weight table 3-<6 kg 0.4 mL ... 30-<40 kg 2 mL; 'Do not administer to neonates (contains benzyl alcohol)' - all match. Still single source -> Provisional."
+  },
+  {
+   "name": "diazepam",
+   "alternative_names": [
+    "diazepam rectal gel",
+    "Diastat",
+    "Diastat AcuDial",
+    "Stesolid rectal tube",
+    "rectal diazepam"
+   ],
+   "route": "rectal",
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "10 mg (2 mL of 5 mg/mL) rectally",
+   "duration": null,
+   "contraindications": [
+    "severe breathing problems (respiratory insufficiency)",
+    "severe liver disease",
+    "allergy to diazepam",
+    "newborns (MSF: product contains benzyl alcohol)"
+   ],
+   "seek_help": [
+    "breathing slows, stops or lips turn blue",
+    "seizure not stopped after the second dose",
+    "first seizure ever, or seizure with fever, head injury or poisoning",
+    "person does not wake up as expected"
+   ],
+   "alternative_doses": [],
+   "id": "diazepam_rectal_status_older",
+   "indication": "Seizure that will not stop (convulsive status epilepticus): rectal diazepam, MSF (65 and over)",
+   "dose_mg_per_kg": null,
+   "frequency": "once; if the seizure has not stopped 5 minutes after the first dose, give the same dose once more (no more than 2 doses in total)",
+   "doses_per_day": [
+    1,
+    2
+   ],
+   "max_single_dose_mg": 10,
+   "min_age_years": 65,
+   "max_age_years": null,
+   "newborn_ok": false,
+   "strengths": [
+    "5 mg/mL injection (10 mg in 2 mL)"
+   ],
+   "warnings": [
+    "Can slow or stop breathing - have a bag-valve mask ready and watch breathing (MSF)",
+    "Never combine with opioids or alcohol (FDA boxed warning: profound sedation, breathing stopping, death)",
+    "Lay the person on their side; hold the buttocks together for at least 1 minute after giving (MSF)",
+    "Controlled substance (US Schedule IV); owner exception in CLAUDE.md",
+    "Older people: more risk of oversedation and falls",
+    "Kidney or liver disease: halve the dose (MSF)"
+   ],
+   "sources": [
+    {
+     "source": "MSF Essential Drugs: Diazepam injectable (rectal route) [page date: last updated 2024-10]",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/diazepam-solution-16682644.html",
+     "quote": "[paraphrased by fetch tool] Convulsive status epilepticus, rectal: child 1 month to under 12 years 0.5 mg/kg (0.1 ml/kg), max 10 mg (2 ml); child 12 years and over and adult 10 to 20 mg (2 to 4 ml); older patients 10 mg (2 ml). If seizures continue 5 minutes after the first dose, repeat once (max 2 doses). Not for neonates. Halve the dose in renal or hepatic impairment.",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [],
+   "status": "Provisional",
+   "field_notes": "VETTER A: single source (MSF \"older patients: 10 mg\") -> Provisional. CHOSEN: age 65 cut-off (MSF gives no age). VETTER B: re-opened MSF diazepam injectable (rectal): 1 month-11 y 0.5 mg/kg max 10 mg; 12+ and adult 10-20 mg; older patients 10 mg; repeat once after 5 min, max 2 doses; weight table 3-<6 kg 0.4 mL ... 30-<40 kg 2 mL; 'Do not administer to neonates (contains benzyl alcohol)' - all match. Still single source -> Provisional."
+  },
+  {
+   "name": "diazepam",
+   "alternative_names": [
+    "diazepam rectal gel",
+    "Diastat",
+    "Diastat AcuDial",
+    "Stesolid rectal tube",
+    "rectal diazepam"
+   ],
+   "route": "rectal",
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_weight_kg": 6,
+   "max_weight_kg": null,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": null,
+   "duration": null,
+   "contraindications": [
+    "severe breathing problems (respiratory insufficiency)",
+    "severe liver disease",
+    "allergy to diazepam",
+    "newborns (MSF: product contains benzyl alcohol)"
+   ],
+   "seek_help": [
+    "breathing slows, stops or lips turn blue",
+    "seizure not stopped after the second dose",
+    "first seizure ever, or seizure with fever, head injury or poisoning",
+    "person does not wake up as expected"
+   ],
+   "alternative_doses": [],
+   "id": "diazepam_rectal_cluster_2_5",
+   "indication": "Seizure clusters in a person with known epilepsy: diazepam rectal gel, FDA label (age 2-5)",
+   "dose_mg_per_kg": [
+    0.5,
+    0.5
+   ],
+   "frequency": "once; a second dose may be given 4-12 hours after the first if needed; treat no more than 5 episodes a month and no more than 1 episode every 5 days",
+   "doses_per_day": [
+    1,
+    2
+   ],
+   "max_single_dose_mg": 20,
+   "min_age_years": 2,
+   "max_age_years": 5.99,
+   "newborn_ok": false,
+   "strengths": [
+    "rectal gel delivery systems 2.5 mg, 10 mg (5/7.5/10) and 20 mg (12.5/15/17.5/20)"
+   ],
+   "warnings": [
+    "The calculated mg is BEFORE rounding; the label says round UP. FDA dose table age 2-5 (give this, already rounded up): 6-10 kg 5 mg; 11-15 kg 7.5 mg; 16-20 kg 10 mg; 21-25 kg 12.5 mg; 26-30 kg 15 mg; 31-35 kg 17.5 mg; 36-44 kg 20 mg",
+    "Can slow or stop breathing - have a bag-valve mask ready and watch breathing (MSF)",
+    "Never combine with opioids or alcohol (FDA boxed warning: profound sedation, breathing stopping, death)",
+    "Lay the person on their side; hold the buttocks together for at least 1 minute after giving (MSF)",
+    "Controlled substance (US Schedule IV); owner exception in CLAUDE.md",
+    "FDA label: round the calculated dose UP to the next available unit dose (2.5, 5, 7.5, 10, 12.5, 15, 17.5 or 20 mg); the label tables give 90-180% of the calculated dose",
+    "Only for a person whose doctor has identified their seizure clusters; not a general seizure treatment",
+    "Not recommended under 6 months; not studied under 2 years (FDA)"
+   ],
+   "sources": [
+    {
+     "source": "DailyMed FDA label: Diazepam Rectal Gel (Navinta; generic of Diastat AcuDial) [page date: updated 2026-05-28]",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b5b17a28-2cab-4c0d-8f9d-7b224e4d0989",
+     "quote": "[paraphrased by fetch tool] 0.5 mg/kg for ages 2-5, 0.3 mg/kg for ages 6-11, 0.2 mg/kg for ages 12 and older, rounded up to the next available unit dose. Second dose 4 to 12 hours after the first. No more than five episodes per month and no more than one episode every five days. Not recommended under six months.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "FDA label: Diastat (diazepam rectal gel), accessdata.fda.gov [page date: rev 2005-09]",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2005/020648s008lbl.pdf",
+     "quote": "[paraphrased by fetch tool] 2-5 years 0.5 mg/kg; 6-11 years 0.3 mg/kg; 12 years and older 0.2 mg/kg; rounded up to the next available unit dose (2.5 to 20 mg); elderly or debilitated: reduce dose; second dose 4-12 hours after the first; no more than 5 episodes per month and no more than 1 episode every 5 days; maximum unit dose 20 mg.",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Different use from the MSF entries (seizure that will not stop: 0.5 mg/kg to age 11 max 10 mg, 10-20 mg from 12; repeat after 5 min). Not compared as stricter/looser."
+   ],
+   "status": "Verified",
+   "field_notes": "VETTER A: two FDA-approved labels (Diastat 2005 on accessdata.fda.gov; Navinta generic on DailyMed 2026) agree on 0.5 mg/kg. Both fetches were paraphrased by the fetch tool. max_single 20 mg = largest unit dose (FDA). CONVERTED: \"2-5\" -> max_age 5.99 etc. VETTER B: re-read Diastat label (accessdata 2005, rev 9/05) and Navinta generic (DailyMed, updated 2026-05-28): ages '2 through 5' 0.5, '6 through 11' 0.3, '12 and older' 0.2 mg/kg; round up to next unit dose; 2nd dose 4-12 h; max 5 episodes/month and 1 per 5 days; not recommended under 6 months; not established under 2 years; elderly adjust downward - all match. Added label weight table as a warning and min_weight_kg 6 = first row of the label table (calculator mg, e.g. 14 mg at 70 kg, is below the 15 mg the table gives)."
+  },
+  {
+   "name": "diazepam",
+   "alternative_names": [
+    "diazepam rectal gel",
+    "Diastat",
+    "Diastat AcuDial",
+    "Stesolid rectal tube",
+    "rectal diazepam"
+   ],
+   "route": "rectal",
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_weight_kg": 10,
+   "max_weight_kg": null,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": null,
+   "duration": null,
+   "contraindications": [
+    "severe breathing problems (respiratory insufficiency)",
+    "severe liver disease",
+    "allergy to diazepam",
+    "newborns (MSF: product contains benzyl alcohol)"
+   ],
+   "seek_help": [
+    "breathing slows, stops or lips turn blue",
+    "seizure not stopped after the second dose",
+    "first seizure ever, or seizure with fever, head injury or poisoning",
+    "person does not wake up as expected"
+   ],
+   "alternative_doses": [],
+   "id": "diazepam_rectal_cluster_6_11",
+   "indication": "Seizure clusters in a person with known epilepsy: diazepam rectal gel, FDA label (age 6-11)",
+   "dose_mg_per_kg": [
+    0.3,
+    0.3
+   ],
+   "frequency": "once; a second dose may be given 4-12 hours after the first if needed; treat no more than 5 episodes a month and no more than 1 episode every 5 days",
+   "doses_per_day": [
+    1,
+    2
+   ],
+   "max_single_dose_mg": 20,
+   "min_age_years": 6,
+   "max_age_years": 11.99,
+   "newborn_ok": false,
+   "strengths": [
+    "rectal gel delivery systems 2.5 mg, 10 mg (5/7.5/10) and 20 mg (12.5/15/17.5/20)"
+   ],
+   "warnings": [
+    "The calculated mg is BEFORE rounding; the label says round UP. FDA dose table age 6-11 (give this, already rounded up): 10-16 kg 5 mg; 17-25 kg 7.5 mg; 26-33 kg 10 mg; 34-41 kg 12.5 mg; 42-50 kg 15 mg; 51-58 kg 17.5 mg; 59-74 kg 20 mg",
+    "Can slow or stop breathing - have a bag-valve mask ready and watch breathing (MSF)",
+    "Never combine with opioids or alcohol (FDA boxed warning: profound sedation, breathing stopping, death)",
+    "Lay the person on their side; hold the buttocks together for at least 1 minute after giving (MSF)",
+    "Controlled substance (US Schedule IV); owner exception in CLAUDE.md",
+    "FDA label: round the calculated dose UP to the next available unit dose (2.5, 5, 7.5, 10, 12.5, 15, 17.5 or 20 mg); the label tables give 90-180% of the calculated dose",
+    "Only for a person whose doctor has identified their seizure clusters; not a general seizure treatment"
+   ],
+   "sources": [
+    {
+     "source": "DailyMed FDA label: Diazepam Rectal Gel (Navinta; generic of Diastat AcuDial) [page date: updated 2026-05-28]",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b5b17a28-2cab-4c0d-8f9d-7b224e4d0989",
+     "quote": "[paraphrased by fetch tool] 0.5 mg/kg for ages 2-5, 0.3 mg/kg for ages 6-11, 0.2 mg/kg for ages 12 and older, rounded up to the next available unit dose. Second dose 4 to 12 hours after the first. No more than five episodes per month and no more than one episode every five days. Not recommended under six months.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "FDA label: Diastat (diazepam rectal gel), accessdata.fda.gov [page date: rev 2005-09]",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2005/020648s008lbl.pdf",
+     "quote": "[paraphrased by fetch tool] 2-5 years 0.5 mg/kg; 6-11 years 0.3 mg/kg; 12 years and older 0.2 mg/kg; rounded up to the next available unit dose (2.5 to 20 mg); elderly or debilitated: reduce dose; second dose 4-12 hours after the first; no more than 5 episodes per month and no more than 1 episode every 5 days; maximum unit dose 20 mg.",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Different use from the MSF entries (seizure that will not stop: 0.5 mg/kg to age 11 max 10 mg, 10-20 mg from 12; repeat after 5 min). Not compared as stricter/looser."
+   ],
+   "status": "Verified",
+   "field_notes": "VETTER A: two FDA-approved labels (Diastat 2005 on accessdata.fda.gov; Navinta generic on DailyMed 2026) agree on 0.3 mg/kg. Both fetches were paraphrased by the fetch tool. max_single 20 mg = largest unit dose (FDA). CONVERTED: \"2-5\" -> max_age 5.99 etc. VETTER B: re-read Diastat label (accessdata 2005, rev 9/05) and Navinta generic (DailyMed, updated 2026-05-28): ages '2 through 5' 0.5, '6 through 11' 0.3, '12 and older' 0.2 mg/kg; round up to next unit dose; 2nd dose 4-12 h; max 5 episodes/month and 1 per 5 days; not recommended under 6 months; not established under 2 years; elderly adjust downward - all match. Added label weight table as a warning and min_weight_kg 10 = first row of the label table (calculator mg, e.g. 14 mg at 70 kg, is below the 15 mg the table gives)."
+  },
+  {
+   "name": "diazepam",
+   "alternative_names": [
+    "diazepam rectal gel",
+    "Diastat",
+    "Diastat AcuDial",
+    "Stesolid rectal tube",
+    "rectal diazepam"
+   ],
+   "route": "rectal",
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_weight_kg": 14,
+   "max_weight_kg": null,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": null,
+   "duration": null,
+   "contraindications": [
+    "severe breathing problems (respiratory insufficiency)",
+    "severe liver disease",
+    "allergy to diazepam",
+    "newborns (MSF: product contains benzyl alcohol)"
+   ],
+   "seek_help": [
+    "breathing slows, stops or lips turn blue",
+    "seizure not stopped after the second dose",
+    "first seizure ever, or seizure with fever, head injury or poisoning",
+    "person does not wake up as expected"
+   ],
+   "alternative_doses": [],
+   "id": "diazepam_rectal_cluster_12_plus",
+   "indication": "Seizure clusters in a person with known epilepsy: diazepam rectal gel, FDA label (age 12 and over)",
+   "dose_mg_per_kg": [
+    0.2,
+    0.2
+   ],
+   "frequency": "once; a second dose may be given 4-12 hours after the first if needed; treat no more than 5 episodes a month and no more than 1 episode every 5 days",
+   "doses_per_day": [
+    1,
+    2
+   ],
+   "max_single_dose_mg": 20,
+   "min_age_years": 12,
+   "max_age_years": null,
+   "newborn_ok": false,
+   "strengths": [
+    "rectal gel delivery systems 2.5 mg, 10 mg (5/7.5/10) and 20 mg (12.5/15/17.5/20)"
+   ],
+   "warnings": [
+    "The calculated mg is BEFORE rounding; the label says round UP. FDA dose table age 12+ (give this, already rounded up): 14-25 kg 5 mg; 26-37 kg 7.5 mg; 38-50 kg 10 mg; 51-62 kg 12.5 mg; 63-75 kg 15 mg; 76-87 kg 17.5 mg; 88-111 kg 20 mg",
+    "Can slow or stop breathing - have a bag-valve mask ready and watch breathing (MSF)",
+    "Never combine with opioids or alcohol (FDA boxed warning: profound sedation, breathing stopping, death)",
+    "Lay the person on their side; hold the buttocks together for at least 1 minute after giving (MSF)",
+    "Controlled substance (US Schedule IV); owner exception in CLAUDE.md",
+    "FDA label: round the calculated dose UP to the next available unit dose (2.5, 5, 7.5, 10, 12.5, 15, 17.5 or 20 mg); the label tables give 90-180% of the calculated dose",
+    "Only for a person whose doctor has identified their seizure clusters; not a general seizure treatment",
+    "Elderly or debilitated: reduce the dose (FDA; no number given)"
+   ],
+   "sources": [
+    {
+     "source": "DailyMed FDA label: Diazepam Rectal Gel (Navinta; generic of Diastat AcuDial) [page date: updated 2026-05-28]",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b5b17a28-2cab-4c0d-8f9d-7b224e4d0989",
+     "quote": "[paraphrased by fetch tool] 0.5 mg/kg for ages 2-5, 0.3 mg/kg for ages 6-11, 0.2 mg/kg for ages 12 and older, rounded up to the next available unit dose. Second dose 4 to 12 hours after the first. No more than five episodes per month and no more than one episode every five days. Not recommended under six months.",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "FDA label: Diastat (diazepam rectal gel), accessdata.fda.gov [page date: rev 2005-09]",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2005/020648s008lbl.pdf",
+     "quote": "[paraphrased by fetch tool] 2-5 years 0.5 mg/kg; 6-11 years 0.3 mg/kg; 12 years and older 0.2 mg/kg; rounded up to the next available unit dose (2.5 to 20 mg); elderly or debilitated: reduce dose; second dose 4-12 hours after the first; no more than 5 episodes per month and no more than 1 episode every 5 days; maximum unit dose 20 mg.",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Different use from the MSF entries (seizure that will not stop: 0.5 mg/kg to age 11 max 10 mg, 10-20 mg from 12; repeat after 5 min). Not compared as stricter/looser."
+   ],
+   "status": "Verified",
+   "field_notes": "VETTER A: two FDA-approved labels (Diastat 2005 on accessdata.fda.gov; Navinta generic on DailyMed 2026) agree on 0.2 mg/kg. Both fetches were paraphrased by the fetch tool. max_single 20 mg = largest unit dose (FDA). CONVERTED: \"2-5\" -> max_age 5.99 etc. VETTER B: re-read Diastat label (accessdata 2005, rev 9/05) and Navinta generic (DailyMed, updated 2026-05-28): ages '2 through 5' 0.5, '6 through 11' 0.3, '12 and older' 0.2 mg/kg; round up to next unit dose; 2nd dose 4-12 h; max 5 episodes/month and 1 per 5 days; not recommended under 6 months; not established under 2 years; elderly adjust downward - all match. Added label weight table as a warning and min_weight_kg 14 = first row of the label table (calculator mg, e.g. 14 mg at 70 kg, is below the 15 mg the table gives)."
+  }
+ ],
+ "merge_log": [
+  "2026-12-17: merged rebuild_A1 (+A1b rectal diazepam) after vet A (MED_VET_A1r.md) and vet B (MED_VET_B1r.md). Owner 2026-12-17 'yes to all': ibuprofen lower limit (MSF) is main; activated charcoal MSF 25 g main."
+ ]
 }
