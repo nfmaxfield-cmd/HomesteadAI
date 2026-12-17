@@ -278,3 +278,7 @@ def test_avoid_in_pregnancy_warns_when_pregnant():
     assert "error" not in r and "pregnancy_warning" in r, r
     r = drug_dose("testpreg", 30, 60, indication="TEST-avoidpreg")
     assert "error" not in r and "pregnancy_warning" not in r, r
+
+
+def test_small_daily_totals_not_rounded_away():
+    assert cs._r_mg(0.15) == 0.15 and cs._r_mg(0.075) == 0.075

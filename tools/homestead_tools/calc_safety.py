@@ -225,14 +225,14 @@ def _compute(spec, age, weight, strength_mg=None, strength_per_ml=None):
         lines.append("daily maximum %s mg/kg x %s kg = %s mg" % (
             _fmt(spec["max_daily_mg_per_kg"]), _fmt(weight), _fmt(v)))
     daily_max = min(limits) if limits else None
-    out["max_daily_mg_for_this_person"] = round(daily_max, 1) if daily_max is not None else None
+    out["max_daily_mg_for_this_person"] = _r_mg(daily_max) if daily_max is not None else None
     dpd = _doses_per_day(spec)
     out["doses_per_day"] = dpd
     out["daily_limit_reached"] = False
     if mg_high is not None and dpd:
         total_hi = mg_high * dpd[1]
         total_lo = (mg_low or 0) * dpd[1]
-        out["daily_total_mg_at_top_dose"] = round(total_hi, 1)
+        out["daily_total_mg_at_top_dose"] = _r_mg(total_hi)
         lines.append("%s mg x %s doses a day = %s mg a day" % (_fmt(mg_high), _fmt(dpd[1]), _fmt(total_hi)))
         if daily_max is not None and total_hi > daily_max + 1e-9:
             out["daily_limit_reached"] = True
