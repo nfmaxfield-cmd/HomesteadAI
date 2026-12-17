@@ -9,3 +9,10 @@ Rules: whole-word indication fallback on the main use (text before the first `:`
 Tests (from the repo root):
     PYTHONPATH=tools python3 tools/homestead_tools/test_calc_safety.py
     PYTHONPATH=tools python3 tools/homestead_tools/test_structure.py
+
+# homestead-tools MCP server (rebuilt 2026-12-17)
+
+- `server.py` — stdio MCP server, standard library only (`--sdk` uses the official `mcp` 2.x package instead; `--selftest` prints a quick check). Tools: `drug_dose` (wraps `calc_safety.drug_dose`, adds status only), `list_medicines`, `search_cards`, `get_card`. Every result carries the entry/card status and its meaning.
+- `cards.py` — card parsing, index, keyword search. `build_index.py` writes `tools/data/cards_index.json` (not committed; rebuilt on the laptop).
+- `test_server.py` — fake dose data + fixture cards in `test_data/cards/` (H901, H902), stdio round trips (built-in and SDK).
+- Laptop setup: docs/MCP_SERVER.md.
