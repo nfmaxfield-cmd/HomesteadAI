@@ -29,3 +29,9 @@ Claude-Session: https://claude.ai/code/session_01SeLcg2StFEYaroRb5RhRb5
 - Old card IDs (K###) in SEE lines are dead links: replace with H### ids from cards/batchR1_input.psv or planning/master_list.psv where the topic exists, otherwise name the topic in words.
 - Set line-1 status (weakest critical fact: Verified only with two agreeing Tier 1/2 sources you opened). Add `VET | first <date> | ...` records listing what you checked and changed. List dangers the second vetter should add.
 - Log one line per card to cards/<batch>/vetting_<group>.psv: ID|status|claims checked|errors found|errors fixed|first|note. Backups of cards before editing go under /home/claude/scratch/<batch>_v1/.
+
+## Second vetter job (high-risk cards)
+- Re-check every critical number and every STOP/DONT/DECIDE from scratch against the sources; do not trust the first vetter's VET lines. You MAY remove unsupported records and resolve [unverified] marks either way.
+- Add the dangers the first vetter listed, from approved sources (many sites were approved 12-17: canada.ca, epa.gov, osha.gov, usda.gov, fema.gov, ready.gov, hesperian.org, merckvetmanual.com, psu.edu, nchfp via uga.edu, chemm needs approval). Use newly approved sources to close GAPs where cheap.
+- Check every "stricter" choice is the same use and quantity. Status = weakest critical fact; never upgrade past what you verified.
+- Add `VET2 | second <date> | ...` records; log to cards/<batch>/vetting2_<group>.psv. Backups under /home/claude/scratch/<batch>_v2/<group>/.
