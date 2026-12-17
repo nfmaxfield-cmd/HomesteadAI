@@ -44,3 +44,4 @@
 - 16:05 MERGED round5c (29 of 31) after vet A + vet B: live 220. HELD furosemide_oedema_adult/_child (UK SmPC figures added by vet B only - need a second check). Lead set avoid_in_pregnancy (warns) on metformin and furosemide per printed wording.
 - 16:10 MERGED round5b (25) after 2 vets: live 245. Owner Q: levonorgestrel lowest age (10 chosen; Plan B label prints none).
 - 19:10 MERGED round6a2 (43) + round6b (36) after 2 vets each: live 326. HELD doxycycline_leptospirosis(+_adult) (new by vet B; needs a second vetter). Waiting: vet B 6a1; R8 second vet water/fire/mushroom. R8 second vet medical/disaster done (H278, H281-H283 not fully re-checked).
+- 19:15 MERGED round6a1 (44): live 370. All round 6 merged except doxycycline_leptospirosis(+adult).
