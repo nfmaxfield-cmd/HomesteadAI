@@ -1,0 +1,34 @@
+# HomesteadAI — offline homestead AI and its vetted card library
+
+Owner: Nick. Purpose: an offline AI plus library for a future off-grid homestead (US or Canada), for a scenario about 2 years out where the rule of law has broken down. Runs on a Dell Inspiron 16 5630 (16 GB, Windows 11) with LM Studio, AnythingLLM, Kiwix and the homestead-tools MCP server (see docs/build_instructions.md).
+
+## Hard rule learned 2026-12-17
+The whole library (575 cards, 90-entry dose table, tools, 615 approved sites) was lost when the cloud workspace was replaced, because it lived only there.
+**Commit and push to this repo after every batch, every merge and every approval paste. Never leave work only in the cloud workspace.**
+
+## Library limits (never cross)
+No weapon-making, explosives, illegal modification, traps meant to injure people, reloading load data, or making powder or primers. Topics left out on purpose: docs/EXCLUDED_TOPICS.md. No opioids or other controlled substances in the dose table.
+
+## Card format (v2)
+One record per line: `TYPE | label | text | source/notes`. Types: CARD (line 1: id, title, status), ASKS, FACT, STEP, WARN, STOP, DONT, NEED, GAP, SEE, SRC, VET, VET2, WHY, VARIANT, DECIDE, ASK, EXAMPLE, TOOL. Keep records under about 300 characters.
+Status: Verified (every critical fact has two agreeing Tier 1/2 sources that were opened), Provisional, Unverified. Tier 3 is never sole support. Status = weakest critical fact.
+Lead with the realistic PRIMARY method and the BACKUP, and give planning numbers the sources support.
+
+## Owner rules
+- Where sources disagree on a dose, limit or safety number: show both. Name the stricter one as main ONLY when both are for the SAME use and the same quantity; different uses are labelled as different uses.
+- A dose from a single source is Provisional.
+- Owner may decide "both and notate the difference": then show both, neither ranked, with a note explaining the difference.
+- Never write a number that was not read on an opened page. Writer or vetter adaptations are labelled as such.
+- Medicine doses on cards only via TOOL drug_dose records that match tools/data/drug_doses.json; anything else is a GAP.
+
+## Vetting
+Writer -> first vetter (never deletes; marks [unsupported]/[unverified] or turns into GAP) -> second vetter for high-risk cards (re-checks from scratch, may remove unsupported records, resolves). Medicine entries: two independent vetters before merge, then all tests.
+
+## Web rules
+Approved main domains only: cards/approved_sites.txt (owner approves via paste-back URL boxes; give all approvals in one box). Fetch rule: WebSearch first, then fetch the URL exactly as returned (never type or edit a URL). Never curl. Search budget: about 200 WebSearches per owner message, shared by all agents.
+
+## Owner preferences that apply here
+Lean reports; list tasks being started; time estimate before anything over 10 minutes; end every message with pending alerts; very specific steps for setup (walk through live); flag chosen numbers and whether a design of experiment would help; retype instructions rather than refer back; push quick changes without asking; time tracker TIME.md lives in nfmaxfield-cmd/tower-defense-rpg.
+
+## Status
+See RESUME.md.

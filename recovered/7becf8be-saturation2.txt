@@ -1,0 +1,167 @@
+Saturation test round 5 (final, strict rule): 150 new scenarios checked against current.psv (757 rows), 2026-10-28
+Rule: COVERED only if a row's Subcategory or Covers text names the problem or its obvious category. Broad rows (K014 Common illnesses, K015 Chronic disease, K147 Animal first aid and disease, K408 all subjects) count only when the condition belongs squarely to an area they list.
+None of the round 3 (scen_stats.txt) or round 4 (saturation.txt) scenarios, or close variants, are reused.
+Classes: N = narrow (a specific item inside an existing subcategory that Wikipedia or WikiMed would answer); S = structural (a whole area of knowledge missing).
+
+GAP (N): [Medical-adult] Logger with a thrombosed, bleeding hemorrhoid after weeks of heavy lifting and constipation -> anorectal problems: hemorrhoids (incl. thrombosed excision), fissure, pilonidal abscess, rectal prolapse (K014 says "digestive" only; K016 names abscesses and foreign bodies)
+GAP (N): [Medical-adult] Father of five wants a vasectomy so the family stops growing once stocked contraception is gone -> permanent contraception: no-scalpel vasectomy, tubal ligation, consent, aftercare (K039/K041 cover reversible methods only; K029 does not list sterilization)
+COVERED: [Medical-adult] Barbed-wire scratch turns into red, hot cellulitis climbing the shin -> K020, K002, K050
+GAP (N): [Medical-adult] Man laid up three weeks with a broken ankle gets a swollen calf, then sudden breathlessness -> deep vein thrombosis and pulmonary embolism: risk in bed rest, recognition, prevention by mobilisation, what can be done without anticoagulants (K017 and K012 do not name it)
+COVERED: [Medical-adult] Sudden painful red eye, halos round the lamp and vomiting (acute angle-closure glaucoma) -> K611, K031
+COVERED: [Medical-adult] Sciatica down one leg, now the foot is slapping (foot drop) -> K607, K022
+COVERED: [Medical-adult] Jaundice and dark urine three weeks after eating at a neighbour's sick household (hepatitis A) -> K072, K068
+COVERED: [Medical-adult] Woman with migraines that put her in a dark room for two days every month -> K025, K052
+COVERED: [Medical-child] Toddler swallowed a button battery from a salvaged remote -> K016, K521
+COVERED: [Medical-child] Six-year-old pushed a bead high up one nostril -> K016, K034
+COVERED: [Medical-child] Twelve-year-old with sudden severe testicle pain after a fall from a fence (torsion) -> K024, K012
+GAP (N): [Medical-child] Four-week-old with projectile vomiting after every feed and losing weight (pyloric stenosis) -> paediatric surgical emergencies: pyloric stenosis, infant hernias, undescended testis, intussusception reduction (K029 lists adult operations; K037 newborn care)
+COVERED: [Medical-child] Ten-year-old drinking constantly, losing weight, now drowsy with fruity breath (first-onset diabetes) -> K012, K055, K421
+GAP (S): [Medical-child] Seven-year-old stutters so badly he stops talking at lessons; a stroke survivor in the next house cannot find words -> speech and language therapy: stuttering, articulation delay, language delay, post-stroke aphasia and swallowing therapy (K429 lists autism, ADHD, dyslexia; K438 stroke recovery does not name speech)
+COVERED: [Medical-child] Recurrent ear infections leave a child with glue ear and falling behind -> K034, K612
+COVERED: [Medical-child] Impetigo crusts spreading between siblings -> K020, K321
+COVERED: [Medical-elder] Elder's pacemaker battery indicator shows end of life; no replacement possible -> K559, K015, K441
+GAP (N): [Medical-elder] Elder with a colostomy has twenty bags left -> ostomy and stoma care: bag supply stretching, washable and improvised appliances, skin protection, irrigation, blockage and prolapse signs (K017 names catheters only)
+COVERED: [Medical-elder] Elder with Parkinson's disease, levodopa down to two months -> K025, K055
+GAP (N): [Medical-elder] 70-year-old woman has lost three inches of height and broke a wrist in a minor fall (osteoporosis) -> osteoporosis: calcium and vitamin D from homestead food, weight-bearing work, fall-fracture risk (K607 and K082 do not name it)
+COVERED: [Medical-elder] Elder incontinent at night with skin breaking down -> K017, K776
+GAP (N): [Medical-elder] Retired miner breathless every winter, inhalers gone (COPD) -> COPD management: pursed-lip breathing, exacerbation care, inhaler stretching and spacers, oxygen rationing (K015 lists asthma; K571 covers oxygen only)
+COVERED: [Medical-elder] Daughter-in-law finds the grandfather bruised and underfed by his son -> K066, K458
+GAP (N): [Medical-elder] Elder with swollen ankles, itching and falling urine output (chronic kidney failure, no dialysis) -> chronic kidney disease conservative care: fluid, salt, potassium and protein limits, drugs to stop or reduce, end-stage comfort (K559 mentions dialysis power only)
+GAP (N): [Medical-pregnancy] Fundus measuring large at 30 weeks, sugar on a salvaged urine strip (gestational diabetes) -> gestational diabetes: screening without labs, diet control, big-baby birth planning, newborn low blood sugar (K042 lists other emergencies)
+COVERED: [Medical-pregnancy] Baby lying sideways (transverse) at 37 weeks -> K036, K035
+COVERED: [Medical-pregnancy] Head delivered, then the shoulders stick (shoulder dystocia) -> K036
+COVERED: [Medical-pregnancy] Placenta still not out an hour after birth -> K036, K043
+COVERED: [Medical-pregnancy] Fever, flank pain and burning urine at 26 weeks -> K035, K576, K050
+GAP (N): [Medical-pregnancy] Mother at 42 weeks, baby still not coming; no oxytocin -> post-term pregnancy and labour induction: dating, risks of waiting, membrane sweep, misoprostol dosing from stock, evidence on home methods (K036 covers delivery and complications only)
+COVERED: [Medical-pregnancy] Labour stalled 20 hours with the head not descending (obstructed labour) -> K036, K029, K776
+COVERED: [Medical-pregnancy] Pregnant woman exposed to chickenpox at 20 weeks -> K523, K047, K576
+COVERED: [Animals] Goats strip a salvaged rhododendron hedge and start vomiting -> K170, K147
+COVERED: [Animals] Pigs with diamond-shaped red skin patches and high fever (erysipelas) -> K578, K135
+COVERED: [Animals] Electric shears dead; 30 sheep to shear with hand blades -> K133, K286
+COVERED: [Animals] Old horse quidding hay and losing condition (sharp teeth points) -> K149, K382
+COVERED: [Animals] Hens with crusted, lifted leg scales and lice in the vent feathers -> K149, K132
+GAP (N): [Animals] Only bull in the district dies; three families' cows need breeding -> artificial insemination and heat detection: semen collection, extending and short-term storage without liquid nitrogen, timing, technique for cattle, goats, pigs (K139 is breeding and genetics in general)
+COVERED: [Animals] Turkeys sharing range with chickens die of blackhead -> K132, K562, K147
+COVERED: [Animals] Pony on spring grass stands rocked back on its heels (laminitis) -> K149, K140
+COVERED: [Animals] Pond fish gasping at the surface on a hot, still August dawn -> K156, K640
+COVERED: [Crops-food] Corn rootworm destroys the third straight year of corn on one field -> K109, K111
+COVERED: [Crops-food] Squash vine borer kills every vine in July -> K109, K634
+COVERED: [Crops-food] White rot found in the garlic bed -> K110, K618, K621
+COVERED: [Crops-food] Hard cider keeps turning to vinegar in the barrel -> K186, K175
+GAP (N): [Crops-food] Soybeans grow well but nobody knows how to make tofu, soy milk or tempeh -> soybean processing: soaking and cooking off trypsin inhibitors, soy milk, tofu coagulants (nigari, gypsum, vinegar), tempeh and miso cultures (K108 grows beans; K185 cooks staples)
+COVERED: [Crops-food] Rendered lard smells rancid by April -> K190, K180
+COVERED: [Crops-food] Hulled oats needed for porridge; the crop is a hulled variety -> K113, K183
+COVERED: [Crops-food] Sweet potatoes rotting in storage because they were not cured -> K176, K618, K180
+GAP (N): [Crops-food] Rain at harvest makes the wheat sprout in the stook; the flour bakes into gummy bread -> weather-damaged grain: pre-harvest sprouting, hand sprout and falling-number tests, blending, using damaged grain for feed or malt (K113, K183, K524 do not name it)
+COVERED: [Water] Cistern water tastes of bird droppings; no first-flush diverter -> K092, K091
+COVERED: [Water] Old well casing corroding, sand coming up with the water -> K089
+COVERED: [Water] Where to dig a new hand well relative to the outhouse and barnyard -> K075, K089, K319
+COVERED: [Water] 1930s copper plumbing with lead solder; first-draw water -> K079, K095
+COVERED: [Water] Snowmelt ditch shared by five families; who gets water in July -> K452, K533, K093
+COVERED: [Water] Salvaged plastic tank may once have held fuel -> K683, K482
+COVERED: [Water] Harvest gathering of 60 needs safe drinking water for a week -> K080, K091, K314
+COVERED: [Water] Neighbour insists on water witching; where should the well actually go -> K088
+COVERED: [Weather-disaster] Haboob dust wall blinds the fields and buries seedlings -> K345, K347
+COVERED: [Weather-disaster] Strong local earthquake on the coast; is a tsunami coming -> K347, K351
+COVERED: [Weather-disaster] Sinkhole opens in the pasture near the barn -> K352
+COVERED: [Weather-disaster] Lightning strikes a haying crew member -> K004, K007
+COVERED: [Weather-disaster] Heavy wet snow cracks a pole-barn truss -> K206, K564, K772
+COVERED: [Weather-disaster] After a wildfire, dead standing trees over the lane and bare slopes -> K271, K352, K117
+COVERED: [Weather-disaster] Three inches of volcanic ash on roofs and pastures -> K347, K345
+COVERED: [Weather-disaster] Hundred-year flood moves the creek channel across the bottom field -> K117, K355, K203
+COVERED: [Buildings] Building a smokehouse that will not burn down -> K174, K202, K654
+COVERED: [Buildings] Cabin floor bounces and sags between joists -> K591, K646
+COVERED: [Buildings] Building a safe stair to the loft -> K591
+COVERED: [Buildings] Foundation cracking in expansive clay -> K209, K195
+COVERED: [Buildings] Running a stovepipe through a metal roof -> K213, K654
+GAP (N): [Buildings] Hand-digging a 7 ft cellar hole; the clay wall slumps in -> excavation and trench safety: soil type, sloping and benching, shoring, spoil placement, cave-in rescue (K517/K519 cover other farm hazards; K564 shores damaged buildings)
+COVERED: [Buildings] Designing roof trusses from salvaged 2x4s -> K591, K195
+GAP (N): [Buildings] House on the floodplain flooded twice; family wants to raise it -> flood-resistant building: elevating on piers, flood vents, flood-tolerant materials, siting above flood marks (K196 lists snow, frost, hurricane, earthquake, moisture)
+COVERED: [Energy-machines] Chainsaw bar oil runs out -> K537, K243
+COVERED: [Energy-machines] Lithium bank's BMS shuts off every cold morning -> K238, K246, K221
+GAP (N): [Energy-machines] Shop air compressor dies; tyres, sprayer and air tools depend on it -> air compressors and pneumatics: compressor repair, reed valves and pressure switches, tank inspection, hand and foot pumps (K243, K245, K587 do not name them)
+COVERED: [Energy-machines] Building a pole or treadle lathe for turning handles -> K228, K270
+COVERED: [Energy-machines] Water-wheel shaft bearing seized -> K247, K228
+COVERED: [Energy-machines] Converting a gasoline engine to run on home-made alcohol -> K227, K317
+COVERED: [Energy-machines] Pulling fuel from a gas station's underground tanks with no power -> K481, K536
+COVERED: [Energy-machines] Grid-tie microinverters stop working when the grid is gone -> K220, K238, K584
+COVERED: [Materials-making] Rope from nettle stalks -> K492, K290
+COVERED: [Materials-making] Casein glue for furniture joints -> K502
+COVERED: [Materials-making] Charcoal for the forge from scrap wood -> K306, K316
+COVERED: [Materials-making] Tanning a cowhide thick enough for boot soles -> K293, K288
+COVERED: [Materials-making] Linseed oil and paint for the barn -> K310, K187
+COVERED: [Materials-making] Plaster of Paris for fracture casts -> K028, K305
+COVERED: [Materials-making] Casting a replacement grate for the cast-iron stove -> K258, K260
+COVERED: [Materials-making] Felting a wool hat -> K287
+COVERED: [Security-social] One member keeps stealing from the common stores -> K458, K449
+COVERED: [Security-social] Rumours of raiders cause false alarms every night -> K674, K340
+COVERED: [Security-social] Children's fight between two families turns into a feud -> K450, K533
+COVERED: [Security-social] Two adults cannot keep up a night watch and still farm -> K340, K649
+COVERED: [Security-social] A newcomer is known to have abused children before -> K428, K459, K458
+COVERED: [Security-social] Drunk man threatening guests at the harvest dance -> K324, K062
+COVERED: [Security-social] Injured stranger asks for shelter; he may be a scout -> K677, K459, K600
+COVERED: [Security-social] A checkpoint now blocks the only road to the trade town -> K569, K533
+COVERED: [Trade-community] Fair rate for a day of blacksmithing versus a day of field work -> K461, K462
+COVERED: [Trade-community] Trader pays in "silver" coins of doubtful metal -> K668, K265
+COVERED: [Trade-community] Funding a shared school building and teacher -> K673, K462
+COVERED: [Trade-community] Family that borrowed 10 bushels from the grain bank had a failed harvest -> K669, K463
+COVERED: [Trade-community] Organising a 200-mile trade caravan -> K456, K387, K461
+COVERED: [Trade-community] Trading across the Canada-US line: units and law differ -> K732, K740, K533
+COVERED: [Trade-community] Setting up a cooperative cannery with shared canners -> K463, K173
+GAP (N): [Trade-community] Buying a horse and a milk cow from strangers; no one can judge age, soundness or yield -> livestock appraisal: ageing by teeth, soundness and lameness checks, conformation, udder and milk-yield judging, trader tricks (K562 covers disease quarantine only)
+COVERED: [Education] Teen wants to learn surveying -> K373, K543
+COVERED: [Education] Children ask how the grid, internet and cities worked -> K403, K402, K469
+COVERED: [Education] Teaching a deaf child to read -> K434, K407
+COVERED: [Education] Setting up a safe school chemistry lab -> K544, K312
+COVERED: [Education] Teaching first aid to every 12-year-old -> K430, K412
+COVERED: [Education] Gifted teen has outrun the math books and needs calculus -> K547, K543
+COVERED: [Education] Adults want Spanish evening classes for trade -> K415, K663, K658
+COVERED: [Education] Children want to make and learn instruments -> K471
+COVERED: [Death-legacy] Dying man owns a share in a co-op mill and wants a will -> K445, K463
+GAP (N): [Death-legacy] The library keeper dies; the laptops and encrypted drives are locked by passwords only he knew -> credential and key escrow: sealed password records, recovery keys, two-person access, testing access each year (K391 backups, K513 succession do not name it)
+COVERED: [Death-legacy] Only the dead woman knew where the dispersed caches were -> K779, K513
+COVERED: [Death-legacy] Child asks to see the grandmother's body -> K427, K442
+COVERED: [Death-legacy] Family wants to bury near the house; the well is 60 ft away -> K443, K464
+COVERED: [Death-legacy] Terminally ill adult asks for help to die -> K437, K441, K676
+COVERED: [Death-legacy] Recording an elder's account of the collapse years -> K514, K469
+COVERED: [Death-legacy] Widow left with debts to three families -> K669, K445
+COVERED: [Region-PNW] Constant winter rain rots fence posts and hay-barn sills in five years -> K197, K592, K310
+COVERED: [Region-PNW] Summer mussels cause tingling lips and numb hands (paralytic shellfish poisoning) -> K157, K158
+COVERED: [Region-California] Valley fever after digging a cellar in the Central Valley -> K074
+GAP (N): [Region-California] Coastal summer drought but daily fog -> fog harvesting: mesh fog collectors, siting, yield expectations (K092 covers rain only)
+COVERED: [Region-Desert SW] Hantavirus risk sweeping out a mouse-filled shed -> K071, K506
+COVERED: [Region-Desert SW] Growing tepary beans on monsoon floodwater (ak-chin farming) -> K757, K114, K099
+COVERED: [Region-Great Basin] Good pinyon year: gathering, roasting and storing pine nuts -> K756, K625
+COVERED: [Region-Great Basin] White alkali crust on the irrigated field -> K116
+COVERED: [Region-Rockies] Elk herd raiding the haystack every night in February -> K119, K137
+GAP (S): [Region-Rockies] Mountain pine beetle has killed most of the woodlot -> forest health: bark beetles, emerald ash borer, blister rust, chestnut and beech diseases, sanitation cutting, salvage of beetle-kill timber (K266 woodlot management and K110 crop disease do not name tree pests)
+GAP (N): [Region-N. Plains/Prairies] Taking over a neighbour's bison herd -> bison husbandry: fencing, handling facilities, temperament, range needs, harvest (K134 is cattle; K164 treats bison as dangerous wildlife)
+COVERED: [Region-N. Plains/Prairies] Wagon mired in gumbo clay roads at spring thaw -> K203, K251
+COVERED: [Region-S. Plains] Ogallala irrigation well dropping every year -> K098, K093, K088
+COVERED: [Region-S. Plains] Week of ice storm in a house built for heat -> K529, K196
+COVERED: [Region-Great Lakes] Early-season ice fishing shanty on doubtful ice -> K155, K357
+COVERED: [Region-Great Lakes] Autumn gale while rowing supplies to an island -> K386, K376
+COVERED: [Region-Northeast/Maritimes] Lyme disease in three household members -> K071, K050
+COVERED: [Region-Northeast/Maritimes] Frost heave throws new stones into the fields; stone walls to rebuild -> K487, K117
+COVERED: [Region-Appalachia] Ginseng poachers on the woodland patch -> K606, K458
+COVERED: [Region-Appalachia] Farming a 30% slope -> K117
+COVERED: [Region-Southeast/Gulf] Riding out hurricane season in a mobile home -> K196, K347, K351
+COVERED: [Region-Southeast/Gulf] Barefoot children anaemic with hookworm -> K075, K082
+COVERED: [Region-Boreal] Thawing permafrost tilts the cabin -> K198
+COVERED: [Region-Boreal] Wolf pack following the trapline and dog team -> K163, K164, K161
+COVERED: [Region-Arctic] Snowmobile breaks down 60 miles from the village -> K243, K246, K357
+COVERED: [Region-Arctic] Caribou herd does not come through this autumn -> K165, K532
+COVERED: [Region-Tropical islands] Leptospirosis after wading in flooded taro patches -> K355, K522
+COVERED: [Region-Tropical islands] Salt spray destroys solar mounts and corrodes the inverter -> K768, K281
+
+TOTALS
+Scenarios: 150 (medical 32 = 8 each adult/child/elder/pregnancy; animals 9; crops-food 9; water 8; weather-disaster 8; buildings 8; energy-machines 8; materials-making 8; security-social 8; trade-community 8; education 8; death-legacy 8; regions 28 = 2 x 14)
+Covered: 128
+Gaps: 22
+Gap rate: 14.7%
+Narrow gaps: 20 (91%) - hemorrhoids, sterilization, DVT/PE, infant surgery, ostomy, osteoporosis, COPD, kidney disease, gestational diabetes, post-term induction, artificial insemination, soy processing, sprouted grain, trench safety, flood-resistant building, air compressors, livestock appraisal, password escrow, fog harvesting, bison
+Structural gaps: 2 (9%) - speech and language therapy; forest health (tree pests and diseases)
+By area: medical 11 of 32 (34%; elder care worst at 4 of 8); all other topic areas 8 of 88 (9%); regions 3 of 28 (11%). Water, weather, materials, security and education had no gaps.
+Comparison: round 4 was 7.3% under a looser rule (broad rows accepted). The rise to 14.7% comes from the stricter rule, mostly in medicine, where K014/K015 no longer count for named conditions.
+Conclusion: the list is saturated at the structural level (2 structural gaps in 150). Nearly all remaining gaps are named conditions or techniques that WikiMed, Wikipedia or a single manual already answer, so adding a general medical reference and encyclopedia matters more than adding further rows.
+New rows: add_r5.psv, 19 rows for the 22 gaps (COPD, kidney disease and osteoporosis share one row; gestational diabetes and post-term induction share one).
