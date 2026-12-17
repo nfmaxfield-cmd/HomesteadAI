@@ -22,3 +22,10 @@ Append one line per card to cards/<batch>/writer_log.psv: ID|records|main source
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01SeLcg2StFEYaroRb5RhRb5
+
+## First vetter job
+- You did not write these cards. Re-open every cited source and check every number, STOP/DONT/DECIDE and quote. Never delete a record: mark it `[unsupported: reason]` or `[unverified: reason]`, or turn it into a GAP. Fix wrong numbers/wording to what the source prints (log each fix).
+- Check every "stricter" choice compares the SAME use and quantity. Check Tier 3 is never sole support. Split records over about 300 characters.
+- Old card IDs (K###) in SEE lines are dead links: replace with H### ids from cards/batchR1_input.psv or planning/master_list.psv where the topic exists, otherwise name the topic in words.
+- Set line-1 status (weakest critical fact: Verified only with two agreeing Tier 1/2 sources you opened). Add `VET | first <date> | ...` records listing what you checked and changed. List dangers the second vetter should add.
+- Log one line per card to cards/<batch>/vetting_<group>.psv: ID|status|claims checked|errors found|errors fixed|first|note. Backups of cards before editing go under /home/claude/scratch/<batch>_v1/.

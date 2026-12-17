@@ -1,0 +1,1157 @@
+[
+ {
+  "id": "amoxicillin_mild",
+  "name": "Amoxicillin",
+  "alternative_names": [
+   "amoxycillin",
+   "Amoxil",
+   "Alphamox"
+  ],
+  "route": "oral",
+  "indication": "mild infections: upper respiratory, urinary and skin infections (label wording)",
+  "dose_mg_per_kg": [
+   8.333,
+   8.333
+  ],
+  "frequency": "every 8 hours (25 mg/kg/day split into 3 doses)",
+  "max_single_dose_mg": null,
+  "max_daily_mg": 6000,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": 20,
+  "newborn_ok": false,
+  "adult_dose_mg": 250,
+  "adult_dose": "250 mg every 8 hours",
+  "fixed_dose": null,
+  "duration": null,
+  "strengths": [
+   "125 mg/5 mL suspension",
+   "250 mg/5 mL suspension"
+  ],
+  "contraindications": [
+   "Previous severe immediate allergy (anaphylaxis) to a penicillin, cephalosporin or other beta-lactam (Medsafe 4.3)"
+  ],
+  "warnings": [
+   "Per-kg dose is from the label's under-20 kg band; heavier children: no per-kg figure on this label (see field_notes)."
+  ],
+  "seek_help": [
+   "Swelling of face/lips, wheeze or widespread rash after a dose: stop and get help."
+  ],
+  "sources": [
+   {
+    "source": "Medsafe NZ data sheet, Alphamox suspension (rev. 12 Aug 2024)",
+    "url": "https://www.Medsafe.govt.nz/profs/Datasheet/a/Alphamoxsusp.pdf",
+    "quote": "Adults: 250 mg every 8 hours. / 25 mg/kg/day in equally divided doses every 8 hours. / maximum recommended oral dose is 6 g daily [paraphrase]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single Tier 1 source -> Provisional.",
+   "max_weight_kg 20 is the label's 'children under 20 kg' band edge; above 20 kg the label gives the adult dose. Calculator should switch to adult_dose above 20 kg (writer adaptation).",
+   "dose_mg_per_kg 8.33 = 25/3, writer arithmetic from 25 mg/kg/day.",
+   "FDA/DailyMed and MSF not approved; logged in needs_approval.txt."
+  ]
+ },
+ {
+  "id": "amoxicillin_severe",
+  "name": "Amoxicillin",
+  "alternative_names": [
+   "amoxycillin"
+  ],
+  "route": "oral",
+  "indication": "pneumonia and severe infections (lower respiratory tract)",
+  "dose_mg_per_kg": [
+   16.667,
+   16.667
+  ],
+  "frequency": "every 8 hours (50 mg/kg/day split into 3 doses)",
+  "max_single_dose_mg": null,
+  "max_daily_mg": 6000,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": 20,
+  "newborn_ok": false,
+  "adult_dose_mg": 500,
+  "adult_dose": "500 mg every 8 hours",
+  "fixed_dose": null,
+  "duration": null,
+  "strengths": [
+   "125 mg/5 mL",
+   "250 mg/5 mL suspension"
+  ],
+  "contraindications": [
+   "Previous severe immediate allergy (anaphylaxis) to a penicillin, cephalosporin or other beta-lactam (Medsafe 4.3)"
+  ],
+  "warnings": [
+   "Sources disagree: Medsafe label 50 mg/kg/day vs Solomon Islands manual 80 mg/kg/day (40 mg/kg twice daily). Both shown."
+  ],
+  "seek_help": [
+   "Infant <1 yr: breathing rate >70/min, grunting, pauses in breathing, feeding < 2/3 normal. Child >1 yr: breathing rate >50/min, grunting, dehydration. Blue lips. (HSE pneumonia guideline red flags, v2.0 Jun 2026; not a dose source)"
+  ],
+  "sources": [
+   {
+    "source": "Medsafe NZ data sheet, Alphamox suspension (rev. 12 Aug 2024)",
+    "url": "https://www.Medsafe.govt.nz/profs/Datasheet/a/Alphamoxsusp.pdf",
+    "quote": "Lower respiratory tract infections: Adults: 500 mg every 8 hours ... children under 20 kg 50 mg/kg/day divided every 8 hours [paraphrase]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed. 2017 (hosted by UNICEF Pacific)",
+    "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+    "quote": "Amoxycillin 40mg/kg (max 1g) orally every 12 hours for 7 days (p.88, mild pneumonia)",
+    "tier": 2,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use (pneumonia): Medsafe 50 mg/kg/day in 3 doses, max 6 g/day; Solomon Islands STM 40 mg/kg every 12 h (80 mg/kg/day), max 1 g per dose, 7 days. Main = lower (stricter) Medsafe dose per owner rule; STM shown as alternative with its own limit."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "Solomon Islands STM pneumonia dose",
+    "when": "mild pneumonia in children",
+    "dose_mg_per_kg": [
+     40,
+     40
+    ],
+    "frequency": "every 12 hours",
+    "max_single_dose_mg": 1000,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "7 days",
+    "fixed_dose": null,
+    "source_url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+    "quote": "Amoxycillin 40mg/kg (max 1g) orally every 12 hours for 7 days",
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": true
+   }
+  ],
+  "field_notes": [
+   "Single Tier 1 source for main -> Provisional.",
+   "max_weight_kg 20 = label band edge (above: adult dose); STM alternative has no upper weight band so covers_outside_main=true.",
+   "Owner decision may be wanted: main 50 vs 80 mg/kg/day (lower dose could under-treat)."
+  ]
+ },
+ {
+  "id": "amoxicillin_ear",
+  "name": "Amoxicillin",
+  "alternative_names": [
+   "amoxycillin"
+  ],
+  "route": "oral",
+  "indication": "ear infection (acute otitis media) in children",
+  "dose_mg_per_kg": [
+   40,
+   40
+  ],
+  "frequency": "every 12 hours",
+  "max_single_dose_mg": 1000,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "5 days (14 days if eardrum perforated)",
+  "strengths": [
+   "125 mg/5 mL",
+   "250 mg/5 mL suspension"
+  ],
+  "contraindications": [
+   "Previous severe immediate allergy (anaphylaxis) to a penicillin, cephalosporin or other beta-lactam (Medsafe 4.3)"
+  ],
+  "warnings": [
+   "Medsafe Alphamox label gives no ear-infection dose and says amoxicillin is not suitable for severe ear/nose/throat infections unless the germ is known to be susceptible."
+  ],
+  "seek_help": [
+   "No better after 72 hours: STM switches to amoxicillin-clavulanate."
+  ],
+  "sources": [
+   {
+    "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed. 2017 (hosted by UNICEF Pacific)",
+    "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+    "quote": "Without perforation, 40 mg/kg (max 1 g) orally every 12 hours for 5 days ... With perforation ... for 14 days (p.83) [paraphrase]",
+    "tier": 2,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Requested comparison FDA label vs MSF could not be made: neither site approved (logged). Single Tier 2 source -> Provisional; Tier 2 sole support must be re-checked when FDA/MSF/NICE approved."
+  ]
+ },
+ {
+  "id": "amoxicillin_clavulanate_bites",
+  "name": "Amoxicillin-clavulanate",
+  "alternative_names": [
+   "co-amoxiclav",
+   "Augmentin"
+  ],
+  "route": "oral",
+  "indication": "animal bites: GAP - no approved source names bites",
+  "dose_mg_per_kg": null,
+  "frequency": null,
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "GAP: no opened approved source gives a bite dose. See alternative (label skin and soft-tissue dose).",
+  "duration": null,
+  "strengths": [
+   "125/31.25 mg per 5 mL",
+   "250/62.5 mg per 5 mL",
+   "500/125 mg tablet"
+  ],
+  "contraindications": [
+   "Allergy to beta-lactams (penicillins, cephalosporins)",
+   "Previous Augmentin-associated jaundice/liver problems"
+  ],
+  "warnings": [
+   "Doses are expressed as amoxicillin/clavulanate (e.g. 20/5 mg/kg)."
+  ],
+  "seek_help": [
+   "Bite on hand/face/joint, deep puncture, spreading redness, fever: get help. Rabies risk is a separate decision (not covered here)."
+  ],
+  "sources": [
+   {
+    "source": "Medsafe NZ data sheet, Augmentin (v14.0, rev. 19 Nov 2025)",
+    "url": "https://www.Medsafe.govt.nz/profs/Datasheet/a/Augmentintabsusp.pdf",
+    "quote": "20/5 to 40/10 mg/kg/day given as 3 divided doses ... recommended for infections such as skin and soft tissue",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "Label skin and soft-tissue dose (bites not named; writer adaptation)",
+    "when": "child under 40 kg, skin/soft-tissue infection",
+    "dose_mg_per_kg": [
+     6.667,
+     13.333
+    ],
+    "frequency": "every 8 hours (20-40 mg/kg/day amoxicillin in 3 doses)",
+    "max_single_dose_mg": 500,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://www.Medsafe.govt.nz/profs/Datasheet/a/Augmentintabsusp.pdf",
+    "quote": "20/5 to 40/10 mg/kg/day given as 3 divided doses",
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": 40,
+    "covers_outside_main": true
+   }
+  ],
+  "field_notes": [
+   "Bite dose needs MSF/CDC/NICE (not approved). Using the skin/soft-tissue label dose for bites is a writer adaptation, labelled.",
+   "max_single_dose_mg 500 (amoxicillin part) from 'usual maximum dose of AUGMENTIN is 625mg' three times a day.",
+   "Not ranked; Provisional."
+  ]
+ },
+ {
+  "id": "amoxicillin_clavulanate_ear_sinus",
+  "name": "Amoxicillin-clavulanate",
+  "alternative_names": [
+   "co-amoxiclav",
+   "Augmentin"
+  ],
+  "route": "oral",
+  "indication": "second-line ear infection and sinusitis (children under 40 kg)",
+  "dose_mg_per_kg": [
+   13.333,
+   20.0
+  ],
+  "frequency": "every 8 hours (40-60 mg/kg/day amoxicillin in 3 doses)",
+  "max_single_dose_mg": 500,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": 40,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": "40 kg and over: one 500/125 mg tablet three times daily for severe infections ('one to two ... 625 mg tablets three times daily'); usual max 625 mg three times a day",
+  "fixed_dose": null,
+  "duration": null,
+  "strengths": [
+   "125/31.25 mg per 5 mL",
+   "250/62.5 mg per 5 mL",
+   "500/125 mg tablet"
+  ],
+  "contraindications": [
+   "Allergy to beta-lactams",
+   "Previous Augmentin-associated jaundice/liver problems"
+  ],
+  "warnings": [
+   "Label: no clinical data for doses above 40/10 mg/kg/day in children under 2 years.",
+   "Doses are amoxicillin/clavulanate."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "Medsafe NZ data sheet, Augmentin (v14.0, rev. 19 Nov 2025)",
+    "url": "https://www.Medsafe.govt.nz/profs/Datasheet/a/Augmentintabsusp.pdf",
+    "quote": "40/10 to 60/15 mg/kg/day given as 3 divided doses ... recommended for infections such as otitis media, sinusitis",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed. 2017 (hosted by UNICEF Pacific)",
+    "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+    "quote": "Amoxicillin-clavulanate 25 mg/kg every 12 hours (otitis media, no response at 72 h, p.83) [paraphrase]",
+    "tier": 2,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use (ear infection): Medsafe 40-60 mg/kg/day in 3 doses (under 2 yrs no data above 40/day) vs STM 25 mg/kg every 12 h (50 mg/kg/day). Main = Medsafe range (its low end is lower)."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "STM ear-infection second line",
+    "when": "otitis media not better after 72 h on amoxicillin",
+    "dose_mg_per_kg": [
+     25,
+     25
+    ],
+    "frequency": "every 12 hours",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+    "quote": "switch to amoxicillin-clavulanate 25 mg/kg every 12 hours [paraphrase]",
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "max_weight_kg 40 per label 'Children under 40 kg'.",
+   "Under-2 cap at 40 mg/kg/day is a label caution, not encoded as a field: calculator should show warning (writer).",
+   "Provisional: one Tier 1 + one Tier 2 that differ."
+  ]
+ },
+ {
+  "id": "cefalexin_skin",
+  "name": "Cefalexin",
+  "alternative_names": [
+   "cephalexin",
+   "Keflex"
+  ],
+  "route": "oral",
+  "indication": "skin infection (impetigo, cellulitis, skin-structure)",
+  "dose_mg_per_kg": [
+   12.5,
+   25.0
+  ],
+  "frequency": "every 12 hours (label allows 12-hourly for skin infections; 25-50 mg/kg/day)",
+  "max_single_dose_mg": null,
+  "max_daily_mg": 4000,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 500,
+  "adult_dose": "over 15 years: 500 mg every 12 hours (skin)",
+  "fixed_dose": null,
+  "duration": null,
+  "strengths": [
+   "125 mg/5 mL",
+   "250 mg/5 mL suspension",
+   "250 mg and 500 mg capsules (HSE)"
+  ],
+  "contraindications": [
+   "Previous major allergy/anaphylaxis to a cephalosporin or penicillin"
+  ],
+  "warnings": [
+   "Severe infections: label says dose may be doubled (no child max given). HSE maximum: 17 mg/kg per dose 3 times daily."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "Medsafe NZ data sheet, cefalexin suspension (rev. 19 Jul 2024)",
+    "url": "https://www.medsafe.govt.nz/Profs/datasheet/c/cefalexinsusp.pdf",
+    "quote": "The usual recommended daily dosage for children is 25 to 50 mg/kg in divided doses. / The adult dosage ranges from 1 to 4 g daily",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "HSE Ireland paediatric dosing table, cefalexin (date not on page)",
+    "url": "https://www.hse.ie/eng/services/list/2/gp/antibiotic-prescribing/prescribing-for-children/prescribing-files/cefalexin.pdf",
+    "quote": "17mg/kg/per dose to be given 3 times daily (maximum, ages 1 month-11 years)",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "HSE table (no indication stated) caps at 17 mg/kg per dose 3 times daily (~51 mg/kg/day); 12-17 yrs 500 mg 3 times daily, max 1 g 4 times daily. Medsafe adult max 4 g/day. Limits shown both."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "HSE age-band dosing",
+    "when": "1 month-11 years",
+    "dose_mg_per_kg": null,
+    "frequency": "3 times daily",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "1-11 months 75-125 mg; 1-4 yrs 125 mg; 5-11 yrs 250 mg per dose 3 times daily; max 17 mg/kg/dose",
+    "source_url": "https://www.hse.ie/eng/services/list/2/gp/antibiotic-prescribing/prescribing-for-children/prescribing-files/cefalexin.pdf",
+    "quote": "17mg/kg/per dose to be given 3 times daily",
+    "min_age_years": 0.083,
+    "max_age_years": 11,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "HSE page gives no indication and no date -> cannot count as agreeing source for skin use. Provisional.",
+   "Beta-haemolytic strep: label says at least 10 days."
+  ]
+ },
+ {
+  "id": "doxycycline_general",
+  "name": "Doxycycline",
+  "alternative_names": [
+   "Vibramycin",
+   "Doxine"
+  ],
+  "route": "oral",
+  "indication": "leptospirosis and rickettsial infections: general doxycycline dosing (neither disease dose is named on opened labels)",
+  "dose_mg_per_kg": [
+   2,
+   2
+  ],
+  "frequency": "day 1: 4 mg/kg; then 2 mg/kg once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": 200,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": 50,
+  "newborn_ok": false,
+  "adult_dose_mg": 100,
+  "adult_dose": "200 mg on day 1, then 100 mg/day; severe: 200 mg daily throughout",
+  "fixed_dose": null,
+  "duration": null,
+  "strengths": [
+   "100 mg tablet",
+   "50 mg capsules/tablets (HSE)"
+  ],
+  "contraindications": [
+   "Children under 12 (Medsafe) - US label/HSE allow from 8 (see alternative)",
+   "Pregnancy",
+   "Breastfeeding",
+   "Allergy to any tetracycline",
+   "With oral retinoids or vitamin A"
+  ],
+  "warnings": [
+   "Permanent tooth discolouration if given while teeth develop (both labels).",
+   "Do not combine with vitamin A or oral retinoids (Medsafe contraindication).",
+   "HSE: separate from antacids/mineral products by at least 3 hours (pneumonia guideline)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "Medsafe NZ data sheet, Doxine tablets (rev. 5 May 2026)",
+    "url": "https://www.medsafe.govt.nz/Profs/DataSheet/d/Doxinetab.pdf",
+    "quote": "4 mg/kg on day 1, then 2 mg/kg daily (under 50 kg) / contraindicated 'Children under 12 years of age' [paraphrase+quote]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "Pfizer US prescribing information, Vibramycin (rev. 12/2024)",
+    "url": "https://pfizermedicalinformation.com/vibramycin",
+    "quote": "4.4 mg/kg of body weight divided into two doses on the first day of treatment, then 2.2 mg/kg daily [paraphrase]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "HSE Ireland Doxycycline Paediatric Dosing Table v3.0 (reviewed Jun 2026)",
+    "url": "https://assets.hse.ie/media/documents/Doxycycline_Paediatric_Dosing_Table.pdf",
+    "quote": "Day 1 4.4 mg/kg/day, from day 2 2.2 mg/kg/day, in 1-2 divided doses (ages 8-11, under 45 kg) [paraphrase]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Minimum age: Medsafe NZ 12 yrs vs US label and HSE 8 yrs. Dose: Medsafe 4 then 2 mg/kg (<50 kg) vs US/HSE 4.4 then 2.2 mg/kg (<45 kg). Main = stricter Medsafe; US/HSE shown as alternative."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "US label / HSE (from age 8)",
+    "when": "children over 8, under 45 kg",
+    "dose_mg_per_kg": [
+     2.2,
+     2.2
+    ],
+    "frequency": "day 1: 4.4 mg/kg in 2 doses; then 2.2 mg/kg daily (severe: 2.2 mg/kg every 12 h)",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://pfizermedicalinformation.com/vibramycin",
+    "quote": "4.4 mg/kg of body weight divided into two doses on the first day ... [paraphrase]",
+    "min_age_years": 8,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": 45,
+    "covers_outside_main": true
+   }
+  ],
+  "field_notes": [
+   "US label and HSE (two Tier 1) agree on the alternative; main has one source -> Provisional.",
+   "Leptospirosis not named on any opened page; rickettsiae named as susceptible (Medsafe 5.1, US indications) without a disease-specific dose.",
+   "max_daily_mg 200 from Medsafe severe '200 mg daily'."
+  ]
+ },
+ {
+  "id": "doxycycline_tickborne",
+  "name": "Doxycycline",
+  "alternative_names": [
+   "Vibramycin"
+  ],
+  "route": "oral",
+  "indication": "tick-borne illness incl. Rocky Mountain spotted fever (any age, severe/life-threatening)",
+  "dose_mg_per_kg": [
+   2.2,
+   2.2
+  ],
+  "frequency": "every 12 hours",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": 45,
+  "newborn_ok": false,
+  "adult_dose_mg": 100,
+  "adult_dose": "45 kg or more: adult dose, 100 mg every 12 hours (severe)",
+  "fixed_dose": null,
+  "duration": null,
+  "strengths": [],
+  "contraindications": [
+   "Allergy to any tetracycline"
+  ],
+  "warnings": [
+   "Permanent tooth discolouration if given while teeth develop (both labels).",
+   "Do not combine with vitamin A or oral retinoids (Medsafe contraindication).",
+   "HSE: separate from antacids/mineral products by at least 3 hours (pneumonia guideline).",
+   "Under 8 only because RMSF can kill: US label allows use 'only when the potential benefits' outweigh risks in severe or life-threatening conditions."
+  ],
+  "seek_help": [
+   "Fever, headache, rash after a tick bite: start promptly and get help."
+  ],
+  "sources": [
+   {
+    "source": "Pfizer US prescribing information, Vibramycin (rev. 12/2024)",
+    "url": "https://pfizermedicalinformation.com/vibramycin",
+    "quote": "the recommended dosage is 2.2 mg/kg of body weight administered every 12 hours / Use doxycycline in pediatric patients 8 years of age or less only when the potential benefits ... (e.g., anthrax, Rocky Mountain spotted fever)",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Medsafe NZ label contraindicates under 12; US label allows any age for RMSF. Different stance on same drug; this entry follows the US label for this use only."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "CDC (any age, RMSF) not approved - logged. Single source -> Provisional.",
+   "min_age_years 0 and newborn_ok false are writer choices: the label sets no lower age; no source on newborns was read. Duration not stated on opened page."
+  ]
+ },
+ {
+  "id": "metronidazole_anaerobic",
+  "name": "Metronidazole",
+  "alternative_names": [
+   "Flagyl"
+  ],
+  "route": "oral",
+  "indication": "anaerobic infections (established)",
+  "dose_mg_per_kg": [
+   7.5,
+   7.5
+  ],
+  "frequency": "every 8 hours",
+  "max_single_dose_mg": 400,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 400,
+  "adult_dose": "800 mg first dose, then 400 mg every 8 hours",
+  "fixed_dose": null,
+  "duration": null,
+  "strengths": [
+   "200 mg/5 mL suspension",
+   "500 mg suppository"
+  ],
+  "contraindications": [
+   "Blood disorders",
+   "Active central nervous system disease",
+   "Allergy to imidazoles",
+   "Cockayne syndrome"
+  ],
+  "warnings": [
+   "No alcohol during treatment and for at least a day after."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "Medsafe NZ data sheet, Flagyl/Flagyl-S (rev. 27 Oct 2025)",
+    "url": "https://www.medsafe.govt.nz/profs/Datasheet/f/Flagylsuppossusp.pdf",
+    "quote": "Established infection, children: \"7.5 mg/kg 8-hourly.\" Adults: \"800 mg followed by 400 mg 8-hourly.\"",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "max_single_dose_mg 400 is a writer choice (= adult maintenance dose); label gives no child max. Single source -> Provisional."
+  ]
+ },
+ {
+  "id": "metronidazole_giardia",
+  "name": "Metronidazole",
+  "alternative_names": [
+   "Flagyl"
+  ],
+  "route": "oral",
+  "indication": "giardia (giardiasis)",
+  "dose_mg_per_kg": [
+   10,
+   10
+  ],
+  "frequency": "every 8 hours",
+  "max_single_dose_mg": 400,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "7 days",
+  "strengths": [],
+  "contraindications": [
+   "Blood disorders",
+   "Active CNS disease",
+   "Allergy to imidazoles"
+  ],
+  "warnings": [
+   "No alcohol during and for at least a day after."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed. 2017 (hosted by UNICEF Pacific)",
+    "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+    "quote": "10 mg/kg (max 400 mg) orally every 8 hours for 7 days (p.116)",
+    "tier": 2,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "Medsafe NZ data sheet, Flagyl/Flagyl-S (rev. 27 Oct 2025)",
+    "url": "https://www.medsafe.govt.nz/profs/Datasheet/f/Flagylsuppossusp.pdf",
+    "quote": "Giardiasis 3 days once daily: 1-3 yrs 500 mg; 3-7 yrs 600-800 mg; 7-10 yrs 1.0 g; adults and over 10: 2.0 g [paraphrase]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use, two regimens: STM 10 mg/kg 3 times daily for 7 days (smaller single and daily dose) vs Medsafe label once-daily by age for 3 days (bigger daily dose, shorter course). Main = STM (smaller doses) provisionally; owner may prefer 'both and notate'."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "Medsafe label once-daily 3-day course",
+    "when": "age 1 and over",
+    "dose_mg_per_kg": null,
+    "frequency": "once daily for 3 days",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "3 days",
+    "fixed_dose": "1-3 yrs 500 mg; 3-7 yrs 600-800 mg; 7-10 yrs 1 g; over 10 and adults 2 g",
+    "source_url": "https://www.medsafe.govt.nz/profs/Datasheet/f/Flagylsuppossusp.pdf",
+    "quote": "Adults and children over 10: 2.0 g once daily [paraphrase]",
+    "min_age_years": 1,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "Owner question: which giardia regimen is main (single-dose vs daily-total vs course-total stricter conflict, like the doxycycline Lyme case)."
+  ]
+ },
+ {
+  "id": "azithromycin_pertussis",
+  "name": "Azithromycin",
+  "alternative_names": [
+   "Zithromax"
+  ],
+  "route": "oral",
+  "indication": "whooping cough (pertussis)",
+  "dose_mg_per_kg": [
+   10,
+   10
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": 500,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "5 days",
+  "strengths": [
+   "200 mg/5 mL suspension",
+   "250 mg, 500 mg, 600 mg tablets"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Newborns: pyloric stenosis reported after azithromycin (Medsafe) - vomiting or irritability with feeding: get help.",
+   "QT prolongation risk (can be fatal)."
+  ],
+  "seek_help": [
+   "Any baby under 6 months with whooping cough: STM admits to hospital."
+  ],
+  "sources": [
+   {
+    "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed. 2017 (hosted by UNICEF Pacific)",
+    "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+    "quote": "Azithromycin is 10 mg/kg (max 500 mg) once daily for 5 days (p.86) [paraphrase]",
+    "tier": 2,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "Medsafe NZ data sheet, Zithromax (rev. 4 Nov 2025)",
+    "url": "https://www.Medsafe.govt.nz/profs/Datasheet/z/Zithromaxtabsusp.pdf",
+    "quote": "Infantile hypertrophic pyloric stenosis (IHPS) has been reported following the use of azithromycin in neonates",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Infant under 1 month dose: no approved source read (CDC/AAP Red Book not readable) -> GAP. min_age_years 1/12 is a writer choice to keep the calculator from dosing newborns until a source is read.",
+   "Medsafe label gives no pertussis dose. Single dose source -> Provisional."
+  ]
+ },
+ {
+  "id": "erythromycin_pertussis",
+  "name": "Erythromycin",
+  "alternative_names": [
+   "E-Mycin",
+   "erythromycin ethylsuccinate"
+  ],
+  "route": "oral",
+  "indication": "whooping cough (pertussis)",
+  "dose_mg_per_kg": [
+   10,
+   12.5
+  ],
+  "frequency": "every 6 hours (40-50 mg/kg/day)",
+  "max_single_dose_mg": null,
+  "max_daily_mg": 4000,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 400,
+  "adult_dose": "400 mg every 6 hours",
+  "fixed_dose": null,
+  "duration": "STM 10 days; label 5-14 days",
+  "strengths": [
+   "200 mg/5 mL",
+   "400 mg/5 mL",
+   "400 mg tablet"
+  ],
+  "contraindications": [
+   "Severe liver impairment",
+   "QT prolongation",
+   "Allergy to macrolides",
+   "With simvastatin/lovastatin/atorvastatin, ergotamine, cisapride"
+  ],
+  "warnings": [
+   "Pyloric stenosis in infants: 5% of 157 newborns given erythromycin for pertussis prophylaxis needed surgery (Medsafe)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "Medsafe NZ data sheet, E-Mycin (rev. 13 Aug 2025)",
+    "url": "https://medsafe.govt.nz/Profs/datasheet/e/E-Mycintabsus.pdf",
+    "quote": "doses of erythromycin utilized in reported clinical studies were 40 to 50 mg/kg/day",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed. 2017 (hosted by UNICEF Pacific)",
+    "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+    "quote": "Erythromycin (>1 month) is 10 mg/kg every 6 hours for 10 days (p.86) [paraphrase]",
+    "tier": 2,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Duration: STM 10 days vs label 5-14 days (label says optimum not established)."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Sources roughly agree (40 vs 40-50 mg/kg/day) but one is Tier 2 -> Provisional.",
+   "max_daily_mg 4000 = label adult ceiling 'up to 4 g per day'; label children's table gives 1600 mg/day for over 45 kg.",
+   "Under 1 month: no source; azithromycin preferred elsewhere (not read)."
+  ]
+ },
+ {
+  "id": "albendazole_worms",
+  "name": "Albendazole",
+  "alternative_names": [
+   "Zentel",
+   "Eskazole"
+  ],
+  "route": "oral",
+  "indication": "worms (intestinal roundworm/hookworm/whipworm)",
+  "dose_mg_per_kg": null,
+  "frequency": null,
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.5,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Single dose: under 10 kg 200 mg; over 10 kg 400 mg. Not under 6 months.",
+  "duration": null,
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed. 2017 (hosted by UNICEF Pacific)",
+    "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+    "quote": "Under 10 kg is 200 mg, over 10 kg is 400 mg ... \"Not recommended in infants under 6 months.\" (p.115)",
+    "tier": 2,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "STM persistent diarrhoea course (different use)",
+    "when": "persistent diarrhoea, age 6 months+",
+    "dose_mg_per_kg": null,
+    "frequency": "once daily for 3 days",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "3 days",
+    "fixed_dose": "under 10 kg 200 mg; over 10 kg 400 mg",
+    "source_url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+    "quote": "Albendazole once daily for 3 days (do not give to children < 6 months of age)",
+    "min_age_years": 0.5,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "Requested MSF vs table comparison for small children not possible: MSF/WHO not approved. Single Tier 2 source -> Provisional (Tier 2 sole support; needs Tier 1).",
+   "Pregnancy guidance not read."
+  ]
+ },
+ {
+  "id": "folic_acid",
+  "name": "Folic acid",
+  "alternative_names": [
+   "vitamin B9"
+  ],
+  "route": "oral",
+  "indication": "megaloblastic (folate-deficiency) anaemia",
+  "dose_mg_per_kg": null,
+  "frequency": null,
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": "10-20 mg daily for 14 days, maintenance 2.5-10 mg daily",
+  "fixed_dose": "Adults: 10-20 mg daily for 14 days, then 2.5-10 mg daily. Children: 5-15 mg daily by severity. Neural-tube prevention (label): 5 mg daily from 4 weeks before conception through first trimester.",
+  "duration": null,
+  "strengths": [
+   "5 mg tablet"
+  ],
+  "contraindications": [
+   "Untreated vitamin B12 deficiency / pernicious anaemia unless B12 also given"
+  ],
+  "warnings": [
+   "Giving folic acid alone when B12 is low can hide B12 deficiency (label)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "Medsafe NZ data sheet, Folic Acid Mylan 5 mg (rev. 22 Nov 2023)",
+    "url": "https://www.medsafe.govt.nz/Profs/Datasheet/f/FolicAcidMylantab.pdf",
+    "quote": "An initial dosage of 10-20mg folic acid daily for 14 days is recommended / Children ... 5 to 15mg daily according to the severity of the deficiency",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional. No max stated on label."
+  ]
+ },
+ {
+  "id": "iron_anaemia",
+  "name": "Iron (ferrous sulfate/elemental iron)",
+  "alternative_names": [
+   "ferrous sulphate",
+   "ferrous mixture"
+  ],
+  "route": "oral",
+  "indication": "iron-deficiency anaemia",
+  "dose_mg_per_kg": [
+   2,
+   6
+  ],
+  "frequency": "per day (elemental iron)",
+  "max_single_dose_mg": null,
+  "max_daily_mg": 200,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "3 months, then recheck Hb",
+  "strengths": [
+   "ferrous mixture 20 mg/mL elemental iron (STM)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Doses are ELEMENTAL iron, not tablet weight.",
+   "Severe malnutrition: start iron only once clinically stable, not with RUTF (STM)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed. 2017 (hosted by UNICEF Pacific)",
+    "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+    "quote": "Dose: 2 – 6 mg/kg/day elemental iron (max 200mg) ... continue oral iron replacement for 3 months, recheck Hb (pp.18-19)",
+    "tier": 2,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single Tier 2 source -> Provisional; Medsafe iron data sheet link was dead; NHS/MSF not approved.",
+   "Keep away from children: iron overdose warning not sourced here (writer note)."
+  ]
+ },
+ {
+  "id": "vitamin_a_measles",
+  "name": "Vitamin A",
+  "alternative_names": [
+   "retinol"
+  ],
+  "route": "oral",
+  "indication": "measles or eye signs of vitamin A deficiency ONLY",
+  "dose_mg_per_kg": null,
+  "frequency": null,
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Under 6 months 50,000 IU; 6-12 months 100,000 IU; over 1 year 200,000 IU. Once daily for 2 days; 3rd dose 2-4 weeks later if eye signs.",
+  "duration": "2 days (+3rd dose if eye signs)",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Units are IU (international units), not mg.",
+   "High doses only for measles or eye signs - not for routine use.",
+   "Do not give with doxycycline/tetracyclines (Medsafe Doxine contraindication)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "Solomon Islands MoHMS Standard Treatment Manual for Children, 4th ed. 2017 (hosted by UNICEF Pacific)",
+    "url": "https://www.unicef.org/pacificislands/media/851/file/Standard-Treatment-Manual.pdf",
+    "quote": "Daily for 2 days. Give 3rd dose 2-4 weeks later if eye signs suggestive of Vit A deficiency (p.63)",
+    "tier": 2,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "WHO restriction and AAP measles guidance not readable (WHO not approved; AAP PDF failed). Single Tier 2 source -> Provisional."
+  ]
+ },
+ {
+  "id": "misoprostol_pph",
+  "name": "Misoprostol",
+  "alternative_names": [
+   "Cytotec"
+  ],
+  "route": "sublingual (treatment) / oral (prevention)",
+  "indication": "heavy bleeding after birth (postpartum haemorrhage)",
+  "dose_mg_per_kg": null,
+  "frequency": null,
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Treatment add-on (trial): 600 micrograms under the tongue, given with standard treatment.",
+  "duration": null,
+  "strengths": [],
+  "contraindications": [
+   "Never before the baby is born (writer note; not from opened page)"
+  ],
+  "warnings": [
+   "Units are micrograms (mcg), not mg.",
+   "Shivering and fever common; one case >40 C in trial.",
+   "Trial found only a trend in less bleeding, not significant on its own."
+  ],
+  "seek_help": [
+   "Heavy bleeding after birth is an emergency: get help."
+  ],
+  "sources": [
+   {
+    "source": "BMC Pregnancy & Childbirth 2008;8:40, Karachi RCT of adjunct misoprostol for PPH treatment (research trial)",
+    "url": "https://bmcpregnancychildbirth.biomedcentral.com/articles/10.1186/1471-2393-8-40",
+    "quote": "600 mcg sublingual misoprostol",
+    "tier": 2,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "BMC Pregnancy & Childbirth 2015;15:219, MamaMiso RCT Uganda (research trial)",
+    "url": "https://bmcpregnancychildbirth.biomedcentral.com/articles/10.1186/s12884-015-0650-9",
+    "quote": "600 mcg of oral misoprostol reduces the incidence of postpartum haemorrhage",
+    "tier": 2,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "Prevention (different use)",
+    "when": "right after birth at home, before placenta",
+    "dose_mg_per_kg": null,
+    "frequency": null,
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "600 micrograms by mouth (three 200 mcg tablets), once",
+    "source_url": "https://bmcpregnancychildbirth.biomedcentral.com/articles/10.1186/s12884-015-0650-9",
+    "quote": "600 mcg of oral misoprostol reduces the incidence of postpartum haemorrhage",
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "Only research trials were readable (WHO/FIGO/MSF not approved). Doses are trial doses, not guideline doses -> Provisional, needs Tier 1 before merge.",
+   "Contraindication line is a writer note."
+  ]
+ }
+]
