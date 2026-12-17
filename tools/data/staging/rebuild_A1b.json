@@ -70,7 +70,7 @@
    "Different use from the FDA rectal gel entries (seizure clusters, 0.5/0.3/0.2 mg/kg by age, second dose after 4-12 h): MSF is for a seizure that will not stop, second dose after 5 min. Not compared as stricter/looser."
   ],
   "status": "Provisional",
-  "field_notes": "VETTER A: single source (MSF) -> Provisional. CONVERTED: 1 month = 0.08 y; under 12 = max_age 11.99. min_weight 3 kg = first row of the MSF weight table. MSF page text was paraphrased by the fetch tool (too long to quote)."
+  "field_notes": "VETTER A: single source (MSF) -> Provisional. CONVERTED: 1 month = 0.08 y; under 12 = max_age 11.99. min_weight 3 kg = first row of the MSF weight table. MSF page text was paraphrased by the fetch tool (too long to quote). VETTER B: re-opened MSF diazepam injectable (rectal): 1 month-11 y 0.5 mg/kg max 10 mg; 12+ and adult 10-20 mg; older patients 10 mg; repeat once after 5 min, max 2 doses; weight table 3-<6 kg 0.4 mL ... 30-<40 kg 2 mL; 'Do not administer to neonates (contains benzyl alcohol)' - all match. Still single source -> Provisional."
  },
  {
   "name": "diazepam",
@@ -138,7 +138,7 @@
    "Different use from the FDA rectal gel entry for 12+ (0.2 mg/kg for seizure clusters)."
   ],
   "status": "Provisional",
-  "field_notes": "VETTER A: single source (MSF) -> Provisional. CHOSEN: 65 as the start of \"older patients\" (MSF gives no age). A design of experiment does not apply; a clinician source with an age would replace it."
+  "field_notes": "VETTER A: single source (MSF) -> Provisional. CHOSEN: 65 as the start of \"older patients\" (MSF gives no age). A design of experiment does not apply; a clinician source with an age would replace it. VETTER B: re-opened MSF diazepam injectable (rectal): 1 month-11 y 0.5 mg/kg max 10 mg; 12+ and adult 10-20 mg; older patients 10 mg; repeat once after 5 min, max 2 doses; weight table 3-<6 kg 0.4 mL ... 30-<40 kg 2 mL; 'Do not administer to neonates (contains benzyl alcohol)' - all match. Still single source -> Provisional."
  },
  {
   "name": "diazepam",
@@ -205,7 +205,7 @@
   ],
   "disagreements": [],
   "status": "Provisional",
-  "field_notes": "VETTER A: single source (MSF \"older patients: 10 mg\") -> Provisional. CHOSEN: age 65 cut-off (MSF gives no age)."
+  "field_notes": "VETTER A: single source (MSF \"older patients: 10 mg\") -> Provisional. CHOSEN: age 65 cut-off (MSF gives no age). VETTER B: re-opened MSF diazepam injectable (rectal): 1 month-11 y 0.5 mg/kg max 10 mg; 12+ and adult 10-20 mg; older patients 10 mg; repeat once after 5 min, max 2 doses; weight table 3-<6 kg 0.4 mL ... 30-<40 kg 2 mL; 'Do not administer to neonates (contains benzyl alcohol)' - all match. Still single source -> Provisional."
  },
  {
   "name": "diazepam",
@@ -219,7 +219,7 @@
   "route": "rectal",
   "max_daily_mg": null,
   "max_daily_mg_per_kg": null,
-  "min_weight_kg": null,
+  "min_weight_kg": 6,
   "max_weight_kg": null,
   "adult_dose_mg": null,
   "adult_dose": null,
@@ -257,6 +257,7 @@
    "rectal gel delivery systems 2.5 mg, 10 mg (5/7.5/10) and 20 mg (12.5/15/17.5/20)"
   ],
   "warnings": [
+   "The calculated mg is BEFORE rounding; the label says round UP. FDA dose table age 2-5 (give this, already rounded up): 6-10 kg 5 mg; 11-15 kg 7.5 mg; 16-20 kg 10 mg; 21-25 kg 12.5 mg; 26-30 kg 15 mg; 31-35 kg 17.5 mg; 36-44 kg 20 mg",
    "Can slow or stop breathing - have a bag-valve mask ready and watch breathing (MSF)",
    "Never combine with opioids or alcohol (FDA boxed warning: profound sedation, breathing stopping, death)",
    "Lay the person on their side; hold the buttocks together for at least 1 minute after giving (MSF)",
@@ -285,7 +286,7 @@
    "Different use from the MSF entries (seizure that will not stop: 0.5 mg/kg to age 11 max 10 mg, 10-20 mg from 12; repeat after 5 min). Not compared as stricter/looser."
   ],
   "status": "Verified",
-  "field_notes": "VETTER A: two FDA-approved labels (Diastat 2005 on accessdata.fda.gov; Navinta generic on DailyMed 2026) agree on 0.5 mg/kg. Both fetches were paraphrased by the fetch tool. max_single 20 mg = largest unit dose (FDA). CONVERTED: \"2-5\" -> max_age 5.99 etc."
+  "field_notes": "VETTER A: two FDA-approved labels (Diastat 2005 on accessdata.fda.gov; Navinta generic on DailyMed 2026) agree on 0.5 mg/kg. Both fetches were paraphrased by the fetch tool. max_single 20 mg = largest unit dose (FDA). CONVERTED: \"2-5\" -> max_age 5.99 etc. VETTER B: re-read Diastat label (accessdata 2005, rev 9/05) and Navinta generic (DailyMed, updated 2026-05-28): ages '2 through 5' 0.5, '6 through 11' 0.3, '12 and older' 0.2 mg/kg; round up to next unit dose; 2nd dose 4-12 h; max 5 episodes/month and 1 per 5 days; not recommended under 6 months; not established under 2 years; elderly adjust downward - all match. Added label weight table as a warning and min_weight_kg 6 = first row of the label table (calculator mg, e.g. 14 mg at 70 kg, is below the 15 mg the table gives)."
  },
  {
   "name": "diazepam",
@@ -299,7 +300,7 @@
   "route": "rectal",
   "max_daily_mg": null,
   "max_daily_mg_per_kg": null,
-  "min_weight_kg": null,
+  "min_weight_kg": 10,
   "max_weight_kg": null,
   "adult_dose_mg": null,
   "adult_dose": null,
@@ -337,6 +338,7 @@
    "rectal gel delivery systems 2.5 mg, 10 mg (5/7.5/10) and 20 mg (12.5/15/17.5/20)"
   ],
   "warnings": [
+   "The calculated mg is BEFORE rounding; the label says round UP. FDA dose table age 6-11 (give this, already rounded up): 10-16 kg 5 mg; 17-25 kg 7.5 mg; 26-33 kg 10 mg; 34-41 kg 12.5 mg; 42-50 kg 15 mg; 51-58 kg 17.5 mg; 59-74 kg 20 mg",
    "Can slow or stop breathing - have a bag-valve mask ready and watch breathing (MSF)",
    "Never combine with opioids or alcohol (FDA boxed warning: profound sedation, breathing stopping, death)",
    "Lay the person on their side; hold the buttocks together for at least 1 minute after giving (MSF)",
@@ -364,7 +366,7 @@
    "Different use from the MSF entries (seizure that will not stop: 0.5 mg/kg to age 11 max 10 mg, 10-20 mg from 12; repeat after 5 min). Not compared as stricter/looser."
   ],
   "status": "Verified",
-  "field_notes": "VETTER A: two FDA-approved labels (Diastat 2005 on accessdata.fda.gov; Navinta generic on DailyMed 2026) agree on 0.3 mg/kg. Both fetches were paraphrased by the fetch tool. max_single 20 mg = largest unit dose (FDA). CONVERTED: \"2-5\" -> max_age 5.99 etc."
+  "field_notes": "VETTER A: two FDA-approved labels (Diastat 2005 on accessdata.fda.gov; Navinta generic on DailyMed 2026) agree on 0.3 mg/kg. Both fetches were paraphrased by the fetch tool. max_single 20 mg = largest unit dose (FDA). CONVERTED: \"2-5\" -> max_age 5.99 etc. VETTER B: re-read Diastat label (accessdata 2005, rev 9/05) and Navinta generic (DailyMed, updated 2026-05-28): ages '2 through 5' 0.5, '6 through 11' 0.3, '12 and older' 0.2 mg/kg; round up to next unit dose; 2nd dose 4-12 h; max 5 episodes/month and 1 per 5 days; not recommended under 6 months; not established under 2 years; elderly adjust downward - all match. Added label weight table as a warning and min_weight_kg 10 = first row of the label table (calculator mg, e.g. 14 mg at 70 kg, is below the 15 mg the table gives)."
  },
  {
   "name": "diazepam",
@@ -378,7 +380,7 @@
   "route": "rectal",
   "max_daily_mg": null,
   "max_daily_mg_per_kg": null,
-  "min_weight_kg": null,
+  "min_weight_kg": 14,
   "max_weight_kg": null,
   "adult_dose_mg": null,
   "adult_dose": null,
@@ -416,6 +418,7 @@
    "rectal gel delivery systems 2.5 mg, 10 mg (5/7.5/10) and 20 mg (12.5/15/17.5/20)"
   ],
   "warnings": [
+   "The calculated mg is BEFORE rounding; the label says round UP. FDA dose table age 12+ (give this, already rounded up): 14-25 kg 5 mg; 26-37 kg 7.5 mg; 38-50 kg 10 mg; 51-62 kg 12.5 mg; 63-75 kg 15 mg; 76-87 kg 17.5 mg; 88-111 kg 20 mg",
    "Can slow or stop breathing - have a bag-valve mask ready and watch breathing (MSF)",
    "Never combine with opioids or alcohol (FDA boxed warning: profound sedation, breathing stopping, death)",
    "Lay the person on their side; hold the buttocks together for at least 1 minute after giving (MSF)",
@@ -444,6 +447,6 @@
    "Different use from the MSF entries (seizure that will not stop: 0.5 mg/kg to age 11 max 10 mg, 10-20 mg from 12; repeat after 5 min). Not compared as stricter/looser."
   ],
   "status": "Verified",
-  "field_notes": "VETTER A: two FDA-approved labels (Diastat 2005 on accessdata.fda.gov; Navinta generic on DailyMed 2026) agree on 0.2 mg/kg. Both fetches were paraphrased by the fetch tool. max_single 20 mg = largest unit dose (FDA). CONVERTED: \"2-5\" -> max_age 5.99 etc."
+  "field_notes": "VETTER A: two FDA-approved labels (Diastat 2005 on accessdata.fda.gov; Navinta generic on DailyMed 2026) agree on 0.2 mg/kg. Both fetches were paraphrased by the fetch tool. max_single 20 mg = largest unit dose (FDA). CONVERTED: \"2-5\" -> max_age 5.99 etc. VETTER B: re-read Diastat label (accessdata 2005, rev 9/05) and Navinta generic (DailyMed, updated 2026-05-28): ages '2 through 5' 0.5, '6 through 11' 0.3, '12 and older' 0.2 mg/kg; round up to next unit dose; 2nd dose 4-12 h; max 5 episodes/month and 1 per 5 days; not recommended under 6 months; not established under 2 years; elderly adjust downward - all match. Added label weight table as a warning and min_weight_kg 14 = first row of the label table (calculator mg, e.g. 14 mg at 70 kg, is below the 15 mg the table gives)."
  }
 ]

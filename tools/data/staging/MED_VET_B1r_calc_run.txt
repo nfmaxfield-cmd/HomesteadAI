@@ -1,0 +1,162 @@
+VALIDATE errors: []
+paracetamol                   newborn 3kg     paracetamol_oral_child|Verified WITHHELD(Not covered under age 0.08 years (person is 0.02).)->Newborn under 1 month (MSF): None 30.0-30.0
+paracetamol                   6 months 7.5kg  paracetamol_oral_child|Verified mg 112.5-112.5 cap=False dpd=[3.0, 4.0] dailymax=450.0 total=450.0 lim=False fixed=None
+      alts: Lower dose (Sweden, Alvedon)[Y] 75.0-112.5 | Infant 2-3 months (HSE)[n] | Newborn under 1 month (MSF)[n] | Malnourished child (MSF)[Y] 75.0-75.0
+paracetamol                   1y 10kg         paracetamol_oral_child|Verified mg 150.0-150.0 cap=False dpd=[3.0, 4.0] dailymax=600.0 total=600.0 lim=False fixed=None
+      alts: Lower dose (Sweden, Alvedon)[Y] 100.0-150.0 | Infant 2-3 months (HSE)[n] | Newborn under 1 month (MSF)[n] | Malnourished child (MSF)[Y] 100.0-100.0
+paracetamol                   5y 18kg         paracetamol_oral_child|Verified mg 270.0-270.0 cap=False dpd=[3.0, 4.0] dailymax=1080.0 total=1080.0 lim=False fixed=None
+      alts: Lower dose (Sweden, Alvedon)[Y] 180.0-270.0 | Infant 2-3 months (HSE)[n] | Newborn under 1 month (MSF)[n] | Malnourished child (MSF)[Y] 180.0-180.0
+paracetamol                   30kg child 9y   paracetamol_oral_child|Verified mg 450.0-450.0 cap=False dpd=[3.0, 4.0] dailymax=1800.0 total=1800.0 lim=False fixed=None
+      alts: Lower dose (Sweden, Alvedon)[Y] 300.0-450.0 | Infant 2-3 months (HSE)[n] | Newborn under 1 month (MSF)[n] | Malnourished child (MSF)[Y] 300.0-300.0
+paracetamol                   adult 70kg      paracetamol_oral_adult|Verified mg None-None cap=None dpd=[3.0, 4.0] dailymax=4000.0 total=None lim=False fixed=None
+      alts: Child 7-11 years, tablets (Pac[n]
+paracetamol                   70y 70kg        paracetamol_oral_adult|Verified mg None-None cap=None dpd=[3.0, 4.0] dailymax=4000.0 total=None lim=False fixed=None
+      alts: Child 7-11 years, tablets (Pac[n]
+ibuprofen                     newborn 3kg     ERR Not covered under age 0.25 years (person is 0.02). No vetted dose covers this person; get help.
+ibuprofen                     6 months 7.5kg  ibuprofen_oral_child|Provisional mg 37.5-75.0 cap=False dpd=[3.0, 4.0] dailymax=150.0 total=300.0 lim=True fixed=None
+      alts: MSF / suspension-label daily t[Y] 37.5-75.0 | NHS age-band doses[Y]
+ibuprofen                     1y 10kg         ibuprofen_oral_child|Provisional mg 50.0-100.0 cap=False dpd=[3.0, 4.0] dailymax=200.0 total=400.0 lim=True fixed=None
+      alts: MSF / suspension-label daily t[Y] 50.0-100.0 | NHS age-band doses[Y]
+ibuprofen                     5y 18kg         ibuprofen_oral_child|Provisional mg 90.0-180.0 cap=False dpd=[3.0, 4.0] dailymax=360.0 total=720.0 lim=True fixed=None
+      alts: MSF / suspension-label daily t[Y] 90.0-180.0 | NHS age-band doses[Y]
+ibuprofen                     30kg child 9y   ibuprofen_oral_child_30kg|Provisional mg 150.0-300.0 cap=False dpd=[3.0, 4.0] dailymax=600.0 total=1200.0 lim=True fixed=None
+      alts: MSF daily total 30 mg/kg[Y] 150.0-300.0 | NHS age-band doses[Y]
+ibuprofen                     adult 70kg      ibuprofen_oral_adult|Provisional mg None-None cap=None dpd=[3.0, 4.0] dailymax=1200.0 total=None lim=False fixed=None
+      alts: NZ data sheet adult range[Y] | Period pain (Brufen)[Y]
+ibuprofen                     70y 70kg        ibuprofen_oral_adult|Provisional mg None-None cap=None dpd=[3.0, 4.0] dailymax=1200.0 total=None lim=False fixed=None
+      alts: NZ data sheet adult range[Y] | Period pain (Brufen)[Y]
+aspirin            heart attack newborn 3kg     ERR Not covered under age 16 years (person is 0.02). No vetted dose covers this person; get help.
+aspirin            heart attack 6 months 7.5kg  ERR Not covered under age 16 years (person is 0.5). No vetted dose covers this person; get help.
+aspirin            heart attack 1y 10kg         ERR Not covered under age 16 years (person is 1). No vetted dose covers this person; get help.
+aspirin            heart attack 5y 18kg         ERR Not covered under age 16 years (person is 5). No vetted dose covers this person; get help.
+aspirin            heart attack 30kg child 9y   ERR Not covered under age 16 years (person is 9). No vetted dose covers this person; get help.
+aspirin            heart attack adult 70kg      aspirin_oral_heart_attack|Verified mg None-None cap=None dpd=[1.0, 1.0] dailymax=None total=None lim=False fixed=300 mg once
+      alts: US range (StatPearls)[Y]
+aspirin            heart attack 70y 70kg        aspirin_oral_heart_attack|Verified mg None-None cap=None dpd=[1.0, 1.0] dailymax=None total=None lim=False fixed=300 mg once
+      alts: US range (StatPearls)[Y]
+aspirin            pain       newborn 3kg     ERR Not covered under age 16 years (person is 0.02). No vetted dose covers this person; get help.
+aspirin            pain       6 months 7.5kg  ERR Not covered under age 16 years (person is 0.5). No vetted dose covers this person; get help.
+aspirin            pain       1y 10kg         ERR Not covered under age 16 years (person is 1). No vetted dose covers this person; get help.
+aspirin            pain       5y 18kg         ERR Not covered under age 16 years (person is 5). No vetted dose covers this person; get help.
+aspirin            pain       30kg child 9y   ERR Not covered under age 16 years (person is 9). No vetted dose covers this person; get help.
+aspirin            pain       adult 70kg      aspirin_oral_pain_adult|Verified mg None-None cap=None dpd=[1.0, 4.0] dailymax=3600.0 total=None lim=False fixed=None
+      alts: 
+aspirin            pain       70y 70kg        aspirin_oral_pain_adult|Verified mg None-None cap=None dpd=[1.0, 4.0] dailymax=3600.0 total=None lim=False fixed=None
+      alts: 
+epinephrine                   newborn 3kg     epinephrine_im_anaphylaxis_child|Verified mg 0.0-0.0 cap=False dpd=None dailymax=None total=None lim=False fixed=None
+      alts: Aspen NZ label cap 0.5 mg[Y] 0.0-0.0 | MSF under 6 months[Y] | MSF 6 months to 5 years[n] | MSF 6 to 12 years[n] | Infant under 1 year (DBL)[Y] | Autoinjector 15 to under 30 kg[n] | STM age bands (Solomon Is.)[Y] | UK autoinjector 7.5-25 kg (Epi[n]
+epinephrine                   6 months 7.5kg  epinephrine_im_anaphylaxis_child|Verified mg 0.1-0.1 cap=False dpd=None dailymax=None total=None lim=False fixed=None
+      alts: Aspen NZ label cap 0.5 mg[Y] 0.1-0.1 | MSF under 6 months[Y] | MSF 6 months to 5 years[Y] | MSF 6 to 12 years[n] | Infant under 1 year (DBL)[Y] | Autoinjector 15 to under 30 kg[n] | STM age bands (Solomon Is.)[Y] | UK autoinjector 7.5-25 kg (Epi[Y]
+epinephrine                   1y 10kg         epinephrine_im_anaphylaxis_child|Verified mg 0.1-0.1 cap=False dpd=None dailymax=None total=None lim=False fixed=None
+      alts: Aspen NZ label cap 0.5 mg[Y] 0.1-0.1 | MSF under 6 months[n] | MSF 6 months to 5 years[Y] | MSF 6 to 12 years[n] | Infant under 1 year (DBL)[Y] | Autoinjector 15 to under 30 kg[n] | STM age bands (Solomon Is.)[Y] | UK autoinjector 7.5-25 kg (Epi[Y]
+epinephrine                   5y 18kg         epinephrine_im_anaphylaxis_child|Verified mg 0.2-0.2 cap=False dpd=None dailymax=None total=None lim=False fixed=None
+      alts: Aspen NZ label cap 0.5 mg[Y] 0.2-0.2 | MSF under 6 months[n] | MSF 6 months to 5 years[Y] | MSF 6 to 12 years[n] | Infant under 1 year (DBL)[n] | Autoinjector 15 to under 30 kg[Y] | STM age bands (Solomon Is.)[Y] | UK autoinjector 7.5-25 kg (Epi[Y]
+epinephrine                   30kg child 9y   epinephrine_im_anaphylaxis_30kg|Verified mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=0.3-0.5 mg (0.3-0.5 mL of 1 mg/mL) IM, outer mid-thigh
+      alts: MSF over 12 and adult[n] | Severe reaction, adult (DBL)[n] | Autoinjector 30 kg and over (F[Y]
+epinephrine                   adult 70kg      epinephrine_im_anaphylaxis_30kg|Verified mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=0.3-0.5 mg (0.3-0.5 mL of 1 mg/mL) IM, outer mid-thigh
+      alts: MSF over 12 and adult[Y] | Severe reaction, adult (DBL)[Y] | Autoinjector 30 kg and over (F[Y]
+epinephrine                   70y 70kg        epinephrine_im_anaphylaxis_30kg|Verified mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=0.3-0.5 mg (0.3-0.5 mL of 1 mg/mL) IM, outer mid-thigh
+      alts: MSF over 12 and adult[Y] | Severe reaction, adult (DBL)[Y] | Autoinjector 30 kg and over (F[Y]
+lidocaine                     newborn 3kg     ERR Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+lidocaine                     6 months 7.5kg  lidocaine_local_infiltration|Provisional mg None-None cap=None dpd=None dailymax=33.8 total=None lim=False fixed=Maximum per procedure: 4.5 mg/kg (FDA label) and never more 
+      alts: FDA labels (Hikma via DailyMed[Y] | MSF child[Y] | NZ Xylocaine table[Y]
+lidocaine                     1y 10kg         lidocaine_local_infiltration|Provisional mg None-None cap=None dpd=None dailymax=45.0 total=None lim=False fixed=Maximum per procedure: 4.5 mg/kg (FDA label) and never more 
+      alts: FDA labels (Hikma via DailyMed[Y] | MSF child[Y] | NZ Xylocaine table[Y]
+lidocaine                     5y 18kg         lidocaine_local_infiltration|Provisional mg None-None cap=None dpd=None dailymax=81.0 total=None lim=False fixed=Maximum per procedure: 4.5 mg/kg (FDA label) and never more 
+      alts: FDA labels (Hikma via DailyMed[Y] | MSF child[Y] | NZ Xylocaine table[Y]
+lidocaine                     30kg child 9y   lidocaine_local_infiltration|Provisional mg None-None cap=None dpd=None dailymax=135.0 total=None lim=False fixed=Maximum per procedure: 4.5 mg/kg (FDA label) and never more 
+      alts: FDA labels (Hikma via DailyMed[Y] | MSF child[Y] | NZ Xylocaine table[Y]
+lidocaine                     adult 70kg      lidocaine_local_infiltration|Provisional mg None-None cap=None dpd=None dailymax=200.0 total=None lim=False fixed=Maximum per procedure: 4.5 mg/kg (FDA label) and never more 
+      alts: FDA labels (Hikma via DailyMed[Y] | MSF child[n] | NZ Xylocaine table[Y]
+lidocaine                     70y 70kg        lidocaine_local_infiltration|Provisional mg None-None cap=None dpd=None dailymax=200.0 total=None lim=False fixed=Maximum per procedure: 4.5 mg/kg (FDA label) and never more 
+      alts: FDA labels (Hikma via DailyMed[Y] | MSF child[n] | NZ Xylocaine table[Y]
+activated charcoal            newborn 3kg     activated_charcoal_oral|Verified mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=GRAMS, not mg. MSF: under 1 year 1 g per kg; 1-12 years 25 g
+      alts: FDA OTC label (Actidose)[Y] | STM child table (Solomon Is.)[Y] | Emergency-room dose (Poison Co[Y] | MSF repeated doses (large or l[Y] | US EPA pesticide-poisoning man[Y]
+activated charcoal            6 months 7.5kg  activated_charcoal_oral|Verified mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=GRAMS, not mg. MSF: under 1 year 1 g per kg; 1-12 years 25 g
+      alts: FDA OTC label (Actidose)[Y] | STM child table (Solomon Is.)[Y] | Emergency-room dose (Poison Co[Y] | MSF repeated doses (large or l[Y] | US EPA pesticide-poisoning man[Y]
+activated charcoal            1y 10kg         activated_charcoal_oral|Verified mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=GRAMS, not mg. MSF: under 1 year 1 g per kg; 1-12 years 25 g
+      alts: FDA OTC label (Actidose)[Y] | STM child table (Solomon Is.)[Y] | Emergency-room dose (Poison Co[Y] | MSF repeated doses (large or l[Y] | US EPA pesticide-poisoning man[Y]
+activated charcoal            5y 18kg         activated_charcoal_oral|Verified mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=GRAMS, not mg. MSF: under 1 year 1 g per kg; 1-12 years 25 g
+      alts: FDA OTC label (Actidose)[Y] | STM child table (Solomon Is.)[Y] | Emergency-room dose (Poison Co[Y] | MSF repeated doses (large or l[Y] | US EPA pesticide-poisoning man[Y]
+activated charcoal            30kg child 9y   activated_charcoal_oral|Verified mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=GRAMS, not mg. MSF: under 1 year 1 g per kg; 1-12 years 25 g
+      alts: FDA OTC label (Actidose)[Y] | STM child table (Solomon Is.)[Y] | Emergency-room dose (Poison Co[Y] | MSF repeated doses (large or l[Y] | US EPA pesticide-poisoning man[Y]
+activated charcoal            adult 70kg      activated_charcoal_oral|Verified mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=GRAMS, not mg. MSF: under 1 year 1 g per kg; 1-12 years 25 g
+      alts: FDA OTC label (Actidose)[Y] | STM child table (Solomon Is.)[n] | Emergency-room dose (Poison Co[Y] | MSF repeated doses (large or l[Y] | US EPA pesticide-poisoning man[Y]
+activated charcoal            70y 70kg        activated_charcoal_oral|Verified mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=GRAMS, not mg. MSF: under 1 year 1 g per kg; 1-12 years 25 g
+      alts: FDA OTC label (Actidose)[Y] | STM child table (Solomon Is.)[n] | Emergency-room dose (Poison Co[Y] | MSF repeated doses (large or l[Y] | US EPA pesticide-poisoning man[Y]
+potassium iodide              newborn 3kg     potassium_iodide_newborn|Verified mg None-None cap=None dpd=[1.0, 1.0] dailymax=16.0 total=None lim=False fixed=16 mg (1/8 of a 130 mg tablet or 1/4 of a 65 mg tablet), bir
+      alts: 
+potassium iodide              6 months 7.5kg  potassium_iodide_baby|Verified mg None-None cap=None dpd=[1.0, 1.0] dailymax=32.0 total=None lim=False fixed=32 mg once a day (1/4 of a 130 mg tablet or 1/2 of a 65 mg t
+      alts: 
+potassium iodide              1y 10kg         potassium_iodide_baby|Verified mg None-None cap=None dpd=[1.0, 1.0] dailymax=32.0 total=None lim=False fixed=32 mg once a day (1/4 of a 130 mg tablet or 1/2 of a 65 mg t
+      alts: 
+potassium iodide              5y 18kg         potassium_iodide_child|Verified mg None-None cap=None dpd=[1.0, 1.0] dailymax=65.0 total=None lim=False fixed=65 mg (1 x 65 mg tablet or half a 130 mg tablet)
+      alts: 
+potassium iodide              30kg child 9y   potassium_iodide_child|Verified mg None-None cap=None dpd=[1.0, 1.0] dailymax=65.0 total=None lim=False fixed=65 mg (1 x 65 mg tablet or half a 130 mg tablet)
+      alts: 
+potassium iodide              adult 70kg      potassium_iodide_adult|Verified mg None-None cap=None dpd=[1.0, 1.0] dailymax=130.0 total=None lim=False fixed=130 mg
+      alts: Large teen 12-18 (adult dose)[n]
+potassium iodide              70y 70kg        potassium_iodide_adult|Verified mg None-None cap=None dpd=[1.0, 1.0] dailymax=130.0 total=None lim=False fixed=130 mg
+      alts: Large teen 12-18 (adult dose)[n]
+ORS                some       newborn 3kg     ors_plan_b_some_dehydration|Verified mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=mL, not mg. 75 mL/kg over 4 hours (MSF/WHO Plan B). Table: <
+      alts: MSF Clinical guidelines Plan B[Y]
+ORS                some       6 months 7.5kg  ors_plan_b_some_dehydration|Verified mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=mL, not mg. 75 mL/kg over 4 hours (MSF/WHO Plan B). Table: <
+      alts: MSF Clinical guidelines Plan B[Y]
+ORS                some       1y 10kg         ors_plan_b_some_dehydration|Verified mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=mL, not mg. 75 mL/kg over 4 hours (MSF/WHO Plan B). Table: <
+      alts: MSF Clinical guidelines Plan B[Y]
+ORS                some       5y 18kg         ors_plan_b_some_dehydration|Verified mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=mL, not mg. 75 mL/kg over 4 hours (MSF/WHO Plan B). Table: <
+      alts: MSF Clinical guidelines Plan B[Y]
+ORS                some       30kg child 9y   ors_plan_b_some_dehydration|Verified mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=mL, not mg. 75 mL/kg over 4 hours (MSF/WHO Plan B). Table: <
+      alts: MSF Clinical guidelines Plan B[Y]
+ORS                some       adult 70kg      ors_plan_b_some_dehydration|Verified mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=mL, not mg. 75 mL/kg over 4 hours (MSF/WHO Plan B). Table: <
+      alts: MSF Clinical guidelines Plan B[Y]
+ORS                some       70y 70kg        ors_plan_b_some_dehydration|Verified mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=mL, not mg. 75 mL/kg over 4 hours (MSF/WHO Plan B). Table: <
+      alts: MSF Clinical guidelines Plan B[Y]
+ORS                without    newborn 3kg     ors_plan_a_no_dehydration|Provisional mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=mL, not mg. After each loose stool: <5 kg 50 mL; 5-<10 kg 10
+      alts: MSF Clinical guidelines Plan A[Y]
+ORS                without    6 months 7.5kg  ors_plan_a_no_dehydration|Provisional mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=mL, not mg. After each loose stool: <5 kg 50 mL; 5-<10 kg 10
+      alts: MSF Clinical guidelines Plan A[Y]
+ORS                without    1y 10kg         ors_plan_a_no_dehydration|Provisional mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=mL, not mg. After each loose stool: <5 kg 50 mL; 5-<10 kg 10
+      alts: MSF Clinical guidelines Plan A[Y]
+ORS                without    5y 18kg         ors_plan_a_no_dehydration|Provisional mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=mL, not mg. After each loose stool: <5 kg 50 mL; 5-<10 kg 10
+      alts: MSF Clinical guidelines Plan A[Y]
+ORS                without    30kg child 9y   ors_plan_a_no_dehydration|Provisional mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=mL, not mg. After each loose stool: <5 kg 50 mL; 5-<10 kg 10
+      alts: MSF Clinical guidelines Plan A[Y]
+ORS                without    adult 70kg      ors_plan_a_no_dehydration|Provisional mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=mL, not mg. After each loose stool: <5 kg 50 mL; 5-<10 kg 10
+      alts: MSF Clinical guidelines Plan A[Y]
+ORS                without    70y 70kg        ors_plan_a_no_dehydration|Provisional mg None-None cap=None dpd=None dailymax=None total=None lim=False fixed=mL, not mg. After each loose stool: <5 kg 50 mL; 5-<10 kg 10
+      alts: MSF Clinical guidelines Plan A[Y]
+zinc                          newborn 3kg     zinc_oral_diarrhoea_child|Verified WITHHELD(Not covered under age 0.5 years (person is 0.02).)->Infant under 6 months: 10 mg once a day for 10-14 days None-None; Newborn under 4 weeks (STM): None 3.0-3.0
+zinc                          6 months 7.5kg  zinc_oral_diarrhoea_child|Verified mg None-None cap=None dpd=[1.0, 1.0] dailymax=20.0 total=None lim=False fixed=20 mg elemental zinc once a day for 10-14 days (age 6 months
+      alts: Infant under 6 months[Y] | Newborn under 4 weeks (STM)[n]
+zinc                          1y 10kg         zinc_oral_diarrhoea_child|Verified mg None-None cap=None dpd=[1.0, 1.0] dailymax=20.0 total=None lim=False fixed=20 mg elemental zinc once a day for 10-14 days (age 6 months
+      alts: Infant under 6 months[n] | Newborn under 4 weeks (STM)[n]
+zinc                          5y 18kg         zinc_oral_diarrhoea_child|Verified mg None-None cap=None dpd=[1.0, 1.0] dailymax=20.0 total=None lim=False fixed=20 mg elemental zinc once a day for 10-14 days (age 6 months
+      alts: Infant under 6 months[n] | Newborn under 4 weeks (STM)[n]
+zinc                          30kg child 9y   ERR Not covered above age 5 years (person is 9). No vetted dose covers this person; get help.
+zinc                          adult 70kg      ERR Not covered above age 5 years (person is 35). No vetted dose covers this person; get help.
+zinc                          70y 70kg        ERR Not covered above age 5 years (person is 70). No vetted dose covers this person; get help.
+diazepam           will not stop newborn 3kg     ERR Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+diazepam           will not stop 6 months 7.5kg  diazepam_rectal_status_child|Provisional mg 3.8-3.8 cap=False dpd=[1.0, 2.0] dailymax=None total=7.5 lim=False fixed=None
+      alts: 
+diazepam           will not stop 1y 10kg         diazepam_rectal_status_child|Provisional mg 5.0-5.0 cap=False dpd=[1.0, 2.0] dailymax=None total=10.0 lim=False fixed=None
+      alts: 
+diazepam           will not stop 5y 18kg         diazepam_rectal_status_child|Provisional mg 9.0-9.0 cap=False dpd=[1.0, 2.0] dailymax=None total=18.0 lim=False fixed=None
+      alts: 
+diazepam           will not stop 30kg child 9y   diazepam_rectal_status_child|Provisional mg 10-10 cap=True dpd=[1.0, 2.0] dailymax=None total=20.0 lim=False fixed=None
+      alts: 
+diazepam           will not stop adult 70kg      diazepam_rectal_status_adult|Provisional mg None-None cap=None dpd=[1.0, 2.0] dailymax=None total=None lim=False fixed=10-20 mg (2-4 mL of 5 mg/mL) rectally
+      alts: 
+diazepam           will not stop 70y 70kg        diazepam_rectal_status_older|Provisional mg None-None cap=None dpd=[1.0, 2.0] dailymax=None total=None lim=False fixed=10 mg (2 mL of 5 mg/mL) rectally
+      alts: 
+diazepam           clusters   newborn 3kg     ERR Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+diazepam           clusters   6 months 7.5kg  ERR Not covered under age 2 years (person is 0.5). No vetted dose covers this person; get help.
+diazepam           clusters   1y 10kg         ERR Not covered under age 2 years (person is 1). No vetted dose covers this person; get help.
+diazepam           clusters   5y 18kg         diazepam_rectal_cluster_2_5|Verified mg 9.0-9.0 cap=False dpd=[1.0, 2.0] dailymax=None total=18.0 lim=False fixed=None
+      alts: 
+diazepam           clusters   30kg child 9y   diazepam_rectal_cluster_6_11|Verified mg 9.0-9.0 cap=False dpd=[1.0, 2.0] dailymax=None total=18.0 lim=False fixed=None
+      alts: 
+diazepam           clusters   adult 70kg      diazepam_rectal_cluster_12_plus|Verified mg 14.0-14.0 cap=False dpd=[1.0, 2.0] dailymax=None total=28.0 lim=False fixed=None
+      alts: 
+diazepam           clusters   70y 70kg        diazepam_rectal_cluster_12_plus|Verified mg 14.0-14.0 cap=False dpd=[1.0, 2.0] dailymax=None total=28.0 lim=False fixed=None
+      alts: 
