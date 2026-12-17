@@ -6,3 +6,4 @@
 - cards/approved_sites.txt restored: 221 domains (66 owner-approved 19 Nov + the surviving approval list).
 - Plan (owner agreed by creating this repo): 1) back up here after every step; 2) rebuild dose calculator + tests; 3) rebuild master list; 4) P1 cards (268), then P2/P3.
 - 11:25 12-17: batch R1 writers G1-G7 (H001-H049, H037 merged into H024) + master list rebuild (planning/master_list.psv, H050+) running; med drafts rebuild_A1/A2 running. Next owner turn: first vets R1, med vets A1/A2.
+- 11:35 12-17: owner: AI will NOT run on nixpc (the linked PC); nothing from the library was ever downloaded. Master list rebuilt (787+1 rows; H788 bullet casting restored). R1 writers done (48 cards). Running: R2 writers W1-W7 (H050-H098), R1 first vets V1-V7, med A1 vetA, med A2 vetA. Fixed calc frequency parsing ('twice daily'). Owner questions pending: master-list Qs (overlapping pairs, top-40 print set), amox ear same-use?, pneumonia 40 vs 50-80, ibuprofen both-and-notate?
