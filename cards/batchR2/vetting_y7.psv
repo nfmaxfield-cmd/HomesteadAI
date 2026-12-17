@@ -1,0 +1,8 @@
+ID|status|claims checked|errors found|errors fixed|first|note
+H092|Unverified|0 (structure only)|0|0|Y7 2026-12-17|sources not re-opened: web fetch hourly limit; needs re-open
+H093|Provisional|41|3|3|Y7 2026-12-17|all 3 sources re-opened; matches WHO ENC/HBB 2024; stop-rule wording, wet cloth, equipment check fixed; bulb-cleaning + stimulate limit added; 2 splits
+H094|Unverified|1|0|0|Y7 2026-12-17|only [3] checked; [1],[2] not re-opened (fetch limit); 2 splits
+H095|Unverified|2 (arithmetic)|0|0|Y7 2026-12-17|source not re-opened (fetch limit)
+H096|Provisional|24|2|2|Y7 2026-12-17|all 4 re-opened; second source found (WHO/UNICEF/UNHCR IFE Module 2, unhcr.org) agrees with recipe; added 150 ml/kg/day + micronutrient warning
+H097|Unverified|6 (arithmetic)|0|0|Y7 2026-12-17|sources not re-opened (fetch limit); 2 splits
+H098|Unverified|5|10|10|Y7 2026-12-17|10 Tier-3-only records marked [unverified]; added UNL 1920s corn 26.4 bu/acre (Langer's 75-100 is 3-4x); [1]-[7] not re-opened
