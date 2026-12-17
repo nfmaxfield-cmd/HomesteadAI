@@ -129,3 +129,24 @@ Built by the medicine-link pass 2026-12-17 from cards/batchR1-R6 only (R7 and H0
 - Veterinary needs: 8
 
 Top 10 by number of cards: tetanus vaccine (toxoid / Td / Tdap), wound prophylaxis and burns (4); Ringer lactate, other uses: haemorrhagic shock, burn resuscitation, anaphylactic shock, septic shock (4); furosemide, fluid overload during IV fluids / shock (3); ciprofloxacin, shigellosis / childhood dysentery (2); antibiotics for open wounds / war wounds (TCCC prophylaxis; cefazolin, gentamicin, metronidazole after surgery) (2); mastitis: dicloxacillin, cloxacillin, cefalexin, clindamycin, erythromycin (2); nystatin, oral thrush (and nipple thrush in a breastfeeding pair) (2); methylergometrine / ergometrine, postpartum haemorrhage (2); carbetocin, postpartum haemorrhage prevention (2); tetracycline eye ointment (eye antimicrobial), newborn eye prophylaxis (2)
+
+## Added by the R7 link pass (cleanup 2026-12-17)
+
+Scanned cards/batchR7 (not R8). Same rules as above; staged ids checked in tools/data/staging/round5a/5b/5c.json.
+
+- salbutamol (albuterol) inhaler, asthma attack — cards: H254 — **drafting in round 5b (salbutamol_inhaler_asthma_attack)**
+- Ringer lactate (IV), trauma / blood-loss fluid — cards: H255 — adds to "Ringer lactate, other uses" above; live entries are WHO Plan C dehydration only: different use
+- IV fluid (Ringer lactate or 0.9% sodium chloride), acute abdomen — cards: H260 — live Ringer lactate is Plan C only: different use; normal saline has no entry
+- antibiotics for open fractures and amputations (ceftriaxone, cloxacillin, clindamycin, cefalexin named by New WTND) — cards: H255, H256 — live ceftriaxone/clindamycin/cefalexin are other uses; round 5a cloxacillin_iv_* is severe staphylococcal infection: different use
+- cefoxitin (or another cephalosporin), suspected bowel ischaemia before surgery — cards: H260
+- thiamine, refeeding syndrome — cards: H259 — **drafting in round 5c (thiamine_refeeding_adult; adult only)**
+- potassium, phosphate, magnesium, refeeding syndrome — cards: H259 — **drafting in round 5c (potassium_refeeding_adult, phosphate_refeeding_adult, magnesium_refeeding_adult; adult only)**
+- vitamin B co-strong and multivitamin / trace elements, refeeding — cards: H259
+- ReSoMal and ORS for severe acute malnutrition (MSF SAM plans) — cards: H259 — live ORS plan A/B are for children without SAM: different use
+- amoxicillin, routine antibiotic in severe acute malnutrition (MSF SAM regimen) — cards: H259 — live amoxicillin entries differ in frequency and per-kg dose: different use
+- ampicillin + gentamicin, severe infection in severe acute malnutrition — cards: H259 — **drafting in round 5a (ampicillin_severe_*, gentamicin_severe_*)**
+- levonorgestrel, emergency contraception — cards: H262 — **drafting in round 5b (levonorgestrel_emergency_contraception)**
+- vitamin D supplement, older adults (bone, muscle and nerve health) — cards: H272 — live vitamin D entries are rickets/osteomalacia treatment and prevention in babies and pregnancy: different use
+- Veterinary: pentobarbital (controlled), xylazine, acepromazine, ketamine, intrathecal lidocaine, potassium chloride / magnesium sulfate for animal euthanasia — cards: H265 — owner decision (veterinary; pentobarbital and ketamine are controlled)
+
+R7 counts: 13 human medicine/use needs (5 drafting in round 5), 1 veterinary group.
