@@ -5,3 +5,10 @@ H304|25|leads U Arizona, TAMU|all content|1
 H305|27|carried from H050/H052/H121; leads Clemson ram pump, VT, UC ANR|ram, solar, windmill, rope, suction|1
 H306|25|carried from H052/H054/H122; leads USU, Toronto|freeze, joints, lead, burst|1
 H307|35|carried from H121 (WHO TN3), H052, H051, H054, H122; leads CDC, ready.gov|tank bleach dose, schedule, plastics|1
+H301|57|ready.gov [1], Public Safety Canada [2] (both opened)|US regional hazard, gas shutoff method, tsunami height/distance, wellhead checks, strap specs|0 searches, 2 fetches (writer g5b completion)
+H302|54|Health Canada well test [1], CT DPH private well testing [7] and lead [8]; carried H051/H054/H121|Health Canada MACs and EPA MCLs (not opened), regions, field strips, RO/distillation for As/U/nitrate|2 searches, 3 fetches (g5b)
+H303|46|CDC pets/livestock [1], CDC about HABs [2], EPA HAB FAQ 2016 [3]|bleach on toxins, skin/breathing symptoms, prevention, safe-again timing|1 search, 3 fetches (g5b)
+H304|40|U Arizona AZ1564 [1] only|sizing, contour finding, check dams, regions, water law outside AZ, mosquitoes|0 searches, 1 fetch (g5b)
+H305|48|Clemson LGP 1017 ram pump [1]; carried H050/H052/H121|solar, windmill, rope pump, suction lift, drilled-well hand pump|0 searches, 1 fetch (g5b)
+H306|50|USU frozen pipes [1], CT DPH lead [2][3]; carried H052/H054/H122|joints/repair by pipe type, pipe ID, drain-down, freeze temps|0 searches, 1 fetch shared (g5b)
+H307|53|Nova Scotia cistern [6], CDC emergency water supply [2]; carried WHO TN3 etc.|cleaning interval, plastics/resin codes, salvaged drum cleaning, bleach strength adjustment|1 search, 2 fetches (g5b)
