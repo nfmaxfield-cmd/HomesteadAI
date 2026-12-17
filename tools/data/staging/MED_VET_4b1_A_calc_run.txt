@@ -1,0 +1,233 @@
+validate(): no validate()
+
+=== doxycycline_lyme [Provisional] — Lyme disease: early, erythema migrans (bull's-eye rash) or non-focal symptoms, child under 45 kg
+  newborn         REFUSE/POINT: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y              DOSE: 2.2-2.2 mg/kg x 10 kg = 22-22 mg per dose; 22 mg x 2 doses a day = 44 mg a day
+  5y              DOSE: 2.2-2.2 mg/kg x 18 kg = 39.6-39.6 mg per dose; 39.6 mg x 2 doses a day = 79.2 mg a day
+  10y             DOSE: 2.2-2.2 mg/kg x 30 kg = 66-66 mg per dose; 66 mg x 2 doses a day = 132 mg a day
+  15y             REFUSE/POINT: Only covers weight under 45 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> doxycycline_lyme_adult
+  adult           REFUSE/POINT: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> doxycycline_lyme_adult
+  pregnant adult  REFUSE/POINT: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> doxycycline_lyme_adult
+
+=== doxycycline_lyme_adult [Verified] — Lyme disease: early, erythema migrans or non-focal symptoms, 45 kg and over and adults
+  newborn         REFUSE/POINT: Not covered under 45 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y              REFUSE/POINT: Not covered under 45 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> doxycycline_lyme
+  5y              REFUSE/POINT: Not covered under 45 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> doxycycline_lyme
+  10y             REFUSE/POINT: Not covered under 45 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> doxycycline_lyme
+  15y             DOSE: Fixed dose (not weight-based): 45 kg and over and adults: 100 mg twice daily for 10-14 days (CDC; AAFP/IDSA 10 days; NICE 21 days, or 200 mg once daily).
+  adult           DOSE: Fixed dose (not weight-based): 45 kg and over and adults: 100 mg twice daily for 10-14 days (CDC; AAFP/IDSA 10 days; NICE 21 days, or 200 mg once daily).
+  pregnant adult  DOSE: Fixed dose (not weight-based): 45 kg and over and adults: 100 mg twice daily for 10-14 days (CDC; AAFP/IDSA 10 days; NICE 21 days, or 200 mg once daily). | CI: Allergy to any tetracycline; Pregnancy: use amoxicillin (amoxicillin_lyme_adult)
+
+=== doxycycline_lyme_prophylaxis [Verified] — Lyme disease prevention after a high-risk tick bite: single dose, child under 45 kg
+  newborn         REFUSE/POINT: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y              DOSE: 4.4-4.4 mg/kg x 10 kg = 44-44 mg per dose; 44 mg x 1 doses a day = 44 mg a day
+  5y              DOSE: 4.4-4.4 mg/kg x 18 kg = 79.2-79.2 mg per dose; 79.2 mg x 1 doses a day = 79.2 mg a day
+  10y             DOSE: 4.4-4.4 mg/kg x 30 kg = 132-132 mg per dose; 132 mg x 1 doses a day = 132 mg a day
+  15y             REFUSE/POINT: Only covers weight under 45 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> doxycycline_lyme_prophylaxis_adult
+  adult           REFUSE/POINT: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> doxycycline_lyme_prophylaxis_adult
+  pregnant adult  REFUSE/POINT: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> doxycycline_lyme_prophylaxis_adult
+
+=== doxycycline_lyme_prophylaxis_adult [Verified] — Lyme disease prevention after a high-risk tick bite: single dose, 45 kg and over and adults
+  newborn         REFUSE/POINT: Not covered under 45 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y              REFUSE/POINT: Not covered under 45 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> doxycycline_lyme_prophylaxis
+  5y              REFUSE/POINT: Not covered under 45 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> doxycycline_lyme_prophylaxis
+  10y             REFUSE/POINT: Not covered under 45 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> doxycycline_lyme_prophylaxis
+  15y             DOSE: Fixed dose (not weight-based): 45 kg and over and adults: 200 mg as a single dose within 72 hours of tick removal (CDC, AAFP/IDSA).
+  adult           DOSE: Fixed dose (not weight-based): 45 kg and over and adults: 200 mg as a single dose within 72 hours of tick removal (CDC, AAFP/IDSA).
+  pregnant adult  DOSE: Fixed dose (not weight-based): 45 kg and over and adults: 200 mg as a single dose within 72 hours of tick removal (CDC, AAFP/IDSA). | CI: Allergy to any tetracycline; Only after a high-risk bite (Ixodes tick, Lyme area, attached 36 h+ / engorged, within 72 h)
+
+=== amoxicillin_lyme [Provisional] — Lyme disease: early, erythema migrans, child (alternative to doxycycline; first choice under 9 in NICE)
+  newborn         REFUSE/POINT: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y              DOSE: 16.67-16.67 mg/kg x 10 kg = 166.66-166.66 mg per dose; daily maximum 50 mg/kg x 10 kg = 500 mg; 166.66 mg x 3 doses a day = 499.98 mg a day
+  5y              DOSE: 16.67-16.67 mg/kg x 18 kg = 299.99-299.99 mg per dose; daily maximum 50 mg/kg x 18 kg = 900 mg; 299.99 mg x 3 doses a day = 899.96 mg a day
+  10y             DOSE: 16.67-16.67 mg/kg x 30 kg = 499.98-499.98 mg per dose; daily maximum 50 mg/kg x 30 kg = 1500 mg; 499.98 mg x 3 doses a day = 1499.94 mg a day
+  15y             DOSE: 16.67-16.67 mg/kg x 50 kg = 833.3-833.3 mg per dose; capped at the maximum single dose of 500 mg; daily maximum 50 mg/kg x 50 kg = 2500 mg; 500 mg x 3 doses a day = 1500 mg a day
+  adult           REFUSE/POINT: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. -> amoxicillin_lyme_adult
+  pregnant adult  REFUSE/POINT: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. -> amoxicillin_lyme_adult
+
+=== amoxicillin_lyme_adult [Verified] — Lyme disease: early, erythema migrans, adults incl. pregnancy (alternative to doxycycline)
+  newborn         REFUSE/POINT: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              REFUSE/POINT: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. -> amoxicillin_lyme
+  5y              REFUSE/POINT: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. -> amoxicillin_lyme
+  10y             REFUSE/POINT: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. -> amoxicillin_lyme
+  15y             REFUSE/POINT: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. -> amoxicillin_lyme
+  adult           DOSE: 500 mg x 3 doses a day = 1500 mg a day
+  pregnant adult  DOSE: 500 mg x 3 doses a day = 1500 mg a day | CI: Penicillin allergy
+
+=== penicillin_v_strep_under1 [Verified] — strep throat (streptococcal pharyngitis) and scarlet fever: under 1 year (from 1 month)
+  newborn         REFUSE/POINT: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y              REFUSE/POINT: Not covered above age 0.99 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. -> penicillin_v_strep_1to5
+  5y              REFUSE/POINT: Not covered above age 0.99 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. -> penicillin_v_strep_1to5
+  10y             REFUSE/POINT: Not covered above age 0.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. -> penicillin_v_strep_6to11
+  15y             REFUSE/POINT: Not covered above age 0.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. -> penicillin_v_strep_12plus
+  adult           REFUSE/POINT: Not covered above age 0.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. -> penicillin_v_strep_12plus
+  pregnant adult  REFUSE/POINT: Not covered above age 0.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. -> penicillin_v_strep_12plus
+
+=== penicillin_v_strep_1to5 [Verified] — strep throat (streptococcal pharyngitis) and scarlet fever: 1 to 5 years
+  newborn         REFUSE/POINT: Not covered under age 1 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              DOSE: Fixed dose (not weight-based): 1 to 5 years (10 to under 21 kg): 250 mg twice daily (MSF, NICE; NICE also 125 mg four times daily).
+  5y              DOSE: Fixed dose (not weight-based): 1 to 5 years (10 to under 21 kg): 250 mg twice daily (MSF, NICE; NICE also 125 mg four times daily).
+  10y             REFUSE/POINT: Not covered above age 5.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. -> penicillin_v_strep_6to11
+  15y             REFUSE/POINT: Not covered above age 5.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. -> penicillin_v_strep_12plus
+  adult           REFUSE/POINT: Not covered above age 5.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. -> penicillin_v_strep_12plus
+  pregnant adult  REFUSE/POINT: Not covered above age 5.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. -> penicillin_v_strep_12plus
+
+=== penicillin_v_strep_6to11 [Verified] — strep throat (streptococcal pharyngitis) and scarlet fever: 6 to 11 years
+  newborn         REFUSE/POINT: Not covered under age 6 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              REFUSE/POINT: Not covered under age 6 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. -> penicillin_v_strep_1to5
+  5y              REFUSE/POINT: Not covered under age 6 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. -> penicillin_v_strep_1to5
+  10y             DOSE: Fixed dose (not weight-based): 6 to 11 years (21 to under 39 kg): 500 mg twice daily (MSF, NICE; NICE also 250 mg four times daily).
+  15y             REFUSE/POINT: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. -> penicillin_v_strep_12plus
+  adult           REFUSE/POINT: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. -> penicillin_v_strep_12plus
+  pregnant adult  REFUSE/POINT: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. -> penicillin_v_strep_12plus
+
+=== penicillin_v_strep_12plus [Verified] — strep throat (streptococcal pharyngitis) and scarlet fever: 12 years and over and adults
+  newborn         REFUSE/POINT: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              REFUSE/POINT: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. -> penicillin_v_strep_1to5
+  5y              REFUSE/POINT: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. -> penicillin_v_strep_1to5
+  10y             REFUSE/POINT: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. -> penicillin_v_strep_6to11
+  15y             DOSE: Fixed dose (not weight-based): 12 years and over and adults (39 kg and over): 1 g twice daily (MSF, NICE; NICE also 500 mg four times daily).
+  adult           DOSE: Fixed dose (not weight-based): 12 years and over and adults (39 kg and over): 1 g twice daily (MSF, NICE; NICE also 500 mg four times daily).
+  pregnant adult  DOSE: Fixed dose (not weight-based): 12 years and over and adults (39 kg and over): 1 g twice daily (MSF, NICE; NICE also 500 mg four times daily). | CI: Penicillin allergy (MSF): see clindamycin / NICE clarithromycin or erythromycin (not in this table).
+
+=== nitrofurantoin_cystitis_child [Provisional] — simple cystitis (bladder infection; no fever or back pain): child 3 months to 11 years
+  newborn         REFUSE/POINT: Not covered under age 0.25 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              DOSE: 0.75-0.75 mg/kg x 10 kg = 7.5-7.5 mg per dose; 7.5 mg x 4 doses a day = 30 mg a day
+  5y              DOSE: 0.75-0.75 mg/kg x 18 kg = 13.5-13.5 mg per dose; 13.5 mg x 4 doses a day = 54 mg a day
+  10y             DOSE: 0.75-0.75 mg/kg x 30 kg = 22.5-22.5 mg per dose; 22.5 mg x 4 doses a day = 90 mg a day
+  15y             REFUSE/POINT: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. -> nitrofurantoin_cystitis_12to15
+  adult           REFUSE/POINT: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. -> nitrofurantoin_cystitis_adult
+  pregnant adult  REFUSE/POINT: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. -> nitrofurantoin_cystitis_adult
+
+=== nitrofurantoin_cystitis_12to15 [Provisional] — simple cystitis (bladder infection; no fever or back pain): 12 to 15 years
+  newborn         REFUSE/POINT: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              REFUSE/POINT: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. -> nitrofurantoin_cystitis_child
+  5y              REFUSE/POINT: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. -> nitrofurantoin_cystitis_child
+  10y             REFUSE/POINT: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. -> nitrofurantoin_cystitis_child
+  15y             DOSE: Fixed dose (not weight-based): 12 to 15 years: 50 mg four times a day, or 100 mg modified-release twice a day, for 3 days (NICE). Pregnant (NICE pregnancy table is 12+): same dose for 7 days; avoid at term.
+  adult           REFUSE/POINT: Not covered above age 15.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. -> nitrofurantoin_cystitis_adult
+  pregnant adult  REFUSE/POINT: Not covered above age 15.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. -> nitrofurantoin_cystitis_adult
+
+=== nitrofurantoin_cystitis_adult [Provisional] — simple cystitis (bladder infection; no fever or back pain): 16 and over and adults
+  newborn         REFUSE/POINT: Not covered under age 16 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              REFUSE/POINT: Not covered under age 16 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. -> nitrofurantoin_cystitis_child
+  5y              REFUSE/POINT: Not covered under age 16 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. -> nitrofurantoin_cystitis_child
+  10y             REFUSE/POINT: Not covered under age 16 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. -> nitrofurantoin_cystitis_child
+  15y             REFUSE/POINT: Not covered under age 16 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. -> nitrofurantoin_cystitis_12to15
+  adult           DOSE: Fixed dose (not weight-based): 16 and over: 100 mg modified-release twice a day (or 50 mg four times a day) - women 3 days; men and pregnant women 7 days (NICE). Not in the last month of pregnancy.
+  pregnant adult  DOSE: Fixed dose (not weight-based): 16 and over: 100 mg modified-release twice a day (or 50 mg four times a day) - women 3 days; men and pregnant women 7 days (NICE). Not in the last month of pregnancy. | CI: Kidney impairment (MSF); NICE: not first choice if eGFR under 45 (30-44 only with caution for resistant germs); G6PD deficiency (MSF); Last month of pregnancy /
+
+=== fosfomycin_cystitis [Verified] — simple cystitis in women (bladder infection; no fever or back pain): 16 and over
+  newborn         REFUSE/POINT: Not covered under age 16 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              REFUSE/POINT: Not covered under age 16 years (person is 1). No vetted dose covers this person; get help.
+  5y              REFUSE/POINT: Not covered under age 16 years (person is 5). No vetted dose covers this person; get help.
+  10y             REFUSE/POINT: Not covered under age 16 years (person is 10). No vetted dose covers this person; get help.
+  15y             REFUSE/POINT: Not covered under age 16 years (person is 15). No vetted dose covers this person; get help.
+  adult           DOSE: Fixed dose (not weight-based): Women 16 and over: 3 g as a single dose (one sachet) (MSF, NICE).
+  pregnant adult  DOSE: Fixed dose (not weight-based): Women 16 and over: 3 g as a single dose (one sachet) (MSF, NICE). | CI: Severe kidney impairment (MSF); Allergy to fosfomycin
+
+=== clindamycin_skin [Provisional] — skin infection (cellulitis; erysipelas) when allergic to penicillin: child under 45 kg
+  newborn         REFUSE/POINT: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y              DOSE: 10-13 mg/kg x 10 kg = 100-130 mg per dose; 130 mg x 3 doses a day = 390 mg a day
+  5y              DOSE: 10-13 mg/kg x 18 kg = 180-234 mg per dose; 234 mg x 3 doses a day = 702 mg a day
+  10y             DOSE: 10-13 mg/kg x 30 kg = 300-390 mg per dose; 390 mg x 3 doses a day = 1170 mg a day
+  15y             REFUSE/POINT: Only covers weight under 45 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> clindamycin_skin_adult
+  adult           REFUSE/POINT: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> clindamycin_skin_adult
+  pregnant adult  REFUSE/POINT: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> clindamycin_skin_adult
+
+=== clindamycin_skin_adult [Provisional] — skin infection (cellulitis; erysipelas) when allergic to penicillin: 45 kg and over and adults
+  newborn         REFUSE/POINT: Not covered under 45 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y              REFUSE/POINT: Not covered under 45 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> clindamycin_skin
+  5y              REFUSE/POINT: Not covered under 45 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> clindamycin_skin
+  10y             REFUSE/POINT: Not covered under 45 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> clindamycin_skin
+  15y             DOSE: Fixed dose (not weight-based): 45 kg and over (13 years and over) and adults: 600 mg 3 times daily for 7 to 10 days (MSF).
+  adult           DOSE: Fixed dose (not weight-based): 45 kg and over (13 years and over) and adults: 600 mg 3 times daily for 7 to 10 days (MSF).
+  pregnant adult  DOSE: Fixed dose (not weight-based): 45 kg and over (13 years and over) and adults: 600 mg 3 times daily for 7 to 10 days (MSF). | CI: Allergy to lincosamides (clindamycin/lincomycin); Past pseudomembranous colitis
+
+=== ceftriaxone_severe_newborn [Provisional] — severe bacterial infection (sepsis; meningitis; pneumonia; typhoid; shigellosis): newborn (under 1 month)
+  newborn         DOSE: 50-80 mg/kg x 3 kg = 150-240 mg per dose; 240 mg x 1 doses a day = 240 mg a day
+  1y              REFUSE/POINT: Not covered above age 0.08 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. -> ceftriaxone_severe_child
+  5y              REFUSE/POINT: Not covered above age 0.08 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. -> ceftriaxone_severe_child
+  10y             REFUSE/POINT: Not covered above age 0.08 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. -> ceftriaxone_severe_child
+  15y             REFUSE/POINT: Not covered above age 0.08 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. -> ceftriaxone_severe_adult
+  adult           REFUSE/POINT: Not covered above age 0.08 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. -> ceftriaxone_severe_adult
+  pregnant adult  REFUSE/POINT: Not covered above age 0.08 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. -> ceftriaxone_severe_adult
+
+=== ceftriaxone_severe_child [Provisional] — severe bacterial infection (sepsis; meningitis; pneumonia; typhoid; shigellosis): child 1 month and over, under 50 kg
+  newborn         REFUSE/POINT: Not covered under age 0.08 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id. -> ceftriaxone_severe_newborn
+  1y              DOSE: 50-100 mg/kg x 10 kg = 500-1000 mg per dose; 1000 mg x 1 doses a day = 1000 mg a day
+  5y              DOSE: 50-100 mg/kg x 18 kg = 900-1800 mg per dose; 1800 mg x 1 doses a day = 1800 mg a day
+  10y             DOSE: 50-100 mg/kg x 30 kg = 1500-3000 mg per dose; 3000 mg x 1 doses a day = 3000 mg a day
+  15y             REFUSE/POINT: Only covers weight under 50 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> ceftriaxone_severe_adult
+  adult           REFUSE/POINT: Only covers weight under 50 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> ceftriaxone_severe_adult
+  pregnant adult  REFUSE/POINT: Only covers weight under 50 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> ceftriaxone_severe_adult
+
+=== ceftriaxone_severe_adult [Provisional] — severe bacterial infection (sepsis; meningitis; pneumonia; typhoid; shigellosis): 50 kg and over and adults
+  newborn         REFUSE/POINT: Not covered under 50 kg (person is 3 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> ceftriaxone_severe_newborn
+  1y              REFUSE/POINT: Not covered under 50 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> ceftriaxone_severe_child
+  5y              REFUSE/POINT: Not covered under 50 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> ceftriaxone_severe_child
+  10y             REFUSE/POINT: Not covered under 50 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> ceftriaxone_severe_child
+  15y             DOSE: Fixed dose (not weight-based): 50 kg and over and adults: 1 to 2 g once daily (meningitis and typhoid fever: up to 2 g twice daily or 4 g once daily) (MSF).
+  adult           DOSE: Fixed dose (not weight-based): 50 kg and over and adults: 1 to 2 g once daily (meningitis and typhoid fever: up to 2 g twice daily or 4 g once daily) (MSF).
+  pregnant adult  DOSE: Fixed dose (not weight-based): 50 kg and over and adults: 1 to 2 g once daily (meningitis and typhoid fever: up to 2 g twice daily or 4 g once daily) (MSF). | CI: Allergy to cephalosporins or penicillins (cross-sensitivity) (MSF); Newborns with jaundice (MSF); Anyone receiving calcium gluconate; never mix with calcium sol
+
+=== ceftriaxone_gonorrhoea [Provisional] — gonorrhoea (cervicitis; urethritis): child under 45 kg, single dose
+  newborn         REFUSE/POINT: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              DOSE: Fixed dose (not weight-based): Child under 45 kg: 125 mg IM single dose (MSF).
+  5y              DOSE: Fixed dose (not weight-based): Child under 45 kg: 125 mg IM single dose (MSF).
+  10y             DOSE: Fixed dose (not weight-based): Child under 45 kg: 125 mg IM single dose (MSF).
+  15y             REFUSE/POINT: Only covers weight under 45 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> ceftriaxone_gonorrhoea_adult
+  adult           REFUSE/POINT: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> ceftriaxone_gonorrhoea_adult
+  pregnant adult  REFUSE/POINT: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> ceftriaxone_gonorrhoea_adult
+
+=== ceftriaxone_gonorrhoea_adult [Provisional] — gonorrhoea (cervicitis; urethritis): 45 kg and over and adults, single dose
+  newborn         REFUSE/POINT: Not covered under 45 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y              REFUSE/POINT: Not covered under 45 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> ceftriaxone_gonorrhoea
+  5y              REFUSE/POINT: Not covered under 45 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> ceftriaxone_gonorrhoea
+  10y             REFUSE/POINT: Not covered under 45 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. -> ceftriaxone_gonorrhoea
+  15y             DOSE: Fixed dose (not weight-based): 45 kg and over and adults: 500 mg IM single dose (MSF).
+  adult           DOSE: Fixed dose (not weight-based): 45 kg and over and adults: 500 mg IM single dose (MSF).
+  pregnant adult  DOSE: Fixed dose (not weight-based): 45 kg and over and adults: 500 mg IM single dose (MSF). | CI: Allergy to cephalosporins or penicillins (cross-sensitivity) (MSF); Newborns with jaundice (MSF); Anyone receiving calcium gluconate; never mix with calcium sol
+
+=== ceftriaxone_pelvic [Verified] — pelvic infection (pelvic inflammatory disease; salpingitis): adult women, outpatient, single dose (part of a 3-medicine combination)
+  newborn         REFUSE/POINT: This is an adult-only fixed dose; the source gives no dose under 18 (person is 0.02). No vetted dose covers this person; get help.
+  1y              REFUSE/POINT: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this person; get help.
+  5y              REFUSE/POINT: This is an adult-only fixed dose; the source gives no dose under 18 (person is 5). No vetted dose covers this person; get help.
+  10y             REFUSE/POINT: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this person; get help.
+  15y             REFUSE/POINT: This is an adult-only fixed dose; the source gives no dose under 18 (person is 15). No vetted dose covers this person; get help.
+  adult           DOSE: 500 mg x 1 doses a day = 500 mg a day
+  pregnant adult  DOSE: 500 mg x 1 doses a day = 500 mg a day | CI: Allergy to cephalosporins or penicillins (cross-sensitivity) (MSF); Newborns with jaundice (MSF); Anyone receiving calcium gluconate; never mix with calcium sol
+
+=== doxycycline_pelvic [Verified] — pelvic infection (pelvic inflammatory disease; salpingitis): adult women, not pregnant (part of a 3-medicine combination)
+  newborn         REFUSE/POINT: This is an adult-only fixed dose; the source gives no dose under 18 (person is 0.02). No vetted dose covers this person; get help.
+  1y              REFUSE/POINT: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this person; get help.
+  5y              REFUSE/POINT: This is an adult-only fixed dose; the source gives no dose under 18 (person is 5). No vetted dose covers this person; get help.
+  10y             REFUSE/POINT: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this person; get help.
+  15y             REFUSE/POINT: This is an adult-only fixed dose; the source gives no dose under 18 (person is 15). No vetted dose covers this person; get help.
+  adult           DOSE: 100 mg x 2 doses a day = 200 mg a day
+  pregnant adult  DOSE: 100 mg x 2 doses a day = 200 mg a day | CI: Pregnancy (HSE: contraindicated) and breast-feeding: MSF uses erythromycin instead (erythromycin_pelvic); Allergy to any tetracycline
+
+=== metronidazole_pelvic [Provisional] — pelvic infection (pelvic inflammatory disease; salpingitis): adult women (part of a 3-medicine combination)
+  newborn         REFUSE/POINT: This is an adult-only fixed dose; the source gives no dose under 18 (person is 0.02). No vetted dose covers this person; get help.
+  1y              REFUSE/POINT: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this person; get help.
+  5y              REFUSE/POINT: This is an adult-only fixed dose; the source gives no dose under 18 (person is 5). No vetted dose covers this person; get help.
+  10y             REFUSE/POINT: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this person; get help.
+  15y             REFUSE/POINT: This is an adult-only fixed dose; the source gives no dose under 18 (person is 15). No vetted dose covers this person; get help.
+  adult           DOSE: 500 mg x 2 doses a day = 1000 mg a day
+  pregnant adult  DOSE: 500 mg x 2 doses a day = 1000 mg a day | CI: Allergy to metronidazole or another nitroimidazole (tinidazole, secnidazole) (MSF)
+
+=== erythromycin_pelvic [Provisional] — pelvic infection (pelvic inflammatory disease; salpingitis): adult women who are pregnant or breast-feeding (replaces doxycycline in the combination)
+  newborn         REFUSE/POINT: This is an adult-only fixed dose; the source gives no dose under 18 (person is 0.02). No vetted dose covers this person; get help.
+  1y              REFUSE/POINT: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this person; get help.
+  5y              REFUSE/POINT: This is an adult-only fixed dose; the source gives no dose under 18 (person is 5). No vetted dose covers this person; get help.
+  10y             REFUSE/POINT: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this person; get help.
+  15y             REFUSE/POINT: This is an adult-only fixed dose; the source gives no dose under 18 (person is 15). No vetted dose covers this person; get help.
+  adult           DOSE: 1000 mg x 2 doses a day = 2000 mg a day
+  pregnant adult  DOSE: 1000 mg x 2 doses a day = 2000 mg a day | CI: Single-dose azithromycin does NOT work for this (MSF).
+
+=== extra checks (vetter A)
+test_structure.validate() on merged copy (53 + 25 = 78 entries): [] (no errors)
+10 y 30 kg doxycycline_lyme other_doses: NICE 2.5 mg/kg x 30 kg = 75 mg per dose; 75 mg x 2 doses a day = 150 mg a day  <- day-1 / severe total; after day 1 NICE is 2.5 mg/kg per DAY (see report, still open)
+10 y 30 kg amoxicillin_lyme other_doses: NICE 30 mg/kg x 30 kg = 900 mg per dose x 3 = 2700 mg a day
+Doxycycline 5 y, indication "lyme": choose list -> treatment (doxycycline_lyme, _adult) vs prevention (doxycycline_lyme_prophylaxis, _adult)
+pytest homestead_tools (live data): 24 passed; (merged data via HOMESTEAD_TOOLDATA): 24 passed
