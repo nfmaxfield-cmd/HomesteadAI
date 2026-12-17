@@ -1,0 +1,128 @@
+# MED_VET_5b_A calculator run, merged temp copy (live 139 + 25 round5b after vetter A), 2026-12-17
+validate errors: []
+salbutamol [asthma attack] newborn: REFUSED/ERROR: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+salbutamol [asthma attack] 1y: id=salbutamol_inhaler_asthma_attack | Fixed dose (not weight-based): Puffs of a 100 microgram/puff inhaler, through a spacer (face mask on the spacer under 3 years, MSF). All sources shown | mg None-None | 
+salbutamol [asthma attack] 5y: id=salbutamol_inhaler_asthma_attack | Fixed dose (not weight-based): Puffs of a 100 microgram/puff inhaler, through a spacer (face mask on the spacer under 3 years, MSF). All sources shown | mg None-None | 
+salbutamol [asthma attack] 10y: id=salbutamol_inhaler_asthma_attack | Fixed dose (not weight-based): Puffs of a 100 microgram/puff inhaler, through a spacer (face mask on the spacer under 3 years, MSF). All sources shown | mg None-None | 
+salbutamol [asthma attack] 15y: id=salbutamol_inhaler_asthma_attack | Fixed dose (not weight-based): Puffs of a 100 microgram/puff inhaler, through a spacer (face mask on the spacer under 3 years, MSF). All sources shown | mg None-None | 
+salbutamol [asthma attack] adult: id=salbutamol_inhaler_asthma_attack | Fixed dose (not weight-based): Puffs of a 100 microgram/puff inhaler, through a spacer (face mask on the spacer under 3 years, MSF). All sources shown | mg None-None | 
+salbutamol [asthma attack] pregnant adult: id=salbutamol_inhaler_asthma_attack | Fixed dose (not weight-based): Puffs of a 100 microgram/puff inhaler, through a spacer (face mask on the spacer under 3 years, MSF). All sources shown | mg None-None | 
+
+salbutamol [asthma attack] newborn: REFUSED/ERROR: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+salbutamol [asthma attack] 1y: id=salbutamol_nebulised_asthma_under5 | Fixed dose (not weight-based): Under 5 years: salbutamol 2.5 mg (1.25 ml) with ipratropium 0.25 mg (1 ml) by nebuliser every 20 minutes for the first  | mg None-None | 
+salbutamol [asthma attack] 5y: id=salbutamol_nebulised_asthma_5to11 | Fixed dose (not weight-based): Age 5 to 11: salbutamol 2.5 to 5 mg (1.25 to 2.5 ml) with ipratropium 0.5 mg (2 ml) by nebuliser every 20 minutes for t | mg None-None | 
+salbutamol [asthma attack] 10y: id=salbutamol_nebulised_asthma_5to11 | Fixed dose (not weight-based): Age 5 to 11: salbutamol 2.5 to 5 mg (1.25 to 2.5 ml) with ipratropium 0.5 mg (2 ml) by nebuliser every 20 minutes for t | mg None-None | 
+salbutamol [asthma attack] 15y: id=salbutamol_nebulised_asthma_12plus | Fixed dose (not weight-based): Age 12 and over and adults: salbutamol 5 mg (2.5 ml) with ipratropium 0.5 mg (2 ml) by nebuliser every 20 minutes for t | mg None-None | 
+salbutamol [asthma attack] adult: id=salbutamol_nebulised_asthma_12plus | Fixed dose (not weight-based): Age 12 and over and adults: salbutamol 5 mg (2.5 ml) with ipratropium 0.5 mg (2 ml) by nebuliser every 20 minutes for t | mg None-None | 
+salbutamol [asthma attack] pregnant adult: id=salbutamol_nebulised_asthma_12plus | Fixed dose (not weight-based): Age 12 and over and adults: salbutamol 5 mg (2.5 ml) with ipratropium 0.5 mg (2 ml) by nebuliser every 20 minutes for t | mg None-None | 
+
+prednisolone [asthma attack] newborn: REFUSED/ERROR: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+prednisolone [asthma attack] 1y: id=prednisolone_asthma_attack_under2 | Fixed dose (not weight-based): Under 2 years: 10 mg prednisolone (BTS/SIGN), once daily; up to 3 days usually enough. | mg None-None | MSF dose, severe attack (no age given), or a child; Child already on maintenance steroid tablets (BTS/
+prednisolone [asthma attack] 5y: id=prednisolone_asthma_attack_2to5 | Fixed dose (not weight-based): Age 2 to 5: 20 mg prednisolone (BTS/SIGN), once daily; up to 3 days usually enough. | mg None-None | MSF dose, severe attack (no age given), or a child; Child already on maintenance steroid tablets (BTS/
+prednisolone [asthma attack] 10y: id=prednisolone_asthma_attack_6plus | 1-2 mg/kg x 30 kg = 30-60 mg per dose; capped at the maximum single dose of 50 mg; 50 mg x 1 doses a day = 50 mg a day | mg 30.0-50 | BTS/SIGN fixed dose, child older than five years; Child already on maintenance steroid tablets (BTS/
+prednisolone [asthma attack] 15y: id=prednisolone_asthma_attack_6plus | 1-2 mg/kg x 50 kg = 50-100 mg per dose; capped at the maximum single dose of 50 mg; 50 mg x 1 doses a day = 50 mg a day | mg 50.0-50 | BTS/SIGN fixed dose, child older than five years; Child already on maintenance steroid tablets (BTS/
+prednisolone [asthma attack] adult: id=prednisolone_asthma_attack_6plus | 1-2 mg/kg x 70 kg = 70-140 mg per dose; capped at the maximum single dose of 50 mg; 50 mg x 1 doses a day = 50 mg a day | mg 50-50 | BTS/SIGN fixed dose, child older than five years; Child already on maintenance steroid tablets (BTS/
+prednisolone [asthma attack] pregnant adult: id=prednisolone_asthma_attack_6plus | 1-2 mg/kg x 70 kg = 70-140 mg per dose; capped at the maximum single dose of 50 mg; 50 mg x 1 doses a day = 50 mg a day | mg 50-50 | BTS/SIGN fixed dose, child older than five years; Child already on maintenance steroid tablets (BTS/
+
+prednisolone [croup] newborn: REFUSED/ERROR: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+prednisolone [croup] 1y: id=prednisolone_croup | 1-1 mg/kg x 10 kg = 10-10 mg per dose; 10 mg x 1 doses a day = 10 mg a day | mg 10.0-10.0 | 
+prednisolone [croup] 5y: id=prednisolone_croup | 1-1 mg/kg x 18 kg = 18-18 mg per dose; 18 mg x 1 doses a day = 18 mg a day | mg 18.0-18.0 | 
+prednisolone [croup] 10y: id=prednisolone_croup | 1-1 mg/kg x 30 kg = 30-30 mg per dose; 30 mg x 1 doses a day = 30 mg a day | mg 30.0-30.0 | 
+prednisolone [croup] 15y: REFUSED/ERROR: Not covered above age 12 years (person is 15). No vetted dose covers this person; get help.
+prednisolone [croup] adult: REFUSED/ERROR: Not covered above age 12 years (person is 30). No vetted dose covers this person; get help.
+prednisolone [croup] pregnant adult: REFUSED/ERROR: Not covered above age 12 years (person is 30). No vetted dose covers this person; get help.
+
+dexamethasone [asthma attack] newborn: REFUSED/ERROR: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+dexamethasone [asthma attack] 1y: id=dexamethasone_asthma_attack_child | 0.15-0.6 mg/kg x 10 kg = 1.5-6 mg per dose; 6 mg x 1 doses a day = 6 mg a day | mg 1.5-6.0 | 
+dexamethasone [asthma attack] 5y: id=dexamethasone_asthma_attack_child | 0.15-0.6 mg/kg x 18 kg = 2.7-10.8 mg per dose; 10.8 mg x 1 doses a day = 10.8 mg a day | mg 2.7-10.8 | 
+dexamethasone [asthma attack] 10y: id=dexamethasone_asthma_attack_child | 0.15-0.6 mg/kg x 30 kg = 4.5-18 mg per dose; capped at the maximum single dose of 16 mg; 16 mg x 1 doses a day = 16 mg a day | mg 4.5-16 | 
+dexamethasone [asthma attack] 15y: REFUSED/ERROR: Not covered above age 11.99 years (person is 15). No vetted dose covers this person; get help.
+dexamethasone [asthma attack] adult: REFUSED/ERROR: Not covered above age 11.99 years (person is 30). No vetted dose covers this person; get help.
+dexamethasone [asthma attack] pregnant adult: REFUSED/ERROR: Not covered above age 11.99 years (person is 30). No vetted dose covers this person; get help.
+
+dexamethasone [croup] newborn: REFUSED/ERROR: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+dexamethasone [croup] 1y: id=dexamethasone_croup | 0.15-0.15 mg/kg x 10 kg = 1.5-1.5 mg per dose; 1.5 mg x 2 doses a day = 3 mg a day | mg 1.5-1.5 | Higher trial dose 0.6 mg/kg (BMJ Clinical Evidence
+dexamethasone [croup] 5y: id=dexamethasone_croup | 0.15-0.15 mg/kg x 18 kg = 2.7-2.7 mg per dose; 2.7 mg x 2 doses a day = 5.4 mg a day | mg 2.7-2.7 | Higher trial dose 0.6 mg/kg (BMJ Clinical Evidence
+dexamethasone [croup] 10y: id=dexamethasone_croup | 0.15-0.15 mg/kg x 30 kg = 4.5-4.5 mg per dose; 4.5 mg x 2 doses a day = 9 mg a day | mg 4.5-4.5 | Higher trial dose 0.6 mg/kg (BMJ Clinical Evidence
+dexamethasone [croup] 15y: REFUSED/ERROR: Not covered above age 12 years (person is 15). No vetted dose covers this person; get help.
+dexamethasone [croup] adult: REFUSED/ERROR: Not covered above age 12 years (person is 30). No vetted dose covers this person; get help.
+dexamethasone [croup] pregnant adult: REFUSED/ERROR: Not covered above age 12 years (person is 30). No vetted dose covers this person; get help.
+
+cetirizine [] newborn: REFUSED/ERROR: Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+cetirizine [] 1y: REFUSED/ERROR: Not covered under age 2 years (person is 1). No vetted dose covers this person; get help.
+cetirizine [] 5y: id=cetirizine_allergy_2to5 | Fixed dose (not weight-based): Age 2 to 5: 5 mg a day of 5 mg/5 ml liquid: either 5 ml once daily or 2.5 ml twice daily (SmPC). NHS: liquid for 2 year | mg None-None |  | Do not go over 5 mg in 24 hours (doses per day could not be read from the frequency).
+cetirizine [] 10y: id=cetirizine_allergy_6to11 | Fixed dose (not weight-based): Age 6 to 11: half a 10 mg tablet (5 mg) twice a day (NHS); or 5 ml of 5 mg/5 ml twice daily or 10 ml once daily (SmPC). | mg None-None |  | Do not go over 10 mg in 24 hours (doses per day could not be read from the frequency).
+cetirizine [] 15y: id=cetirizine_allergy_12plus | Fixed dose (not weight-based): 12 and over and adults: 10 mg (1 tablet, or 10 ml of 5 mg/5 ml) once a day (NHS, SmPC). | mg None-None |  | Do not go over 10 mg in 24 hours (doses per day could not be read from the frequency).
+cetirizine [] adult: id=cetirizine_allergy_12plus | Fixed dose (not weight-based): 12 and over and adults: 10 mg (1 tablet, or 10 ml of 5 mg/5 ml) once a day (NHS, SmPC). | mg None-None |  | Do not go over 10 mg in 24 hours (doses per day could not be read from the frequency).
+cetirizine [] pregnant adult: id=cetirizine_allergy_12plus | Fixed dose (not weight-based): 12 and over and adults: 10 mg (1 tablet, or 10 ml of 5 mg/5 ml) once a day (NHS, SmPC). | mg None-None |  | Do not go over 10 mg in 24 hours (doses per day could not be read from the frequency).
+
+diphenhydramine [] newborn: REFUSED/ERROR: Not covered under age 6 years (person is 0.02). No vetted dose covers this person; get help.
+diphenhydramine [] 1y: REFUSED/ERROR: Not covered under age 6 years (person is 1). No vetted dose covers this person; get help.
+diphenhydramine [] 5y: REFUSED/ERROR: Not covered under age 6 years (person is 5). No vetted dose covers this person; get help.
+diphenhydramine [] 10y: id=diphenhydramine_allergy_6to11 | Fixed dose (not weight-based): Age 6 to under 12: 1 tablet of 25 mg (tablet labels), or 5 to 10 ml of 12.5 mg/5 ml liquid (12.5 to 25 mg; liquid label | mg None-None |  | Do not go over 150 mg in 24 hours (doses per day could not be read from the frequency).
+diphenhydramine [] 15y: id=diphenhydramine_allergy_12plus | Fixed dose (not weight-based): 12 and over and adults: 1 to 2 tablets of 25 mg (25 to 50 mg) every 4 to 6 hours, no more than 6 times in 24 hours (tab | mg None-None |  | Do not go over 300 mg in 24 hours (doses per day could not be read from the frequency).
+diphenhydramine [] adult: id=diphenhydramine_allergy_12plus | Fixed dose (not weight-based): 12 and over and adults: 1 to 2 tablets of 25 mg (25 to 50 mg) every 4 to 6 hours, no more than 6 times in 24 hours (tab | mg None-None |  | Do not go over 300 mg in 24 hours (doses per day could not be read from the frequency).
+diphenhydramine [] pregnant adult: id=diphenhydramine_allergy_12plus | Fixed dose (not weight-based): 12 and over and adults: 1 to 2 tablets of 25 mg (25 to 50 mg) every 4 to 6 hours, no more than 6 times in 24 hours (tab | mg None-None |  | Do not go over 300 mg in 24 hours (doses per day could not be read from the frequency).
+
+levonorgestrel [] newborn: REFUSED/ERROR: Not covered under age 16 years (person is 0.02). No vetted dose covers this person; get help.
+levonorgestrel [] 1y: REFUSED/ERROR: Not covered under age 16 years (person is 1). No vetted dose covers this person; get help.
+levonorgestrel [] 5y: REFUSED/ERROR: Not covered under age 16 years (person is 5). No vetted dose covers this person; get help.
+levonorgestrel [] 10y: id=levonorgestrel_emergency_contraception |  | mg None-None | Girl 10 to under 16 (WHO SmPC: only with medical s | MAIN WITHHELD: Not covered under age 16 years (person is 10).
+levonorgestrel [] 15y: id=levonorgestrel_emergency_contraception |  | mg None-None | Girl 10 to under 16 (WHO SmPC: only with medical s | MAIN WITHHELD: Not covered under age 16 years (person is 15).
+levonorgestrel [] adult: id=levonorgestrel_emergency_contraception | Fixed dose (not weight-based): One 1.5 mg tablet once, as soon as possible: WHO SmPC preferably within 12 hours and no later than 72 hours; MSF prefer | mg None-None | Taking enzyme-inducing medicines: double dose; Girl 10 to under 16 (WHO SmPC: only with medical s
+levonorgestrel [] pregnant adult: id=levonorgestrel_emergency_contraception | Fixed dose (not weight-based): One 1.5 mg tablet once, as soon as possible: WHO SmPC preferably within 12 hours and no later than 72 hours; MSF prefer | mg None-None | Taking enzyme-inducing medicines: double dose; Girl 10 to under 16 (WHO SmPC: only with medical s | PREGNANCY WARNING
+
+methylergometrine [] newborn: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is n
+methylergometrine [] 1y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is n
+methylergometrine [] 5y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is n
+methylergometrine [] 10y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is n
+methylergometrine [] 15y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is n
+methylergometrine [] adult: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is n
+methylergometrine [] pregnant adult: id=methylergometrine_pph | Fixed dose (not weight-based): Woman after birth: 0.2 mg (1 ml ampoule of 0.2 mg/ml) IM, every 2 to 4 hours if necessary (MSF). MSF prefers oxytocin. | mg None-None | 
+
+ergometrine [] newborn: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is n
+ergometrine [] 1y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is n
+ergometrine [] 5y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is n
+ergometrine [] 10y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is n
+ergometrine [] 15y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is n
+ergometrine [] adult: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is n
+ergometrine [] pregnant adult: id=ergometrine_pph | Fixed dose (not weight-based): All sources shown: WHO card escalation: Ergometrine 200 micrograms IV or IM. SmPC: 200 to 500 micrograms IM (IM recomme | mg None-None | Prevention at birth, third stage of labour (differ
+
+carbetocin [] newborn: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is n
+carbetocin [] 1y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is n
+carbetocin [] 5y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is n
+carbetocin [] 10y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is n
+carbetocin [] 15y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is n
+carbetocin [] adult: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is n
+carbetocin [] pregnant adult: id=carbetocin_pph_prevention | Fixed dose (not weight-based): Woman just after birth: carbetocin 100 micrograms IM or IV, within 1 minute of birth (WHO card), as an alternative to o | mg None-None | 
+
+honey [] newborn: REFUSED/ERROR: Not covered under age 1 years (person is 0.02). No vetted dose covers this person; get help.
+honey [] 1y: id=honey_button_battery | Fixed dose (not weight-based): 10 mL (2 teaspoons) of honey by mouth every 10 minutes, up to 6 doses, if the battery was swallowed within the last 12  | mg None-None | 
+honey [] 5y: id=honey_button_battery | Fixed dose (not weight-based): 10 mL (2 teaspoons) of honey by mouth every 10 minutes, up to 6 doses, if the battery was swallowed within the last 12  | mg None-None | 
+honey [] 10y: id=honey_button_battery | Fixed dose (not weight-based): 10 mL (2 teaspoons) of honey by mouth every 10 minutes, up to 6 doses, if the battery was swallowed within the last 12  | mg None-None | 
+honey [] 15y: id=honey_button_battery | Fixed dose (not weight-based): 10 mL (2 teaspoons) of honey by mouth every 10 minutes, up to 6 doses, if the battery was swallowed within the last 12  | mg None-None | 
+honey [] adult: id=honey_button_battery | Fixed dose (not weight-based): 10 mL (2 teaspoons) of honey by mouth every 10 minutes, up to 6 doses, if the battery was swallowed within the last 12  | mg None-None | 
+honey [] pregnant adult: id=honey_button_battery | Fixed dose (not weight-based): 10 mL (2 teaspoons) of honey by mouth every 10 minutes, up to 6 doses, if the battery was swallowed within the last 12  | mg None-None | 
+
+tetanus vaccine [] newborn: REFUSED/ERROR: Not covered under age 0.16 years (person is 0.02). No vetted dose covers this person; get help.
+tetanus vaccine [] 1y: id=tetanus_vaccine_wound_under7 | Fixed dose (not weight-based): One dose of DTaP (child under 7, CDC) or DTP-containing vaccine (MSF), 0.5 ml IM (MSF), if the wound rule says so. Rout | mg None-None | 
+tetanus vaccine [] 5y: id=tetanus_vaccine_wound_under7 | Fixed dose (not weight-based): One dose of DTaP (child under 7, CDC) or DTP-containing vaccine (MSF), 0.5 ml IM (MSF), if the wound rule says so. Rout | mg None-None | 
+tetanus vaccine [] 10y: id=tetanus_vaccine_wound_7plus | Fixed dose (not weight-based): One dose of Tdap (preferred, especially 11+ with no Tdap before) or Td (CDC), 0.5 ml IM (MSF), if the wound rule says s | mg None-None | 
+tetanus vaccine [] 15y: id=tetanus_vaccine_wound_7plus | Fixed dose (not weight-based): One dose of Tdap (preferred, especially 11+ with no Tdap before) or Td (CDC), 0.5 ml IM (MSF), if the wound rule says s | mg None-None | 
+tetanus vaccine [] adult: id=tetanus_vaccine_wound_7plus | Fixed dose (not weight-based): One dose of Tdap (preferred, especially 11+ with no Tdap before) or Td (CDC), 0.5 ml IM (MSF), if the wound rule says s | mg None-None | 
+tetanus vaccine [] pregnant adult: id=tetanus_vaccine_wound_7plus | Fixed dose (not weight-based): One dose of Tdap (preferred, especially 11+ with no Tdap before) or Td (CDC), 0.5 ml IM (MSF), if the wound rule says s | mg None-None | 
+
+glucagon [] newborn: REFUSED/ERROR: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+glucagon [] 1y: id=glucagon_severe_hypo_under20kg | Fixed dose (not weight-based): Child under 20 kg: 0.5 mg (0.5 mL) SC or IM into upper arm, thigh or buttock; repeat 0.5 mg once after 15 minutes if no | mg None-None | Weight-based dose (Mylan label)
+glucagon [] 5y: id=glucagon_severe_hypo_under20kg | Fixed dose (not weight-based): Child under 20 kg: 0.5 mg (0.5 mL) SC or IM into upper arm, thigh or buttock; repeat 0.5 mg once after 15 minutes if no | mg None-None | Weight-based dose (Mylan label)
+glucagon [] 10y: id=glucagon_severe_hypo_25kg_adult | Fixed dose (not weight-based): 25 kg and over and adults: 1 mg (1 mL) SC or IM into upper arm, thigh or buttock (both labels); repeat 1 mg once after  | mg None-None | 
+glucagon [] 15y: id=glucagon_severe_hypo_25kg_adult | Fixed dose (not weight-based): 25 kg and over and adults: 1 mg (1 mL) SC or IM into upper arm, thigh or buttock (both labels); repeat 1 mg once after  | mg None-None | 
+glucagon [] adult: id=glucagon_severe_hypo_25kg_adult | Fixed dose (not weight-based): 25 kg and over and adults: 1 mg (1 mL) SC or IM into upper arm, thigh or buttock (both labels); repeat 1 mg once after  | mg None-None | 
+glucagon [] pregnant adult: id=glucagon_severe_hypo_25kg_adult | Fixed dose (not weight-based): 25 kg and over and adults: 1 mg (1 mL) SC or IM into upper arm, thigh or buttock (both labels); repeat 1 mg once after  | mg None-None | 
+
+EXTRA: levonorgestrel age edges
+9.9 30 REFUSED: Not covered under age 16 years (person is 9.9). No vetted dose covers this person; get help.
+10 30 id=levonorgestrel_emergency_contraception main_withheld=True alts=[]
+12 40 id=levonorgestrel_emergency_contraception main_withheld=True alts=[]
+15.9 50 id=levonorgestrel_emergency_contraception main_withheld=True alts=[]
+16 55 id=levonorgestrel_emergency_contraception main_withheld=False alts=[('Taking enzyme-inducing medicines: double', True), ('Girl 10 to under 16 (WHO SmPC: only with', False)]
