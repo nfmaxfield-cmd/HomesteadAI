@@ -36,7 +36,7 @@
   "warnings": [
    "MSF SAM: first undress the child; give paracetamol only if that is not enough; encourage fluids, including breast milk.",
    "This is LOWER than the ordinary child dose (live entry paracetamol_oral_child: 15 mg/kg up to 4 times in 24 h). Use this entry for a child with severe acute malnutrition.",
-   "[unverified: vetter A re-read did not surface this sentence] MSF SAM: in a malnourished child, \"classic signs of infection, such as fever, may be absent\" - no fever does not rule out infection."
+   "MSF SAM: \"Respiratory, cutaneous and urinary infections are common. However, classic signs of infection, such as fever, may be absent\" - no fever does not rule out infection in a malnourished child."
   ],
   "seek_help": [
    "MSF SAM: severe complications of SAM need hospital-based management (inpatient care)."
@@ -45,7 +45,7 @@
    {
     "source": "MSF Clinical guidelines, Severe acute malnutrition (last updated February 2024)",
     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/severe-acute-malnutrition-16689141.html",
-    "quote": "\"administer paracetamol PO in low dose: 10 mg/kg, up to 3 times maximum per 24 hours.\" No age cutoff on this line. \"The protocols below are focused on the diagnosis and management of SAM in children 6 to 59 months only.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text]",
+    "quote": "\"administer paracetamol PO in low dose: 10 mg/kg, up to 3 times maximum per 24 hours.\" No age cutoff on this line. \"The protocols below are focused on the diagnosis and management of SAM in children 6 to 59 months only.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text] Vetter B re-read: \"classic signs of infection, such as fever, may be absent\" (verbatim fragment). [vetter B re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -60,7 +60,9 @@
    "No age, maximum single dose or daily cap printed on the page read; none set. The SAM chapter is for children; the page's age range was not captured by the fetch - vetter to confirm (min_age not set, newborns refused by the default rule).",
    "Vetter A 2026-12-17: age range set from the printed \"children 6 to 59 months only\" (max_age 4.99 = vetter arithmetic for \"up to 59 months\"; min_age 0.5 = 6 months).",
    "Vetter A 2026-12-17: wording re-read: \"10 mg/kg, up to 3 times maximum per 24 hours\" matches. Strengths relabelled as from live entries. seek_help reworded to the page (drafter inference removed).",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: the unverified mark is resolved: the sentence IS on the page (verbatim fragment returned on re-read).",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "doses_per_day": [
    1,
@@ -121,7 +123,8 @@
   "field_notes": [
    "Provisional: one source (MSF SAM chapter).",
    "Vetter A 2026-12-17: age range set from the printed \"children 6 to 59 months only\" (max_age 4.99 = vetter arithmetic for \"up to 59 months\"; min_age 0.5 = 6 months).",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -176,7 +179,8 @@
   "field_notes": [
    "Provisional: one source. Newborns refused by default rule (SAM page does not cover them in the text read).",
    "Vetter A 2026-12-17: age range set from the printed \"children 6 to 59 months only\" (max_age 4.99 = vetter arithmetic for \"up to 59 months\"; min_age 0.5 = 6 months).",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -201,7 +205,7 @@
   "newborn_ok": false,
   "adult_dose_mg": null,
   "adult_dose": null,
-  "fixed_dose": "mL, not mg. MSF SAM: Plan A inpatient (frequent or abundant stools): 5 ml/kg after each loose stool. Plan B (some dehydration): 20 ml/kg/hour for 2 hours, plus 5 ml/kg after each loose stool; reassess after 2 hours; if improving reduce to 10 ml/kg/hour. Plan C (severe dehydration WITHOUT circulatory impairment): 20 ml/kg over 1 hour, then reassess.",
+  "fixed_dose": "mL, not mg. MSF SAM: Plan A inpatient (frequent or abundant stools): ReSoMal PO or by nasogastric tube (NGT) 5 ml/kg after each loose stool. Plan B (some dehydration): PO or by NGT 20 ml/kg/hour for 2 hours, plus 5 ml/kg after each loose stool; \"Assess after 2 hours (clinical evaluation and weight)\"; if improved \"Reduce ReSoMal to 10 ml/kg/hour\" until the signs of dehydration and/or weight loss resolve; \"Assess every 2 hours.\" \"If no improvement after 2 to 4 hours or if oral rehydration cannot compensate for losses\": go to Plan C. Plan C (severe dehydration WITHOUT circulatory impairment): ReSoMal PO or by NGT 20 ml/kg over 1 hour; \"Assess after 1 hour\".",
   "duration": null,
   "strengths": [],
   "contraindications": [
@@ -219,7 +223,7 @@
    {
     "source": "MSF Clinical guidelines, Severe acute malnutrition (last updated February 2024)",
     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/severe-acute-malnutrition-16689141.html",
-    "quote": "Plan B: ReSoMal 20 ml/kg/hour for 2 hours, plus 5 ml/kg after each loose stool; reassess after 2 hours; if improving reduce to 10 ml/kg/hour. Plan C without circulatory impairment: ReSoMal 20 ml/kg over 1 hour, then reassess. With circulatory impairment: ceftriaxone IV 80 mg/kg and G5%-RL IV 10 ml/kg/hour for 2 hours; transfuse if no improvement; see Shock chapter. ReSoMal \"should be administered under medical supervision to avoid overdosing and hyponatremia.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text]",
+    "quote": "Plan B: ReSoMal 20 ml/kg/hour for 2 hours, plus 5 ml/kg after each loose stool; reassess after 2 hours; if improving reduce to 10 ml/kg/hour. Plan C without circulatory impairment: ReSoMal 20 ml/kg over 1 hour, then reassess. With circulatory impairment: ceftriaxone IV 80 mg/kg and G5%-RL IV 10 ml/kg/hour for 2 hours; transfuse if no improvement; see Shock chapter. ReSoMal \"should be administered under medical supervision to avoid overdosing and hyponatremia.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text] Vetter B re-read: Plan B \"Assess after 2 hours (clinical evaluation and weight)\"; \"Reduce ReSoMal to 10 ml/kg/hour until the signs of dehydration and/or weight loss\" [sentence end not returned]; \"Assess every 2 hours.\"; \"If no improvement after 2 to 4 hours or if oral rehydration cannot compensate for losses\" -> Plan C; Plan C \"20 ml/kg over 1 hour\", \"Assess after 1 hour\". [vetter B re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -231,7 +235,9 @@
    "Provisional: one source. Plan B/C duration after the first hours and reassessment rules were not captured by the fetch: GAP.",
    "Vetter A 2026-12-17: age range set from the printed \"children 6 to 59 months only\" (max_age 4.99 = vetter arithmetic for \"up to 59 months\"; min_age 0.5 = 6 months).",
    "Vetter A 2026-12-17: re-read: drafter's \"if tolerated\" on Plan B is not in the re-read; removed. \"Reassess after 2 hours\" added. Plan C with circulatory impairment now recorded (different use).",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: Plan B step-down/step-up rules and Plan C reassessment added from re-read (partly closes the duration GAP). \"resolve\" ending the 10 ml/kg/hour clause is vetter wording: the returned fragment stops at \"weight loss\".",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -284,7 +290,8 @@
   "field_notes": [
    "Provisional: single source (MSF).",
    "Vetter A 2026-12-17: MSF and WHO NLIS re-opened; all figures match. WHO line is now quoted fragments, no longer a paraphrase.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -344,7 +351,8 @@
   "field_notes": [
    "Verified: WHO NLIS (Tier 1) and MSF (Tier 1) agree on 100,000 IU every 4-6 months. Note the WHO line is a fetch-tool paraphrase; the WHO guideline PDF (iris.who.int) failed to load.",
    "Vetter A 2026-12-17: MSF and WHO NLIS re-opened; all figures match. WHO line is now quoted fragments, no longer a paraphrase.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Verified."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Verified.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Verified."
   ],
   "avoid_in_pregnancy": null
  },
@@ -404,7 +412,8 @@
    "Verified: WHO NLIS and MSF agree (200,000 IU every 4-6 months, 1 to under 5 years).",
    "MSF also prints a postpartum prevention dose (\"after delivery only, 200 000 IU single dose\") - not drafted as an entry (outside the 6-59 month brief); listed in round6b_NOTES.",
    "Vetter A 2026-12-17: MSF and WHO NLIS re-opened; all figures match. WHO line is now quoted fragments, no longer a paraphrase.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Verified."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Verified.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Verified."
   ],
   "avoid_in_pregnancy": null
  },
@@ -444,7 +453,9 @@
    "Infusion stopped abruptly can trigger a hypertensive crisis: taper (MSF).",
    "Low BP after treatment (MSF): Ringer lactate - EssDr hydralazine page: \"to maintain diastolic BP >= 90 mmHg\"; obstetric guide: bring DBP back to 90-100 mmHg, with caution (risk of fluid overload and pulmonary oedema). Same use, wording differs; both shown.",
    "MSF obstetric guide: antihypertensive treatment \"does not improve foetal prognosis\".",
-   "Dilute only in 0.9% sodium chloride or Ringer lactate - glucose and other solutions are incompatible; do not mix with other drugs; switch to oral labetalol or methyldopa as soon as possible; store below 25 C; use reconstituted solution immediately (MSF EssDr)."
+   "Dilute only in 0.9% sodium chloride or Ringer lactate - glucose and other solutions are incompatible; do not mix with other drugs; switch to oral labetalol or methyldopa as soon as possible; store below 25 C; use reconstituted solution immediately (MSF EssDr).",
+   "Two MSF BP targets, both shown: general objective \"lower blood pressure to around 140/90 mmHg\"; in SEVERE pre-eclampsia \"Hypertension is controlled when DBP is between 90 and 100 mmHg and SBP between 130 and 150 mmHg\" (MSF obstetric guide). Floor in both: \"DBP should not go below 90 mmHg\".",
+   "MSF obstetric guide: \"If anaesthesia is necessary, avoid ketamine.\""
   ],
   "seek_help": [
    "Magnesium sulfate monitoring (MSF obstetric guide): urine under 30 ml/hour or 100 ml/4 hours - stop magnesium sulfate and deliver as quickly as possible. Patellar reflex lost - stop magnesium sulfate and give calcium gluconate 1 g IV."
@@ -460,7 +471,7 @@
    {
     "source": "MSF Essential obstetric and newborn care, 4.5 Hypertensive disorders in pregnancy (no page date; (c) 2026)",
     "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/4-5-hypertensive-disorders-in-pregnancy-51416716.html",
-    "quote": "\"Treatment is administered if systolic blood pressure is >= 160 mmHg or if diastolic blood pressure is >= 110 mmHg.\" \"The objective of treatment is to lower blood pressure to around 140/90 mmHg.\" \"DBP should not go below 90 mmHg.\" Labetalol slow IV (5 mg/ml): \"One dose of 20 mg (4 ml) over at least one minute. Check BP 5 and 10 minutes after injection.\" If uncontrolled \"administer another dose of 20 mg and check BP.\" \"Administer additional doses, of 40 mg then 80 mg with 10 minutes between each dose as long as hypertension is not controlled.\" \"Do not exceed a total dose of 300 mg.\" Hydralazine 5 mg over 2-4 min, repeat 20 min apart, \"Do not exceed a total dose of 20 mg.\" Oral labetalol: 100 mg twice daily, increase in 100-200 mg steps, usual 200-400 mg twice daily, max 2.4 g daily, in 3 doses if higher doses needed. Methyldopa: 250 mg 2 or 3 times daily for 2 days, increase by 250 mg every 2-3 days, usual about 1.5 g daily, max 3 g daily. Diuretics, ACE inhibitors (e.g. enalapril) and methylergometrine contraindicated. Too much/too fast \"can provoke a sudden, excessive fall in maternal BP, with placental hypoperfusion and foetal death.\" Hypotension: Ringer lactate to bring DBP back to 90-100 mmHg, with caution (fluid overload, pulmonary oedema). Treatment \"does not improve foetal prognosis.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text]",
+    "quote": "\"Treatment is administered if systolic blood pressure is >= 160 mmHg or if diastolic blood pressure is >= 110 mmHg.\" \"The objective of treatment is to lower blood pressure to around 140/90 mmHg.\" \"DBP should not go below 90 mmHg.\" Labetalol slow IV (5 mg/ml): \"One dose of 20 mg (4 ml) over at least one minute. Check BP 5 and 10 minutes after injection.\" If uncontrolled \"administer another dose of 20 mg and check BP.\" \"Administer additional doses, of 40 mg then 80 mg with 10 minutes between each dose as long as hypertension is not controlled.\" \"Do not exceed a total dose of 300 mg.\" Hydralazine 5 mg over 2-4 min, repeat 20 min apart, \"Do not exceed a total dose of 20 mg.\" Oral labetalol: 100 mg twice daily, increase in 100-200 mg steps, usual 200-400 mg twice daily, max 2.4 g daily, in 3 doses if higher doses needed. Methyldopa: 250 mg 2 or 3 times daily for 2 days, increase by 250 mg every 2-3 days, usual about 1.5 g daily, max 3 g daily. Diuretics, ACE inhibitors (e.g. enalapril) and methylergometrine contraindicated. Too much/too fast \"can provoke a sudden, excessive fall in maternal BP, with placental hypoperfusion and foetal death.\" Hypotension: Ringer lactate to bring DBP back to 90-100 mmHg, with caution (fluid overload, pulmonary oedema). Treatment \"does not improve foetal prognosis.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text] Vetter B re-read: \"Hypertension is controlled when DBP is between 90 and 100 mmHg and SBP between 130 and 150 mmHg.\" \"If anaesthesia is necessary, avoid ketamine.\" Hydralazine: \"Monitor BP for 20 minutes.\" \"Continue repeating if necessary, waiting 20 minutes between each injection.\" [vetter B re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -490,7 +501,9 @@
   "field_notes": [
    "Provisional: MSF Essential Drugs and MSF Obstetric guide are two books from one publisher = one source (CLAUDE.md rule). No second publisher opened (NICE NG133 page prints no hydralazine dose in the excerpt held in the live table).",
    "pregnancy_only: the MSF indication is hypertension in pregnancy.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: all doses, steps, intervals and maxima re-read and match (labetalol IV 20/20/40/80 mg 10 min apart, total 300 mg, nothing past 80 mg; oral labetalol max 2.4 g daily in 3 doses if higher; methyldopa max 3 g daily; hydralazine 5 mg, 20 min apart, max 20 mg total). pregnancy_only confirmed. Severe pre-eclampsia control range and ketamine line added.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "pregnancy_only": true,
   "avoid_in_pregnancy": null
@@ -527,14 +540,16 @@
    "MSF: diuretics and ACE inhibitors are contraindicated in hypertensive disorders of pregnancy; methylergometrine is contraindicated.",
    "Give magnesium sulfate for severe pre-eclampsia/eclampsia (see magnesium_sulfate_eclampsia); keep calcium gluconate 1 g ready as antidote (MSF).",
    "Low BP after treatment (MSF): Ringer lactate - EssDr hydralazine page: \"to maintain diastolic BP >= 90 mmHg\"; obstetric guide: bring DBP back to 90-100 mmHg, with caution (risk of fluid overload and pulmonary oedema). Same use, wording differs; both shown.",
-   "MSF obstetric guide: antihypertensive treatment \"does not improve foetal prognosis\"."
+   "MSF obstetric guide: antihypertensive treatment \"does not improve foetal prognosis\".",
+   "Two MSF BP targets, both shown: general objective \"lower blood pressure to around 140/90 mmHg\"; in SEVERE pre-eclampsia \"Hypertension is controlled when DBP is between 90 and 100 mmHg and SBP between 130 and 150 mmHg\" (MSF obstetric guide). Floor in both: \"DBP should not go below 90 mmHg\".",
+   "MSF obstetric guide: \"If anaesthesia is necessary, avoid ketamine.\""
   ],
   "seek_help": [],
   "sources": [
    {
     "source": "MSF Essential obstetric and newborn care, 4.5 Hypertensive disorders in pregnancy (no page date; (c) 2026)",
     "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/4-5-hypertensive-disorders-in-pregnancy-51416716.html",
-    "quote": "\"Treatment is administered if systolic blood pressure is >= 160 mmHg or if diastolic blood pressure is >= 110 mmHg.\" \"The objective of treatment is to lower blood pressure to around 140/90 mmHg.\" \"DBP should not go below 90 mmHg.\" Labetalol slow IV (5 mg/ml): \"One dose of 20 mg (4 ml) over at least one minute. Check BP 5 and 10 minutes after injection.\" If uncontrolled \"administer another dose of 20 mg and check BP.\" \"Administer additional doses, of 40 mg then 80 mg with 10 minutes between each dose as long as hypertension is not controlled.\" \"Do not exceed a total dose of 300 mg.\" Hydralazine 5 mg over 2-4 min, repeat 20 min apart, \"Do not exceed a total dose of 20 mg.\" Oral labetalol: 100 mg twice daily, increase in 100-200 mg steps, usual 200-400 mg twice daily, max 2.4 g daily, in 3 doses if higher doses needed. Methyldopa: 250 mg 2 or 3 times daily for 2 days, increase by 250 mg every 2-3 days, usual about 1.5 g daily, max 3 g daily. Diuretics, ACE inhibitors (e.g. enalapril) and methylergometrine contraindicated. Too much/too fast \"can provoke a sudden, excessive fall in maternal BP, with placental hypoperfusion and foetal death.\" Hypotension: Ringer lactate to bring DBP back to 90-100 mmHg, with caution (fluid overload, pulmonary oedema). Treatment \"does not improve foetal prognosis.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text]",
+    "quote": "\"Treatment is administered if systolic blood pressure is >= 160 mmHg or if diastolic blood pressure is >= 110 mmHg.\" \"The objective of treatment is to lower blood pressure to around 140/90 mmHg.\" \"DBP should not go below 90 mmHg.\" Labetalol slow IV (5 mg/ml): \"One dose of 20 mg (4 ml) over at least one minute. Check BP 5 and 10 minutes after injection.\" If uncontrolled \"administer another dose of 20 mg and check BP.\" \"Administer additional doses, of 40 mg then 80 mg with 10 minutes between each dose as long as hypertension is not controlled.\" \"Do not exceed a total dose of 300 mg.\" Hydralazine 5 mg over 2-4 min, repeat 20 min apart, \"Do not exceed a total dose of 20 mg.\" Oral labetalol: 100 mg twice daily, increase in 100-200 mg steps, usual 200-400 mg twice daily, max 2.4 g daily, in 3 doses if higher doses needed. Methyldopa: 250 mg 2 or 3 times daily for 2 days, increase by 250 mg every 2-3 days, usual about 1.5 g daily, max 3 g daily. Diuretics, ACE inhibitors (e.g. enalapril) and methylergometrine contraindicated. Too much/too fast \"can provoke a sudden, excessive fall in maternal BP, with placental hypoperfusion and foetal death.\" Hypotension: Ringer lactate to bring DBP back to 90-100 mmHg, with caution (fluid overload, pulmonary oedema). Treatment \"does not improve foetal prognosis.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text] Vetter B re-read: \"Hypertension is controlled when DBP is between 90 and 100 mmHg and SBP between 130 and 150 mmHg.\" \"If anaesthesia is necessary, avoid ketamine.\" Hydralazine: \"Monitor BP for 20 minutes.\" \"Continue repeating if necessary, waiting 20 minutes between each injection.\" [vetter B re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -545,7 +560,9 @@
   "field_notes": [
    "Provisional: one source. MSF's 300 mg is a TOTAL for the IV course, kept in the text only (not max_daily_mg). 5 mg/ml strength is printed on the obstetric page.",
    "Vetter A 2026-12-17: escalation re-read: 20, another 20, then 40, then 80 mg, 10 min apart; nothing printed beyond 80 mg; cap is the 300 mg total.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: all doses, steps, intervals and maxima re-read and match (labetalol IV 20/20/40/80 mg 10 min apart, total 300 mg, nothing past 80 mg; oral labetalol max 2.4 g daily in 3 doses if higher; methyldopa max 3 g daily; hydralazine 5 mg, 20 min apart, max 20 mg total). pregnancy_only confirmed. Severe pre-eclampsia control range and ketamine line added.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "pregnancy_only": true,
   "avoid_in_pregnancy": null
@@ -580,14 +597,16 @@
    "MSF: diuretics and ACE inhibitors are contraindicated in hypertensive disorders of pregnancy; methylergometrine is contraindicated.",
    "Give magnesium sulfate for severe pre-eclampsia/eclampsia (see magnesium_sulfate_eclampsia); keep calcium gluconate 1 g ready as antidote (MSF).",
    "Low BP after treatment (MSF): Ringer lactate - EssDr hydralazine page: \"to maintain diastolic BP >= 90 mmHg\"; obstetric guide: bring DBP back to 90-100 mmHg, with caution (risk of fluid overload and pulmonary oedema). Same use, wording differs; both shown.",
-   "MSF obstetric guide: antihypertensive treatment \"does not improve foetal prognosis\"."
+   "MSF obstetric guide: antihypertensive treatment \"does not improve foetal prognosis\".",
+   "Two MSF BP targets, both shown: general objective \"lower blood pressure to around 140/90 mmHg\"; in SEVERE pre-eclampsia \"Hypertension is controlled when DBP is between 90 and 100 mmHg and SBP between 130 and 150 mmHg\" (MSF obstetric guide). Floor in both: \"DBP should not go below 90 mmHg\".",
+   "MSF obstetric guide: \"If anaesthesia is necessary, avoid ketamine.\""
   ],
   "seek_help": [],
   "sources": [
    {
     "source": "MSF Essential obstetric and newborn care, 4.5 Hypertensive disorders in pregnancy (no page date; (c) 2026)",
     "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/4-5-hypertensive-disorders-in-pregnancy-51416716.html",
-    "quote": "\"Treatment is administered if systolic blood pressure is >= 160 mmHg or if diastolic blood pressure is >= 110 mmHg.\" \"The objective of treatment is to lower blood pressure to around 140/90 mmHg.\" \"DBP should not go below 90 mmHg.\" Labetalol slow IV (5 mg/ml): \"One dose of 20 mg (4 ml) over at least one minute. Check BP 5 and 10 minutes after injection.\" If uncontrolled \"administer another dose of 20 mg and check BP.\" \"Administer additional doses, of 40 mg then 80 mg with 10 minutes between each dose as long as hypertension is not controlled.\" \"Do not exceed a total dose of 300 mg.\" Hydralazine 5 mg over 2-4 min, repeat 20 min apart, \"Do not exceed a total dose of 20 mg.\" Oral labetalol: 100 mg twice daily, increase in 100-200 mg steps, usual 200-400 mg twice daily, max 2.4 g daily, in 3 doses if higher doses needed. Methyldopa: 250 mg 2 or 3 times daily for 2 days, increase by 250 mg every 2-3 days, usual about 1.5 g daily, max 3 g daily. Diuretics, ACE inhibitors (e.g. enalapril) and methylergometrine contraindicated. Too much/too fast \"can provoke a sudden, excessive fall in maternal BP, with placental hypoperfusion and foetal death.\" Hypotension: Ringer lactate to bring DBP back to 90-100 mmHg, with caution (fluid overload, pulmonary oedema). Treatment \"does not improve foetal prognosis.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text]",
+    "quote": "\"Treatment is administered if systolic blood pressure is >= 160 mmHg or if diastolic blood pressure is >= 110 mmHg.\" \"The objective of treatment is to lower blood pressure to around 140/90 mmHg.\" \"DBP should not go below 90 mmHg.\" Labetalol slow IV (5 mg/ml): \"One dose of 20 mg (4 ml) over at least one minute. Check BP 5 and 10 minutes after injection.\" If uncontrolled \"administer another dose of 20 mg and check BP.\" \"Administer additional doses, of 40 mg then 80 mg with 10 minutes between each dose as long as hypertension is not controlled.\" \"Do not exceed a total dose of 300 mg.\" Hydralazine 5 mg over 2-4 min, repeat 20 min apart, \"Do not exceed a total dose of 20 mg.\" Oral labetalol: 100 mg twice daily, increase in 100-200 mg steps, usual 200-400 mg twice daily, max 2.4 g daily, in 3 doses if higher doses needed. Methyldopa: 250 mg 2 or 3 times daily for 2 days, increase by 250 mg every 2-3 days, usual about 1.5 g daily, max 3 g daily. Diuretics, ACE inhibitors (e.g. enalapril) and methylergometrine contraindicated. Too much/too fast \"can provoke a sudden, excessive fall in maternal BP, with placental hypoperfusion and foetal death.\" Hypotension: Ringer lactate to bring DBP back to 90-100 mmHg, with caution (fluid overload, pulmonary oedema). Treatment \"does not improve foetal prognosis.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text] Vetter B re-read: \"Hypertension is controlled when DBP is between 90 and 100 mmHg and SBP between 130 and 150 mmHg.\" \"If anaesthesia is necessary, avoid ketamine.\" Hydralazine: \"Monitor BP for 20 minutes.\" \"Continue repeating if necessary, waiting 20 minutes between each injection.\" [vetter B re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -597,7 +616,9 @@
   "alternative_doses": [],
   "field_notes": [
    "Provisional: one source.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: all doses, steps, intervals and maxima re-read and match (labetalol IV 20/20/40/80 mg 10 min apart, total 300 mg, nothing past 80 mg; oral labetalol max 2.4 g daily in 3 doses if higher; methyldopa max 3 g daily; hydralazine 5 mg, 20 min apart, max 20 mg total). pregnancy_only confirmed. Severe pre-eclampsia control range and ketamine line added.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "pregnancy_only": true,
   "avoid_in_pregnancy": null
@@ -632,14 +653,16 @@
    "MSF: diuretics and ACE inhibitors are contraindicated in hypertensive disorders of pregnancy; methylergometrine is contraindicated.",
    "Give magnesium sulfate for severe pre-eclampsia/eclampsia (see magnesium_sulfate_eclampsia); keep calcium gluconate 1 g ready as antidote (MSF).",
    "Low BP after treatment (MSF): Ringer lactate - EssDr hydralazine page: \"to maintain diastolic BP >= 90 mmHg\"; obstetric guide: bring DBP back to 90-100 mmHg, with caution (risk of fluid overload and pulmonary oedema). Same use, wording differs; both shown.",
-   "MSF obstetric guide: antihypertensive treatment \"does not improve foetal prognosis\"."
+   "MSF obstetric guide: antihypertensive treatment \"does not improve foetal prognosis\".",
+   "Two MSF BP targets, both shown: general objective \"lower blood pressure to around 140/90 mmHg\"; in SEVERE pre-eclampsia \"Hypertension is controlled when DBP is between 90 and 100 mmHg and SBP between 130 and 150 mmHg\" (MSF obstetric guide). Floor in both: \"DBP should not go below 90 mmHg\".",
+   "MSF obstetric guide: \"If anaesthesia is necessary, avoid ketamine.\""
   ],
   "seek_help": [],
   "sources": [
    {
     "source": "MSF Essential obstetric and newborn care, 4.5 Hypertensive disorders in pregnancy (no page date; (c) 2026)",
     "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/4-5-hypertensive-disorders-in-pregnancy-51416716.html",
-    "quote": "\"Treatment is administered if systolic blood pressure is >= 160 mmHg or if diastolic blood pressure is >= 110 mmHg.\" \"The objective of treatment is to lower blood pressure to around 140/90 mmHg.\" \"DBP should not go below 90 mmHg.\" Labetalol slow IV (5 mg/ml): \"One dose of 20 mg (4 ml) over at least one minute. Check BP 5 and 10 minutes after injection.\" If uncontrolled \"administer another dose of 20 mg and check BP.\" \"Administer additional doses, of 40 mg then 80 mg with 10 minutes between each dose as long as hypertension is not controlled.\" \"Do not exceed a total dose of 300 mg.\" Hydralazine 5 mg over 2-4 min, repeat 20 min apart, \"Do not exceed a total dose of 20 mg.\" Oral labetalol: 100 mg twice daily, increase in 100-200 mg steps, usual 200-400 mg twice daily, max 2.4 g daily, in 3 doses if higher doses needed. Methyldopa: 250 mg 2 or 3 times daily for 2 days, increase by 250 mg every 2-3 days, usual about 1.5 g daily, max 3 g daily. Diuretics, ACE inhibitors (e.g. enalapril) and methylergometrine contraindicated. Too much/too fast \"can provoke a sudden, excessive fall in maternal BP, with placental hypoperfusion and foetal death.\" Hypotension: Ringer lactate to bring DBP back to 90-100 mmHg, with caution (fluid overload, pulmonary oedema). Treatment \"does not improve foetal prognosis.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text]",
+    "quote": "\"Treatment is administered if systolic blood pressure is >= 160 mmHg or if diastolic blood pressure is >= 110 mmHg.\" \"The objective of treatment is to lower blood pressure to around 140/90 mmHg.\" \"DBP should not go below 90 mmHg.\" Labetalol slow IV (5 mg/ml): \"One dose of 20 mg (4 ml) over at least one minute. Check BP 5 and 10 minutes after injection.\" If uncontrolled \"administer another dose of 20 mg and check BP.\" \"Administer additional doses, of 40 mg then 80 mg with 10 minutes between each dose as long as hypertension is not controlled.\" \"Do not exceed a total dose of 300 mg.\" Hydralazine 5 mg over 2-4 min, repeat 20 min apart, \"Do not exceed a total dose of 20 mg.\" Oral labetalol: 100 mg twice daily, increase in 100-200 mg steps, usual 200-400 mg twice daily, max 2.4 g daily, in 3 doses if higher doses needed. Methyldopa: 250 mg 2 or 3 times daily for 2 days, increase by 250 mg every 2-3 days, usual about 1.5 g daily, max 3 g daily. Diuretics, ACE inhibitors (e.g. enalapril) and methylergometrine contraindicated. Too much/too fast \"can provoke a sudden, excessive fall in maternal BP, with placental hypoperfusion and foetal death.\" Hypotension: Ringer lactate to bring DBP back to 90-100 mmHg, with caution (fluid overload, pulmonary oedema). Treatment \"does not improve foetal prognosis.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text] Vetter B re-read: \"Hypertension is controlled when DBP is between 90 and 100 mmHg and SBP between 130 and 150 mmHg.\" \"If anaesthesia is necessary, avoid ketamine.\" Hydralazine: \"Monitor BP for 20 minutes.\" \"Continue repeating if necessary, waiting 20 minutes between each injection.\" [vetter B re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -649,7 +672,9 @@
   "alternative_doses": [],
   "field_notes": [
    "Provisional: one source.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: all doses, steps, intervals and maxima re-read and match (labetalol IV 20/20/40/80 mg 10 min apart, total 300 mg, nothing past 80 mg; oral labetalol max 2.4 g daily in 3 doses if higher; methyldopa max 3 g daily; hydralazine 5 mg, 20 min apart, max 20 mg total). pregnancy_only confirmed. Severe pre-eclampsia control range and ketamine line added.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "pregnancy_only": true,
   "avoid_in_pregnancy": null
@@ -692,7 +717,8 @@
    "Too fast or too much: high calcium; monitor serum calcium and ECG where possible (MSF).",
    "Do not give ceftriaxone to newborns receiving calcium gluconate (calcium-ceftriaxone precipitation) (MSF).",
    "10% solution = 100 mg/ml; 1 g = 2.2 mmol or 4.5 mEq, about 89 mg calcium (MSF).",
-   "Adverse effects (MSF): tingling, warm flushes, dizziness. Severe high calcium: low BP, slow pulse, arrhythmia, fainting, cardiac arrest."
+   "Adverse effects (MSF): tingling, warm flushes, dizziness. Severe high calcium: low BP, slow pulse, arrhythmia, fainting, cardiac arrest.",
+   "MSF: \"Do not use in prolonged treatment if plasma-calcium levels cannot be monitored.\""
   ],
   "seek_help": [
    "Magnesium overdose signs (MSF): mother - patellar (knee) reflex diminished then absent (early sign), low BP, drowsiness, confusion, difficulty speaking, slow pulse, breathing under 12/minute; newborn of a treated mother - hypotonia (floppy), neurobehavioural impairment, apnoea, respiratory depression. Urine under 30 ml/hour or 100 ml/4 hours: stop magnesium sulfate."
@@ -701,7 +727,7 @@
    {
     "source": "MSF Essential Drugs, CALCIUM GLUCONATE injectable (last updated November 2022)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/calcium-gluconate-injectable-16682510.html",
-    "quote": "Indications: \"Severe hypocalcaemia\", \"Magnesium sulfate intoxication\". Mg intoxication: child under 20 kg \"0.5 ml/kg (max. 10 ml) by slow IV injection (over at least 5 minutes)\"; child 20 kg and over and adult \"10 ml by slow IV injection (over at least 5 minutes)\". Severe hypocalcaemia (neonate and child): under 20 kg 0.5 ml/kg (max 10 ml) slow IV, then infusion 2-4 ml/kg over 24 h (max 40 ml). \"For slow IV injection in children, dilute 1 part of calcium gluconate to 4 parts of diluent\" \"however it may be administered undiluted in emergencies.\" \"NEVER USE BY IM OR SC INJECTION.\" \"Do not administer to patients with severe renal disease or patients receiving cardiac glycosides.\" Horizontal position before injection and 30-60 min after; \"tissue necrosis in the event of extravasation\"; serum calcium and ECG monitoring; \"Do not administer ceftriaxone to neonates receiving calcium gluconate.\" Adverse: \"tingling sensations, warm flushes, dizziness\"; severe hypercalcaemia: hypotension, bradycardia, arrhythmia, syncope, cardiac arrest. Pregnancy/breastfeeding \"no contra-indication\". \"1 g ampoule (100 mg/ml, 10 ml; 10% solution)\"; \"1 g of calcium gluconate (2.2 mmol or 4.5 mEq) is equivalent to 89 mg of calcium.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text]",
+    "quote": "Indications: \"Severe hypocalcaemia\", \"Magnesium sulfate intoxication\". Mg intoxication: child under 20 kg \"0.5 ml/kg (max. 10 ml) by slow IV injection (over at least 5 minutes)\"; child 20 kg and over and adult \"10 ml by slow IV injection (over at least 5 minutes)\". Severe hypocalcaemia (neonate and child): under 20 kg 0.5 ml/kg (max 10 ml) slow IV, then infusion 2-4 ml/kg over 24 h (max 40 ml). \"For slow IV injection in children, dilute 1 part of calcium gluconate to 4 parts of diluent\" \"however it may be administered undiluted in emergencies.\" \"NEVER USE BY IM OR SC INJECTION.\" \"Do not administer to patients with severe renal disease or patients receiving cardiac glycosides.\" Horizontal position before injection and 30-60 min after; \"tissue necrosis in the event of extravasation\"; serum calcium and ECG monitoring; \"Do not administer ceftriaxone to neonates receiving calcium gluconate.\" Adverse: \"tingling sensations, warm flushes, dizziness\"; severe hypercalcaemia: hypotension, bradycardia, arrhythmia, syncope, cardiac arrest. Pregnancy/breastfeeding \"no contra-indication\". \"1 g ampoule (100 mg/ml, 10 ml; 10% solution)\"; \"1 g of calcium gluconate (2.2 mmol or 4.5 mEq) is equivalent to 89 mg of calcium.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text] Vetter B re-read: Mg intoxication: \"Child under 20 kg: 0.5 ml/kg (max. 10 ml) by slow IV injection (over at least 5 minutes)\"; \"Child 20 kg and over and adult: 10 ml by slow IV injection (over at least 5 minutes)\". Severe hypocalcaemia (different use): \"Neonate and child under 20 kg: 0.5 ml/kg (max. 10 ml)\". \"NEVER USE BY IM OR SC INJECTION.\" [vetter B re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -713,7 +739,9 @@
    "Provisional: one source. dose_mg_per_kg 50 and cap 1000 mg are WRITER ARITHMETIC from the printed 0.5 ml/kg (max 10 ml) of a 100 mg/ml solution, so the calculator can give mL (strength_per_ml=100).",
    "Newborns refused by default rule: MSF's Mg-intoxication line says 'child under 20 kg' with no newborn wording (its hypocalcaemia line says 'neonate and child'). Vetter to decide.",
    "Vetter A 2026-12-17: newborns kept refused: the Mg-intoxication line says \"child under 20 kg\" with no neonate wording. The same 0.5 ml/kg (max 10 ml) appears on the \"Severe hypocalcaemia (neonate and child)\" line - a DIFFERENT use, not drafted. Second vetter/owner may decide.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: newborns STAY refused (agrees with vetter A). The page writes \"Neonate and child under 20 kg\" on the hypocalcaemia line but only \"Child under 20 kg\" on the magnesium sulfate intoxication line, so the source names newborns for a different use only. For the offline AI: the hypocalcaemia line prints the same 0.5 ml/kg (max 10 ml) for neonates - different use, not a Mg-toxicity dose. MSF magnesium sulfate page lists newborn effects of maternal MgSO4 (hypotonia, apnoea, respiratory depression) but gives no newborn antidote dose.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -753,7 +781,8 @@
    "Do not give ceftriaxone to newborns receiving calcium gluconate (calcium-ceftriaxone precipitation) (MSF).",
    "10% solution = 100 mg/ml; 1 g = 2.2 mmol or 4.5 mEq, about 89 mg calcium (MSF).",
    "Pregnancy and breastfeeding: no contraindication (MSF).",
-   "Adverse effects (MSF): tingling, warm flushes, dizziness. Severe high calcium: low BP, slow pulse, arrhythmia, fainting, cardiac arrest."
+   "Adverse effects (MSF): tingling, warm flushes, dizziness. Severe high calcium: low BP, slow pulse, arrhythmia, fainting, cardiac arrest.",
+   "MSF: \"Do not use in prolonged treatment if plasma-calcium levels cannot be monitored.\""
   ],
   "seek_help": [
    "Magnesium overdose signs (MSF): mother - patellar (knee) reflex diminished then absent (early sign), low BP, drowsiness, confusion, difficulty speaking, slow pulse, breathing under 12/minute; newborn of a treated mother - hypotonia (floppy), neurobehavioural impairment, apnoea, respiratory depression. Urine under 30 ml/hour or 100 ml/4 hours: stop magnesium sulfate."
@@ -762,7 +791,7 @@
    {
     "source": "MSF Essential Drugs, CALCIUM GLUCONATE injectable (last updated November 2022)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/calcium-gluconate-injectable-16682510.html",
-    "quote": "Indications: \"Severe hypocalcaemia\", \"Magnesium sulfate intoxication\". Mg intoxication: child under 20 kg \"0.5 ml/kg (max. 10 ml) by slow IV injection (over at least 5 minutes)\"; child 20 kg and over and adult \"10 ml by slow IV injection (over at least 5 minutes)\". Severe hypocalcaemia (neonate and child): under 20 kg 0.5 ml/kg (max 10 ml) slow IV, then infusion 2-4 ml/kg over 24 h (max 40 ml). \"For slow IV injection in children, dilute 1 part of calcium gluconate to 4 parts of diluent\" \"however it may be administered undiluted in emergencies.\" \"NEVER USE BY IM OR SC INJECTION.\" \"Do not administer to patients with severe renal disease or patients receiving cardiac glycosides.\" Horizontal position before injection and 30-60 min after; \"tissue necrosis in the event of extravasation\"; serum calcium and ECG monitoring; \"Do not administer ceftriaxone to neonates receiving calcium gluconate.\" Adverse: \"tingling sensations, warm flushes, dizziness\"; severe hypercalcaemia: hypotension, bradycardia, arrhythmia, syncope, cardiac arrest. Pregnancy/breastfeeding \"no contra-indication\". \"1 g ampoule (100 mg/ml, 10 ml; 10% solution)\"; \"1 g of calcium gluconate (2.2 mmol or 4.5 mEq) is equivalent to 89 mg of calcium.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text]",
+    "quote": "Indications: \"Severe hypocalcaemia\", \"Magnesium sulfate intoxication\". Mg intoxication: child under 20 kg \"0.5 ml/kg (max. 10 ml) by slow IV injection (over at least 5 minutes)\"; child 20 kg and over and adult \"10 ml by slow IV injection (over at least 5 minutes)\". Severe hypocalcaemia (neonate and child): under 20 kg 0.5 ml/kg (max 10 ml) slow IV, then infusion 2-4 ml/kg over 24 h (max 40 ml). \"For slow IV injection in children, dilute 1 part of calcium gluconate to 4 parts of diluent\" \"however it may be administered undiluted in emergencies.\" \"NEVER USE BY IM OR SC INJECTION.\" \"Do not administer to patients with severe renal disease or patients receiving cardiac glycosides.\" Horizontal position before injection and 30-60 min after; \"tissue necrosis in the event of extravasation\"; serum calcium and ECG monitoring; \"Do not administer ceftriaxone to neonates receiving calcium gluconate.\" Adverse: \"tingling sensations, warm flushes, dizziness\"; severe hypercalcaemia: hypotension, bradycardia, arrhythmia, syncope, cardiac arrest. Pregnancy/breastfeeding \"no contra-indication\". \"1 g ampoule (100 mg/ml, 10 ml; 10% solution)\"; \"1 g of calcium gluconate (2.2 mmol or 4.5 mEq) is equivalent to 89 mg of calcium.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text] Vetter B re-read: Mg intoxication: \"Child under 20 kg: 0.5 ml/kg (max. 10 ml) by slow IV injection (over at least 5 minutes)\"; \"Child 20 kg and over and adult: 10 ml by slow IV injection (over at least 5 minutes)\". Severe hypocalcaemia (different use): \"Neonate and child under 20 kg: 0.5 ml/kg (max. 10 ml)\". \"NEVER USE BY IM OR SC INJECTION.\" [vetter B re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase]",
     "tier": 1,
     "date": "2026-12-17"
    },
@@ -787,7 +816,8 @@
   "field_notes": [
    "Provisional: three MSF books agree (10 ml of 10% = 1 g) but are one publisher = one source.",
    "Not pregnancy_only: MSF EssDr gives the antidote for any magnesium sulfate intoxication, child or adult.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -865,7 +895,8 @@
   "field_notes": [
    "Provisional: one source (MSF). WHO recommendation on chlorhexidine cord care not opened (search budget).",
    "max_age_years 0.08 (about 1 month) is a WRITER ADAPTATION to keep the entry to newborns; the source's limit is 'start within the first 7 days', 7-day course.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -924,7 +955,8 @@
   "alternative_doses": [],
   "field_notes": [
    "Provisional: one source (MSF Shock; MSF Essential Drugs RL is same publisher). Newborns refused by the default rule.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -978,7 +1010,8 @@
   "alternative_doses": [],
   "field_notes": [
    "Provisional: one source.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -1034,7 +1067,8 @@
   "alternative_doses": [],
   "field_notes": [
    "Provisional: one source.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -1089,7 +1123,8 @@
   "alternative_doses": [],
   "field_notes": [
    "Provisional: one source. Not in the brief (bonus: printed on the same page).",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -1118,7 +1153,7 @@
   "newborn_ok": false,
   "adult_dose_mg": null,
   "adult_dose": null,
-  "fixed_dose": "mL, not mg. MSF burns: initial management RL 20 ml/kg in the first hour. Then first 8 hours AND again hours 8-24: 2 ml/kg x % body surface area (BSA) of RL in each period; children under 12 also get maintenance fluid (alternate RL and 5% glucose; 4 ml/kg/h for the first 10 kg, 2 ml/kg/h for the next 10 kg, 1 ml/kg/h for each further kg); 12 and over and adults RL alone. Hours 24-48: children under 12 daily maintenance IV fluid minus oral intake; 12 and over and adults 40 ml/kg RL minus oral intake. Inhalation or electrical burns: increase by 50% (3 ml/kg x % BSA for the first 8 h). Burns over 50% BSA: calculate on 50%.",
+  "fixed_dose": "mL, not mg. MSF burns. On admission: Ringer lactate (RL) \"20 ml/kg during the first hour, even if the patient is stable\". Hours 0-8: RL 2 ml/kg x %BSA as the TOTAL for those 8 hours (the cell has no per-hour unit). Hours 8-24: ANOTHER 2 ml/kg x %BSA RL as the total for those 16 hours. Children under 12 ONLY, in ADDITION in both periods: maintenance fluid, \"alternate RL and 5% glucose\", at an HOURLY rate: \"4 ml/kg/h for first 10 kg of body weight + 2 ml/kg/h for next 10 kg\" + \"1 ml/kg/h for each additional kg (over 20 kg, up to 30 kg)\", given per hour x 8 h (0-8 h) and per hour x 16 h (8-24 h). 12 years and over and adults: RL only, no maintenance line. Hours 24-48: children under 12 \"Daily maintenance IV fluid requirements\" minus oral fluids (milk, broth, gavage feeds; not drinking water); 12 and over and adults \"40 ml/kg RL minus oral fluids\". Inhalation injury or electrical burn: \"increase replacement volumes by 50% (3 ml/kg x % BSA for the first 8 hours)\". \"For burns > 50% BSA, limit the calculation to 50% BSA.\" \"This formula provides a guide only and should be adjusted according to systolic arterial pressure (SAP) and urine output.\"",
   "duration": "48 hours, then adjust",
   "strengths": [
    "500 ml and 1000 ml bags"
@@ -1137,7 +1172,7 @@
    {
     "source": "MSF Clinical guidelines, Burns (last updated August 2022)",
     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/burns-18482397.html",
-    "quote": "Table \"Fluid and electrolyte requirements\": 0-8 h: children under 12: 2 ml/kg x % BSA RL plus maintenance over 8 h; adults (12 and over): 2 ml/kg x % BSA RL. 8-24 h: same pattern (children maintenance over 16 h) - i.e. 2 ml/kg x % BSA in EACH period. 24-48 h: children \"daily maintenance IV fluid requirements\" minus oral fluids; adults 40 ml/kg RL minus oral fluids. Maintenance: alternate RL and 5% glucose, 4 ml/kg/h first 10 kg, 2 ml/kg/h next 10 kg, 1 ml/kg/h each additional kg (tool summary adds \"over 20 kg, up to 30 kg\" - unclear). Inhalation or electrical: +50% (3 ml/kg x % BSA first 8 h). Over 50% BSA: calculate on 50%. Targets: <1 y SBP >= 60, urine 1-2 ml/kg/h; 1-12 y SBP 70-90 + (2 x age), urine 1-1.5; 12 and adults SBP >= 100, urine 0.5-1; electrical: age-appropriate SBP, urine 1-2. Initial management: RL 20 ml/kg in the first hour. Severe: >10% BSA children, >15% adults; inhalation; major trauma; face, hands, neck, genitalia/perineum, joints; electrical, chemical, explosion; age <3 or >60 or comorbidity. Catheter: >15% BSA, electrical, perineal/genital. NG tube: >20% BSA. Drinking water not counted. [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text]",
+    "quote": "Table \"Fluid and electrolyte requirements\": 0-8 h: children under 12: 2 ml/kg x % BSA RL plus maintenance over 8 h; adults (12 and over): 2 ml/kg x % BSA RL. 8-24 h: same pattern (children maintenance over 16 h) - i.e. 2 ml/kg x % BSA in EACH period. 24-48 h: children \"daily maintenance IV fluid requirements\" minus oral fluids; adults 40 ml/kg RL minus oral fluids. Maintenance: alternate RL and 5% glucose, 4 ml/kg/h first 10 kg, 2 ml/kg/h next 10 kg, 1 ml/kg/h each additional kg (tool summary adds \"over 20 kg, up to 30 kg\" - unclear). Inhalation or electrical: +50% (3 ml/kg x % BSA first 8 h). Over 50% BSA: calculate on 50%. Targets: <1 y SBP >= 60, urine 1-2 ml/kg/h; 1-12 y SBP 70-90 + (2 x age), urine 1-1.5; 12 and adults SBP >= 100, urine 0.5-1; electrical: age-appropriate SBP, urine 1-2. Initial management: RL 20 ml/kg in the first hour. Severe: >10% BSA children, >15% adults; inhalation; major trauma; face, hands, neck, genitalia/perineum, joints; electrical, chemical, explosion; age <3 or >60 or comorbidity. Catheter: >15% BSA, electrical, perineal/genital. NG tube: >20% BSA. Drinking water not counted. [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text] Vetter B re-read (two fetches): \"20 ml/kg during the first hour, even if the patient is stable.\"; table cells \"2 ml/kg x % BSA of RL\" (0-8 h and 8-24 h, both columns, no time unit in the cell); children <12 maintenance \"per hour x 8 h\" / \"per hour x 16 h\"; footnote \"alternate RL and 5% glucose: 4 ml/kg/h for first 10 kg of body weight + 2 ml/kg/h for next 10 kg\" and \"1 ml/kg/h for each additional kg (over 20 kg, up to 30 kg)\"; \"40 ml/kg RL minus oral fluids (do not include drinking water in the calculation)\"; \"increase replacement volumes by 50% (3 ml/kg x % BSA for the first 8 hours)\"; \"For burns > 50% BSA, limit the calculation to 50% BSA.\" [vetter B re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1148,7 +1183,9 @@
   "field_notes": [
    "Provisional: one source (MSF).",
    "Vetter A 2026-12-17: re-read confirms 2 ml/kg x %BSA in EACH of 0-8 h and 8-24 h. Maintenance rates (4/2/1 ml/kg/h) and initial RL 20 ml/kg in the first hour added from the re-read. The tool summary of the maintenance rule added \"(over 20 kg, up to 30 kg)\" - unclear; second vetter to re-read. No %BSA threshold for starting IV fluids is printed (GAP).",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: maintenance clause re-read twice: \"(over 20 kg, up to 30 kg)\" IS printed in the footnote (quoted fragment both times) - kept verbatim. Meaning as printed: the 1 ml/kg/h tier applies to body weight above 20 kg, and the footnote names 30 kg as its upper end; the page prints no rate above 30 kg for under-12s (GAP; vetter reading). \"TOTAL for the period\" is a vetter reading of the table: the 2 ml/kg x %BSA cell carries no per-hour unit, and the burn-increase line words the same quantity as \"3 ml/kg x % BSA for the first 8 hours\". No %BSA threshold for starting IV fluids is printed; the schedule sits under severe burns (>10% BSA children, >15% adults, or other severe criteria).",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -1176,7 +1213,7 @@
   "newborn_ok": false,
   "adult_dose_mg": null,
   "adult_dose": null,
-  "fixed_dose": "0.5 mg/kg per dose (max 5 mg) of 1 mg/ml epinephrine in 5 ml 0.9% sodium chloride, nebulised over 10 to 15 minutes (MSF).",
+  "fixed_dose": "0.5 mg/kg per dose (max 5 mg) in 5 ml 0.9% sodium chloride, nebulised over 10 to 15 minutes (MSF). The nebulisation line prints no ampoule concentration; with the 1 mg/ml (1:1000) ampoule, 0.5 mg/kg = 0.5 ml/kg, max 5 ml (writer/vetter arithmetic, not printed).",
   "duration": null,
   "strengths": [
    "1 mg/ml (1:1000) ampoule - 0.5 mg/kg = 0.5 ml/kg (writer arithmetic), max 5 ml"
@@ -1204,7 +1241,9 @@
   "alternative_doses": [],
   "field_notes": [
    "Provisional: one source (MSF Shock). Newborns refused by the default rule (no age printed).",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: re-read: \"0.5 mg/kg/dose (max. 5 mg) in 5 ml of 0.9% sodium chloride\", \"over 10 to 15 minutes\"; no ampoule concentration, no age split, no repeat interval printed. \"of 1 mg/ml epinephrine\" was attributed to MSF in fixed_dose - relabelled as arithmetic.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "doses_per_day": [
    1,
@@ -1269,7 +1308,8 @@
   "alternative_doses": [],
   "field_notes": [
    "Provisional: one source. Not a medicine weight dose: application amount only.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -1311,7 +1351,8 @@
    "Nasal spray products not covered here (no nasal label opened: GAP).",
    "Use with caution in pre-existing heart disease (label); hypotension, hypertension, ventricular arrhythmias, pulmonary oedema and cardiac arrest have been reported after surgery (label).",
    "Newborn of a mother known or suspected to be opioid-dependent: use cautiously - abrupt reversal can cause withdrawal (label). Neonatal repeat doses follow the adult postoperative guidance (label: repeat at 2-3 minute intervals; repeat doses may be needed within 1-2 hours).",
-   "IM or SC (no IV): label says give \"in divided doses\" in children."
+   "IM or SC (no IV): label says give \"in divided doses\" in children.",
+   "Label: the neonate dose (\"The usual initial dose is 0.01 mg/kg body weight administered intravenously, intramuscularly or subcutaneously\") is printed under opioid-induced depression in neonates (e.g. after opioids given to the mother), not under overdose; same 0.01 mg/kg figure. The overdose section prints no repeat interval for children; the postoperative section gives 0.005-0.01 mg IV increments at 2-3 minute intervals."
   ],
   "seek_help": [
    "No response: question whether opioids are the cause (label)."
@@ -1358,7 +1399,9 @@
    "Provisional: one source (one FDA label). max_age 17.99 / adult from 18 is a WRITER ADAPTATION: the label's 'pediatric' age limit was not captured.",
    "doses_per_day=1 stops the calculator inventing a daily total; the drug may be repeated as needed.",
    "Vetter A 2026-12-17: the label defines no paediatric age range (\"children and neonates\" only); the 18-year split stays a writer adaptation.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: label re-read: no pediatric age range printed (\"children and neonates\" only), so the 18-year split stays a WRITER ADAPTATION (no printed split found on the opened label). Doses match: adult 0.4-2 mg IV, repeat at 2-3 minute intervals, question the diagnosis after 10 mg; child 0.01 mg/kg IV then 0.1 mg/kg if no response, IM/SC \"in divided doses\".",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "doses_per_day": [
    1,
@@ -1418,7 +1461,9 @@
   "alternative_doses": [],
   "field_notes": [
    "Provisional: one source.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: label re-read: no pediatric age range printed (\"children and neonates\" only), so the 18-year split stays a WRITER ADAPTATION (no printed split found on the opened label). Doses match: adult 0.4-2 mg IV, repeat at 2-3 minute intervals, question the diagnosis after 10 mg; child 0.01 mg/kg IV then 0.1 mg/kg if no response, IM/SC \"in divided doses\".",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -1454,9 +1499,9 @@
   "duration": "long-term",
   "strengths": [],
   "contraindications": [
-   "Pregnancy: \"VPA must not be prescribed in pregnant women and girls.\" (MSF Epilepsy). If VPA would be the only option: \"divide doses over the day to minimize peaks in VPA plasma concentrations.\" (MSF Epilepsy). [Drafter's \"highest risk of major congenital malformations and neurodevelopmental disorders\" not seen in vetter A's re-read: unverified]",
+   "Pregnancy: \"VPA must not be prescribed in pregnant women and girls.\" (MSF Epilepsy). If VPA would be the only option: \"divide doses over the day to minimize peaks in VPA plasma concentrations.\" (MSF Epilepsy). MSF Epilepsy (vetter B re-read, tool paraphrase, not verbatim): VPA carries the highest risk of major congenital malformations and neurodevelopmental disorders in children exposed in utero.",
    "MSF Seizures: \"VPA is contraindicated: in children under 2 years and patients with hepatic disease;\" \"in women and girls who are or may become pregnant.\" \"Every effort should be made to find a safer alternative to VPA in pregnant women and girls.\" Status epilepticus in pregnancy: \"use the lowest possible loading dose\".",
-   "Where VPA would be the only option (MSF Epilepsy): \"a blood pregnancy test should be performed before starting the treatment\", then regularly if not on effective contraception. [unverified: the drafter's \"use only if other medicines fail or are not tolerated\" was not seen in vetter A's re-read]",
+   "Where VPA would be the only option (MSF Epilepsy): \"a blood pregnancy test should be performed before starting the treatment\", then regularly if not on effective contraception. Women and girls of childbearing age (MSF Epilepsy, verbatim fragments): only \"In situations where VPA would be the only effective option\" and \"after confirmation that other ASMs are ineffective or poorly tolerated\". This condition is printed for women/girls of childbearing age, not for every patient.",
    "\"VPA is contraindicated in children less than 2 years (increased risk of hepatotoxicity).\" (MSF Epilepsy)",
    "Liver disease (MSF Seizures)."
   ],
@@ -1465,7 +1510,8 @@
    "Stopping may be considered after at least 2 years without seizures: taper slowly (e.g. 10% every 2 weeks) over at least 3 months (MSF).",
    "Contraception: with levetiracetam or valproate, implants and oral contraceptives can also be used (MSF).",
    "Reduce dose in kidney impairment (MSF Seizures, IV loading context).",
-   "Different use (status epilepticus, IV loading, MSF Seizures): child 2 years+ 20 mg/kg (max 1.5 g) over 5 min, repeat once if seizures continue (total max 40 mg/kg or 3 g); adult 40 mg/kg (max 3 g) single dose over 10 min; max rate 6 mg/kg/min. Then by mouth: child 5-7.5 mg/kg (max 600 mg) twice daily from 6-8 h; adult 1 g twice daily from 12 h. Pregnancy: lowest possible loading dose (20 mg/kg over 5 min, repeat only if seizures persist)."
+   "Different use (status epilepticus, IV loading, MSF Seizures): child 2 years+ 20 mg/kg (max 1.5 g) over 5 min, repeat once if seizures continue (total max 40 mg/kg or 3 g); adult 40 mg/kg (max 3 g) single dose over 10 min; max rate 6 mg/kg/min. Then by mouth: child 5-7.5 mg/kg (max 600 mg) twice daily from 6-8 h; adult 1 g twice daily from 12 h. Pregnancy: lowest possible loading dose (20 mg/kg over 5 min, repeat only if seizures persist).",
+   "Choice of medicine (MSF Epilepsy table, tool paraphrase): VPA is a second-choice option for girls 2 to under 10, boys 2 and over and men with generalised motor or focal seizures, first choice for absence seizures in that group, and is not listed for girls 10 and over or women. Switch if seizures are not controlled or the drug is not tolerated; combination only after two monotherapies fail."
   ],
   "seek_help": [
    "Liver disease is a contraindication (MSF Seizures). Seizures continuing despite treatment: see the status epilepticus regimen (MSF Seizures)."
@@ -1474,14 +1520,14 @@
    {
     "source": "MSF Clinical guidelines, Epilepsy (last updated October 2024)",
     "url": "https://medicalguidelines.msf.org/en/node/2149",
-    "quote": "Epilepsy | MSF. Valproic acid PO: children 2 to 11 years start 10 to 15 mg/kg once daily or 5 to 7.5 mg/kg twice daily; increase by 5 to 10 mg/kg every week, up to 12.5 to 15 mg/kg twice daily if needed; max 600 mg twice daily. Children 12 and over and adults: start 500 to 600 mg once daily; increase by 200 mg every 3 days, up to 500 mg to 1 g twice daily if needed; max 2.5 g daily. \"VPA must not be prescribed in pregnant women and girls.\" Where VPA is the only option: \"a blood pregnancy test should be performed before starting the treatment\", then regularly if not on effective contraception; \"divide doses over the day to minimize peaks in VPA plasma concentrations.\" \"VPA is contraindicated in children less than 2 years (increased risk of hepatotoxicity).\" Levetiracetam PO: 1-5 months start 7 mg/kg once daily; after 2 weeks 7 mg/kg twice daily; then +7 mg/kg twice daily every 2 weeks if needed; max 21 mg/kg twice daily. 6 months-17 years under 50 kg: start 10 mg/kg once daily; after 2 weeks 10 mg/kg twice daily; then +10 mg/kg twice daily every 2 weeks; max 30 mg/kg twice daily. 50 kg and over and adults: 250 mg twice daily; after 2-4 weeks 500 mg twice daily; then +500 mg twice daily every 2-4 weeks; max 1.5 g twice daily. \"Treatment should be taken daily without interruption for the long term.\" Stop only after at least 2 seizure-free years, \"slowly tapered (e.g. by 10% every 2 weeks) over a period of at least 3 months.\" LEV or VPA: \"contraceptive implants and oral contraceptives can also be used.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text]",
+    "quote": "Epilepsy | MSF. Valproic acid PO: children 2 to 11 years start 10 to 15 mg/kg once daily or 5 to 7.5 mg/kg twice daily; increase by 5 to 10 mg/kg every week, up to 12.5 to 15 mg/kg twice daily if needed; max 600 mg twice daily. Children 12 and over and adults: start 500 to 600 mg once daily; increase by 200 mg every 3 days, up to 500 mg to 1 g twice daily if needed; max 2.5 g daily. \"VPA must not be prescribed in pregnant women and girls.\" Where VPA is the only option: \"a blood pregnancy test should be performed before starting the treatment\", then regularly if not on effective contraception; \"divide doses over the day to minimize peaks in VPA plasma concentrations.\" \"VPA is contraindicated in children less than 2 years (increased risk of hepatotoxicity).\" Levetiracetam PO: 1-5 months start 7 mg/kg once daily; after 2 weeks 7 mg/kg twice daily; then +7 mg/kg twice daily every 2 weeks if needed; max 21 mg/kg twice daily. 6 months-17 years under 50 kg: start 10 mg/kg once daily; after 2 weeks 10 mg/kg twice daily; then +10 mg/kg twice daily every 2 weeks; max 30 mg/kg twice daily. 50 kg and over and adults: 250 mg twice daily; after 2-4 weeks 500 mg twice daily; then +500 mg twice daily every 2-4 weeks; max 1.5 g twice daily. \"Treatment should be taken daily without interruption for the long term.\" Stop only after at least 2 seizure-free years, \"slowly tapered (e.g. by 10% every 2 weeks) over a period of at least 3 months.\" LEV or VPA: \"contraceptive implants and oral contraceptives can also be used.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text] Vetter B re-read: \"VPA must not be prescribed in pregnant women and girls.\" \"In situations where VPA would be the only effective option\" / \"after confirmation that other ASMs are ineffective or poorly tolerated\" / \"a blood pregnancy test should be performed before starting the treatment\" / \"then regularly if the patient is not on effective contraception.\" \"VPA is contraindicated in children less than 2 years (increased risk of hepatotoxicity).\" \"(max. 600 mg 2 times daily).\" \"(max. 2.5 g daily).\" [vetter B re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "MSF Clinical guidelines, Generalised tonic-clonic seizures and convulsive status epilepticus (last updated October 2024)",
     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/seizures-16688992.html",
-    "quote": "VPA IV loading: children >= 2 years 20 mg/kg (max 1.5 g) over 5 min, repeat once if seizures continue, total max 40 mg/kg or 3 g, max rate 6 mg/kg/min; adults 40 mg/kg (max 3 g) single dose over 10 min. Maintenance: children 5 to 7.5 mg/kg (max 600 mg) twice daily PO from 6-8 h; adults 1 g twice daily PO from 12 h. Pregnancy: \"use the lowest possible loading dose\" (20 mg/kg over 5 min, repeat only if seizures persist). \"VPA is contraindicated: in children under 2 years and patients with hepatic disease;\" \"in women and girls who are or may become pregnant.\" \"Every effort should be made to find a safer alternative to VPA in pregnant women and girls.\" \"Reduce dosage in patients with renal impairment.\" LEV IV: children >= 1 month 40 mg/kg (max 3 g) over 10 min, half dose (20 mg/kg, max 1.5 g) if seizures continue, total max 60 mg/kg or 4.5 g, max rate 5 mg/kg/min; adults 60 mg/kg (max 4.5 g) over 15 min. LEV maintenance from 12 h: 1-5 months 7 mg/kg every 12 h; 6 months-15 years 10 mg/kg every 12 h; adults 1 to 1.5 g every 12 h. \"LEV can be used in all patients but with caution in patients with renal impairment or heart disorders.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text]",
+    "quote": "VPA IV loading: children >= 2 years 20 mg/kg (max 1.5 g) over 5 min, repeat once if seizures continue, total max 40 mg/kg or 3 g, max rate 6 mg/kg/min; adults 40 mg/kg (max 3 g) single dose over 10 min. Maintenance: children 5 to 7.5 mg/kg (max 600 mg) twice daily PO from 6-8 h; adults 1 g twice daily PO from 12 h. Pregnancy: \"use the lowest possible loading dose\" (20 mg/kg over 5 min, repeat only if seizures persist). \"VPA is contraindicated: in children under 2 years and patients with hepatic disease;\" \"in women and girls who are or may become pregnant.\" \"Every effort should be made to find a safer alternative to VPA in pregnant women and girls.\" \"Reduce dosage in patients with renal impairment.\" LEV IV: children >= 1 month 40 mg/kg (max 3 g) over 10 min, half dose (20 mg/kg, max 1.5 g) if seizures continue, total max 60 mg/kg or 4.5 g, max rate 5 mg/kg/min; adults 60 mg/kg (max 4.5 g) over 15 min. LEV maintenance from 12 h: 1-5 months 7 mg/kg every 12 h; 6 months-15 years 10 mg/kg every 12 h; adults 1 to 1.5 g every 12 h. \"LEV can be used in all patients but with caution in patients with renal impairment or heart disorders.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text] Vetter B re-read: VPA contraindicated \"in women and girls who are or may become pregnant.\" \"Every effort should be made to find a safer alternative to VPA in pregnant women and girls.\" \"If VPA is the only ASM available, use the lowest possible dose.\" [vetter B re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1543,7 +1589,9 @@
   "field_notes": [
    "Provisional: one source (MSF Epilepsy and MSF Seizures are one publisher).",
    "avoid_in_pregnancy: MSF says VPA must not be prescribed in pregnant women and girls.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: both unverified marks resolved against the re-read (see contraindications). avoid_in_pregnancy kept; MSF exact wording \"VPA must not be prescribed in pregnant women and girls.\" confirmed. Oral doses and SE loading figures re-read and match.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": true
  },
@@ -1576,9 +1624,9 @@
   "duration": "long-term",
   "strengths": [],
   "contraindications": [
-   "Pregnancy: \"VPA must not be prescribed in pregnant women and girls.\" (MSF Epilepsy). If VPA would be the only option: \"divide doses over the day to minimize peaks in VPA plasma concentrations.\" (MSF Epilepsy). [Drafter's \"highest risk of major congenital malformations and neurodevelopmental disorders\" not seen in vetter A's re-read: unverified]",
+   "Pregnancy: \"VPA must not be prescribed in pregnant women and girls.\" (MSF Epilepsy). If VPA would be the only option: \"divide doses over the day to minimize peaks in VPA plasma concentrations.\" (MSF Epilepsy). MSF Epilepsy (vetter B re-read, tool paraphrase, not verbatim): VPA carries the highest risk of major congenital malformations and neurodevelopmental disorders in children exposed in utero.",
    "MSF Seizures: \"VPA is contraindicated: in children under 2 years and patients with hepatic disease;\" \"in women and girls who are or may become pregnant.\" \"Every effort should be made to find a safer alternative to VPA in pregnant women and girls.\" Status epilepticus in pregnancy: \"use the lowest possible loading dose\".",
-   "Where VPA would be the only option (MSF Epilepsy): \"a blood pregnancy test should be performed before starting the treatment\", then regularly if not on effective contraception. [unverified: the drafter's \"use only if other medicines fail or are not tolerated\" was not seen in vetter A's re-read]",
+   "Where VPA would be the only option (MSF Epilepsy): \"a blood pregnancy test should be performed before starting the treatment\", then regularly if not on effective contraception. Women and girls of childbearing age (MSF Epilepsy, verbatim fragments): only \"In situations where VPA would be the only effective option\" and \"after confirmation that other ASMs are ineffective or poorly tolerated\". This condition is printed for women/girls of childbearing age, not for every patient.",
    "\"VPA is contraindicated in children less than 2 years (increased risk of hepatotoxicity).\" (MSF Epilepsy)",
    "Liver disease (MSF Seizures)."
   ],
@@ -1587,7 +1635,8 @@
    "Stopping may be considered after at least 2 years without seizures: taper slowly (e.g. 10% every 2 weeks) over at least 3 months (MSF).",
    "Contraception: with levetiracetam or valproate, implants and oral contraceptives can also be used (MSF).",
    "Reduce dose in kidney impairment (MSF Seizures, IV loading context).",
-   "Different use (status epilepticus, IV loading, MSF Seizures): child 2 years+ 20 mg/kg (max 1.5 g) over 5 min, repeat once if seizures continue (total max 40 mg/kg or 3 g); adult 40 mg/kg (max 3 g) single dose over 10 min; max rate 6 mg/kg/min. Then by mouth: child 5-7.5 mg/kg (max 600 mg) twice daily from 6-8 h; adult 1 g twice daily from 12 h. Pregnancy: lowest possible loading dose (20 mg/kg over 5 min, repeat only if seizures persist)."
+   "Different use (status epilepticus, IV loading, MSF Seizures): child 2 years+ 20 mg/kg (max 1.5 g) over 5 min, repeat once if seizures continue (total max 40 mg/kg or 3 g); adult 40 mg/kg (max 3 g) single dose over 10 min; max rate 6 mg/kg/min. Then by mouth: child 5-7.5 mg/kg (max 600 mg) twice daily from 6-8 h; adult 1 g twice daily from 12 h. Pregnancy: lowest possible loading dose (20 mg/kg over 5 min, repeat only if seizures persist).",
+   "Choice of medicine (MSF Epilepsy table, tool paraphrase): VPA is a second-choice option for girls 2 to under 10, boys 2 and over and men with generalised motor or focal seizures, first choice for absence seizures in that group, and is not listed for girls 10 and over or women. Switch if seizures are not controlled or the drug is not tolerated; combination only after two monotherapies fail."
   ],
   "seek_help": [
    "Liver disease is a contraindication (MSF Seizures). Seizures continuing despite treatment: see the status epilepticus regimen (MSF Seizures)."
@@ -1596,14 +1645,14 @@
    {
     "source": "MSF Clinical guidelines, Epilepsy (last updated October 2024)",
     "url": "https://medicalguidelines.msf.org/en/node/2149",
-    "quote": "Epilepsy | MSF. Valproic acid PO: children 2 to 11 years start 10 to 15 mg/kg once daily or 5 to 7.5 mg/kg twice daily; increase by 5 to 10 mg/kg every week, up to 12.5 to 15 mg/kg twice daily if needed; max 600 mg twice daily. Children 12 and over and adults: start 500 to 600 mg once daily; increase by 200 mg every 3 days, up to 500 mg to 1 g twice daily if needed; max 2.5 g daily. \"VPA must not be prescribed in pregnant women and girls.\" Where VPA is the only option: \"a blood pregnancy test should be performed before starting the treatment\", then regularly if not on effective contraception; \"divide doses over the day to minimize peaks in VPA plasma concentrations.\" \"VPA is contraindicated in children less than 2 years (increased risk of hepatotoxicity).\" Levetiracetam PO: 1-5 months start 7 mg/kg once daily; after 2 weeks 7 mg/kg twice daily; then +7 mg/kg twice daily every 2 weeks if needed; max 21 mg/kg twice daily. 6 months-17 years under 50 kg: start 10 mg/kg once daily; after 2 weeks 10 mg/kg twice daily; then +10 mg/kg twice daily every 2 weeks; max 30 mg/kg twice daily. 50 kg and over and adults: 250 mg twice daily; after 2-4 weeks 500 mg twice daily; then +500 mg twice daily every 2-4 weeks; max 1.5 g twice daily. \"Treatment should be taken daily without interruption for the long term.\" Stop only after at least 2 seizure-free years, \"slowly tapered (e.g. by 10% every 2 weeks) over a period of at least 3 months.\" LEV or VPA: \"contraceptive implants and oral contraceptives can also be used.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text]",
+    "quote": "Epilepsy | MSF. Valproic acid PO: children 2 to 11 years start 10 to 15 mg/kg once daily or 5 to 7.5 mg/kg twice daily; increase by 5 to 10 mg/kg every week, up to 12.5 to 15 mg/kg twice daily if needed; max 600 mg twice daily. Children 12 and over and adults: start 500 to 600 mg once daily; increase by 200 mg every 3 days, up to 500 mg to 1 g twice daily if needed; max 2.5 g daily. \"VPA must not be prescribed in pregnant women and girls.\" Where VPA is the only option: \"a blood pregnancy test should be performed before starting the treatment\", then regularly if not on effective contraception; \"divide doses over the day to minimize peaks in VPA plasma concentrations.\" \"VPA is contraindicated in children less than 2 years (increased risk of hepatotoxicity).\" Levetiracetam PO: 1-5 months start 7 mg/kg once daily; after 2 weeks 7 mg/kg twice daily; then +7 mg/kg twice daily every 2 weeks if needed; max 21 mg/kg twice daily. 6 months-17 years under 50 kg: start 10 mg/kg once daily; after 2 weeks 10 mg/kg twice daily; then +10 mg/kg twice daily every 2 weeks; max 30 mg/kg twice daily. 50 kg and over and adults: 250 mg twice daily; after 2-4 weeks 500 mg twice daily; then +500 mg twice daily every 2-4 weeks; max 1.5 g twice daily. \"Treatment should be taken daily without interruption for the long term.\" Stop only after at least 2 seizure-free years, \"slowly tapered (e.g. by 10% every 2 weeks) over a period of at least 3 months.\" LEV or VPA: \"contraceptive implants and oral contraceptives can also be used.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text] Vetter B re-read: \"VPA must not be prescribed in pregnant women and girls.\" \"In situations where VPA would be the only effective option\" / \"after confirmation that other ASMs are ineffective or poorly tolerated\" / \"a blood pregnancy test should be performed before starting the treatment\" / \"then regularly if the patient is not on effective contraception.\" \"VPA is contraindicated in children less than 2 years (increased risk of hepatotoxicity).\" \"(max. 600 mg 2 times daily).\" \"(max. 2.5 g daily).\" [vetter B re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "MSF Clinical guidelines, Generalised tonic-clonic seizures and convulsive status epilepticus (last updated October 2024)",
     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/seizures-16688992.html",
-    "quote": "VPA IV loading: children >= 2 years 20 mg/kg (max 1.5 g) over 5 min, repeat once if seizures continue, total max 40 mg/kg or 3 g, max rate 6 mg/kg/min; adults 40 mg/kg (max 3 g) single dose over 10 min. Maintenance: children 5 to 7.5 mg/kg (max 600 mg) twice daily PO from 6-8 h; adults 1 g twice daily PO from 12 h. Pregnancy: \"use the lowest possible loading dose\" (20 mg/kg over 5 min, repeat only if seizures persist). \"VPA is contraindicated: in children under 2 years and patients with hepatic disease;\" \"in women and girls who are or may become pregnant.\" \"Every effort should be made to find a safer alternative to VPA in pregnant women and girls.\" \"Reduce dosage in patients with renal impairment.\" LEV IV: children >= 1 month 40 mg/kg (max 3 g) over 10 min, half dose (20 mg/kg, max 1.5 g) if seizures continue, total max 60 mg/kg or 4.5 g, max rate 5 mg/kg/min; adults 60 mg/kg (max 4.5 g) over 15 min. LEV maintenance from 12 h: 1-5 months 7 mg/kg every 12 h; 6 months-15 years 10 mg/kg every 12 h; adults 1 to 1.5 g every 12 h. \"LEV can be used in all patients but with caution in patients with renal impairment or heart disorders.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text]",
+    "quote": "VPA IV loading: children >= 2 years 20 mg/kg (max 1.5 g) over 5 min, repeat once if seizures continue, total max 40 mg/kg or 3 g, max rate 6 mg/kg/min; adults 40 mg/kg (max 3 g) single dose over 10 min. Maintenance: children 5 to 7.5 mg/kg (max 600 mg) twice daily PO from 6-8 h; adults 1 g twice daily PO from 12 h. Pregnancy: \"use the lowest possible loading dose\" (20 mg/kg over 5 min, repeat only if seizures persist). \"VPA is contraindicated: in children under 2 years and patients with hepatic disease;\" \"in women and girls who are or may become pregnant.\" \"Every effort should be made to find a safer alternative to VPA in pregnant women and girls.\" \"Reduce dosage in patients with renal impairment.\" LEV IV: children >= 1 month 40 mg/kg (max 3 g) over 10 min, half dose (20 mg/kg, max 1.5 g) if seizures continue, total max 60 mg/kg or 4.5 g, max rate 5 mg/kg/min; adults 60 mg/kg (max 4.5 g) over 15 min. LEV maintenance from 12 h: 1-5 months 7 mg/kg every 12 h; 6 months-15 years 10 mg/kg every 12 h; adults 1 to 1.5 g every 12 h. \"LEV can be used in all patients but with caution in patients with renal impairment or heart disorders.\" [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text] Vetter B re-read: VPA contraindicated \"in women and girls who are or may become pregnant.\" \"Every effort should be made to find a safer alternative to VPA in pregnant women and girls.\" \"If VPA is the only ASM available, use the lowest possible dose.\" [vetter B re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1613,7 +1662,9 @@
   "alternative_doses": [],
   "field_notes": [
    "Provisional: one source (one publisher).",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: both unverified marks resolved against the re-read (see contraindications). avoid_in_pregnancy kept; MSF exact wording \"VPA must not be prescribed in pregnant women and girls.\" confirmed. Oral doses and SE loading figures re-read and match.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": true
  },
@@ -1691,7 +1742,8 @@
   ],
   "field_notes": [
    "Provisional: one source.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "doses_per_day": [
    1,
@@ -1774,7 +1826,8 @@
   "field_notes": [
    "Provisional: one source.",
    "Provisional: one source.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "doses_per_day": [
    1,
@@ -1828,7 +1881,8 @@
   "field_notes": [
    "Provisional: one source. max_daily_mg 3000 = writer arithmetic from '1.5 g twice daily'.",
    "Same MSF dose as levetiracetam_epilepsy_adult; split in two so the calculator can express 'child 50 kg and over OR adult' (min_weight 50 here; min_age 18 there).",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -1878,7 +1932,8 @@
   "field_notes": [
    "Provisional: one source. max_daily_mg 3000 = writer arithmetic from '1.5 g twice daily'.",
    "Same MSF dose as levetiracetam_epilepsy_50kg (MSF: 'children 50 kg and over and adults').",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -1943,7 +1998,9 @@
   "field_notes": [
    "Provisional: one source (two MSF books). WHO mhGAP not opened (page budget): GAP.",
    "Adult only: fixed_dose starts with 'Adult' so the calculator refuses under 18 (MSF gives no child dose).",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: doses re-read and match (oral titration 0.5 -> 1 -> 2.5 -> 5 mg twice daily, max 15 mg daily; agitation 5 mg + promethazine 25 mg, repeats 60/30 min, promethazine IM 50 mg; EssDr 5 mg IM repeat after 30 min; biperiden 2 mg up to 2-3 times daily; decanoate equivalents; fluphenazine 12.5-50 mg every 3-4 weeks).",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -2001,7 +2058,9 @@
   "alternative_doses": [],
   "field_notes": [
    "Provisional: one source. Alternatives (risperidone, olanzapine, chlorpromazine) printed but not drafted as entries: see NOTES.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: doses re-read and match (oral titration 0.5 -> 1 -> 2.5 -> 5 mg twice daily, max 15 mg daily; agitation 5 mg + promethazine 25 mg, repeats 60/30 min, promethazine IM 50 mg; EssDr 5 mg IM repeat after 30 min; biperiden 2 mg up to 2-3 times daily; decanoate equivalents; fluphenazine 12.5-50 mg every 3-4 weeks).",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -2025,7 +2084,7 @@
   "newborn_ok": false,
   "adult_dose_mg": 1,
   "adult_dose": null,
-  "fixed_dose": "Adult: 0.5 to 1 mg IM; repeat after 30 to 60 minutes if needed; further doses every 4 hours if needed, \"(max. 5 mg) for 7 days max.\" (MSF EssDr). MSF does not say whether the 5 mg is per day or the total; this entry holds it as a 24-hour maximum (interpretation) - if it is a course total the limit is stricter.",
+  "fixed_dose": "Adult: 0.5 to 1 mg IM, \"to be repeated after 30 to 60 minutes if necessary.\" \"If needed, administer additional doses every 4 hours (max. 5 mg) for 7 days max.\" (MSF EssDr, exact). The page does not say what the 5 mg limits. Three readings, all shown: (a) 5 mg per 24 hours - held in max_daily_mg (interpretation); (b) 5 mg as the most for any one additional dose - the least strict reading; (c) 5 mg as a total for the course - the strictest reading. Same page, older patients: \"max. 5 mg daily\" (there \"daily\" IS printed). Until settled, do not exceed 5 mg in 24 hours.",
   "duration": "no more than 7 days",
   "strengths": [],
   "contraindications": [
@@ -2067,7 +2126,9 @@
   "field_notes": [
    "Provisional: one source (MSF).",
    "Vetter A 2026-12-17: printed wording is \"every 4 hours (max. 5 mg) for 7 days max.\" with no \"daily\". max_daily_mg 5 is kept as an INTERPRETATION (per 24 h); both readings stated in fixed_dose. Compare older-patient line \"max. 5 mg daily\", which does say daily.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: re-read: wording is truly ambiguous (\"every 4 hours (max. 5 mg) for 7 days max.\"); all three readings now shown. max_daily_mg 5 kept as a labelled interpretation (stricter than reading b, less strict than c). The MSF Agitation page prints no haloperidol dose (points to Acute confusional state, not opened): it supports only \"avoid diazepam in delirium/alcohol intoxication; use haloperidol\".",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -2118,7 +2179,9 @@
   "alternative_doses": [],
   "field_notes": [
    "Provisional: one source. Newborns refused by the default rule even though 'child under 5 kg' may include them - vetter to decide.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: newborns STAY refused (agrees with vetter A). The page has no neonate or infant wording; its lowest band is \"Child under 5 kg: 5 mg once daily\" with no lower age. In practice that band is mostly newborns and young infants, so the offline AI should know: a source that names newborns (e.g. WHO TB guidance for infants of mothers with TB) is the next page to open; until then the calculator refuses age under 0.08 y and gives 5 mg to an infant under 5 kg older than that. MSF remark: preventive pyridoxine \"is recommended for children under 5 years\" and \"all children infected with HIV\" on isoniazid.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -2168,7 +2231,9 @@
   "alternative_doses": [],
   "field_notes": [
    "Provisional: one source. Child/adult boundary not printed; newborns refused by default rule.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: re-read matches: \"Child: 50 mg once daily\"; \"Adult: 50 mg 3 times daily\"; duration \"according to clinical response (in general, <= 3 weeks) then, preventive dose\". Child/adult boundary not printed.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -2209,21 +2274,23 @@
   "warnings": [
    "No tourniquet (MSF).",
    "Do not use lidocaine to incise an abscess (spreads infection) (MSF).",
-   "Pregnancy and breastfeeding: no contraindication (MSF)."
+   "Pregnancy and breastfeeding: no contraindication (MSF).",
+   "FDA label paediatric guidance is \"For children over 3 years of age with a normal lean body mass and normal body development\" (example: 5-year-old about 23 kg, about 75-100 mg = 3.3-4.4 mg/kg). Under 3 years: no FDA figure; MSF child 5 mg/kg per injection has no lower age.",
+   "FDA label 5.10: use \"carefully restricted quantities in areas of the body supplied by end arteries such as digits, nose, external ear, or penis\"."
   ],
   "seek_help": [],
   "sources": [
    {
     "source": "MSF Essential Drugs, LIDOCAINE = LIGNOCAINE injectable (no page date; (c) 2026)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/lidocaine-lignocaine-injectable-16682881.html",
-    "quote": "1% (10 mg/ml) and 2% (20 mg/ml), 20 and 50 ml vials. \"minor operations: 1% lidocaine\"; \"dental surgery: 2% lidocaine (plain or with epinephrine)\". \"One injection, repeated if necessary.\" Do not exceed: \"Child: 5 mg/kg/injection\"; \"Adult: 200 mg = 20 ml of lidocaine 1% or 10 ml of lidocaine 2%\" (no separate with-epinephrine maximum on the page). Extremities: \"inject distally (at the base), in circle, without tourniquet and without epinephrine (adrenaline)\"; never epinephrine for fingers or penile block - \"risk of ischemia and necrosis\". Contra-indications: known allergy to lidocaine; \"impaired cardiac conduction\". \"Do not use lidocaine for the incision of abscesses: risk of spreading the infection.\" Onset 2-5 min, lasts 1-1.5 h. Pregnancy and breastfeeding \"no contra-indication\". Do not confuse with 5% hyperbaric (spinal). Store below 25 C. [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text]",
+    "quote": "1% (10 mg/ml) and 2% (20 mg/ml), 20 and 50 ml vials. \"minor operations: 1% lidocaine\"; \"dental surgery: 2% lidocaine (plain or with epinephrine)\". \"One injection, repeated if necessary.\" Do not exceed: \"Child: 5 mg/kg/injection\"; \"Adult: 200 mg = 20 ml of lidocaine 1% or 10 ml of lidocaine 2%\" (no separate with-epinephrine maximum on the page). Extremities: \"inject distally (at the base), in circle, without tourniquet and without epinephrine (adrenaline)\"; never epinephrine for fingers or penile block - \"risk of ischemia and necrosis\". Contra-indications: known allergy to lidocaine; \"impaired cardiac conduction\". \"Do not use lidocaine for the incision of abscesses: risk of spreading the infection.\" Onset 2-5 min, lasts 1-1.5 h. Pregnancy and breastfeeding \"no contra-indication\". Do not confuse with 5% hyperbaric (spinal). Store below 25 C. [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text] Vetter B re-read: \"5 mg/kg/injection\"; \"200 mg = 20 ml of lidocaine 1% or 10 ml of lidocaine 2%\"; \"One injection, repeated if necessary\"; extremities: distally, in a circle, no tourniquet, no epinephrine, \"risk of ischemia and necrosis\". [vetter B re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "DailyMed FDA label: Lidocaine HCl injection 1% (Hikma source NDC 0143-9577; Sportpharm repackager), no epinephrine",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7adb9ab0-ef91-4c51-baa3-a0b7e12df077",
-    "quote": "Lidocaine HCl Injection USP 1% (Hikma source NDC 0143-9577; Sportpharm/Enovachem relabel). Sec 2.6 adults: \"the maximum individual dose should not exceed 4.5 mg/kg of body weight\" ... \"the maximum total dose does not exceed 300 mg\". Pediatric: \"in a child of 5 years weighing approximately 23 kg\" ... \"should not exceed approximately 75 mg to 100 mg (3.3 mg/kg to 4.4 mg/kg)\". \"NOTE: The products accompanying this insert do not contain epinephrine.\" Table 2.2: Dental 2%, 1 to 5 mL, 20 to 100 mg; Infiltration percutaneous 0.5 or 1%, 1 to 60 mL, 5 to 300 mg; Brachial 1.5%, 15-20 mL, 225-300 mg; no digital-block row. Contraindicated: \"known hypersensitivity to lidocaine\" \"or to any local anesthetics of the amide type\". [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text]",
+    "quote": "Lidocaine HCl Injection USP 1% (Hikma source NDC 0143-9577; Sportpharm/Enovachem relabel). Sec 2.6 adults: \"the maximum individual dose should not exceed 4.5 mg/kg of body weight\" ... \"the maximum total dose does not exceed 300 mg\". Pediatric: \"in a child of 5 years weighing approximately 23 kg\" ... \"should not exceed approximately 75 mg to 100 mg (3.3 mg/kg to 4.4 mg/kg)\". \"NOTE: The products accompanying this insert do not contain epinephrine.\" Table 2.2: Dental 2%, 1 to 5 mL, 20 to 100 mg; Infiltration percutaneous 0.5 or 1%, 1 to 60 mL, 5 to 300 mg; Brachial 1.5%, 15-20 mL, 225-300 mg; no digital-block row. Contraindicated: \"known hypersensitivity to lidocaine\" \"or to any local anesthetics of the amide type\". [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text] Vetter B re-read: \"the maximum individual dose should not exceed 4.5 mg/kg of body weight\"; \"in general it is recommended that the maximum total dose does not exceed 300 mg.\"; \"For children over 3 years of age with a normal lean body mass and normal body development.\"; 5.10: \"carefully restricted quantities in areas of the body supplied by end arteries such as digits, nose, external ear, or penis\". [vetter B re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -2277,7 +2344,9 @@
   "field_notes": [
    "Newborns refused by the default rule (as the live infiltration entry).",
    "Provisional: MSF and FDA disagree on the total cap (200 vs 300 mg) - both shown; no with-epinephrine maximum on either page.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: both caps present: FDA 4.5 mg/kg + 300 mg total (plain lidocaine, adults) and MSF child 5 mg/kg per injection + adult 200 mg. Main record holds the stricter 4.5 mg/kg and 200 mg, labelled stricter, SAME use (maximum local-anaesthetic dose). FDA over-3-years condition added.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  },
@@ -2317,21 +2386,22 @@
   "warnings": [
    "Heart disease: the cartridge limit for lidocaine with epinephrine was NOT found on an opened page (GAP) - do not guess.",
    "Do not use lidocaine to incise an abscess (MSF).",
-   "Pregnancy and breastfeeding: no contraindication (MSF)."
+   "Pregnancy and breastfeeding: no contraindication (MSF).",
+   "FDA label paediatric guidance is \"For children over 3 years of age with a normal lean body mass and normal body development\" (example: 5-year-old about 23 kg, about 75-100 mg = 3.3-4.4 mg/kg). Under 3 years: no FDA figure; MSF child 5 mg/kg per injection has no lower age."
   ],
   "seek_help": [],
   "sources": [
    {
     "source": "MSF Essential Drugs, LIDOCAINE = LIGNOCAINE injectable (no page date; (c) 2026)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/lidocaine-lignocaine-injectable-16682881.html",
-    "quote": "1% (10 mg/ml) and 2% (20 mg/ml), 20 and 50 ml vials. \"minor operations: 1% lidocaine\"; \"dental surgery: 2% lidocaine (plain or with epinephrine)\". \"One injection, repeated if necessary.\" Do not exceed: \"Child: 5 mg/kg/injection\"; \"Adult: 200 mg = 20 ml of lidocaine 1% or 10 ml of lidocaine 2%\" (no separate with-epinephrine maximum on the page). Extremities: \"inject distally (at the base), in circle, without tourniquet and without epinephrine (adrenaline)\"; never epinephrine for fingers or penile block - \"risk of ischemia and necrosis\". Contra-indications: known allergy to lidocaine; \"impaired cardiac conduction\". \"Do not use lidocaine for the incision of abscesses: risk of spreading the infection.\" Onset 2-5 min, lasts 1-1.5 h. Pregnancy and breastfeeding \"no contra-indication\". Do not confuse with 5% hyperbaric (spinal). Store below 25 C. [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text]",
+    "quote": "1% (10 mg/ml) and 2% (20 mg/ml), 20 and 50 ml vials. \"minor operations: 1% lidocaine\"; \"dental surgery: 2% lidocaine (plain or with epinephrine)\". \"One injection, repeated if necessary.\" Do not exceed: \"Child: 5 mg/kg/injection\"; \"Adult: 200 mg = 20 ml of lidocaine 1% or 10 ml of lidocaine 2%\" (no separate with-epinephrine maximum on the page). Extremities: \"inject distally (at the base), in circle, without tourniquet and without epinephrine (adrenaline)\"; never epinephrine for fingers or penile block - \"risk of ischemia and necrosis\". Contra-indications: known allergy to lidocaine; \"impaired cardiac conduction\". \"Do not use lidocaine for the incision of abscesses: risk of spreading the infection.\" Onset 2-5 min, lasts 1-1.5 h. Pregnancy and breastfeeding \"no contra-indication\". Do not confuse with 5% hyperbaric (spinal). Store below 25 C. [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text] Vetter B re-read: \"5 mg/kg/injection\"; \"200 mg = 20 ml of lidocaine 1% or 10 ml of lidocaine 2%\"; \"One injection, repeated if necessary\"; extremities: distally, in a circle, no tourniquet, no epinephrine, \"risk of ischemia and necrosis\". [vetter B re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "DailyMed FDA label: Lidocaine HCl injection 1% (Hikma source NDC 0143-9577; Sportpharm repackager), no epinephrine",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7adb9ab0-ef91-4c51-baa3-a0b7e12df077",
-    "quote": "Lidocaine HCl Injection USP 1% (Hikma source NDC 0143-9577; Sportpharm/Enovachem relabel). Sec 2.6 adults: \"the maximum individual dose should not exceed 4.5 mg/kg of body weight\" ... \"the maximum total dose does not exceed 300 mg\". Pediatric: \"in a child of 5 years weighing approximately 23 kg\" ... \"should not exceed approximately 75 mg to 100 mg (3.3 mg/kg to 4.4 mg/kg)\". \"NOTE: The products accompanying this insert do not contain epinephrine.\" Table 2.2: Dental 2%, 1 to 5 mL, 20 to 100 mg; Infiltration percutaneous 0.5 or 1%, 1 to 60 mL, 5 to 300 mg; Brachial 1.5%, 15-20 mL, 225-300 mg; no digital-block row. Contraindicated: \"known hypersensitivity to lidocaine\" \"or to any local anesthetics of the amide type\". [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text]",
+    "quote": "Lidocaine HCl Injection USP 1% (Hikma source NDC 0143-9577; Sportpharm/Enovachem relabel). Sec 2.6 adults: \"the maximum individual dose should not exceed 4.5 mg/kg of body weight\" ... \"the maximum total dose does not exceed 300 mg\". Pediatric: \"in a child of 5 years weighing approximately 23 kg\" ... \"should not exceed approximately 75 mg to 100 mg (3.3 mg/kg to 4.4 mg/kg)\". \"NOTE: The products accompanying this insert do not contain epinephrine.\" Table 2.2: Dental 2%, 1 to 5 mL, 20 to 100 mg; Infiltration percutaneous 0.5 or 1%, 1 to 60 mL, 5 to 300 mg; Brachial 1.5%, 15-20 mL, 225-300 mg; no digital-block row. Contraindicated: \"known hypersensitivity to lidocaine\" \"or to any local anesthetics of the amide type\". [vetter A re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase, not raw page text] Vetter B re-read: \"the maximum individual dose should not exceed 4.5 mg/kg of body weight\"; \"in general it is recommended that the maximum total dose does not exceed 300 mg.\"; \"For children over 3 years of age with a normal lean body mass and normal body development.\"; 5.10: \"carefully restricted quantities in areas of the body supplied by end arteries such as digits, nose, external ear, or penis\". [vetter B re-read 2026-12-17 via fetch tool: quoted fragments as returned; rest is tool paraphrase]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -2384,7 +2454,9 @@
   ],
   "field_notes": [
    "Provisional: MSF and FDA disagree on the total cap (200 vs 300 mg) - both shown; no with-epinephrine maximum on either page.",
-   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+   "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+   "Vetter B 2026-12-17: both caps present: FDA 4.5 mg/kg + 300 mg total (plain lidocaine, adults) and MSF child 5 mg/kg per injection + adult 200 mg. Main record holds the stricter 4.5 mg/kg and 200 mg, labelled stricter, SAME use (maximum local-anaesthetic dose). FDA over-3-years condition added.",
+   "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
   ],
   "avoid_in_pregnancy": null
  }

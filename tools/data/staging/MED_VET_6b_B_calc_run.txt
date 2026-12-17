@@ -1,0 +1,345 @@
+Round 6b VETTER B calculator run 2026-12-17 on merged temp copy /home/claude/scratch/vet6bB/data (live + round6b), indication = entry id.
+
+paracetamol [paracetamol_oral_sam] newborn: REFUSED/ERROR: Not covered under age 0.5 years (person is 0.02). No vetted dose covers this person; get help.
+paracetamol [paracetamol_oral_sam] 1y: id=paracetamol_oral_sam | 10-10 mg/kg x 10 kg = 100-100 mg per dose; 100 mg x 3 doses a day = 300 mg a day | mg 100.0-100.0
+paracetamol [paracetamol_oral_sam] 3y: id=paracetamol_oral_sam | 10-10 mg/kg x 14 kg = 140-140 mg per dose; 140 mg x 3 doses a day = 420 mg a day | mg 140.0-140.0
+paracetamol [paracetamol_oral_sam] 5y: REFUSED/ERROR: Not covered above age 4.99 years (person is 5). No vetted dose covers this person; get help.
+paracetamol [paracetamol_oral_sam] 10y: REFUSED/ERROR: Not covered above age 4.99 years (person is 10). No vetted dose covers this person; get help.
+paracetamol [paracetamol_oral_sam] 15y: REFUSED/ERROR: Not covered above age 4.99 years (person is 15). No vetted dose covers this person; get help.
+paracetamol [paracetamol_oral_sam] adult: REFUSED/ERROR: Not covered above age 4.99 years (person is 30). No vetted dose covers this person; get help.
+paracetamol [paracetamol_oral_sam] pregnant adult: REFUSED/ERROR: Not covered above age 4.99 years (person is 30). No vetted dose covers this person; get help.
+
+Albendazole [albendazole_worms_sam] newborn: REFUSED/ERROR: Not covered under age 1 years (person is 0.02). No vetted dose covers this person; get help.
+Albendazole [albendazole_worms_sam] 1y: id=albendazole_worms_sam | Fixed dose (not weight-based): Single dose: 12 to 23 months 200 mg; 24 months and over 400 mg (MSF SAM; given in the transition phase or at outpatient | mg None-None
+Albendazole [albendazole_worms_sam] 3y: id=albendazole_worms_sam | Fixed dose (not weight-based): Single dose: 12 to 23 months 200 mg; 24 months and over 400 mg (MSF SAM; given in the transition phase or at outpatient | mg None-None
+Albendazole [albendazole_worms_sam] 5y: REFUSED/ERROR: Not covered above age 4.99 years (person is 5). No vetted dose covers this person; get help.
+Albendazole [albendazole_worms_sam] 10y: REFUSED/ERROR: Not covered above age 4.99 years (person is 10). No vetted dose covers this person; get help.
+Albendazole [albendazole_worms_sam] 15y: REFUSED/ERROR: Not covered above age 4.99 years (person is 15). No vetted dose covers this person; get help.
+Albendazole [albendazole_worms_sam] adult: REFUSED/ERROR: Not covered above age 4.99 years (person is 30). No vetted dose covers this person; get help.
+Albendazole [albendazole_worms_sam] pregnant adult: REFUSED/ERROR: Not covered above age 4.99 years (person is 30). No vetted dose covers this person; get help.
+
+oral rehydration salts [ors_plan_a_sam] newborn: REFUSED/ERROR: Not covered under age 0.5 years (person is 0.02). No vetted dose covers this person; get help.
+oral rehydration salts [ors_plan_a_sam] 1y: id=ors_plan_a_sam | Fixed dose (not weight-based): mL, not mg. Standard ORS 5 ml/kg after each loose stool (MSF SAM Plan A: outpatients with infrequent stools). | mg None-None
+oral rehydration salts [ors_plan_a_sam] 3y: id=ors_plan_a_sam | Fixed dose (not weight-based): mL, not mg. Standard ORS 5 ml/kg after each loose stool (MSF SAM Plan A: outpatients with infrequent stools). | mg None-None
+oral rehydration salts [ors_plan_a_sam] 5y: REFUSED/ERROR: Not covered above age 4.99 years (person is 5). No vetted dose covers this person; get help.
+oral rehydration salts [ors_plan_a_sam] 10y: REFUSED/ERROR: Not covered above age 4.99 years (person is 10). No vetted dose covers this person; get help.
+oral rehydration salts [ors_plan_a_sam] 15y: REFUSED/ERROR: Not covered above age 4.99 years (person is 15). No vetted dose covers this person; get help.
+oral rehydration salts [ors_plan_a_sam] adult: REFUSED/ERROR: Not covered above age 4.99 years (person is 30). No vetted dose covers this person; get help.
+oral rehydration salts [ors_plan_a_sam] pregnant adult: REFUSED/ERROR: Not covered above age 4.99 years (person is 30). No vetted dose covers this person; get help.
+
+ReSoMal [resomal_sam] newborn: REFUSED/ERROR: Not covered under age 0.5 years (person is 0.02). No vetted dose covers this person; get help.
+ReSoMal [resomal_sam] 1y: id=resomal_sam | Fixed dose (not weight-based): mL, not mg. MSF SAM: Plan A inpatient (frequent or abundant stools): ReSoMal PO or by nasogastric tube (NGT) 5 ml/kg af | mg None-None
+ReSoMal [resomal_sam] 3y: id=resomal_sam | Fixed dose (not weight-based): mL, not mg. MSF SAM: Plan A inpatient (frequent or abundant stools): ReSoMal PO or by nasogastric tube (NGT) 5 ml/kg af | mg None-None
+ReSoMal [resomal_sam] 5y: REFUSED/ERROR: Not covered above age 4.99 years (person is 5). No vetted dose covers this person; get help.
+ReSoMal [resomal_sam] 10y: REFUSED/ERROR: Not covered above age 4.99 years (person is 10). No vetted dose covers this person; get help.
+ReSoMal [resomal_sam] 15y: REFUSED/ERROR: Not covered above age 4.99 years (person is 15). No vetted dose covers this person; get help.
+ReSoMal [resomal_sam] adult: REFUSED/ERROR: Not covered above age 4.99 years (person is 30). No vetted dose covers this person; get help.
+ReSoMal [resomal_sam] pregnant adult: REFUSED/ERROR: Not covered above age 4.99 years (person is 30). No vetted dose covers this person; get help.
+
+Vitamin A [vitamin_a_routine_under6m] newborn: id=vitamin_a_routine_under6m | Fixed dose (not weight-based): Under 6 months: 50,000 IU single dose (MSF prevention) = 2 drops from a 200,000 IU capsule (1 drop = 25,000 IU). | mg None-None
+Vitamin A [vitamin_a_routine_under6m] 1y: REFUSED/ERROR: Not covered above age 0.5 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id.
+Vitamin A [vitamin_a_routine_under6m] 3y: REFUSED/ERROR: Not covered above age 0.5 years (person is 3). Another vetted entry covers this age and weight; call again with indication set to its id.
+Vitamin A [vitamin_a_routine_under6m] 5y: REFUSED/ERROR: Not covered above age 0.5 years (person is 5). No vetted dose covers this person; get help.
+Vitamin A [vitamin_a_routine_under6m] 10y: REFUSED/ERROR: Not covered above age 0.5 years (person is 10). No vetted dose covers this person; get help.
+Vitamin A [vitamin_a_routine_under6m] 15y: REFUSED/ERROR: Not covered above age 0.5 years (person is 15). No vetted dose covers this person; get help.
+Vitamin A [vitamin_a_routine_under6m] adult: REFUSED/ERROR: Not covered above age 0.5 years (person is 30). No vetted dose covers this person; get help.
+Vitamin A [vitamin_a_routine_under6m] pregnant adult: REFUSED/ERROR: Not covered above age 0.5 years (person is 30). No vetted dose covers this person; get help.
+
+Vitamin A [vitamin_a_routine_6to11m] newborn: REFUSED/ERROR: Not covered under age 0.5 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id.
+Vitamin A [vitamin_a_routine_6to11m] 1y: REFUSED/ERROR: Not covered above age 0.99 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id.
+Vitamin A [vitamin_a_routine_6to11m] 3y: REFUSED/ERROR: Not covered above age 0.99 years (person is 3). Another vetted entry covers this age and weight; call again with indication set to its id.
+Vitamin A [vitamin_a_routine_6to11m] 5y: REFUSED/ERROR: Not covered above age 0.99 years (person is 5). No vetted dose covers this person; get help.
+Vitamin A [vitamin_a_routine_6to11m] 10y: REFUSED/ERROR: Not covered above age 0.99 years (person is 10). No vetted dose covers this person; get help.
+Vitamin A [vitamin_a_routine_6to11m] 15y: REFUSED/ERROR: Not covered above age 0.99 years (person is 15). No vetted dose covers this person; get help.
+Vitamin A [vitamin_a_routine_6to11m] adult: REFUSED/ERROR: Not covered above age 0.99 years (person is 30). No vetted dose covers this person; get help.
+Vitamin A [vitamin_a_routine_6to11m] pregnant adult: REFUSED/ERROR: Not covered above age 0.99 years (person is 30). No vetted dose covers this person; get help.
+
+Vitamin A [vitamin_a_routine_12to59m] newborn: REFUSED/ERROR: Not covered under age 1 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id.
+Vitamin A [vitamin_a_routine_12to59m] 1y: id=vitamin_a_routine_12to59m | Fixed dose (not weight-based): 12 to 59 months: 200,000 IU by mouth once (1 capsule), repeated every 4 to 6 months (WHO NLIS; MSF 'over 1 year'). | mg None-None
+Vitamin A [vitamin_a_routine_12to59m] 3y: id=vitamin_a_routine_12to59m | Fixed dose (not weight-based): 12 to 59 months: 200,000 IU by mouth once (1 capsule), repeated every 4 to 6 months (WHO NLIS; MSF 'over 1 year'). | mg None-None
+Vitamin A [vitamin_a_routine_12to59m] 5y: REFUSED/ERROR: Not covered above age 4.99 years (person is 5). No vetted dose covers this person; get help.
+Vitamin A [vitamin_a_routine_12to59m] 10y: REFUSED/ERROR: Not covered above age 4.99 years (person is 10). No vetted dose covers this person; get help.
+Vitamin A [vitamin_a_routine_12to59m] 15y: REFUSED/ERROR: Not covered above age 4.99 years (person is 15). No vetted dose covers this person; get help.
+Vitamin A [vitamin_a_routine_12to59m] adult: REFUSED/ERROR: Not covered above age 4.99 years (person is 30). No vetted dose covers this person; get help.
+Vitamin A [vitamin_a_routine_12to59m] pregnant adult: REFUSED/ERROR: Not covered above age 4.99 years (person is 30). No vetted dose covers this person; get help.
+
+hydralazine [hydralazine_severe_hypertension_pregnancy] newborn: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+hydralazine [hydralazine_severe_hypertension_pregnancy] 1y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+hydralazine [hydralazine_severe_hypertension_pregnancy] 3y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+hydralazine [hydralazine_severe_hypertension_pregnancy] 5y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+hydralazine [hydralazine_severe_hypertension_pregnancy] 10y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+hydralazine [hydralazine_severe_hypertension_pregnancy] 15y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+hydralazine [hydralazine_severe_hypertension_pregnancy] adult: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+hydralazine [hydralazine_severe_hypertension_pregnancy] pregnant adult: id=hydralazine_severe_hypertension_pregnancy | Fixed dose (not weight-based): Slow IV bolus (MSF): dilute one 20 mg vial (dissolved in 1 ml water) in 9 ml 0.9% sodium chloride = 10 ml at 2 mg/ml. G | mg None-None | alts: IV infusion (MSF) None-None mg
+
+labetalol [labetalol_iv_severe_hypertension_pregnancy] newborn: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+labetalol [labetalol_iv_severe_hypertension_pregnancy] 1y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+labetalol [labetalol_iv_severe_hypertension_pregnancy] 3y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+labetalol [labetalol_iv_severe_hypertension_pregnancy] 5y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+labetalol [labetalol_iv_severe_hypertension_pregnancy] 10y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+labetalol [labetalol_iv_severe_hypertension_pregnancy] 15y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+labetalol [labetalol_iv_severe_hypertension_pregnancy] adult: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+labetalol [labetalol_iv_severe_hypertension_pregnancy] pregnant adult: id=labetalol_iv_severe_hypertension_pregnancy | Fixed dose (not weight-based): Slow IV (MSF, 5 mg/ml): 20 mg (4 ml) over at least 1 minute; check BP 5 and 10 minutes after injection. If uncontrolled | mg None-None
+
+labetalol [labetalol_oral_hypertension_pregnancy] newborn: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+labetalol [labetalol_oral_hypertension_pregnancy] 1y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+labetalol [labetalol_oral_hypertension_pregnancy] 3y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+labetalol [labetalol_oral_hypertension_pregnancy] 5y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+labetalol [labetalol_oral_hypertension_pregnancy] 10y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+labetalol [labetalol_oral_hypertension_pregnancy] 15y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+labetalol [labetalol_oral_hypertension_pregnancy] adult: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+labetalol [labetalol_oral_hypertension_pregnancy] pregnant adult: id=labetalol_oral_hypertension_pregnancy | Fixed dose (not weight-based): 100 mg twice daily; increase in steps of 100 to 200 mg; usually 200 to 400 mg twice daily; maximum 2.4 g a day, given i | mg None-None | Do not go over 2400 mg in 24 hours (doses per day could not be read from the frequency).
+
+methyldopa [methyldopa_oral_hypertension_pregnancy] newborn: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+methyldopa [methyldopa_oral_hypertension_pregnancy] 1y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+methyldopa [methyldopa_oral_hypertension_pregnancy] 3y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+methyldopa [methyldopa_oral_hypertension_pregnancy] 5y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+methyldopa [methyldopa_oral_hypertension_pregnancy] 10y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+methyldopa [methyldopa_oral_hypertension_pregnancy] 15y: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+methyldopa [methyldopa_oral_hypertension_pregnancy] adult: REFUSED/ERROR: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+methyldopa [methyldopa_oral_hypertension_pregnancy] pregnant adult: id=methyldopa_oral_hypertension_pregnancy | Fixed dose (not weight-based): 250 mg 2 or 3 times daily for 2 days, then increase by 250 mg every 2 to 3 days if necessary; usually about 1.5 g a day | mg None-None | Do not go over 3000 mg in 24 hours (doses per day could not be read from the frequency).
+
+calcium gluconate [calcium_gluconate_magnesium_toxicity_under20kg] newborn: REFUSED/ERROR: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+calcium gluconate [calcium_gluconate_magnesium_toxicity_under20kg] 1y: id=calcium_gluconate_magnesium_toxicity_under20kg | 50-50 mg/kg x 10 kg = 500-500 mg per dose; 500 mg x 1 doses a day = 500 mg a day | mg 500.0-500.0
+calcium gluconate [calcium_gluconate_magnesium_toxicity_under20kg] 3y: id=calcium_gluconate_magnesium_toxicity_under20kg | 50-50 mg/kg x 14 kg = 700-700 mg per dose; 700 mg x 1 doses a day = 700 mg a day | mg 700.0-700.0
+calcium gluconate [calcium_gluconate_magnesium_toxicity_under20kg] 5y: id=calcium_gluconate_magnesium_toxicity_under20kg | 50-50 mg/kg x 18 kg = 900-900 mg per dose; 900 mg x 1 doses a day = 900 mg a day | mg 900.0-900.0
+calcium gluconate [calcium_gluconate_magnesium_toxicity_under20kg] 10y: REFUSED/ERROR: Only covers weight under 20 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id.
+calcium gluconate [calcium_gluconate_magnesium_toxicity_under20kg] 15y: REFUSED/ERROR: Only covers weight under 20 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id.
+calcium gluconate [calcium_gluconate_magnesium_toxicity_under20kg] adult: REFUSED/ERROR: Only covers weight under 20 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id.
+calcium gluconate [calcium_gluconate_magnesium_toxicity_under20kg] pregnant adult: REFUSED/ERROR: Only covers weight under 20 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id.
+
+calcium gluconate [calcium_gluconate_magnesium_toxicity_20kg] newborn: REFUSED/ERROR: Not covered under 20 kg (person is 3 kg). No vetted dose covers this person; get help.
+calcium gluconate [calcium_gluconate_magnesium_toxicity_20kg] 1y: REFUSED/ERROR: Not covered under 20 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id.
+calcium gluconate [calcium_gluconate_magnesium_toxicity_20kg] 3y: REFUSED/ERROR: Not covered under 20 kg (person is 14 kg). Another vetted entry covers this age and weight; call again with indication set to its id.
+calcium gluconate [calcium_gluconate_magnesium_toxicity_20kg] 5y: REFUSED/ERROR: Not covered under 20 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id.
+calcium gluconate [calcium_gluconate_magnesium_toxicity_20kg] 10y: id=calcium_gluconate_magnesium_toxicity_20kg | Fixed dose (not weight-based): 1 g = 10 ml of 10% calcium gluconate by slow IV over at least 5 minutes (MSF Essential Drugs: '10 ml'; MSF magnesium su | mg None-None
+calcium gluconate [calcium_gluconate_magnesium_toxicity_20kg] 15y: id=calcium_gluconate_magnesium_toxicity_20kg | Fixed dose (not weight-based): 1 g = 10 ml of 10% calcium gluconate by slow IV over at least 5 minutes (MSF Essential Drugs: '10 ml'; MSF magnesium su | mg None-None
+calcium gluconate [calcium_gluconate_magnesium_toxicity_20kg] adult: id=calcium_gluconate_magnesium_toxicity_20kg | Fixed dose (not weight-based): 1 g = 10 ml of 10% calcium gluconate by slow IV over at least 5 minutes (MSF Essential Drugs: '10 ml'; MSF magnesium su | mg None-None
+calcium gluconate [calcium_gluconate_magnesium_toxicity_20kg] pregnant adult: id=calcium_gluconate_magnesium_toxicity_20kg | Fixed dose (not weight-based): 1 g = 10 ml of 10% calcium gluconate by slow IV over at least 5 minutes (MSF Essential Drugs: '10 ml'; MSF magnesium su | mg None-None
+
+chlorhexidine 7.1% gel [chlorhexidine_cord_gel] newborn: id=chlorhexidine_cord_gel | Fixed dose (not weight-based): 3 g of gel applied to the stump AND base of the umbilical cord once daily for 7 days, starting as soon as possible afte | mg None-None | alts: Omphalitis, adjunct to antibiotics (MSF; related but different use) None-None mg
+chlorhexidine 7.1% gel [chlorhexidine_cord_gel] 1y: REFUSED/ERROR: Not covered above age 0.08 years (person is 1). No vetted dose covers this person; get help.
+chlorhexidine 7.1% gel [chlorhexidine_cord_gel] 3y: REFUSED/ERROR: Not covered above age 0.08 years (person is 3). No vetted dose covers this person; get help.
+chlorhexidine 7.1% gel [chlorhexidine_cord_gel] 5y: REFUSED/ERROR: Not covered above age 0.08 years (person is 5). No vetted dose covers this person; get help.
+chlorhexidine 7.1% gel [chlorhexidine_cord_gel] 10y: REFUSED/ERROR: Not covered above age 0.08 years (person is 10). No vetted dose covers this person; get help.
+chlorhexidine 7.1% gel [chlorhexidine_cord_gel] 15y: REFUSED/ERROR: Not covered above age 0.08 years (person is 15). No vetted dose covers this person; get help.
+chlorhexidine 7.1% gel [chlorhexidine_cord_gel] adult: REFUSED/ERROR: Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+chlorhexidine 7.1% gel [chlorhexidine_cord_gel] pregnant adult: REFUSED/ERROR: Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+
+Ringer lactate [ringer_lactate_haemorrhagic_shock] newborn: REFUSED/ERROR: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+Ringer lactate [ringer_lactate_haemorrhagic_shock] 1y: id=ringer_lactate_haemorrhagic_shock | Fixed dose (not weight-based): mL, not mg. While blood is unavailable (MSF), RL bolus "with caution": children 20 ml/kg as quickly as possible; adults | mg None-None
+Ringer lactate [ringer_lactate_haemorrhagic_shock] 3y: id=ringer_lactate_haemorrhagic_shock | Fixed dose (not weight-based): mL, not mg. While blood is unavailable (MSF), RL bolus "with caution": children 20 ml/kg as quickly as possible; adults | mg None-None
+Ringer lactate [ringer_lactate_haemorrhagic_shock] 5y: id=ringer_lactate_haemorrhagic_shock | Fixed dose (not weight-based): mL, not mg. While blood is unavailable (MSF), RL bolus "with caution": children 20 ml/kg as quickly as possible; adults | mg None-None
+Ringer lactate [ringer_lactate_haemorrhagic_shock] 10y: id=ringer_lactate_haemorrhagic_shock | Fixed dose (not weight-based): mL, not mg. While blood is unavailable (MSF), RL bolus "with caution": children 20 ml/kg as quickly as possible; adults | mg None-None
+Ringer lactate [ringer_lactate_haemorrhagic_shock] 15y: id=ringer_lactate_haemorrhagic_shock | Fixed dose (not weight-based): mL, not mg. While blood is unavailable (MSF), RL bolus "with caution": children 20 ml/kg as quickly as possible; adults | mg None-None
+Ringer lactate [ringer_lactate_haemorrhagic_shock] adult: id=ringer_lactate_haemorrhagic_shock | Fixed dose (not weight-based): mL, not mg. While blood is unavailable (MSF), RL bolus "with caution": children 20 ml/kg as quickly as possible; adults | mg None-None
+Ringer lactate [ringer_lactate_haemorrhagic_shock] pregnant adult: id=ringer_lactate_haemorrhagic_shock | Fixed dose (not weight-based): mL, not mg. While blood is unavailable (MSF), RL bolus "with caution": children 20 ml/kg as quickly as possible; adults | mg None-None
+
+Ringer lactate [ringer_lactate_anaphylactic_shock] newborn: REFUSED/ERROR: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+Ringer lactate [ringer_lactate_anaphylactic_shock] 1y: id=ringer_lactate_anaphylactic_shock | Fixed dose (not weight-based): mL, not mg. MSF: children 10 ml/kg as fast as possible; adults 500 ml as fast as possible; repeat once if poor perfusio | mg None-None
+Ringer lactate [ringer_lactate_anaphylactic_shock] 3y: id=ringer_lactate_anaphylactic_shock | Fixed dose (not weight-based): mL, not mg. MSF: children 10 ml/kg as fast as possible; adults 500 ml as fast as possible; repeat once if poor perfusio | mg None-None
+Ringer lactate [ringer_lactate_anaphylactic_shock] 5y: id=ringer_lactate_anaphylactic_shock | Fixed dose (not weight-based): mL, not mg. MSF: children 10 ml/kg as fast as possible; adults 500 ml as fast as possible; repeat once if poor perfusio | mg None-None
+Ringer lactate [ringer_lactate_anaphylactic_shock] 10y: id=ringer_lactate_anaphylactic_shock | Fixed dose (not weight-based): mL, not mg. MSF: children 10 ml/kg as fast as possible; adults 500 ml as fast as possible; repeat once if poor perfusio | mg None-None
+Ringer lactate [ringer_lactate_anaphylactic_shock] 15y: id=ringer_lactate_anaphylactic_shock | Fixed dose (not weight-based): mL, not mg. MSF: children 10 ml/kg as fast as possible; adults 500 ml as fast as possible; repeat once if poor perfusio | mg None-None
+Ringer lactate [ringer_lactate_anaphylactic_shock] adult: id=ringer_lactate_anaphylactic_shock | Fixed dose (not weight-based): mL, not mg. MSF: children 10 ml/kg as fast as possible; adults 500 ml as fast as possible; repeat once if poor perfusio | mg None-None
+Ringer lactate [ringer_lactate_anaphylactic_shock] pregnant adult: id=ringer_lactate_anaphylactic_shock | Fixed dose (not weight-based): mL, not mg. MSF: children 10 ml/kg as fast as possible; adults 500 ml as fast as possible; repeat once if poor perfusio | mg None-None
+
+Ringer lactate [ringer_lactate_septic_shock] newborn: REFUSED/ERROR: Not covered under age 15 years (person is 0.02). No vetted dose covers this person; get help.
+Ringer lactate [ringer_lactate_septic_shock] 1y: REFUSED/ERROR: Not covered under age 15 years (person is 1). No vetted dose covers this person; get help.
+Ringer lactate [ringer_lactate_septic_shock] 3y: REFUSED/ERROR: Not covered under age 15 years (person is 3). No vetted dose covers this person; get help.
+Ringer lactate [ringer_lactate_septic_shock] 5y: REFUSED/ERROR: Not covered under age 15 years (person is 5). No vetted dose covers this person; get help.
+Ringer lactate [ringer_lactate_septic_shock] 10y: REFUSED/ERROR: Not covered under age 15 years (person is 10). No vetted dose covers this person; get help.
+Ringer lactate [ringer_lactate_septic_shock] 15y: id=ringer_lactate_septic_shock | Fixed dose (not weight-based): mL, not mg. MSF: adolescents 15 years and over and adults: one bolus of 250 to 500 ml RL as fast as possible. Children  | mg None-None
+Ringer lactate [ringer_lactate_septic_shock] adult: id=ringer_lactate_septic_shock | Fixed dose (not weight-based): mL, not mg. MSF: adolescents 15 years and over and adults: one bolus of 250 to 500 ml RL as fast as possible. Children  | mg None-None
+Ringer lactate [ringer_lactate_septic_shock] pregnant adult: id=ringer_lactate_septic_shock | Fixed dose (not weight-based): mL, not mg. MSF: adolescents 15 years and over and adults: one bolus of 250 to 500 ml RL as fast as possible. Children  | mg None-None
+
+Ringer lactate [ringer_lactate_hypovolaemic_shock] newborn: REFUSED/ERROR: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+Ringer lactate [ringer_lactate_hypovolaemic_shock] 1y: id=ringer_lactate_hypovolaemic_shock | Fixed dose (not weight-based): mL, not mg. MSF: under 1 year 30 ml/kg over 1 hour, then 70 ml/kg over 5 hours; 1 to 14 years 30 ml/kg over 30 minutes, | mg None-None
+Ringer lactate [ringer_lactate_hypovolaemic_shock] 3y: id=ringer_lactate_hypovolaemic_shock | Fixed dose (not weight-based): mL, not mg. MSF: under 1 year 30 ml/kg over 1 hour, then 70 ml/kg over 5 hours; 1 to 14 years 30 ml/kg over 30 minutes, | mg None-None
+Ringer lactate [ringer_lactate_hypovolaemic_shock] 5y: id=ringer_lactate_hypovolaemic_shock | Fixed dose (not weight-based): mL, not mg. MSF: under 1 year 30 ml/kg over 1 hour, then 70 ml/kg over 5 hours; 1 to 14 years 30 ml/kg over 30 minutes, | mg None-None
+Ringer lactate [ringer_lactate_hypovolaemic_shock] 10y: id=ringer_lactate_hypovolaemic_shock | Fixed dose (not weight-based): mL, not mg. MSF: under 1 year 30 ml/kg over 1 hour, then 70 ml/kg over 5 hours; 1 to 14 years 30 ml/kg over 30 minutes, | mg None-None
+Ringer lactate [ringer_lactate_hypovolaemic_shock] 15y: id=ringer_lactate_hypovolaemic_shock | Fixed dose (not weight-based): mL, not mg. MSF: under 1 year 30 ml/kg over 1 hour, then 70 ml/kg over 5 hours; 1 to 14 years 30 ml/kg over 30 minutes, | mg None-None
+Ringer lactate [ringer_lactate_hypovolaemic_shock] adult: id=ringer_lactate_hypovolaemic_shock | Fixed dose (not weight-based): mL, not mg. MSF: under 1 year 30 ml/kg over 1 hour, then 70 ml/kg over 5 hours; 1 to 14 years 30 ml/kg over 30 minutes, | mg None-None
+Ringer lactate [ringer_lactate_hypovolaemic_shock] pregnant adult: id=ringer_lactate_hypovolaemic_shock | Fixed dose (not weight-based): mL, not mg. MSF: under 1 year 30 ml/kg over 1 hour, then 70 ml/kg over 5 hours; 1 to 14 years 30 ml/kg over 30 minutes, | mg None-None
+
+Ringer lactate [ringer_lactate_burns] newborn: REFUSED/ERROR: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+Ringer lactate [ringer_lactate_burns] 1y: id=ringer_lactate_burns | Fixed dose (not weight-based): mL, not mg. MSF burns. On admission: Ringer lactate (RL) "20 ml/kg during the first hour, even if the patient is stable | mg None-None
+Ringer lactate [ringer_lactate_burns] 3y: id=ringer_lactate_burns | Fixed dose (not weight-based): mL, not mg. MSF burns. On admission: Ringer lactate (RL) "20 ml/kg during the first hour, even if the patient is stable | mg None-None
+Ringer lactate [ringer_lactate_burns] 5y: id=ringer_lactate_burns | Fixed dose (not weight-based): mL, not mg. MSF burns. On admission: Ringer lactate (RL) "20 ml/kg during the first hour, even if the patient is stable | mg None-None
+Ringer lactate [ringer_lactate_burns] 10y: id=ringer_lactate_burns | Fixed dose (not weight-based): mL, not mg. MSF burns. On admission: Ringer lactate (RL) "20 ml/kg during the first hour, even if the patient is stable | mg None-None
+Ringer lactate [ringer_lactate_burns] 15y: id=ringer_lactate_burns | Fixed dose (not weight-based): mL, not mg. MSF burns. On admission: Ringer lactate (RL) "20 ml/kg during the first hour, even if the patient is stable | mg None-None
+Ringer lactate [ringer_lactate_burns] adult: id=ringer_lactate_burns | Fixed dose (not weight-based): mL, not mg. MSF burns. On admission: Ringer lactate (RL) "20 ml/kg during the first hour, even if the patient is stable | mg None-None
+Ringer lactate [ringer_lactate_burns] pregnant adult: id=ringer_lactate_burns | Fixed dose (not weight-based): mL, not mg. MSF burns. On admission: Ringer lactate (RL) "20 ml/kg during the first hour, even if the patient is stable | mg None-None
+
+epinephrine [epinephrine_nebulised_stridor] newborn: REFUSED/ERROR: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+epinephrine [epinephrine_nebulised_stridor] 1y: id=epinephrine_nebulised_stridor | 0.5-0.5 mg/kg x 10 kg = 5-5 mg per dose; 5 mg x 1 doses a day = 5 mg a day | mg 5.0-5.0
+epinephrine [epinephrine_nebulised_stridor] 3y: id=epinephrine_nebulised_stridor | 0.5-0.5 mg/kg x 14 kg = 7-7 mg per dose; capped at the maximum single dose of 5 mg; 5 mg x 1 doses a day = 5 mg a day | mg 5-5
+epinephrine [epinephrine_nebulised_stridor] 5y: id=epinephrine_nebulised_stridor | 0.5-0.5 mg/kg x 18 kg = 9-9 mg per dose; capped at the maximum single dose of 5 mg; 5 mg x 1 doses a day = 5 mg a day | mg 5-5
+epinephrine [epinephrine_nebulised_stridor] 10y: id=epinephrine_nebulised_stridor | 0.5-0.5 mg/kg x 30 kg = 15-15 mg per dose; capped at the maximum single dose of 5 mg; 5 mg x 1 doses a day = 5 mg a day | mg 5-5
+epinephrine [epinephrine_nebulised_stridor] 15y: id=epinephrine_nebulised_stridor | 0.5-0.5 mg/kg x 50 kg = 25-25 mg per dose; capped at the maximum single dose of 5 mg; 5 mg x 1 doses a day = 5 mg a day | mg 5-5
+epinephrine [epinephrine_nebulised_stridor] adult: id=epinephrine_nebulised_stridor | 0.5-0.5 mg/kg x 70 kg = 35-35 mg per dose; capped at the maximum single dose of 5 mg; 5 mg x 1 doses a day = 5 mg a day | mg 5-5
+epinephrine [epinephrine_nebulised_stridor] pregnant adult: id=epinephrine_nebulised_stridor | 0.5-0.5 mg/kg x 70 kg = 35-35 mg per dose; capped at the maximum single dose of 5 mg; 5 mg x 1 doses a day = 5 mg a day | mg 5-5
+
+hydrocortisone cream [hydrocortisone_cream_skin] newborn: REFUSED/ERROR: Not covered under age 10 years (person is 0.02). No vetted dose covers this person; get help.
+hydrocortisone cream [hydrocortisone_cream_skin] 1y: REFUSED/ERROR: Not covered under age 10 years (person is 1). No vetted dose covers this person; get help.
+hydrocortisone cream [hydrocortisone_cream_skin] 3y: REFUSED/ERROR: Not covered under age 10 years (person is 3). No vetted dose covers this person; get help.
+hydrocortisone cream [hydrocortisone_cream_skin] 5y: REFUSED/ERROR: Not covered under age 10 years (person is 5). No vetted dose covers this person; get help.
+hydrocortisone cream [hydrocortisone_cream_skin] 10y: id=hydrocortisone_cream_skin | Fixed dose (not weight-based): Thin layer to cover the affected area, usually once or twice a day. One fingertip unit (tip of the finger to the first  | mg None-None
+hydrocortisone cream [hydrocortisone_cream_skin] 15y: id=hydrocortisone_cream_skin | Fixed dose (not weight-based): Thin layer to cover the affected area, usually once or twice a day. One fingertip unit (tip of the finger to the first  | mg None-None
+hydrocortisone cream [hydrocortisone_cream_skin] adult: id=hydrocortisone_cream_skin | Fixed dose (not weight-based): Thin layer to cover the affected area, usually once or twice a day. One fingertip unit (tip of the finger to the first  | mg None-None
+hydrocortisone cream [hydrocortisone_cream_skin] pregnant adult: id=hydrocortisone_cream_skin | Fixed dose (not weight-based): Thin layer to cover the affected area, usually once or twice a day. One fingertip unit (tip of the finger to the first  | mg None-None
+
+naloxone [naloxone_opioid_overdose_child] newborn: id=naloxone_opioid_overdose_child | 0.01-0.01 mg/kg x 3 kg = 0.03-0.03 mg per dose; 0.03 mg x 1 doses a day = 0.03 mg a day | mg 0.03-0.03 | alts: Second dose if the first is not effective (same label) 0.3-0.3 mg
+naloxone [naloxone_opioid_overdose_child] 1y: id=naloxone_opioid_overdose_child | 0.01-0.01 mg/kg x 10 kg = 0.1-0.1 mg per dose; 0.1 mg x 1 doses a day = 0.1 mg a day | mg 0.1-0.1 | alts: Second dose if the first is not effective (same label) 1.0-1.0 mg
+naloxone [naloxone_opioid_overdose_child] 3y: id=naloxone_opioid_overdose_child | 0.01-0.01 mg/kg x 14 kg = 0.14-0.14 mg per dose; 0.14 mg x 1 doses a day = 0.14 mg a day | mg 0.14-0.14 | alts: Second dose if the first is not effective (same label) 1.4-1.4 mg
+naloxone [naloxone_opioid_overdose_child] 5y: id=naloxone_opioid_overdose_child | 0.01-0.01 mg/kg x 18 kg = 0.18-0.18 mg per dose; 0.18 mg x 1 doses a day = 0.18 mg a day | mg 0.18-0.18 | alts: Second dose if the first is not effective (same label) 1.8-1.8 mg
+naloxone [naloxone_opioid_overdose_child] 10y: id=naloxone_opioid_overdose_child | 0.01-0.01 mg/kg x 30 kg = 0.3-0.3 mg per dose; 0.3 mg x 1 doses a day = 0.3 mg a day | mg 0.3-0.3 | alts: Second dose if the first is not effective (same label) 3.0-3.0 mg
+naloxone [naloxone_opioid_overdose_child] 15y: id=naloxone_opioid_overdose_child | 0.01-0.01 mg/kg x 50 kg = 0.5-0.5 mg per dose; 0.5 mg x 1 doses a day = 0.5 mg a day | mg 0.5-0.5 | alts: Second dose if the first is not effective (same label) 5.0-5.0 mg
+naloxone [naloxone_opioid_overdose_child] adult: REFUSED/ERROR: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+naloxone [naloxone_opioid_overdose_child] pregnant adult: REFUSED/ERROR: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+
+naloxone [naloxone_opioid_overdose_adult] newborn: REFUSED/ERROR: Not covered under age 18 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id.
+naloxone [naloxone_opioid_overdose_adult] 1y: REFUSED/ERROR: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id.
+naloxone [naloxone_opioid_overdose_adult] 3y: REFUSED/ERROR: Not covered under age 18 years (person is 3). Another vetted entry covers this age and weight; call again with indication set to its id.
+naloxone [naloxone_opioid_overdose_adult] 5y: REFUSED/ERROR: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id.
+naloxone [naloxone_opioid_overdose_adult] 10y: REFUSED/ERROR: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id.
+naloxone [naloxone_opioid_overdose_adult] 15y: REFUSED/ERROR: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id.
+naloxone [naloxone_opioid_overdose_adult] adult: id=naloxone_opioid_overdose_adult | Fixed dose (not weight-based): 0.4 mg to 2 mg IV; repeat every 2 to 3 minutes if the response is not enough. If no response after 10 mg in total, ques | mg None-None
+naloxone [naloxone_opioid_overdose_adult] pregnant adult: id=naloxone_opioid_overdose_adult | Fixed dose (not weight-based): 0.4 mg to 2 mg IV; repeat every 2 to 3 minutes if the response is not enough. If no response after 10 mg in total, ques | mg None-None
+
+valproate [valproate_epilepsy_2to11] newborn: REFUSED/ERROR: Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+valproate [valproate_epilepsy_2to11] 1y: REFUSED/ERROR: Not covered under age 2 years (person is 1). No vetted dose covers this person; get help.
+valproate [valproate_epilepsy_2to11] 3y: id=valproate_epilepsy_2to11 | 5-7.5 mg/kg x 14 kg = 70-105 mg per dose; 105 mg x 2 doses a day = 210 mg a day | mg 70.0-105.0 | alts: Once-daily start (MSF) 140.0-210.0 mg; Target after weekly increases (MSF) 175.0-210.0 mg
+valproate [valproate_epilepsy_2to11] 5y: id=valproate_epilepsy_2to11 | 5-7.5 mg/kg x 18 kg = 90-135 mg per dose; 135 mg x 2 doses a day = 270 mg a day | mg 90.0-135.0 | alts: Once-daily start (MSF) 180.0-270.0 mg; Target after weekly increases (MSF) 225.0-270.0 mg
+valproate [valproate_epilepsy_2to11] 10y: id=valproate_epilepsy_2to11 | 5-7.5 mg/kg x 30 kg = 150-225 mg per dose; 225 mg x 2 doses a day = 450 mg a day | mg 150.0-225.0 | alts: Once-daily start (MSF) 300.0-450.0 mg; Target after weekly increases (MSF) 375.0-450.0 mg
+valproate [valproate_epilepsy_2to11] 15y: REFUSED/ERROR: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id.
+valproate [valproate_epilepsy_2to11] adult: REFUSED/ERROR: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+valproate [valproate_epilepsy_2to11] pregnant adult: REFUSED/ERROR: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+
+valproate [valproate_epilepsy_12plus] newborn: REFUSED/ERROR: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+valproate [valproate_epilepsy_12plus] 1y: REFUSED/ERROR: Not covered under age 12 years (person is 1). No vetted dose covers this person; get help.
+valproate [valproate_epilepsy_12plus] 3y: REFUSED/ERROR: Not covered under age 12 years (person is 3). Another vetted entry covers this age and weight; call again with indication set to its id.
+valproate [valproate_epilepsy_12plus] 5y: REFUSED/ERROR: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id.
+valproate [valproate_epilepsy_12plus] 10y: REFUSED/ERROR: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id.
+valproate [valproate_epilepsy_12plus] 15y: id=valproate_epilepsy_12plus | Fixed dose (not weight-based): Start 500 to 600 mg once daily; increase by 200 mg every 3 days up to 500 mg to 1 g twice daily; maximum 2.5 g a day (M | mg None-None | Do not go over 2500 mg in 24 hours (doses per day could not be read from the frequency).
+valproate [valproate_epilepsy_12plus] adult: id=valproate_epilepsy_12plus | Fixed dose (not weight-based): Start 500 to 600 mg once daily; increase by 200 mg every 3 days up to 500 mg to 1 g twice daily; maximum 2.5 g a day (M | mg None-None | Do not go over 2500 mg in 24 hours (doses per day could not be read from the frequency).
+valproate [valproate_epilepsy_12plus] pregnant adult: id=valproate_epilepsy_12plus | Fixed dose (not weight-based): Start 500 to 600 mg once daily; increase by 200 mg every 3 days up to 500 mg to 1 g twice daily; maximum 2.5 g a day (M | mg None-None | Do not go over 2500 mg in 24 hours (doses per day could not be read from the frequency). | PREGNANCY WARNING
+
+levetiracetam [levetiracetam_epilepsy_1to5m] newborn: REFUSED/ERROR: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+levetiracetam [levetiracetam_epilepsy_1to5m] 1y: REFUSED/ERROR: Not covered above age 0.49 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id.
+levetiracetam [levetiracetam_epilepsy_1to5m] 3y: REFUSED/ERROR: Not covered above age 0.49 years (person is 3). Another vetted entry covers this age and weight; call again with indication set to its id.
+levetiracetam [levetiracetam_epilepsy_1to5m] 5y: REFUSED/ERROR: Not covered above age 0.49 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id.
+levetiracetam [levetiracetam_epilepsy_1to5m] 10y: REFUSED/ERROR: Not covered above age 0.49 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id.
+levetiracetam [levetiracetam_epilepsy_1to5m] 15y: REFUSED/ERROR: Not covered above age 0.49 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id.
+levetiracetam [levetiracetam_epilepsy_1to5m] adult: REFUSED/ERROR: Not covered above age 0.49 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+levetiracetam [levetiracetam_epilepsy_1to5m] pregnant adult: REFUSED/ERROR: Not covered above age 0.49 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+
+levetiracetam [levetiracetam_epilepsy_child] newborn: REFUSED/ERROR: Not covered under age 0.5 years (person is 0.02). No vetted dose covers this person; get help.
+levetiracetam [levetiracetam_epilepsy_child] 1y: id=levetiracetam_epilepsy_child | 10-10 mg/kg x 10 kg = 100-100 mg per dose; 100 mg x 1 doses a day = 100 mg a day | mg 100.0-100.0 | alts: Top of titration (MSF) 300.0-300.0 mg
+levetiracetam [levetiracetam_epilepsy_child] 3y: id=levetiracetam_epilepsy_child | 10-10 mg/kg x 14 kg = 140-140 mg per dose; 140 mg x 1 doses a day = 140 mg a day | mg 140.0-140.0 | alts: Top of titration (MSF) 420.0-420.0 mg
+levetiracetam [levetiracetam_epilepsy_child] 5y: id=levetiracetam_epilepsy_child | 10-10 mg/kg x 18 kg = 180-180 mg per dose; 180 mg x 1 doses a day = 180 mg a day | mg 180.0-180.0 | alts: Top of titration (MSF) 540.0-540.0 mg
+levetiracetam [levetiracetam_epilepsy_child] 10y: id=levetiracetam_epilepsy_child | 10-10 mg/kg x 30 kg = 300-300 mg per dose; 300 mg x 1 doses a day = 300 mg a day | mg 300.0-300.0 | alts: Top of titration (MSF) 900.0-900.0 mg
+levetiracetam [levetiracetam_epilepsy_child] 15y: REFUSED/ERROR: Only covers weight under 50 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id.
+levetiracetam [levetiracetam_epilepsy_child] adult: REFUSED/ERROR: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+levetiracetam [levetiracetam_epilepsy_child] pregnant adult: REFUSED/ERROR: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.
+
+levetiracetam [levetiracetam_epilepsy_50kg] newborn: REFUSED/ERROR: Not covered under 50 kg (person is 3 kg). No vetted dose covers this person; get help.
+levetiracetam [levetiracetam_epilepsy_50kg] 1y: REFUSED/ERROR: Not covered under 50 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id.
+levetiracetam [levetiracetam_epilepsy_50kg] 3y: REFUSED/ERROR: Not covered under 50 kg (person is 14 kg). Another vetted entry covers this age and weight; call again with indication set to its id.
+levetiracetam [levetiracetam_epilepsy_50kg] 5y: REFUSED/ERROR: Not covered under 50 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id.
+levetiracetam [levetiracetam_epilepsy_50kg] 10y: REFUSED/ERROR: Not covered under 50 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id.
+levetiracetam [levetiracetam_epilepsy_50kg] 15y: id=levetiracetam_epilepsy_50kg | Fixed dose (not weight-based): Child 50 kg and over and adult: start 250 mg twice daily; after 2 to 4 weeks 500 mg twice daily; then if needed increas | mg None-None | Do not go over 3000 mg in 24 hours (doses per day could not be read from the frequency).
+levetiracetam [levetiracetam_epilepsy_50kg] adult: id=levetiracetam_epilepsy_50kg | Fixed dose (not weight-based): Child 50 kg and over and adult: start 250 mg twice daily; after 2 to 4 weeks 500 mg twice daily; then if needed increas | mg None-None | Do not go over 3000 mg in 24 hours (doses per day could not be read from the frequency).
+levetiracetam [levetiracetam_epilepsy_50kg] pregnant adult: id=levetiracetam_epilepsy_50kg | Fixed dose (not weight-based): Child 50 kg and over and adult: start 250 mg twice daily; after 2 to 4 weeks 500 mg twice daily; then if needed increas | mg None-None | Do not go over 3000 mg in 24 hours (doses per day could not be read from the frequency).
+
+levetiracetam [levetiracetam_epilepsy_adult] newborn: REFUSED/ERROR: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+levetiracetam [levetiracetam_epilepsy_adult] 1y: REFUSED/ERROR: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id.
+levetiracetam [levetiracetam_epilepsy_adult] 3y: REFUSED/ERROR: Not covered under age 18 years (person is 3). Another vetted entry covers this age and weight; call again with indication set to its id.
+levetiracetam [levetiracetam_epilepsy_adult] 5y: REFUSED/ERROR: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id.
+levetiracetam [levetiracetam_epilepsy_adult] 10y: REFUSED/ERROR: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id.
+levetiracetam [levetiracetam_epilepsy_adult] 15y: REFUSED/ERROR: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id.
+levetiracetam [levetiracetam_epilepsy_adult] adult: id=levetiracetam_epilepsy_adult | Fixed dose (not weight-based): Child 50 kg and over and adult: start 250 mg twice daily; after 2 to 4 weeks 500 mg twice daily; then if needed increas | mg None-None | Do not go over 3000 mg in 24 hours (doses per day could not be read from the frequency).
+levetiracetam [levetiracetam_epilepsy_adult] pregnant adult: id=levetiracetam_epilepsy_adult | Fixed dose (not weight-based): Child 50 kg and over and adult: start 250 mg twice daily; after 2 to 4 weeks 500 mg twice daily; then if needed increas | mg None-None | Do not go over 3000 mg in 24 hours (doses per day could not be read from the frequency).
+
+haloperidol [haloperidol_agitation_psychosis_adult] newborn: REFUSED/ERROR: This is an adult-only fixed dose; the source gives no dose under 18 (person is 0.02). No vetted dose covers this person; get help.
+haloperidol [haloperidol_agitation_psychosis_adult] 1y: REFUSED/ERROR: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this person; get help.
+haloperidol [haloperidol_agitation_psychosis_adult] 3y: REFUSED/ERROR: This is an adult-only fixed dose; the source gives no dose under 18 (person is 3). No vetted dose covers this person; get help.
+haloperidol [haloperidol_agitation_psychosis_adult] 5y: REFUSED/ERROR: This is an adult-only fixed dose; the source gives no dose under 18 (person is 5). No vetted dose covers this person; get help.
+haloperidol [haloperidol_agitation_psychosis_adult] 10y: REFUSED/ERROR: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this person; get help.
+haloperidol [haloperidol_agitation_psychosis_adult] 15y: REFUSED/ERROR: This is an adult-only fixed dose; the source gives no dose under 18 (person is 15). No vetted dose covers this person; get help.
+haloperidol [haloperidol_agitation_psychosis_adult] adult: id=haloperidol_agitation_psychosis_adult | 5 mg x 1 doses a day = 5 mg a day | mg 5-5
+haloperidol [haloperidol_agitation_psychosis_adult] pregnant adult: id=haloperidol_agitation_psychosis_adult | 5 mg x 1 doses a day = 5 mg a day | mg 5-5
+
+haloperidol [haloperidol_psychosis_oral_adult] newborn: REFUSED/ERROR: This is an adult-only fixed dose; the source gives no dose under 18 (person is 0.02). No vetted dose covers this person; get help.
+haloperidol [haloperidol_psychosis_oral_adult] 1y: REFUSED/ERROR: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this person; get help.
+haloperidol [haloperidol_psychosis_oral_adult] 3y: REFUSED/ERROR: This is an adult-only fixed dose; the source gives no dose under 18 (person is 3). No vetted dose covers this person; get help.
+haloperidol [haloperidol_psychosis_oral_adult] 5y: REFUSED/ERROR: This is an adult-only fixed dose; the source gives no dose under 18 (person is 5). No vetted dose covers this person; get help.
+haloperidol [haloperidol_psychosis_oral_adult] 10y: REFUSED/ERROR: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this person; get help.
+haloperidol [haloperidol_psychosis_oral_adult] 15y: REFUSED/ERROR: This is an adult-only fixed dose; the source gives no dose under 18 (person is 15). No vetted dose covers this person; get help.
+haloperidol [haloperidol_psychosis_oral_adult] adult: id=haloperidol_psychosis_oral_adult | Fixed dose (not weight-based): Adult: 0.5 mg twice daily for 3 days, then 1 mg twice daily to the end of week 1, then 2.5 mg twice daily in week 2; af | mg None-None | Do not go over 15 mg in 24 hours (doses per day could not be read from the frequency).
+haloperidol [haloperidol_psychosis_oral_adult] pregnant adult: id=haloperidol_psychosis_oral_adult | Fixed dose (not weight-based): Adult: 0.5 mg twice daily for 3 days, then 1 mg twice daily to the end of week 1, then 2.5 mg twice daily in week 2; af | mg None-None | Do not go over 15 mg in 24 hours (doses per day could not be read from the frequency).
+
+haloperidol [haloperidol_delirium_adult] newborn: REFUSED/ERROR: This is an adult-only fixed dose; the source gives no dose under 18 (person is 0.02). No vetted dose covers this person; get help.
+haloperidol [haloperidol_delirium_adult] 1y: REFUSED/ERROR: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this person; get help.
+haloperidol [haloperidol_delirium_adult] 3y: REFUSED/ERROR: This is an adult-only fixed dose; the source gives no dose under 18 (person is 3). No vetted dose covers this person; get help.
+haloperidol [haloperidol_delirium_adult] 5y: REFUSED/ERROR: This is an adult-only fixed dose; the source gives no dose under 18 (person is 5). No vetted dose covers this person; get help.
+haloperidol [haloperidol_delirium_adult] 10y: REFUSED/ERROR: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this person; get help.
+haloperidol [haloperidol_delirium_adult] 15y: REFUSED/ERROR: This is an adult-only fixed dose; the source gives no dose under 18 (person is 15). No vetted dose covers this person; get help.
+haloperidol [haloperidol_delirium_adult] adult: id=haloperidol_delirium_adult | 1 mg x 6 doses a day = 6 mg a day | mg 1-1 | Giving 1 mg 6 times a day (6 mg) would go over the daily maximum of 5 mg. Keep the 24-hour total at or under 5 mg (about
+haloperidol [haloperidol_delirium_adult] pregnant adult: id=haloperidol_delirium_adult | 1 mg x 6 doses a day = 6 mg a day | mg 1-1 | Giving 1 mg 6 times a day (6 mg) would go over the daily maximum of 5 mg. Keep the 24-hour total at or under 5 mg (about
+
+pyridoxine [pyridoxine_isoniazid_prevention] newborn: REFUSED/ERROR: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+pyridoxine [pyridoxine_isoniazid_prevention] 1y: id=pyridoxine_isoniazid_prevention | Fixed dose (not weight-based): Child under 5 kg: 5 mg once daily. Child over 5 kg and adult: 10 mg once daily. For as long as isoniazid continues (MSF | mg None-None
+pyridoxine [pyridoxine_isoniazid_prevention] 3y: id=pyridoxine_isoniazid_prevention | Fixed dose (not weight-based): Child under 5 kg: 5 mg once daily. Child over 5 kg and adult: 10 mg once daily. For as long as isoniazid continues (MSF | mg None-None
+pyridoxine [pyridoxine_isoniazid_prevention] 5y: id=pyridoxine_isoniazid_prevention | Fixed dose (not weight-based): Child under 5 kg: 5 mg once daily. Child over 5 kg and adult: 10 mg once daily. For as long as isoniazid continues (MSF | mg None-None
+pyridoxine [pyridoxine_isoniazid_prevention] 10y: id=pyridoxine_isoniazid_prevention | Fixed dose (not weight-based): Child under 5 kg: 5 mg once daily. Child over 5 kg and adult: 10 mg once daily. For as long as isoniazid continues (MSF | mg None-None
+pyridoxine [pyridoxine_isoniazid_prevention] 15y: id=pyridoxine_isoniazid_prevention | Fixed dose (not weight-based): Child under 5 kg: 5 mg once daily. Child over 5 kg and adult: 10 mg once daily. For as long as isoniazid continues (MSF | mg None-None
+pyridoxine [pyridoxine_isoniazid_prevention] adult: id=pyridoxine_isoniazid_prevention | Fixed dose (not weight-based): Child under 5 kg: 5 mg once daily. Child over 5 kg and adult: 10 mg once daily. For as long as isoniazid continues (MSF | mg None-None
+pyridoxine [pyridoxine_isoniazid_prevention] pregnant adult: id=pyridoxine_isoniazid_prevention | Fixed dose (not weight-based): Child under 5 kg: 5 mg once daily. Child over 5 kg and adult: 10 mg once daily. For as long as isoniazid continues (MSF | mg None-None
+
+pyridoxine [pyridoxine_isoniazid_neuropathy] newborn: REFUSED/ERROR: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+pyridoxine [pyridoxine_isoniazid_neuropathy] 1y: id=pyridoxine_isoniazid_neuropathy | Fixed dose (not weight-based): Child: 50 mg once daily. Adult: 50 mg 3 times daily. According to clinical response, generally 3 weeks or less, then th | mg None-None
+pyridoxine [pyridoxine_isoniazid_neuropathy] 3y: id=pyridoxine_isoniazid_neuropathy | Fixed dose (not weight-based): Child: 50 mg once daily. Adult: 50 mg 3 times daily. According to clinical response, generally 3 weeks or less, then th | mg None-None
+pyridoxine [pyridoxine_isoniazid_neuropathy] 5y: id=pyridoxine_isoniazid_neuropathy | Fixed dose (not weight-based): Child: 50 mg once daily. Adult: 50 mg 3 times daily. According to clinical response, generally 3 weeks or less, then th | mg None-None
+pyridoxine [pyridoxine_isoniazid_neuropathy] 10y: id=pyridoxine_isoniazid_neuropathy | Fixed dose (not weight-based): Child: 50 mg once daily. Adult: 50 mg 3 times daily. According to clinical response, generally 3 weeks or less, then th | mg None-None
+pyridoxine [pyridoxine_isoniazid_neuropathy] 15y: id=pyridoxine_isoniazid_neuropathy | Fixed dose (not weight-based): Child: 50 mg once daily. Adult: 50 mg 3 times daily. According to clinical response, generally 3 weeks or less, then th | mg None-None
+pyridoxine [pyridoxine_isoniazid_neuropathy] adult: id=pyridoxine_isoniazid_neuropathy | Fixed dose (not weight-based): Child: 50 mg once daily. Adult: 50 mg 3 times daily. According to clinical response, generally 3 weeks or less, then th | mg None-None
+pyridoxine [pyridoxine_isoniazid_neuropathy] pregnant adult: id=pyridoxine_isoniazid_neuropathy | Fixed dose (not weight-based): Child: 50 mg once daily. Adult: 50 mg 3 times daily. According to clinical response, generally 3 weeks or less, then th | mg None-None
+
+lidocaine [lidocaine_digital_block] newborn: REFUSED/ERROR: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+lidocaine [lidocaine_digital_block] 1y: id=lidocaine_digital_block | daily maximum 4.5 mg/kg x 10 kg = 45 mg | mg None-None | Do not go over 45 mg in 24 hours (doses per day could not be read from the frequency). | alts: FDA label (Hikma via DailyMed) plain lidocaine - alternative maximum, disagrees with MSF 200 mg None-None mg; MSF Essential Drugs maximum - child 5 mg/kg per injection; adult 200 mg None-None mg
+lidocaine [lidocaine_digital_block] 3y: id=lidocaine_digital_block | daily maximum 4.5 mg/kg x 14 kg = 63 mg | mg None-None | Do not go over 63 mg in 24 hours (doses per day could not be read from the frequency). | alts: FDA label (Hikma via DailyMed) plain lidocaine - alternative maximum, disagrees with MSF 200 mg None-None mg; MSF Essential Drugs maximum - child 5 mg/kg per injection; adult 200 mg None-None mg
+lidocaine [lidocaine_digital_block] 5y: id=lidocaine_digital_block | daily maximum 4.5 mg/kg x 18 kg = 81 mg | mg None-None | Do not go over 81 mg in 24 hours (doses per day could not be read from the frequency). | alts: FDA label (Hikma via DailyMed) plain lidocaine - alternative maximum, disagrees with MSF 200 mg None-None mg; MSF Essential Drugs maximum - child 5 mg/kg per injection; adult 200 mg None-None mg
+lidocaine [lidocaine_digital_block] 10y: id=lidocaine_digital_block | daily maximum 4.5 mg/kg x 30 kg = 135 mg | mg None-None | Do not go over 135 mg in 24 hours (doses per day could not be read from the frequency). | alts: FDA label (Hikma via DailyMed) plain lidocaine - alternative maximum, disagrees with MSF 200 mg None-None mg; MSF Essential Drugs maximum - child 5 mg/kg per injection; adult 200 mg None-None mg
+lidocaine [lidocaine_digital_block] 15y: id=lidocaine_digital_block | daily maximum 4.5 mg/kg x 50 kg = 225 mg | mg None-None | Do not go over 200 mg in 24 hours (doses per day could not be read from the frequency). | alts: FDA label (Hikma via DailyMed) plain lidocaine - alternative maximum, disagrees with MSF 200 mg None-None mg; MSF Essential Drugs maximum - child 5 mg/kg per injection; adult 200 mg None-None mg
+lidocaine [lidocaine_digital_block] adult: id=lidocaine_digital_block | daily maximum 4.5 mg/kg x 70 kg = 315 mg | mg None-None | Do not go over 200 mg in 24 hours (doses per day could not be read from the frequency). | alts: FDA label (Hikma via DailyMed) plain lidocaine - alternative maximum, disagrees with MSF 200 mg None-None mg; MSF Essential Drugs maximum - child 5 mg/kg per injection; adult 200 mg None-None mg
+lidocaine [lidocaine_digital_block] pregnant adult: id=lidocaine_digital_block | daily maximum 4.5 mg/kg x 70 kg = 315 mg | mg None-None | Do not go over 200 mg in 24 hours (doses per day could not be read from the frequency). | alts: FDA label (Hikma via DailyMed) plain lidocaine - alternative maximum, disagrees with MSF 200 mg None-None mg; MSF Essential Drugs maximum - child 5 mg/kg per injection; adult 200 mg None-None mg
+
+lidocaine [lidocaine_dental] newborn: REFUSED/ERROR: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+lidocaine [lidocaine_dental] 1y: id=lidocaine_dental | daily maximum 4.5 mg/kg x 10 kg = 45 mg | mg None-None | Do not go over 45 mg in 24 hours (doses per day could not be read from the frequency). | alts: FDA label (Hikma via DailyMed) plain lidocaine - alternative maximum, disagrees with MSF 200 mg None-None mg; MSF Essential Drugs maximum - child 5 mg/kg per injection; adult 200 mg None-None mg
+lidocaine [lidocaine_dental] 3y: id=lidocaine_dental | daily maximum 4.5 mg/kg x 14 kg = 63 mg | mg None-None | Do not go over 63 mg in 24 hours (doses per day could not be read from the frequency). | alts: FDA label (Hikma via DailyMed) plain lidocaine - alternative maximum, disagrees with MSF 200 mg None-None mg; MSF Essential Drugs maximum - child 5 mg/kg per injection; adult 200 mg None-None mg
+lidocaine [lidocaine_dental] 5y: id=lidocaine_dental | daily maximum 4.5 mg/kg x 18 kg = 81 mg | mg None-None | Do not go over 81 mg in 24 hours (doses per day could not be read from the frequency). | alts: FDA label (Hikma via DailyMed) plain lidocaine - alternative maximum, disagrees with MSF 200 mg None-None mg; MSF Essential Drugs maximum - child 5 mg/kg per injection; adult 200 mg None-None mg
+lidocaine [lidocaine_dental] 10y: id=lidocaine_dental | daily maximum 4.5 mg/kg x 30 kg = 135 mg | mg None-None | Do not go over 135 mg in 24 hours (doses per day could not be read from the frequency). | alts: FDA label (Hikma via DailyMed) plain lidocaine - alternative maximum, disagrees with MSF 200 mg None-None mg; MSF Essential Drugs maximum - child 5 mg/kg per injection; adult 200 mg None-None mg
+lidocaine [lidocaine_dental] 15y: id=lidocaine_dental | daily maximum 4.5 mg/kg x 50 kg = 225 mg | mg None-None | Do not go over 200 mg in 24 hours (doses per day could not be read from the frequency). | alts: FDA label (Hikma via DailyMed) plain lidocaine - alternative maximum, disagrees with MSF 200 mg None-None mg; MSF Essential Drugs maximum - child 5 mg/kg per injection; adult 200 mg None-None mg
+lidocaine [lidocaine_dental] adult: id=lidocaine_dental | daily maximum 4.5 mg/kg x 70 kg = 315 mg | mg None-None | Do not go over 200 mg in 24 hours (doses per day could not be read from the frequency). | alts: FDA label (Hikma via DailyMed) plain lidocaine - alternative maximum, disagrees with MSF 200 mg None-None mg; MSF Essential Drugs maximum - child 5 mg/kg per injection; adult 200 mg None-None mg
+lidocaine [lidocaine_dental] pregnant adult: id=lidocaine_dental | daily maximum 4.5 mg/kg x 70 kg = 315 mg | mg None-None | Do not go over 200 mg in 24 hours (doses per day could not be read from the frequency). | alts: FDA label (Hikma via DailyMed) plain lidocaine - alternative maximum, disagrees with MSF 200 mg None-None mg; MSF Essential Drugs maximum - child 5 mg/kg per injection; adult 200 mg None-None mg
+
+NAME-ONLY Albendazole adult: choose: worms (intestinal roundworm/hookworm/pinworm), severe acute malnutrition
+NAME-ONLY ReSoMal adult: resomal_sam
+NAME-ONLY Ringer lactate adult: choose: severe dehydration (WHO Plan C), haemorrhagic shock (shock from blood loss), anaphylactic shock, septic shock, hypovolaemic shock not from bleeding (e.g. fluid loss), burns
+NAME-ONLY Vitamin A adult: choose: measles or eye signs of vitamin A deficiency ONLY, routine vitamin A supplementation (prevention)
+NAME-ONLY calcium gluconate adult: calcium_gluconate_magnesium_toxicity_20kg
+NAME-ONLY chlorhexidine 7.1% gel adult: chlorhexidine_cord_gel
+NAME-ONLY epinephrine adult: choose: Anaphylaxis (severe allergic reaction), stridor in anaphylaxis (noisy breathing from throat swelling)
+NAME-ONLY haloperidol adult: choose: severe agitation or aggression in psychosis (not already on antipsychotics), psychosis (chronic or first episode; long-term), delirium (acute confusional state) or acute alcohol intoxication with agitation
+NAME-ONLY hydralazine adult: hydralazine_severe_hypertension_pregnancy
+NAME-ONLY hydrocortisone cream adult: hydrocortisone_cream_skin
+NAME-ONLY labetalol adult: choose: severe high blood pressure in pregnancy (severe pre-eclampsia; diastolic 110 or more), high blood pressure in pregnancy (not severe; or after IV control)
+NAME-ONLY levetiracetam adult: levetiracetam_epilepsy_50kg
+NAME-ONLY lidocaine adult: choose: Local anaesthesia by infiltration, digital nerve block (finger or toe; nail removal; ingrown toenail; finger repair), dental anaesthesia (tooth extraction; dental work)
+NAME-ONLY methyldopa adult: methyldopa_oral_hypertension_pregnancy
+NAME-ONLY naloxone adult: naloxone_opioid_overdose_adult
+NAME-ONLY oral rehydration salts adult: choose: Some (moderate) dehydration from diarrhoea, Diarrhoea without dehydration, severe acute malnutrition diarrhoea
+NAME-ONLY paracetamol adult: choose: Pain and fever, severe acute malnutrition
+NAME-ONLY pyridoxine adult: choose: prevention of nerve damage from isoniazid (TB medicine), treatment of nerve damage from isoniazid (numbness; burning feet)
+NAME-ONLY valproate adult: valproate_epilepsy_12plus
