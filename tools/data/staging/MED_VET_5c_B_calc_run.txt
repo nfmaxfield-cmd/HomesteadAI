@@ -1,0 +1,251 @@
+round5c calc run, 2026-12-17 (vetter B). Merged temp copy: drug_doses.json (139) + round5c.json after vetter A (31).
+validate() errors: []
+
+=== levothyroxine_0to3m (Provisional) | underactive thyroid (hypothyroidism; long-term replacement): child 0 to 3 months
+  5y 18kg                  REFUSED: Not covered above age 0.25 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_1to5y
+  10y 30kg                 REFUSED: Not covered above age 0.25 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_6to12y
+  15y 50kg                 REFUSED: Not covered above age 0.25 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_13to17y
+  adult 30y 70kg           REFUSED: Not covered above age 0.25 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_adult
+  elder 80y 60kg           REFUSED: Not covered above age 0.25 years (person is 80). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 0.25 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_adult
+
+=== levothyroxine_3to6m (Provisional) | underactive thyroid (hypothyroidism; long-term replacement): child 3 to 6 months
+  5y 18kg                  REFUSED: Not covered above age 0.5 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_1to5y
+  10y 30kg                 REFUSED: Not covered above age 0.5 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_6to12y
+  15y 50kg                 REFUSED: Not covered above age 0.5 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_13to17y
+  adult 30y 70kg           REFUSED: Not covered above age 0.5 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_adult
+  elder 80y 60kg           REFUSED: Not covered above age 0.5 years (person is 80). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 0.5 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_adult
+
+=== levothyroxine_6to12m (Provisional) | underactive thyroid (hypothyroidism; long-term replacement): child 6 to 12 months
+  5y 18kg                  REFUSED: Not covered above age 0.99 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_1to5y
+  10y 30kg                 REFUSED: Not covered above age 0.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_6to12y
+  15y 50kg                 REFUSED: Not covered above age 0.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_13to17y
+  adult 30y 70kg           REFUSED: Not covered above age 0.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_adult
+  elder 80y 60kg           REFUSED: Not covered above age 0.99 years (person is 80). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 0.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_adult
+
+=== levothyroxine_1to5y (Provisional) | underactive thyroid (hypothyroidism; long-term replacement): child 1 to 5 years
+  5y 18kg                  0.09-0.108 mg per dose (once daily), daily top 0.108 mg, max for person None
+  10y 30kg                 REFUSED: Not covered above age 5.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_6to12y
+  15y 50kg                 REFUSED: Not covered above age 5.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_13to17y
+  adult 30y 70kg           REFUSED: Not covered above age 5.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_adult
+  elder 80y 60kg           REFUSED: Not covered above age 5.99 years (person is 80). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 5.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_adult
+
+=== levothyroxine_6to12y (Provisional) | underactive thyroid (hypothyroidism; long-term replacement): child 6 to 12 years
+  5y 18kg                  REFUSED: Not covered under age 6 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_1to5y
+  10y 30kg                 0.12-0.15 mg per dose (once daily), daily top 0.15 mg, max for person None
+  15y 50kg                 REFUSED: Not covered above age 12.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_13to17y
+  adult 30y 70kg           REFUSED: Not covered above age 12.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_adult
+  elder 80y 60kg           REFUSED: Not covered above age 12.99 years (person is 80). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 12.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_adult
+
+=== levothyroxine_13to17y (Provisional) | underactive thyroid (hypothyroidism; long-term replacement): child over 12 years, growth and puberty not complete
+  5y 18kg                  REFUSED: Not covered under age 13 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_1to5y
+  10y 30kg                 REFUSED: Not covered under age 13 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_6to12y
+  15y 50kg                 0.1-0.15 mg per dose (once daily), daily top 0.15 mg, max for person None
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_adult
+  elder 80y 60kg           REFUSED: Not covered above age 17.99 years (person is 80). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_adult
+
+=== levothyroxine_adult (Provisional) | underactive thyroid (hypothyroidism; long-term replacement): adult 18 and over
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_1to5y
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_6to12y
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead levothyroxine_13to17y
+  adult 30y 70kg           0.112-0.112 mg per dose (once daily), daily top 0.112 mg, max for person None
+  elder 80y 60kg           0.096-0.096 mg per dose (once daily), daily top 0.096 mg, max for person None
+  pregnant adult 30y 70kg  0.112-0.112 mg per dose (once daily), daily top 0.112 mg, max for person None
+
+=== amlodipine_bp_adult (Verified) | high blood pressure (hypertension; long-term): adult 18 and over
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amlodipine_bp_child
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amlodipine_bp_child
+  adult 30y 70kg           5-5 mg per dose (once daily), daily top 5.0 mg, max for person 10.0
+  elder 80y 60kg           5-5 mg per dose (once daily), daily top 5.0 mg, max for person 10.0
+  pregnant adult 30y 70kg  5-5 mg per dose (once daily), daily top 5.0 mg, max for person 10.0
+
+=== amlodipine_bp_child (Provisional) | high blood pressure (hypertension; long-term): child 6 to 17 years
+  5y 18kg                  REFUSED: Not covered under age 6 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 FIXED: 6 to 17 years: 2.5 mg to 5 mg once daily (DailyMed). Doses over 5 mg a day have not been studied in children (DailyMed).
+  15y 50kg                 FIXED: 6 to 17 years: 2.5 mg to 5 mg once daily (DailyMed). Doses over 5 mg a day have not been studied in children (DailyMed).
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amlodipine_bp_adult
+  elder 80y 60kg           REFUSED: Not covered above age 17.99 years (person is 80). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amlodipine_bp_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead amlodipine_bp_adult
+
+=== enalapril_bp_adult (Provisional) | high blood pressure (hypertension; long-term): adult 18 and over (ACE inhibitor)
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           5-5 mg per dose (once daily), daily top 5.0 mg, max for person 40.0
+  elder 80y 60kg           5-5 mg per dose (once daily), daily top 5.0 mg, max for person 40.0
+  pregnant adult 30y 70kg  5-5 mg per dose (once daily), daily top 5.0 mg, max for person 40.0 | PREGNANCY WARNING shown
+
+=== enalapril_heart_failure (Provisional) | heart failure (chronic; long-term): adult 18 and over (ACE inhibitor)
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           2.5-2.5 mg per dose (once daily), daily top 2.5 mg, max for person 40.0
+  elder 80y 60kg           2.5-2.5 mg per dose (once daily), daily top 2.5 mg, max for person 40.0
+  pregnant adult 30y 70kg  2.5-2.5 mg per dose (once daily), daily top 2.5 mg, max for person 40.0 | PREGNANCY WARNING shown
+
+=== lisinopril_bp_adult (Provisional) | high blood pressure (hypertension; long-term): adult 18 and over (ACE inhibitor)
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lisinopril_bp_child
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lisinopril_bp_child
+  adult 30y 70kg           10-10 mg per dose (once daily), daily top 10.0 mg, max for person 80.0
+  elder 80y 60kg           10-10 mg per dose (once daily), daily top 10.0 mg, max for person 80.0
+  pregnant adult 30y 70kg  10-10 mg per dose (once daily), daily top 10.0 mg, max for person 80.0 | PREGNANCY WARNING shown
+
+=== lisinopril_bp_child (Provisional) | high blood pressure (hypertension; long-term): child 6 to 17 years (ACE inhibitor)
+  5y 18kg                  REFUSED: Not covered under age 6 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 2.1-2.1 mg per dose (once daily), daily top 2.1 mg, max for person 18.3
+  15y 50kg                 3.5-3.5 mg per dose (once daily), daily top 3.5 mg, max for person 30.5
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lisinopril_bp_adult
+  elder 80y 60kg           REFUSED: Not covered above age 17.99 years (person is 80). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lisinopril_bp_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lisinopril_bp_adult
+
+=== lisinopril_heart_failure (Provisional) | heart failure (long-term): adult 18 and over (ACE inhibitor)
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           5-5 mg per dose (once daily), daily top 5.0 mg, max for person 40.0
+  elder 80y 60kg           5-5 mg per dose (once daily), daily top 5.0 mg, max for person 40.0
+  pregnant adult 30y 70kg  5-5 mg per dose (once daily), daily top 5.0 mg, max for person 40.0 | PREGNANCY WARNING shown
+
+=== losartan_bp_adult (Provisional) | high blood pressure (hypertension; long-term): adult 18 and over (ARB)
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead losartan_bp_child
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead losartan_bp_child
+  adult 30y 70kg           50-50 mg per dose (once daily), daily top 50.0 mg, max for person 100.0
+  elder 80y 60kg           50-50 mg per dose (once daily), daily top 50.0 mg, max for person 100.0
+  pregnant adult 30y 70kg  50-50 mg per dose (once daily), daily top 50.0 mg, max for person 100.0 | PREGNANCY WARNING shown
+
+=== losartan_bp_child (Provisional) | high blood pressure (hypertension; long-term): child 6 to 17 years (ARB)
+  5y 18kg                  REFUSED: Not covered under age 6 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 21.0-21.0 mg per dose (once daily), daily top 21.0 mg, max for person 42.0
+  15y 50kg                 35.0-35.0 mg per dose (once daily), daily top 35.0 mg, max for person 70.0
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead losartan_bp_adult
+  elder 80y 60kg           REFUSED: Not covered above age 17.99 years (person is 80). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead losartan_bp_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead losartan_bp_adult
+
+=== telmisartan_bp_adult (Provisional) | high blood pressure (hypertension; long-term): adult 18 and over (ARB, WHO HEARTS protocol)
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           40-40 mg per dose (once daily), daily top 40.0 mg, max for person 80.0
+  elder 80y 60kg           40-40 mg per dose (once daily), daily top 40.0 mg, max for person 80.0
+  pregnant adult 30y 70kg  40-40 mg per dose (once daily), daily top 40.0 mg, max for person 80.0 | PREGNANCY WARNING shown
+
+=== hydrochlorothiazide_bp_adult (Provisional) | high blood pressure (hypertension; long-term): adult 18 and over (thiazide diuretic)
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           12.5-12.5 mg per dose (once daily in the morning), daily top 12.5 mg, max for person 25.0
+  elder 80y 60kg           12.5-12.5 mg per dose (once daily in the morning), daily top 12.5 mg, max for person 25.0
+  pregnant adult 30y 70kg  12.5-12.5 mg per dose (once daily in the morning), daily top 12.5 mg, max for person 25.0 | PREGNANCY WARNING shown
+
+=== hydrochlorothiazide_oedema_adult (Provisional) | fluid swelling (oedema from heart, kidney or liver failure): adult 18 and over (thiazide diuretic)
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           25-25 mg per dose (once or 2 times daily), daily top 50.0 mg, max for person 100.0
+  elder 80y 60kg           25-25 mg per dose (once or 2 times daily), daily top 50.0 mg, max for person 100.0
+  pregnant adult 30y 70kg  25-25 mg per dose (once or 2 times daily), daily top 50.0 mg, max for person 100.0 | PREGNANCY WARNING shown
+
+=== chlortalidone_bp_adult (Provisional) | high blood pressure (hypertension; long-term): adult 18 and over (thiazide-like diuretic, WHO HEARTS protocol)
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           6.25-6.25 mg per dose (once daily), daily top 6.25 mg, max for person 12.5
+  elder 80y 60kg           6.25-6.25 mg per dose (once daily), daily top 6.25 mg, max for person 12.5
+  pregnant adult 30y 70kg  6.25-6.25 mg per dose (once daily), daily top 6.25 mg, max for person 12.5 | PREGNANCY WARNING shown
+
+=== furosemide_oedema_adult (Provisional) | fluid swelling (oedema; heart failure, kidney or liver disease): adult 18 and over
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead furosemide_oedema_child
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead furosemide_oedema_child
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead furosemide_oedema_child
+  adult 30y 70kg           20-20 mg per dose (once or 2 times daily), daily top 40.0 mg, max for person 160.0
+  elder 80y 60kg           20-20 mg per dose (once or 2 times daily), daily top 40.0 mg, max for person 160.0
+  pregnant adult 30y 70kg  20-20 mg per dose (once or 2 times daily), daily top 40.0 mg, max for person 160.0
+
+=== furosemide_oedema_child (Provisional) | fluid swelling (oedema; heart failure, kidney or liver disease): child
+  5y 18kg                  18.0-40 mg per dose (daily (UK SmPC '1 to 3 mg/Kg body weight daily'; once or split not stated)), daily top 40.0 mg, max for person 40.0
+  10y 30kg                 30.0-40 mg per dose (daily (UK SmPC '1 to 3 mg/Kg body weight daily'; once or split not stated)), daily top 40.0 mg, max for person 40.0
+  15y 50kg                 40-40 mg per dose (daily (UK SmPC '1 to 3 mg/Kg body weight daily'; once or split not stated)), daily top 40.0 mg, max for person 40.0
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead furosemide_oedema_adult
+  elder 80y 60kg           REFUSED: Not covered above age 17.99 years (person is 80). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead furosemide_oedema_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead furosemide_oedema_adult
+
+=== potassium_chloride_diuretic_adult (Provisional) | low potassium from water pills (hypokalaemia with furosemide or hydrochlorothiazide; long-term): adult (sustained-release tablet)
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Adult: 15 to 25 mmol a day = one 600 mg (8 mmol) sustained-release tablet 2 to 3 times daily, with meals (MSF).
+  elder 80y 60kg           FIXED: Adult: 15 to 25 mmol a day = one 600 mg (8 mmol) sustained-release tablet 2 to 3 times daily, with meals (MSF).
+  pregnant adult 30y 70kg  FIXED: Adult: 15 to 25 mmol a day = one 600 mg (8 mmol) sustained-release tablet 2 to 3 times daily, with meals (MSF).
+
+=== potassium_chloride_syrup_under45kg (Provisional) | low potassium (moderate hypokalaemia, short treatment): under 45 kg (syrup)
+  5y 18kg                  FIXED: Under 45 kg: 2 mmol/kg a day = 2 ml/kg a day of 7.5% syrup (1 mmol/ml). MSF table: under 2 months / under 5 kg 4 ml x 2; 2 months-<1 y / 5-<10 kg 6 ml x 2; 1-<3
+  10y 30kg                 FIXED: Under 45 kg: 2 mmol/kg a day = 2 ml/kg a day of 7.5% syrup (1 mmol/ml). MSF table: under 2 months / under 5 kg 4 ml x 2; 2 months-<1 y / 5-<10 kg 6 ml x 2; 1-<3
+  15y 50kg                 REFUSED: Only covers weight under 45 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead potassium_chloride_syrup_45kg
+  adult 30y 70kg           REFUSED: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead potassium_chloride_syrup_45kg
+  elder 80y 60kg           REFUSED: Only covers weight under 45 kg (person is 60 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead potassium_chloride_syrup_45kg
+  pregnant adult 30y 70kg  REFUSED: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead potassium_chloride_syrup_45kg
+
+=== potassium_chloride_syrup_45kg (Provisional) | low potassium (moderate hypokalaemia, short treatment): 45 kg and over and adults (syrup)
+  5y 18kg                  REFUSED: Not covered under 45 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead potassium_chloride_syrup_under45kg
+  10y 30kg                 REFUSED: Not covered under 45 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead potassium_chloride_syrup_under45kg
+  15y 50kg                 FIXED: 45 kg and over and adults: 30 mmol (30 ml of 7.5% syrup) 3 times daily (MSF).
+  adult 30y 70kg           FIXED: 45 kg and over and adults: 30 mmol (30 ml of 7.5% syrup) 3 times daily (MSF).
+  elder 80y 60kg           FIXED: 45 kg and over and adults: 30 mmol (30 ml of 7.5% syrup) 3 times daily (MSF).
+  pregnant adult 30y 70kg  FIXED: 45 kg and over and adults: 30 mmol (30 ml of 7.5% syrup) 3 times daily (MSF).
+
+=== potassium_refeeding_adult (Provisional) | refeeding after starvation (refeeding syndrome prevention): adult 18 and over
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Adult at risk of refeeding: potassium likely requirement 2 to 4 mmol/kg/day, oral, enteral or IV (NICE CG32).
+  elder 80y 60kg           FIXED: Adult at risk of refeeding: potassium likely requirement 2 to 4 mmol/kg/day, oral, enteral or IV (NICE CG32).
+  pregnant adult 30y 70kg  FIXED: Adult at risk of refeeding: potassium likely requirement 2 to 4 mmol/kg/day, oral, enteral or IV (NICE CG32).
+
+=== phosphate_refeeding_adult (Provisional) | refeeding after starvation (refeeding syndrome prevention): adult 18 and over
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Adult at risk of refeeding: phosphate likely requirement 0.3 to 0.6 mmol/kg/day, oral, enteral or IV (NICE CG32).
+  elder 80y 60kg           FIXED: Adult at risk of refeeding: phosphate likely requirement 0.3 to 0.6 mmol/kg/day, oral, enteral or IV (NICE CG32).
+  pregnant adult 30y 70kg  FIXED: Adult at risk of refeeding: phosphate likely requirement 0.3 to 0.6 mmol/kg/day, oral, enteral or IV (NICE CG32).
+
+=== magnesium_refeeding_adult (Provisional) | refeeding after starvation (refeeding syndrome prevention): adult 18 and over
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Adult at risk of refeeding: magnesium likely requirement 0.4 mmol/kg/day by mouth (0.2 mmol/kg/day if intravenous) (NICE CG32).
+  elder 80y 60kg           FIXED: Adult at risk of refeeding: magnesium likely requirement 0.4 mmol/kg/day by mouth (0.2 mmol/kg/day if intravenous) (NICE CG32).
+  pregnant adult 30y 70kg  FIXED: Adult at risk of refeeding: magnesium likely requirement 0.4 mmol/kg/day by mouth (0.2 mmol/kg/day if intravenous) (NICE CG32).
+
+=== thiamine_refeeding_adult (Provisional) | refeeding after starvation (refeeding syndrome prevention): adult 18 and over
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           200-200 mg per dose (daily), daily top 200.0 mg, max for person 300.0
+  elder 80y 60kg           200-200 mg per dose (daily), daily top 200.0 mg, max for person 300.0
+  pregnant adult 30y 70kg  200-200 mg per dose (daily), daily top 200.0 mg, max for person 300.0
+
+=== metformin_adult (Provisional) | type 2 diabetes (long-term): adult 18 and over
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metformin_child
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metformin_child
+  adult 30y 70kg           500-500 mg per dose (once daily, then 2 times daily), daily top 500.0 mg, max for person 2000.0
+  elder 80y 60kg           500-500 mg per dose (once daily, then 2 times daily), daily top 500.0 mg, max for person 2000.0
+  pregnant adult 30y 70kg  500-500 mg per dose (once daily, then 2 times daily), daily top 500.0 mg, max for person 2000.0
+
+=== metformin_child (Provisional) | type 2 diabetes (long-term): child 10 to 17 years
+  5y 18kg                  REFUSED: Not covered under age 10 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg                 FIXED: 10 years and older: 500 mg twice daily with meals; increase by 500 mg weekly to a maximum of 2000 mg/day (DailyMed).
+  15y 50kg                 FIXED: 10 years and older: 500 mg twice daily with meals; increase by 500 mg weekly to a maximum of 2000 mg/day (DailyMed).
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metformin_adult
+  elder 80y 60kg           REFUSED: Not covered above age 17.99 years (person is 80). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metformin_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metformin_adult
+
