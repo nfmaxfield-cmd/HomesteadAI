@@ -121,7 +121,11 @@
     "max_age_years": null,
     "min_weight_kg": null,
     "max_weight_kg": null,
-    "covers_outside_main": true
+    "covers_outside_main": true,
+    "doses_per_day": [
+     2,
+     2
+    ]
    }
   ],
   "field_notes": [
@@ -264,7 +268,11 @@
     "max_age_years": null,
     "min_weight_kg": null,
     "max_weight_kg": null,
-    "covers_outside_main": true
+    "covers_outside_main": true,
+    "doses_per_day": [
+     2,
+     2
+    ]
    },
    {
     "label": "MSF high dose",
@@ -285,7 +293,11 @@
     "max_age_years": null,
     "min_weight_kg": null,
     "max_weight_kg": null,
-    "covers_outside_main": true
+    "covers_outside_main": true,
+    "doses_per_day": [
+     3,
+     3
+    ]
    },
    {
     "label": "Solomon Islands STM pneumonia dose",
@@ -448,6 +460,10 @@
   "field_notes": [
    "Single Tier 1 for the otitis-specific dose -> Provisional.",
    "Owner question: is the US label's 'ear/nose/throat' the same use as otitis media? If yes, the stricter label dose (25 mg/kg/day) would become main."
+  ],
+  "doses_per_day": [
+   2,
+   2
   ]
  },
  {
@@ -540,6 +556,10 @@
    "Only MSF names bites -> single source -> Provisional.",
    "max_single_dose_mg 1000 = writer adaptation from MSF adult 2 x 500 mg twice daily (25 mg/kg x 40 kg = 1000).",
    "max_weight_kg 40 from MSF 'child < 40 kg'."
+  ],
+  "doses_per_day": [
+   2,
+   2
   ]
  },
  {
@@ -636,6 +656,10 @@
   "field_notes": [
    "Verified: MSF (Tier 1) + STM (Tier 2) agree on 25 mg/kg twice daily; STM quote is a paraphrase -> re-check STM PDF at vetting.",
    "max_weight_kg 40 per MSF and label 'under 40 kg'."
+  ],
+  "doses_per_day": [
+   2,
+   2
   ]
  },
  {
@@ -730,7 +754,11 @@
     "max_age_years": 11,
     "min_weight_kg": null,
     "max_weight_kg": null,
-    "covers_outside_main": false
+    "covers_outside_main": false,
+    "doses_per_day": [
+     3,
+     3
+    ]
    },
    {
     "label": "MSF newborn dose",
@@ -751,12 +779,20 @@
     "max_age_years": 0.08,
     "min_weight_kg": null,
     "max_weight_kg": null,
-    "covers_outside_main": true
+    "covers_outside_main": true,
+    "doses_per_day": [
+     2,
+     3
+    ]
    }
   ],
   "field_notes": [
    "Verified: MSF + US label + Medsafe agree on 25-50 mg/kg/day; 12-hourly split from MSF (Medsafe allows 12-hourly for skin).",
    "max_age 11.99 = MSF band 'under 12 years' (adult dose from 12)."
+  ],
+  "doses_per_day": [
+   2,
+   2
   ]
  },
  {
@@ -854,7 +890,11 @@
     "max_age_years": null,
     "min_weight_kg": null,
     "max_weight_kg": 45,
-    "covers_outside_main": true
+    "covers_outside_main": true,
+    "doses_per_day": [
+     2,
+     2
+    ]
    },
    {
     "label": "Medsafe NZ label (from age 12)",
@@ -881,7 +921,12 @@
   "field_notes": [
    "Verified: US label (Tier 1) + HSE (Tier 1) agree; quotes partly paraphrased -> re-check at vetting.",
    "Leptospirosis duration from MSF (7 days).",
-   "max_single 100 mg = adult 100 mg every 12 h (US label, MSF max)."
+   "max_single 100 mg = adult 100 mg every 12 h (US label, MSF max).",
+   "doses_per_day [1,2]: 1 after day 1 (usual), 2 on day 1 or for severe infection."
+  ],
+  "doses_per_day": [
+   1,
+   2
   ]
  },
  {
@@ -1034,7 +1079,11 @@
     "max_age_years": null,
     "min_weight_kg": null,
     "max_weight_kg": null,
-    "covers_outside_main": false
+    "covers_outside_main": false,
+    "doses_per_day": [
+     3,
+     3
+    ]
    }
   ],
   "field_notes": [
@@ -1214,7 +1263,7 @@
     "source": "AAFP, CDC releases guidelines on antimicrobial agents for pertussis, Am Fam Physician 2006;74(2):333",
     "url": "https://www.aafp.org/pubs/afp/issues/2006/0715/p333.html",
     "quote": "Under 1 month: 10 mg/kg/day as a single dose for 5 days (recommended agent) [paraphrase]",
-    "tier": 1,
+    "tier": 2,
     "date": "2026-12-17"
    },
    {
@@ -1341,7 +1390,7 @@
     "source": "AAFP, CDC releases guidelines on antimicrobial agents for pertussis, Am Fam Physician 2006;74(2):333",
     "url": "https://www.aafp.org/pubs/afp/issues/2006/0715/p333.html",
     "quote": "Under 1 month: 10 mg/kg/day as a single dose for 5 days (recommended agent) [paraphrase]",
-    "tier": 1,
+    "tier": 2,
     "date": "2026-12-17"
    },
    {
@@ -1604,7 +1653,11 @@
   "name": "Iron (ferrous sulfate/elemental iron)",
   "alternative_names": [
    "ferrous sulphate",
-   "ferrous mixture"
+   "ferrous mixture",
+   "iron",
+   "ferrous fumarate",
+   "ferrous salts",
+   "ferrous sulfate"
   ],
   "route": "oral",
   "indication": "iron-deficiency anaemia",
@@ -1688,7 +1741,11 @@
     "max_age_years": 11.99,
     "min_weight_kg": null,
     "max_weight_kg": null,
-    "covers_outside_main": true
+    "covers_outside_main": true,
+    "doses_per_day": [
+     2,
+     2
+    ]
    },
    {
     "label": "MSF newborn",
@@ -1709,7 +1766,11 @@
     "max_age_years": 0.08,
     "min_weight_kg": null,
     "max_weight_kg": null,
-    "covers_outside_main": true
+    "covers_outside_main": true,
+    "doses_per_day": [
+     2,
+     2
+    ]
    },
    {
     "label": "Solomon Islands STM",
@@ -1736,6 +1797,10 @@
   "field_notes": [
    "Verified: MSF + UK SmPC agree on 3-6 mg/kg/day in 2 doses.",
    "max_age 5.99 = MSF band 'under 6 years'."
+  ],
+  "doses_per_day": [
+   2,
+   2
   ]
  },
  {
