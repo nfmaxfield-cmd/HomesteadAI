@@ -1,0 +1,131 @@
+# Medicine needs for dose-table round 6
+
+Built by the medicine-link pass 2026-12-17 from cards/batchR1-R6 only (R7 and H073/H073b not scanned). Each line is a medicine and use that a card asks for and that has no live entry in tools/data/drug_doses.json (139 entries). Items marked *drafting in round 5a/5b/5c* have entries in tools/data/staging/round5*.json (not yet vetted or merged); check those first. "Different use" means a live or staged entry exists for the medicine but not for the use the card needs.
+
+## Infections: antibiotics
+
+- ciprofloxacin, shigellosis / childhood dysentery — cards: H071, H095 — **drafting in round 5a (ciprofloxacin_shigellosis*)**
+- azithromycin, cefixime or ceftriaxone, shigellosis (alternatives named by MSF) — cards: H071 — azithromycin/cefixime not drafted for shigellosis; ceftriaxone_severe_* is live for shigellosis as a severe infection
+- doxycycline / azithromycin, cholera — cards: H071 — **drafting in round 5a (doxycycline_cholera*, azithromycin_cholera*)**
+- metronidazole or tinidazole, amoebic dysentery — cards: H071 — **drafting in round 5a (metronidazole_amoebic*, tinidazole_amoebic*)**
+- ciprofloxacin, cefotaxime, ampicillin, gentamicin (general severe-infection list) — cards: H087 — **drafting in round 5a (ampicillin/gentamicin/cefotaxime severe infection incl. newborn bands; ciprofloxacin only for shigellosis, typhoid, cholera)**
+- ciprofloxacin, kidney infection (pyelonephritis) — cards: H046
+- trimethoprim or trimethoprim-sulfamethoxazole, cystitis — cards: H046
+- cefalexin, cystitis or kidney infection (incl. pregnancy) — cards: H046
+- amoxicillin-clavulanate, cystitis or kidney infection — cards: H046
+- antibiotic for infected pressure sore or catheter (urinary) infection — cards: H161
+- amoxicillin-clavulanate, cellulitis by mouth — cards: H162
+- antibiotic for cellulitis with pseudomonas cover (non-freezing cold injury) — cards: H001
+- clindamycin, bite prophylaxis in penicillin allergy — cards: H061
+- cloxacillin / clindamycin / cefalexin, gunshot wound infection (Hesperian) — cards: H061 — round 5a staging covers cloxacillin for severe staphylococcal infection only (cloxacillin_iv_*): different use
+- antibiotics for open wounds / war wounds (TCCC prophylaxis; cefazolin, gentamicin, metronidazole after surgery) — cards: H134, H137
+- cefazolin plus ciprofloxacin, systemic burn infection (MSF empiric) — cards: H063
+- tularemia antibiotic, adult and child — cards: H035
+- antibiotics for complicated / septic abortion (first dose before referral) — cards: H092
+- postpartum endometritis regimen — cards: H091
+- mastitis: dicloxacillin, cloxacillin, cefalexin, clindamycin, erythromycin — cards: H091, H176 — **drafting in round 5a (flucloxacillin, dicloxacillin, cefalexin, clindamycin, clarithromycin _mastitis; erythromycin and cloxacillin for mastitis not drafted)**
+- amoxicillin, dental abscess (after drainage) — cards: H247
+- erythromycin, dental abscess with penicillin allergy — cards: H247
+- amoxicillin, infected sinus (first line) — cards: H247 — amoxicillin_clavulanate_ear_sinus is live for second-line only
+- Ludwig angina: clindamycin, ampicillin/sulbactam, high-dose penicillin (IV, hospital) — cards: H247
+- TB treatment regimen — cards: H138
+- metronidazole for tetanus — cards: H138
+- antibiotic eye ointment, corneal scratch — cards: H131
+- oral/IV antibiotic and anti-vomiting medicine, open globe eye injury — cards: H131
+
+## Infections: worms, skin, fungal
+
+- mebendazole, soil-transmitted worms — cards: H003
+- ivermectin, whipworm (with albendazole) — cards: H003
+- albendazole, trichinellosis — cards: H035
+- permethrin 5% cream, scabies — cards: H140 — **drafting in round 5a (permethrin_scabies)**
+- oral ivermectin, scabies and crusted scabies — cards: H140 — **drafting in round 5a (ivermectin_scabies)**
+- pediculicide, body lice — cards: H140 — round 5a staging has permethrin for head lice only: different use
+- mupirocin 2% ointment, localised impetigo — cards: H162
+- miconazole 2% cream, fungal skin infection — cards: H162 — clotrimazole_skin is live for the same use
+- griseofulvin or itraconazole, scalp ringworm — cards: H162
+- nystatin, oral thrush (and nipple thrush in a breastfeeding pair) — cards: H176, H247 — **drafting in round 5a (nystatin_thrush_infant, nystatin_thrush; nipple use not drafted)**
+
+## Vaccines and immune globulins
+
+- tetanus vaccine (toxoid / Td / Tdap), wound prophylaxis and burns — cards: H009, H061, H063, H138 — **drafting in round 5b (tetanus_vaccine_wound_*)**
+- vitamin A, routine supplementation 6-59 months (not measles) — cards: H139
+
+## Pregnancy and birth
+
+- hydralazine (or any antihypertensive for pregnancy), diastolic BP over 110 mmHg — cards: H092
+- ergometrine, heavy bleeding in early pregnancy — cards: H092 — round 5b staging has ergometrine for postpartum haemorrhage only: different use
+- methylergometrine / ergometrine, postpartum haemorrhage — cards: H086, H091 — **drafting in round 5b (methylergometrine_pph, ergometrine_pph)**
+- carbetocin, postpartum haemorrhage prevention — cards: H086, H091 — **drafting in round 5b (carbetocin_pph_prevention)**
+- misoprostol, prevention of postpartum haemorrhage — cards: H177
+- misoprostol, induction of labour — cards: H040
+- calcium gluconate, magnesium sulphate toxicity antidote — cards: H092
+- insulin / metformin, gestational diabetes — cards: H040 — round 5c staging has metformin for type 2 diabetes only: different use; insulin doses are individual
+
+## Newborn
+
+- tetracycline eye ointment (eye antimicrobial), newborn eye prophylaxis — cards: H094, H177 — **drafting in round 5a (tetracycline_eye_newborn)**
+- chlorhexidine 7.1% gel, newborn cord care (and povidone iodine) — cards: H094, H177
+- infant micronutrient supplement with home-modified animal milk (IFE Annex 7) — cards: H096
+
+## Fluids and electrolytes
+
+- Ringer lactate, other uses: haemorrhagic shock, burn resuscitation, anaphylactic shock, septic shock — cards: H060, H063, H132, H164
+- furosemide, fluid overload during IV fluids / shock — cards: H085, H089, H164 — round 5c staging has furosemide for oedema (furosemide_oedema_*): check it fits fluid overload
+- potassium chloride, low potassium after diarrhoea — cards: H085, H089 — **drafting in round 5c (potassium_chloride_syrup_*)**
+- oral rehydration salts, heat exhaustion / heat cramps — cards: H064
+- oral rehydration salts, fluids by mouth in sepsis with dehydration — cards: H164
+- subcutaneous fluid rates — cards: H085
+- amendment: IMCI Plan A age bands (under 2 / 2 years and over) for ors_plan_a_no_dehydration — cards: H095 — amendment to a live entry
+
+## Allergy, breathing, emergencies
+
+- H1 antihistamine (diphenhydramine, cetirizine), scombroid fish poisoning — cards: H006 — round 5b staging has cetirizine and diphenhydramine for allergy symptoms only: different use
+- salbutamol, wheeze in a child with severe pneumonia — cards: H095 — round 5b staging has salbutamol for asthma attack only: different use
+- nebulised epinephrine, stridor in anaphylaxis — cards: H132
+- hydrocortisone cream / topical corticosteroid (first-aid kit; chilblain itch and swelling) — cards: H001, H133
+- honey, button battery ingestion — cards: H067 — **drafting in round 5b (honey_button_battery)**
+- naloxone, opioid overdose — cards: H242
+- vitamin K1 (phytonadione), anticoagulant rodenticide poisoning — cards: H124
+
+## Chronic disease
+
+- glucagon, severe low blood sugar — cards: H081 — **drafting in round 5b (glucagon_severe_hypo_*)**
+- blood pressure medicines (WHO HEARTS protocol) — cards: H081 — **drafting in round 5c (amlodipine, enalapril, lisinopril, losartan, telmisartan, hydrochlorothiazide, chlortalidone)**
+- levothyroxine — cards: H081 — **drafting in round 5c (levothyroxine_*)**
+- insulin (individual to each prescription) — cards: H082 — owner decision: individual doses, likely never a table entry
+- taper schedules: beta-blockers, corticosteroids, gabapentin — cards: H082
+- anticoagulants; aspirin for clot prevention — cards: H039 — live aspirin entries are heart attack, pain, pre-eclampsia: different uses
+- valproate or levetiracetam, epilepsy — cards: H165
+- phenobarbital, epilepsy — cards: H165 — controlled substance: outside library limits unless the owner makes an exception
+- diazepam for tetanus spasms — cards: H138 — owner decision: the diazepam exception covers rectal diazepam for seizures only
+- medicines for severe agitation or psychosis — cards: H113
+
+## Nutrition
+
+- vitamin B12, riboflavin, pyridoxine — cards: H156
+- povidone-iodine drops in water as an iodine supplement (Hesperian) — cards: H156
+
+## Pain and anaesthesia
+
+- digital nerve block (local anaesthetic), nail surgery — cards: H160
+- local anaesthetic for dental work (incl. heart-disease cartridge limit) — cards: H247
+- silver sulfadiazine, burn dressing amount (layer thickness) — cards: H063
+
+## Veterinary (no animal dose table exists; owner decision needed)
+
+- livestock vaccines and medicines (goats, sheep) — cards: H107, H198
+- any animal medicine: antibiotics, wormers, vaccines — cards: H109
+- antifoaming agents (oils, poloxalene, dioctyl sodium sulfosuccinate), buffers, magnesium hydroxide, thiamine — cards: H109, H197, H201
+- oxytocin, antibiotics, anti-inflammatories, clostridial vaccine at birthing — cards: H110
+- dewormers, copper oxide wire particles, lice and mange treatments — cards: H199
+- antibiotics, tetanus antitoxin or vaccine, fly-strike dressings, pain relief — cards: H200
+- rabies vaccine for animals — cards: H202
+- dextrose for hypoglycaemic lambs (oral and injected) — cards: H019
+
+## Counts
+
+- Human medicine/use needs: 80 (17 drafting in round 5, 63 with no draft)
+- Veterinary needs: 8
+
+Top 10 by number of cards: tetanus vaccine (toxoid / Td / Tdap), wound prophylaxis and burns (4); Ringer lactate, other uses: haemorrhagic shock, burn resuscitation, anaphylactic shock, septic shock (4); furosemide, fluid overload during IV fluids / shock (3); ciprofloxacin, shigellosis / childhood dysentery (2); antibiotics for open wounds / war wounds (TCCC prophylaxis; cefazolin, gentamicin, metronidazole after surgery) (2); mastitis: dicloxacillin, cloxacillin, cefalexin, clindamycin, erythromycin (2); nystatin, oral thrush (and nipple thrush in a breastfeeding pair) (2); methylergometrine / ergometrine, postpartum haemorrhage (2); carbetocin, postpartum haemorrhage prevention (2); tetracycline eye ointment (eye antimicrobial), newborn eye prophylaxis (2)
