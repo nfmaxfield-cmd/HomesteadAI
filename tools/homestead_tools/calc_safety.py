@@ -122,7 +122,14 @@ def _refusal(spec, age, weight, newborn_ok=False):
     return None
 
 
-def _entry_refusal(e, age, weight):
+_PREG_ONLY_MSG = ("This dose is only for pregnancy, labour or just after giving birth. "
+                  "Confirm the person is pregnant or has just given birth (pregnant=True); "
+                  "otherwise there is no vetted dose here - get help.")
+
+
+def _entry_refusal(e, age, weight, pregnant=None):
+    if e.get("pregnancy_only") and pregnant is not True:
+        return _PREG_ONLY_MSG
     return _refusal(e, age, weight, newborn_ok=bool(e.get("newborn_ok")))
 
 
@@ -318,7 +325,7 @@ def _match_indication(cands, indication):
 
 # ---------------------------------------------------------------- main API
 def drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
-              strength_mg=None, strength_per_ml=None):
+              strength_mg=None, strength_per_ml=None, pregnant=None):
     try:
         age = float(age_years)
         weight = float(weight_kg)
@@ -361,11 +368,11 @@ def drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
     # same main use and route: prefer the first entry that covers the person
     chosen = None
     for e in matched:
-        if _entry_refusal(e, age, weight) is None:
+        if _entry_refusal(e, age, weight, pregnant) is None:
             chosen = e
             break
     e = chosen or matched[0]
-    reason = _entry_refusal(e, age, weight)
+    reason = _entry_refusal(e, age, weight, pregnant)
     res = _common(e)
     res.update({"medicine": medicine, "age_years": age, "weight_kg": weight})
     if e.get("status") != "Verified":
@@ -373,6 +380,8 @@ def drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
 
     alts = e.get("alternative_doses") or []
     newborn_ok = bool(e.get("newborn_ok"))
+    if reason == _PREG_ONLY_MSG:
+        return {"error": reason, "id": e.get("id"), "seek_help": res.get("seek_help")}
     if reason:
         covering = []
         for a in alts:
@@ -393,7 +402,7 @@ def drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
             if (_n(s.get("name")) == _n(e.get("name"))
                     and _base_use(s.get("indication")).lower() == _base_use(e.get("indication")).lower()
                     and _n(s.get("route")) == _n(e.get("route"))
-                    and _entry_refusal(s, age, weight) is None):
+                    and _entry_refusal(s, age, weight, pregnant) is None):
                 sibs.append({"id": s.get("id"), "indication": s.get("indication")})
         if sibs:
             return {"error": reason + " Another vetted entry covers this age and weight; "

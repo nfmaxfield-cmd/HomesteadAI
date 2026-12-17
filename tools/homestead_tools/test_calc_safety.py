@@ -16,7 +16,7 @@ def test_data_is_fake():
     assert t["entries"], "test data missing"
     for e in t["entries"]:
         assert e["id"].startswith("TEST-"), e["id"]
-        assert e["name"] in ("testamol", "testacillin"), e["name"]
+        assert e["name"] in ("testamol", "testacillin", "testpreg"), e["name"]
 
 
 def test_name_and_alt_names():
@@ -262,3 +262,12 @@ def test_small_dose_rounding():
 
 if __name__ == "__main__":
     test_small_dose_rounding()
+
+
+def test_pregnancy_only_refuses_unless_pregnant():
+    for age, w in [(1, 10), (5, 18), (30, 60)]:
+        r = drug_dose("testpreg", age, w)
+        assert "error" in r and "pregnancy" in r["error"].lower(), r
+        assert "doses" not in r
+    r = drug_dose("testpreg", 30, 60, pregnant=True)
+    assert "error" not in r, r

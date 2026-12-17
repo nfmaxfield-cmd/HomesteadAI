@@ -5648,11 +5648,17 @@
     "WHO PPH PDFs could not be opened (iris.who.int errors); WHO 600 mcg prevention dose read only via review (Tier 2) + MamaMiso trial.",
     "Vetter B 2026-12-17: 'oxytocin not working' IS covered: MSF indication reads 'postpartum haemorrhage due to uterine atony when injectable oxytocics are unavailable or ineffective'. So use after oxytocin failure is sourced (MSF); FIGO review covers 'oxytocin not immediately available'. The simultaneous-use precaution means not giving both together; WHO PPH guideline itself still not opened.",
     "Vetter B 2026-12-17: age: no opened source gives an age limit (the user is any woman after birth). newborn_ok false + min_age null refuses under 1 month; older children are not excluded by number - handled by the contraindication text instead of an invented age."
-   ]
+   ],
+   "pregnancy_only": true
   }
  ],
  "merge_log": [
   "2026-12-17: merged rebuild_A1 (+A1b rectal diazepam) after vet A (MED_VET_A1r.md) and vet B (MED_VET_B1r.md). Owner 2026-12-17 'yes to all': ibuprofen lower limit (MSF) is main; activated charcoal MSF 25 g main.",
-  "2026-12-17: merged rebuild_A2 (28 entries) after redo + vet A (MED_VET_A2r.md) + vet B (MED_VET_B2r.md). Owner decisions 11:50: amoxicillin ear = MSF otitis dose main (MSF prints 30 mg/kg 3x daily, not the 25 mg/kg 2x quoted to the owner); pneumonia US label 40-45 mg/kg/day main. Coordinator: doxycycline_general MSF alt excludes newborns."
+  "2026-12-17: merged rebuild_A2 (28 entries) after redo + vet A (MED_VET_A2r.md) + vet B (MED_VET_B2r.md). Owner decisions 11:50: amoxicillin ear = MSF otitis dose main (MSF prints 30 mg/kg 3x daily, not the 25 mg/kg 2x quoted to the owner); pneumonia US label 40-45 mg/kg/day main. Coordinator: doxycycline_general MSF alt excludes newborns.",
+  {
+   "date": "2026-12-17",
+   "by": "lead",
+   "change": "added pregnancy_only:true to misoprostol_pph; calculator now refuses pregnancy-only entries unless pregnant=True (no age number invented)"
+  }
  ]
 }

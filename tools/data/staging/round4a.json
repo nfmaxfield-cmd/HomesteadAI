@@ -85,7 +85,8 @@
    "Verified: 10 IU IM appears in both MSF (Tier 1) and WHO quick card (Tier 1).",
    "WHO quick card PDF shows no organisation name on the page itself; hosted on cdn.who.int (approved who.int).",
    "Age: no source gives an age limit; newborn_ok false refuses under 1 month only (same handling as misoprostol_pph)."
-  ]
+  ],
+  "pregnancy_only": true
  },
  {
   "id": "oxytocin_pph_treatment",
@@ -155,7 +156,8 @@
   "field_notes": [
    "Provisional: the two Tier 1 sources disagree on the drip speed and on IM use; both shown.",
    "MSF page gives no IM dose for treatment (fetch summary)."
-  ]
+  ],
+  "pregnancy_only": true
  },
  {
   "id": "tranexamic_acid_pph",
@@ -220,7 +222,8 @@
   "field_notes": [
    "1 g agreed by MSF and WHO (both Tier 1); Provisional because the repeat rule and the speed differ.",
    "WHO TXA guideline (NCBI Bookshelf) could not be opened: browser-check page."
-  ]
+  ],
+  "pregnancy_only": true
  },
  {
   "id": "tranexamic_acid_trauma_child",
@@ -873,7 +876,8 @@
   "field_notes": [
    "Verified: 4 g loading + 1 g/hour + 24 hours agree in MSF (Tier 1) and NICE (Tier 1). The IV+IM regimen is MSF only (alternative).",
    "MSF page does not name Zuspan/Pritchard; the names are not used here."
-  ]
+  ],
+  "pregnancy_only": true
  },
  {
   "id": "aspirin_preeclampsia_prevention",
@@ -937,7 +941,8 @@
   "alternative_doses": [],
   "field_notes": [
    "Verified: dose and start agree in MSF (Tier 1) and NICE (Tier 1)."
-  ]
+  ],
+  "pregnancy_only": true
  },
  {
   "id": "calcium_preeclampsia_prevention",
@@ -995,7 +1000,8 @@
   "field_notes": [
    "Provisional: the second source restates the WHO recommendation (not independent); start time (20 weeks) and the iron note are from the review only.",
    "WHO divided-dose schedule not on the eLENA page read (GAP)."
-  ]
+  ],
+  "pregnancy_only": true
  },
  {
   "id": "iron_folic_acid_pregnancy",
@@ -1091,7 +1097,8 @@
   "field_notes": [
    "Provisional: iron amount differs between WHO and MSF (both shown).",
    "name copied from iron_anaemia so 'iron' lookups list both uses (treatment vs pregnancy prevention); 'folic acid' alias added so folic acid lookups list it too."
-  ]
+  ],
+  "pregnancy_only": true
  },
  {
   "id": "tetanus_immune_globulin_wound",

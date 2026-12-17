@@ -14,3 +14,12 @@
 - 12:00 Y7 partial (fetch limit): H093 H096 Provisional; H092 H094 H095 H097 H098 need source re-open (redo). Owner A2 decisions resent to correct agent (first went to Y7 by mistake).
 - Med round 4 needs (cumulative): oxytocin, TXA, vit K newborn, glucose/dextrose, TIG, rabies vaccine+RIG, antihistamine, honey (button battery), prednisolone, hydrocortisone, nebulised epinephrine, Ringer lactate/IV fluids, ceftriaxone, clotrimazole, nitrofurantoin/fosfomycin, doxy Lyme, pelvic infection, brucellosis/Q fever regimens, vitamins C/D/B1/niacin/iodine, methanol antidote, amitriptyline, carbamazepine, calcium, magnesium sulfate (eclampsia), insulin storage (not dose).
 - Med needs add: nystatin, dicloxacillin/flucloxacillin (mastitis), cephalexin for mastitis, erythromycin (mastitis), tetracycline eye ointment (newborn), misoprostol PREVENTION of PPH, ergometrine.
+
+## 2026-12-17 afternoon (lead)
+- R6 writers all done: H211-H252 (42 cards), all pushed. Library: 293 cards.
+- Med round 4a (27 entries) and 4b (59 entries) drafted in tools/data/staging/, NOT merged; need 2 independent vets each.
+- Calculator: new `pregnancy_only` field + `pregnant=` argument; pregnancy-only entries refuse unless pregnant=True (closes 4a issue: oxytocin/TXA-PPH/MgSO4/aspirin/calcium/iron-folic gave doses to 1- and 5-year-olds). misoprostol_pph marked in live table; the 7 round4a entries marked in staging. Test added; 24 pass.
+- 4a gaps: cetirizine, diphenhydramine, asthma/croup steroids, adult 10% glucose IV, non-dehydration shock boluses. Suggested `dose_unit` field (IU, ml/kg) - not built.
+- Owner questions added: doxy Lyme min age; amox Lyme CDC vs NICE; metronidazole PID 500 vs 400 mg; tetanus IG 250 vs 500 IU (shown both); burial distance H241.
+- To-do: rebuild homestead-tools MCP server (lost) before laptop build.
+- Site requests for next box: arrl.org fcc.gov cobra.com ohio.gov wyoextension.org wisconsin.gov maine.gov michigan.gov nols.edu tewhatuora.govt.nz health.vic.gov.au ambulance.qld.gov.au funerals.org cpw.state.co.us nrel.gov
