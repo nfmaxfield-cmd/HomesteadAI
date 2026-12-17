@@ -23,3 +23,4 @@
 - Owner questions added: doxy Lyme min age; amox Lyme CDC vs NICE; metronidazole PID 500 vs 400 mg; tetanus IG 250 vs 500 IU (shown both); burial distance H241.
 - To-do: rebuild homestead-tools MCP server (lost) before laptop build.
 - Site requests for next box: arrl.org fcc.gov cobra.com ohio.gov wyoextension.org wisconsin.gov maine.gov michigan.gov nols.edu tewhatuora.govt.nz health.vic.gov.au ambulance.qld.gov.au funerals.org cpw.state.co.us nrel.gov
+- 12:57 12-17 OWNER 'go'. Wave A launched (11 agents): med vet A on round4a / round4b1 / round4b2 (4b split into 4b1 = first 25, 4b2 = 34); S3+Y7 redo; R6 first vets V1 (H211-H224) V2 (H225-H238) V3 (H239-H252); R7 writers W1 (H253-H257) W2 (H258-H262) W3 (H263-H268) W4 (H269-H272, H797, H799, H804). CARD_BRIEF now has a HARD RULE on approved sites. Wave B ~13:45: med vet B x3, second vets of high-risk R2-R5 cards, update round. Search budget this owner message ~200 (wave A ~100).
