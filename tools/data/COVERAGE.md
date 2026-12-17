@@ -2,7 +2,7 @@
 
 Made by tools/coverage_check.py from planning/master_list.psv and cards/batch*/H*.md.
 
-Master-list rows: 806. Card files: 324. Rows with a card: 323. Rows with no card: 483. Cards with no row: 1.
+Master-list rows: 807. Card files: 324. Rows with a card: 324. Rows with no card: 483. Cards with no row: 0.
 
 Card statuses (all cards): Verified 2, Provisional 261, Unverified 61
 
@@ -10,7 +10,7 @@ Card statuses (all cards): Verified 2, Provisional 261, Unverified 61
 
 | Priority | Rows | With card | % | Verified | Provisional | Unverified |
 |---|---|---|---|---|---|---|
-| P1 | 271 | 271 | 100% | 2 | 257 | 12 |
+| P1 | 272 | 272 | 100% | 2 | 258 | 12 |
 | P2 | 389 | 52 | 13% | 0 | 3 | 49 |
 | P3 | 146 | 0 | 0% | 0 | 0 | 0 |
 
@@ -27,9 +27,9 @@ Card statuses (all cards): Verified 2, Provisional 261, Unverified 61
 | batchR7 | 23 | 0 | 23 | 0 |
 | batchR8 | 49 | 0 | 0 | 49 |
 
-## Cards with no master-list row (1)
+## Cards with no master-list row (0)
 
-- H073b (batchR2): Canning tables: fruit, tomatoes, jams and pickles
+- none
 
 ## Master-list rows with no card (483), P1 first
 
