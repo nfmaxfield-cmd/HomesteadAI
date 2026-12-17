@@ -1,0 +1,9 @@
+ID|status|claims checked|errors found|errors fixed|second|note
+H009|Provisional|40|0|0|S2 2026-12-17|All NC/IL well, boil, food, bleach numbers match; well bleach confirmed labelled by state not ranked (NC strength unstated); added CO, backfeed, well power/pressure drop, bleach PPE, septic backup, kids+mould, heat; chlorine fumes GAP
+H010|Unverified|14|0|0|S2 2026-12-17|WHO/IRC/IL numbers match; added WHO 15 m fence figure, trench collapse (NIOSH, ILO, WEDC), cement burns (OSHA 3351); Tier 3 construction still unsupported, WEDC TB34 is the Tier 1 lead for a rewrite
+H021|Provisional|30|0|0|S2 2026-12-17|ADF&G/Parks Canada/FWS/LDWF all match; added wolves, rabies (CDC), venomous snakes (NIOSH), NPS moose and spray; coyotes, hogs, indoor spray, fence specs GAP
+H029|Provisional|28|3|3|S2 2026-12-17|Root-plate quote on [6] not [2] (cite fixed, unsupported clause removed); fluorescent jacket removed; cut-low cite [4] wrong; added kickback, barber chair (UGA+Husqvarna), backfeed, heat, escape route
+H030|Provisional|30|1|1|S2 2026-12-17|'may not be eligible' found on DEC privy sheet, resolved; added quicklime heat reaction (NIOSH); methane/fire/child falls GAP
+H033|Provisional|26|2|2|S2 2026-12-17|Apron slope found (resolved); 'licensed contractor' not on ISC page (removed), dug wells may be opened; WHO 15 m fence stricter same use; WHO 15/30/100 m; flooded wellhead
+H041|Provisional|24|0|0|S2 2026-12-17|1.2 m vs 5 ft confirmed same use, stricter 1.2 m kept; OSHA fact sheet adds second source for 5 ft, 20 ft, 2 ft spoil, Type C; added air testing; rescue STOP sourced to NIOSH never-enter
+H042|Provisional|22|3|3|S2 2026-12-17|Commands match man-page SYNOPSIS and FAQ exactly; 'eventually lose' not found (dropped), LUKS2 size reworded, before-risky examples labelled; added Microsoft BitLocker backup steps and volume-key-file danger; Device Encryption GAP
