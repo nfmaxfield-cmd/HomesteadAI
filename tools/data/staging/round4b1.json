@@ -30,17 +30,17 @@
   ],
   "contraindications": [
    "Allergy to any tetracycline",
-   "Pregnancy: use amoxicillin (see amoxicillin Lyme entry); CDC says regimens may need adjusting for pregnancy"
+   "Pregnancy: MSF - avoid in the 2nd and 3rd trimester (tooth discolouration, malformation); only for severe infection where it is the most effective option. Calculator refuses this entry when pregnant: use amoxicillin (amoxicillin_lyme). CDC: regimens may need adjusting for pregnancy."
   ],
   "warnings": [
-   "Tooth staining: MSF - do not give courses longer than 21 days to children under 8. NICE does not list doxycycline under 9 (licensing); it uses amoxicillin. CDC EM table: no age limit; CDC Lyme-arthritis table (28 days): doxycycline only for children 8 and over.",
-   "Do not combine with vitamin A or oral retinoids (Medsafe, quoted in doxycycline_general).",
+   "Tooth staining / age: MSF - no courses longer than 21 days in children under 8. NICE - under 9 'limited by licensing and clinical experience' (uses amoxicillin); NICE also notes dental risk is low for courses of 28 days or less [fetch-tool summary]. CDC EM table: no age limit; CDC Lyme-arthritis table (28 days): doxycycline only from 8.",
+   "Do not combine with vitamin A or oral retinoids (Medsafe, quoted in doxycycline_general). [unverified this round: cross-reference to the live doxycycline_general entry; Medsafe page not re-opened by vetter A or B]",
    "Give iron, zinc, calcium or antacids 2 hours apart (MSF, quoted in doxycycline_general).",
    "Take with a full glass of water, sitting or standing, at least 1 hour before bed (oesophageal ulcers) (MSF).",
    "Breast-feeding: avoid if possible, or no more than 10 days if there is no alternative (MSF)."
   ],
   "seek_help": [
-   "Facial palsy, heart symptoms (palpitations, fainting), swollen joints, or meningitis signs: these are not early Lyme - get help (different treatment)."
+   "Facial palsy, heart symptoms (palpitations, fainting), or meningitis signs: these are not early Lyme - get help (different treatment). Swollen joints (Lyme arthritis): CDC 28-day course is in alternative_doses (8 and over); get help if possible."
   ],
   "sources": [
    {
@@ -65,9 +65,9 @@
     "date": "2026-12-17"
    },
    {
-    "source": "MSF Essential Drugs, Doxycycline oral (opened by vetter A)",
+    "source": "MSF Essential Drugs, Doxycycline oral",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/doxycycline-oral-16683506.html",
-    "quote": "Do not administer treatments longer than 21 days in children under 8 years (risk of discolouration of teeth). Pregnancy: avoid during the 2nd and 3rd trimester; no contra-indication for single dose treatments. Breast-feeding: avoid if possible or do not exceed 10 days of treatment if there is no alternative [fetch-tool excerpt]",
+    "quote": "Do not administer treatments longer than 21 days in children under 8 years (risk of discolouration of teeth). Pregnancy: avoid during the 2nd and 3rd trimester (risk of tooth discolouration and malformation); use only for severe infections where it is the most effective option and benefits outweigh risks; no contra-indication for single dose treatments [paraphrase]. Breast-feeding: avoid if possible or do not exceed 10 days of treatment if there is no alternative [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-17"
    },
@@ -77,26 +77,33 @@
     "quote": "Table 1: doxycycline 4.4 mg/kg per day orally, divided into 2 doses, max 100 mg per dose, 28 days, under 'Children >=8 years old'; 'Children <8 years old' rows list only amoxicillin and cefuroxime [fetch-tool excerpt]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "NICE NG95 Lyme disease, full guideline PDF (children under 9)",
+    "url": "https://www.nice.org.uk/guidance/ng95/resources/lyme-disease-pdf-1837756839877",
+    "quote": "The use of doxycycline in children under 9 years is currently limited by licensing and clinical experience. In April 2018, this use of doxycycline was off-label in children under 12 years. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
   "disagreements": [
    "OWNER DECISION 2026-11-19 (children 9-12): 'both and notate the difference', neither ranked. CDC: 2.2 mg/kg twice daily (4.4 mg/kg/day), max 100 mg per dose, 10-14 days. NICE: 5 mg/kg in 2 doses on day 1, then 2.5 mg/kg daily in 1 or 2 doses, 21 days (severe: up to 5 mg/kg daily). Difference: after day 1 NICE gives about half the CDC daily amount but for longer (21 vs 10-14 days). CDC sits in the main slot only because the calculator needs one; it is NOT ranked above NICE.",
-   "Age: CDC EM table (reviewed 27 Mar 2026) has rows 'Adults' and 'Children' only, no age limit. CDC Lyme-arthritis table (28-day course) gives doxycycline only to children 8 and over. NICE lists doxycycline from 9 (under 9: amoxicillin; doxycycline 'limited by licensing'). MSF: no course over 21 days under 8."
+   "Age (show all, owner rule 2026-12-17 13:06; no minimum age set): CDC erythema-migrans table (reviewed 27 Mar 2026) has rows 'Adults' and 'Children' only, no age limit. CDC Lyme-arthritis table (different use, 28 days) gives doxycycline only to children 8 and over. NICE lists doxycycline from 9 (under 9: amoxicillin); NICE: 'use in children under 9 is currently limited by licensing and clinical experience'; footnote: off-label under 12 (April 2018). MSF: no course over 21 days under 8 (teeth). CDC PEP flowchart: doxycycline 'safe for people of all ages, including young children'."
   ],
   "status": "Provisional",
   "alternative_doses": [
    {
-    "label": "NICE 9 to 12 years (owner: shown alongside CDC, neither ranked)",
-    "when": "children 9 to under 12, under 45 kg",
+    "label": "NICE 9 to 12 years, FROM DAY 2 (maintenance) (owner: shown alongside CDC, neither ranked)",
+    "when": "children 9 to under 12, under 45 kg, days 2 to 21",
     "dose_mg_per_kg": [
      2.5,
      2.5
     ],
-    "frequency": "day 1: 5 mg/kg in 2 divided doses (2.5 mg/kg each); then 2.5 mg/kg daily in 1 or 2 divided doses",
+    "frequency": "once daily from day 2 (NICE: 2.5 mg/kg daily in 1 or 2 divided doses - if split, each dose is half)",
     "max_single_dose_mg": null,
     "max_daily_mg": null,
-    "max_daily_mg_per_kg": null,
-    "duration": "21 days total (severe: up to 5 mg/kg daily for 21 days)",
+    "max_daily_mg_per_kg": 2.5,
+    "duration": "days 2 to 21 (21 days total including day 1)",
     "fixed_dose": null,
     "source_url": "https://www.nice.org.uk/guidance/ng95/chapter/Recommendations",
     "quote": "5 mg/kg in 2 divided doses on day 1 followed by 2.5 mg/kg daily in 1 or 2 divided doses for a total of 21 days",
@@ -107,6 +114,56 @@
     "covers_outside_main": false,
     "doses_per_day": [
      1,
+     1
+    ]
+   },
+   {
+    "label": "NICE 9 to 12 years, DAY 1 ONLY - or severe infection (owner: shown alongside CDC, neither ranked)",
+    "when": "children 9 to under 12, under 45 kg: day 1 of the course; or severe infection (all 21 days)",
+    "dose_mg_per_kg": [
+     2.5,
+     2.5
+    ],
+    "frequency": "2 divided doses a day, on day 1 only (5 mg/kg that day). Severe infection: NICE allows up to 5 mg/kg daily for 21 days; NICE prints no split for severe - the 2-dose split shown is the day-1 split (vetter adaptation)",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": 5,
+    "duration": "day 1 only; severe infection up to 21 days",
+    "fixed_dose": null,
+    "source_url": "https://www.nice.org.uk/guidance/ng95/chapter/Recommendations",
+    "quote": "5 mg/kg in 2 divided doses on day 1 followed by 2.5 mg/kg daily in 1 or 2 divided doses for a total of 21 days. For severe infections, up to 5 mg/kg daily for 21 days.",
+    "min_age_years": 9,
+    "max_age_years": 11.99,
+    "min_weight_kg": null,
+    "max_weight_kg": 45,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     2,
+     2
+    ]
+   },
+   {
+    "label": "CDC Lyme ARTHRITIS - different use (swollen joints, later Lyme), children 8 and over",
+    "when": "Lyme arthritis, children 8 years and over, under 45 kg (CDC lists no doxycycline for arthritis under 8)",
+    "dose_mg_per_kg": [
+     2.2,
+     2.2
+    ],
+    "frequency": "twice daily (4.4 mg/kg per day divided into 2 doses)",
+    "max_single_dose_mg": 100,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "28 days",
+    "fixed_dose": null,
+    "source_url": "https://www.cdc.gov/lyme/hcp/clinical-care/lyme-arthritis.html",
+    "quote": "Children >=8 years old: Doxycycline 4.4 mg/kg per day orally, divided into 2 doses; maximum 100 mg per dose; 28 days",
+    "min_age_years": 8,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": 45,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     2,
      2
     ]
    }
@@ -114,14 +171,16 @@
   "field_notes": [
    "Provisional: owner's both-and-notate decision means the two sources do not agree on the after-day-1 dose.",
    "max_weight 45: NICE 'children under 45 kg'; CDC child cap 100 mg/dose reached at 45.5 kg (writer arithmetic).",
-   "No minimum age set: CDC EM table gives no age limit (writer reading). Newborns refused: no opened source mentions newborns for Lyme. COORDINATOR/OWNER QUESTION: keep under-8 doxycycline for Lyme, or set min_age 8/9 so amoxicillin is the only answer?",
    "NICE alt doses_per_day [1,2]: upper total 5 mg/kg/day = day-1 total and NICE severe maximum.",
-   "Vetter A 2026-12-17: re-opened CDC EM, NICE Recs + PDF, MSF doxycycline; all doses match. Added CDC Lyme-arthritis age fact, MSF water/breast-feeding warnings. Under-8 age limit = owner question (not changed)."
+   "Vetter A 2026-12-17: re-opened CDC EM, NICE Recs + PDF, MSF doxycycline; all doses match. Added CDC Lyme-arthritis age fact, MSF water/breast-feeding warnings. Under-8 age limit = owner question (not changed).",
+   "No minimum age set: owner rule 2026-12-17 13:06 'show all, notate' resolves the former owner question (CDC EM no age limit; CDC arthritis 8+; NICE 9+; MSF max 21 days under 8 - all in disagreements). Newborns refused: no opened Lyme source names them.",
+   "Vetter B 2026-12-17: re-opened CDC EM, CDC arthritis, NICE Recs + PDF, MSF doxycycline, CDC PEP. Doses match. Fixed NICE day-1 wording (split alt); added arthritis alt; avoid_in_pregnancy; Provisional kept (CDC and NICE differ after day 1)."
   ],
   "doses_per_day": [
    2,
    2
-  ]
+  ],
+  "avoid_in_pregnancy": true
  },
  {
   "id": "doxycycline_lyme_adult",
@@ -151,17 +210,16 @@
   ],
   "contraindications": [
    "Allergy to any tetracycline",
-   "Pregnancy: use amoxicillin (amoxicillin_lyme_adult)"
+   "Pregnancy: MSF - avoid in the 2nd and 3rd trimester (tooth discolouration, malformation); only for severe infection where most effective. Calculator refuses when pregnant: use amoxicillin (amoxicillin_lyme_adult)."
   ],
   "warnings": [
-   "Do not combine with vitamin A or oral retinoids (Medsafe, quoted in doxycycline_general).",
+   "Do not combine with vitamin A or oral retinoids (Medsafe, quoted in doxycycline_general). [unverified this round: cross-reference to the live doxycycline_general entry; Medsafe page not re-opened by vetter A or B]",
    "Give iron, zinc, calcium or antacids 2 hours apart (MSF, quoted in doxycycline_general).",
    "Take with a full glass of water, sitting or standing, at least 1 hour before bed (oesophageal ulcers) (MSF).",
-   "Breast-feeding: avoid if possible, or no more than 10 days if there is no alternative (MSF).",
-   "Pregnancy: MSF - avoid in 2nd and 3rd trimester."
+   "Breast-feeding: avoid if possible, or no more than 10 days if there is no alternative (MSF)."
   ],
   "seek_help": [
-   "Facial palsy, heart symptoms, swollen joints, meningitis signs: get help (different treatment)."
+   "Facial palsy, heart symptoms, meningitis signs: get help (different treatment). Swollen joints (Lyme arthritis): CDC 28-day course in alternative_doses."
   ],
   "sources": [
    {
@@ -186,9 +244,16 @@
     "date": "2026-12-17"
    },
    {
-    "source": "MSF Essential Drugs, Doxycycline oral (opened by vetter A)",
+    "source": "MSF Essential Drugs, Doxycycline oral",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/doxycycline-oral-16683506.html",
-    "quote": "Do not administer treatments longer than 21 days in children under 8 years (risk of discolouration of teeth). Pregnancy: avoid during the 2nd and 3rd trimester; no contra-indication for single dose treatments. Breast-feeding: avoid if possible or do not exceed 10 days of treatment if there is no alternative [fetch-tool excerpt]",
+    "quote": "Pregnancy: avoid during the 2nd and 3rd trimester (risk of tooth discolouration and malformation); use only for severe infections where it is the most effective option and benefits outweigh risks; no contra-indication for single dose treatments [paraphrase]. Breast-feeding: avoid if possible or do not exceed 10 days if there is no alternative [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Clinical Care and Treatment of Lyme Arthritis (last reviewed 10 Dec 2026)",
+    "url": "https://www.cdc.gov/lyme/hcp/clinical-care/lyme-arthritis.html",
+    "quote": "Table 1, all rows 28 days: Adults: doxycycline 100 mg twice per day orally; amoxicillin 500 mg three times per day orally. Children >=8 years old: doxycycline 4.4 mg/kg per day orally, divided into 2 doses, max 100 mg per dose; amoxicillin 50 mg/kg per day orally, divided into 3 doses, max 500 mg per dose. Children <8 years old: amoxicillin and cefuroxime only [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -197,12 +262,37 @@
    "Dose agrees (100 mg twice daily: CDC, AAFP/IDSA, NICE). Duration differs: CDC 10-14 days, AAFP/IDSA 10 days, NICE 21 days. NICE also allows 200 mg once daily."
   ],
   "status": "Verified",
-  "alternative_doses": [],
+  "alternative_doses": [
+   {
+    "label": "CDC Lyme ARTHRITIS - different use (swollen joints, later Lyme)",
+    "when": "Lyme arthritis, 45 kg and over and adults",
+    "dose_mg_per_kg": null,
+    "frequency": "twice daily",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "28 days",
+    "fixed_dose": "100 mg twice per day orally for 28 days",
+    "source_url": "https://www.cdc.gov/lyme/hcp/clinical-care/lyme-arthritis.html",
+    "quote": "Adults: Doxycycline 100 mg, twice per day orally; 28 days",
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": 45,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     2,
+     2
+    ]
+   }
+  ],
   "field_notes": [
    "Verified on dose (3 Tier 1/2 sources agree); duration shown from each source.",
    "min_weight 45 = same boundary as child entry (chosen to meet it).",
-   "Vetter A 2026-12-17: re-opened CDC EM, AAFP 2021, NICE PDF: 100 mg twice daily matches all three; durations match."
-  ]
+   "Vetter A 2026-12-17: re-opened CDC EM, AAFP 2021, NICE PDF: 100 mg twice daily matches all three; durations match.",
+   "Vetter B 2026-12-17: re-opened CDC EM, AAFP 2021, NICE PDF, MSF: 100 mg x2 matches all; avoid_in_pregnancy set (MSF); CDC arthritis 28-day alt added."
+  ],
+  "avoid_in_pregnancy": true
  },
  {
   "id": "doxycycline_lyme_prophylaxis",
@@ -239,7 +329,8 @@
   ],
   "warnings": [
    "CDC flowchart: check doxycycline is safe for the person - allergy, pregnancy, breast-feeding (lactation). AAFP/IDSA: if the bite lacks any high-risk feature, watching is as effective as treatment.",
-   "Take with a full glass of water, sitting or standing, at least 1 hour before bed (oesophageal ulcers) (MSF)."
+   "Take with a full glass of water, sitting or standing, at least 1 hour before bed (oesophageal ulcers) (MSF).",
+   "Pregnancy: MSF - no contra-indication for single-dose treatments (MSF avoids longer courses in 2nd/3rd trimester); CDC flowchart lists pregnancy and lactation as things to consider. Both shown."
   ],
   "seek_help": [
    "Rash at the bite, fever, aches in the weeks after the bite: treat as Lyme (doxycycline_lyme)."
@@ -258,6 +349,13 @@
     "quote": "Doxycycline, 200 mg as a single dose; For children, doxycycline, 4.4 mg per kg up to 200 mg; Treatment recommended within 72 hours of tick removal; High-risk tick bites include those from an Ixodes tick in an endemic area that was attached for 36 hours or more. EM: Doxycycline, 100 mg twice daily for 10 days; Amoxicillin, 500 mg three times daily for 14 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 2,
     "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, Doxycycline oral",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/doxycycline-oral-16683506.html",
+    "quote": "Pregnancy: avoid during the 2nd and 3rd trimester (risk of tooth discolouration and malformation); use only for severe infections where it is the most effective option and benefits outweigh risks; no contra-indication for single dose treatments [paraphrase] [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
   "disagreements": [
@@ -268,7 +366,8 @@
   "field_notes": [
    "max_single 200 = AAFP 'up to 200 mg'.",
    "Newborns refused (no source names them; CDC 'any age' read as from 1 month - chosen, cautious).",
-   "Vetter A 2026-12-17: DELETED the 30-day bite-watch warning: CDC flowchart and AAFP have no such advice. Dose 4.4 mg/kg max 200 mg matches CDC + AAFP. Newborn refusal kept (writer choice; CDC says all ages)."
+   "Vetter A 2026-12-17: DELETED the 30-day bite-watch warning: CDC flowchart and AAFP have no such advice. Dose 4.4 mg/kg max 200 mg matches CDC + AAFP. Newborn refusal kept (writer choice; CDC says all ages).",
+   "Vetter B 2026-12-17: re-opened CDC PEP flowchart + AAFP 2021: 4.4 mg/kg (<45 kg, any age) max 200 mg / 200 mg adults, single dose within 72 h - matches. avoid_in_pregnancy NOT set: MSF says no contra-indication for single-dose treatment; CDC says 'consider' only."
   ],
   "doses_per_day": [
    1,
@@ -341,7 +440,8 @@
   "status": "Verified",
   "alternative_doses": [],
   "field_notes": [
-   "Vetter A 2026-12-17: 200 mg single dose matches CDC + AAFP. Pregnancy warning re-worded to what CDC and MSF print (was a cross-reference only)."
+   "Vetter A 2026-12-17: 200 mg single dose matches CDC + AAFP. Pregnancy warning re-worded to what CDC and MSF print (was a cross-reference only).",
+   "Vetter B 2026-12-17: re-opened CDC PEP flowchart + AAFP 2021: 4.4 mg/kg (<45 kg, any age) max 200 mg / 200 mg adults, single dose within 72 h - matches. avoid_in_pregnancy NOT set: MSF says no contra-indication for single-dose treatment; CDC says 'consider' only."
   ]
  },
  {
@@ -375,7 +475,7 @@
    "125 mg/5 ml and 250 mg/5 ml suspension"
   ],
   "contraindications": [
-   "Penicillin allergy"
+   "Penicillin allergy. Live vetted entry amoxicillin_mild (Medsafe 4.3): previous severe immediate allergy (anaphylaxis) to a penicillin, cephalosporin or other beta-lactam [cross-reference; not re-opened this round]"
   ],
   "warnings": [],
   "seek_help": [
@@ -402,10 +502,17 @@
     "quote": "Adults and young people 12+: doxycycline 100 mg twice per day or 200 mg once per day for 21 days; amoxicillin 1 g 3 times per day for 21 days. Children 9 to 12: doxycycline 5 mg/kg in 2 divided doses on day 1 followed by 2.5 mg/kg daily in 1 or 2 divided doses for a total of 21 days. Amoxicillin for children 33 kg and under: 30 mg/kg 3 times per day for 21 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Clinical Care and Treatment of Lyme Arthritis (last reviewed 10 Dec 2026)",
+    "url": "https://www.cdc.gov/lyme/hcp/clinical-care/lyme-arthritis.html",
+    "quote": "Table 1, all rows 28 days: Adults: doxycycline 100 mg twice per day orally; amoxicillin 500 mg three times per day orally. Children >=8 years old: doxycycline 4.4 mg/kg per day orally, divided into 2 doses, max 100 mg per dose; amoxicillin 50 mg/kg per day orally, divided into 3 doses, max 500 mg per dose. Children <8 years old: amoxicillin and cefuroxime only [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
   "disagreements": [
-   "Same disease stage: CDC 'erythema migrans' (children) vs NICE 'erythema migrans and/or non-focal symptoms' (under 12). CDC 50 mg/kg per day in 3 doses, max 500 mg per dose, 14 days; NICE 30 mg/kg 3 times per day (= 90 mg/kg/day, vetter arithmetic), 33 kg and under, 21 days, no mg cap printed. Main = CDC (lower). OWNER QUESTION open."
+   "Show all, notate (owner rule 2026-12-17 13:06, replaces the open owner question). Same disease stage: CDC 'erythema migrans' (children, any age) vs NICE 'erythema migrans and/or non-focal symptoms' (under 12). CDC 50 mg/kg per day in 3 doses, max 500 mg per dose, 14 days; NICE 30 mg/kg 3 times per day (= 90 mg/kg/day, vetter arithmetic), 33 kg and under, 21 days, no mg cap printed. Difference: NICE gives nearly twice the daily amount for 7 days longer. CDC is the lower dose and sits in the main slot; NICE in alternative_doses."
   ],
   "status": "Provisional",
   "alternative_doses": [
@@ -433,6 +540,31 @@
      3,
      3
     ]
+   },
+   {
+    "label": "CDC Lyme ARTHRITIS - different use (swollen joints, later Lyme), children any age",
+    "when": "Lyme arthritis, children (CDC rows <8 and >=8 years both list this)",
+    "dose_mg_per_kg": [
+     16.666,
+     16.666
+    ],
+    "frequency": "3 times daily (50 mg/kg per day divided into 3 doses)",
+    "max_single_dose_mg": 500,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": 50,
+    "duration": "28 days",
+    "fixed_dose": null,
+    "source_url": "https://www.cdc.gov/lyme/hcp/clinical-care/lyme-arthritis.html",
+    "quote": "Children: Amoxicillin 50 mg/kg per day orally, divided into 3 doses; maximum 500 mg per dose; 28 days",
+    "min_age_years": null,
+    "max_age_years": 17.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     3,
+     3
+    ]
    }
   ],
   "field_notes": [
@@ -440,7 +572,8 @@
    "max_age 17.99: CDC table says 'children' with no age; 18 = calculator adult age (chosen).",
    "NICE max_weight 33.01 encodes '33 kg and under' (calculator excludes weight equal to max) - writer encoding.",
    "Newborns refused: no opened Lyme source names them.",
-   "Vetter A 2026-12-17: re-opened CDC EM + NICE Recs/PDF; numbers match. NICE prints no amoxicillin row for children over 33 kg under 12 (adult 1 g x3 is 12+)."
+   "Vetter A 2026-12-17: re-opened CDC EM + NICE Recs/PDF; numbers match. NICE prints no amoxicillin row for children over 33 kg under 12 (adult 1 g x3 is 12+).",
+   "Vetter B 2026-12-17: re-opened CDC EM, CDC arthritis, NICE Recs + PDF: all numbers match. Owner question resolved by 13:06 rule (show all). CDC arthritis alt added. Provisional kept: CDC and NICE differ."
   ],
   "doses_per_day": [
    3,
@@ -474,7 +607,7 @@
    "500 mg capsule"
   ],
   "contraindications": [
-   "Penicillin allergy"
+   "Penicillin allergy. Live vetted entry amoxicillin_mild (Medsafe 4.3): previous severe immediate allergy (anaphylaxis) to a penicillin, cephalosporin or other beta-lactam [cross-reference; not re-opened this round]"
   ],
   "warnings": [
    "Pregnancy: NICE says treat with 'appropriate antibiotics for the stage of pregnancy'; CDC says regimens may need adjusting for pregnancy. Amoxicillin avoids doxycycline (MSF: avoid doxycycline in 2nd/3rd trimester)."
@@ -501,10 +634,17 @@
     "quote": "Adults and young people 12+: doxycycline 100 mg twice per day or 200 mg once per day for 21 days; amoxicillin 1 g 3 times per day for 21 days. Children 9 to 12: doxycycline 5 mg/kg in 2 divided doses on day 1 followed by 2.5 mg/kg daily in 1 or 2 divided doses for a total of 21 days. Amoxicillin for children 33 kg and under: 30 mg/kg 3 times per day for 21 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Clinical Care and Treatment of Lyme Arthritis (last reviewed 10 Dec 2026)",
+    "url": "https://www.cdc.gov/lyme/hcp/clinical-care/lyme-arthritis.html",
+    "quote": "Table 1, all rows 28 days: Adults: doxycycline 100 mg twice per day orally; amoxicillin 500 mg three times per day orally. Children >=8 years old: doxycycline 4.4 mg/kg per day orally, divided into 2 doses, max 100 mg per dose; amoxicillin 50 mg/kg per day orally, divided into 3 doses, max 500 mg per dose. Children <8 years old: amoxicillin and cefuroxime only [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
   "disagreements": [
-   "CDC and AAFP/IDSA agree: 500 mg three times daily, 14 days. NICE: 1 g three times daily, 21 days (same use; main = lower, CDC/AAFP)."
+   "CDC and AAFP/IDSA agree: 500 mg three times daily, 14 days. NICE: 1 g three times daily, 21 days (same use; both shown; CDC/AAFP lower dose in main slot, NICE in alternative_doses). CDC Lyme arthritis (different use): 500 mg x3 for 28 days."
   ],
   "status": "Verified",
   "alternative_doses": [
@@ -529,11 +669,34 @@
      3,
      3
     ]
+   },
+   {
+    "label": "CDC Lyme ARTHRITIS - different use (swollen joints, later Lyme)",
+    "when": "Lyme arthritis, adults",
+    "dose_mg_per_kg": null,
+    "frequency": "three times daily",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "28 days",
+    "fixed_dose": "500 mg three times per day orally for 28 days",
+    "source_url": "https://www.cdc.gov/lyme/hcp/clinical-care/lyme-arthritis.html",
+    "quote": "Adults: Amoxicillin 500 mg, three times per day orally; 28 days",
+    "min_age_years": 18,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     3,
+     3
+    ]
    }
   ],
   "field_notes": [
    "fixed_dose starts with 'Adults' so the calculator refuses under 18; under 18 uses amoxicillin_lyme (capped 500 mg/dose = same as adult).",
-   "Vetter A 2026-12-17: re-opened CDC, AAFP, NICE PDF; 500 mg x3 x14 d (CDC, AAFP) and NICE 1 g x3 x21 d match. NICE: pregnancy - antibiotics appropriate for the stage of pregnancy (BNF)."
+   "Vetter A 2026-12-17: re-opened CDC, AAFP, NICE PDF; 500 mg x3 x14 d (CDC, AAFP) and NICE 1 g x3 x21 d match. NICE: pregnancy - antibiotics appropriate for the stage of pregnancy (BNF).",
+   "Vetter B 2026-12-17: re-opened CDC EM, AAFP, NICE PDF (incl. 1.3.18 pregnancy 'appropriate antibiotics for the stage of pregnancy'): matches. Arthritis alt added."
   ],
   "doses_per_day": [
    3,
@@ -575,7 +738,8 @@
   "warnings": [
    "Caution in cephalosporin allergy and severe kidney disease (MSF).",
    "Do not combine with methotrexate (MSF).",
-   "Pregnancy and breast-feeding: no contra-indication (MSF)."
+   "Pregnancy and breast-feeding: no contra-indication (MSF).",
+   "May cause diarrhoea, nausea, allergic reactions, sometimes severe (MSF)."
   ],
   "seek_help": [
    "Cannot swallow, drooling, muffled voice, one-sided neck swelling: get help (abscess)."
@@ -604,7 +768,8 @@
   "field_notes": [
    "Age bands encode MSF '1 to < 6', '6 to < 12' as 5.99/11.99.",
    "Newborns refused: NICE band starts at 1 month; MSF 'under 1 year' has no lower bound (chosen, cautious).",
-   "Vetter A 2026-12-17: re-opened MSF penicillin V + NICE NG84: every band amount, frequency and duration matches."
+   "Vetter A 2026-12-17: re-opened MSF penicillin V + NICE NG84: every band amount, frequency and duration matches.",
+   "Vetter B 2026-12-17: re-opened MSF penicillin V (updated Jul 2026) + NICE NG84: all band amounts, both NICE options, 10 days / 5-10 days and NICE course-length note match. Added MSF adverse effects."
   ],
   "doses_per_day": [
    2,
@@ -646,7 +811,8 @@
   "warnings": [
    "Caution in cephalosporin allergy and severe kidney disease (MSF).",
    "Do not combine with methotrexate (MSF).",
-   "Pregnancy and breast-feeding: no contra-indication (MSF)."
+   "Pregnancy and breast-feeding: no contra-indication (MSF).",
+   "May cause diarrhoea, nausea, allergic reactions, sometimes severe (MSF)."
   ],
   "seek_help": [
    "Cannot swallow, drooling, muffled voice, one-sided neck swelling: get help (abscess)."
@@ -675,7 +841,8 @@
   "field_notes": [
    "Age bands encode MSF '1 to < 6', '6 to < 12' as 5.99/11.99.",
    "Bands by age; MSF weight bands in the text.",
-   "Vetter A 2026-12-17: re-opened MSF penicillin V + NICE NG84: every band amount, frequency and duration matches."
+   "Vetter A 2026-12-17: re-opened MSF penicillin V + NICE NG84: every band amount, frequency and duration matches.",
+   "Vetter B 2026-12-17: re-opened MSF penicillin V (updated Jul 2026) + NICE NG84: all band amounts, both NICE options, 10 days / 5-10 days and NICE course-length note match. Added MSF adverse effects."
   ],
   "doses_per_day": [
    2,
@@ -717,7 +884,8 @@
   "warnings": [
    "Caution in cephalosporin allergy and severe kidney disease (MSF).",
    "Do not combine with methotrexate (MSF).",
-   "Pregnancy and breast-feeding: no contra-indication (MSF)."
+   "Pregnancy and breast-feeding: no contra-indication (MSF).",
+   "May cause diarrhoea, nausea, allergic reactions, sometimes severe (MSF)."
   ],
   "seek_help": [
    "Cannot swallow, drooling, muffled voice, one-sided neck swelling: get help (abscess)."
@@ -746,7 +914,8 @@
   "field_notes": [
    "Age bands encode MSF '1 to < 6', '6 to < 12' as 5.99/11.99.",
    "Bands by age; MSF weight bands in the text.",
-   "Vetter A 2026-12-17: re-opened MSF penicillin V + NICE NG84: every band amount, frequency and duration matches."
+   "Vetter A 2026-12-17: re-opened MSF penicillin V + NICE NG84: every band amount, frequency and duration matches.",
+   "Vetter B 2026-12-17: re-opened MSF penicillin V (updated Jul 2026) + NICE NG84: all band amounts, both NICE options, 10 days / 5-10 days and NICE course-length note match. Added MSF adverse effects."
   ],
   "doses_per_day": [
    2,
@@ -788,7 +957,8 @@
   "warnings": [
    "Caution in cephalosporin allergy and severe kidney disease (MSF).",
    "Do not combine with methotrexate (MSF).",
-   "Pregnancy and breast-feeding: no contra-indication (MSF)."
+   "Pregnancy and breast-feeding: no contra-indication (MSF).",
+   "May cause diarrhoea, nausea, allergic reactions, sometimes severe (MSF)."
   ],
   "seek_help": [
    "Cannot swallow, drooling, muffled voice, one-sided neck swelling: get help (abscess)."
@@ -817,7 +987,8 @@
   "field_notes": [
    "Age bands encode MSF '1 to < 6', '6 to < 12' as 5.99/11.99.",
    "Bands by age; MSF weight bands in the text.",
-   "Vetter A 2026-12-17: re-opened MSF penicillin V + NICE NG84: every band amount, frequency and duration matches."
+   "Vetter A 2026-12-17: re-opened MSF penicillin V + NICE NG84: every band amount, frequency and duration matches.",
+   "Vetter B 2026-12-17: re-opened MSF penicillin V (updated Jul 2026) + NICE NG84: all band amounts, both NICE options, 10 days / 5-10 days and NICE course-length note match. Added MSF adverse effects."
   ],
   "doses_per_day": [
    2,
@@ -857,12 +1028,12 @@
   "contraindications": [
    "Kidney impairment (MSF); NICE: not first choice if eGFR under 45 (30-44 only with caution for resistant germs)",
    "G6PD deficiency (MSF)",
-   "Last month of pregnancy / at term (MSF, NICE)",
+   "Last month of pregnancy / at term (MSF: risk of haemolysis in the newborn; NICE: 'avoid at term because it may produce neonatal haemolysis')",
    "Breast-feeding: avoid in the baby's first month (MSF)",
    "Allergy to nitrofurantoin (MSF)"
   ],
   "warnings": [
-   "May cause nausea, headache, brown urine; lung and liver reactions (MSF).",
+   "May cause nausea, vomiting, headache, dizziness, brownish urine; haemolytic anaemia in G6PD deficiency; lung and liver disorders; allergic reactions (MSF).",
    "Not with antacids; doses at least 2 hours apart; take with meals (MSF).",
    "Do not use to prevent cystitis (MSF)."
   ],
@@ -887,7 +1058,8 @@
   "alternative_doses": [],
   "field_notes": [
    "Single source (NICE) -> Provisional. 0.75 mg/kg = 750 micrograms/kg.",
-   "Vetter A 2026-12-17: re-opened NICE NG109: 750 micrograms/kg four times daily, 3 days, 3 months-11 years matches. Under 3 months NICE: refer, IV antibiotics."
+   "Vetter A 2026-12-17: re-opened NICE NG109: 750 micrograms/kg four times daily, 3 days, 3 months-11 years matches. Under 3 months NICE: refer, IV antibiotics.",
+   "Vetter B 2026-12-17: re-opened NICE NG109 + MSF nitrofurantoin: all doses/durations match. Adverse-effect list completed from MSF. avoid_in_pregnancy NOT set: NICE gives a pregnancy dose (7 days), avoid only at term."
   ],
   "doses_per_day": [
    4,
@@ -924,12 +1096,12 @@
   "contraindications": [
    "Kidney impairment (MSF); NICE: not first choice if eGFR under 45 (30-44 only with caution for resistant germs)",
    "G6PD deficiency (MSF)",
-   "Last month of pregnancy / at term (MSF, NICE)",
+   "Last month of pregnancy / at term (MSF: risk of haemolysis in the newborn; NICE: 'avoid at term because it may produce neonatal haemolysis')",
    "Breast-feeding: avoid in the baby's first month (MSF)",
    "Allergy to nitrofurantoin (MSF)"
   ],
   "warnings": [
-   "May cause nausea, headache, brown urine; lung and liver reactions (MSF).",
+   "May cause nausea, vomiting, headache, dizziness, brownish urine; haemolytic anaemia in G6PD deficiency; lung and liver disorders; allergic reactions (MSF).",
    "Not with antacids; doses at least 2 hours apart; take with meals (MSF).",
    "Do not use to prevent cystitis (MSF)."
   ],
@@ -951,7 +1123,8 @@
   "alternative_doses": [],
   "field_notes": [
    "Single source (NICE). 15.99 = NICE '12 to 15 years' (under 16).",
-   "Vetter A 2026-12-17: FIX: pregnant 12-15 year olds get 7 days in NICE pregnancy table (12+); fixed_dose said 3 days only."
+   "Vetter A 2026-12-17: FIX: pregnant 12-15 year olds get 7 days in NICE pregnancy table (12+); fixed_dose said 3 days only.",
+   "Vetter B 2026-12-17: re-opened NICE NG109 + MSF nitrofurantoin: all doses/durations match. Adverse-effect list completed from MSF. avoid_in_pregnancy NOT set: NICE gives a pregnancy dose (7 days), avoid only at term."
   ]
  },
  {
@@ -984,12 +1157,12 @@
   "contraindications": [
    "Kidney impairment (MSF); NICE: not first choice if eGFR under 45 (30-44 only with caution for resistant germs)",
    "G6PD deficiency (MSF)",
-   "Last month of pregnancy / at term (MSF, NICE)",
+   "Last month of pregnancy / at term (MSF: risk of haemolysis in the newborn; NICE: 'avoid at term because it may produce neonatal haemolysis')",
    "Breast-feeding: avoid in the baby's first month (MSF)",
    "Allergy to nitrofurantoin (MSF)"
   ],
   "warnings": [
-   "May cause nausea, headache, brown urine; lung and liver reactions (MSF).",
+   "May cause nausea, vomiting, headache, dizziness, brownish urine; haemolytic anaemia in G6PD deficiency; lung and liver disorders; allergic reactions (MSF).",
    "Not with antacids; doses at least 2 hours apart; take with meals (MSF).",
    "Do not use to prevent cystitis (MSF).",
    "Men: NICE - not recommended if the prostate may be involved."
@@ -1044,7 +1217,8 @@
   ],
   "field_notes": [
    "NICE 'women 16 and over' / 'men 16 and over' -> min_age 16.",
-   "Vetter A 2026-12-17: re-opened NICE + MSF; doses match. Added NICE prostate note."
+   "Vetter A 2026-12-17: re-opened NICE + MSF; doses match. Added NICE prostate note.",
+   "Vetter B 2026-12-17: re-opened NICE NG109 + MSF nitrofurantoin: all doses/durations match. Adverse-effect list completed from MSF. avoid_in_pregnancy NOT set: NICE gives a pregnancy dose (7 days), avoid only at term."
   ],
   "doses_per_day": [
    2,
@@ -1113,7 +1287,8 @@
   "alternative_doses": [],
   "field_notes": [
    "min_age 16 from NICE; MSF gives no age. Men/children: no opened source -> calculator text says women; no child dose (refusal under 16).",
-   "Vetter A 2026-12-17: re-opened MSF + NICE: 3 g single dose, between meals/bedtime, severe renal, pregnancy/breast-feeding no CI, improve within 3 days - all match."
+   "Vetter A 2026-12-17: re-opened MSF + NICE: 3 g single dose, between meals/bedtime, severe renal, pregnancy/breast-feeding no CI, improve within 3 days - all match.",
+   "Vetter B 2026-12-17: re-opened MSF fosfomycin + NICE NG109: 3 g single dose, NICE second choice 16+ women, not in NICE pregnancy/men/children tables - matches."
   ],
   "doses_per_day": [
    1,
@@ -1176,7 +1351,8 @@
   "field_notes": [
    "Single source (MSF) -> Provisional.",
    "Newborns refused: MSF capsule table starts at 1 year/10 kg; mg/kg line names no age (chosen, cautious). Capsules cannot be split for small children - MSF table: 1-<6 y 150 mg, 6-<9 y 300 mg, 9-<13 y 450 mg 3 times daily.",
-   "Vetter A 2026-12-17: re-opened MSF clindamycin: 10-13 mg/kg (max 600 mg) x3, adult 600 mg x3, 7-10 days, capsule bands match. Colitis warning reworded to MSF's list (drafter had 'severe or bloody')."
+   "Vetter A 2026-12-17: re-opened MSF clindamycin: 10-13 mg/kg (max 600 mg) x3, adult 600 mg x3, 7-10 days, capsule bands match. Colitis warning reworded to MSF's list (drafter had 'severe or bloody').",
+   "Vetter B 2026-12-17: re-opened MSF clindamycin: 10-13 mg/kg (max 600) x3, adult 600 x3, 7-10 days, capsule table (1-<6 y 150 mg; 6-<9 y 300 mg; 9-<13 y 3x150 mg; 13+/45 kg+ 2x300 mg), CIs, liver, breast-feeding - matches."
   ],
   "doses_per_day": [
    3,
@@ -1235,7 +1411,8 @@
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
-   "Vetter A 2026-12-17: re-opened MSF clindamycin: 10-13 mg/kg (max 600 mg) x3, adult 600 mg x3, 7-10 days, capsule bands match. Colitis warning reworded to MSF's list (drafter had 'severe or bloody')."
+   "Vetter A 2026-12-17: re-opened MSF clindamycin: 10-13 mg/kg (max 600 mg) x3, adult 600 mg x3, 7-10 days, capsule bands match. Colitis warning reworded to MSF's list (drafter had 'severe or bloody').",
+   "Vetter B 2026-12-17: re-opened MSF clindamycin: 10-13 mg/kg (max 600) x3, adult 600 x3, 7-10 days, capsule table (1-<6 y 150 mg; 6-<9 y 300 mg; 9-<13 y 3x150 mg; 13+/45 kg+ 2x300 mg), CIs, liver, breast-feeding - matches."
   ],
   "doses_per_day": [
    3,
@@ -1273,7 +1450,7 @@
   "contraindications": [
    "Allergy to cephalosporins or penicillins (cross-sensitivity) (MSF)",
    "Newborns with jaundice (MSF)",
-   "Anyone receiving calcium gluconate; never mix with calcium solutions such as Ringer lactate (MSF)"
+   "Receiving calcium gluconate (MSF July 2026 page: 'patients receiving calcium gluconate'; MSF Sept 2023 copy: neonates) - risk of ceftriaxone-calcium precipitation in lungs and kidneys; never mix with calcium-containing solutions such as Ringer lactate (MSF)"
   ],
   "warnings": [
    "IM: reconstituted with lidocaine solvent - that solution must NEVER be given IV (MSF).",
@@ -1300,7 +1477,8 @@
   "field_notes": [
    "Single source (MSF) -> Provisional.",
    "0.083 = 1 month (writer arithmetic, same as live entries).",
-   "Vetter A 2026-12-17: The /en/ copy of the MSF page (stored Oct 2026) has NO neonate dose; the page at the URL now recorded (updated July 2026) prints 50-80 mg/kg (meningitis 100). URL changed. \"premature\" -> MSF \"preterm\"; MSF cefotaxime remark added."
+   "Vetter A 2026-12-17: The /en/ copy of the MSF page (stored Oct 2026) has NO neonate dose; the page at the URL now recorded (updated July 2026) prints 50-80 mg/kg (meningitis 100). URL changed. \"premature\" -> MSF \"preterm\"; MSF cefotaxime remark added.",
+   "Vetter B 2026-12-17: re-opened both MSF ceftriaxone pages (/en/ Sept 2023 and /viewport/ July 2026): doses, renal max, lidocaine never IV, pregnancy/breast-feeding no CI match. Calcium-gluconate line now shows both MSF versions. Two MSF pages = one source (same publisher)."
   ],
   "doses_per_day": [
    1,
@@ -1338,7 +1516,7 @@
   "contraindications": [
    "Allergy to cephalosporins or penicillins (cross-sensitivity) (MSF)",
    "Newborns with jaundice (MSF)",
-   "Anyone receiving calcium gluconate; never mix with calcium solutions such as Ringer lactate (MSF)"
+   "Receiving calcium gluconate (MSF July 2026 page: 'patients receiving calcium gluconate'; MSF Sept 2023 copy: neonates) - risk of ceftriaxone-calcium precipitation in lungs and kidneys; never mix with calcium-containing solutions such as Ringer lactate (MSF)"
   ],
   "warnings": [
    "IM: reconstituted with lidocaine solvent - that solution must NEVER be given IV (MSF).",
@@ -1356,6 +1534,13 @@
     "quote": "Neonate: 50 to 80 mg/kg once daily (up to 100 mg/kg for meningitis); Child 1 month and over (< 50 kg): 50 to 100 mg/kg (max. 4 g) once daily; Child 50 kg and over and adult: 1 to 2 g once daily (up to 2 g 2 times daily or 4 g once daily for meningitis; gonococcal: Child under 45 kg: 125 mg IM single dose; Child 45 kg and over and adult: 500 mg IM single dose [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, Ceftriaxone injectable (content updated July 2026; same publisher as the /en/ copy)",
+    "url": "https://medicalguidelines.msf.org/viewport/EssDr/english/ceftriaxone-injectable-16682532.html",
+    "quote": "Child 1 month and over (< 50 kg): 50 to 100 mg/kg (max. 4 g) once daily. Child 50 kg and over and adult: 1 to 2 g once daily. Cervicitis/urethritis: child < 45 kg 125 mg IM single dose; child >= 45 kg and adult 500 mg IM single dose. Patients receiving calcium gluconate: contra-indicated [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
   "disagreements": [],
@@ -1364,7 +1549,8 @@
   "field_notes": [
    "Single source (MSF) -> Provisional.",
    "0.083 = 1 month (writer arithmetic, same as live entries).",
-   "Vetter A 2026-12-17: re-opened MSF: 50-100 mg/kg (max 4 g) once daily, 1 month+ under 50 kg matches."
+   "Vetter A 2026-12-17: re-opened MSF: 50-100 mg/kg (max 4 g) once daily, 1 month+ under 50 kg matches.",
+   "Vetter B 2026-12-17: re-opened both MSF ceftriaxone pages (/en/ Sept 2023 and /viewport/ July 2026): doses, renal max, lidocaine never IV, pregnancy/breast-feeding no CI match. Calcium-gluconate line now shows both MSF versions. Two MSF pages = one source (same publisher)."
   ],
   "doses_per_day": [
    1,
@@ -1399,7 +1585,7 @@
   "contraindications": [
    "Allergy to cephalosporins or penicillins (cross-sensitivity) (MSF)",
    "Newborns with jaundice (MSF)",
-   "Anyone receiving calcium gluconate; never mix with calcium solutions such as Ringer lactate (MSF)"
+   "Receiving calcium gluconate (MSF July 2026 page: 'patients receiving calcium gluconate'; MSF Sept 2023 copy: neonates) - risk of ceftriaxone-calcium precipitation in lungs and kidneys; never mix with calcium-containing solutions such as Ringer lactate (MSF)"
   ],
   "warnings": [
    "IM: reconstituted with lidocaine solvent - that solution must NEVER be given IV (MSF).",
@@ -1417,6 +1603,13 @@
     "quote": "Neonate: 50 to 80 mg/kg once daily (up to 100 mg/kg for meningitis); Child 1 month and over (< 50 kg): 50 to 100 mg/kg (max. 4 g) once daily; Child 50 kg and over and adult: 1 to 2 g once daily (up to 2 g 2 times daily or 4 g once daily for meningitis; gonococcal: Child under 45 kg: 125 mg IM single dose; Child 45 kg and over and adult: 500 mg IM single dose [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, Ceftriaxone injectable (content updated July 2026; same publisher as the /en/ copy)",
+    "url": "https://medicalguidelines.msf.org/viewport/EssDr/english/ceftriaxone-injectable-16682532.html",
+    "quote": "Child 1 month and over (< 50 kg): 50 to 100 mg/kg (max. 4 g) once daily. Child 50 kg and over and adult: 1 to 2 g once daily. Cervicitis/urethritis: child < 45 kg 125 mg IM single dose; child >= 45 kg and adult 500 mg IM single dose. Patients receiving calcium gluconate: contra-indicated [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
   "disagreements": [],
@@ -1424,7 +1617,8 @@
   "alternative_doses": [],
   "field_notes": [
    "Single source (MSF) -> Provisional.",
-   "Vetter A 2026-12-17: FIX: MSF higher dose is for meningitis AND typhoid fever (text said meningitis only). Removed a stray 0.083 note."
+   "Vetter A 2026-12-17: FIX: MSF higher dose is for meningitis AND typhoid fever (text said meningitis only). Removed a stray 0.083 note.",
+   "Vetter B 2026-12-17: re-opened both MSF ceftriaxone pages (/en/ Sept 2023 and /viewport/ July 2026): doses, renal max, lidocaine never IV, pregnancy/breast-feeding no CI match. Calcium-gluconate line now shows both MSF versions. Two MSF pages = one source (same publisher)."
   ],
   "doses_per_day": [
    1,
@@ -1459,7 +1653,7 @@
   "contraindications": [
    "Allergy to cephalosporins or penicillins (cross-sensitivity) (MSF)",
    "Newborns with jaundice (MSF)",
-   "Anyone receiving calcium gluconate; never mix with calcium solutions such as Ringer lactate (MSF)"
+   "Receiving calcium gluconate (MSF July 2026 page: 'patients receiving calcium gluconate'; MSF Sept 2023 copy: neonates) - risk of ceftriaxone-calcium precipitation in lungs and kidneys; never mix with calcium-containing solutions such as Ringer lactate (MSF)"
   ],
   "warnings": [
    "IM: reconstituted with lidocaine solvent - that solution must NEVER be given IV (MSF).",
@@ -1476,6 +1670,13 @@
     "quote": "Neonate: 50 to 80 mg/kg once daily (up to 100 mg/kg for meningitis); Child 1 month and over (< 50 kg): 50 to 100 mg/kg (max. 4 g) once daily; Child 50 kg and over and adult: 1 to 2 g once daily (up to 2 g 2 times daily or 4 g once daily for meningitis; gonococcal: Child under 45 kg: 125 mg IM single dose; Child 45 kg and over and adult: 500 mg IM single dose [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, Ceftriaxone injectable (content updated July 2026; same publisher as the /en/ copy)",
+    "url": "https://medicalguidelines.msf.org/viewport/EssDr/english/ceftriaxone-injectable-16682532.html",
+    "quote": "Child 1 month and over (< 50 kg): 50 to 100 mg/kg (max. 4 g) once daily. Child 50 kg and over and adult: 1 to 2 g once daily. Cervicitis/urethritis: child < 45 kg 125 mg IM single dose; child >= 45 kg and adult 500 mg IM single dose. Patients receiving calcium gluconate: contra-indicated [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
   "disagreements": [],
@@ -1483,7 +1684,8 @@
   "alternative_doses": [],
   "field_notes": [
    "Single source. Newborn eye infection is a different MSF dose (50 mg/kg IM single, max 125 mg) - not entered (GAP).",
-   "Vetter A 2026-12-17: re-opened MSF: 125 mg IM (<45 kg) / 500 mg IM (45 kg+, adult) single dose matches."
+   "Vetter A 2026-12-17: re-opened MSF: 125 mg IM (<45 kg) / 500 mg IM (45 kg+, adult) single dose matches.",
+   "Vetter B 2026-12-17: re-opened both MSF ceftriaxone pages (/en/ Sept 2023 and /viewport/ July 2026): doses, renal max, lidocaine never IV, pregnancy/breast-feeding no CI match. Calcium-gluconate line now shows both MSF versions. Two MSF pages = one source (same publisher)."
   ]
  },
  {
@@ -1514,7 +1716,7 @@
   "contraindications": [
    "Allergy to cephalosporins or penicillins (cross-sensitivity) (MSF)",
    "Newborns with jaundice (MSF)",
-   "Anyone receiving calcium gluconate; never mix with calcium solutions such as Ringer lactate (MSF)"
+   "Receiving calcium gluconate (MSF July 2026 page: 'patients receiving calcium gluconate'; MSF Sept 2023 copy: neonates) - risk of ceftriaxone-calcium precipitation in lungs and kidneys; never mix with calcium-containing solutions such as Ringer lactate (MSF)"
   ],
   "warnings": [
    "IM: reconstituted with lidocaine solvent - that solution must NEVER be given IV (MSF).",
@@ -1531,13 +1733,21 @@
     "quote": "Neonate: 50 to 80 mg/kg once daily (up to 100 mg/kg for meningitis); Child 1 month and over (< 50 kg): 50 to 100 mg/kg (max. 4 g) once daily; Child 50 kg and over and adult: 1 to 2 g once daily (up to 2 g 2 times daily or 4 g once daily for meningitis; gonococcal: Child under 45 kg: 125 mg IM single dose; Child 45 kg and over and adult: 500 mg IM single dose [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, Ceftriaxone injectable (content updated July 2026; same publisher as the /en/ copy)",
+    "url": "https://medicalguidelines.msf.org/viewport/EssDr/english/ceftriaxone-injectable-16682532.html",
+    "quote": "Child 1 month and over (< 50 kg): 50 to 100 mg/kg (max. 4 g) once daily. Child 50 kg and over and adult: 1 to 2 g once daily. Cervicitis/urethritis: child < 45 kg 125 mg IM single dose; child >= 45 kg and adult 500 mg IM single dose. Patients receiving calcium gluconate: contra-indicated [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
   "disagreements": [],
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
-   "Vetter A 2026-12-17: re-opened MSF: 125 mg IM (<45 kg) / 500 mg IM (45 kg+, adult) single dose matches."
+   "Vetter A 2026-12-17: re-opened MSF: 125 mg IM (<45 kg) / 500 mg IM (45 kg+, adult) single dose matches.",
+   "Vetter B 2026-12-17: re-opened both MSF ceftriaxone pages (/en/ Sept 2023 and /viewport/ July 2026): doses, renal max, lidocaine never IV, pregnancy/breast-feeding no CI match. Calcium-gluconate line now shows both MSF versions. Two MSF pages = one source (same publisher)."
   ]
  },
  {
@@ -1568,7 +1778,7 @@
   "contraindications": [
    "Allergy to cephalosporins or penicillins (cross-sensitivity) (MSF)",
    "Newborns with jaundice (MSF)",
-   "Anyone receiving calcium gluconate; never mix with calcium solutions such as Ringer lactate (MSF)",
+   "Receiving calcium gluconate (MSF July 2026 page: 'patients receiving calcium gluconate'; MSF Sept 2023 copy: neonates) - risk of ceftriaxone-calcium precipitation in lungs and kidneys; never mix with calcium-containing solutions such as Ringer lactate (MSF)",
    "Severe penicillin allergy: HSE - do not use cephalosporins"
   ],
   "warnings": [
@@ -1576,7 +1786,8 @@
    "IM: reconstituted with lidocaine solvent - that solution must NEVER be given IV (MSF).",
    "Switch to oral treatment as soon as possible (MSF).",
    "Pregnancy and breast-feeding: no contra-indication (MSF).",
-   "MSF oral alternative: cefixime 400 mg by mouth single dose (not in this table)."
+   "MSF oral alternative: cefixime 400 mg by mouth single dose (not in this table).",
+   "HSE: the 1 g IM dose is dissolved in 3.5 mL of 1% lidocaine and must not be given IV."
   ],
   "seek_help": [
    "Pregnant (AAFP: hospital; HSE: emergency department), very ill, vomiting, high fever, or no better: MSF - reassess on day 3, return if no better after 48 h; CDC via MSD - no response in 72 h: re-evaluate, IV treatment. Get help.",
@@ -1610,6 +1821,13 @@
     "quote": "500-mg intramuscular ceftriaxone dose, followed by oral doxycycline and metronidazole for 14 days; hospitalization indicated for pregnant patients [paraphrase] [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 2,
     "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, Ceftriaxone injectable (content updated July 2026; same publisher as the /en/ copy)",
+    "url": "https://medicalguidelines.msf.org/viewport/EssDr/english/ceftriaxone-injectable-16682532.html",
+    "quote": "Child 1 month and over (< 50 kg): 50 to 100 mg/kg (max. 4 g) once daily. Child 50 kg and over and adult: 1 to 2 g once daily. Cervicitis/urethritis: child < 45 kg 125 mg IM single dose; child >= 45 kg and adult 500 mg IM single dose. Patients receiving calcium gluconate: contra-indicated [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
   "disagreements": [
@@ -1625,7 +1843,7 @@
     "max_single_dose_mg": null,
     "max_daily_mg": null,
     "max_daily_mg_per_kg": null,
-    "duration": null,
+    "duration": "single dose",
     "fixed_dose": "1 g deep IM single dose",
     "source_url": "https://assets.hse.ie/media/documents/Pelvic_inflammatory_disease_guideline.pdf",
     "quote": "1 g deep intramuscular (IM) injection, Single dose",
@@ -1638,7 +1856,9 @@
   ],
   "field_notes": [
    "fixed_dose starts with 'Adult' -> refused under 18 (no opened source gives an adolescent PID dose).",
-   "Vetter A 2026-12-17: re-opened MSF UGTI, MSD, HSE, AAFP: 500 mg IM (MSF, CDC/MSD, AAFP), HSE 1 g deep IM, CDC 1 g if >150 kg with gonorrhoea - all match. Added HSE severe-penicillin-allergy line."
+   "Vetter A 2026-12-17: re-opened MSF UGTI, MSD, HSE, AAFP: 500 mg IM (MSF, CDC/MSD, AAFP), HSE 1 g deep IM, CDC 1 g if >150 kg with gonorrhoea - all match. Added HSE severe-penicillin-allergy line.",
+   "Vetter B 2026-12-17: re-opened both MSF ceftriaxone pages (/en/ Sept 2023 and /viewport/ July 2026): doses, renal max, lidocaine never IV, pregnancy/breast-feeding no CI match. Calcium-gluconate line now shows both MSF versions. Two MSF pages = one source (same publisher).",
+   "Vetter B 2026-12-17: re-opened MSF UGTI, MSD (CDC 2021), HSE (reviewed Apr 2024), AAFP 2026: 500 mg IM (MSF, CDC, AAFP), HSE 1 g, CDC 1 g >150 kg with gonorrhoea - match. Verified kept (MSF + CDC/MSD + AAFP)."
   ]
  },
  {
@@ -1668,12 +1888,13 @@
    "100 mg tablet"
   ],
   "contraindications": [
-   "Pregnancy (HSE: contraindicated) and breast-feeding: MSF uses erythromycin instead (erythromycin_pelvic)",
+   "Pregnancy (HSE: 'doxycycline is contraindicated in pregnancy'; MSF doxycycline: avoid in 2nd/3rd trimester) and breast-feeding: MSF UGTI uses erythromycin instead (erythromycin_pelvic). Calculator refuses this entry when pregnant.",
    "Allergy to any tetracycline"
   ],
   "warnings": [
    "Pelvic infection (PID) is treated with THREE medicines together: ceftriaxone once + doxycycline + metronidazole for 14 days (MSF, CDC via MSD). Pregnant: erythromycin replaces doxycycline (MSF); AAFP: hospital care in pregnancy.",
-   "Take with a full glass of water, sitting or standing, at least 1 hour before bed (oesophageal ulcers) (MSF)."
+   "Take with a full glass of water, sitting or standing, at least 1 hour before bed (MSF); HSE: stay upright for 30 minutes after.",
+   "Iron, zinc, calcium, magnesium or antacids: MSF - 2 hours apart; HSE - at least 3 hours apart. Both shown (HSE is the longer gap)."
   ],
   "seek_help": [
    "Pregnant (AAFP: hospital; HSE: emergency department), very ill, vomiting, high fever, or no better: MSF - reassess on day 3, return if no better after 48 h; CDC via MSD - no response in 72 h: re-evaluate, IV treatment. Get help.",
@@ -1700,6 +1921,13 @@
     "quote": "Ceftriaxone 1 g deep IM single dose; doxycycline 100 mg oral every 12 hours 14 days; metronidazole 400 mg oral every 12 hours 14 days; doxycycline contraindicated in pregnancy [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, Doxycycline oral",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/doxycycline-oral-16683506.html",
+    "quote": "Pregnancy: avoid during the 2nd and 3rd trimester (risk of tooth discolouration and malformation); use only for severe infections where it is the most effective option and benefits outweigh risks; no contra-indication for single dose treatments [paraphrase]. Separate from ferrous salts, zinc, calcium carbonate and antacids by 2 hours [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
   "disagreements": [
@@ -1708,12 +1936,14 @@
   "status": "Verified",
   "alternative_doses": [],
   "field_notes": [
-   "Vetter A 2026-12-17: re-opened MSF UGTI, MSD, HSE: 100 mg twice daily 14 days matches. FIX: breast-feeding added to the contraindication (MSF uses erythromycin in pregnancy AND breast-feeding)."
+   "Vetter A 2026-12-17: re-opened MSF UGTI, MSD, HSE: 100 mg twice daily 14 days matches. FIX: breast-feeding added to the contraindication (MSF uses erythromycin in pregnancy AND breast-feeding).",
+   "Vetter B 2026-12-17: re-opened MSF UGTI, MSD, HSE: 100 mg x2 x14 d matches. avoid_in_pregnancy set (HSE contraindicated; MSF). Added HSE 30-min upright and 3-h spacing vs MSF 2 h."
   ],
   "doses_per_day": [
    2,
    2
-  ]
+  ],
+  "avoid_in_pregnancy": true
  },
  {
   "id": "metronidazole_pelvic",
@@ -1746,7 +1976,9 @@
   "warnings": [
    "Pelvic infection (PID) is treated with THREE medicines together: ceftriaxone once + doxycycline + metronidazole for 14 days (MSF, CDC via MSD). Pregnant: erythromycin replaces doxycycline (MSF); AAFP: hospital care in pregnancy.",
    "No alcohol during treatment and for 48 hours after stopping (HSE); MSF: antabuse reaction with alcohol.",
-   "Caution with oral anticoagulants (bleeding), lithium, phenytoin, ergometrine (MSF). Severe liver disease: reduce dose (MSF)."
+   "Caution with oral anticoagulants (bleeding), lithium, phenytoin, ergometrine (MSF). Severe liver disease: MSF - reduce total daily dose to one third and give once daily.",
+   "Pregnancy: no contra-indication; breast-feeding: passes into milk (baby's stomach upset). MSF for both: divide into smaller doses, avoid prolonged use.",
+   "May cause stomach upset; rarely allergic reactions, brownish urine, headache, dizziness (MSF)."
   ],
   "seek_help": [
    "Pregnant (AAFP: hospital; HSE: emergency department), very ill, vomiting, high fever, or no better: MSF - reassess on day 3, return if no better after 48 h; CDC via MSD - no response in 72 h: re-evaluate, IV treatment. Get help.",
@@ -1783,9 +2015,9 @@
    }
   ],
   "disagreements": [
-   "MSF and CDC (MSD): 500 mg twice daily 14 days. HSE: 400 mg every 12 hours 14 days. Same use. OWNER QUESTION: rule says main = stricter (400 mg, HSE single source); writer put the two agreeing sources (500 mg) as main and HSE as alternative - confirm or swap."
+   "Show all, notate (owner rule 2026-12-17 13:06, replaces the open owner question). Same use: MSF and CDC (via MSD) 500 mg twice daily 14 days; HSE Ireland 400 mg every 12 hours 14 days. Difference: HSE gives 100 mg less per dose (800 vs 1000 mg a day, vetter arithmetic), same length. 500 mg (two agreeing sources) in the main slot; HSE 400 mg in alternative_doses; neither ranked as stricter by the vetter."
   ],
-  "status": "Provisional",
+  "status": "Verified",
   "alternative_doses": [
    {
     "label": "HSE Ireland",
@@ -1807,8 +2039,8 @@
    }
   ],
   "field_notes": [
-   "Provisional until owner answers which is main.",
-   "Vetter A 2026-12-17: Alcohol warning now sourced (HSE 48 h + MSF); contraindication and cautions added from MSF metronidazole page. 500 mg x2 x14 d matches MSF UGTI + MSD (CDC 2021); HSE 400 mg x2 x14 d matches."
+   "Vetter A 2026-12-17: Alcohol warning now sourced (HSE 48 h + MSF); contraindication and cautions added from MSF metronidazole page. 500 mg x2 x14 d matches MSF UGTI + MSD (CDC 2021); HSE 400 mg x2 x14 d matches.",
+   "Vetter B 2026-12-17: re-opened MSF UGTI, MSD (CDC 2021), HSE, MSF metronidazole: 500 mg x2 x14 d (MSF, CDC) and HSE 400 mg x2 x14 d match. Status Provisional -> Verified: owner question resolved by 13:06 rule; main 500 mg has two agreeing Tier 1/2 sources of different publishers (MSF, CDC/MSD) - same basis as ceftriaxone_pelvic. HSE alt remains single-source."
   ],
   "doses_per_day": [
    2,
@@ -1866,7 +2098,8 @@
   "alternative_doses": [],
   "field_notes": [
    "Single source (MSF). Calculator mg (1 g x 2) is the twice-daily option; the 500 mg x 4 option is in the text (same 2 g/day).",
-   "Vetter A 2026-12-17: re-opened MSF UGTI: 1 g twice daily or 500 mg four times daily, 14 days; single-dose azithromycin not effective - matches."
+   "Vetter A 2026-12-17: re-opened MSF UGTI: 1 g twice daily or 500 mg four times daily, 14 days; single-dose azithromycin not effective - matches.",
+   "Vetter B 2026-12-17: re-opened MSF UGTI (Mar 2023): 1 g x2 or 500 mg x4, 14 days; single-dose azithromycin not effective - matches. Single source -> Provisional."
   ],
   "doses_per_day": [
    2,

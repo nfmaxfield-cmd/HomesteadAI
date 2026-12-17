@@ -1,0 +1,422 @@
+Vetter B calculator run, round4b1 merged onto drug_doses.json (temp copy /home/claude/scratch/vet4b1B/data), 2026-12-17
+duplicate ids with live table: []
+validate(): 0 errors []
+
+=== doxycycline_lyme (Doxycycline; Lyme disease: early, erythema migrans (bull's-eye rash) or non-focal symptoms, c)
+  newborn:        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y:             id=doxycycline_lyme status=Provisional
+    arithmetic: 2.2-2.2 mg/kg x 10 kg = 22-22 mg per dose; 22 mg x 2 doses a day = 44 mg a day
+    frequency: twice daily (4.4 mg/kg per day divided into 2 doses)
+    duration: 10-14 days (CDC); NICE 21 days
+      ALT [NICE 9 to 12 years, FROM DAY 2 (maintenance) (owner: shown alongside CDC, neither ranked)] not for this person: Not covered under age 9 years (person is 1).
+      ALT [NICE 9 to 12 years, DAY 1 ONLY - or severe infection (owner: shown alongside CDC, neither ranked)] not for this person: Not covered under age 9 years (person is 1).
+      ALT [CDC Lyme ARTHRITIS - different use (swollen joints, later Lyme), children 8 and over] not for this person: Not covered under age 8 years (person is 1).
+  5y:             id=doxycycline_lyme status=Provisional
+    arithmetic: 2.2-2.2 mg/kg x 18 kg = 39.6-39.6 mg per dose; 39.6 mg x 2 doses a day = 79.2 mg a day
+    frequency: twice daily (4.4 mg/kg per day divided into 2 doses)
+    duration: 10-14 days (CDC); NICE 21 days
+      ALT [NICE 9 to 12 years, FROM DAY 2 (maintenance) (owner: shown alongside CDC, neither ranked)] not for this person: Not covered under age 9 years (person is 5).
+      ALT [NICE 9 to 12 years, DAY 1 ONLY - or severe infection (owner: shown alongside CDC, neither ranked)] not for this person: Not covered under age 9 years (person is 5).
+      ALT [CDC Lyme ARTHRITIS - different use (swollen joints, later Lyme), children 8 and over] not for this person: Not covered under age 8 years (person is 5).
+  10y:            id=doxycycline_lyme status=Provisional
+    arithmetic: 2.2-2.2 mg/kg x 30 kg = 66-66 mg per dose; 66 mg x 2 doses a day = 132 mg a day
+    frequency: twice daily (4.4 mg/kg per day divided into 2 doses)
+    duration: 10-14 days (CDC); NICE 21 days
+      ALT [NICE 9 to 12 years, FROM DAY 2 (maintenance) (owner: shown alongside CDC, neither ranked)] 2.5-2.5 mg/kg x 30 kg = 75-75 mg per dose; daily maximum 2.5 mg/kg x 30 kg = 75 mg; 75 mg x 1 doses a day = 75 mg a day | once daily from day 2 (NICE: 2.5 mg/kg daily in 1 or 2 divided doses - if split, each dose is half) | days 2 to 21 (21 days total including day 1)
+      ALT [NICE 9 to 12 years, DAY 1 ONLY - or severe infection (owner: shown alongside CDC, neither ranked)] 2.5-2.5 mg/kg x 30 kg = 75-75 mg per dose; daily maximum 5 mg/kg x 30 kg = 150 mg; 75 mg x 2 doses a day = 150 mg a day | 2 divided doses a day, on day 1 only (5 mg/kg that day). Severe infection: NICE allows up to 5 mg/kg daily for 21 days; NICE prints no split for severe - the 2-dose split shown is the day-1 split (vetter adaptation) | day 1 only; severe infection up to 21 days
+      ALT [CDC Lyme ARTHRITIS - different use (swollen joints, later Lyme), children 8 and over] 2.2-2.2 mg/kg x 30 kg = 66-66 mg per dose; 66 mg x 2 doses a day = 132 mg a day | twice daily (4.4 mg/kg per day divided into 2 doses) | 28 days
+  15y:            REFUSED: Only covers weight under 45 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['doxycycline_lyme_adult']
+  adult:          REFUSED: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['doxycycline_lyme_adult']
+  pregnant adult: REFUSED: The sources say not to use this medicine in pregnancy (see contraindications); no vetted dose for a pregnant person here - get help or use another vetted medicine.
+
+=== doxycycline_lyme_adult (Doxycycline; Lyme disease: early, erythema migrans or non-focal symptoms, 45 kg and over and )
+  newborn:        REFUSED: Not covered under 45 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under 45 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['doxycycline_lyme']
+  5y:             REFUSED: Not covered under 45 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['doxycycline_lyme']
+  10y:            REFUSED: Not covered under 45 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['doxycycline_lyme']
+  15y:            id=doxycycline_lyme_adult status=Verified
+    arithmetic: Fixed dose (not weight-based): 45 kg and over and adults: 100 mg twice daily for 10-14 days (CDC; AAFP/IDSA 10 days; NICE 21 days, or 200 mg once daily).
+    duration: CDC 10-14 days; AAFP/IDSA 10 days; NICE 21 days
+      ALT [CDC Lyme ARTHRITIS - different use (swollen joints, later Lyme)] Fixed dose (not weight-based): 100 mg twice per day orally for 28 days | twice daily | 28 days
+  adult:          id=doxycycline_lyme_adult status=Verified
+    arithmetic: Fixed dose (not weight-based): 45 kg and over and adults: 100 mg twice daily for 10-14 days (CDC; AAFP/IDSA 10 days; NICE 21 days, or 200 mg once daily).
+    duration: CDC 10-14 days; AAFP/IDSA 10 days; NICE 21 days
+      ALT [CDC Lyme ARTHRITIS - different use (swollen joints, later Lyme)] Fixed dose (not weight-based): 100 mg twice per day orally for 28 days | twice daily | 28 days
+  pregnant adult: REFUSED: The sources say not to use this medicine in pregnancy (see contraindications); no vetted dose for a pregnant person here - get help or use another vetted medicine.
+
+=== doxycycline_lyme_prophylaxis (Doxycycline; Lyme disease prevention after a high-risk tick bite: single dose, child under 45)
+  newborn:        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y:             id=doxycycline_lyme_prophylaxis status=Verified
+    arithmetic: 4.4-4.4 mg/kg x 10 kg = 44-44 mg per dose; 44 mg x 1 doses a day = 44 mg a day
+    frequency: once (single dose)
+    duration: single dose, within 72 hours of tick removal
+  5y:             id=doxycycline_lyme_prophylaxis status=Verified
+    arithmetic: 4.4-4.4 mg/kg x 18 kg = 79.2-79.2 mg per dose; 79.2 mg x 1 doses a day = 79.2 mg a day
+    frequency: once (single dose)
+    duration: single dose, within 72 hours of tick removal
+  10y:            id=doxycycline_lyme_prophylaxis status=Verified
+    arithmetic: 4.4-4.4 mg/kg x 30 kg = 132-132 mg per dose; 132 mg x 1 doses a day = 132 mg a day
+    frequency: once (single dose)
+    duration: single dose, within 72 hours of tick removal
+  15y:            REFUSED: Only covers weight under 45 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['doxycycline_lyme_prophylaxis_adult']
+  adult:          REFUSED: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['doxycycline_lyme_prophylaxis_adult']
+  pregnant adult: REFUSED: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['doxycycline_lyme_prophylaxis_adult']
+
+=== doxycycline_lyme_prophylaxis_adult (Doxycycline; Lyme disease prevention after a high-risk tick bite: single dose, 45 kg and over)
+  newborn:        REFUSED: Not covered under 45 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under 45 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['doxycycline_lyme_prophylaxis']
+  5y:             REFUSED: Not covered under 45 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['doxycycline_lyme_prophylaxis']
+  10y:            REFUSED: Not covered under 45 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['doxycycline_lyme_prophylaxis']
+  15y:            id=doxycycline_lyme_prophylaxis_adult status=Verified
+    arithmetic: Fixed dose (not weight-based): 45 kg and over and adults: 200 mg as a single dose within 72 hours of tick removal (CDC, AAFP/IDSA).
+    duration: single dose
+  adult:          id=doxycycline_lyme_prophylaxis_adult status=Verified
+    arithmetic: Fixed dose (not weight-based): 45 kg and over and adults: 200 mg as a single dose within 72 hours of tick removal (CDC, AAFP/IDSA).
+    duration: single dose
+  pregnant adult: id=doxycycline_lyme_prophylaxis_adult status=Verified
+    arithmetic: Fixed dose (not weight-based): 45 kg and over and adults: 200 mg as a single dose within 72 hours of tick removal (CDC, AAFP/IDSA).
+    duration: single dose
+
+=== amoxicillin_lyme (Amoxicillin; Lyme disease: early, erythema migrans, child (alternative to doxycycline; first )
+  newborn:        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y:             id=amoxicillin_lyme status=Provisional
+    arithmetic: 16.67-16.67 mg/kg x 10 kg = 166.66-166.66 mg per dose; daily maximum 50 mg/kg x 10 kg = 500 mg; 166.66 mg x 3 doses a day = 499.98 mg a day
+    frequency: 3 times daily (50 mg/kg per day divided into 3 doses)
+    duration: 14 days (CDC); NICE 21 days
+      ALT [NICE children 33 kg and under] 30-30 mg/kg x 10 kg = 300-300 mg per dose; 300 mg x 3 doses a day = 900 mg a day | 3 times per day | 21 days
+      ALT [CDC Lyme ARTHRITIS - different use (swollen joints, later Lyme), children any age] 16.67-16.67 mg/kg x 10 kg = 166.66-166.66 mg per dose; daily maximum 50 mg/kg x 10 kg = 500 mg; 166.66 mg x 3 doses a day = 499.98 mg a day | 3 times daily (50 mg/kg per day divided into 3 doses) | 28 days
+  5y:             id=amoxicillin_lyme status=Provisional
+    arithmetic: 16.67-16.67 mg/kg x 18 kg = 299.99-299.99 mg per dose; daily maximum 50 mg/kg x 18 kg = 900 mg; 299.99 mg x 3 doses a day = 899.96 mg a day
+    frequency: 3 times daily (50 mg/kg per day divided into 3 doses)
+    duration: 14 days (CDC); NICE 21 days
+      ALT [NICE children 33 kg and under] 30-30 mg/kg x 18 kg = 540-540 mg per dose; 540 mg x 3 doses a day = 1620 mg a day | 3 times per day | 21 days
+      ALT [CDC Lyme ARTHRITIS - different use (swollen joints, later Lyme), children any age] 16.67-16.67 mg/kg x 18 kg = 299.99-299.99 mg per dose; daily maximum 50 mg/kg x 18 kg = 900 mg; 299.99 mg x 3 doses a day = 899.96 mg a day | 3 times daily (50 mg/kg per day divided into 3 doses) | 28 days
+  10y:            id=amoxicillin_lyme status=Provisional
+    arithmetic: 16.67-16.67 mg/kg x 30 kg = 499.98-499.98 mg per dose; daily maximum 50 mg/kg x 30 kg = 1500 mg; 499.98 mg x 3 doses a day = 1499.94 mg a day
+    frequency: 3 times daily (50 mg/kg per day divided into 3 doses)
+    duration: 14 days (CDC); NICE 21 days
+      ALT [NICE children 33 kg and under] 30-30 mg/kg x 30 kg = 900-900 mg per dose; 900 mg x 3 doses a day = 2700 mg a day | 3 times per day | 21 days
+      ALT [CDC Lyme ARTHRITIS - different use (swollen joints, later Lyme), children any age] 16.67-16.67 mg/kg x 30 kg = 499.98-499.98 mg per dose; daily maximum 50 mg/kg x 30 kg = 1500 mg; 499.98 mg x 3 doses a day = 1499.94 mg a day | 3 times daily (50 mg/kg per day divided into 3 doses) | 28 days
+  15y:            id=amoxicillin_lyme status=Provisional
+    arithmetic: 16.67-16.67 mg/kg x 50 kg = 833.3-833.3 mg per dose; capped at the maximum single dose of 500 mg; daily maximum 50 mg/kg x 50 kg = 2500 mg; 500 mg x 3 doses a day = 1500 mg a day
+    frequency: 3 times daily (50 mg/kg per day divided into 3 doses)
+    duration: 14 days (CDC); NICE 21 days
+      ALT [NICE children 33 kg and under] not for this person: Not covered above age 11.99 years (person is 15).
+      ALT [CDC Lyme ARTHRITIS - different use (swollen joints, later Lyme), children any age] 16.67-16.67 mg/kg x 50 kg = 833.3-833.3 mg per dose; capped at the maximum single dose of 500 mg; daily maximum 50 mg/kg x 50 kg = 2500 mg; 500 mg x 3 doses a day = 1500 mg a day | 3 times daily (50 mg/kg per day divided into 3 doses) | 28 days
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_lyme_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_lyme_adult']
+
+=== amoxicillin_lyme_adult (Amoxicillin; Lyme disease: early, erythema migrans, adults incl. pregnancy (alternative to do)
+  newborn:        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_lyme']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_lyme']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_lyme']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['amoxicillin_lyme']
+  adult:          id=amoxicillin_lyme_adult status=Verified
+    arithmetic: 500 mg x 3 doses a day = 1500 mg a day
+    frequency: three times daily
+    duration: 14 days (CDC, AAFP); NICE 21 days
+      ALT [NICE adults and young people 12+] Fixed dose (not weight-based): 1 g 3 times per day for 21 days | 3 times per day | 21 days
+      ALT [CDC Lyme ARTHRITIS - different use (swollen joints, later Lyme)] Fixed dose (not weight-based): 500 mg three times per day orally for 28 days | three times daily | 28 days
+  pregnant adult: id=amoxicillin_lyme_adult status=Verified
+    arithmetic: 500 mg x 3 doses a day = 1500 mg a day
+    frequency: three times daily
+    duration: 14 days (CDC, AAFP); NICE 21 days
+      ALT [NICE adults and young people 12+] Fixed dose (not weight-based): 1 g 3 times per day for 21 days | 3 times per day | 21 days
+      ALT [CDC Lyme ARTHRITIS - different use (swollen joints, later Lyme)] Fixed dose (not weight-based): 500 mg three times per day orally for 28 days | three times daily | 28 days
+
+=== penicillin_v_strep_under1 (Phenoxymethylpenicillin; strep throat (streptococcal pharyngitis) and scarlet fever: under 1 year (from 1)
+  newborn:        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered above age 0.99 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['penicillin_v_strep_1to5']
+  5y:             REFUSED: Not covered above age 0.99 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['penicillin_v_strep_1to5']
+  10y:            REFUSED: Not covered above age 0.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['penicillin_v_strep_6to11']
+  15y:            REFUSED: Not covered above age 0.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['penicillin_v_strep_12plus']
+  adult:          REFUSED: Not covered above age 0.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['penicillin_v_strep_12plus']
+  pregnant adult: REFUSED: Not covered above age 0.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['penicillin_v_strep_12plus']
+
+=== penicillin_v_strep_1to5 (Phenoxymethylpenicillin; strep throat (streptococcal pharyngitis) and scarlet fever: 1 to 5 years)
+  newborn:        REFUSED: Not covered under age 1 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=penicillin_v_strep_1to5 status=Verified
+    arithmetic: Fixed dose (not weight-based): 1 to 5 years (10 to under 21 kg): 250 mg twice daily (MSF, NICE; NICE also 125 mg four times daily).
+    frequency: twice daily
+    duration: 10 days (MSF); NICE 5 to 10 days (5 may cure symptoms; 10 more likely to clear the germ)
+  5y:             id=penicillin_v_strep_1to5 status=Verified
+    arithmetic: Fixed dose (not weight-based): 1 to 5 years (10 to under 21 kg): 250 mg twice daily (MSF, NICE; NICE also 125 mg four times daily).
+    frequency: twice daily
+    duration: 10 days (MSF); NICE 5 to 10 days (5 may cure symptoms; 10 more likely to clear the germ)
+  10y:            REFUSED: Not covered above age 5.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['penicillin_v_strep_6to11']
+  15y:            REFUSED: Not covered above age 5.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['penicillin_v_strep_12plus']
+  adult:          REFUSED: Not covered above age 5.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['penicillin_v_strep_12plus']
+  pregnant adult: REFUSED: Not covered above age 5.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['penicillin_v_strep_12plus']
+
+=== penicillin_v_strep_6to11 (Phenoxymethylpenicillin; strep throat (streptococcal pharyngitis) and scarlet fever: 6 to 11 years)
+  newborn:        REFUSED: Not covered under age 6 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 6 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['penicillin_v_strep_1to5']
+  5y:             REFUSED: Not covered under age 6 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['penicillin_v_strep_1to5']
+  10y:            id=penicillin_v_strep_6to11 status=Verified
+    arithmetic: Fixed dose (not weight-based): 6 to 11 years (21 to under 39 kg): 500 mg twice daily (MSF, NICE; NICE also 250 mg four times daily).
+    frequency: twice daily
+    duration: 10 days (MSF); NICE 5 to 10 days (5 may cure symptoms; 10 more likely to clear the germ)
+  15y:            REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['penicillin_v_strep_12plus']
+  adult:          REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['penicillin_v_strep_12plus']
+  pregnant adult: REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['penicillin_v_strep_12plus']
+
+=== penicillin_v_strep_12plus (Phenoxymethylpenicillin; strep throat (streptococcal pharyngitis) and scarlet fever: 12 years and over an)
+  newborn:        REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['penicillin_v_strep_1to5']
+  5y:             REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['penicillin_v_strep_1to5']
+  10y:            REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['penicillin_v_strep_6to11']
+  15y:            id=penicillin_v_strep_12plus status=Verified
+    arithmetic: Fixed dose (not weight-based): 12 years and over and adults (39 kg and over): 1 g twice daily (MSF, NICE; NICE also 500 mg four times daily).
+    frequency: twice daily
+    duration: 10 days (MSF); NICE 5 to 10 days (5 may cure symptoms; 10 more likely to clear the germ)
+  adult:          id=penicillin_v_strep_12plus status=Verified
+    arithmetic: Fixed dose (not weight-based): 12 years and over and adults (39 kg and over): 1 g twice daily (MSF, NICE; NICE also 500 mg four times daily).
+    frequency: twice daily
+    duration: 10 days (MSF); NICE 5 to 10 days (5 may cure symptoms; 10 more likely to clear the germ)
+  pregnant adult: id=penicillin_v_strep_12plus status=Verified
+    arithmetic: Fixed dose (not weight-based): 12 years and over and adults (39 kg and over): 1 g twice daily (MSF, NICE; NICE also 500 mg four times daily).
+    frequency: twice daily
+    duration: 10 days (MSF); NICE 5 to 10 days (5 may cure symptoms; 10 more likely to clear the germ)
+
+=== nitrofurantoin_cystitis_child (Nitrofurantoin; simple cystitis (bladder infection; no fever or back pain): child 3 months to 11)
+  newborn:        REFUSED: Not covered under age 0.25 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=nitrofurantoin_cystitis_child status=Provisional
+    arithmetic: 0.75-0.75 mg/kg x 10 kg = 7.5-7.5 mg per dose; 7.5 mg x 4 doses a day = 30 mg a day
+    frequency: four times a day
+    duration: 3 days (NICE)
+  5y:             id=nitrofurantoin_cystitis_child status=Provisional
+    arithmetic: 0.75-0.75 mg/kg x 18 kg = 13.5-13.5 mg per dose; 13.5 mg x 4 doses a day = 54 mg a day
+    frequency: four times a day
+    duration: 3 days (NICE)
+  10y:            id=nitrofurantoin_cystitis_child status=Provisional
+    arithmetic: 0.75-0.75 mg/kg x 30 kg = 22.5-22.5 mg per dose; 22.5 mg x 4 doses a day = 90 mg a day
+    frequency: four times a day
+    duration: 3 days (NICE)
+  15y:            REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['nitrofurantoin_cystitis_12to15']
+  adult:          REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['nitrofurantoin_cystitis_adult']
+  pregnant adult: REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['nitrofurantoin_cystitis_adult']
+
+=== nitrofurantoin_cystitis_12to15 (Nitrofurantoin; simple cystitis (bladder infection; no fever or back pain): 12 to 15 years)
+  newborn:        REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['nitrofurantoin_cystitis_child']
+  5y:             REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['nitrofurantoin_cystitis_child']
+  10y:            REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['nitrofurantoin_cystitis_child']
+  15y:            id=nitrofurantoin_cystitis_12to15 status=Provisional
+    arithmetic: Fixed dose (not weight-based): 12 to 15 years: 50 mg four times a day, or 100 mg modified-release twice a day, for 3 days (NICE). Pregnant (NICE pregnancy table is 12+): same dose for 7 days; avoid at term.
+    duration: 3 days; pregnancy 7 days (NICE)
+  adult:          REFUSED: Not covered above age 15.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['nitrofurantoin_cystitis_adult']
+  pregnant adult: REFUSED: Not covered above age 15.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['nitrofurantoin_cystitis_adult']
+
+=== nitrofurantoin_cystitis_adult (Nitrofurantoin; simple cystitis (bladder infection; no fever or back pain): 16 and over and adul)
+  newborn:        REFUSED: Not covered under age 16 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 16 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['nitrofurantoin_cystitis_child']
+  5y:             REFUSED: Not covered under age 16 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['nitrofurantoin_cystitis_child']
+  10y:            REFUSED: Not covered under age 16 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['nitrofurantoin_cystitis_child']
+  15y:            REFUSED: Not covered under age 16 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['nitrofurantoin_cystitis_12to15']
+  adult:          id=nitrofurantoin_cystitis_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): 16 and over: 100 mg modified-release twice a day (or 50 mg four times a day) - women 3 days; men and pregnant women 7 days (NICE). Not in the last month of pregnancy.
+    frequency: twice a day
+    duration: women 3 days; men and pregnancy 7 days (NICE); MSF 5-7 days
+      ALT [MSF adult] Fixed dose (not weight-based): 100 mg 3 times daily for 5 to 7 days | 3 times daily | 5 to 7 days
+  pregnant adult: id=nitrofurantoin_cystitis_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): 16 and over: 100 mg modified-release twice a day (or 50 mg four times a day) - women 3 days; men and pregnant women 7 days (NICE). Not in the last month of pregnancy.
+    frequency: twice a day
+    duration: women 3 days; men and pregnancy 7 days (NICE); MSF 5-7 days
+      ALT [MSF adult] Fixed dose (not weight-based): 100 mg 3 times daily for 5 to 7 days | 3 times daily | 5 to 7 days
+
+=== fosfomycin_cystitis (Fosfomycin; simple cystitis in women (bladder infection; no fever or back pain): 16 and over)
+  newborn:        REFUSED: Not covered under age 16 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 16 years (person is 1). No vetted dose covers this person; get help.
+  5y:             REFUSED: Not covered under age 16 years (person is 5). No vetted dose covers this person; get help.
+  10y:            REFUSED: Not covered under age 16 years (person is 10). No vetted dose covers this person; get help.
+  15y:            REFUSED: Not covered under age 16 years (person is 15). No vetted dose covers this person; get help.
+  adult:          id=fosfomycin_cystitis status=Verified
+    arithmetic: Fixed dose (not weight-based): Women 16 and over: 3 g as a single dose (one sachet) (MSF, NICE).
+    frequency: once (single dose)
+    duration: single dose; symptoms should improve within 3 days (MSF)
+  pregnant adult: id=fosfomycin_cystitis status=Verified
+    arithmetic: Fixed dose (not weight-based): Women 16 and over: 3 g as a single dose (one sachet) (MSF, NICE).
+    frequency: once (single dose)
+    duration: single dose; symptoms should improve within 3 days (MSF)
+
+=== clindamycin_skin (Clindamycin; skin infection (cellulitis; erysipelas) when allergic to penicillin: child under)
+  newborn:        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y:             id=clindamycin_skin status=Provisional
+    arithmetic: 10-13 mg/kg x 10 kg = 100-130 mg per dose; 130 mg x 3 doses a day = 390 mg a day
+    frequency: 3 times daily
+    duration: 7 to 10 days (MSF)
+  5y:             id=clindamycin_skin status=Provisional
+    arithmetic: 10-13 mg/kg x 18 kg = 180-234 mg per dose; 234 mg x 3 doses a day = 702 mg a day
+    frequency: 3 times daily
+    duration: 7 to 10 days (MSF)
+  10y:            id=clindamycin_skin status=Provisional
+    arithmetic: 10-13 mg/kg x 30 kg = 300-390 mg per dose; 390 mg x 3 doses a day = 1170 mg a day
+    frequency: 3 times daily
+    duration: 7 to 10 days (MSF)
+  15y:            REFUSED: Only covers weight under 45 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['clindamycin_skin_adult']
+  adult:          REFUSED: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['clindamycin_skin_adult']
+  pregnant adult: REFUSED: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['clindamycin_skin_adult']
+
+=== clindamycin_skin_adult (Clindamycin; skin infection (cellulitis; erysipelas) when allergic to penicillin: 45 kg and o)
+  newborn:        REFUSED: Not covered under 45 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under 45 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['clindamycin_skin']
+  5y:             REFUSED: Not covered under 45 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['clindamycin_skin']
+  10y:            REFUSED: Not covered under 45 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['clindamycin_skin']
+  15y:            id=clindamycin_skin_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): 45 kg and over (13 years and over) and adults: 600 mg 3 times daily for 7 to 10 days (MSF).
+    frequency: 3 times daily
+    duration: 7 to 10 days
+  adult:          id=clindamycin_skin_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): 45 kg and over (13 years and over) and adults: 600 mg 3 times daily for 7 to 10 days (MSF).
+    frequency: 3 times daily
+    duration: 7 to 10 days
+  pregnant adult: id=clindamycin_skin_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): 45 kg and over (13 years and over) and adults: 600 mg 3 times daily for 7 to 10 days (MSF).
+    frequency: 3 times daily
+    duration: 7 to 10 days
+
+=== ceftriaxone_severe_newborn (Ceftriaxone; severe bacterial infection (sepsis; meningitis; pneumonia; typhoid; shigellosis))
+  newborn:        id=ceftriaxone_severe_newborn status=Provisional
+    arithmetic: 50-80 mg/kg x 3 kg = 150-240 mg per dose; 240 mg x 1 doses a day = 240 mg a day
+    frequency: once daily
+    duration: varies by infection and response; change to oral as soon as possible (MSF)
+  1y:             REFUSED: Not covered above age 0.08 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_severe_child']
+  5y:             REFUSED: Not covered above age 0.08 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_severe_child']
+  10y:            REFUSED: Not covered above age 0.08 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_severe_child']
+  15y:            REFUSED: Not covered above age 0.08 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_severe_adult']
+  adult:          REFUSED: Not covered above age 0.08 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_severe_adult']
+  pregnant adult: REFUSED: Not covered above age 0.08 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_severe_adult']
+
+=== ceftriaxone_severe_child (Ceftriaxone; severe bacterial infection (sepsis; meningitis; pneumonia; typhoid; shigellosis))
+  newborn:        REFUSED: Not covered under age 0.08 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_severe_newborn']
+  1y:             id=ceftriaxone_severe_child status=Provisional
+    arithmetic: 50-100 mg/kg x 10 kg = 500-1000 mg per dose; 1000 mg x 1 doses a day = 1000 mg a day
+    frequency: once daily
+    duration: varies by infection and response; change to oral as soon as possible (MSF)
+  5y:             id=ceftriaxone_severe_child status=Provisional
+    arithmetic: 50-100 mg/kg x 18 kg = 900-1800 mg per dose; 1800 mg x 1 doses a day = 1800 mg a day
+    frequency: once daily
+    duration: varies by infection and response; change to oral as soon as possible (MSF)
+  10y:            id=ceftriaxone_severe_child status=Provisional
+    arithmetic: 50-100 mg/kg x 30 kg = 1500-3000 mg per dose; 3000 mg x 1 doses a day = 3000 mg a day
+    frequency: once daily
+    duration: varies by infection and response; change to oral as soon as possible (MSF)
+  15y:            REFUSED: Only covers weight under 50 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_severe_adult']
+  adult:          REFUSED: Only covers weight under 50 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_severe_adult']
+  pregnant adult: REFUSED: Only covers weight under 50 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_severe_adult']
+
+=== ceftriaxone_severe_adult (Ceftriaxone; severe bacterial infection (sepsis; meningitis; pneumonia; typhoid; shigellosis))
+  newborn:        REFUSED: Not covered under 50 kg (person is 3 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_severe_newborn']
+  1y:             REFUSED: Not covered under 50 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_severe_child']
+  5y:             REFUSED: Not covered under 50 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_severe_child']
+  10y:            REFUSED: Not covered under 50 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_severe_child']
+  15y:            id=ceftriaxone_severe_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): 50 kg and over and adults: 1 to 2 g once daily (meningitis and typhoid fever: up to 2 g twice daily or 4 g once daily) (MSF).
+    frequency: once daily
+    duration: varies by infection and response; change to oral as soon as possible (MSF)
+  adult:          id=ceftriaxone_severe_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): 50 kg and over and adults: 1 to 2 g once daily (meningitis and typhoid fever: up to 2 g twice daily or 4 g once daily) (MSF).
+    frequency: once daily
+    duration: varies by infection and response; change to oral as soon as possible (MSF)
+  pregnant adult: id=ceftriaxone_severe_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): 50 kg and over and adults: 1 to 2 g once daily (meningitis and typhoid fever: up to 2 g twice daily or 4 g once daily) (MSF).
+    frequency: once daily
+    duration: varies by infection and response; change to oral as soon as possible (MSF)
+
+=== ceftriaxone_gonorrhoea (Ceftriaxone; gonorrhoea (cervicitis; urethritis): child under 45 kg, single dose)
+  newborn:        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=ceftriaxone_gonorrhoea status=Provisional
+    arithmetic: Fixed dose (not weight-based): Child under 45 kg: 125 mg IM single dose (MSF).
+    frequency: once (single dose)
+    duration: single dose
+  5y:             id=ceftriaxone_gonorrhoea status=Provisional
+    arithmetic: Fixed dose (not weight-based): Child under 45 kg: 125 mg IM single dose (MSF).
+    frequency: once (single dose)
+    duration: single dose
+  10y:            id=ceftriaxone_gonorrhoea status=Provisional
+    arithmetic: Fixed dose (not weight-based): Child under 45 kg: 125 mg IM single dose (MSF).
+    frequency: once (single dose)
+    duration: single dose
+  15y:            REFUSED: Only covers weight under 45 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_gonorrhoea_adult']
+  adult:          REFUSED: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_gonorrhoea_adult']
+  pregnant adult: REFUSED: Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_gonorrhoea_adult']
+
+=== ceftriaxone_gonorrhoea_adult (Ceftriaxone; gonorrhoea (cervicitis; urethritis): 45 kg and over and adults, single dose)
+  newborn:        REFUSED: Not covered under 45 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under 45 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_gonorrhoea']
+  5y:             REFUSED: Not covered under 45 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_gonorrhoea']
+  10y:            REFUSED: Not covered under 45 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['ceftriaxone_gonorrhoea']
+  15y:            id=ceftriaxone_gonorrhoea_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): 45 kg and over and adults: 500 mg IM single dose (MSF).
+    frequency: once (single dose)
+    duration: single dose
+  adult:          id=ceftriaxone_gonorrhoea_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): 45 kg and over and adults: 500 mg IM single dose (MSF).
+    frequency: once (single dose)
+    duration: single dose
+  pregnant adult: id=ceftriaxone_gonorrhoea_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): 45 kg and over and adults: 500 mg IM single dose (MSF).
+    frequency: once (single dose)
+    duration: single dose
+
+=== ceftriaxone_pelvic (Ceftriaxone; pelvic infection (pelvic inflammatory disease; salpingitis): adult women, outpat)
+  newborn:        REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this person; get help.
+  5y:             REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 5). No vetted dose covers this person; get help.
+  10y:            REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this person; get help.
+  15y:            REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 15). No vetted dose covers this person; get help.
+  adult:          id=ceftriaxone_pelvic status=Verified
+    arithmetic: 500 mg x 1 doses a day = 500 mg a day
+    frequency: once (single dose)
+    duration: single dose
+      ALT [HSE Ireland] Fixed dose (not weight-based): 1 g deep IM single dose | once | single dose
+  pregnant adult: id=ceftriaxone_pelvic status=Verified
+    arithmetic: 500 mg x 1 doses a day = 500 mg a day
+    frequency: once (single dose)
+    duration: single dose
+      ALT [HSE Ireland] Fixed dose (not weight-based): 1 g deep IM single dose | once | single dose
+
+=== doxycycline_pelvic (Doxycycline; pelvic infection (pelvic inflammatory disease; salpingitis): adult women, not pr)
+  newborn:        REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this person; get help.
+  5y:             REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 5). No vetted dose covers this person; get help.
+  10y:            REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this person; get help.
+  15y:            REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 15). No vetted dose covers this person; get help.
+  adult:          id=doxycycline_pelvic status=Verified
+    arithmetic: 100 mg x 2 doses a day = 200 mg a day
+    frequency: twice daily
+    duration: 14 days
+  pregnant adult: REFUSED: The sources say not to use this medicine in pregnancy (see contraindications); no vetted dose for a pregnant person here - get help or use another vetted medicine.
+
+=== metronidazole_pelvic (Metronidazole; pelvic infection (pelvic inflammatory disease; salpingitis): adult women (part o)
+  newborn:        REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this person; get help.
+  5y:             REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 5). No vetted dose covers this person; get help.
+  10y:            REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this person; get help.
+  15y:            REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 15). No vetted dose covers this person; get help.
+  adult:          id=metronidazole_pelvic status=Verified
+    arithmetic: 500 mg x 2 doses a day = 1000 mg a day
+    frequency: twice daily
+    duration: 14 days
+      ALT [HSE Ireland] Fixed dose (not weight-based): 400 mg every 12 hours for 14 days | every 12 hours | 14 days
+  pregnant adult: id=metronidazole_pelvic status=Verified
+    arithmetic: 500 mg x 2 doses a day = 1000 mg a day
+    frequency: twice daily
+    duration: 14 days
+      ALT [HSE Ireland] Fixed dose (not weight-based): 400 mg every 12 hours for 14 days | every 12 hours | 14 days
+
+=== erythromycin_pelvic (Erythromycin; pelvic infection (pelvic inflammatory disease; salpingitis): adult women who are)
+  newborn:        REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 1). No vetted dose covers this person; get help.
+  5y:             REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 5). No vetted dose covers this person; get help.
+  10y:            REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this person; get help.
+  15y:            REFUSED: This is an adult-only fixed dose; the source gives no dose under 18 (person is 15). No vetted dose covers this person; get help.
+  adult:          id=erythromycin_pelvic status=Provisional
+    arithmetic: 1000 mg x 2 doses a day = 2000 mg a day
+    frequency: twice daily (or 500 mg four times daily)
+    duration: 14 days
+  pregnant adult: id=erythromycin_pelvic status=Provisional
+    arithmetic: 1000 mg x 2 doses a day = 2000 mg a day
+    frequency: twice daily (or 500 mg four times daily)
+    duration: 14 days
