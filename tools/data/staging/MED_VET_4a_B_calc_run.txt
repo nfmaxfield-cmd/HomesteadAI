@@ -1,0 +1,322 @@
+# round4a vetter B calculator run, 2026-12-17. Merged temp copy /home/claude/scratch/vet4aB/data (112 live + 27 staged entries). validate(): 0 errors. pytest homestead_tools: 25 passed. Calculator = repo head after pull (avoid_in_pregnancy warns, does not refuse; pregnancy_only refuses unless pregnant=True). Lines truncated for reading; mg arithmetic shown in the extra checks.
+
+=== oxytocin_pph_prevention
+  newborn 0.02y 3kg      REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  1y 10kg                REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  5y 18kg                REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  10y 30kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  14y 45kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  15y 50kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  adult 70kg             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  pregnant adult 70kg    dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': '5 to 10 IU by IM injection or slow IV injection, once, b | fixed_dose=5 to 10 IU by IM injection or slow IV injection, once, before or after the placenta is delivered (MSF, vaginal birth). W | adult_dose=5 to 10 IU IM or slow IV, once (MSF); 10 IU IM or slow IV (WHO) | id=oxytocin_pph_prevention
+  pregnant 16y 50kg      dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': '5 to 10 IU by IM injection or slow IV injection, once, b | fixed_dose=5 to 10 IU by IM injection or slow IV injection, once, before or after the placenta is delivered (MSF, vaginal birth). W | adult_dose=5 to 10 IU IM or slow IV, once (MSF); 10 IU IM or slow IV (WHO) | id=oxytocin_pph_prevention
+
+=== oxytocin_pph_treatment
+  newborn 0.02y 3kg      REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  1y 10kg                REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  5y 18kg                REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  10y 30kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  14y 45kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  15y 50kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  adult 70kg             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  pregnant adult 70kg    dose={'frequency': 'first dose once, then by drip; MSF repeats the 5-10 IU injection if needed', 'duration': 'according to cl | fixed_dose=Treatment, both sources shown: WHO: 10 IU IV (diluted, slowly over 1-2 minutes) or IM, then 20 IU in 1 litre IV over 4 h | adult_dose=10 IU IV or IM, then 20 IU/1 L IV over 4 h (WHO); 5-10 IU slow IV + 20 IU/1 L over 2 h, max 60 IU tota
+  pregnant 16y 50kg      dose={'frequency': 'first dose once, then by drip; MSF repeats the 5-10 IU injection if needed', 'duration': 'according to cl | fixed_dose=Treatment, both sources shown: WHO: 10 IU IV (diluted, slowly over 1-2 minutes) or IM, then 20 IU in 1 litre IV over 4 h | adult_dose=10 IU IV or IM, then 20 IU/1 L IV over 4 h (WHO); 5-10 IU slow IV + 20 IU/1 L over 2 h, max 60 IU tota
+
+=== tranexamic_acid_pph
+  newborn 0.02y 3kg      REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  1y 10kg                REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  5y 18kg                REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  10y 30kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  14y 45kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  15y 50kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  adult 70kg             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  pregnant adult 70kg    dose={'frequency': 'once; one repeat dose allowed (see the two rules)', 'duration': '1 or 2 doses', 'fixed_dose': '15 years a | fixed_dose=15 years and over: 1 g (1000 mg) IV. MSF: over 15 minutes, in the first litre used for fluid resuscitation or in 100 ml  | adult_dose=15 years and over: 1 g IV (both sources); second 1 g per the rules shown; maximum 2 g (MSF). Under 15:
+  pregnant 16y 50kg      dose={'frequency': 'once; one repeat dose allowed (see the two rules)', 'duration': '1 or 2 doses', 'fixed_dose': '15 years a | fixed_dose=15 years and over: 1 g (1000 mg) IV. MSF: over 15 minutes, in the first litre used for fluid resuscitation or in 100 ml  | adult_dose=15 years and over: 1 g IV (both sources); second 1 g per the rules shown; maximum 2 g (MSF). Under 15:
+
+=== tranexamic_acid_trauma_child
+  newborn 0.02y 3kg      REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg                dose={'frequency': 'once (loading dose), then a continuous drip (see fixed_dose)', 'duration': 'loading dose then up to 8 hou | fixed_dose=Loading dose 15 mg/kg (max 1 g) IV over 10 minutes, within 3 hours of the injury, then a drip. Drip: 2 mg/kg per hour ov | id=tranexamic_acid_trauma_child
+  5y 18kg                dose={'frequency': 'once (loading dose), then a continuous drip (see fixed_dose)', 'duration': 'loading dose then up to 8 hou | fixed_dose=Loading dose 15 mg/kg (max 1 g) IV over 10 minutes, within 3 hours of the injury, then a drip. Drip: 2 mg/kg per hour ov | id=tranexamic_acid_trauma_child
+  10y 30kg               dose={'frequency': 'once (loading dose), then a continuous drip (see fixed_dose)', 'duration': 'loading dose then up to 8 hou | fixed_dose=Loading dose 15 mg/kg (max 1 g) IV over 10 minutes, within 3 hours of the injury, then a drip. Drip: 2 mg/kg per hour ov | id=tranexamic_acid_trauma_child
+  14y 45kg               REFUSED: Not covered above age 11.99 years (person is 14). Another vetted entry covers this age and weight; call again 
+  15y 50kg               REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again 
+  adult 70kg             REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again 
+  pregnant adult 70kg    REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again 
+  pregnant 16y 50kg      REFUSED: Not covered above age 11.99 years (person is 16). Another vetted entry covers this age and weight; call again 
+
+=== tranexamic_acid_trauma_adult
+  newborn 0.02y 3kg      REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with
+  5y 18kg                REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with
+  10y 30kg               REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again wit
+  14y 45kg               dose={'frequency': 'once, then an 8-hour drip', 'duration': 'loading dose then 8 hours', 'fixed_dose': "12 years and over and | fixed_dose=12 years and over and adults: 1 g IV over 10 minutes (in 100 ml 0.9% sodium chloride, MSF) within 3 hours of the injury, | adult_dose=1 g IV over 10 minutes within 3 hours of injury, then 1 g IV over 8 hours | id=tranexamic_acid_trauma_
+  15y 50kg               dose={'frequency': 'once, then an 8-hour drip', 'duration': 'loading dose then 8 hours', 'fixed_dose': "12 years and over and | fixed_dose=12 years and over and adults: 1 g IV over 10 minutes (in 100 ml 0.9% sodium chloride, MSF) within 3 hours of the injury, | adult_dose=1 g IV over 10 minutes within 3 hours of injury, then 1 g IV over 8 hours | id=tranexamic_acid_trauma_
+  adult 70kg             dose={'frequency': 'once, then an 8-hour drip', 'duration': 'loading dose then 8 hours', 'fixed_dose': "12 years and over and | fixed_dose=12 years and over and adults: 1 g IV over 10 minutes (in 100 ml 0.9% sodium chloride, MSF) within 3 hours of the injury, | adult_dose=1 g IV over 10 minutes within 3 hours of injury, then 1 g IV over 8 hours | id=tranexamic_acid_trauma_
+  pregnant adult 70kg    dose={'frequency': 'once, then an 8-hour drip', 'duration': 'loading dose then 8 hours', 'fixed_dose': "12 years and over and | fixed_dose=12 years and over and adults: 1 g IV over 10 minutes (in 100 ml 0.9% sodium chloride, MSF) within 3 hours of the injury, | adult_dose=1 g IV over 10 minutes within 3 hours of injury, then 1 g IV over 8 hours | id=tranexamic_acid_trauma_
+  pregnant 16y 50kg      dose={'frequency': 'once, then an 8-hour drip', 'duration': 'loading dose then 8 hours', 'fixed_dose': "12 years and over and | fixed_dose=12 years and over and adults: 1 g IV over 10 minutes (in 100 ml 0.9% sodium chloride, MSF) within 3 hours of the injury, | adult_dose=1 g IV over 10 minutes within 3 hours of injury, then 1 g IV over 8 hours | id=tranexamic_acid_trauma_
+
+=== vitamin_k_newborn_term
+  newborn 0.02y 3kg      dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': '1 mg IM once, on the day of birth (MSF) / within the fir | fixed_dose=1 mg IM once, on the day of birth (MSF) / within the first 6 hours (CPS). | id=vitamin_k_newborn_term
+  1y 10kg                REFUSED: Not covered above age 0.08 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                REFUSED: Not covered above age 0.08 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg               REFUSED: Not covered above age 0.08 years (person is 10). No vetted dose covers this person; get help.
+  14y 45kg               REFUSED: Not covered above age 0.08 years (person is 14). No vetted dose covers this person; get help.
+  15y 50kg               REFUSED: Not covered above age 0.08 years (person is 15). No vetted dose covers this person; get help.
+  adult 70kg             REFUSED: Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult 70kg    REFUSED: Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+  pregnant 16y 50kg      REFUSED: Not covered above age 0.08 years (person is 16). No vetted dose covers this person; get help.
+
+=== vitamin_k_newborn_preterm
+  newborn 0.02y 3kg      REFUSED: Only covers weight under 1.5 kg (person is 3 kg). Another vetted entry covers this age and weight; call again 
+  1y 10kg                REFUSED: Not covered above age 0.08 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                REFUSED: Not covered above age 0.08 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg               REFUSED: Not covered above age 0.08 years (person is 10). No vetted dose covers this person; get help.
+  14y 45kg               REFUSED: Not covered above age 0.08 years (person is 14). No vetted dose covers this person; get help.
+  15y 50kg               REFUSED: Not covered above age 0.08 years (person is 15). No vetted dose covers this person; get help.
+  adult 70kg             REFUSED: Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult 70kg    REFUSED: Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+  pregnant 16y 50kg      REFUSED: Not covered above age 0.08 years (person is 16). No vetted dose covers this person; get help.
+
+=== glucose_low_sugar_newborn
+  newborn 0.02y 3kg      dose={'frequency': 'once; recheck after 30 minutes and repeat once if still low (MSF)', 'duration': 'until sugar stays normal | fixed_dose=Glucose 10%: 2 ml per kg IV, slowly (MSF: over 2-3 minutes; Merck: over 10 minutes). No IV: 5 ml per kg of glucose 10% b | id=glucose_low_sugar_newborn
+  1y 10kg                REFUSED: Not covered above age 0.08 years (person is 1). Another vetted entry covers this age and weight; call again wi
+  5y 18kg                REFUSED: Not covered above age 0.08 years (person is 5). Another vetted entry covers this age and weight; call again wi
+  10y 30kg               REFUSED: Not covered above age 0.08 years (person is 10). Another vetted entry covers this age and weight; call again w
+  14y 45kg               REFUSED: Not covered above age 0.08 years (person is 14). Another vetted entry covers this age and weight; call again w
+  15y 50kg               REFUSED: Not covered above age 0.08 years (person is 15). Another vetted entry covers this age and weight; call again w
+  adult 70kg             REFUSED: Not covered above age 0.08 years (person is 30). Another vetted entry covers this age and weight; call again w
+  pregnant adult 70kg    REFUSED: Not covered above age 0.08 years (person is 30). Another vetted entry covers this age and weight; call again w
+  pregnant 16y 50kg      REFUSED: Not covered above age 0.08 years (person is 16). Another vetted entry covers this age and weight; call again w
+
+=== glucose_low_sugar_child
+  newborn 0.02y 3kg      REFUSED: Not covered under age 0.08 years (person is 0.02). Another vetted entry covers this age and weight; call again
+  1y 10kg                dose={'frequency': 'once; recheck after 15 minutes and repeat if still low (MSF)', 'duration': 'until sugar is normal and the | fixed_dose=Awake and able to swallow: 1 teaspoon of sugar in a few ml of water, or 50 ml of fruit juice, or milk, or 10 ml per kg o | id=glucose_low_sugar_child
+  5y 18kg                dose={'frequency': 'once; recheck after 15 minutes and repeat if still low (MSF)', 'duration': 'until sugar is normal and the | fixed_dose=Awake and able to swallow: 1 teaspoon of sugar in a few ml of water, or 50 ml of fruit juice, or milk, or 10 ml per kg o | id=glucose_low_sugar_child
+  10y 30kg               dose={'frequency': 'once; recheck after 15 minutes and repeat if still low (MSF)', 'duration': 'until sugar is normal and the | fixed_dose=Awake and able to swallow: 1 teaspoon of sugar in a few ml of water, or 50 ml of fruit juice, or milk, or 10 ml per kg o | id=glucose_low_sugar_child
+  14y 45kg               REFUSED: Not covered above age 11.99 years (person is 14). Another vetted entry covers this age and weight; call again 
+  15y 50kg               REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again 
+  adult 70kg             REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again 
+  pregnant adult 70kg    REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again 
+  pregnant 16y 50kg      REFUSED: Not covered above age 11.99 years (person is 16). Another vetted entry covers this age and weight; call again 
+
+=== glucose_low_sugar_adult
+  newborn 0.02y 3kg      REFUSED: Not covered under age 12 years (person is 0.02). Another vetted entry covers this age and weight; call again w
+  1y 10kg                REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with
+  5y 18kg                REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with
+  10y 30kg               REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again wit
+  14y 45kg               dose={'frequency': 'once; recheck after 15 minutes and repeat if still low (MSF)', 'duration': 'until sugar is normal and the | fixed_dose=Awake and able to swallow: 15 to 20 g of sugar (3 or 4 cubes) or sugar water, fruit juice, soda (MSF). Drowsy, unconscio | adult_dose=15-20 g sugar by mouth; or glucose 50% 1 ml/kg slow IV (MSF) | id=glucose_low_sugar_adult
+  15y 50kg               dose={'frequency': 'once; recheck after 15 minutes and repeat if still low (MSF)', 'duration': 'until sugar is normal and the | fixed_dose=Awake and able to swallow: 15 to 20 g of sugar (3 or 4 cubes) or sugar water, fruit juice, soda (MSF). Drowsy, unconscio | adult_dose=15-20 g sugar by mouth; or glucose 50% 1 ml/kg slow IV (MSF) | id=glucose_low_sugar_adult
+  adult 70kg             dose={'frequency': 'once; recheck after 15 minutes and repeat if still low (MSF)', 'duration': 'until sugar is normal and the | fixed_dose=Awake and able to swallow: 15 to 20 g of sugar (3 or 4 cubes) or sugar water, fruit juice, soda (MSF). Drowsy, unconscio | adult_dose=15-20 g sugar by mouth; or glucose 50% 1 ml/kg slow IV (MSF) | id=glucose_low_sugar_adult
+  pregnant adult 70kg    dose={'frequency': 'once; recheck after 15 minutes and repeat if still low (MSF)', 'duration': 'until sugar is normal and the | fixed_dose=Awake and able to swallow: 15 to 20 g of sugar (3 or 4 cubes) or sugar water, fruit juice, soda (MSF). Drowsy, unconscio | adult_dose=15-20 g sugar by mouth; or glucose 50% 1 ml/kg slow IV (MSF) | id=glucose_low_sugar_adult
+  pregnant 16y 50kg      dose={'frequency': 'once; recheck after 15 minutes and repeat if still low (MSF)', 'duration': 'until sugar is normal and the | fixed_dose=Awake and able to swallow: 15 to 20 g of sugar (3 or 4 cubes) or sugar water, fruit juice, soda (MSF). Drowsy, unconscio | adult_dose=15-20 g sugar by mouth; or glucose 50% 1 ml/kg slow IV (MSF) | id=glucose_low_sugar_adult
+
+=== magnesium_sulfate_eclampsia
+  newborn 0.02y 3kg      REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  1y 10kg                REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  5y 18kg                REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  10y 30kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  14y 45kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  15y 50kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  adult 70kg             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  pregnant adult 70kg    dose={'frequency': 'loading dose then a continuous drip (or IM every 4 hours)', 'duration': '24 hours after the birth or the  | fixed_dose=IV regimen (MSF and NICE): loading 4 g IV in 100 ml 0.9% sodium chloride over 15 to 20 minutes (MSF; NICE: over 5 to 15  | adult_dose=4 g IV loading, then 1 g/hour IV for 24 h (MSF, NICE); IM option 4 g IV + 10 g IM, then 5 g IM every 4
+  pregnant 16y 50kg      dose={'frequency': 'loading dose then a continuous drip (or IM every 4 hours)', 'duration': '24 hours after the birth or the  | fixed_dose=IV regimen (MSF and NICE): loading 4 g IV in 100 ml 0.9% sodium chloride over 15 to 20 minutes (MSF; NICE: over 5 to 15  | adult_dose=4 g IV loading, then 1 g/hour IV for 24 h (MSF, NICE); IM option 4 g IV + 10 g IM, then 5 g IM every 4
+
+=== aspirin_preeclampsia_prevention
+  newborn 0.02y 3kg      REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  1y 10kg                REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  5y 18kg                REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  10y 30kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  14y 45kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  15y 50kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  adult 70kg             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  pregnant adult 70kg    dose={'frequency': 'once a day', 'duration': '12 weeks to 36 weeks (MSF) or until the birth (NICE)', 'fixed_dose': '75 to 150 | fixed_dose=75 to 150 mg by mouth once a day, from 12 weeks of pregnancy. MSF: until 36 weeks, stopping 5 to 10 days before the expe | adult_dose=75 to 150 mg once daily from 12 weeks (MSF, NICE) | id=aspirin_preeclampsia_prevention
+  pregnant 16y 50kg      dose={'frequency': 'once a day', 'duration': '12 weeks to 36 weeks (MSF) or until the birth (NICE)', 'fixed_dose': '75 to 150 | fixed_dose=75 to 150 mg by mouth once a day, from 12 weeks of pregnancy. MSF: until 36 weeks, stopping 5 to 10 days before the expe | adult_dose=75 to 150 mg once daily from 12 weeks (MSF, NICE) | id=aspirin_preeclampsia_prevention
+
+=== calcium_preeclampsia_prevention
+  newborn 0.02y 3kg      REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  1y 10kg                REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  5y 18kg                REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  10y 30kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  14y 45kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  15y 50kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  adult 70kg             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  pregnant adult 70kg    dose={'frequency': 'daily', 'duration': 'during pregnancy (start: BJOG review says trials began at 20 weeks)', 'fixed_dose':  | fixed_dose=1.5 g to 2.0 g of ELEMENTAL calcium by mouth per day (WHO). Trials behind it started from 20 weeks of pregnancy (BJOG re | adult_dose=1.5-2.0 g elemental calcium daily (WHO) | id=calcium_preeclampsia_prevention
+  pregnant 16y 50kg      dose={'frequency': 'daily', 'duration': 'during pregnancy (start: BJOG review says trials began at 20 weeks)', 'fixed_dose':  | fixed_dose=1.5 g to 2.0 g of ELEMENTAL calcium by mouth per day (WHO). Trials behind it started from 20 weeks of pregnancy (BJOG re | adult_dose=1.5-2.0 g elemental calcium daily (WHO) | id=calcium_preeclampsia_prevention
+
+=== iron_folic_acid_pregnancy
+  newborn 0.02y 3kg      REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  1y 10kg                REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  5y 18kg                REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  10y 30kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  14y 45kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  15y 50kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  adult 70kg             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  pregnant adult 70kg    dose={'frequency': 'once a day', 'duration': "throughout pregnancy (MSF: 'during risk period (pregnancy...)')", 'fixed_dose': | fixed_dose=30 mg to 60 mg ELEMENTAL iron plus 400 micrograms (0.4 mg) folic acid, by mouth, once a day through pregnancy (WHO). Sta | adult_dose=30-60 mg elemental iron + 400 mcg folic acid daily (WHO) | id=iron_folic_acid_pregnancy
+  pregnant 16y 50kg      dose={'frequency': 'once a day', 'duration': "throughout pregnancy (MSF: 'during risk period (pregnancy...)')", 'fixed_dose': | fixed_dose=30 mg to 60 mg ELEMENTAL iron plus 400 micrograms (0.4 mg) folic acid, by mouth, once a day through pregnancy (WHO). Sta | adult_dose=30-60 mg elemental iron + 400 mcg folic acid daily (WHO) | id=iron_folic_acid_pregnancy
+
+=== tetanus_immune_globulin_wound
+  newborn 0.02y 3kg      dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': 'OWNER DECISION 2026-11-19 - both shown, neither ranked:  | fixed_dose=OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; MSF; WHO; Alberta Health Servic | adult_dose=250 IU IM (CDC, MSF, WHO, Alberta Health Services); 500 IU if more than 24 hours since injury (MSF) or
+  1y 10kg                dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': 'OWNER DECISION 2026-11-19 - both shown, neither ranked:  | fixed_dose=OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; MSF; WHO; Alberta Health Servic | adult_dose=250 IU IM (CDC, MSF, WHO, Alberta Health Services); 500 IU if more than 24 hours since injury (MSF) or
+  5y 18kg                dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': 'OWNER DECISION 2026-11-19 - both shown, neither ranked:  | fixed_dose=OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; MSF; WHO; Alberta Health Servic | adult_dose=250 IU IM (CDC, MSF, WHO, Alberta Health Services); 500 IU if more than 24 hours since injury (MSF) or
+  10y 30kg               dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': 'OWNER DECISION 2026-11-19 - both shown, neither ranked:  | fixed_dose=OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; MSF; WHO; Alberta Health Servic | adult_dose=250 IU IM (CDC, MSF, WHO, Alberta Health Services); 500 IU if more than 24 hours since injury (MSF) or
+  14y 45kg               dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': 'OWNER DECISION 2026-11-19 - both shown, neither ranked:  | fixed_dose=OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; MSF; WHO; Alberta Health Servic | adult_dose=250 IU IM (CDC, MSF, WHO, Alberta Health Services); 500 IU if more than 24 hours since injury (MSF) or
+  15y 50kg               dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': 'OWNER DECISION 2026-11-19 - both shown, neither ranked:  | fixed_dose=OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; MSF; WHO; Alberta Health Servic | adult_dose=250 IU IM (CDC, MSF, WHO, Alberta Health Services); 500 IU if more than 24 hours since injury (MSF) or
+  adult 70kg             dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': 'OWNER DECISION 2026-11-19 - both shown, neither ranked:  | fixed_dose=OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; MSF; WHO; Alberta Health Servic | adult_dose=250 IU IM (CDC, MSF, WHO, Alberta Health Services); 500 IU if more than 24 hours since injury (MSF) or
+  pregnant adult 70kg    dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': 'OWNER DECISION 2026-11-19 - both shown, neither ranked:  | fixed_dose=OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; MSF; WHO; Alberta Health Servic | adult_dose=250 IU IM (CDC, MSF, WHO, Alberta Health Services); 500 IU if more than 24 hours since injury (MSF) or
+  pregnant 16y 50kg      dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': 'OWNER DECISION 2026-11-19 - both shown, neither ranked:  | fixed_dose=OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; MSF; WHO; Alberta Health Servic | adult_dose=250 IU IM (CDC, MSF, WHO, Alberta Health Services); 500 IU if more than 24 hours since injury (MSF) or
+
+=== tetanus_immune_globulin_treatment
+  newborn 0.02y 3kg      dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': '500 IU IM, single dose, injected into 2 different sites  | fixed_dose=500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same for newborn, child and adult  | adult_dose=500 IU IM single dose (MSF, CDC) | id=tetanus_immune_globulin_treatment
+  1y 10kg                dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': '500 IU IM, single dose, injected into 2 different sites  | fixed_dose=500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same for newborn, child and adult  | adult_dose=500 IU IM single dose (MSF, CDC) | id=tetanus_immune_globulin_treatment
+  5y 18kg                dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': '500 IU IM, single dose, injected into 2 different sites  | fixed_dose=500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same for newborn, child and adult  | adult_dose=500 IU IM single dose (MSF, CDC) | id=tetanus_immune_globulin_treatment
+  10y 30kg               dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': '500 IU IM, single dose, injected into 2 different sites  | fixed_dose=500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same for newborn, child and adult  | adult_dose=500 IU IM single dose (MSF, CDC) | id=tetanus_immune_globulin_treatment
+  14y 45kg               dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': '500 IU IM, single dose, injected into 2 different sites  | fixed_dose=500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same for newborn, child and adult  | adult_dose=500 IU IM single dose (MSF, CDC) | id=tetanus_immune_globulin_treatment
+  15y 50kg               dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': '500 IU IM, single dose, injected into 2 different sites  | fixed_dose=500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same for newborn, child and adult  | adult_dose=500 IU IM single dose (MSF, CDC) | id=tetanus_immune_globulin_treatment
+  adult 70kg             dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': '500 IU IM, single dose, injected into 2 different sites  | fixed_dose=500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same for newborn, child and adult  | adult_dose=500 IU IM single dose (MSF, CDC) | id=tetanus_immune_globulin_treatment
+  pregnant adult 70kg    dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': '500 IU IM, single dose, injected into 2 different sites  | fixed_dose=500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same for newborn, child and adult  | adult_dose=500 IU IM single dose (MSF, CDC) | id=tetanus_immune_globulin_treatment
+  pregnant 16y 50kg      dose={'frequency': 'once', 'duration': 'single dose', 'fixed_dose': '500 IU IM, single dose, injected into 2 different sites  | fixed_dose=500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same for newborn, child and adult  | adult_dose=500 IU IM single dose (MSF, CDC) | id=tetanus_immune_globulin_treatment
+
+=== rabies_vaccine_pep
+  newborn 0.02y 3kg      dose={'frequency': 'days 0, 3, 7 and 14', 'duration': '4 doses over 14 days', 'fixed_dose': 'Never vaccinated: 1 dose IM on d | fixed_dose=Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the deltoid; for children the front-out | id=rabies_vaccine_pep
+  1y 10kg                dose={'frequency': 'days 0, 3, 7 and 14', 'duration': '4 doses over 14 days', 'fixed_dose': 'Never vaccinated: 1 dose IM on d | fixed_dose=Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the deltoid; for children the front-out | id=rabies_vaccine_pep
+  5y 18kg                dose={'frequency': 'days 0, 3, 7 and 14', 'duration': '4 doses over 14 days', 'fixed_dose': 'Never vaccinated: 1 dose IM on d | fixed_dose=Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the deltoid; for children the front-out | id=rabies_vaccine_pep
+  10y 30kg               dose={'frequency': 'days 0, 3, 7 and 14', 'duration': '4 doses over 14 days', 'fixed_dose': 'Never vaccinated: 1 dose IM on d | fixed_dose=Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the deltoid; for children the front-out | id=rabies_vaccine_pep
+  14y 45kg               dose={'frequency': 'days 0, 3, 7 and 14', 'duration': '4 doses over 14 days', 'fixed_dose': 'Never vaccinated: 1 dose IM on d | fixed_dose=Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the deltoid; for children the front-out | id=rabies_vaccine_pep
+  15y 50kg               dose={'frequency': 'days 0, 3, 7 and 14', 'duration': '4 doses over 14 days', 'fixed_dose': 'Never vaccinated: 1 dose IM on d | fixed_dose=Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the deltoid; for children the front-out | id=rabies_vaccine_pep
+  adult 70kg             dose={'frequency': 'days 0, 3, 7 and 14', 'duration': '4 doses over 14 days', 'fixed_dose': 'Never vaccinated: 1 dose IM on d | fixed_dose=Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the deltoid; for children the front-out | id=rabies_vaccine_pep
+  pregnant adult 70kg    dose={'frequency': 'days 0, 3, 7 and 14', 'duration': '4 doses over 14 days', 'fixed_dose': 'Never vaccinated: 1 dose IM on d | fixed_dose=Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the deltoid; for children the front-out | id=rabies_vaccine_pep
+  pregnant 16y 50kg      dose={'frequency': 'days 0, 3, 7 and 14', 'duration': '4 doses over 14 days', 'fixed_dose': 'Never vaccinated: 1 dose IM on d | fixed_dose=Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the deltoid; for children the front-out | id=rabies_vaccine_pep
+
+=== rabies_immune_globulin
+  newborn 0.02y 3kg      dose={'frequency': 'once', 'duration': 'single dose (day 0 to day 7)', 'fixed_dose': 'Human rabies immune globulin (HRIG): 20 | fixed_dose=Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the first vaccine dose (CDC, MSF). In | adult_dose=20 IU/kg once (CDC, MSF) | id=rabies_immune_globulin
+  1y 10kg                dose={'frequency': 'once', 'duration': 'single dose (day 0 to day 7)', 'fixed_dose': 'Human rabies immune globulin (HRIG): 20 | fixed_dose=Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the first vaccine dose (CDC, MSF). In | adult_dose=20 IU/kg once (CDC, MSF) | id=rabies_immune_globulin
+  5y 18kg                dose={'frequency': 'once', 'duration': 'single dose (day 0 to day 7)', 'fixed_dose': 'Human rabies immune globulin (HRIG): 20 | fixed_dose=Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the first vaccine dose (CDC, MSF). In | adult_dose=20 IU/kg once (CDC, MSF) | id=rabies_immune_globulin
+  10y 30kg               dose={'frequency': 'once', 'duration': 'single dose (day 0 to day 7)', 'fixed_dose': 'Human rabies immune globulin (HRIG): 20 | fixed_dose=Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the first vaccine dose (CDC, MSF). In | adult_dose=20 IU/kg once (CDC, MSF) | id=rabies_immune_globulin
+  14y 45kg               dose={'frequency': 'once', 'duration': 'single dose (day 0 to day 7)', 'fixed_dose': 'Human rabies immune globulin (HRIG): 20 | fixed_dose=Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the first vaccine dose (CDC, MSF). In | adult_dose=20 IU/kg once (CDC, MSF) | id=rabies_immune_globulin
+  15y 50kg               dose={'frequency': 'once', 'duration': 'single dose (day 0 to day 7)', 'fixed_dose': 'Human rabies immune globulin (HRIG): 20 | fixed_dose=Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the first vaccine dose (CDC, MSF). In | adult_dose=20 IU/kg once (CDC, MSF) | id=rabies_immune_globulin
+  adult 70kg             dose={'frequency': 'once', 'duration': 'single dose (day 0 to day 7)', 'fixed_dose': 'Human rabies immune globulin (HRIG): 20 | fixed_dose=Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the first vaccine dose (CDC, MSF). In | adult_dose=20 IU/kg once (CDC, MSF) | id=rabies_immune_globulin
+  pregnant adult 70kg    dose={'frequency': 'once', 'duration': 'single dose (day 0 to day 7)', 'fixed_dose': 'Human rabies immune globulin (HRIG): 20 | fixed_dose=Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the first vaccine dose (CDC, MSF). In | adult_dose=20 IU/kg once (CDC, MSF) | id=rabies_immune_globulin
+  pregnant 16y 50kg      dose={'frequency': 'once', 'duration': 'single dose (day 0 to day 7)', 'fixed_dose': 'Human rabies immune globulin (HRIG): 20 | fixed_dose=Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the first vaccine dose (CDC, MSF). In | adult_dose=20 IU/kg once (CDC, MSF) | id=rabies_immune_globulin
+
+=== chlorphenamine_allergy_adult
+  newborn 0.02y 3kg      REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                REFUSED: Not covered under age 12 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                REFUSED: Not covered under age 12 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg               REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again wit
+  14y 45kg               dose={'frequency': 'every 4 to 6 hours', 'duration': 'as needed', 'fixed_dose': '12 years and over and adults: 4 mg (1 tablet | fixed_dose=12 years and over and adults: 4 mg (1 tablet) every 4 to 6 hours; no more than 24 mg (6 tablets) in 24 hours (NHS, UK Sm | adult_dose=4 mg every 4 to 6 hours, max 24 mg in 24 hours | id=chlorphenamine_allergy_adult
+  15y 50kg               dose={'frequency': 'every 4 to 6 hours', 'duration': 'as needed', 'fixed_dose': '12 years and over and adults: 4 mg (1 tablet | fixed_dose=12 years and over and adults: 4 mg (1 tablet) every 4 to 6 hours; no more than 24 mg (6 tablets) in 24 hours (NHS, UK Sm | adult_dose=4 mg every 4 to 6 hours, max 24 mg in 24 hours | id=chlorphenamine_allergy_adult
+  adult 70kg             dose={'frequency': 'every 4 to 6 hours', 'duration': 'as needed', 'fixed_dose': '12 years and over and adults: 4 mg (1 tablet | fixed_dose=12 years and over and adults: 4 mg (1 tablet) every 4 to 6 hours; no more than 24 mg (6 tablets) in 24 hours (NHS, UK Sm | adult_dose=4 mg every 4 to 6 hours, max 24 mg in 24 hours | id=chlorphenamine_allergy_adult
+  pregnant adult 70kg    dose={'frequency': 'every 4 to 6 hours', 'duration': 'as needed', 'fixed_dose': '12 years and over and adults: 4 mg (1 tablet | fixed_dose=12 years and over and adults: 4 mg (1 tablet) every 4 to 6 hours; no more than 24 mg (6 tablets) in 24 hours (NHS, UK Sm | adult_dose=4 mg every 4 to 6 hours, max 24 mg in 24 hours | PREG WARNING; cautions=1 | id=chlorphenamine_allergy_
+  pregnant 16y 50kg      dose={'frequency': 'every 4 to 6 hours', 'duration': 'as needed', 'fixed_dose': '12 years and over and adults: 4 mg (1 tablet | fixed_dose=12 years and over and adults: 4 mg (1 tablet) every 4 to 6 hours; no more than 24 mg (6 tablets) in 24 hours (NHS, UK Sm | adult_dose=4 mg every 4 to 6 hours, max 24 mg in 24 hours | PREG WARNING; cautions=1 | id=chlorphenamine_allergy_
+
+=== chlorphenamine_allergy_child
+  newborn 0.02y 3kg      REFUSED: Not covered under age 6 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                REFUSED: Not covered under age 6 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                REFUSED: Not covered under age 6 years (person is 5). No vetted dose covers this person; get help.
+  10y 30kg               dose={'frequency': 'every 4 to 6 hours', 'duration': 'as needed', 'fixed_dose': 'Child 6 to 11 years: 2 mg (half a 4 mg table | fixed_dose=Child 6 to 11 years: 2 mg (half a 4 mg tablet) every 4 to 6 hours, no more than 12 mg in 24 hours (UK SmPC). Under 6: ta | id=chlorphenamine_allergy_child
+  14y 45kg               REFUSED: Not covered above age 11.99 years (person is 14). Another vetted entry covers this age and weight; call again 
+  15y 50kg               REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again 
+  adult 70kg             REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again 
+  pregnant adult 70kg    REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again 
+  pregnant 16y 50kg      REFUSED: Not covered above age 11.99 years (person is 16). Another vetted entry covers this age and weight; call again 
+
+=== loratadine_allergy_child
+  newborn 0.02y 3kg      REFUSED: Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                REFUSED: Not covered under age 2 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                dose={'frequency': 'once a day', 'duration': 'as short as possible, a few days (MSF)', 'fixed_dose': 'Child over 2 years and  | fixed_dose=Child over 2 years and under 30 kg: 5 mg (5 ml of 5 mg/5 ml syrup) once a day, for a few days (MSF). Under 2 years: no d | id=loratadine_allergy_child
+  10y 30kg               REFUSED: Only covers weight under 30 kg (person is 30 kg). Another vetted entry covers this age and weight; call again 
+  14y 45kg               REFUSED: Only covers weight under 30 kg (person is 45 kg). Another vetted entry covers this age and weight; call again 
+  15y 50kg               REFUSED: Only covers weight under 30 kg (person is 50 kg). Another vetted entry covers this age and weight; call again 
+  adult 70kg             REFUSED: Only covers weight under 30 kg (person is 70 kg). Another vetted entry covers this age and weight; call again 
+  pregnant adult 70kg    REFUSED: Only covers weight under 30 kg (person is 70 kg). Another vetted entry covers this age and weight; call again 
+  pregnant 16y 50kg      REFUSED: Only covers weight under 30 kg (person is 50 kg). Another vetted entry covers this age and weight; call again 
+
+=== loratadine_allergy_30kg
+  newborn 0.02y 3kg      REFUSED: Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                REFUSED: Not covered under age 2 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                REFUSED: Not covered under 30 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with in
+  10y 30kg               dose={'frequency': 'once a day', 'duration': 'as short as possible, a few days (MSF)', 'fixed_dose': 'Child over 30 kg and ad | fixed_dose=Child over 30 kg and adult: 10 mg (1 tablet) once a day, for a few days (MSF). | adult_dose=10 mg once daily | id=loratadine_allergy_30kg
+  14y 45kg               dose={'frequency': 'once a day', 'duration': 'as short as possible, a few days (MSF)', 'fixed_dose': 'Child over 30 kg and ad | fixed_dose=Child over 30 kg and adult: 10 mg (1 tablet) once a day, for a few days (MSF). | adult_dose=10 mg once daily | id=loratadine_allergy_30kg
+  15y 50kg               dose={'frequency': 'once a day', 'duration': 'as short as possible, a few days (MSF)', 'fixed_dose': 'Child over 30 kg and ad | fixed_dose=Child over 30 kg and adult: 10 mg (1 tablet) once a day, for a few days (MSF). | adult_dose=10 mg once daily | id=loratadine_allergy_30kg
+  adult 70kg             dose={'frequency': 'once a day', 'duration': 'as short as possible, a few days (MSF)', 'fixed_dose': 'Child over 30 kg and ad | fixed_dose=Child over 30 kg and adult: 10 mg (1 tablet) once a day, for a few days (MSF). | adult_dose=10 mg once daily | id=loratadine_allergy_30kg
+  pregnant adult 70kg    dose={'frequency': 'once a day', 'duration': 'as short as possible, a few days (MSF)', 'fixed_dose': 'Child over 30 kg and ad | fixed_dose=Child over 30 kg and adult: 10 mg (1 tablet) once a day, for a few days (MSF). | adult_dose=10 mg once daily | PREG WARNING; cautions=1 | id=loratadine_allergy_30kg
+  pregnant 16y 50kg      dose={'frequency': 'once a day', 'duration': 'as short as possible, a few days (MSF)', 'fixed_dose': 'Child over 30 kg and ad | fixed_dose=Child over 30 kg and adult: 10 mg (1 tablet) once a day, for a few days (MSF). | adult_dose=10 mg once daily | PREG WARNING; cautions=1 | id=loratadine_allergy_30kg
+
+=== prednisolone_allergic_inflammatory
+  newborn 0.02y 3kg      REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg                dose={'frequency': 'once daily in the morning (or the same daily total split into 2 doses) (MSF)', 'duration': 'as short as p | id=prednisolone_allergic_inflammatory
+  5y 18kg                dose={'frequency': 'once daily in the morning (or the same daily total split into 2 doses) (MSF)', 'duration': 'as short as p | id=prednisolone_allergic_inflammatory
+  10y 30kg               dose={'frequency': 'once daily in the morning (or the same daily total split into 2 doses) (MSF)', 'duration': 'as short as p | id=prednisolone_allergic_inflammatory
+  14y 45kg               dose={'frequency': 'once daily in the morning (or the same daily total split into 2 doses) (MSF)', 'duration': 'as short as p | id=prednisolone_allergic_inflammatory
+  15y 50kg               dose={'frequency': 'once daily in the morning (or the same daily total split into 2 doses) (MSF)', 'duration': 'as short as p | id=prednisolone_allergic_inflammatory
+  adult 70kg             dose={'frequency': 'once daily in the morning (or the same daily total split into 2 doses) (MSF)', 'duration': 'as short as p | id=prednisolone_allergic_inflammatory
+  pregnant adult 70kg    dose={'frequency': 'once daily in the morning (or the same daily total split into 2 doses) (MSF)', 'duration': 'as short as p | id=prednisolone_allergic_inflammatory
+  pregnant 16y 50kg      dose={'frequency': 'once daily in the morning (or the same daily total split into 2 doses) (MSF)', 'duration': 'as short as p | id=prednisolone_allergic_inflammatory
+
+=== hydrocortisone_severe_allergic_child
+  newborn 0.02y 3kg      REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                dose={'frequency': 'may repeat every 6 or 8 hours, up to 3 or 4 times (MSF)', 'duration': 'until able to take prednisolone by | id=hydrocortisone_severe_allergic_child
+  5y 18kg                dose={'frequency': 'may repeat every 6 or 8 hours, up to 3 or 4 times (MSF)', 'duration': 'until able to take prednisolone by | id=hydrocortisone_severe_allergic_child
+  10y 30kg               dose={'frequency': 'may repeat every 6 or 8 hours, up to 3 or 4 times (MSF)', 'duration': 'until able to take prednisolone by | id=hydrocortisone_severe_allergic_child
+  14y 45kg               REFUSED: Not covered above age 11.99 years (person is 14). Another vetted entry covers this age and weight; call again 
+  15y 50kg               REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again 
+  adult 70kg             REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again 
+  pregnant adult 70kg    REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again 
+  pregnant 16y 50kg      REFUSED: Not covered above age 11.99 years (person is 16). Another vetted entry covers this age and weight; call again 
+
+=== hydrocortisone_severe_allergic_adult
+  newborn 0.02y 3kg      REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg                REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with
+  5y 18kg                REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with
+  10y 30kg               REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again wit
+  14y 45kg               dose={'frequency': 'may repeat every 6 or 8 hours, up to 3 or 4 times (MSF)', 'duration': 'until able to take prednisolone by | fixed_dose=12 years and over and adults: 100 to 200 mg IM or slow IV; may repeat every 6 or 8 hours, up to 3 or 4 times (MSF). | adult_dose=100 to 200 mg IM or slow IV | id=hydrocortisone_severe_allergic_adult
+  15y 50kg               dose={'frequency': 'may repeat every 6 or 8 hours, up to 3 or 4 times (MSF)', 'duration': 'until able to take prednisolone by | fixed_dose=12 years and over and adults: 100 to 200 mg IM or slow IV; may repeat every 6 or 8 hours, up to 3 or 4 times (MSF). | adult_dose=100 to 200 mg IM or slow IV | id=hydrocortisone_severe_allergic_adult
+  adult 70kg             dose={'frequency': 'may repeat every 6 or 8 hours, up to 3 or 4 times (MSF)', 'duration': 'until able to take prednisolone by | fixed_dose=12 years and over and adults: 100 to 200 mg IM or slow IV; may repeat every 6 or 8 hours, up to 3 or 4 times (MSF). | adult_dose=100 to 200 mg IM or slow IV | id=hydrocortisone_severe_allergic_adult
+  pregnant adult 70kg    dose={'frequency': 'may repeat every 6 or 8 hours, up to 3 or 4 times (MSF)', 'duration': 'until able to take prednisolone by | fixed_dose=12 years and over and adults: 100 to 200 mg IM or slow IV; may repeat every 6 or 8 hours, up to 3 or 4 times (MSF). | adult_dose=100 to 200 mg IM or slow IV | id=hydrocortisone_severe_allergic_adult
+  pregnant 16y 50kg      dose={'frequency': 'may repeat every 6 or 8 hours, up to 3 or 4 times (MSF)', 'duration': 'until able to take prednisolone by | fixed_dose=12 years and over and adults: 100 to 200 mg IM or slow IV; may repeat every 6 or 8 hours, up to 3 or 4 times (MSF). | adult_dose=100 to 200 mg IM or slow IV | id=hydrocortisone_severe_allergic_adult
+
+=== ringer_lactate_severe_dehydration_infant
+  newborn 0.02y 3kg      dose={'frequency': 'once (Plan C course)', 'duration': '6 hours, then reassess', 'fixed_dose': 'Under 12 months: 30 ml per kg | fixed_dose=Under 12 months: 30 ml per kg over 1 hour, then 70 ml per kg over 5 hours (total 100 ml/kg in 6 hours). Repeat the first | id=ringer_lactate_severe_dehydration_infant
+  1y 10kg                REFUSED: Not covered above age 0.99 years (person is 1). Another vetted entry covers this age and weight; call again wi
+  5y 18kg                REFUSED: Not covered above age 0.99 years (person is 5). Another vetted entry covers this age and weight; call again wi
+  10y 30kg               REFUSED: Not covered above age 0.99 years (person is 10). Another vetted entry covers this age and weight; call again w
+  14y 45kg               REFUSED: Not covered above age 0.99 years (person is 14). Another vetted entry covers this age and weight; call again w
+  15y 50kg               REFUSED: Not covered above age 0.99 years (person is 15). Another vetted entry covers this age and weight; call again w
+  adult 70kg             REFUSED: Not covered above age 0.99 years (person is 30). Another vetted entry covers this age and weight; call again w
+  pregnant adult 70kg    REFUSED: Not covered above age 0.99 years (person is 30). Another vetted entry covers this age and weight; call again w
+  pregnant 16y 50kg      REFUSED: Not covered above age 0.99 years (person is 16). Another vetted entry covers this age and weight; call again w
+
+=== ringer_lactate_severe_dehydration
+  newborn 0.02y 3kg      REFUSED: Not covered under age 1 years (person is 0.02). Another vetted entry covers this age and weight; call again wi
+  1y 10kg                dose={'frequency': 'once (Plan C course)', 'duration': '3 hours, then reassess', 'fixed_dose': '12 months and over and adults | fixed_dose=12 months and over and adults: 30 ml per kg over 30 minutes, then 70 ml per kg over 2 1/2 hours (total 100 ml/kg in 3 ho | id=ringer_lactate_severe_dehydration
+  5y 18kg                dose={'frequency': 'once (Plan C course)', 'duration': '3 hours, then reassess', 'fixed_dose': '12 months and over and adults | fixed_dose=12 months and over and adults: 30 ml per kg over 30 minutes, then 70 ml per kg over 2 1/2 hours (total 100 ml/kg in 3 ho | id=ringer_lactate_severe_dehydration
+  10y 30kg               dose={'frequency': 'once (Plan C course)', 'duration': '3 hours, then reassess', 'fixed_dose': '12 months and over and adults | fixed_dose=12 months and over and adults: 30 ml per kg over 30 minutes, then 70 ml per kg over 2 1/2 hours (total 100 ml/kg in 3 ho | id=ringer_lactate_severe_dehydration
+  14y 45kg               dose={'frequency': 'once (Plan C course)', 'duration': '3 hours, then reassess', 'fixed_dose': '12 months and over and adults | fixed_dose=12 months and over and adults: 30 ml per kg over 30 minutes, then 70 ml per kg over 2 1/2 hours (total 100 ml/kg in 3 ho | id=ringer_lactate_severe_dehydration
+  15y 50kg               dose={'frequency': 'once (Plan C course)', 'duration': '3 hours, then reassess', 'fixed_dose': '12 months and over and adults | fixed_dose=12 months and over and adults: 30 ml per kg over 30 minutes, then 70 ml per kg over 2 1/2 hours (total 100 ml/kg in 3 ho | id=ringer_lactate_severe_dehydration
+  adult 70kg             dose={'frequency': 'once (Plan C course)', 'duration': '3 hours, then reassess', 'fixed_dose': '12 months and over and adults | fixed_dose=12 months and over and adults: 30 ml per kg over 30 minutes, then 70 ml per kg over 2 1/2 hours (total 100 ml/kg in 3 ho | id=ringer_lactate_severe_dehydration
+  pregnant adult 70kg    dose={'frequency': 'once (Plan C course)', 'duration': '3 hours, then reassess', 'fixed_dose': '12 months and over and adults | fixed_dose=12 months and over and adults: 30 ml per kg over 30 minutes, then 70 ml per kg over 2 1/2 hours (total 100 ml/kg in 3 ho | id=ringer_lactate_severe_dehydration
+  pregnant 16y 50kg      dose={'frequency': 'once (Plan C course)', 'duration': '3 hours, then reassess', 'fixed_dose': '12 months and over and adults | fixed_dose=12 months and over and adults: 30 ml per kg over 30 minutes, then 70 ml per kg over 2 1/2 hours (total 100 ml/kg in 3 ho | id=ringer_lactate_severe_dehydration
+
+## Extra checks (weight-based and alternatives)
+tranexamic_acid_pph age 14 45 kg preg=True: main Not covered under age 15 years (person is 14).
+    alt: Girl under 15 years (MSF 'adolescent under 15 years') | applies True | 15-15 mg/kg x 45 kg = 675-675 mg per dose; 675 mg x 1 doses a day = 675 mg a day
+    alt: WHO quick card 1 g (no age band printed) - shown for under 15 alongsid | applies True | Fixed dose (not weight-based): 1 g IV over 10 minutes in 200 ml crystalloid; repeat 1 g 30 minutes after the first dose (WHO card). Note: for under 15 MSF gives the lower 15 mg/kg (max 1 g) - the stricter figure for the same use; WHO does not address age.
+tranexamic_acid_pph age 30 70 kg preg=True: main Fixed dose (not weight-based): 15 years and over: 1 g (1000 mg) IV. MSF: over 15 minutes, in the first litre used for fluid resuscitation or in 100 ml of 0.9% sodium chloride, within 3 hours of the birth; second dose in 100 ml of 0.9% sodium chloride over 15 minutes if bleeding continues 15 minutes after the end of the first dose or restarts within 24 hours; maximum total 2 g. WHO card: 1 g IV over 10 minutes in 200 ml crystalloid; repeat 1 g 30 minutes after the first dose. Under 15 years: MSF 15 mg/kg (max 1 g) - see the alternative. WHO 2017 recommendation (quoted in BPRCOG 2019): fixed 1 g in 10 ml (100 mg/ml) IV at 1 ml per minute, within 3 hours of birth; second 1 g if bleeding continues after 30 minutes or restarts within 24 hours of the first dose.
+    alt: Girl under 15 years (MSF 'adolescent under 15 years') | applies False | 
+    alt: WHO quick card 1 g (no age band printed) - shown for under 15 alongsid | applies False | 
+tranexamic_acid_trauma_adult age 14 45 kg preg=None: main Fixed dose (not weight-based): 12 years and over and adults: 1 g IV over 10 minutes (in 100 ml 0.9% sodium chloride, MSF) within 3 hours of the injury, then 1 g by IV drip over 8 hours (Crit Care 2014 table; MSF: 'second dose over 8 hours').
+    alt: MSF child dose for a teenager (same use) | applies True | 15-15 mg/kg x 45 kg = 675-675 mg per dose; 675 mg x 1 doses a day = 675 mg a day
+tranexamic_acid_trauma_child age 10 30 kg preg=None: main 15-15 mg/kg x 30 kg = 450-450 mg per dose; 450 mg x 1 doses a day = 450 mg a day
+tranexamic_acid_trauma_child age 11 70 kg preg=None: main 15-15 mg/kg x 70 kg = 1050-1050 mg per dose; capped at the maximum single dose of 1000 mg; 1000 mg x 1 doses a day = 1000 mg a day
+prednisolone_allergic_inflammatory age 5 18 kg preg=None: main 0.5-2 mg/kg x 18 kg = 9-36 mg per dose; 36 mg x 1 doses a day = 36 mg a day
+    alt: Anaphylaxis with persistent wheeze, or 2-day follow-up course after a  | applies True | 1-1 mg/kg x 18 kg = 18-18 mg per dose; 18 mg x 1 doses a day = 18 mg a day
+prednisolone_allergic_inflammatory age 30 70 kg preg=None: main 0.5-2 mg/kg x 70 kg = 35-140 mg per dose; capped at the maximum single dose of 80 mg; 80 mg x 1 doses a day = 80 mg a day
+    alt: Anaphylaxis with persistent wheeze, or 2-day follow-up course after a  | applies True | 1-1 mg/kg x 70 kg = 70-70 mg per dose; capped at the maximum single dose of 50 mg; 50 mg x 1 doses a day = 50 mg a day
+hydrocortisone_severe_allergic_child age 5 18 kg preg=None: main 4-4 mg/kg x 18 kg = 72-72 mg per dose; 72 mg x 4 doses a day = 288 mg a day
+    alt: Anaphylaxis with persistent wheeze, after adrenaline (related but diff | applies True | 5-5 mg/kg x 18 kg = 90-90 mg per dose; 90 mg x 1 doses a day = 90 mg a day
+hydrocortisone_severe_allergic_adult age 30 70 kg preg=None: main Fixed dose (not weight-based): 12 years and over and adults: 100 to 200 mg IM or slow IV; may repeat every 6 or 8 hours, up to 3 or 4 times (MSF).
+    alt: Anaphylaxis with persistent wheeze, after adrenaline (related but diff | applies True | 5-5 mg/kg x 70 kg = 350-350 mg per dose; capped at the maximum single dose of 200 mg; 200 mg x 1 doses a day = 200 mg a day
+chlorphenamine_allergy_adult age 30 70 kg preg=True: main Fixed dose (not weight-based): 12 years and over and adults: 4 mg (1 tablet) every 4 to 6 hours; no more than 24 mg (6 tablets) in 24 hours (NHS, UK SmPC). Frail older adults: 4 mg every 6 to 8 hours, max 3 tablets (12 mg) in 24 hours (NHS).
+    pregnancy_warning + cautions: ['Pregnancy (UK SmPC 4.6): no adequate data, risk unknown; "Use during the third trimester may result in reactions in the newborn or premature neonates"; not to be used in pregnancy unless a physician considers it essential. Breastfeeding: may inhibit lactation and passes into milk; not unless a physician considers it essential.']
+loratadine_allergy_30kg age 30 70 kg preg=True: main Fixed dose (not weight-based): Child over 30 kg and adult: 10 mg (1 tablet) once a day, for a few days (MSF).
+    pregnancy_warning + cautions: ['Pregnancy: "avoid during the first trimester (uncertain risk of hypospadias)" (MSF) - the calculator cannot tell the trimester, so it warns in all of pregnancy. MSF prints no avoidance in the 2nd/3rd trimester. Breastfeeding: "no contra-indication" (MSF).']

@@ -30,13 +30,15 @@
    "Only for a woman or girl who is pregnant, giving birth or has just given birth; the sources give no age limit and no dose for anyone else (writer note). The calculator refuses this entry unless pregnant=True.",
    "Prevention dose is given at birth: WHO card \"Give uterotonic within 1 min of birth\"; MSF \"before or after the delivery of placenta\".",
    "Do not give with prostaglandins (misoprostol is a prostaglandin): MSF says give oxytocin only 6 hours after the last prostaglandin dose; the misoprostol entry quotes MSF's 4-hour rule - both shown, see disagreements.",
-   "History of two or more caesarean sections: do not give (MSF contraindication; MSF gives a 30 drops/minute limit after one caesarean)."
+   "History of two or more caesarean sections: do not give (MSF contraindication; MSF gives a 30 drops/minute limit after one caesarean).",
+   "Grand multipara (many previous births): \"Administer with caution and do not exceed 30 drops/minute\" (MSF, risk of uterine rupture)."
   ],
   "warnings": [
    "Units are IU (international units), not mg.",
    "Never by rapid IV injection: risk of low blood pressure with flushing and fast heart rate, uterine hypertonia and/or rupture, foetal distress (MSF).",
    "May cause nausea, vomiting, heart rhythm disorders (MSF).",
-   "Storage: refrigerate 2-8 C, do not freeze, protect from light; without a fridge, ampoules below 25 C and protected from light keep up to one month (MSF). Heat-damaged oxytocin may not work."
+   "Storage: refrigerate 2-8 C, do not freeze, protect from light; without a fridge, ampoules below 25 C and protected from light keep up to one month (MSF). Heat-damaged oxytocin may not work.",
+   "\"Respect the dosage and rate of administration, monitor uterine contractility and foetal heart rate\" (MSF)."
   ],
   "seek_help": [
    "Heavy bleeding after birth is an emergency: get help."
@@ -86,7 +88,9 @@
    "Verified: 10 IU IM appears in both MSF (Tier 1) and WHO quick card (Tier 1).",
    "WHO quick card PDF shows no organisation name on the page itself; hosted on cdn.who.int (approved who.int).",
    "Age: no source gives an age limit; newborn_ok false refuses under 1 month only (same handling as misoprostol_pph).",
-   "Vetter A 2026-12-17: re-opened MSF + WHO card: doses, routes, storage, 6-hour prostaglandin gap match. Added MSF 2-caesarean contraindication; full rapid-IV risk list; writer-note timing line now sourced (WHO \"within 1 min of birth\")."
+   "Vetter A 2026-12-17: re-opened MSF + WHO card: doses, routes, storage, 6-hour prostaglandin gap match. Added MSF 2-caesarean contraindication; full rapid-IV risk list; writer-note timing line now sourced (WHO \"within 1 min of birth\").",
+   "WHO quick card prevention line also lists other medicines as alternatives to oxytocin: \"Carbetocin 100 µg IM or IV or Misoprostol 400-600 µg PO\" (other medicines; not dosed by this entry; misoprostol has its own entry).",
+   "Vetter B 2026-12-17: re-opened MSF + WHO card; all doses, routes, 6-h prostaglandin gap, 2-caesarean rule, storage match. Added grand-multipara caution (MSF) and WHO card alternative-uterotonic line as note. Verified kept (10 IU IM in MSF and WHO)."
   ],
   "pregnancy_only": true
  },
@@ -120,14 +124,17 @@
   "contraindications": [
    "Only for a woman or girl who is pregnant, giving birth or has just given birth; the sources give no age limit and no dose for anyone else (writer note). The calculator refuses this entry unless pregnant=True.",
    "Do not give with prostaglandins (misoprostol): MSF oxytocin page says wait 6 hours after the last prostaglandin dose (misoprostol entry quotes 4 hours).",
-   "History of two or more caesarean sections: do not give (MSF contraindication; MSF gives a 30 drops/minute limit after one caesarean)."
+   "History of two or more caesarean sections: do not give (MSF contraindication; MSF gives a 30 drops/minute limit after one caesarean).",
+   "Grand multipara (many previous births): \"Administer with caution and do not exceed 30 drops/minute\" (MSF, risk of uterine rupture)."
   ],
   "warnings": [
    "Units are IU, not mg.",
    "Never by rapid IV injection: risk of low blood pressure with flushing and fast heart rate, uterine hypertonia and/or rupture, foetal distress (MSF).",
    "Do not go over 60 IU in total (MSF).",
    "Oxytocin is one part of the WHO treatment bundle (\"Complete the bundle within 15 minutes\", WHO card); the other steps are on the bleeding-after-birth card (cross-reference; bundle steps not copied here).",
-   "WHO uses 'IU' and 'units' for the same oxytocin dose on the same card."
+   "WHO uses 'IU' and 'units' for the same oxytocin dose on the same card.",
+   "\"Respect the dosage and rate of administration, monitor uterine contractility and foetal heart rate\" (MSF).",
+   "WHO card: \"Record uterine tone, blood loss & BP/HR every 15 min\". WHO escalation line: \"Oxytocin 20 IU in 1000 mL IV or Misoprostol 800 µg SL or Ergometrine 200 µg IV or IM\"."
   ],
   "seek_help": [
    "Heavy bleeding after birth is an emergency: get help.",
@@ -159,7 +166,8 @@
   "field_notes": [
    "Provisional: the two Tier 1 sources disagree on the drip speed and on IM use; both shown.",
    "MSF page gives no IM dose for treatment (fetch summary).",
-   "Vetter A 2026-12-17: re-opened MSF + WHO card: 10 IU IV/IM, 20 units/1 L over 4 h, at least 1 h after bleeding stops (WHO); 20 IU/1 L over 2 h, 5-10 IU repeat, max 60 IU (MSF) match. Writer-note bundle line reworded to what the card prints. Added 2-caesarean contraindication."
+   "Vetter A 2026-12-17: re-opened MSF + WHO card: 10 IU IV/IM, 20 units/1 L over 4 h, at least 1 h after bleeding stops (WHO); 20 IU/1 L over 2 h, 5-10 IU repeat, max 60 IU (MSF) match. Writer-note bundle line reworded to what the card prints. Added 2-caesarean contraindication.",
+   "Vetter B 2026-12-17: re-opened MSF + WHO card; 10 IU / 5-10 IU, 20 IU in 1 L over 4 h (WHO) / 2 h (MSF), 60 IU max match. Added grand-multipara caution, WHO 15-min monitoring and escalation line."
   ],
   "pregnancy_only": true
  },
@@ -185,7 +193,7 @@
   "newborn_ok": false,
   "adult_dose_mg": null,
   "adult_dose": "15 years and over: 1 g IV (both sources); second 1 g per the rules shown; maximum 2 g (MSF). Under 15: see the MSF 15 mg/kg dose.",
-  "fixed_dose": "15 years and over: 1 g (1000 mg) IV. MSF: over 15 minutes, in the first litre used for fluid resuscitation or in 100 ml of 0.9% sodium chloride, within 3 hours of the birth; second dose in 100 ml of 0.9% sodium chloride over 15 minutes if bleeding continues 15 minutes after the end of the first dose or restarts within 24 hours; maximum total 2 g. WHO card: 1 g IV over 10 minutes in 200 ml crystalloid; repeat 1 g 30 minutes after the first dose. Under 15 years: MSF 15 mg/kg (max 1 g) - see the alternative.",
+  "fixed_dose": "15 years and over: 1 g (1000 mg) IV. MSF: over 15 minutes, in the first litre used for fluid resuscitation or in 100 ml of 0.9% sodium chloride, within 3 hours of the birth; second dose in 100 ml of 0.9% sodium chloride over 15 minutes if bleeding continues 15 minutes after the end of the first dose or restarts within 24 hours; maximum total 2 g. WHO card: 1 g IV over 10 minutes in 200 ml crystalloid; repeat 1 g 30 minutes after the first dose. Under 15 years: MSF 15 mg/kg (max 1 g) - see the alternative. WHO 2017 recommendation (quoted in BPRCOG 2019): fixed 1 g in 10 ml (100 mg/ml) IV at 1 ml per minute, within 3 hours of birth; second 1 g if bleeding continues after 30 minutes or restarts within 24 hours of the first dose.",
   "duration": "1 or 2 doses",
   "strengths": [],
   "contraindications": [
@@ -215,12 +223,20 @@
     "quote": "Give Tranexamic acid 1g IV over 10 min (in 200ml crystalloid) ... Repeat Tranexamic acid (1g IV over 10 min in 200ml crystalloid) 30 min after 1 dose.",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "'Tranexamic acid for post-partum haemorrhage: What, who and when', Best Pract Res Clin Obstet Gynaecol 2019;61:66-74 (authors not read) - quotes the WHO 2017 recommendation",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6891248",
+    "quote": "WHO regimen: \"a fixed dose of 1 g in 10 mL (100 mg/mL) intravenously at a rate of 1 mL per minute\"; \"strongly recommends early treatment of post-partum haemorrhage (within 3 h of birth)\"; \"A second 1 g intravenous dose should be administered if bleeding continues after 30 min\" or \"restarts within 24 h of the first dose.\" No age remark. [vetter B 2026-12-17, fetch tool quotes]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
   "disagreements": [
    "Same use, same 1 g dose; different speed (MSF 15 min vs WHO 10 min - slower MSF is stricter) and different repeat rule (MSF: only if still bleeding after 15 min or bleeding restarts within 24 h; WHO quick card: 30 min after the first dose). Both shown.",
    "Only MSF states the 3-hour window and the 2 g maximum (WHO card: two 1 g doses).",
-   "Under 15 years: MSF 15 mg/kg (max 1 g) vs WHO card 1 g with no age band. Both shown for under 15 (owner rule 2026-12-17 13:06: keep all values); MSF is the stricter for the same use and quantity. 15 and over: 1 g in both."
+   "Under 15 years: MSF 15 mg/kg (max 1 g) vs WHO card 1 g with no age band. Both shown for under 15 (owner rule 2026-12-17 13:06: keep all values); MSF is the stricter for the same use and quantity. 15 and over: 1 g in both.",
+   "Repeat rule, three versions (same use, same 1 g): MSF - second dose if bleeding persists 15 min after the END of the first dose or restarts within 24 h, max 2 g; WHO 2017 (quoted in BPRCOG 2019) - if bleeding continues after 30 min or restarts within 24 h; WHO 2026 quick card - repeat 1 g 30 min after the first dose (card prints no condition). Speed: MSF over 15 min; WHO 2017 1 ml/min (10 ml = 10 min, vetter arithmetic); WHO card over 10 min in 200 ml. All shown."
   ],
   "status": "Provisional",
   "alternative_doses": [
@@ -271,7 +287,8 @@
   "field_notes": [
    "1 g agreed by MSF and WHO (both Tier 1); Provisional because the repeat rule and the speed differ.",
    "WHO TXA guideline (NCBI Bookshelf) could not be opened: browser-check page.",
-   "Vetter A 2026-12-17: ERROR FIXED: MSF gives \"Adolescent under 15 years: 15 mg/kg (max. 1 g)\" for PPH; draft gave 1 g to every age. Main now 15+; under-15 alternative 15 mg/kg (covers_outside_main). WHO card repeat confirmed unconditional (\"30 min after 1 dose\"); WHO card has no 3-hour window (confirmed)."
+   "Vetter A 2026-12-17: ERROR FIXED: MSF gives \"Adolescent under 15 years: 15 mg/kg (max. 1 g)\" for PPH; draft gave 1 g to every age. Main now 15+; under-15 alternative 15 mg/kg (covers_outside_main). WHO card repeat confirmed unconditional (\"30 min after 1 dose\"); WHO card has no 3-hour window (confirmed).",
+   "Vetter B 2026-12-17: re-opened MSF + WHO card; added WHO 2017 recommendation via BPRCOG 2019 (PMC6891248, Tier 1): 1 g at 1 ml/min within 3 h, second dose if still bleeding after 30 min or restarts within 24 h. 15 y+ 1 g now in 3 sources. Under-15: MSF 15 mg/kg (max 1 g) and WHO 1 g (no age) both shown and labelled - checked. Provisional kept: under-15 15 mg/kg is MSF-only."
   ],
   "pregnancy_only": true
  },
@@ -300,7 +317,7 @@
   "newborn_ok": false,
   "adult_dose_mg": null,
   "adult_dose": null,
-  "fixed_dose": "Loading dose 15 mg/kg (max 1 g) IV over 10 minutes, within 3 hours of the injury, then a drip. Drip: 2 mg/kg per hour over 8 hours or until bleeding stops (SickKids/RCPCH table; NHS GGC '2 mg/kg/hr'). MSF: 'a second dose by continuous IV infusion over 8 hours' (amount not read). Under 20 kg MSF dilutes the first dose in 5 ml/kg of 0.9% sodium chloride.",
+  "fixed_dose": "Loading dose 15 mg/kg (max 1 g) IV over 10 minutes, within 3 hours of the injury, then a drip. Drip: 2 mg/kg per hour over 8 hours or until bleeding stops (Crit Care 2014;18(4):313 table 'Tranexamic acid dosing in pediatric trauma'); NHS GGC: '2mg/kg/hr infusion' 'until closure or reduction of risk of haemorrhage', bolus 'At induction / presentation'. MSF: 'a second dose by continuous IV infusion over 8 hours' (amount not read). Under 20 kg MSF dilutes the first dose in 5 ml/kg of 0.9% sodium chloride.",
   "duration": "loading dose then up to 8 hours",
   "strengths": [],
   "contraindications": [
@@ -310,7 +327,9 @@
    "IV only in these sources. Injecting faster than 1 ml per minute can cause stomach upset, low blood pressure, malaise; high doses can cause seizures; also visual disturbances, allergic reactions (MSF).",
    "Reduce the dose in mild to moderate kidney impairment (MSF; no reduced number read - GAP).",
    "Avoid with oestrogens or other drugs that raise clot risk (MSF).",
-   "Given more than 3 hours after the injury: the sources read give no dose (GAP)."
+   "Given more than 3 hours after the injury: the sources read give no dose (GAP).",
+   "NHS GGC page: 'Next review date: 31/10/2025' (past review date).",
+   "Pregnancy: MSF TXA page says it is not indicated for bleeding DURING pregnancy (obstetric bleeding); the trauma sources read say nothing about injured pregnant women (GAP)."
   ],
   "seek_help": [
    "Major bleeding is an emergency: stop the bleeding first (pressure, tourniquet) and get help."
@@ -339,8 +358,9 @@
    }
   ],
   "disagreements": [
-   "Drip after the loading dose: SickKids/RCPCH and NHS GGC 2 mg/kg/hour (8 hours or until bleeding stops); MSF 'second dose over 8 hours' with no amount read. Shown as read.",
-   "Age line: SickKids '<12 years'; MSF 'child' with no age. 11.99 = under 12 (SickKids)."
+   "Drip after the loading dose: Crit Care 2014 table and NHS GGC 2 mg/kg/hour (8 hours or until bleeding stops); MSF 'second dose over 8 hours' with no amount read. Shown as read.",
+   "Age line: Crit Care 2014 table '<12 years'; MSF 'child' with no age. 11.99 = under 12 (Crit Care 2014 table).",
+   "Timing: MSF and Crit Care 2014 table 'within 3 hours'; NHS GGC gives the bolus 'At induction / presentation' with no 3-hour line. NHS GGC prints no age limit and notes 'limited evidence applicable to neonates'."
   ],
   "status": "Verified",
   "alternative_doses": [],
@@ -348,7 +368,8 @@
    "Verified for the 15 mg/kg (max 1 g) loading dose: MSF (Tier 1) + NHS GGC (Tier 2) + SickKids table (Tier 2).",
    "Newborns: no source gives a newborn line -> refused (newborn_ok false).",
    "doses_per_day [1,1] = the single loading dose; the drip is in fixed_dose text (calculator cannot do mg/kg/hour).",
-   "Vetter A 2026-12-17: re-opened MSF, NHS GGC, SickKids table: 15 mg/kg max 1 g over 10 min, 2 mg/kg/h, <12 y, 5 ml/kg under 20 kg all match. NHS GGC: loading \"At induction / presentation\", infusion \"until closure or reduction of risk of haemorrhage\", no time window or age limit printed; \"Last reviewed: 11/10/2022\", \"Next review date: 31/10/2025\" (past review). MSF second-dose amount still not printed."
+   "Vetter A 2026-12-17: re-opened MSF, NHS GGC, SickKids table: 15 mg/kg max 1 g over 10 min, 2 mg/kg/h, <12 y, 5 ml/kg under 20 kg all match. NHS GGC: loading \"At induction / presentation\", infusion \"until closure or reduction of risk of haemorrhage\", no time window or age limit printed; \"Last reviewed: 11/10/2022\", \"Next review date: 31/10/2025\" (past review). MSF second-dose amount still not printed.",
+   "Vetter B 2026-12-17: re-opened MSF, NHS GGC, Crit Care table. 15 mg/kg max 1 g over 10 min and 2 mg/kg/h match. 'SickKids/RCPCH' label not printed on the opened table page - relabelled 'Crit Care 2014;18(4):313 table'. Added GGC timing/duration wording and neonate note. Verified kept (MSF + GGC + table agree on loading dose; GGC + table on 2 mg/kg/h)."
   ],
   "doses_per_day": [
    1,
@@ -377,7 +398,7 @@
   "newborn_ok": false,
   "adult_dose_mg": 1000,
   "adult_dose": "1 g IV over 10 minutes within 3 hours of injury, then 1 g IV over 8 hours",
-  "fixed_dose": "12 years and over and adults: 1 g IV over 10 minutes (in 100 ml 0.9% sodium chloride, MSF) within 3 hours of the injury, then 1 g by IV drip over 8 hours (SickKids table; MSF: 'second dose over 8 hours').",
+  "fixed_dose": "12 years and over and adults: 1 g IV over 10 minutes (in 100 ml 0.9% sodium chloride, MSF) within 3 hours of the injury, then 1 g by IV drip over 8 hours (Crit Care 2014 table; MSF: 'second dose over 8 hours').",
   "duration": "loading dose then 8 hours",
   "strengths": [],
   "contraindications": [
@@ -387,7 +408,8 @@
    "IV only in these sources. Injecting faster than 1 ml per minute can cause stomach upset, low blood pressure, malaise; high doses can cause seizures; also visual disturbances, allergic reactions (MSF).",
    "Reduce the dose in mild to moderate kidney impairment (MSF; no reduced number read - GAP).",
    "Avoid with oestrogens or other drugs that raise clot risk (MSF).",
-   "Given more than 3 hours after the injury: the sources read give no dose (GAP)."
+   "Given more than 3 hours after the injury: the sources read give no dose (GAP).",
+   "Pregnancy: MSF TXA page says it is not indicated for bleeding DURING pregnancy (obstetric bleeding); the trauma sources read say nothing about injured pregnant women (GAP)."
   ],
   "seek_help": [
    "Major bleeding is an emergency: stop the bleeding first (pressure, tourniquet) and get help."
@@ -409,7 +431,7 @@
    }
   ],
   "disagreements": [
-   "Age 12-17: SickKids uses the adult 1 g protocol from 12 years; MSF uses 15 mg/kg (max 1 g) for any 'child' (no age given). For a light teenager 15 mg/kg is less. Both shown (alternative below); MSF child rule is stricter."
+   "Age 12-17: Crit Care 2014 table uses the adult 1 g protocol from 12 years; MSF uses 15 mg/kg (max 1 g) for any 'child' (no age given). For a light teenager 15 mg/kg is less. Both shown (alternative below); MSF child rule is stricter."
   ],
   "status": "Provisional",
   "alternative_doses": [
@@ -442,7 +464,8 @@
   "field_notes": [
    "Verified: 1 g loading in MSF (Tier 1) and SickKids/RCPCH table (Tier 2). Second 1 g over 8 hours read only in the SickKids table; MSF says 'second dose over 8 hours' (amount not in fetch summary).",
    "Vetter A 2026-12-17: re-opened MSF + SickKids table: 1 g over 10 min within 3 h, then 1 g over 8 h (SickKids) match. MSF prints no amount for the 8-hour second dose.",
-   "Vetter A 2026-12-17: status Verified -> Provisional. The second 1 g over 8 hours is part of the main dose and is printed only in the SickKids table (MSF: \"a second dose by continuous IV infusion over 8 hours\", no amount). Loading 1 g is two-source."
+   "Vetter A 2026-12-17: status Verified -> Provisional. The second 1 g over 8 hours is part of the main dose and is printed only in the SickKids table (MSF: \"a second dose by continuous IV infusion over 8 hours\", no amount). Loading 1 g is two-source.",
+   "Vetter B 2026-12-17: re-opened MSF + Crit Care table: 1 g over 10 min within 3 h matches both; 1 g over 8 h read only on the table (MSF amount not printed) - Provisional kept. Relabelled SickKids -> Crit Care 2014 table."
   ]
  },
  {
@@ -478,7 +501,9 @@
   "warnings": [
    "At exactly 1.5 kg (1500 g) the sources differ: MSF gives 1 mg (1.5 kg or more), CPS gives 0.5 mg (1500 g or less). The stricter is 0.5 mg.",
    "Allergic reactions (mainly IV) and bruising at the injection site (MSF).",
-   "Do not mix with other drugs in the same syringe (MSF)."
+   "Do not mix with other drugs in the same syringe (MSF).",
+   "MSF: 10 mg ampoules (10 mg/ml, 1 ml) are \"for use in adults only\" - use the 2 mg/0.2 ml newborn ampoule.",
+   "Mother on rifampicin/rifabutin: MSF gives the mother 10 mg/day vitamin K1 by mouth for 15 days before birth; this \"does not change the need for IM administration of vitamin K1 in neonates\" (MSF)."
   ],
   "seek_help": [
    "Bleeding from the cord, nose, gut or skin in a baby: get help (treatment dose is a different use)."
@@ -546,7 +571,8 @@
    "Verified: MSF (Tier 1) + CPS (Tier 2) agree 1 mg IM for the heavier band.",
    "max_age_years 0.08 (under 1 month) is a WRITER CHOICE equal to the calculator's newborn line: the sources give the dose at birth only ('day of birth' MSF, 'within 6 hours' CPS) and no dose for older babies, children or adults (explicit refusal). Design of experiment: not applicable.",
    "MSF also lists 10 mg for adults bleeding on anti-vitamin-K blood thinners (not drafted: not in round 4a scope).",
-   "Vetter A 2026-12-17: re-opened MSF + CPS (Reaffirmed Nov 24, 2026): 0.5 mg <1.5 kg / 1 mg >=1.5 kg (MSF), 0.5 mg <=1500 g / 1.0 mg >1500 g (CPS), 6 hours, oral 2 mg schedule all match. Removed unsourced \"outer thigh\" writer note from fixed_dose. Boundary at exactly 1.5 kg left as drafted (term entry 1 mg + warning) - owner question."
+   "Vetter A 2026-12-17: re-opened MSF + CPS (Reaffirmed Nov 24, 2026): 0.5 mg <1.5 kg / 1 mg >=1.5 kg (MSF), 0.5 mg <=1500 g / 1.0 mg >1500 g (CPS), 6 hours, oral 2 mg schedule all match. Removed unsourced \"outer thigh\" writer note from fixed_dose. Boundary at exactly 1.5 kg left as drafted (term entry 1 mg + warning) - owner question.",
+   "Vetter B 2026-12-17: re-opened MSF + CPS: 0.5 mg (<1.5 kg / <=1500 g) and 1 mg, day of birth / within 6 h, CPS oral 2 mg schedule match. CPS page: Posted Aug 16 2018, Reaffirmed Nov 24 2026. Added MSF adult-ampoule warning and maternal rifampicin note. Verified kept."
   ]
  },
  {
@@ -581,7 +607,9 @@
   "contraindications": [],
   "warnings": [
    "Very small volume: 0.5 mg of a 10 mg/ml ampoule is 0.05 ml (writer arithmetic) - use a 1 ml syringe.",
-   "Do not mix with other drugs in the same syringe (MSF)."
+   "Do not mix with other drugs in the same syringe (MSF).",
+   "MSF: 10 mg ampoules (10 mg/ml, 1 ml) are \"for use in adults only\" - use the 2 mg/0.2 ml newborn ampoule.",
+   "Mother on rifampicin/rifabutin: MSF gives the mother 10 mg/day vitamin K1 by mouth for 15 days before birth; this \"does not change the need for IM administration of vitamin K1 in neonates\" (MSF)."
   ],
   "seek_help": [
    "A baby under 1.5 kg needs specialist newborn care: get help."
@@ -630,7 +658,8 @@
    "Verified: MSF (Tier 1) + CPS (Tier 2) agree 0.5 mg IM for the lighter band.",
    "max_age_years 0.08 (under 1 month) is a WRITER CHOICE equal to the calculator's newborn line: the sources give the dose at birth only ('day of birth' MSF, 'within 6 hours' CPS) and no dose for older babies, children or adults (explicit refusal). Design of experiment: not applicable.",
    "CPS oral schedule (2 mg) not offered under 1.5 kg: CPS text read does not split the oral schedule by weight (fetch summary); left out to be safe.",
-   "Vetter A 2026-12-17: re-opened MSF + CPS: matches. 0.05 ml is writer arithmetic (labelled)."
+   "Vetter A 2026-12-17: re-opened MSF + CPS: matches. 0.05 ml is writer arithmetic (labelled).",
+   "Vetter B 2026-12-17: re-opened MSF + CPS: 0.5 mg (<1.5 kg / <=1500 g) and 1 mg, day of birth / within 6 h, CPS oral 2 mg schedule match. CPS page: Posted Aug 16 2018, Reaffirmed Nov 24 2026. Added MSF adult-ampoule warning and maternal rifampicin note. Verified kept."
   ]
  },
  {
@@ -660,7 +689,7 @@
   "newborn_ok": true,
   "adult_dose_mg": null,
   "adult_dose": null,
-  "fixed_dose": "Glucose 10%: 2 ml per kg IV, slowly (MSF: over 2-3 minutes; Merck: over 10 minutes). No IV: 5 ml per kg of glucose 10% by mouth or by gastric tube over 5-10 minutes (MSF). Only if no IV and no tube: 1 ml per kg of glucose 50% under the tongue (MSF). Then keep feeding (breast milk first).",
+  "fixed_dose": "Glucose 10%: 2 ml per kg IV, slowly (MSF: over 2-3 minutes; Merck: over 10 minutes). No IV: 5 ml per kg of glucose 10% by mouth or by gastric tube over 5-10 minutes (MSF). Only if no IV and no tube: 1 ml per kg of glucose 50% under the tongue (MSF). Then keep feeding (breast milk first). Merck: IV bolus 'up to 12.5% D/W, 2 mL/kg over 10 minutes'.",
   "duration": "until sugar stays normal",
   "strengths": [
    "glucose 10% (100 mg/ml) infusion fluid",
@@ -674,7 +703,8 @@
    "Thresholds (MSF newborn guide): low = under 2.5 mmol/l (45 mg/dl); severe = under 2 mmol/l (35 mg/dl). Merck treats at 50 mg/dl (2.75 mmol/l) or less - see disagreements.",
    "After treatment MSF starts a 10% glucose drip at 80 ml/kg per 24 hours while arranging transfer; Merck: 4 to 8 mg/kg/minute of glucose (10% D/W at about 2.5 to 5 ml/kg/hour).",
    "Recheck sugar 30 minutes after treatment; check before each feed until 3 normal results in a row (MSF).",
-   "Moderate low sugar (2 to 2.4 mmol/l, 35 to 44 mg/dl) without symptoms: feed at once, preferably breast milk; if no milk, 5 ml/kg of 10% glucose by mouth over 5 to 10 minutes (MSF newborn guide)."
+   "Moderate low sugar (2 to 2.4 mmol/l, 35 to 44 mg/dl) without symptoms: feed at once, preferably breast milk; if no milk, 5 ml/kg of 10% glucose by mouth over 5 to 10 minutes (MSF newborn guide).",
+   "Merck: IM glucagon \"usually raises the serum glucose rapidly, an effect that lasts 2 to 3 hours\" except in newborns with depleted glycogen; used when IV access is difficult (no glucagon dose read - GAP)."
   ],
   "seek_help": [
    "Still low or still unwell after a second dose: transfer to newborn care (MSF).",
@@ -706,7 +736,8 @@
    "Verified for 2 ml/kg glucose 10% IV: MSF (Tier 1) + Merck (Tier 2). By-mouth 5 ml/kg and sublingual 50% are MSF only.",
    "max_age 0.08 = calculator's newborn line (writer choice; MSF newborn guide applies to neonates).",
    "Vetter A 2026-12-17: re-opened MSF newborn guide + Merck: 2 ml/kg 10% IV (MSF 2-3 min, Merck 10 min), 5 ml/kg oral, 1 ml/kg 50% SL last resort, thresholds, 80 ml/kg/24 h match. Merck quote corrected (\"up to 12.5%\", not \"10% to 12.5%\"). Writer-note contraindication now sourced. Added MSF moderate-low-sugar line.",
-   "Vetter A 2026-12-17: status Verified -> Provisional. 2 ml/kg 10% IV is two-source (MSF + Merck), but the by-mouth/tube 5 ml/kg (the realistic route without an IV) and the 50% under-the-tongue dose are MSF only; Merck gives no oral or gel dose."
+   "Vetter A 2026-12-17: status Verified -> Provisional. 2 ml/kg 10% IV is two-source (MSF + Merck), but the by-mouth/tube 5 ml/kg (the realistic route without an IV) and the 50% under-the-tongue dose are MSF only; Merck gives no oral or gel dose.",
+   "Vetter B 2026-12-17: re-opened MSF ONC + Merck: 2 ml/kg 10% IV, 5 ml/kg oral/tube, 1 ml/kg 50% SL, 80 ml/kg/24 h, thresholds match. Added Merck \"up to 12.5%\" and glucagon note. Provisional kept (speed differs; oral/SL single-source)."
   ]
  },
  {
@@ -750,7 +781,8 @@
    "Doses are ml of glucose SOLUTION per kg, not mg.",
    "Low = under 3.3 mmol/l (60 mg/dl); severe = under 2.2 mmol/l (40 mg/dl) (MSF, non-diabetic).",
    "Never IM or under the skin (MSF glucose 10% page: \"Do not administer by IM or SC route\").",
-   "Glucose 50% (used only to make 10%): \"severe tissue damage (necrosis) in the event of extravasation\"; viscous - large vein, large needle (MSF glucose 50% page; this is about 50%, the 10% page prints no extravasation warning)."
+   "Glucose 50% (used only to make 10%): \"severe tissue damage (necrosis) in the event of extravasation\"; viscous - large vein, large needle (MSF glucose 50% page; this is about 50%, the 10% page prints no extravasation warning).",
+   "Conscious child options also include maternal or therapeutic milk (MSF CG)."
   ],
   "seek_help": [
    "Not waking up, fits, or low again: get help; find the cause (MSF)."
@@ -784,7 +816,8 @@
   "field_notes": [
    "Provisional: three MSF pages agree, but no source outside MSF was opened for children (writer's reading of the two-source rule: same organisation is not independent).",
    "Age line 12 years is a WRITER CHOICE: vetter A re-opened the three MSF glucose pages and the MSF hypoglycaemia guideline - none defines an age for \"children\" vs \"adults\" (\"The page does not define a cutoff\"). 12 matches MSF hydrocortisone and TXA pages (\"Child 12 years and over and adult\"), not the glucose pages. Design of experiment: not applicable; needs a source.",
-   "Vetter A 2026-12-17: re-opened 3 MSF pages: 10 ml/kg oral, 2 ml/kg 10% IV over 2-3 min, recheck 15 min, thresholds 3.3/2.2 mmol/l match. ERROR FIXED: extravasation/tissue-damage warning was from the 50% page, not the 10% page - removed from the 10% line. Added the 10% page's own dilution recipe (differs from the 50% page recipe)."
+   "Vetter A 2026-12-17: re-opened 3 MSF pages: 10 ml/kg oral, 2 ml/kg 10% IV over 2-3 min, recheck 15 min, thresholds 3.3/2.2 mmol/l match. ERROR FIXED: extravasation/tissue-damage warning was from the 50% page, not the 10% page - removed from the 10% line. Added the 10% page's own dilution recipe (differs from the 50% page recipe).",
+   "Vetter B 2026-12-17: re-opened MSF glucose 10%, 50% and CG hypoglycaemia: all figures match; MSF CG does not define the age of \"children\" (12 y line remains a chosen number). Provisional kept (one publisher)."
   ]
  },
  {
@@ -852,7 +885,8 @@
    "Provisional: two MSF pages agree; no source outside MSF opened.",
    "Age line 12 years: WRITER CHOICE (see child entry).",
    "Pregnancy: MSF pages give no separate pregnancy dose; same adult dose shown (writer reading).",
-   "Vetter A 2026-12-17: re-opened MSF 50% page + MSF guideline: 15-20 g sugar, 1 ml/kg 50% over 3-5 min, large vein, never IM/SC, thresholds 3.3 and 3.9 mmol/l match. 10% IV adult dose still not printed (GAP). MSF pages give no child/adult age line."
+   "Vetter A 2026-12-17: re-opened MSF 50% page + MSF guideline: 15-20 g sugar, 1 ml/kg 50% over 3-5 min, large vein, never IM/SC, thresholds 3.3 and 3.9 mmol/l match. 10% IV adult dose still not printed (GAP). MSF pages give no child/adult age line.",
+   "Vetter B 2026-12-17: re-opened MSF glucose 50% + CG: 15-20 g, 1 ml/kg 50% over 3-5 min, recheck 15 min, thresholds match. Provisional kept (one publisher)."
   ]
  },
  {
@@ -890,7 +924,9 @@
    "Check knee reflex, blood pressure, heart and breathing rate every 15 minutes in the first hour, then every hour; check urine every hour (MSF).",
    "STOP if urine under 30 ml/hour (or 100 ml in 4 hours) and deliver as soon as possible (MSF); overdose signs: knee reflex fading then gone (early sign), low blood pressure, drowsiness, confusion, difficulty speaking, slow heart, breathing under 12 per minute (MSF).",
    "Antidote for overdose: calcium gluconate 1 g slowly IV (fits may come back) (MSF).",
-   "Newborn of a treated mother: watch for floppiness, poor breathing, apnoea (MSF neonatal overdose signs)."
+   "Newborn of a treated mother: watch for floppiness, poor breathing, apnoea (MSF neonatal overdose signs).",
+   "If urine output is low and delivery cannot happen immediately in eclampsia: MSF says stop for one hour, then resume until delivery (fetch-tool paraphrase of MSF page).",
+   "Adverse effects: injection-site pain, warm flushes, decreased foetal heart rate (MSF). Breastfeeding: no contraindication (MSF)."
   ],
   "seek_help": [
    "Fits in pregnancy or after birth are an emergency: get help; delivery is the real treatment."
@@ -939,7 +975,8 @@
   "field_notes": [
    "Verified: 4 g loading + 1 g/hour + 24 hours agree in MSF (Tier 1) and NICE (Tier 1). The IV+IM regimen is MSF only (alternative).",
    "MSF page does not name Zuspan/Pritchard; the names are not used here.",
-   "Vetter A 2026-12-17: re-opened MSF + NICE: 4 g over 15-20 min (MSF) / 5-15 min (NICE), 1 g/h, 24 h, 2-4 g repeat, 8 g first-hour cap, IM regimen, monitoring, antidote 1 g calcium gluconate all match. Added \"5 g in each buttock\", full overdose sign list, newborn signs, \"deliver as soon as possible\"."
+   "Vetter A 2026-12-17: re-opened MSF + NICE: 4 g over 15-20 min (MSF) / 5-15 min (NICE), 1 g/h, 24 h, 2-4 g repeat, 8 g first-hour cap, IM regimen, monitoring, antidote 1 g calcium gluconate all match. Added \"5 g in each buttock\", full overdose sign list, newborn signs, \"deliver as soon as possible\".",
+   "Vetter B 2026-12-17: re-opened MSF + NICE NG133 1.8.4: 4 g IV loading, 1 g/h for 24 h, 2-4 g repeat, 8 g first-hour limit (MSF), IV/IM regimen, monitoring, urine stop rule, calcium gluconate 1 g match. Added MSF stop-1-hour-then-resume rule and adverse effects. Verified kept."
   ],
   "pregnancy_only": true
  },
@@ -953,7 +990,7 @@
    "aspirin (pregnancy)"
   ],
   "route": "oral",
-  "indication": "prevention of pre-eclampsia: pregnant woman at high or moderate risk, from 12 weeks",
+  "indication": "prevention of pre-eclampsia: pregnant woman at high risk, or with more than 1 moderate risk factor (NICE), from 12 weeks",
   "dose_mg_per_kg": null,
   "frequency": "once a day",
   "max_single_dose_mg": null,
@@ -978,7 +1015,9 @@
   ],
   "warnings": [
    "This is the low (prevention) dose only; it is not the pain dose or the heart-attack dose.",
-   "Who is 'high or moderate risk' is set by NICE NG133 1.1.2-1.1.3 (risk list not copied here - see the pre-eclampsia card) (writer note)."
+   "NICE 1.1.2 high risk: hypertensive disease in a previous pregnancy, chronic kidney disease, autoimmune disease such as lupus or antiphospholipid syndrome, type 1 or type 2 diabetes, chronic hypertension (fetch-tool summary of NICE list).",
+   "NICE 1.1.3: aspirin for \"more than 1 moderate risk factor\": first pregnancy, age 40 or older, pregnancy interval over 10 years, BMI 35 or more at first visit, family history of pre-eclampsia, multi-fetal pregnancy (fetch-tool summary of NICE list).",
+   "Dizziness and tinnitus are early signs of overdose (MSF)."
   ],
   "seek_help": [
    "Headache, vision changes, swelling, high blood pressure in pregnancy: get help (pre-eclampsia signs)."
@@ -1006,7 +1045,8 @@
   "alternative_doses": [],
   "field_notes": [
    "Verified: dose and start agree in MSF (Tier 1) and NICE (Tier 1).",
-   "Vetter A 2026-12-17: re-opened MSF + NICE 1.1.2: 75-150 mg, 12 weeks, 36 weeks / until birth, stop 5-10 days before due date, max 150 mg match. Added MSF contraindications. Strength line remains a labelled writer note."
+   "Vetter A 2026-12-17: re-opened MSF + NICE 1.1.2: 75-150 mg, 12 weeks, 36 weeks / until birth, stop 5-10 days before due date, max 150 mg match. Added MSF contraindications. Strength line remains a labelled writer note.",
+   "Vetter B 2026-12-17: re-opened MSF + NICE: 75-150 mg daily from 12 wk, to 36 wk (MSF) / birth (NICE), max 150 mg match. FIX: indication said \"high or moderate risk\" - NICE is high risk OR MORE THAN ONE moderate risk factor; risk lists now included (replaced writer note). Verified kept."
   ],
   "pregnancy_only": true
  },
@@ -1066,7 +1106,8 @@
   "field_notes": [
    "Provisional: the second source restates the WHO recommendation (not independent); start time (20 weeks) and the iron note are from the review only.",
    "WHO divided-dose schedule not on the eLENA page read (GAP).",
-   "Vetter A 2026-12-17: re-opened WHO eLENA + BJOG 2014 review: 1.5-2.0 g elemental, low-calcium populations; trials \">=1 g/day ... from 20 weeks\"; \">800 mg/day\" iron note match. WHO page gives no divided doses, start week or iron spacing (GAPs stand)."
+   "Vetter A 2026-12-17: re-opened WHO eLENA + BJOG 2014 review: 1.5-2.0 g elemental, low-calcium populations; trials \">=1 g/day ... from 20 weeks\"; \">800 mg/day\" iron note match. WHO page gives no divided doses, start week or iron spacing (GAPs stand).",
+   "Vetter B 2026-12-17: re-opened WHO eLENA + BJOG 2014 (PMC4282055): 1.5-2.0 g elemental, low-calcium populations, trials from 20 weeks, >800 mg/day lowers iron absorption match. WHO page gives no start time. Provisional kept (BJOG restates WHO)."
   ],
   "pregnancy_only": true
  },
@@ -1104,12 +1145,15 @@
   ],
   "contraindications": [
    "Only for a woman or girl who is pregnant, giving birth or has just given birth; the sources give no age limit and no dose for anyone else (writer note). The calculator refuses this entry unless pregnant=True.",
-   "This low-dose combination is \"not effective for the treatment of folic acid deficiency\" (MSF) - see folic_acid / iron_anaemia entries for treatment."
+   "This low-dose combination is \"not effective for the treatment of folic acid deficiency\" (MSF) - see folic_acid / iron_anaemia entries for treatment.",
+   "\"Do not administer to patients with other forms of anaemia\" (MSF ferrous salts)."
   ],
   "warnings": [
    "Doses are ELEMENTAL iron, not tablet weight.",
    "Iron overdose is dangerous for children: 20 mg/kg of elemental iron is considered toxic (MSF) - store out of reach.",
-   "Calcium tablets lower iron absorption (see calcium entry)."
+   "Calcium tablets lower iron absorption (see calcium entry).",
+   "Do not take at the same time as doxycycline, ciprofloxacin, dolutegravir, antacids, levodopa or zinc sulfate - at least 2 hours apart; vitamin C improves absorption (MSF ferrous salts, fetch-tool summary).",
+   "May cause abdominal pain, nausea, vomiting, diarrhoea or constipation, black stools (MSF)."
   ],
   "seek_help": [
    "Pale, breathless, very tired in pregnancy: may be anaemia (treatment dose is a different entry) - get checked."
@@ -1164,7 +1208,8 @@
   "field_notes": [
    "Provisional: iron amount differs between WHO and MSF (both shown).",
    "name copied from iron_anaemia so 'iron' lookups list both uses (treatment vs pregnancy prevention); 'folic acid' alias added so folic acid lookups list it too.",
-   "Vetter A 2026-12-17: re-opened WHO eLENA + 2 MSF pages: 30-60 mg + 400 mcg, ferrous equivalents, 185 mg tablet = 60 mg iron + 400 mcg, prevention 65 mg >=12 y, 20 mg/kg toxic match. Reworded \"kills children\" (page says \"considered toxic\"; no lethal dose printed) and the folic-acid-deficiency line to the page wording."
+   "Vetter A 2026-12-17: re-opened WHO eLENA + 2 MSF pages: 30-60 mg + 400 mcg, ferrous equivalents, 185 mg tablet = 60 mg iron + 400 mcg, prevention 65 mg >=12 y, 20 mg/kg toxic match. Reworded \"kills children\" (page says \"considered toxic\"; no lethal dose printed) and the folic-acid-deficiency line to the page wording.",
+   "Vetter B 2026-12-17: re-opened WHO eLENA + both MSF pages: 30-60 mg + 400 mcg, iron equivalents, MSF 65 mg, 185 mg/60 mg tablet, 20 mg/kg toxic match. WHO page has no prevalence-based 60 mg rule. Added MSF interactions, other-anaemia contraindication, side effects."
   ],
   "pregnancy_only": true
  },
@@ -1189,7 +1234,7 @@
   "max_age_years": null,
   "min_weight_kg": null,
   "max_weight_kg": null,
-  "newborn_ok": false,
+  "newborn_ok": true,
   "adult_dose_mg": null,
   "adult_dose": "250 IU IM (CDC, MSF, WHO, Alberta Health Services); 500 IU if more than 24 hours since injury (MSF) or if the wound is older than 12 hours, heavily contaminated, or the person weighs more than 90 kg (WHO)",
   "fixed_dose": "OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; MSF; WHO; Alberta Health Services \"all ages\"). (b) 500 IU IM, single dose - MSF trigger: more than 24 hours since the injury; WHO triggers: wound older than 12 hours, heavy contamination (or risk of it), or weight over 90 kg. Give as soon as possible after the injury, with the tetanus vaccine, in a separate syringe and injection site (MSF).",
@@ -1197,13 +1242,16 @@
   "strengths": [],
   "contraindications": [
    "Known allergy to tetanus immunoglobulin (MSF).",
-   "Never IV (MSF); SC \"only if IM route is contra-indicated\" (MSF)."
+   "Never IV (MSF); SC \"only if IM route is contra-indicated\" (MSF). Alberta: \"Do not administer intravenously\"."
   ],
   "warnings": [
    "Units are IU, not mg.",
    "\"TIG is never indicated for clean and minor wounds\" (CDC); \"For minor clean wounds, tetanus vaccine is administered alone\" (MSF).",
    "Make sure it does not go into a vein - aspirate before injecting (risk of shock) (MSF).",
-   "Pregnancy and breastfeeding: no contraindication (MSF)."
+   "Pregnancy and breastfeeding: no contraindication (MSF).",
+   "Who is \"tetanus-prone\" differs: WHO wound manual - wounds \"sustained either more than 6 hours before surgical treatment\" with puncture, devitalized tissue, sepsis, soil/manure, burns, frostbite or high-velocity missile injury; MSF - fractures, deep punctures, bites, foreign bodies, soil, infection, extensive tissue damage (contusions, burns); CDC - \"dirty or major\" wounds. WHO: \"national recommendations may vary\".",
+   "Alberta Health Services indications: tetanus-prone wound with unknown/uncertain history or fewer than 3 doses of tetanus vaccine; humoral immune deficiency regardless of last dose; infants under 6 months without a 3-dose series - decide on the birth parent's documented vaccine history. Precautions: prior systemic allergy to human immunoglobulin, severe low platelets or clotting disorders. Pregnancy: \"May be used during pregnancy\" (Alberta).",
+   "Passive protection lasts about 3 to 4 weeks (MSF) - the vaccine is still needed."
   ],
   "seek_help": [
    "Jaw stiffness, muscle spasms after a wound: tetanus disease - see tetanus_immune_globulin_treatment and get help."
@@ -1240,7 +1288,8 @@
   ],
   "disagreements": [
    "OWNER \"both and notate the difference\" (2026-11-19): 250 IU (CDC, MSF, WHO, Alberta) vs 500 IU on a trigger. Neither is ranked; 250 IU sits in the first slot only because the format needs one.",
-   "The 500 IU triggers differ by source: MSF - more than 24 hours since injury; WHO wound-infection manual - wound older than 12 hours, heavy contamination (or risk of it), or weight over 90 kg. CDC and Alberta give 250 only, with no trigger. Both trigger sets shown as alternatives."
+   "The 500 IU triggers differ by source: MSF - more than 24 hours since injury; WHO wound-infection manual - wound older than 12 hours, heavy contamination (or risk of it), or weight over 90 kg. CDC and Alberta give 250 only, with no trigger. Both trigger sets shown as alternatives.",
+   "Newborns: Alberta prints 250 units for 'all ages' and gives a rule for infants under 6 months (decide on the birth parent's documented vaccine history); MSF's prophylaxis line says 'Child and adult' while its treatment line names 'Neonate, child and adult'; CDC prints no age. Vetter B set newborn_ok true on Alberta's wording (vetter A had kept newborns refused). Both readings shown."
   ],
   "status": "Provisional",
   "alternative_doses": [
@@ -1284,7 +1333,8 @@
   "field_notes": [
    "Newborns: MSF prophylaxis line says 'child and adult' (newborn not named; MSF treatment line names neonates) -> newborn refused for this use (explicit).",
    "250 IU: CDC + MSF + WHO + Alberta agree. 500 IU: MSF trigger (>24 h) and WHO triggers (>12 h, heavy contamination, >90 kg) - each single-source. Provisional (owner decision: both).",
-   "Vetter A 2026-12-17: re-opened CDC + MSF; opened WHO wound-infection manual (who.int) and Alberta Health Services page (approved). WHO's own triggers found and added (owner decision named \"WHO's 500 IU triggers\"; draft had only MSF's). \"Separate syringe and injection site\" now sourced (MSF), was a writer note. SC wording fixed to MSF's. Newborn still refused (MSF \"child and adult\"; Alberta says \"all ages\") - owner question."
+   "Vetter A 2026-12-17: re-opened CDC + MSF; opened WHO wound-infection manual (who.int) and Alberta Health Services page (approved). WHO's own triggers found and added (owner decision named \"WHO's 500 IU triggers\"; draft had only MSF's). \"Separate syringe and injection site\" now sourced (MSF), was a writer note. SC wording fixed to MSF's. Newborn still refused (MSF \"child and adult\"; Alberta says \"all ages\") - owner question.",
+   "Vetter B 2026-12-17: re-opened CDC, MSF, WHO wound manual, Alberta: 250 IU; MSF 500 IU >24 h; WHO 500 units (>12 h, heavy contamination, >90 kg) match - both trigger sets shown, neither ranked (owner decision). newborn_ok set TRUE: Alberta prints \"all ages\" and gives an under-6-months rule (was refusing newborns with no source). Added tetanus-prone definitions by source, Alberta indications/precautions, 3-4 week protection."
   ]
  },
  {
@@ -1322,7 +1372,9 @@
    "Units are IU, not mg.",
    "CDC: some experts inject part of the dose around the wound (benefit not proven).",
    "CDC: if no TIG, immune globulin intravenous (IGIV) 200 to 400 mg/kg - not FDA-approved for this use, and anti-tetanus antibody content varies by lot.",
-   "CDC: the 500 IU dose \"appears as effective as higher doses (3,000 to 6,000 IU)\"."
+   "CDC: the 500 IU dose \"appears as effective as higher doses (3,000 to 6,000 IU)\".",
+   "Alberta: \"An optimal therapeutic dose has not been established\"; some experts recommend 500 units.",
+   "CDC: US TIG preparations \"aren't licensed or formulated for intrathecal or intravenous use\"."
   ],
   "seek_help": [
    "Tetanus disease needs hospital care (spasms can stop breathing): get help."
@@ -1341,6 +1393,13 @@
     "quote": "Medical experts recommend a single, 500 international unit (IU) dose of TIG for tetanus treatment ... Administer TIG preparations intramuscularly. [fetched excerpt: the fetch tool returns a summary of a stored copy, not raw page text]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "Alberta Health Services, Tetanus Immune Globulin biological page 07-322 (published Oct 15 2026)",
+    "url": "https://www.albertahealthservices.ca/assets/info/hp/cdc/if-hp-cdc-tet-immne-globu-bio-pg-07-322.pdf",
+    "quote": "Treatment of tetanus: \"An optimal therapeutic dose has not been established\"; some experts recommend 500 units; dose per attending physician. [vetter B 2026-12-17, fetch tool quote/summary]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
   "disagreements": [],
@@ -1348,7 +1407,8 @@
   "alternative_doses": [],
   "field_notes": [
    "Verified: 500 IU single IM dose in MSF (Tier 1) + CDC (Tier 1). CDC gives no separate child dose; MSF names neonate, child and adult.",
-   "Vetter A 2026-12-17: re-opened MSF + CDC clinical care: 500 IU single IM dose, 2 sites (MSF), neonate/child/adult (MSF) match. Removed unsourced \"hospital only\" from the IGIV line."
+   "Vetter A 2026-12-17: re-opened MSF + CDC clinical care: 500 IU single IM dose, 2 sites (MSF), neonate/child/adult (MSF) match. Removed unsourced \"hospital only\" from the IGIV line.",
+   "Vetter B 2026-12-17: re-opened MSF + CDC: 500 IU IM once, 2 sites (MSF), 3,000-6,000 IU comparison, IGIV 200-400 mg/kg match. Added Alberta (no optimal dose established; some experts 500 units) and CDC not-for-IV/intrathecal. Verified kept."
   ]
  },
  {
@@ -1388,7 +1448,9 @@
    "Child under 2: front-outer thigh; 2 and over and adults: deltoid (MSF).",
    "Do not give corticosteroids at the same time - they lower vaccine effect (MSF).",
    "Pregnancy is not a contraindication (CDC, MSF).",
-   "Category I (licks on intact skin) needs no vaccine (MSF). Wash every wound for 15 minutes first (MSF)."
+   "Category I (licks on intact skin) needs no vaccine (MSF). Wash every wound for 15 minutes first (MSF).",
+   "CDC: a gluteal dose \"is unreliable and carries a risk of sciatic nerve damage\" - repeat it. Rare anaphylactic reaction (MSF).",
+   "MSF categories: I = contact or licks on intact skin (no PEP); II = nibbles on exposed skin, minor bites/scratches without bleeding (vaccine); III = bites/scratches through skin, licks on broken skin, saliva on mucosa, direct bat contact (vaccine + RIG). Bat contact: follow national recommendations (MSF)."
   ],
   "seek_help": [
    "Any bite or scratch from a bat, or an animal that may have rabies: start the schedule and get help; rabies is almost always fatal once symptoms start."
@@ -1467,7 +1529,7 @@
     "max_daily_mg": null,
     "max_daily_mg_per_kg": null,
     "duration": null,
-    "fixed_dose": "1 dose IM on days 0, 3, 7, 14 and 28, plus immune globulin (CDC)",
+    "fixed_dose": "1 dose IM on days 0, 3, 7, 14 and 28, plus immune globulin (CDC); test for rabies virus neutralizing antibody after the series (CDC)",
     "source_url": "https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html",
     "quote": "5-dose regimen ... vaccine on days 0, 3, 7, 14, and 28 [with RIG] [fetched excerpt: the fetch tool returns a summary of a stored copy, not raw page text]",
     "min_age_years": null,
@@ -1534,7 +1596,8 @@
   "field_notes": [
    "Verified: days 0, 3, 7, 14 IM in CDC (Tier 1) + MSF (Tier 1). Schedules for previously vaccinated / weak immune system differ - alternatives.",
    "Newborns: CDC 'all age groups including infants'; MSF no age limit -> newborn_ok true, min_age 0.",
-   "Vetter A 2026-12-17: re-opened CDC + MSF EssDr + MSF CG: days 0/3/7/14, 1.0 ml deltoid, thigh for children, all ages, never gluteal (repeat if given there), Zagreb, immunocompromised schedules match. Fixed \"same dose for children and adults (MSF)\" - not printed; MSF says volume depends on the vaccine. ID schedule re-sourced to MSF CG (EssDr table unreadable). Previously-vaccinated RIG question resolved."
+   "Vetter A 2026-12-17: re-opened CDC + MSF EssDr + MSF CG: days 0/3/7/14, 1.0 ml deltoid, thigh for children, all ages, never gluteal (repeat if given there), Zagreb, immunocompromised schedules match. Fixed \"same dose for children and adults (MSF)\" - not printed; MSF says volume depends on the vaccine. ID schedule re-sourced to MSF CG (EssDr table unreadable). Previously-vaccinated RIG question resolved.",
+   "Vetter B 2026-12-17: re-opened CDC + MSF vaccine + MSF CG: days 0,3,7,14; 1.0 ml HDCV/PCECV; 0.5 or 1 ml; ID 0.1 ml; Zagreb; previously vaccinated D0+D3 or 4 ID D0; immunocompromised schedules match. Added CDC antibody test, gluteal reason, MSF exposure categories."
   ]
  },
  {
@@ -1550,7 +1613,7 @@
    "ERIG"
   ],
   "route": "infiltrated into the wound (rest IM)",
-  "indication": "rabies post-exposure prophylaxis: category III exposure in a person never vaccinated before, given once with the first vaccine dose",
+  "indication": "rabies post-exposure prophylaxis: category III exposure in a person without a full previous course (CDC, MSF); MSF also gives it for category II and III exposure in immunocompromised people even after full pre-exposure prophylaxis; given once with the first vaccine dose",
   "dose_mg_per_kg": null,
   "frequency": "once",
   "max_single_dose_mg": null,
@@ -1577,7 +1640,8 @@
    "Separate syringe and site from the vaccine (MSF, CDC).",
    "Pregnancy and breastfeeding: no contraindication (MSF).",
    "Weak immune system: MSF gives RIG after category II and III exposure \"even in patients who have received a full course of pre-exposure prophylaxis\" (CDC: no RIG for previously vaccinated; CDC 5-dose schedule for immunocompromised).",
-   "No HRIG on day 0: give the first vaccine dose alone (MSF), then RIG up to day 7."
+   "No HRIG on day 0: give the first vaccine dose alone (MSF), then RIG up to day 7.",
+   "MSF: infiltrate even if the wound has already healed; for mucosal exposure without a wound, rinse with diluted RIG; avoid blood vessels (risk of shock); watch for anaphylaxis during and after (low risk)."
   ],
   "seek_help": [
    "Rabies exposure: start vaccine on day 0 even if no immune globulin is available (MSF)."
@@ -1633,7 +1697,8 @@
   "field_notes": [
    "Verified: 20 IU/kg in CDC (Tier 1) + MSF (Tier 1).",
    "Units per kg kept as text (dose_mg_per_kg is mg only).",
-   "Vetter A 2026-12-17: re-opened CDC + MSF HRIG + MSF CG: 20 IU/kg, D0-D7, from D8 not needed, dilute 2-3 fold, finger caution, F(ab')2 40 IU/kg, leftover IM (CDC) match. 40 IU/kg statement confirmed and given its context. Added MSF immunocompromised rule and vaccine-alone rule."
+   "Vetter A 2026-12-17: re-opened CDC + MSF HRIG + MSF CG: 20 IU/kg, D0-D7, from D8 not needed, dilute 2-3 fold, finger caution, F(ab')2 40 IU/kg, leftover IM (CDC) match. 40 IU/kg statement confirmed and given its context. Added MSF immunocompromised rule and vaccine-alone rule.",
+   "Vetter B 2026-12-17: re-opened CDC + MSF HRIG + MSF CG: 20 IU/kg, D0-D7, from D8 not needed, CDC 40 IU/kg re-infiltration ceiling, equine 40 IU/kg match. Indication widened to MSF immunocompromised rule; added healed-wound, mucosal rinse, anaphylaxis watch."
   ]
  },
  {
@@ -1666,13 +1731,16 @@
   ],
   "contraindications": [
    "Took an MAOI antidepressant in the last 14 days (UK SmPC).",
-   "Allergy to antihistamines (UK SmPC)."
+   "Allergy to antihistamines (UK SmPC).",
+   "Pregnancy (UK SmPC 4.6): no adequate data, risk unknown; \"Use during the third trimester may result in reactions in the newborn or premature neonates\"; not to be used in pregnancy unless a physician considers it essential. Breastfeeding: may inhibit lactation and passes into milk; not unless a physician considers it essential.",
+   "Rare hereditary galactose intolerance, total lactase deficiency or glucose-galactose malabsorption: do not take the tablets (contain lactose) (UK SmPC)."
   ],
   "warnings": [
    "Antihistamines \"have no role in treating respiratory or cardiovascular symptoms of anaphylaxis\" (Australian Prescriber 2018, PMC5895473) - for anaphylaxis see the epinephrine entries.",
    "May cause drowsiness, dizziness, blurred vision and psychomotor impairment, which may seriously affect driving and machinery (UK SmPC 4.7).",
-   "Pregnancy: no adequate data; \"Use during the third trimester may result in reactions in the newborn or premature neonates\"; not to be used unless considered essential by a physician. Breastfeeding: may inhibit lactation and pass into milk; not unless essential (UK SmPC 4.6).",
-   "Use with caution in epilepsy, raised eye pressure/glaucoma, prostate enlargement, severe high blood pressure or heart disease, bronchitis, bronchiectasis, asthma, liver or kidney impairment; the elderly are more likely to get anticholinergic effects and paradoxical excitation (UK SmPC 4.4)."
+   "Use with caution in epilepsy, raised eye pressure/glaucoma, prostate enlargement, severe high blood pressure or heart disease, bronchitis, bronchiectasis, asthma, liver or kidney impairment; the elderly are more likely to get anticholinergic effects and paradoxical excitation (UK SmPC 4.4).",
+   "Overdose: estimated lethal dose 25 to 50 mg/kg body weight (UK SmPC 4.9) - signs: sedation, paradoxical excitation, convulsions, apnoea, heart rhythm problems. Store out of children's reach.",
+   "Avoid alcohol; do not combine with other antihistamine-containing products, including cough and cold medicines (UK SmPC 4.4)."
   ],
   "seek_help": [
    "Trouble breathing, throat or tongue swelling, collapse: anaphylaxis - epinephrine and get help."
@@ -1707,8 +1775,10 @@
   "alternative_doses": [],
   "field_notes": [
    "Verified: NHS (Tier 1) + UK SmPC (Tier 1) agree on 4 mg every 4-6 h, max 24 mg/day.",
-   "Vetter A 2026-12-17: re-opened NHS + SmPC (Chlorphenamine 4mg Tablets): 4 mg every 4-6 h, max 24 mg, frail elderly 6-8 h max 3 tablets, MAOI 14 days match. Drowsiness was a writer note - now sourced (SmPC 4.7). Added SmPC 4.4 cautions and lactation. Anaphylaxis writer note replaced by a sourced line."
-  ]
+   "Vetter A 2026-12-17: re-opened NHS + SmPC (Chlorphenamine 4mg Tablets): 4 mg every 4-6 h, max 24 mg, frail elderly 6-8 h max 3 tablets, MAOI 14 days match. Drowsiness was a writer note - now sourced (SmPC 4.7). Added SmPC 4.4 cautions and lactation. Anaphylaxis writer note replaced by a sourced line.",
+   "Vetter B 2026-12-17: re-opened NHS + UK SmPC + Australian Prescriber: 4 mg every 4-6 h max 24 mg; 6-12 y 2 mg max 12 mg; frail elderly 6-8 h max 3 tablets match. avoid_in_pregnancy set TRUE (SmPC 4.6 \"not to be used in pregnancy unless\" a physician considers it essential; third-trimester newborn reactions) - wording moved to contraindications. Added lethal dose, lactose, alcohol/other antihistamines."
+  ],
+  "avoid_in_pregnancy": true
  },
  {
   "id": "chlorphenamine_allergy_child",
@@ -1741,12 +1811,16 @@
   ],
   "contraindications": [
    "Under 6 years: not recommended (UK SmPC tablets); NHS: under 1 year only if a doctor prescribed it.",
-   "Took an MAOI in the last 14 days (UK SmPC)."
+   "Took an MAOI in the last 14 days (UK SmPC).",
+   "Pregnancy (UK SmPC 4.6): no adequate data, risk unknown; \"Use during the third trimester may result in reactions in the newborn or premature neonates\"; not to be used in pregnancy unless a physician considers it essential. Breastfeeding: may inhibit lactation and passes into milk; not unless a physician considers it essential.",
+   "Rare hereditary galactose intolerance, total lactase deficiency or glucose-galactose malabsorption: do not take the tablets (contain lactose) (UK SmPC)."
   ],
   "warnings": [
    "Antihistamines \"have no role in treating respiratory or cardiovascular symptoms of anaphylaxis\" (Australian Prescriber 2018, PMC5895473) - for anaphylaxis see the epinephrine entries.",
    "NHS: do not give children under 6 cough or cold medicines that contain chlorphenamine.",
-   "May cause drowsiness; children are more likely to get anticholinergic effects and paradoxical excitation (UK SmPC 4.4, 4.7)."
+   "May cause drowsiness; children are more likely to get anticholinergic effects and paradoxical excitation (UK SmPC 4.4, 4.7).",
+   "Overdose: estimated lethal dose 25 to 50 mg/kg body weight (UK SmPC 4.9) - signs: sedation, paradoxical excitation, convulsions, apnoea, heart rhythm problems. Store out of children's reach.",
+   "Avoid alcohol; do not combine with other antihistamine-containing products, including cough and cold medicines (UK SmPC 4.4)."
   ],
   "seek_help": [
    "Trouble breathing, throat or tongue swelling, collapse: anaphylaxis - epinephrine and get help."
@@ -1774,14 +1848,18 @@
     "date": "2026-12-17"
    }
   ],
-  "disagreements": [],
+  "disagreements": [
+   "Age band at 12: UK SmPC child band is '6-12 years' (2 mg); NHS adult band starts at '12 years old or over' (4 mg). A 12-year-old fits both as printed; this table gives 12+ the adult entry. NHS gives no child amounts ('Follow the instructions in the box')."
+  ],
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
    "Provisional: the 2 mg child dose is from the UK SmPC only (NHS page gives no child mg).",
    "11.99 = 'under 12' (writer arithmetic for SmPC '6-12' with NHS '12 and over' adult band).",
-   "Vetter A 2026-12-17: re-opened SmPC + NHS: 2 mg every 4-6 h, max 12 mg, 6-12 years, not under 6 (tablets) match. NHS prints no child mg. Added NHS liquid strength and SmPC child caution. Anaphylaxis writer note replaced by a sourced line."
-  ]
+   "Vetter A 2026-12-17: re-opened SmPC + NHS: 2 mg every 4-6 h, max 12 mg, 6-12 years, not under 6 (tablets) match. NHS prints no child mg. Added NHS liquid strength and SmPC child caution. Anaphylaxis writer note replaced by a sourced line.",
+   "Vetter B 2026-12-17: re-opened NHS + UK SmPC + Australian Prescriber: 4 mg every 4-6 h max 24 mg; 6-12 y 2 mg max 12 mg; frail elderly 6-8 h max 3 tablets match. avoid_in_pregnancy set TRUE (SmPC 4.6 \"not to be used in pregnancy unless\" a physician considers it essential; third-trimester newborn reactions) - wording moved to contraindications. Added lethal dose, lactose, alcohol/other antihistamines."
+  ],
+  "avoid_in_pregnancy": true
  },
  {
   "id": "loratadine_allergy_child",
@@ -1810,13 +1888,16 @@
    "5 mg/5 ml syrup",
    "10 mg tablet"
   ],
-  "contraindications": [],
+  "contraindications": [
+   "Pregnancy: \"avoid during the first trimester (uncertain risk of hypospadias)\" (MSF) - the calculator cannot tell the trimester, so it warns in all of pregnancy. MSF prints no avoidance in the 2nd/3rd trimester. Breastfeeding: \"no contra-indication\" (MSF)."
+  ],
   "warnings": [
    "Antihistamines \"have no role in treating respiratory or cardiovascular symptoms of anaphylaxis\" (Australian Prescriber 2018, PMC5895473) - for anaphylaxis see the epinephrine entries.",
-   "Pregnancy: avoid in the first 3 months (uncertain risk of hypospadias) (MSF). Breastfeeding: no contraindication (MSF).",
    "Can cause drowsiness; avoid alcohol (MSF).",
    "Severe kidney or liver disease: same dose every other day (MSF).",
-   "Monitor if combined with CNS depressants, erythromycin, fluconazole, fluoxetine, amiodarone, ritonavir or cimetidine (MSF)."
+   "Monitor if combined with CNS depressants, erythromycin, fluconazole, fluoxetine, amiodarone, ritonavir or cimetidine (MSF).",
+   "Liquid comes as 5 mg/5 ml OR 1 mg/1 ml (NHS) - 5 mg is 5 ml of either (vetter arithmetic). Liver problems: NHS lower doses, may be every other day; MSF severe kidney or liver impairment: every other day.",
+   "Side effects: headache, dizziness, drowsiness (care driving or with machinery), nervousness, insomnia, increased appetite, rash (MSF)."
   ],
   "seek_help": [
    "Trouble breathing, throat or tongue swelling, collapse: anaphylaxis - epinephrine and get help."
@@ -1826,6 +1907,13 @@
     "source": "MSF Essential Drugs, LORATADINE oral (last updated Feb 2024)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/loratadine-oral-35652295.html",
     "quote": "Child over 2 years and under 30 kg: 5 mg (5 ml) once daily. Child over 30 kg and adult: 10 mg (1 tablet) once daily. Duration: as short as possible, a few days. Pregnancy: avoid in the first trimester. Severe renal or hepatic impairment: reduce to every other day. [fetched excerpt: the fetch tool returns a summary of a stored copy, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "NHS, How and when to take loratadine",
+    "url": "https://www.nhs.uk/medicines/loratadine/how-and-when-to-take-loratadine/",
+    "quote": "\"The usual dose in adults is 10mg, taken once a day.\" \"Children aged between 6 and 12 years can only take loratadine tablets if they weigh more than 30kg.\" \"Give children loratadine liquid instead of tablets if they are under 6 years or weigh 30kg or less.\" Liquid \"labelled either 5mg/5ml or 1mg/1ml\". Liver problems: lower doses, may be every other day. [vetter B 2026-12-17, fetch tool quotes]",
     "tier": 1,
     "date": "2026-12-17"
    },
@@ -1842,8 +1930,10 @@
   "alternative_doses": [],
   "field_notes": [
    "Provisional: single source (MSF). min_age 2 = MSF 'over 2 years' (age exactly 2 covered: writer reading).",
-   "Vetter A 2026-12-17: re-opened MSF: 5 mg <30 kg over 2 y, 10 mg over 30 kg and adult, few days, first-trimester, renal/hepatic every other day, drowsiness, alcohol match. Anaphylaxis writer note replaced by a sourced line; added MSF interaction line."
-  ]
+   "Vetter A 2026-12-17: re-opened MSF: 5 mg <30 kg over 2 y, 10 mg over 30 kg and adult, few days, first-trimester, renal/hepatic every other day, drowsiness, alcohol match. Anaphylaxis writer note replaced by a sourced line; added MSF interaction line.",
+   "Vetter B 2026-12-17: re-opened MSF loratadine; NEW source NHS loratadine (search 1 of 6). 5 mg / 10 mg bands match MSF; NHS confirms adult 10 mg once daily, tablets for 6-12 y only over 30 kg, liquid under 6 or 30 kg or less (NHS prints no child mg amount). avoid_in_pregnancy set TRUE (MSF \"avoid during the first trimester\"). Provisional kept: child mg doses MSF-only."
+  ],
+  "avoid_in_pregnancy": true
  },
  {
   "id": "loratadine_allergy_30kg",
@@ -1871,13 +1961,16 @@
   "strengths": [
    "10 mg tablet"
   ],
-  "contraindications": [],
+  "contraindications": [
+   "Pregnancy: \"avoid during the first trimester (uncertain risk of hypospadias)\" (MSF) - the calculator cannot tell the trimester, so it warns in all of pregnancy. MSF prints no avoidance in the 2nd/3rd trimester. Breastfeeding: \"no contra-indication\" (MSF)."
+  ],
   "warnings": [
    "Antihistamines \"have no role in treating respiratory or cardiovascular symptoms of anaphylaxis\" (Australian Prescriber 2018, PMC5895473) - for anaphylaxis see the epinephrine entries.",
-   "Pregnancy: avoid in the first 3 months (uncertain risk of hypospadias) (MSF). Breastfeeding: no contraindication (MSF).",
    "Can cause drowsiness; avoid alcohol (MSF).",
    "Severe kidney or liver disease: same dose every other day (MSF).",
-   "Monitor if combined with CNS depressants, erythromycin, fluconazole, fluoxetine, amiodarone, ritonavir or cimetidine (MSF)."
+   "Monitor if combined with CNS depressants, erythromycin, fluconazole, fluoxetine, amiodarone, ritonavir or cimetidine (MSF).",
+   "Liquid comes as 5 mg/5 ml OR 1 mg/1 ml (NHS) - 5 mg is 5 ml of either (vetter arithmetic). Liver problems: NHS lower doses, may be every other day; MSF severe kidney or liver impairment: every other day.",
+   "Side effects: headache, dizziness, drowsiness (care driving or with machinery), nervousness, insomnia, increased appetite, rash (MSF)."
   ],
   "seek_help": [
    "Trouble breathing, throat or tongue swelling, collapse: anaphylaxis - epinephrine and get help."
@@ -1887,6 +1980,13 @@
     "source": "MSF Essential Drugs, LORATADINE oral (last updated Feb 2024)",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/loratadine-oral-35652295.html",
     "quote": "Child over 2 years and under 30 kg: 5 mg (5 ml) once daily. Child over 30 kg and adult: 10 mg (1 tablet) once daily. Duration: as short as possible, a few days. Pregnancy: avoid in the first trimester. Severe renal or hepatic impairment: reduce to every other day. [fetched excerpt: the fetch tool returns a summary of a stored copy, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "NHS, How and when to take loratadine",
+    "url": "https://www.nhs.uk/medicines/loratadine/how-and-when-to-take-loratadine/",
+    "quote": "\"The usual dose in adults is 10mg, taken once a day.\" \"Children aged between 6 and 12 years can only take loratadine tablets if they weigh more than 30kg.\" \"Give children loratadine liquid instead of tablets if they are under 6 years or weigh 30kg or less.\" Liquid \"labelled either 5mg/5ml or 1mg/1ml\". Liver problems: lower doses, may be every other day. [vetter B 2026-12-17, fetch tool quotes]",
     "tier": 1,
     "date": "2026-12-17"
    },
@@ -1903,8 +2003,10 @@
   "alternative_doses": [],
   "field_notes": [
    "Provisional: single source (MSF). min_age 2 copied from the child band so a heavy toddler is refused (MSF gives no dose under 2 at any weight; writer reading).",
-   "Vetter A 2026-12-17: re-opened MSF: 5 mg <30 kg over 2 y, 10 mg over 30 kg and adult, few days, first-trimester, renal/hepatic every other day, drowsiness, alcohol match. Anaphylaxis writer note replaced by a sourced line; added MSF interaction line."
-  ]
+   "Vetter A 2026-12-17: re-opened MSF: 5 mg <30 kg over 2 y, 10 mg over 30 kg and adult, few days, first-trimester, renal/hepatic every other day, drowsiness, alcohol match. Anaphylaxis writer note replaced by a sourced line; added MSF interaction line.",
+   "Vetter B 2026-12-17: re-opened MSF loratadine; NEW source NHS loratadine (search 1 of 6). 5 mg / 10 mg bands match MSF; NHS confirms adult 10 mg once daily, tablets for 6-12 y only over 30 kg, liquid under 6 or 30 kg or less (NHS prints no child mg amount). avoid_in_pregnancy set TRUE (MSF \"avoid during the first trimester\"). Provisional kept: child mg doses MSF-only."
+  ],
+  "avoid_in_pregnancy": true
  },
  {
   "id": "prednisolone_allergic_inflammatory",
@@ -1943,7 +2045,8 @@
    "The mg/kg here is the DAILY amount: give it once in the morning, or split it into 2 doses (MSF).",
    "Over 10 days: reduce a high starting dose as quickly as possible to the lowest dose that works; over 3 weeks: reduce gradually to avoid adrenal suppression (MSF). Long high-dose use: adrenal suppression, muscle wasting, slowed growth (MSF).",
    "Pregnancy: no contraindication (MSF).",
-   "Specific asthma and croup doses: MSF clinical guideline chapters not opened this round (GAP)."
+   "Specific asthma and croup doses: MSF clinical guideline chapters not opened this round (GAP).",
+   "Breastfeeding: no contraindication; lowest effective dose; over 7 days at more than 40 mg daily take just after a feed and wait 4 hours before the next feed if possible (MSF)."
   ],
   "seek_help": [
    "Severe asthma or allergic reaction: get help. \"Corticosteroids should only be administered after adrenaline and resuscitation\" (Australian Prescriber 2018)."
@@ -1964,14 +2067,43 @@
     "date": "2026-12-17"
    }
   ],
-  "disagreements": [],
+  "disagreements": [
+   "Different uses, neither ranked: MSF general allergic/inflammatory 0.5-2 mg/kg/day (max 80 mg daily); Australian Prescriber anaphylaxis with persistent wheeze / 2-day follow-up 1 mg/kg (max 50 mg). The 1 mg/kg sits inside MSF's range; the 50 mg cap is lower than MSF's 80 mg."
+  ],
   "status": "Provisional",
-  "alternative_doses": [],
+  "alternative_doses": [
+   {
+    "label": "Anaphylaxis with persistent wheeze, or 2-day follow-up course after a severe reaction (different use; Australian Prescriber 2018)",
+    "when": "after adrenaline and resuscitation; persistent wheeze, or to reduce recurrence after a severe reaction",
+    "dose_mg_per_kg": [
+     1,
+     1
+    ],
+    "frequency": "once daily",
+    "doses_per_day": [
+     1,
+     1
+    ],
+    "max_single_dose_mg": 50,
+    "max_daily_mg": 50,
+    "max_daily_mg_per_kg": null,
+    "duration": "2 days (follow-up course)",
+    "fixed_dose": "oral prednisolone 1 mg/kg (maximum 50 mg); follow-up 2-day course of oral steroid (Australian Prescriber 2018)",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5895473",
+    "quote": "\"oral prednisolone 1 mg/kg (maximum 50 mg) or intravenous hydrocortisone 5 mg/kg (maximum 200 mg)\"; \"It is reasonable to prescribe a 2-day course of oral steroid\" [vetter B 2026-12-17; fetch tool quotes; 'daily' and the link of 1 mg/kg to the 2-day course are fetch-tool summary]",
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
   "field_notes": [
    "Provisional: single source (MSF).",
    "Newborns: MSF says 'child and adult' with no age; calculator refuses under 1 month (newborn_ok false) - explicit refusal.",
    "max_single_dose_mg 80 = MSF daily max applied to a once-daily dose (writer arithmetic, same number).",
-   "Vetter A 2026-12-17: re-opened MSF: 0.5-2 mg/kg once daily or 2 divided doses, max 80 mg, taper >3 weeks, ulcer contraindication, pregnancy match. Strength now read on the page (was a writer note). Indication example \"severe asthma attack\" removed (page names only allergic and inflammatory diseases or reactions). Writer-note seek_help (\"work slowly (hours)\", \"inhalers\") replaced by a sourced line. Added infection rule and 10-day reduction rule."
+   "Vetter A 2026-12-17: re-opened MSF: 0.5-2 mg/kg once daily or 2 divided doses, max 80 mg, taper >3 weeks, ulcer contraindication, pregnancy match. Strength now read on the page (was a writer note). Indication example \"severe asthma attack\" removed (page names only allergic and inflammatory diseases or reactions). Writer-note seek_help (\"work slowly (hours)\", \"inhalers\") replaced by a sourced line. Added infection rule and 10-day reduction rule.",
+   "Vetter B 2026-12-17: re-opened MSF + Australian Prescriber: MSF 0.5-2 mg/kg once or in 2 doses, max 80 mg daily, taper rules match. ADDED Australian Prescriber dose (1 mg/kg max 50 mg, anaphylaxis wheeze / 2-day course) as a different-use alternative - it was on the opened page but left out. Breastfeeding note added."
   ],
   "doses_per_day": [
    1,
@@ -2034,13 +2166,42 @@
     "date": "2026-12-17"
    }
   ],
-  "disagreements": [],
+  "disagreements": [
+   "Related but different uses, neither ranked: MSF severe allergic/inflammatory reaction when oral not possible - child 1 month-11 y 4 mg/kg (max 100 mg), 12 y+ 100-200 mg, IM or slow IV, repeatable 6-8-hourly up to 3-4 times; Australian Prescriber anaphylaxis with persistent wheeze - IV 5 mg/kg (max 200 mg), no age band. For a child the Australian Prescriber figure is higher (5 vs 4 mg/kg; cap 200 vs 100 mg)."
+  ],
   "status": "Provisional",
-  "alternative_doses": [],
+  "alternative_doses": [
+   {
+    "label": "Anaphylaxis with persistent wheeze, after adrenaline (related but different use; Australian Prescriber 2018)",
+    "when": "anaphylaxis with persistent wheeze, only after adrenaline and resuscitation",
+    "dose_mg_per_kg": [
+     5,
+     5
+    ],
+    "frequency": "once (repeat not stated on the page read)",
+    "doses_per_day": [
+     1,
+     1
+    ],
+    "max_single_dose_mg": 200,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "intravenous hydrocortisone 5 mg/kg (maximum 200 mg) (Australian Prescriber 2018)",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5895473",
+    "quote": "\"oral prednisolone 1 mg/kg (maximum 50 mg) or intravenous hydrocortisone 5 mg/kg (maximum 200 mg)\" [vetter B 2026-12-17; fetch tool quote]",
+    "min_age_years": 0.08,
+    "max_age_years": 11.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
   "field_notes": [
    "Provisional: single source (MSF).",
    "doses_per_day [3,4] read from 'up to 3 or 4 times' (writer reading).",
-   "Vetter A 2026-12-17: re-opened MSF: 4 mg/kg max 100 mg (1 month-11 y), 100-200 mg (12+), repeat 6-8 h up to 3-4 times, IM/slow IV, infection rule, pregnancy/breastfeeding match. Strength now read on the page (was a writer note). Writer-note epinephrine line replaced by a sourced line. Added MSF prolonged-use caution."
+   "Vetter A 2026-12-17: re-opened MSF: 4 mg/kg max 100 mg (1 month-11 y), 100-200 mg (12+), repeat 6-8 h up to 3-4 times, IM/slow IV, infection rule, pregnancy/breastfeeding match. Strength now read on the page (was a writer note). Writer-note epinephrine line replaced by a sourced line. Added MSF prolonged-use caution.",
+   "Vetter B 2026-12-17: re-opened MSF hydrocortisone + Australian Prescriber: MSF 4 mg/kg max 100 mg / 100-200 mg, 6-8-hourly up to 3-4 times, vial 100 mg in 2 ml match. ADDED Australian Prescriber IV 5 mg/kg (max 200 mg) for anaphylaxis with persistent wheeze as a related-use alternative (on the opened page, left out before). Provisional kept."
   ],
   "doses_per_day": [
    3,
@@ -2100,12 +2261,41 @@
     "date": "2026-12-17"
    }
   ],
-  "disagreements": [],
+  "disagreements": [
+   "Related but different uses, neither ranked: MSF severe allergic/inflammatory reaction when oral not possible - child 1 month-11 y 4 mg/kg (max 100 mg), 12 y+ 100-200 mg, IM or slow IV, repeatable 6-8-hourly up to 3-4 times; Australian Prescriber anaphylaxis with persistent wheeze - IV 5 mg/kg (max 200 mg), no age band. For a child the Australian Prescriber figure is higher (5 vs 4 mg/kg; cap 200 vs 100 mg)."
+  ],
   "status": "Provisional",
-  "alternative_doses": [],
+  "alternative_doses": [
+   {
+    "label": "Anaphylaxis with persistent wheeze, after adrenaline (related but different use; Australian Prescriber 2018)",
+    "when": "anaphylaxis with persistent wheeze, only after adrenaline and resuscitation",
+    "dose_mg_per_kg": [
+     5,
+     5
+    ],
+    "frequency": "once (repeat not stated on the page read)",
+    "doses_per_day": [
+     1,
+     1
+    ],
+    "max_single_dose_mg": 200,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "intravenous hydrocortisone 5 mg/kg (maximum 200 mg) (Australian Prescriber 2018)",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5895473",
+    "quote": "\"oral prednisolone 1 mg/kg (maximum 50 mg) or intravenous hydrocortisone 5 mg/kg (maximum 200 mg)\" [vetter B 2026-12-17; fetch tool quote]",
+    "min_age_years": 12,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
   "field_notes": [
    "Provisional: single source (MSF).",
-   "Vetter A 2026-12-17: re-opened MSF: 4 mg/kg max 100 mg (1 month-11 y), 100-200 mg (12+), repeat 6-8 h up to 3-4 times, IM/slow IV, infection rule, pregnancy/breastfeeding match. Strength now read on the page (was a writer note). Writer-note epinephrine line replaced by a sourced line. Added MSF prolonged-use caution."
+   "Vetter A 2026-12-17: re-opened MSF: 4 mg/kg max 100 mg (1 month-11 y), 100-200 mg (12+), repeat 6-8 h up to 3-4 times, IM/slow IV, infection rule, pregnancy/breastfeeding match. Strength now read on the page (was a writer note). Writer-note epinephrine line replaced by a sourced line. Added MSF prolonged-use caution.",
+   "Vetter B 2026-12-17: re-opened MSF hydrocortisone + Australian Prescriber: MSF 4 mg/kg max 100 mg / 100-200 mg, 6-8-hourly up to 3-4 times, vial 100 mg in 2 ml match. ADDED Australian Prescriber IV 5 mg/kg (max 200 mg) for anaphylaxis with persistent wheeze as a related-use alternative (on the opened page, left out before). Provisional kept."
   ]
  },
  {
@@ -2145,7 +2335,9 @@
    "Monitor and record signs of dehydration and vital signs every 15 to 30 minutes until they are stable for at least an hour (MSF Appendix 14).",
    "Give ORS by mouth while the IV is being set up if the person can drink; once they can drink safely (often within 2 hours) give ORS as tolerated (MSF dehydration guideline). Appendix 14: ORS about 5 ml/kg/hour alongside the IV once the child can drink.",
    "Shock from other causes (bleeding, infection, anaphylaxis): separate shock volumes not read this round (GAP).",
-   "Newborns: sources give no separate newborn line (under 12 months band covers them as written)."
+   "Newborns: sources give no separate newborn line (under 12 months band covers them as written).",
+   "Reassess dehydration at the end of the IV course (\"3 hours for children, 6 hours for infants\", MSF Appendix 14), then continue with Plan A, B or C. Monitor continuously for fluid overload (Appendix 14).",
+   "Ringer lactate \"remains in the intravascular compartment for 1 to 2 hours\"; some commercial solutions do not contain lactate (MSF Ringer lactate page)."
   ],
   "seek_help": [
    "Severe dehydration in a baby is an emergency: get help."
@@ -2179,7 +2371,9 @@
   "field_notes": [
    "100 ml/kg and 6 hours totals: writer arithmetic (30+70; 1+5).",
    "Provisional (vetter A 2026-12-17): both opened sources are MSF pages. Appendix 14 is \"adapted from\" WHO Pocket book of hospital care for children (2013) but WHO's own page was not opened (search found no who.int copy). Same two-MSF-pages rule the writer applied to glucose. Owner may judge differently.",
-   "Vetter A 2026-12-17: re-opened MSF dehydration guideline, Appendix 14 and MSF Ringer lactate page: 30/70 ml/kg, 1 h + 5 h (<12 mo), 30 min + 2.5 h (>=12 mo), repeat if radial pulse weak, 0.9% NaCl substitute match. ERRORS FIXED: \"watch urine and fluid overload\" not printed (removed); malnutrition line was \"do NOT use\" for everyone - page says children with malnutrition; 0.9% preference list was cited to the dehydration page but is on the Ringer lactate page (source added). Status Verified -> Provisional."
+   "Vetter A 2026-12-17: re-opened MSF dehydration guideline, Appendix 14 and MSF Ringer lactate page: 30/70 ml/kg, 1 h + 5 h (<12 mo), 30 min + 2.5 h (>=12 mo), repeat if radial pulse weak, 0.9% NaCl substitute match. ERRORS FIXED: \"watch urine and fluid overload\" not printed (removed); malnutrition line was \"do NOT use\" for everyone - page says children with malnutrition; 0.9% preference list was cited to the dehydration page but is on the Ringer lactate page (source added). Status Verified -> Provisional.",
+   "Vetter B 2026-12-17: MSF Appendix 14 page credits WHO only for Table 14.1 ('adapted from WHO', Pocket book 2013); the Plan C table itself carries no explicit WHO attribution on the page (title slug says WHO). Treated as MSF only.",
+   "Vetter B 2026-12-17: re-opened MSF CG dehydration, Appendix 14, Ringer lactate page: 30/70 ml/kg bands and times, repeat rule, NaCl fallback, malnutrition exception, NaCl-preferred list, blood-loss rule match. Added reassessment timing and overload monitoring. Provisional kept (one publisher)."
   ]
  },
  {
@@ -2218,7 +2412,9 @@
    "Volumes are ml of fluid per kg (not mg) - multiply by weight in kg (the calculator does not do this).",
    "Monitor and record signs of dehydration and vital signs every 15 to 30 minutes until they are stable for at least an hour (MSF Appendix 14).",
    "Give ORS by mouth while the IV is being set up if the person can drink; once they can drink safely (often within 2 hours) give ORS as tolerated (MSF dehydration guideline). Appendix 14: ORS about 5 ml/kg/hour alongside the IV once the child can drink.",
-   "Shock from other causes (bleeding, infection, anaphylaxis): separate shock volumes not read this round (GAP)."
+   "Shock from other causes (bleeding, infection, anaphylaxis): separate shock volumes not read this round (GAP).",
+   "Reassess dehydration at the end of the IV course (\"3 hours for children, 6 hours for infants\", MSF Appendix 14), then continue with Plan A, B or C. Monitor continuously for fluid overload (Appendix 14).",
+   "Ringer lactate \"remains in the intravascular compartment for 1 to 2 hours\"; some commercial solutions do not contain lactate (MSF Ringer lactate page)."
   ],
   "seek_help": [
    "Severe dehydration is an emergency: get help."
@@ -2271,7 +2467,9 @@
   "field_notes": [
    "100 ml/kg and 3 hours totals: writer arithmetic.",
    "Provisional (vetter A 2026-12-17): both opened sources are MSF pages. Appendix 14 is \"adapted from\" WHO Pocket book of hospital care for children (2013) but WHO's own page was not opened (search found no who.int copy). Same two-MSF-pages rule the writer applied to glucose. Owner may judge differently.",
-   "Vetter A 2026-12-17: re-opened MSF dehydration guideline, Appendix 14 and MSF Ringer lactate page: 30/70 ml/kg, 1 h + 5 h (<12 mo), 30 min + 2.5 h (>=12 mo), repeat if radial pulse weak, 0.9% NaCl substitute match. ERRORS FIXED: \"watch urine and fluid overload\" not printed (removed); malnutrition line was \"do NOT use\" for everyone - page says children with malnutrition; 0.9% preference list was cited to the dehydration page but is on the Ringer lactate page (source added). Status Verified -> Provisional."
+   "Vetter A 2026-12-17: re-opened MSF dehydration guideline, Appendix 14 and MSF Ringer lactate page: 30/70 ml/kg, 1 h + 5 h (<12 mo), 30 min + 2.5 h (>=12 mo), repeat if radial pulse weak, 0.9% NaCl substitute match. ERRORS FIXED: \"watch urine and fluid overload\" not printed (removed); malnutrition line was \"do NOT use\" for everyone - page says children with malnutrition; 0.9% preference list was cited to the dehydration page but is on the Ringer lactate page (source added). Status Verified -> Provisional.",
+   "Vetter B 2026-12-17: MSF Appendix 14 page credits WHO only for Table 14.1 ('adapted from WHO', Pocket book 2013); the Plan C table itself carries no explicit WHO attribution on the page (title slug says WHO). Treated as MSF only.",
+   "Vetter B 2026-12-17: re-opened MSF CG dehydration, Appendix 14, Ringer lactate page: 30/70 ml/kg bands and times, repeat rule, NaCl fallback, malnutrition exception, NaCl-preferred list, blood-loss rule match. Added reassessment timing and overload monitoring. Provisional kept (one publisher)."
   ]
  }
 ]
