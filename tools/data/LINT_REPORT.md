@@ -1,0 +1,434 @@
+# Card lint report
+
+Made by tools/lint_cards.py. 324 card files checked. Full list: tools/data/lint_report.psv.
+
+Card statuses: Provisional 261, Unverified 61, Verified 2
+
+| Issue | Severity | Count |
+|---|---|---|
+| overlong | info | 302 |
+| possible_dose | info | 18 |
+| src_uncited | info | 8 |
+| ref_H_dead | info | 1 |
+| ref_K_dead | info | 1 |
+| overlong | warn | 514 |
+| tool_dose_no_id | warn | 8 |
+| cite_no_src | warn | 3 |
+
+Severity: error = breaks format or a rule; warn = writer/vetter should fix; info = report only (VET/VET2/SRC long lines are allowed; possible_dose may be a false positive).
+
+## By batch
+
+| Batch | cite_no_src | overlong | possible_dose | ref_H_dead | ref_K_dead | src_uncited | tool_dose_no_id |
+|---|---|---|---|---|---|---|---|
+| batchR1 | 0 | 139 | 2 | 1 | 0 | 0 | 0 |
+| batchR2 | 0 | 241 | 5 | 0 | 0 | 1 | 0 |
+| batchR3 | 1 | 115 | 0 | 0 | 0 | 0 | 0 |
+| batchR4 | 0 | 106 | 1 | 0 | 0 | 1 | 0 |
+| batchR5 | 0 | 104 | 0 | 0 | 1 | 0 | 0 |
+| batchR6 | 1 | 42 | 2 | 0 | 0 | 1 | 0 |
+| batchR7 | 0 | 46 | 8 | 0 | 0 | 1 | 8 |
+| batchR8 | 1 | 23 | 0 | 0 | 0 | 4 | 0 |
+
+## Errors and warnings (first 400)
+
+- H001 (batchR1) line 32, overlong: TOOL 308 chars: TOOL / drug_dose / amitriptyline (id: amitriptyline_nerve_pain) / nerve pain (neuropathic pain), adu
+- H001 (batchR1) line 67, overlong: FACT 368 chars: FACT / keep-cool reading / [2] sec 11.2 prints "rewarmed gradually, with rest, elevation, and gentle
+- H003 (batchR1) line 17, overlong: FACT 308 chars: FACT / risk groups / WHO high-risk groups for preventive treatment: preschool and school-age childre
+- H004 (batchR1) line 10, overlong: STEP 375 chars: STEP / PRIMARY bear/walrus/seal / Cook thoroughly with a meat thermometer. [1] Alaska: "Cook meats u
+- H004 (batchR1) line 11, overlong: WARN 329 chars: WARN / boiled is not enough / In one Alaska outbreak walrus boiled about 1 hour was cooked outside b
+- H004 (batchR1) line 24, overlong: EXAMPLE 303 chars: EXAMPLE / Boreal September bear / Writer adaptation: bear shot in September; butcher with dedicated 
+- H006 (batchR1) line 35, overlong: EXAMPLE 324 chars: EXAMPLE / Gulf October / Writer adaptation: red tide reported on the coast: no clams, oysters or mus
+- H007 (batchR1) line 10, overlong: STEP 323 chars: STEP / PRIMARY 1 / Stay indoors with doors and windows closed, "seal large gaps as much as possible"
+- H007 (batchR1) line 27, overlong: STOP 321 chars: STOP / symptoms / Repeated cough, shortness of breath, wheeze, chest tightness or pain, palpitations
+- H007 (batchR1) line 44, overlong: EXAMPLE 303 chars: EXAMPLE / PNW September / Writer adaptation: 10 days of smoke, visual range 3 miles ([2]: under 5 mi
+- H009 (batchR1) line 27, overlong: WARN 322 chars: WARN / septic / Septic after a flood: pumped systems need electricity and without it sewage can back
+- H009 (batchR1) line 60, overlong: TOOL 346 chars: TOOL / drug_dose / doxycycline (id: doxycycline_general, doxycycline_general_adult) / general dosing
+- H010 (batchR1) line 2, overlong: WHY 310 chars: WHY / split rule / Split 2026-12-17 (owner approved): H010 = building the spring collection (with or
+- H010 (batchR1) line 8, overlong: STEP 313 chars: STEP / primary / PRIMARY (WEDC method): where the flow meets peak demand and the water carries littl
+- H010 (batchR1) line 10, overlong: FACT 302 chars: FACT / backup / BACKUP if no materials for a box: protect the spring with a clay-sealed, backfilled 
+- H010 (batchR1) line 12, overlong: FACT 327 chars: FACT / box-jobs / WEDC: a spring box can be "A sedimentation chamber where particles of sand carried
+- H010 (batchR1) line 14, overlong: DECIDE 322 chars: DECIDE / box-or-not-2 / Flow steady and the eye can be reached down to clay or rock -> build a captu
+- H010 (batchR1) line 19, overlong: STOP 347 chars: STOP / trench / Digging a spring capture is trench work: "Workers should never enter a trench that d
+- H010 (batchR1) line 37, overlong: WARN 324 chars: WARN / cement / Wet cement is "caustic, abrasive, and absorbs moisture"; "cement burns may not cause
+- H010 (batchR1) line 38, overlong: STEP 318 chars: STEP / dig / Build the capture directly over the spring pool after digging down to the impermeable l
+- H010 (batchR1) line 45, overlong: STEP 302 chars: STEP / maint / Fry: clean site monthly; every 6 months or when water looks unclean, open reservoir a
+- H010 (batchR1) line 47, overlong: STEP 305 chars: STEP / treat / BACKUP and default after any storm or turbid flow: boil, or 8 drops household bleach 
+- H011 (batchR1) line 34, overlong: EXAMPLE 346 chars: EXAMPLE / budget / Family of 4 + 2 dry cows + 10 goats. People 4 x 7.5-15 L = 30-60 L/day [1]. Cows 
+- H015 (batchR1) line 18, overlong: STEP 330 chars: STEP / shingle-1 / Asphalt shingle: break the seal of the shingle above with a putty knife, pull the
+- H017 (batchR1) line 2, overlong: WHY 431 chars: WHY / split rule / Split 2026-12-17 (owner approved): H017 = hazards of PLACES on the farm and to th
+- H019 (batchR1) line 18, overlong: FACT 314 chars: FACT / bedding-2 / Winter bedding is not required if cattle have wind-protected areas and are not we
+- H020 (batchR1) line 11, overlong: FACT 316 chars: FACT / snow-cattle-2 / Alberta Agriculture: snow is acceptable for mature cows and young cattle in g
+- H020 (batchR1) line 12, overlong: FACT 324 chars: FACT / snow-sheep / Sheep: snow is not acceptable for wethers, feedlot lambs or lactating ewes; it m
+- H020 (batchR1) line 16, overlong: FACT 330 chars: FACT / water-box / Energy-free option: the Water Box is set through the ice of a dugout, slough or s
+- H022 (batchR1) line 7, overlong: FACT 316 chars: FACT / regional scope / Writer adaptation: this card is for places where outdoor air stays below fre
+- H022 (batchR1) line 38, overlong: DECIDE 316 chars: DECIDE / raised cache vs box / Writer adaptation: a traditional raised log cache on poles keeps out 
+- H022 (batchR1) line 40, overlong: EXAMPLE 320 chars: EXAMPLE / interior Alaska moose (cont.) / Writer adaptation: hang quarters in game bags in shade unt
+- H022 (batchR1) line 60, overlong: FACT 335 chars: FACT / ice cellars / Ice cellars are "dug 5 to 40 feet deep into permafrost"; "changes to the permaf
+- H023 (batchR1) line 24, overlong: WARN 316 chars: WARN / absorbers in wrong containers / Oxygen absorbers are "not an effective treatment method" for 
+- H023 (batchR1) line 30, overlong: DECIDE 322 chars: DECIDE / container choice / Dry, low-oil food in small lots: jar, can, PETE or pouch with absorber. 
+- H023 (batchR1) line 32, overlong: EXAMPLE 308 chars: EXAMPLE / Gulf Coast pantry (cont.) / Writer adaptation: move bulk buckets to the coolest interior o
+- H024 (batchR1) line 16, overlong: STEP 316 chars: STEP / PRIMARY seal / Traditional cold rendering, kept cold: chunks or strips in containers until th
+- H024 (batchR1) line 24, overlong: STEP 312 chars: STEP / bear fat / Writer adaptation: render like lard. Bear meat carries Trichinella that freezing, 
+- H024 (batchR1) line 31, overlong: EXAMPLE 317 chars: EXAMPLE / Arctic family / A ringed seal gives about 4-5 gallons of oil [1]. Writer/V2 adaptation: re
+- H026 (batchR1) line 28, overlong: EXAMPLE 304 chars: EXAMPLE / Yukon winter / Writer adaptation: a family lifts chicory roots in November, stores them in
+- H027 (batchR1) line 10, overlong: FACT 335 chars: FACT / dung and residues / WHO lists animal dung and crop wastes among solid fuels burned in ineffic
+- H028 (batchR1) line 31, overlong: EXAMPLE 306 chars: EXAMPLE / -40 morning / Writer adaptation: plug block and pan heaters into the solar/battery bank be
+- H029 (batchR1) line 19, overlong: STEP 314 chars: STEP / root plate / Use a tractor with grapple loader or winch to tip the root plate back, leaving a
+- H029 (batchR1) line 27, overlong: WARN 341 chars: WARN / kickback / Kickback: when the top quarter of the bar (kickback zone) touches wood or metal th
+- H029 (batchR1) line 28, overlong: WARN 345 chars: WARN / barber chair / Leaning trunks can split violently, "half the tree trunk to jump out backwards
+- H029 (batchR1) line 32, overlong: TOOL 344 chars: TOOL / drug_dose / tetanus immune globulin (id: tetanus_immune_globulin_wound) / tetanus prevention 
+- H029 (batchR1) line 36, overlong: EXAMPLE 308 chars: EXAMPLE / ice storm limb / Writer adaptation: an ice-broken limb hangs over the woodshed path. Flag 
+- H030 (batchR1) line 29, overlong: WARN 339 chars: WARN / quicklime-heat / Quicklime (calcium oxide) reacts with water and "liberates heat", forming ca
+- H033 (batchR1) line 2, overlong: WHY 309 chars: WHY / split rule / Split 2026-12-17 (owner approved): H033 = protecting any water source (spring or 
+- H033 (batchR1) line 22, overlong: STEP 369 chars: STEP / fence-who / Fence the spring area with a robust barrier and lockable gate so animals cannot e
+- H034 (batchR1) line 2, overlong: WHY 392 chars: WHY / split rule / Split 2026-12-17 (owner approved): H034 = operator safety with MACHINES and GAS S
+- H034 (batchR1) line 50, overlong: DECIDE 311 chars: DECIDE / silo-wait / Two figures for the same use (days to stay out of a silo after filling): NIOSH 
+- H035 (batchR1) line 14, overlong: FACT 343 chars: FACT / treatment / Treatment mainly symptomatic; albendazole or mebendazole "may or may not help" ([
+- H035 (batchR1) line 37, overlong: DECIDE 322 chars: DECIDE / CWD no lab / After collapse no testing labs: writer adaptation: in known CWD zones take onl
+- H038 (batchR1) line 13, overlong: FACT 316 chars: FACT / hypothermia / Hypothermia: "After at least 30 minutes of immersion, body temperature will beg
+- H039 (batchR1) line 31, overlong: WARN 303 chars: WARN / bleeding / On a blood thinner, watch for red or dark brown urine; red or black tarry stool; v
+- H040 (batchR1) line 33, overlong: WARN 330 chars: WARN / hyperstim-def / NICE: drug induction can cause hyperstimulation, which can change the fetal h
+- H040 (batchR1) line 37, overlong: DECIDE 327 chars: DECIDE / wait-or-induce / GDM: NICE advises birth by 40+6 weeks [3]. Other mothers: NICE says stillb
+- H040 (batchR1) line 39, overlong: EXAMPLE 321 chars: EXAMPLE / big-for-dates / Mother at 30 weeks measures large, urine strip shows sugar twice. Writer a
+- H042 (batchR1) line 22, overlong: FACT 305 chars: FACT / forgot-pass / If the device is still open (mapped) and no passphrase is known, the FAQ (secti
+- H042 (batchR1) line 23, overlong: WARN 359 chars: WARN / volume-key-file / FAQ 6.10: "WARNING: This exposes the volume key of the LUKS1 container"; un
+- H042 (batchR1) line 42, overlong: FACT 305 chars: FACT / de-hardware / Microsoft (paraphrase): Device Encryption needs a TPM present and enabled in BI
+- H042 (batchR1) line 48, overlong: WARN 317 chars: WARN / key-offline / Writer adaptation: a key held only in the Microsoft account cannot be reached w
+- H042 (batchR1) line 50, overlong: GAP 368 chars: GAP / device-encryption / Windows 11 Home may use Device Encryption rather than full BitLocker; Micr
+- H043 (batchR1) line 21, overlong: WARN 323 chars: WARN / low-cal-veg / Most garden vegetables (tomato, cucumber, squash, cabbage) give big weights but
+- H043 (batchR1) line 35, overlong: WHY 316 chars: WHY / eer-two-versions / Two EER versions are on this card: [1][2] (NAP 2002/2005, uses PA coefficie
+- H043 (batchR1) line 44, overlong: EXAMPLE 303 chars: EXAMPLE / kcal-per-lb / Writer arithmetic from [7][9], kcal per lb (453.6 g) of food as weighed in t
+- H043 (batchR1) line 47, overlong: GAP 353 chars: GAP / kcal-values / Food energy and protein per kg for each crop and animal product (USDA FoodData C
+- H044 (batchR1) line 22, overlong: STEP 308 chars: STEP / roles / Roles for any emergency (writer adaptation of ICS): 1 Incident lead (first capable ad
+- H044 (batchR1) line 30, overlong: STEP 318 chars: STEP / watch / Shared watch: watchers observe and report suspicious activity to each other; the RCMP
+- H044 (batchR1) line 59, overlong: WARN 317 chars: WARN / property_not_life / Canada s.35 allows only force "reasonable in the circumstances" to protec
+- H045 (batchR1) line 35, overlong: EXAMPLE 307 chars: EXAMPLE / quake / After a strong quake you hear hissing at the propane line by the kitchen: everyone
+- H046 (batchR1) line 13, overlong: STOP 302 chars: STOP / kidney_flags / Urgent (kidney infection, can lead to sepsis): high temperature or feeling hot
+- H046 (batchR1) line 20, overlong: TOOL 310 chars: TOOL / drug_dose / paracetamol (id: paracetamol_oral_child, paracetamol_oral_adult) / pain and fever
+- H046 (batchR1) line 23, overlong: TOOL 386 chars: TOOL / drug_dose / nitrofurantoin (id: nitrofurantoin_cystitis_child, nitrofurantoin_cystitis_12to15
+- H046 (batchR1) line 27, overlong: TOOL 443 chars: TOOL / drug_dose / amoxicillin (id: amoxicillin_mild, amoxicillin_mild_adult) / mild infections (ear
+- H046 (batchR1) line 30, overlong: WARN 326 chars: WARN / nitro_cautions / Nitrofurantoin is not suitable for some people: check first with allergy to 
+- H046 (batchR1) line 33, overlong: TOOL 341 chars: TOOL / drug_dose / ibuprofen (id: ibuprofen_oral_child, ibuprofen_oral_child_30kg, ibuprofen_oral_ad
+- H047 (batchR1) line 37, overlong: STOP 319 chars: STOP / tularemia / Hares and rabbits can carry tularemia. If you hunt, trap or skin animals: "Use gl
+- H047 (batchR1) line 44, overlong: EXAMPLE 317 chars: EXAMPLE / outing / Two adults, 20 gauge and .22, October morning: walk a spruce edge slowly; one gro
+- H048 (batchR1) line 36, overlong: SEE 342 chars: SEE / related / H442 (lost person search, overdue triggers), H139 (newcomer screening and quarantine
+- H050 (batchR2) line 38, overlong: WARN 321 chars: WARN / bad-air / Confined-space deaths often happen because the air is oxygen-deficient, toxic or co
+- H050 (batchR2) line 42, overlong: GAP 332 chars: GAP / bad-air / No opened source gave a way to test well air without a gas meter, a ventilation meth
+- H051 (batchR2) line 18, overlong: WHY 316 chars: WHY / bleach-differ / 8.25% bleach, per gallon: CDC 8 drops [1] (one figure for all 5-9% bleach) vs 
+- H055 (batchR2) line 31, overlong: GAP 322 chars: GAP / humanure / Tier 3 lead only, no Tier 1/2 support opened: Humanure Handbook gives four 5-gal re
+- H057 (batchR2) line 47, overlong: STOP 316 chars: STOP / ash / Charcoal buried in ash may smoulder for days [2],[3]; ashes can hold live embers for da
+- H057 (batchR2) line 52, overlong: DECIDE 376 chars: DECIDE / wall clearance / If the stove has a listing label, use its clearances. If not, keep 48 in (
+- H057 (batchR2) line 53, overlong: DECIDE 339 chars: DECIDE / how much wood to cut / Writer adaptation: plan the higher figure for a drafty older house i
+- H057 (batchR2) line 54, overlong: EXAMPLE 368 chars: EXAMPLE / farmhouse install / Writer adaptation: an uncertified box stove on 12 in legs: pad of 24-g
+- H058 (batchR2) line 35, overlong: EXAMPLE 305 chars: EXAMPLE / two-storey farmhouse / Writer adaptation: family lives in the kitchen-and-parlour with the
+- H059 (batchR2) line 19, overlong: WARN 320 chars: WARN / hot-water bottles / Replace every two years, never fill with boiling water, always use a prot
+- H059 (batchR2) line 22, overlong: NEED 322 chars: NEED / supplies / Per person: sleeping bag, extra blankets, warm coat [1]; hat, mittens or gloves, s
+- H059 (batchR2) line 24, overlong: EXAMPLE 335 chars: EXAMPLE / late-winter wood shortage / Writer adaptation: a family of four with a quarter cord left m
+- H060 (batchR2) line 7, overlong: FACT 351 chars: FACT / realism / Writer adaptation: every source assumes surgery or EMS within hours (MSF: surgery w
+- H060 (batchR2) line 22, overlong: STEP 587 chars: STEP / conversion (writer: the family's job when no help is coming) / Expose the wound, pack it with
+- H060 (batchR2) line 29, overlong: WARN 355 chars: WARN / shock signs / Weak pulse, low or falling blood pressure, pale, mottled, sweaty, cold hands an
+- H060 (batchR2) line 33, overlong: TOOL 362 chars: TOOL / drug_dose / tranexamic acid (id: tranexamic_acid_trauma_child, tranexamic_acid_trauma_adult) 
+- H060 (batchR2) line 36, overlong: WARN 319 chars: WARN / gunshot or stab to trunk, neck, groin / Writer adaptation: tourniquets cannot be used; press 
+- H060 (batchR2) line 42, overlong: GAP 367 chars: GAP / TCCC and Stop the Bleed / Both sites are now approved. Stop the Bleed handout opened by second
+- H060 (batchR2) line 51, overlong: STEP 373 chars: STEP / shock first aid (IFRC, first aider) / Lay the person on their back (upper body slightly raise
+- H061 (batchR2) line 17, overlong: FACT 309 chars: FACT / closure time limit (main) / Hesperian (home/lay setting): a wound more than 12 h old should b
+- H061 (batchR2) line 18, overlong: DONT 316 chars: DONT / do not close / Do not close immediately: bites (see rabies), bullet, shell or mine wounds, in
+- H061 (batchR2) line 21, overlong: DECIDE 325 chars: DECIDE / which closure / Tissue glue: clean, straight, low-tension wounds under 12 h old, not in hai
+- H061 (batchR2) line 31, overlong: TOOL 413 chars: TOOL / drug_dose / amoxicillin-clavulanate (id: amoxicillin_clavulanate_bites, amoxicillin_clavulana
+- H061 (batchR2) line 34, overlong: TOOL 304 chars: TOOL / drug_dose / tetanus immune globulin (id: tetanus_immune_globulin_wound) / tetanus prevention 
+- H061 (batchR2) line 36, overlong: EXAMPLE 322 chars: EXAMPLE / forearm cut, 20 h old / Writer adaptation: 4 cm clean forearm cut at 20 h: past Hesperian 
+- H061 (batchR2) line 50, overlong: WARN 404 chars: WARN / deep wounds: sources differ by setting / Hesperian (home): any deep wound should be left open
+- H062 (batchR2) line 18, overlong: STOP 350 chars: STOP / compartment syndrome / Severe pain, tense limb, pins and needles, pallor: release any circula
+- H062 (batchR2) line 21, overlong: TOOL 327 chars: TOOL / drug_dose / ibuprofen (id: ibuprofen_oral_child, ibuprofen_oral_child_30kg, ibuprofen_oral_ad
+- H062 (batchR2) line 31, overlong: STOP 313 chars: STOP / do not reduce / Signs of fracture or other injury, posterior or inferior shoulder dislocation
+- H062 (batchR2) line 33, overlong: FACT 448 chars: FACT / numb or pulseless arm / Sources differ (different users): J Athl Train: neurovascular comprom
+- H062 (batchR2) line 45, overlong: EXAMPLE 350 chars: EXAMPLE / forearm fall / Writer adaptation: bent forearm, hand pink and moving. Hold still [1], padd
+- H062 (batchR2) line 56, overlong: FACT 395 chars: FACT / straightening an angled limb / Sources differ by section, both IFRC: Fractures: in a remote o
+- H063 (batchR2) line 12, overlong: STEP 416 chars: STEP / chemical burns / MSF: flush with copious water for 15 to 30 minutes; do not neutralise [2]. I
+- H063 (batchR2) line 20, overlong: WARN 408 chars: WARN / severe burn / MSF: over 10% (children) or 15% (adults) [2]; Hesperian: a large burn is 10% or
+- H063 (batchR2) line 25, overlong: FACT 494 chars: FACT / silver sulfadiazine: MSF (clinic care) / Applies to ongoing burn dressings in clinical care, 
+- H063 (batchR2) line 26, overlong: DONT 374 chars: DONT / silver sulfadiazine: Red Cross/IFRC (first aid) / Applies to first aid right after the burn: 
+- H063 (batchR2) line 32, overlong: WARN 396 chars: WARN / infection / Local: warmth, pain or fever around the burn suggests infection [1]. Systemic inf
+- H063 (batchR2) line 34, overlong: TOOL 307 chars: TOOL / drug_dose / paracetamol (id: paracetamol_oral_child, paracetamol_oral_adult) / pain and fever
+- H063 (batchR2) line 40, overlong: DECIDE 304 chars: DECIDE / home or not / Writer adaptation from [2]: minor burns (under 10% child, 15% adult, no risk 
+- H063 (batchR2) line 41, overlong: EXAMPLE 354 chars: EXAMPLE / scald on child's arm / Writer adaptation: 2-year-old scalds the whole forearm and hand: ab
+- H064 (batchR2) line 13, overlong: DECIDE 319 chars: DECIDE / exhaustion or stroke / Confused, slurring, fitting or unconscious in heat = treat as heat s
+- H064 (batchR2) line 15, overlong: STEP 303 chars: STEP / heatstroke CDC / CDC first aid: call for help, stay with the person, move to a cool shaded ar
+- H064 (batchR2) line 16, overlong: STEP 305 chars: STEP / BACKUP heatstroke / No ice: CDC lists wet skin, cold wet cloths, cool-soaked clothing, air ci
+- H064 (batchR2) line 30, overlong: STEP 348 chars: STEP / handling / Handle gently (mild, moderate and severe). Keep moderate hypothermia horizontal to
+- H064 (batchR2) line 51, overlong: EXAMPLE 326 chars: EXAMPLE / July haying / Writer adaptation: a 16-year-old stacking bales at 3 pm starts slurring and 
+- H064 (batchR2) line 52, overlong: EXAMPLE 326 chars: EXAMPLE / ice fall / Writer adaptation: adult out of a pond, shivering, clumsy, talking (mild). Hand
+- H065 (batchR2) line 29, overlong: FACT 315 chars: FACT / anaphylaxis signs / "Symptoms develop quickly, often within seconds or minutes": trouble brea
+- H065 (batchR2) line 31, overlong: TOOL 323 chars: TOOL / drug_dose / epinephrine (id: epinephrine_im_anaphylaxis_child, epinephrine_im_anaphylaxis_30k
+- H065 (batchR2) line 32, overlong: TOOL 393 chars: TOOL / drug_dose / chlorphenamine (id: chlorphenamine_allergy_child, chlorphenamine_allergy_adult) /
+- H065 (batchR2) line 33, overlong: TOOL 357 chars: TOOL / drug_dose / loratadine (id: loratadine_allergy_child, loratadine_allergy_30kg) / mild allergi
+- H065 (batchR2) line 53, overlong: TOOL 307 chars: TOOL / drug_dose / activated charcoal (id: activated_charcoal_oral) / poisoning by swallowed substan
+- H065 (batchR2) line 55, overlong: EXAMPLE 359 chars: EXAMPLE / woodpile bite / Writer adaptation: boy bitten on ankle by a rattlesnake. Carry him (no wal
+- H066 (batchR2) line 15, overlong: STEP 306 chars: STEP / PRIMARY infant / Thumbs side by side on the centre of the chest just below the nipple line, o
+- H066 (batchR2) line 23, overlong: GAP 303 chars: GAP / when to stop no help / No opened source gives a rule for stopping CPR when no help will ever a
+- H066 (batchR2) line 31, overlong: STEP 304 chars: STEP / PRIMARY infant choking / Face down along your forearm, head lower than body, up to 5 back blo
+- H066 (batchR2) line 48, overlong: VARIANT 449 chars: VARIANT / UK method (NHS) / Different guideline system, both shown: child and baby: 5 initial rescue
+- H067 (batchR2) line 35, overlong: DECIDE 305 chars: DECIDE / which route / Swallowed caustic: small drink, no vomiting [1]. Eye: 15-20 min rinse [1]. Sk
+- H067 (batchR2) line 37, overlong: EXAMPLE 321 chars: EXAMPLE / soap day / Writer adaptation: making lye soap, a splash hits a parent's eye. Second adult 
+- H068 (batchR2) line 26, overlong: WARN 334 chars: WARN / later effects / Brain damage that doesn't heal and heart damage can follow CO poisoning; nerv
+- H068 (batchR2) line 33, overlong: STOP 315 chars: STOP / heaters and ovens / Don't sleep in a room with an unvented gas or kerosene space heater; don'
+- H069 (batchR2) line 29, overlong: DECIDE 333 chars: DECIDE / isolate where / Writer adaptation: room with an opening window and a door, nearest a separa
+- H069 (batchR2) line 30, overlong: EXAMPLE 336 chars: EXAMPLE / flu-like winter / Writer adaptation: father sick with fever and cough. Spare bedroom, wind
+- H069 (batchR2) line 33, overlong: WARN 329 chars: WARN / droplet steps not enough / Vetter reading: the 1 m distance and medical masks above come from
+- H070 (batchR2) line 24, overlong: TOOL 378 chars: TOOL / drug_dose / amoxicillin-clavulanate (id: amoxicillin_clavulanate_bites, amoxicillin_clavulana
+- H070 (batchR2) line 43, overlong: EXAMPLE 307 chars: EXAMPLE / spring shed / Writer adaptation: opening a winter tool shed with nests in it. Doors open, 
+- H071 (batchR2) line 21, overlong: TOOL 340 chars: TOOL / drug_dose / oral rehydration salts (id: ors_plan_a_no_dehydration, ors_plan_b_some_dehydratio
+- H071 (batchR2) line 33, overlong: GAP 344 chars: GAP / dysentery and cholera antibiotics / The dose table has no entries for cholera (CDC names doxyc
+- H071 (batchR2) line 46, overlong: EXAMPLE 308 chars: EXAMPLE / neighbour outbreak / Two adults at a neighbouring farm get profuse watery diarrhoea the sa
+- H072 (batchR2) line 8, overlong: STEP 305 chars: STEP / PRIMARY how / Wet hands; apply soap and scrub all surfaces for 20 seconds (palms, backs, betw
+- H073 (batchR2) line 33, overlong: DECIDE 320 chars: DECIDE / tomato times by altitude / Not a real disagreement: times depend on altitude. USask's 45/50
+- H073 (batchR2) line 40, overlong: STEP 380 chars: STEP / dial gauge / Test dial gauges every year [3],[4],[15]. USDA: a gauge reading up to 2 lb high 
+- H073 (batchR2) line 41, overlong: STOP 379 chars: STOP / lids / Use new flat lids every time [4],[8],[10]; "flat lids are single-use. The sealing comp
+- H073 (batchR2) line 42, overlong: DONT 328 chars: DONT / wrong jars / Mayonnaise-type jars, two views: USask: do not reuse them at all, "not robust en
+- H073 (batchR2) line 55, overlong: NEED 318 chars: NEED / gear / Weighted-gauge pressure canner holding at least 4 quart jars, spare gaskets and weight
+- H073 (batchR2) line 57, overlong: EXAMPLE 311 chars: EXAMPLE / deer at 2,500 ft / A family cans venison cubes in quarts at 2,500 ft with a weighted-gauge
+- H073 (batchR2) line 59, overlong: FACT 303 chars: FACT / times: other vegetables / USDA Guide 4, pressure canner, 1-inch headspace, pints/quarts: corn
+- H073 (batchR2) line 61, overlong: FACT 307 chars: FACT / times: second source / UMN (reviewed 2026), 1 in headspace, pints/quarts: corn whole kernel 5
+- H073b (batchR2) line 7, overlong: STOP 346 chars: STOP / no low-acid in water bath / Water-bath canning "is recommended for naturally acidic or acidif
+- H073b (batchR2) line 8, overlong: STOP 369 chars: STOP / tested recipes only / PSU: "Use only recipes with tested proportions of ingredients"; "Do not
+- H073b (batchR2) line 9, overlong: STOP 303 chars: STOP / tomato acid required / USDA Guide 3: acid for tomatoes (whole, crushed, juiced) per quart 2 t
+- H073b (batchR2) line 21, overlong: FACT 324 chars: FACT / tomatoes raw-packed, no liquid / packed in juice / Guide 3: ½ in headspace; BWC 85/90/95/100 
+- H073b (batchR2) line 23, overlong: DECIDE 342 chars: DECIDE / juice-packed times conflict / Same use, same quantity: UMN 40 min vs Guide 3 85-100 min (an
+- H073b (batchR2) line 30, overlong: FACT 329 chars: FACT / applesauce vs UAF puree / UAF has no applesauce entry; its generic "Fruit Puree" is hot pack 
+- H073b (batchR2) line 39, overlong: STOP 383 chars: STOP / fig and Asian pear acid / "All home-canned Figs must be acidified before canning in a boiling
+- H073b (batchR2) line 47, overlong: FACT 326 chars: FACT / jelly point / Jelly without added pectin, done temperature by altitude: sea level 220°F, 1,00
+- H073b (batchR2) line 58, overlong: FACT 313 chars: FACT / fermented storage / Fully fermented pickles: about 4-6 months in the refrigerator with scum a
+- H074 (batchR2) line 7, overlong: FACT 311 chars: FACT / regional scope / Writer adaptation: cold-moist crops store most easily where winters are long
+- H074 (batchR2) line 26, overlong: STEP 309 chars: STEP / PRIMARY cellar / Writer adaptation: run two zones: a cold, damp zone near 32-40 °F for roots,
+- H077 (batchR2) line 34, overlong: EXAMPLE 327 chars: EXAMPLE / chimney-side fire / Writer adaptation: at 2 a.m. the alarm sounds with smoke near the stov
+- H079 (batchR2) line 22, overlong: STEP 322 chars: STEP / growth-2 / Writer adaptation: a child whose weight stays flat or falls for two checks in a ro
+- H079 (batchR2) line 27, overlong: DECIDE 314 chars: DECIDE / who-eats-first / Rule (writer adaptation): when food is short, keep breastfeeding women, pr
+- H080 (batchR2) line 13, overlong: TOOL 303 chars: TOOL / drug_dose / paracetamol (id: paracetamol_oral_child, paracetamol_oral_adult) / pain and fever
+- H080 (batchR2) line 14, overlong: TOOL 352 chars: TOOL / drug_dose / ibuprofen (id: ibuprofen_oral_child, ibuprofen_oral_child_30kg, ibuprofen_oral_ad
+- H080 (batchR2) line 39, overlong: EXAMPLE 324 chars: EXAMPLE / january-cold / Writer adaptation: a father gets a runny nose and sore throat over two days
+- H081 (batchR2) line 11, overlong: STEP 322 chars: STEP / bp-lifestyle / Lower blood pressure: salt "under 2 grams per day"; at least 150 minutes a wee
+- H081 (batchR2) line 65, overlong: STOP 313 chars: STOP / not-alert / St John Ambulance: "If they are not fully alert, don't try to give them something
+- H082 (batchR2) line 32, overlong: TOOL 372 chars: TOOL / drug_dose / diazepam (id: diazepam_rectal_status_child, diazepam_rectal_status_adult, diazepa
+- H082 (batchR2) line 39, overlong: DECIDE 319 chars: DECIDE / taper-or-run-out / Rule (writer adaptation): for a medicine with a sudden-stop danger [1], 
+- H082 (batchR2) line 40, overlong: DECIDE 303 chars: DECIDE / build-stock / Writer adaptation: while pharmacies work, ask the prescriber for the longest 
+- H082 (batchR2) line 41, overlong: WARN 302 chars: WARN / realism / Writer adaptation: a type 1 diabetic, a transplant recipient or someone with no thy
+- H083 (batchR2) line 35, overlong: TOOL 347 chars: TOOL / drug_dose / ibuprofen (id: ibuprofen_oral_child, ibuprofen_oral_child_30kg, ibuprofen_oral_ad
+- H083 (batchR2) line 41, overlong: NEED 312 chars: NEED / kit / Electronic digital thermometer plus a spare and batteries (or a glass/chemical dot ther
+- H083 (batchR2) line 43, overlong: EXAMPLE 325 chars: EXAMPLE / toddler / Writer adaptation: an 18-month-old has 39.4 °C, is miserable but plays after a d
+- H084 (batchR2) line 11, overlong: FACT 304 chars: FACT / sources-differ / Not the same use: WHO [1] classifies pneumonia in a child with cough or diff
+- H084 (batchR2) line 15, overlong: STOP 305 chars: STOP / very-severe / Very severe pneumonia: cough or difficult breathing plus any of: central cyanos
+- H084 (batchR2) line 40, overlong: EXAMPLE 318 chars: EXAMPLE / infant / Writer adaptation: a 9-month-old with cough and fever breathes 54/min counted twi
+- H085 (batchR2) line 25, overlong: TOOL 332 chars: TOOL / drug_dose / Ringer lactate (id: ringer_lactate_severe_dehydration_infant, ringer_lactate_seve
+- H085 (batchR2) line 34, overlong: TOOL 349 chars: TOOL / drug_dose / glucose (id: glucose_low_sugar_newborn, glucose_low_sugar_child, glucose_low_suga
+- H086 (batchR2) line 18, overlong: DECIDE 302 chars: DECIDE / expired stock / Writer adaptation: use in-date stock first; if only expired stock remains f
+- H086 (batchR2) line 25, overlong: TOOL 307 chars: TOOL / drug_dose / ibuprofen (id: ibuprofen_oral_child, ibuprofen_oral_child_30kg, ibuprofen_oral_ad
+- H086 (batchR2) line 26, overlong: TOOL 329 chars: TOOL / drug_dose / amoxicillin (id: amoxicillin_mild, amoxicillin_mild_adult) / mild infections (ear
+- H086 (batchR2) line 27, overlong: TOOL 340 chars: TOOL / drug_dose / oral rehydration salts (id: ors_plan_a_no_dehydration, ors_plan_b_some_dehydratio
+- H086 (batchR2) line 29, overlong: TOOL 309 chars: TOOL / drug_dose / epinephrine (id: epinephrine_im_anaphylaxis_child, epinephrine_im_anaphylaxis_30k
+- H086 (batchR2) line 31, overlong: DECIDE 314 chars: DECIDE / what first / Writer adaptation rule: first stock what treats the commonest killers the fami
+- H086 (batchR2) line 41, overlong: EXAMPLE 340 chars: EXAMPLE / family of four / Writer adaptation: list illnesses expected (diarrhoea, wounds, ear/chest/
+- H086 (batchR2) line 52, overlong: TOOL 326 chars: TOOL / drug_dose / vitamin K (id: vitamin_k_newborn_term, vitamin_k_newborn_preterm) / prevention of
+- H086 (batchR2) line 53, overlong: TOOL 332 chars: TOOL / drug_dose / Ringer lactate (id: ringer_lactate_severe_dehydration_infant, ringer_lactate_seve
+- H087 (batchR2) line 10, overlong: FACT 350 chars: FACT / AWaRe / Access: narrow spectrum, fewer side effects, lower resistance potential, lower cost [
+- H087 (batchR2) line 23, overlong: TOOL 378 chars: TOOL / drug_dose / amoxicillin-clavulanate (id: amoxicillin_clavulanate_bites, amoxicillin_clavulana
+- H087 (batchR2) line 24, overlong: TOOL 381 chars: TOOL / drug_dose / amoxicillin-clavulanate (id: amoxicillin_clavulanate_ear_sinus, amoxicillin_clavu
+- H087 (batchR2) line 26, overlong: TOOL 312 chars: TOOL / drug_dose / doxycycline (id: doxycycline_tickborne, doxycycline_tickborne_adult) / tick-borne
+- H087 (batchR2) line 27, overlong: TOOL 316 chars: TOOL / drug_dose / doxycycline (id: doxycycline_general, doxycycline_general_adult) / general dosing
+- H087 (batchR2) line 35, overlong: TOOL 309 chars: TOOL / drug_dose / epinephrine (id: epinephrine_im_anaphylaxis_child, epinephrine_im_anaphylaxis_30k
+- H087 (batchR2) line 47, overlong: DECIDE 315 chars: DECIDE / antibiotic or not / Infection on the "no antibiotic first" list and no danger signs: comfor
+- H087 (batchR2) line 56, overlong: WARN 322 chars: WARN / C. diff / CDC: people are "up to 10 times more likely" to get C. diff infection while taking 
+- H087 (batchR2) line 58, overlong: TOOL 336 chars: TOOL / drug_dose / penicillin V (id: penicillin_v_strep_under1, penicillin_v_strep_1to5, penicillin_
+- H087 (batchR2) line 59, overlong: TOOL 361 chars: TOOL / drug_dose / nitrofurantoin (id: nitrofurantoin_cystitis_child, nitrofurantoin_cystitis_12to15
+- H087 (batchR2) line 62, overlong: TOOL 370 chars: TOOL / drug_dose / ceftriaxone (id: ceftriaxone_severe_newborn, ceftriaxone_severe_child, ceftriaxon
+- H088 (batchR2) line 46, overlong: EXAMPLE 351 chars: EXAMPLE / 4-year-old, 16 kg, ear infection / Run: calc_safety.py amoxicillin 4 16 "ear infection". I
+- H089 (batchR2) line 16, overlong: WARN 311 chars: WARN / recipes differ / Both use about half a small spoon/teaspoon of salt and 8 small spoons/teaspo
+- H089 (batchR2) line 34, overlong: TOOL 430 chars: TOOL / drug_dose / Ringer lactate (id: ringer_lactate_severe_dehydration_infant, ringer_lactate_seve
+- H091 (batchR2) line 18, overlong: STEP 365 chars: STEP / massage how / Hesperian: put a hand on top of the womb and squeeze while moving the hand in a
+- H091 (batchR2) line 40, overlong: TOOL 368 chars: TOOL / drug_dose / iron (id: iron_anaemia, iron_anaemia_6to11, iron_anaemia_adult) / iron-deficiency
+- H091 (batchR2) line 50, overlong: DECIDE 305 chars: DECIDE / which drug / Oxytocin available: first (MSF 8.2; carbetocin is named by WHO only for the th
+- H091 (batchR2) line 56, overlong: WARN 362 chars: WARN / shock signs / Hesperian: fast pulse over 100 a minute that feels thin and faint; dropping blo
+- H092 (batchR2) line 57, overlong: WARN 310 chars: WARN / Rh negative / UCLH: after ectopic surgery an anti-D injection is needed if her blood group is
+- H092 (batchR2) line 59, overlong: WARN 311 chars: WARN / hidden abruption / Placental abruption can show NO vaginal bleeding: blood can be trapped in 
+- H093 (batchR2) line 26, overlong: WARN 381 chars: WARN / sources differ: oxygen / WHO [2] says ventilation of term babies and babies over 32 weeks is 
+- H093 (batchR2) line 53, overlong: DONT 380 chars: DONT / meconium suction / WHO notes: do not suction mouth and nose as the head is delivered; a mecon
+- H094 (batchR2) line 19, overlong: FACT 305 chars: FACT / cord sources / WHO handbook: "clean and dry care, use of antiseptics if necessary" [1]; PCPNC
+- H094 (batchR2) line 26, overlong: TOOL 326 chars: TOOL / drug_dose / vitamin K (id: vitamin_k_newborn_term, vitamin_k_newborn_preterm) / prevention of
+- H095 (batchR2) line 12, overlong: FACT 327 chars: FACT / severe pneumonia / Any general danger sign, chest in-drawing or "Stridor in calm child" = SEV
+- H095 (batchR2) line 18, overlong: TOOL 416 chars: TOOL / drug_dose / ceftriaxone (id: ceftriaxone_severe_child, ceftriaxone_severe_newborn) / severe b
+- H095 (batchR2) line 27, overlong: TOOL 332 chars: TOOL / drug_dose / Ringer lactate (id: ringer_lactate_severe_dehydration_infant, ringer_lactate_seve
+- H095 (batchR2) line 31, overlong: TOOL 398 chars: TOOL / drug_dose / oral rehydration salts (id: ors_plan_a_no_dehydration, ors_plan_b_some_dehydratio
+- H095 (batchR2) line 41, overlong: TOOL 306 chars: TOOL / drug_dose / paracetamol (id: paracetamol_oral_child, paracetamol_oral_adult) / pain and fever
+- H096 (batchR2) line 48, overlong: WARN 316 chars: WARN / raw milk / AAP (healthychildren.org): raw milk "can carry harmful germs" (Campylobacter, Salm
+- H096 (batchR2) line 50, overlong: DONT 316 chars: DONT / honey / No honey in any form before 12 months: possible source of botulism spores (MSU Extens
+- H098 (batchR2) line 16, overlong: FACT 305 chars: FACT / hand-farm yields / Older homestead estimates (Tier 3, lead only): wheat at least 15-20 bu/acr
+- H098 (batchR2) line 36, overlong: STEP 320 chars: STEP / grain harvest / Wheat: cut when straw is just turning yellow and a kernel dents under a thumb
+- H099 (batchR3) line 20, overlong: STEP 304 chars: STEP / cpb-other / CPB: thick straw mulch cut beetle numbers and helped suppress annual weeds (2020 
+- H099 (batchR3) line 24, overlong: STEP 317 chars: STEP / cuke-beetle / Striped cucumber beetle: wilt-resistant varieties, straw or plastic mulch, tran
+- H099 (batchR3) line 26, overlong: STEP 316 chars: STEP / vine-borer / Squash vine borer: plant summer squash in July (Minnesota) to miss it, yellow so
+- H099 (batchR3) line 27, overlong: STEP 314 chars: STEP / cabbage-maggot / Cabbage maggot: transplant large plants, late May/early June planting, cover
+- H102 (batchR3) line 28, overlong: EXAMPLE 327 chars: EXAMPLE / kcal-100ft / Writer arithmetic from yield-ma [1] and [6]/[5]: 100 ft potatoes (100 lb) abo
+- H106 (batchR3) line 41, overlong: DECIDE 325 chars: DECIDE / winter-light / Rule (writer adaptation): add winter light only if surplus solar power exist
+- H106 (batchR3) line 8, cite_no_src: [7] cited on line(s) 8; no SRC [7]
+- H107 (batchR3) line 19, overlong: STOP 315 chars: STOP / preg-tox / In the last 6 weeks of pregnancy the fetuses press on the rumen and reduce how muc
+- H109 (batchR3) line 17, overlong: STEP 309 chars: STEP / bloat-tube / "When the animal's life is not immediately threatened, passing a stomach tube of
+- H109 (batchR3) line 41, overlong: EXAMPLE 322 chars: EXAMPLE / kid-scours / 8-day-old kid with watery scours, still sucking, skin tent 3 s, eyes slightly
+- H109 (batchR3) line 51, overlong: WHY 335 chars: WHY / milk-differ / Merck: "milk should not be withheld" [2]. PSU lists three ways: stop milk and fe
+- H110 (batchR3) line 36, overlong: DECIDE 321 chars: DECIDE / give-up / Rule (writer adaptation): if after about 30 minutes of careful repositioning the 
+- H110 (batchR3) line 38, overlong: EXAMPLE 344 chars: EXAMPLE / ewe / Ewe straining hard for 70 minutes, one foot and a nose showing: past the 1-hour mark
+- H111 (batchR3) line 8, overlong: FACT 308 chars: FACT / principle / Order of priorities (writer adaptation): life safety first, then safe water, then
+- H112 (batchR3) line 35, overlong: EXAMPLE 314 chars: EXAMPLE / storm / Night windstorm, tree on a house in the cluster: the first adult at the rally poin
+- H114 (batchR3) line 17, overlong: WARN 306 chars: WARN / hazard-trees / Look for "dead treetops, snags, and widow makers that may cause kickbacks"; le
+- H117 (batchR3) line 27, overlong: STEP 315 chars: STEP / leak-test / Leak test each season and each connection: soapy water on valve and fitting, open
+- H117 (batchR3) line 31, overlong: EXAMPLE 304 chars: EXAMPLE / rotation / Family keeps four 5-gallon gas cans, stabilised when filled, dated, and emptied
+- H117 (batchR3) line 39, overlong: STOP 329 chars: STOP / fill-ground / "Always refill gas cans while they are in contact with the ground"; gasoline bu
+- H118 (batchR3) line 25, overlong: STEP 304 chars: STEP / what / What to back up (writer adaptation): cards and dose table, tools and MCP server, Kiwix
+- H119 (batchR3) line 8, overlong: STEP 301 chars: STEP / tier1 / Print first (writer adaptation): emergencies where there is no time to boot a compute
+- H121 (batchR3) line 54, overlong: EXAMPLE 323 chars: EXAMPLE / drilled / 6-in drilled well, 100 ft of water: UGA table 1.47 gal/ft = 147 gal; UGA: 3 pint
+- H127 (batchR3) line 24, overlong: FACT 305 chars: FACT / exhaustion signs / Heat exhaustion: heavy sweating; cool, pale, clammy skin; fast weak pulse;
+- H129 (batchR3) line 36, overlong: GAP 303 chars: GAP / global sort / Partly closed by vetter: [4] gives walk (assess third) and wave/purposeful movem
+- H130 (batchR3) line 17, overlong: FACT 314 chars: FACT / collar harms / [3]: immobilisation practices can "increase intracranial pressure, compromise 
+- H130 (batchR3) line 20, overlong: DECIDE 301 chars: DECIDE / move or not / Writer adaptation: with high-risk features [3] and no danger to rescuers, kee
+- H130 (batchR3) line 24, overlong: FACT 314 chars: FACT / tension signs / Tension pneumothorax [2]: "The trachea can deviate away from the side of a te
+- H130 (batchR3) line 33, overlong: EXAMPLE 309 chars: EXAMPLE / ladder fall / Writer adaptation: adult falls 3 m from a ladder, awake, neck pain, tingling
+- H130 (batchR3) line 56, overlong: TOOL 396 chars: TOOL / drug_dose / ibuprofen (id: ibuprofen_oral_child, ibuprofen_oral_child_30kg, ibuprofen_oral_ad
+- H132 (batchR3) line 51, overlong: TOOL 380 chars: TOOL / drug_dose / hydrocortisone (id: hydrocortisone_severe_allergic_child, hydrocortisone_severe_a
+- H132 (batchR3) line 52, overlong: TOOL 415 chars: TOOL / drug_dose / chlorphenamine (id: chlorphenamine_allergy_child, chlorphenamine_allergy_adult) /
+- H132 (batchR3) line 53, overlong: TOOL 379 chars: TOOL / drug_dose / loratadine (id: loratadine_allergy_child, loratadine_allergy_30kg) / mild allergi
+- H133 (batchR3) line 50, overlong: TOOL 351 chars: TOOL / drug_dose / epinephrine (id: epinephrine_im_anaphylaxis_child, epinephrine_im_anaphylaxis_30k
+- H133 (batchR3) line 51, overlong: TOOL 376 chars: TOOL / drug_dose / chlorphenamine (id: chlorphenamine_allergy_child, chlorphenamine_allergy_adult) /
+- H133 (batchR3) line 52, overlong: TOOL 340 chars: TOOL / drug_dose / loratadine (id: loratadine_allergy_child, loratadine_allergy_30kg) / mild allergi
+- H133 (batchR3) line 53, overlong: TOOL 333 chars: TOOL / drug_dose / glucose (id: glucose_low_sugar_newborn, glucose_low_sugar_child, glucose_low_suga
+- H134 (batchR3) line 28, overlong: GAP 304 chars: GAP / antibiotics / No matching entry in tools/data/drug_doses.json (2nd vetter: TOOL turned into GA
+- H135 (batchR3) line 27, overlong: TOOL 440 chars: TOOL / drug_dose / amoxicillin-clavulanate (id: amoxicillin_clavulanate_bites, amoxicillin_clavulana
+- H135 (batchR3) line 39, overlong: EXAMPLE 308 chars: EXAMPLE / neighbour's dog / Writer adaptation: child bitten on the calf, skin broken (category III).
+- H135 (batchR3) line 50, overlong: FACT 317 chars: FACT / low-risk animals / ACIP 2008: "Rodents are not reservoirs of rabies virus"; small rodents and
+- H136 (batchR3) line 21, overlong: STEP 313 chars: STEP / monitor in treatment / MSF tetanus care: "Constant and close monitoring of the patient's resp
+- H137 (batchR3) line 27, overlong: DONT 320 chars: DONT / skip debridement / [2]: debridement should be in the operating theatre under anaesthesia wher
+- H138 (batchR3) line 25, overlong: STEP 309 chars: STEP / tetanus case care / MSF: hospitalisation "usually lasts 3 to 4 weeks"; "a dark, quiet room" (
+- H138 (batchR3) line 32, overlong: TOOL 388 chars: TOOL / drug_dose / tetanus immune globulin (id: tetanus_immune_globulin_wound) / tetanus prevention 
+- H138 (batchR3) line 54, overlong: WARN 314 chars: WARN / tetanus danger signs / MSF: "Teach family the danger signs and instruct them to call the nurs
+- H139 (batchR3) line 8, overlong: FACT 303 chars: FACT / temperature alone / IASC: "do not depend on temperature measurement alone"; WHO: "Temperature
+- H139 (batchR3) line 41, overlong: FACT 301 chars: FACT / arrivals vaccination / UNHCR (camp standard, page marked outdated and under revision): a syst
+- H140 (batchR3) line 39, overlong: DECIDE 322 chars: DECIDE / which pest / Scabies: CDC "intense itching, especially at night, and a pimple-like skin ras
+- H141 (batchR3) line 13, overlong: TOOL 321 chars: TOOL / drug_dose / doxycycline (id: doxycycline_brucellosis, doxycycline_brucellosis_adult) / brucel
+- H141 (batchR3) line 14, overlong: TOOL 316 chars: TOOL / drug_dose / rifampicin (id: rifampicin_brucellosis, rifampicin_brucellosis_adult) / brucellos
+- H141 (batchR3) line 21, overlong: TOOL 355 chars: TOOL / drug_dose / doxycycline (id: doxycycline_q_fever, doxycycline_q_fever_adult) / Q fever (acute
+- H141 (batchR3) line 56, overlong: TOOL 369 chars: TOOL / drug_dose / doxycycline (id: doxycycline_general, doxycycline_general_adult) / general dosing
+- H142 (batchR3) line 27, overlong: TOOL 338 chars: TOOL / drug_dose / vitamin A (id: vitamin_a_measles_under6m, vitamin_a_measles_6to11m, vitamin_a_mea
+- H143 (batchR3) line 27, overlong: WARN 329 chars: WARN / stove and windows / Opening windows near a wood stove changes draft (writer adaptation). CDC:
+- H143 (batchR3) line 38, overlong: STOP 312 chars: STOP / CO alarms / CDC: "Install battery-operated or battery back-up CO detectors near every sleepin
+- H145 (batchR3) line 19, overlong: WARN 307 chars: WARN / sources disagree / Body-fluid strength: [1] 5 Tbsp (1/3 cup)/gal for 5-9% bleach (general use
+- H145 (batchR3) line 36, overlong: EXAMPLE 321 chars: EXAMPLE / stomach bug / Child vomits on the floor. Adult in gloves, apron, mask covers it in kitty l
+- H145 (batchR3) line 44, overlong: WARN 301 chars: WARN / gas symptoms / Chloramine symptoms: coughing, nausea, shortness of breath, watery eyes, chest
+- H146 (batchR3) line 26, overlong: WARN 301 chars: WARN / sources disagree jerky / Drying heat: NCHFP and PSU dry at 140ºF after or before a 160ºF heat
+- H146 (batchR3) line 27, overlong: WARN 307 chars: WARN / 140°F not enough alone / UAF: "Many home dehydrators do not heat higher than 140°F — 140°F is
+- H147 (batchR3) line 51, overlong: WARN 337 chars: WARN / MSU vs others / [8] uses pure sodium nitrate and nitrite, unlike the premixed Prague cures in
+- H149 (batchR4) line 25, overlong: DECIDE 304 chars: DECIDE / save or discard / Webbing, larvae or beetles throughout: discard [1],[4] (feeding to chicke
+- H150 (batchR4) line 6, overlong: FACT 309 chars: FACT / realism / Pressure canning is the only opened method that keeps cooked meat for about a year 
+- H153 (batchR4) line 14, overlong: STEP 302 chars: STEP / zone 2 Canada / 10-30 m: avoid conifers within 10 m of the home; conifers at least 3 m betwee
+- H153 (batchR4) line 27, overlong: NEED 315 chars: NEED / grab-and-go / BC list: water, high-calorie food, hand-crank or battery flashlight and radio, 
+- H154 (batchR4) line 34, overlong: STOP 308 chars: STOP / oily rags / Rags soaked with oils, including cooking oils, can self-heat [5]. Store oily and 
+- H154 (batchR4) line 36, overlong: STEP 321 chars: STEP / animals out / UMN: "Human safety is always the first priority"; "Even the gentlest horse can 
+- H154 (batchR4) line 47, overlong: WARN 310 chars: WARN / silo gas / UW: toxic or combustible gases may be present in a silo; ventilate a suspicious si
+- H156 (batchR4) line 28, overlong: TOOL 316 chars: TOOL / drug_dose / vitamin A (id: vitamin_a_measles_under6m, vitamin_a_measles_6to11m, vitamin_a_mea
+- H156 (batchR4) line 39, overlong: NEED 313 chars: NEED / stores / Writer adaptation: iodized salt (H158); root cellar potatoes and cabbage; dried berr
+- H156 (batchR4) line 53, overlong: TOOL 341 chars: TOOL / drug_dose / vitamin D (id: vitamin_d_rickets_under3m, vitamin_d_rickets_3to11m, vitamin_d_ric
+- H156 (batchR4) line 58, overlong: TOOL 331 chars: TOOL / drug_dose / iodized oil (id: iodized_oil_under1, iodized_oil_1to5, iodized_oil_6to15, iodized
+- H158 (batchR4) line 43, overlong: WARN 309 chars: WARN / toxicity signs / PSU: salt toxicity gives "clinical signs such as inability to rise and tremo
+- H158 (batchR4) line 45, overlong: TOOL 358 chars: TOOL / drug_dose / iodized oil (id: iodized_oil_under1, iodized_oil_1to5, iodized_oil_6to15, iodized
+- H159 (batchR4) line 23, overlong: WARN 326 chars: WARN / skin and colour / Grey-white, cool, moist skin "often means a person is in shock"; blue or da
+- H159 (batchR4) line 41, overlong: WARN 308 chars: WARN / danger list 1 / Danger signs (WTND p. 42): heavy bleeding or coughing up blood; new blue lips
+- H159 (batchR4) line 43, overlong: WARN 311 chars: WARN / danger list 3 / stiff neck with arched back (with or without stiff jaw); more than one seizur
+- H160 (batchR4) line 34, overlong: TOOL 323 chars: TOOL / drug_dose / cefalexin (id: cefalexin_skin, cefalexin_skin_adult) / skin infection (impetigo, 
+- H160 (batchR4) line 44, overlong: STOP 326 chars: STOP / anaesthesia / MSF: local anaesthetic (lidocaine without epinephrine) only for a small (under 
+- H161 (batchR4) line 54, overlong: WARN 316 chars: WARN / choking when fed / NHS stroke service: coughing before or after eating or drinking, choking, 
+- H162 (batchR4) line 49, overlong: EXAMPLE 321 chars: EXAMPLE / leg / A farmer has a red, hot shin around a cracked-heel wound, with fever. Mark the edge,
+- H162 (batchR4) line 54, overlong: TOOL 340 chars: TOOL / drug_dose / clotrimazole (id: clotrimazole_skin) / fungal skin infection (ringworm, athlete's
+- H163 (batchR4) line 10, overlong: FACT 302 chars: FACT / abx-not-needed / MSF treats a single boil with local care only (no antibiotic), and gives ant
+- H163 (batchR4) line 23, overlong: STOP 325 chars: STOP / sepsis-signs-adult / STOP - NHS urgent sepsis signs in an adult: breathing very fast; confuse
+- H163 (batchR4) line 24, overlong: STOP 302 chars: STOP / sepsis-signs-child / STOP - NHS 999 signs, child under 5: fast or difficult breathing (grunti
+- H163 (batchR4) line 28, overlong: TOOL 340 chars: TOOL / drug_dose / oral rehydration salts (id: ors_plan_a_no_dehydration, ors_plan_b_some_dehydratio
+- H163 (batchR4) line 32, overlong: DECIDE 301 chars: DECIDE / save-abx / Rule when antibiotics are scarce (writer adaptation): use drainage and nursing f
+- H164 (batchR4) line 10, overlong: STOP 321 chars: STOP / adult-signs / STOP - NHS urgent sepsis signs (adults and children 5 and over): breathing very
+- H164 (batchR4) line 29, overlong: DECIDE 322 chars: DECIDE / abx-essential-b / any sepsis or septic-shock sign, spreading cellulitis with fever, suspect
+- H164 (batchR4) line 31, overlong: TOOL 402 chars: TOOL / drug_dose / ceftriaxone (id: ceftriaxone_severe_newborn, ceftriaxone_severe_child, ceftriaxon
+- H165 (batchR4) line 17, overlong: TOOL 399 chars: TOOL / drug_dose / diazepam (id: diazepam_rectal_status_child, diazepam_rectal_status_adult, diazepa
+- H165 (batchR4) line 18, overlong: TOOL 355 chars: TOOL / drug_dose / diazepam (id: diazepam_rectal_cluster_2_5, diazepam_rectal_cluster_6_11, diazepam
+- H165 (batchR4) line 20, overlong: WARN 305 chars: WARN / breathing / Seizure drugs can slow breathing and drop pulse and blood pressure, especially in
+- H165 (batchR4) line 23, overlong: FACT 306 chars: FACT / febrile / Febrile seizures: usually children 6 months to 5 years with a fever, usually from a
+- H165 (batchR4) line 26, overlong: TOOL 301 chars: TOOL / drug_dose / paracetamol (id: paracetamol_oral_child, paracetamol_oral_adult) / pain and fever
+- H165 (batchR4) line 27, overlong: FACT 315 chars: FACT / causes / Causes to look for (MSF): fever in young children (usually a viral chest or gut infe
+- H165 (batchR4) line 35, overlong: TOOL 331 chars: TOOL / drug_dose / carbamazepine (id: carbamazepine_epilepsy_child, carbamazepine_epilepsy_12plus) /
+- H165 (batchR4) line 38, overlong: EXAMPLE 309 chars: EXAMPLE / toddler / A 2-year-old with a high fever goes stiff then jerks: time it, on the side, noth
+- H166 (batchR4) line 38, overlong: TOOL 307 chars: TOOL / drug_dose / aspirin (id: aspirin_oral_heart_attack) / suspected heart attack, adults, single 
+- H167 (batchR4) line 23, overlong: STEP 312 chars: STEP / pressure-cooker / Pressure cooker as sterilizer: wrap tools in 2 layers of paper with autocla
+- H167 (batchR4) line 24, overlong: STEP 311 chars: STEP / gloves / Gloves: throw away after one use or sterilise before reuse; to boil or steam, turn t
+- H167 (batchR4) line 36, overlong: WARN 324 chars: WARN / gauge-altitude / NCHFP: replace a dial gauge that reads more than 2 lb high or low at 5, 10 o
+- H168 (batchR4) line 22, overlong: TOOL 340 chars: TOOL / drug_dose / oral rehydration salts (id: ors_plan_a_no_dehydration, ors_plan_b_some_dehydratio
+- H168 (batchR4) line 32, overlong: EXAMPLE 306 chars: EXAMPLE / flu-week-a / Influenza-like illness: 4 of 6 family members ill. Mother (well) is the carer
+- H168 (batchR4) line 33, overlong: EXAMPLE 313 chars: EXAMPLE / flu-week-b / Rounds every 2-3 hours: drinks given, pee yes/no, breathing, alertness. The 1
+- H168 (batchR4) line 38, overlong: STOP 304 chars: STOP / cdc-danger-adult / STOP - CDC flu emergency signs, adults: difficulty breathing or shortness 
+- H169 (batchR4) line 11, overlong: FACT 331 chars: FACT / dangerous signs 2 / Also: 12 hours or more without urinating; a day or more without being abl
+- H169 (batchR4) line 12, overlong: FACT 322 chars: FACT / dangerous signs 3 / Also: strong continuous belly pain with vomiting, without diarrhoea or un
+- H169 (batchR4) line 17, overlong: DECIDE 328 chars: DECIDE / travel risk / Writer adaptation rule: go when the condition is on the dangerous-signs list 
+- H169 (batchR4) line 22, overlong: STEP 301 chars: STEP / form contents / The form asks for: name, age, sex, location, main problem, when and how it be
+- H169 (batchR4) line 28, overlong: FACT 320 chars: FACT / pregnancy signs 3 / Also: baby moving less or stopping; vaginal bleeding more than spotting, 
+- H170 (batchR4) line 18, overlong: TOOL 331 chars: TOOL / drug_dose / ibuprofen (id: ibuprofen_oral_child, ibuprofen_oral_child_30kg, ibuprofen_oral_ad
+- H170 (batchR4) line 19, overlong: TOOL 304 chars: TOOL / drug_dose / lidocaine (id: lidocaine_local_infiltration) / local anaesthesia by infiltration 
+- H170 (batchR4) line 21, overlong: TOOL 338 chars: TOOL / drug_dose / carbamazepine (id: carbamazepine_nerve_pain) / nerve pain (neuropathic pain), adu
+- H170 (batchR4) line 51, overlong: STOP 304 chars: STOP / paracetamol too much / NHS: taking other paracetamol-containing medicines (e.g. some cold and
+- H173 (batchR4) line 21, overlong: TOOL 310 chars: TOOL / drug_dose / paracetamol (id: paracetamol_oral_child, paracetamol_oral_adult) / pain and fever
+- H173 (batchR4) line 26, overlong: TOOL 340 chars: TOOL / drug_dose / oral rehydration salts (id: ors_plan_a_no_dehydration, ors_plan_b_some_dehydratio
+- H173 (batchR4) line 29, overlong: TOOL 310 chars: TOOL / drug_dose / diazepam (id: diazepam_rectal_cluster_2_5, diazepam_rectal_cluster_6_11) / seizur
+- H174 (batchR4) line 13, overlong: FACT 307 chars: FACT / review details / Same review: Novo Nordisk data, loss 2.2-2.8%, 5.7%, 8.3-8.6% after 1, 2, 3 
+- H174 (batchR4) line 15, overlong: WARN 306 chars: WARN / two scopes / FDA 28 days (all insulin, label-based) and Cochrane 6 months at 25 °C / 2 months
+- H175 (batchR4) line 7, overlong: FACT 319 chars: FACT / PRIMARY / Follow the WHO schedule as closely as the homestead can: first contact in the first
+- H175 (batchR4) line 13, overlong: TOOL 336 chars: TOOL / drug_dose / iron (id: iron_folic_acid_pregnancy) / iron and folic acid supplement in pregnanc
+- H175 (batchR4) line 14, overlong: TOOL 339 chars: TOOL / drug_dose / aspirin (id: aspirin_preeclampsia_prevention) / prevention of pre-eclampsia, high
+- H175 (batchR4) line 35, overlong: EXAMPLE 324 chars: EXAMPLE / 30 weeks / Writer adaptation: at the 30-week contact, the mother has a headache and puffy 
+- H176 (batchR5) line 8, overlong: FACT 322 chars: FACT / realism / Writer adaptation from [1],[2]: almost every problem here is fixed by better latch 
+- H176 (batchR5) line 31, overlong: FACT 312 chars: FACT / risk factors / Cracked or sore nipples, poor attachment, missed feeds, milk stasis, tight bra
+- H176 (batchR5) line 38, overlong: FACT 317 chars: FACT / antibiotics named (cont.) / cephalexin, amoxicillin/clavulanate, ciprofloxacin, clindamycin, 
+- H176 (batchR5) line 49, overlong: STOP 310 chars: STOP / baby not getting enough / PCPNC: weight loss should be under 10% in the first week; feeding f
+- H177 (batchR5) line 8, overlong: FACT 311 chars: FACT / UNICEF kit / UNICEF Clean Delivery Kit (S9902600), one delivery: 1 soap bar (approx. 100-110 
+- H177 (batchR5) line 18, overlong: FACT 328 chars: FACT / evidence / Systematic review: in a Pakistan cluster trial (community package incl. kits and T
+- H177 (batchR5) line 23, overlong: STEP 320 chars: STEP / per-birth list / Writer adaptation from [1],[3],[4]: per birth = soap, plastic sheet 90x180 c
+- H177 (batchR5) line 34, overlong: DECIDE 308 chars: DECIDE / how many kits / Writer adaptation: stock one kit per expected birth in 2 years plus one spa
+- H178 (batchR5) line 34, overlong: FACT 319 chars: FACT / chores 13-16 / 13-16: "Still needs adult supervision but ready for more adult jobs such as eq
+- H178 (batchR5) line 38, overlong: DECIDE 325 chars: DECIDE / can my child do this task / Writer adaptation from [1],[2],[3]: under 5 = no task, play yar
+- H178 (batchR5) line 40, overlong: EXAMPLE 311 chars: EXAMPLE / morning chores / Writer adaptation: parent milks goats; 3-year-old stays in fenced play ya
+- H179 (batchR5) line 30, overlong: FACT 304 chars: FACT / compost disagree / Penn State tells home composters not to compost plant material with visibl
+- H179 (batchR5) line 40, overlong: EXAMPLE 316 chars: EXAMPLE / tomato bed / Writer adaptation: tomatoes had early blight last year in bed A. This year: t
+- H181 (batchR5) line 33, overlong: EXAMPLE 303 chars: EXAMPLE / goat barn cleanout / Writer adaptation: March barn cleanout (manure + straw, roughly 30:1)
+- H182 (batchR5) line 9, overlong: FACT 319 chars: FACT / primary/backup / PRIMARY = local frost-probability table printed now (NWS/NOAA normals in the
+- H182 (batchR5) line 15, overlong: FACT 301 chars: FACT / definitions differ / Thresholds and risk levels differ by source: NWS 36°F frost / 32°F freez
+- H182 (batchR5) line 25, overlong: STEP 311 chars: STEP / own record / Writer adaptation: no internet = record each morning's minimum with a max-min th
+- H182 (batchR5) line 29, overlong: EXAMPLE 320 chars: EXAMPLE / Logan, Utah / Using [2]: Logan average last frost May 14, first frost Sep 25, 135 frost-fr
+- H183 (batchR5) line 7, overlong: FACT 315 chars: FACT / realism / Writer adaptation: after a breakdown there is no lab and no grain buyer to reject a
+- H183 (batchR5) line 36, overlong: DECIDE 307 chars: DECIDE / who gets doubtful grain / Rule (writer adaptation from [4] levels and [2] species notes): i
+- H183 (batchR5) line 56, overlong: EXAMPLE 326 chars: EXAMPLE / wet fall / Writer adaptation: a wet September leaves corn at about 25% on the ear. In a no
+- H184 (batchR5) line 46, overlong: EXAMPLE 311 chars: EXAMPLE / quarter acre beans / Writer arithmetic from [1]: 1/4 acre of pinto at 75,000 plants/acre =
+- H188 (batchR5) line 34, overlong: NEED 308 chars: NEED / gear / Seed (H189), rake, fine seedbed, board or burlap to keep carrot rows moist (writer ada
+- H189 (batchR5) line 7, overlong: FACT 337 chars: FACT / realism / Writer adaptation: after a breakdown there may be no seed to buy. The family needs 
+- H189 (batchR5) line 10, overlong: STEP 320 chars: STEP / primary / PRIMARY (writer adaptation): buy open-pollinated seed for every crop you plan to gr
+- H190 (batchR5) line 22, overlong: WARN 339 chars: WARN / spoiled / USU: over 15% moisture "will allow molds to grow"; at 20% "some bacteria can start 
+- H190 (batchR5) line 28, overlong: STEP 327 chars: STEP / bread-basic / One historical homestead bread (six medium loaves): "four and a half pints of a
+- H192 (batchR5) line 13, overlong: STOP 331 chars: STOP / fill-usu / USU: "Never fill the cooker more than one-third full to allow for expansion of the
+- H192 (batchR5) line 21, overlong: STOP 335 chars: STOP / kidney-hc / Health Canada (dry red kidney beans): soak at least 5 hours in 2-3 times their vo
+- H192 (batchR5) line 22, overlong: STOP 357 chars: STOP / slow-cooker / Slow cookers: Health Canada says slow cookers and crock pots "do not reach suff
+- H192 (batchR5) line 26, overlong: GAP 305 chars: GAP / kidney-pressure / Whether pressure cooking alone destroys PHA: no opened page says (NDSU FN193
+- H192 (batchR5) line 32, overlong: EXAMPLE 310 chars: EXAMPLE / week / Family of 4, 1 lb dry pinto: no soak, add 1 Tbsp oil and salt, fill no more than on
+- H192 (batchR5) line 34, overlong: GAP 303 chars: GAP / pc-safety / Gasket care, vent checks, altitude adjustment for pressure cooking: not in NDSU [1
+- H194 (batchR5) line 31, overlong: EXAMPLE 330 chars: EXAMPLE / hand-check / A loft of small bales put up slightly damp: probe twice daily [2]; rod comfor
+- H197 (batchR5) line 13, overlong: STOP 328 chars: STOP / pig-meat-states / US: garbage feeding to pigs is prohibited in 25 states: AL, DE, GA, ID, IL,
+- H198 (batchR5) line 23, overlong: DECIDE 310 chars: DECIDE / order / Writer adaptation: buy in this order - (1) laying hens and/or meat chicks in spring
+- H199 (batchR5) line 9, overlong: FACT 309 chars: FACT / vetdose-goat / Veterinary, not in dose table (UNL [2], undated, goats, oral, per 100 lb, sing
+- H199 (batchR5) line 10, overlong: FACT 328 chars: FACT / vetdose-goat-2 / Veterinary, not in dose table. UNL [2] extra-label (needs a vet-client-patie
+- H199 (batchR5) line 37, overlong: STEP 407 chars: STEP / lice-control / Lice: treating again 2 weeks after the first treatment is often necessary; she
+- H199 (batchR5) line 43, overlong: EXAMPLE 317 chars: EXAMPLE / late-summer / Late summer, 20 goats: FAMACHA every 1-2 weeks [1]. Three score 4 and one do
+- H200 (batchR5) line 31, overlong: EXAMPLE 327 chars: EXAMPLE / wire-cut / Goat with a dirty 6 cm wire cut on the leg, found the next morning: pressure to
+- H200 (batchR5) line 35, overlong: STEP 340 chars: STEP / tetanus-prevent / Merck: give tetanus toxoid boosters to highly susceptible species at any pe
+- H201 (batchR5) line 17, overlong: WARN 326 chars: WARN / trocar-side / Side: LEFT. K-State: "high in the paralumbar fossa on the left side" into the r
+- H201 (batchR5) line 20, overlong: FACT 307 chars: FACT / drench-diff / Difference: K-State says never drench a bloated animal [3]; Merck lists poloxal
+- H201 (batchR5) line 22, overlong: FACT 343 chars: FACT / vetdose-bloat-prev / Veterinary, not in dose table (Merck [1], cattle): prevention oils 60-12
