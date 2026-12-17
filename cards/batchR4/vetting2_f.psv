@@ -1,0 +1,12 @@
+ID|status|claims checked|errors found|errors fixed|second|note
+H148|Provisional|12|0|0|F 2026-12-17|USU+MSU re-opened, all match; USU obsolete warning quoted; no safety numbers
+H149|Verified|22|0|0|F 2026-12-17|all 5 sources re-opened; beetle [unverified] resolved; UAF "fail repeatedly" confirmed; stricter same use; rodent/mould WARN added; Verified confirmed
+H150|Provisional|30|0|0|F 2026-12-17|UAF+PSU all times/pressures match; NCHFP added as 2nd source for broth 20/25; soup/chili single source; boil-before-eating GAP stays
+H151|Provisional|28|1|1|F 2026-12-17|NDSU aeration moisture is "using aeration to warm grain", not "aerating warm grain"; fumigant danger added; dust/dryer GAP
+H152|Verified|20|2|2|F 2026-12-17|dry-ice "stricter" removed (18 vs 20 cu ft = different quantity); OSU 2 h quote to print; sun-thaw and CO/CO2 dangers; Verified confirmed
+H153|Provisional|32|4|4|F 2026-12-17|2 [unverified] resolved; Manitoba conifer/pruning, UC fence/trellis, BC go-bag to print; pruning stricter limited to outer zone; Canada vehicle/smoke/farm-animal added; trapped/triggers still no source (ready.gov + UC ANR pages failed)
+H154|Provisional|34|1|1|F 2026-12-17|KSU "175+ imminent or present" wrong (present >200F); Purdue 125/200, KSU 130-140, PSU 150-170 added; animals-out (UMN, PSU) and silo-gas added
+H155|Provisional|26|3|3|F 2026-12-17|USFA test quote; battery DECIDE limited to replaceable + Canada 6 months; security-bar quote not found -> print wording; placement distances need unapproved state sites
+H156|Provisional|30|1|1|F 2026-12-17|iron "no 6-11 band" GAP outdated (iron_anaemia_6to11 exists); exact table ids on all TOOL; new TOOL vit C, D, thiamine, nicotinamide, iodized oil; KI DONT; overdose WARN; thiamin foods/beriberi from MSD
+H157|Provisional|24|0|0|F 2026-12-17|NAP+Hesperian all match; infant n-6/n-3 AIs added; AMDR adults-only noted; arithmetic re-done correct
+H158|Provisional|22|0|0|F 2026-12-17|survival-vs-stops fix confirmed correct (inhibited 3%, survive 12/20%); 2 [unverified] resolved (UNL prints voluntary exceeds); UNL 2nd water source; toxicity signs, saltpeter WARN, iodized-oil TOOL added
