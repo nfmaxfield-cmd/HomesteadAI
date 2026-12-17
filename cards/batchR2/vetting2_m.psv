@@ -1,0 +1,9 @@
+ID|status|claims checked|errors found|errors fixed|second|note
+H086|Provisional|22|4|4|M2 2026-12-17|3 TOOL lines did not match the live table (ibuprofen/amoxicillin use names, adrenaline name); misoprostol needs pregnant=True; added FDA storage-conditions fact; GAPs for round-4 medicines, expired tetracycline. WHO 2022 news [3] not re-opened
+H087|Provisional|32|4|4|M2 2026-12-17|amoxicillin mild + doxycycline general TOOL use names fixed; adrenaline->epinephrine; 'lower cost' not seen (marked); added CDC C. diff warning + decision; GAPs pending/missing antibiotics
+H088|Provisional|26|3|3|M2 2026-12-17|first vetter wrongly removed dropper eye-level (it IS on FDA page): restored; reconstitute resolved to MSF wording; added pregnant=True steps + CLI workaround; FDA double-acetaminophen DONT
+H089|Provisional|38|3|3|M2 2026-12-17|furosemide/KCl TOOL lines not in table: GAPs; Ringer lactate pending GAP; added plan C repeat, MSF CG oedema rule (unranked), quart-row inconsistency note, salt-overdose GAP
+H090|Provisional|42|1|1|M2 2026-12-17|oxytocin TOOL not live -> pending GAP (pregnant=True); all MSF/MSD numbers matched; added prolapsed cord (MSF 5.4); eclampsia/uterine rupture still open
+H091|Provisional|44|7|7|M2 2026-12-17|oxytocin, TXA (staged) and methylergometrine, carbetocin, cloxacillin, endometritis (absent) TOOL lines -> GAPs; misoprostol pregnant=True; added Hesperian shock signs, massage and compression method, MSF IV numbers. MSF 11.4 not re-opened
+H093|Provisional|45|2|2|M2 2026-12-17|30/min rule is [2] only (cite fixed); 'stay on air' not on [2]; added cold, mask-on-eyes, suction harm, meconium, MSF 60 s rhythm. Mouth-to-mouth still no source
+H096|Provisional|30|1|1|M2 2026-12-17|micronutrient TOOL line had no entry -> GAP; added thin-feed DONT, IFE last-resort warning, raw milk (AAP), honey (MSU Ext, single source)
