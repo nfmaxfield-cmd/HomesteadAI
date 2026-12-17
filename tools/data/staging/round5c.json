@@ -25,7 +25,7 @@
   "adult_dose_mg": null,
   "adult_dose": null,
   "fixed_dose": null,
-  "duration": "lifelong when the thyroid does not work; doses are adjusted by blood tests (TSH) every 4 to 8 weeks (DailyMed)",
+  "duration": "lifelong when the thyroid does not work; DailyMed adult: titrate by 12.5 to 25 mcg every 4 to 6 weeks until TSH normal; older / heart disease / atrial fibrillation risk: titrate every 6 to 8 weeks",
   "strengths": [
    "tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg (DailyMed). 1 mg = 1000 mcg: the calculator shows mg, so 0.1 mg = 100 mcg"
   ],
@@ -42,7 +42,10 @@
    "Older people, heart disease or risk of atrial fibrillation: start LOWER than 1.6 mcg/kg/day and increase every 6 to 8 weeks (DailyMed; no mcg figure on the opened page). NHS: may not be suitable with a heart condition, diabetes or adrenal problems.",
    "Pregnancy: NHS 'can be taken during pregnancy if needed'. DailyMed: known hypothyroidism - dose may rise by 12.5 to 25 mcg per day; new in pregnancy - 1.6 mcg/kg/day if TSH 10 or more, 1.0 mcg/kg/day if TSH under 10; return to pre-pregnancy dose immediately after delivery. Stopping in pregnancy is not advised by any source.",
    "Rationing (writer adaptation, no opened source): none of the opened sources says how to stretch a levothyroxine supply; see round5c_NOTES GAP.",
-   "Child at risk of hyperactivity: start at one-fourth the full dose and increase weekly (DailyMed). Baby 0-3 months at risk of heart failure: start lower (DailyMed). Growth and development need regular checks (writer adaptation)."
+   "Child at risk of hyperactivity: start at one-fourth the full dose and increase weekly (DailyMed). Baby 0-3 months at risk of heart failure: start lower (DailyMed). Growth and development need regular checks (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
+   "Breast-feeding: DailyMed 'No adverse effects on the breastfed infant have been reported' (present in milk); NHS 'You can usually take levothyroxine while breastfeeding but check with a pharmacist or doctor first'. Sources agree.",
+   "Overdose: DailyMed boxed 'Larger doses may produce serious or even life-threatening manifestations of toxicity'; 'Seizures occurred in a 3-year-old child ingesting 3.6 mg' - keep tablets away from children.",
+   "These per-kg figures are STARTING doses: DailyMed Table 2 column is 'Starting Daily Dosage Per Kg Body Weight'. The dose is then adjusted by TSH/T4 blood tests and growth."
   ],
   "seek_help": [
    "Fast or irregular heartbeat, chest pain, high temperature with racing heart (thyroid crisis, NHS) - get help.",
@@ -52,14 +55,14 @@
    {
     "source": "DailyMed, Levothyroxine sodium tablets label (Revised 6/2024; listing updated 17 Oct 2025)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a6233381-3043-4e9a-aaa6-a6b105e5142b",
-    "quote": "Administer levothyroxine sodium tablets as a single daily dose, on an empty stomach, one-half to one hour before breakfast. Full replacement dose is 1.6 mcg/kg/day. Older/at risk of atrial fibrillation/cardiac disease: Lower starting dose (less than 1.6 mcg/kg/day); titrate every 6 to 8 weeks. Titrate dosage by 12.5 to 25 mcg increments every 4 to 6 weeks. Table 2 (mcg/kg/day): 0-3 months 10-15; 3-6 months 8-10; 6-12 months 6-8; 1-5 years 5-6; 6-12 years 4-5; >12 years incomplete growth and puberty 2-3; growth and puberty complete 1.6. At risk for hyperactivity: Start at one-fourth the recommended full replacement dosage, and increase on a weekly basis. Birth-3 months at risk for cardiac failure: Start at a lower starting dosage. Pregnancy (pre-existing): dose may rise by 12.5 to 25 mcg per day; new-onset TSH >=10: 1.6 mcg/kg/day, TSH <10: 1.0 mcg/kg/day. Reduce levothyroxine sodium dosage to pre-pregnancy levels immediately after delivery. Separate by at least 4 hours from calcium carbonate, ferrous sulfate, bile acid sequestrants, antacids. Boxed: should not be used for the treatment of obesity or for weight loss. Contraindicated in patients with uncorrected adrenal insufficiency. Overdose: signs and symptoms of hyperthyroidism; confusion, disorientation. Tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Administer levothyroxine sodium tablets as a single daily dose, on an empty stomach, one-half to one hour before breakfast. Full replacement dose is 1.6 mcg/kg/day. Older/at risk of atrial fibrillation/cardiac disease: Lower starting dose (less than 1.6 mcg/kg/day); titrate every 6 to 8 weeks. Titrate dosage by 12.5 to 25 mcg increments every 4 to 6 weeks. Table 2 (mcg/kg/day): 0-3 months 10-15; 3-6 months 8-10; 6-12 months 6-8; 1-5 years 5-6; 6-12 years 4-5; >12 years incomplete growth and puberty 2-3; growth and puberty complete 1.6. At risk for hyperactivity: Start at one-fourth the recommended full replacement dosage, and increase on a weekly basis. Birth-3 months at risk for cardiac failure: Start at a lower starting dosage. Pregnancy (pre-existing): dose may rise by 12.5 to 25 mcg per day; new-onset TSH >=10: 1.6 mcg/kg/day, TSH <10: 1.0 mcg/kg/day. Reduce levothyroxine sodium dosage to pre-pregnancy levels immediately after delivery. Separate by at least 4 hours from calcium carbonate, ferrous sulfate, bile acid sequestrants, antacids. Boxed: should not be used for the treatment of obesity or for weight loss. Contraindicated in patients with uncorrected adrenal insufficiency. Overdose: signs and symptoms of hyperthyroidism; confusion, disorientation. Tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "NHS, Levothyroxine (last reviewed 6 Jul 2026)",
     "url": "https://www.nhs.uk/medicines/levothyroxine/",
-    "quote": "take it on an empty stomach 30 to 60 minutes before your first meal of the day. Do not take 2 doses at the same time to make up for a missed dose. Taking an extra dose of levothyroxine is unlikely to cause problems. Levothyroxine can be taken during pregnancy if needed. May not be suitable: overactive thyroid, diabetes, adrenal gland condition, heart condition. Interactions: calcium and iron supplements, antacids, omeprazole, carbamazepine, sertraline, beta blockers, digoxin, St John's wort, biotin; take 30 to 60 minutes before tea or coffee. Serious: thyroid crisis (high temperature, fast or irregular heartbeat). No dose numbers on the page. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "take it on an empty stomach 30 to 60 minutes before your first meal of the day. Do not take 2 doses at the same time to make up for a missed dose. Taking an extra dose of levothyroxine is unlikely to cause problems. Levothyroxine can be taken during pregnancy if needed. May not be suitable: overactive thyroid, diabetes, adrenal gland condition, heart condition. Interactions: calcium and iron supplements, antacids, omeprazole, carbamazepine, sertraline, beta blockers, digoxin, St John's wort, biotin; take 30 to 60 minutes before tea or coffee. Serious: thyroid crisis (high temperature, fast or irregular heartbeat). No dose numbers on the page. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -104,7 +107,7 @@
   "adult_dose_mg": null,
   "adult_dose": null,
   "fixed_dose": null,
-  "duration": "lifelong when the thyroid does not work; doses are adjusted by blood tests (TSH) every 4 to 8 weeks (DailyMed)",
+  "duration": "lifelong when the thyroid does not work; DailyMed adult: titrate by 12.5 to 25 mcg every 4 to 6 weeks until TSH normal; older / heart disease / atrial fibrillation risk: titrate every 6 to 8 weeks",
   "strengths": [
    "tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg (DailyMed). 1 mg = 1000 mcg: the calculator shows mg, so 0.1 mg = 100 mcg"
   ],
@@ -121,7 +124,10 @@
    "Older people, heart disease or risk of atrial fibrillation: start LOWER than 1.6 mcg/kg/day and increase every 6 to 8 weeks (DailyMed; no mcg figure on the opened page). NHS: may not be suitable with a heart condition, diabetes or adrenal problems.",
    "Pregnancy: NHS 'can be taken during pregnancy if needed'. DailyMed: known hypothyroidism - dose may rise by 12.5 to 25 mcg per day; new in pregnancy - 1.6 mcg/kg/day if TSH 10 or more, 1.0 mcg/kg/day if TSH under 10; return to pre-pregnancy dose immediately after delivery. Stopping in pregnancy is not advised by any source.",
    "Rationing (writer adaptation, no opened source): none of the opened sources says how to stretch a levothyroxine supply; see round5c_NOTES GAP.",
-   "Child at risk of hyperactivity: start at one-fourth the full dose and increase weekly (DailyMed). Baby 0-3 months at risk of heart failure: start lower (DailyMed). Growth and development need regular checks (writer adaptation)."
+   "Child at risk of hyperactivity: start at one-fourth the full dose and increase weekly (DailyMed). Baby 0-3 months at risk of heart failure: start lower (DailyMed). Growth and development need regular checks (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
+   "Breast-feeding: DailyMed 'No adverse effects on the breastfed infant have been reported' (present in milk); NHS 'You can usually take levothyroxine while breastfeeding but check with a pharmacist or doctor first'. Sources agree.",
+   "Overdose: DailyMed boxed 'Larger doses may produce serious or even life-threatening manifestations of toxicity'; 'Seizures occurred in a 3-year-old child ingesting 3.6 mg' - keep tablets away from children.",
+   "These per-kg figures are STARTING doses: DailyMed Table 2 column is 'Starting Daily Dosage Per Kg Body Weight'. The dose is then adjusted by TSH/T4 blood tests and growth."
   ],
   "seek_help": [
    "Fast or irregular heartbeat, chest pain, high temperature with racing heart (thyroid crisis, NHS) - get help.",
@@ -131,14 +137,14 @@
    {
     "source": "DailyMed, Levothyroxine sodium tablets label (Revised 6/2024; listing updated 17 Oct 2025)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a6233381-3043-4e9a-aaa6-a6b105e5142b",
-    "quote": "Administer levothyroxine sodium tablets as a single daily dose, on an empty stomach, one-half to one hour before breakfast. Full replacement dose is 1.6 mcg/kg/day. Older/at risk of atrial fibrillation/cardiac disease: Lower starting dose (less than 1.6 mcg/kg/day); titrate every 6 to 8 weeks. Titrate dosage by 12.5 to 25 mcg increments every 4 to 6 weeks. Table 2 (mcg/kg/day): 0-3 months 10-15; 3-6 months 8-10; 6-12 months 6-8; 1-5 years 5-6; 6-12 years 4-5; >12 years incomplete growth and puberty 2-3; growth and puberty complete 1.6. At risk for hyperactivity: Start at one-fourth the recommended full replacement dosage, and increase on a weekly basis. Birth-3 months at risk for cardiac failure: Start at a lower starting dosage. Pregnancy (pre-existing): dose may rise by 12.5 to 25 mcg per day; new-onset TSH >=10: 1.6 mcg/kg/day, TSH <10: 1.0 mcg/kg/day. Reduce levothyroxine sodium dosage to pre-pregnancy levels immediately after delivery. Separate by at least 4 hours from calcium carbonate, ferrous sulfate, bile acid sequestrants, antacids. Boxed: should not be used for the treatment of obesity or for weight loss. Contraindicated in patients with uncorrected adrenal insufficiency. Overdose: signs and symptoms of hyperthyroidism; confusion, disorientation. Tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Administer levothyroxine sodium tablets as a single daily dose, on an empty stomach, one-half to one hour before breakfast. Full replacement dose is 1.6 mcg/kg/day. Older/at risk of atrial fibrillation/cardiac disease: Lower starting dose (less than 1.6 mcg/kg/day); titrate every 6 to 8 weeks. Titrate dosage by 12.5 to 25 mcg increments every 4 to 6 weeks. Table 2 (mcg/kg/day): 0-3 months 10-15; 3-6 months 8-10; 6-12 months 6-8; 1-5 years 5-6; 6-12 years 4-5; >12 years incomplete growth and puberty 2-3; growth and puberty complete 1.6. At risk for hyperactivity: Start at one-fourth the recommended full replacement dosage, and increase on a weekly basis. Birth-3 months at risk for cardiac failure: Start at a lower starting dosage. Pregnancy (pre-existing): dose may rise by 12.5 to 25 mcg per day; new-onset TSH >=10: 1.6 mcg/kg/day, TSH <10: 1.0 mcg/kg/day. Reduce levothyroxine sodium dosage to pre-pregnancy levels immediately after delivery. Separate by at least 4 hours from calcium carbonate, ferrous sulfate, bile acid sequestrants, antacids. Boxed: should not be used for the treatment of obesity or for weight loss. Contraindicated in patients with uncorrected adrenal insufficiency. Overdose: signs and symptoms of hyperthyroidism; confusion, disorientation. Tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "NHS, Levothyroxine (last reviewed 6 Jul 2026)",
     "url": "https://www.nhs.uk/medicines/levothyroxine/",
-    "quote": "take it on an empty stomach 30 to 60 minutes before your first meal of the day. Do not take 2 doses at the same time to make up for a missed dose. Taking an extra dose of levothyroxine is unlikely to cause problems. Levothyroxine can be taken during pregnancy if needed. May not be suitable: overactive thyroid, diabetes, adrenal gland condition, heart condition. Interactions: calcium and iron supplements, antacids, omeprazole, carbamazepine, sertraline, beta blockers, digoxin, St John's wort, biotin; take 30 to 60 minutes before tea or coffee. Serious: thyroid crisis (high temperature, fast or irregular heartbeat). No dose numbers on the page. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "take it on an empty stomach 30 to 60 minutes before your first meal of the day. Do not take 2 doses at the same time to make up for a missed dose. Taking an extra dose of levothyroxine is unlikely to cause problems. Levothyroxine can be taken during pregnancy if needed. May not be suitable: overactive thyroid, diabetes, adrenal gland condition, heart condition. Interactions: calcium and iron supplements, antacids, omeprazole, carbamazepine, sertraline, beta blockers, digoxin, St John's wort, biotin; take 30 to 60 minutes before tea or coffee. Serious: thyroid crisis (high temperature, fast or irregular heartbeat). No dose numbers on the page. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -183,7 +189,7 @@
   "adult_dose_mg": null,
   "adult_dose": null,
   "fixed_dose": null,
-  "duration": "lifelong when the thyroid does not work; doses are adjusted by blood tests (TSH) every 4 to 8 weeks (DailyMed)",
+  "duration": "lifelong when the thyroid does not work; DailyMed adult: titrate by 12.5 to 25 mcg every 4 to 6 weeks until TSH normal; older / heart disease / atrial fibrillation risk: titrate every 6 to 8 weeks",
   "strengths": [
    "tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg (DailyMed). 1 mg = 1000 mcg: the calculator shows mg, so 0.1 mg = 100 mcg"
   ],
@@ -200,7 +206,10 @@
    "Older people, heart disease or risk of atrial fibrillation: start LOWER than 1.6 mcg/kg/day and increase every 6 to 8 weeks (DailyMed; no mcg figure on the opened page). NHS: may not be suitable with a heart condition, diabetes or adrenal problems.",
    "Pregnancy: NHS 'can be taken during pregnancy if needed'. DailyMed: known hypothyroidism - dose may rise by 12.5 to 25 mcg per day; new in pregnancy - 1.6 mcg/kg/day if TSH 10 or more, 1.0 mcg/kg/day if TSH under 10; return to pre-pregnancy dose immediately after delivery. Stopping in pregnancy is not advised by any source.",
    "Rationing (writer adaptation, no opened source): none of the opened sources says how to stretch a levothyroxine supply; see round5c_NOTES GAP.",
-   "Child at risk of hyperactivity: start at one-fourth the full dose and increase weekly (DailyMed). Baby 0-3 months at risk of heart failure: start lower (DailyMed). Growth and development need regular checks (writer adaptation)."
+   "Child at risk of hyperactivity: start at one-fourth the full dose and increase weekly (DailyMed). Baby 0-3 months at risk of heart failure: start lower (DailyMed). Growth and development need regular checks (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
+   "Breast-feeding: DailyMed 'No adverse effects on the breastfed infant have been reported' (present in milk); NHS 'You can usually take levothyroxine while breastfeeding but check with a pharmacist or doctor first'. Sources agree.",
+   "Overdose: DailyMed boxed 'Larger doses may produce serious or even life-threatening manifestations of toxicity'; 'Seizures occurred in a 3-year-old child ingesting 3.6 mg' - keep tablets away from children.",
+   "These per-kg figures are STARTING doses: DailyMed Table 2 column is 'Starting Daily Dosage Per Kg Body Weight'. The dose is then adjusted by TSH/T4 blood tests and growth."
   ],
   "seek_help": [
    "Fast or irregular heartbeat, chest pain, high temperature with racing heart (thyroid crisis, NHS) - get help.",
@@ -210,14 +219,14 @@
    {
     "source": "DailyMed, Levothyroxine sodium tablets label (Revised 6/2024; listing updated 17 Oct 2025)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a6233381-3043-4e9a-aaa6-a6b105e5142b",
-    "quote": "Administer levothyroxine sodium tablets as a single daily dose, on an empty stomach, one-half to one hour before breakfast. Full replacement dose is 1.6 mcg/kg/day. Older/at risk of atrial fibrillation/cardiac disease: Lower starting dose (less than 1.6 mcg/kg/day); titrate every 6 to 8 weeks. Titrate dosage by 12.5 to 25 mcg increments every 4 to 6 weeks. Table 2 (mcg/kg/day): 0-3 months 10-15; 3-6 months 8-10; 6-12 months 6-8; 1-5 years 5-6; 6-12 years 4-5; >12 years incomplete growth and puberty 2-3; growth and puberty complete 1.6. At risk for hyperactivity: Start at one-fourth the recommended full replacement dosage, and increase on a weekly basis. Birth-3 months at risk for cardiac failure: Start at a lower starting dosage. Pregnancy (pre-existing): dose may rise by 12.5 to 25 mcg per day; new-onset TSH >=10: 1.6 mcg/kg/day, TSH <10: 1.0 mcg/kg/day. Reduce levothyroxine sodium dosage to pre-pregnancy levels immediately after delivery. Separate by at least 4 hours from calcium carbonate, ferrous sulfate, bile acid sequestrants, antacids. Boxed: should not be used for the treatment of obesity or for weight loss. Contraindicated in patients with uncorrected adrenal insufficiency. Overdose: signs and symptoms of hyperthyroidism; confusion, disorientation. Tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Administer levothyroxine sodium tablets as a single daily dose, on an empty stomach, one-half to one hour before breakfast. Full replacement dose is 1.6 mcg/kg/day. Older/at risk of atrial fibrillation/cardiac disease: Lower starting dose (less than 1.6 mcg/kg/day); titrate every 6 to 8 weeks. Titrate dosage by 12.5 to 25 mcg increments every 4 to 6 weeks. Table 2 (mcg/kg/day): 0-3 months 10-15; 3-6 months 8-10; 6-12 months 6-8; 1-5 years 5-6; 6-12 years 4-5; >12 years incomplete growth and puberty 2-3; growth and puberty complete 1.6. At risk for hyperactivity: Start at one-fourth the recommended full replacement dosage, and increase on a weekly basis. Birth-3 months at risk for cardiac failure: Start at a lower starting dosage. Pregnancy (pre-existing): dose may rise by 12.5 to 25 mcg per day; new-onset TSH >=10: 1.6 mcg/kg/day, TSH <10: 1.0 mcg/kg/day. Reduce levothyroxine sodium dosage to pre-pregnancy levels immediately after delivery. Separate by at least 4 hours from calcium carbonate, ferrous sulfate, bile acid sequestrants, antacids. Boxed: should not be used for the treatment of obesity or for weight loss. Contraindicated in patients with uncorrected adrenal insufficiency. Overdose: signs and symptoms of hyperthyroidism; confusion, disorientation. Tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "NHS, Levothyroxine (last reviewed 6 Jul 2026)",
     "url": "https://www.nhs.uk/medicines/levothyroxine/",
-    "quote": "take it on an empty stomach 30 to 60 minutes before your first meal of the day. Do not take 2 doses at the same time to make up for a missed dose. Taking an extra dose of levothyroxine is unlikely to cause problems. Levothyroxine can be taken during pregnancy if needed. May not be suitable: overactive thyroid, diabetes, adrenal gland condition, heart condition. Interactions: calcium and iron supplements, antacids, omeprazole, carbamazepine, sertraline, beta blockers, digoxin, St John's wort, biotin; take 30 to 60 minutes before tea or coffee. Serious: thyroid crisis (high temperature, fast or irregular heartbeat). No dose numbers on the page. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "take it on an empty stomach 30 to 60 minutes before your first meal of the day. Do not take 2 doses at the same time to make up for a missed dose. Taking an extra dose of levothyroxine is unlikely to cause problems. Levothyroxine can be taken during pregnancy if needed. May not be suitable: overactive thyroid, diabetes, adrenal gland condition, heart condition. Interactions: calcium and iron supplements, antacids, omeprazole, carbamazepine, sertraline, beta blockers, digoxin, St John's wort, biotin; take 30 to 60 minutes before tea or coffee. Serious: thyroid crisis (high temperature, fast or irregular heartbeat). No dose numbers on the page. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -262,7 +271,7 @@
   "adult_dose_mg": null,
   "adult_dose": null,
   "fixed_dose": null,
-  "duration": "lifelong when the thyroid does not work; doses are adjusted by blood tests (TSH) every 4 to 8 weeks (DailyMed)",
+  "duration": "lifelong when the thyroid does not work; DailyMed adult: titrate by 12.5 to 25 mcg every 4 to 6 weeks until TSH normal; older / heart disease / atrial fibrillation risk: titrate every 6 to 8 weeks",
   "strengths": [
    "tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg (DailyMed). 1 mg = 1000 mcg: the calculator shows mg, so 0.1 mg = 100 mcg"
   ],
@@ -279,7 +288,10 @@
    "Older people, heart disease or risk of atrial fibrillation: start LOWER than 1.6 mcg/kg/day and increase every 6 to 8 weeks (DailyMed; no mcg figure on the opened page). NHS: may not be suitable with a heart condition, diabetes or adrenal problems.",
    "Pregnancy: NHS 'can be taken during pregnancy if needed'. DailyMed: known hypothyroidism - dose may rise by 12.5 to 25 mcg per day; new in pregnancy - 1.6 mcg/kg/day if TSH 10 or more, 1.0 mcg/kg/day if TSH under 10; return to pre-pregnancy dose immediately after delivery. Stopping in pregnancy is not advised by any source.",
    "Rationing (writer adaptation, no opened source): none of the opened sources says how to stretch a levothyroxine supply; see round5c_NOTES GAP.",
-   "Child at risk of hyperactivity: start at one-fourth the full dose and increase weekly (DailyMed). Baby 0-3 months at risk of heart failure: start lower (DailyMed). Growth and development need regular checks (writer adaptation)."
+   "Child at risk of hyperactivity: start at one-fourth the full dose and increase weekly (DailyMed). Baby 0-3 months at risk of heart failure: start lower (DailyMed). Growth and development need regular checks (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
+   "Breast-feeding: DailyMed 'No adverse effects on the breastfed infant have been reported' (present in milk); NHS 'You can usually take levothyroxine while breastfeeding but check with a pharmacist or doctor first'. Sources agree.",
+   "Overdose: DailyMed boxed 'Larger doses may produce serious or even life-threatening manifestations of toxicity'; 'Seizures occurred in a 3-year-old child ingesting 3.6 mg' - keep tablets away from children.",
+   "These per-kg figures are STARTING doses: DailyMed Table 2 column is 'Starting Daily Dosage Per Kg Body Weight'. The dose is then adjusted by TSH/T4 blood tests and growth."
   ],
   "seek_help": [
    "Fast or irregular heartbeat, chest pain, high temperature with racing heart (thyroid crisis, NHS) - get help.",
@@ -289,14 +301,14 @@
    {
     "source": "DailyMed, Levothyroxine sodium tablets label (Revised 6/2024; listing updated 17 Oct 2025)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a6233381-3043-4e9a-aaa6-a6b105e5142b",
-    "quote": "Administer levothyroxine sodium tablets as a single daily dose, on an empty stomach, one-half to one hour before breakfast. Full replacement dose is 1.6 mcg/kg/day. Older/at risk of atrial fibrillation/cardiac disease: Lower starting dose (less than 1.6 mcg/kg/day); titrate every 6 to 8 weeks. Titrate dosage by 12.5 to 25 mcg increments every 4 to 6 weeks. Table 2 (mcg/kg/day): 0-3 months 10-15; 3-6 months 8-10; 6-12 months 6-8; 1-5 years 5-6; 6-12 years 4-5; >12 years incomplete growth and puberty 2-3; growth and puberty complete 1.6. At risk for hyperactivity: Start at one-fourth the recommended full replacement dosage, and increase on a weekly basis. Birth-3 months at risk for cardiac failure: Start at a lower starting dosage. Pregnancy (pre-existing): dose may rise by 12.5 to 25 mcg per day; new-onset TSH >=10: 1.6 mcg/kg/day, TSH <10: 1.0 mcg/kg/day. Reduce levothyroxine sodium dosage to pre-pregnancy levels immediately after delivery. Separate by at least 4 hours from calcium carbonate, ferrous sulfate, bile acid sequestrants, antacids. Boxed: should not be used for the treatment of obesity or for weight loss. Contraindicated in patients with uncorrected adrenal insufficiency. Overdose: signs and symptoms of hyperthyroidism; confusion, disorientation. Tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Administer levothyroxine sodium tablets as a single daily dose, on an empty stomach, one-half to one hour before breakfast. Full replacement dose is 1.6 mcg/kg/day. Older/at risk of atrial fibrillation/cardiac disease: Lower starting dose (less than 1.6 mcg/kg/day); titrate every 6 to 8 weeks. Titrate dosage by 12.5 to 25 mcg increments every 4 to 6 weeks. Table 2 (mcg/kg/day): 0-3 months 10-15; 3-6 months 8-10; 6-12 months 6-8; 1-5 years 5-6; 6-12 years 4-5; >12 years incomplete growth and puberty 2-3; growth and puberty complete 1.6. At risk for hyperactivity: Start at one-fourth the recommended full replacement dosage, and increase on a weekly basis. Birth-3 months at risk for cardiac failure: Start at a lower starting dosage. Pregnancy (pre-existing): dose may rise by 12.5 to 25 mcg per day; new-onset TSH >=10: 1.6 mcg/kg/day, TSH <10: 1.0 mcg/kg/day. Reduce levothyroxine sodium dosage to pre-pregnancy levels immediately after delivery. Separate by at least 4 hours from calcium carbonate, ferrous sulfate, bile acid sequestrants, antacids. Boxed: should not be used for the treatment of obesity or for weight loss. Contraindicated in patients with uncorrected adrenal insufficiency. Overdose: signs and symptoms of hyperthyroidism; confusion, disorientation. Tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "NHS, Levothyroxine (last reviewed 6 Jul 2026)",
     "url": "https://www.nhs.uk/medicines/levothyroxine/",
-    "quote": "take it on an empty stomach 30 to 60 minutes before your first meal of the day. Do not take 2 doses at the same time to make up for a missed dose. Taking an extra dose of levothyroxine is unlikely to cause problems. Levothyroxine can be taken during pregnancy if needed. May not be suitable: overactive thyroid, diabetes, adrenal gland condition, heart condition. Interactions: calcium and iron supplements, antacids, omeprazole, carbamazepine, sertraline, beta blockers, digoxin, St John's wort, biotin; take 30 to 60 minutes before tea or coffee. Serious: thyroid crisis (high temperature, fast or irregular heartbeat). No dose numbers on the page. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "take it on an empty stomach 30 to 60 minutes before your first meal of the day. Do not take 2 doses at the same time to make up for a missed dose. Taking an extra dose of levothyroxine is unlikely to cause problems. Levothyroxine can be taken during pregnancy if needed. May not be suitable: overactive thyroid, diabetes, adrenal gland condition, heart condition. Interactions: calcium and iron supplements, antacids, omeprazole, carbamazepine, sertraline, beta blockers, digoxin, St John's wort, biotin; take 30 to 60 minutes before tea or coffee. Serious: thyroid crisis (high temperature, fast or irregular heartbeat). No dose numbers on the page. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -341,7 +353,7 @@
   "adult_dose_mg": null,
   "adult_dose": null,
   "fixed_dose": null,
-  "duration": "lifelong when the thyroid does not work; doses are adjusted by blood tests (TSH) every 4 to 8 weeks (DailyMed)",
+  "duration": "lifelong when the thyroid does not work; DailyMed adult: titrate by 12.5 to 25 mcg every 4 to 6 weeks until TSH normal; older / heart disease / atrial fibrillation risk: titrate every 6 to 8 weeks",
   "strengths": [
    "tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg (DailyMed). 1 mg = 1000 mcg: the calculator shows mg, so 0.1 mg = 100 mcg"
   ],
@@ -358,7 +370,10 @@
    "Older people, heart disease or risk of atrial fibrillation: start LOWER than 1.6 mcg/kg/day and increase every 6 to 8 weeks (DailyMed; no mcg figure on the opened page). NHS: may not be suitable with a heart condition, diabetes or adrenal problems.",
    "Pregnancy: NHS 'can be taken during pregnancy if needed'. DailyMed: known hypothyroidism - dose may rise by 12.5 to 25 mcg per day; new in pregnancy - 1.6 mcg/kg/day if TSH 10 or more, 1.0 mcg/kg/day if TSH under 10; return to pre-pregnancy dose immediately after delivery. Stopping in pregnancy is not advised by any source.",
    "Rationing (writer adaptation, no opened source): none of the opened sources says how to stretch a levothyroxine supply; see round5c_NOTES GAP.",
-   "Child at risk of hyperactivity: start at one-fourth the full dose and increase weekly (DailyMed). Baby 0-3 months at risk of heart failure: start lower (DailyMed). Growth and development need regular checks (writer adaptation)."
+   "Child at risk of hyperactivity: start at one-fourth the full dose and increase weekly (DailyMed). Baby 0-3 months at risk of heart failure: start lower (DailyMed). Growth and development need regular checks (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
+   "Breast-feeding: DailyMed 'No adverse effects on the breastfed infant have been reported' (present in milk); NHS 'You can usually take levothyroxine while breastfeeding but check with a pharmacist or doctor first'. Sources agree.",
+   "Overdose: DailyMed boxed 'Larger doses may produce serious or even life-threatening manifestations of toxicity'; 'Seizures occurred in a 3-year-old child ingesting 3.6 mg' - keep tablets away from children.",
+   "These per-kg figures are STARTING doses: DailyMed Table 2 column is 'Starting Daily Dosage Per Kg Body Weight'. The dose is then adjusted by TSH/T4 blood tests and growth."
   ],
   "seek_help": [
    "Fast or irregular heartbeat, chest pain, high temperature with racing heart (thyroid crisis, NHS) - get help.",
@@ -368,14 +383,14 @@
    {
     "source": "DailyMed, Levothyroxine sodium tablets label (Revised 6/2024; listing updated 17 Oct 2025)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a6233381-3043-4e9a-aaa6-a6b105e5142b",
-    "quote": "Administer levothyroxine sodium tablets as a single daily dose, on an empty stomach, one-half to one hour before breakfast. Full replacement dose is 1.6 mcg/kg/day. Older/at risk of atrial fibrillation/cardiac disease: Lower starting dose (less than 1.6 mcg/kg/day); titrate every 6 to 8 weeks. Titrate dosage by 12.5 to 25 mcg increments every 4 to 6 weeks. Table 2 (mcg/kg/day): 0-3 months 10-15; 3-6 months 8-10; 6-12 months 6-8; 1-5 years 5-6; 6-12 years 4-5; >12 years incomplete growth and puberty 2-3; growth and puberty complete 1.6. At risk for hyperactivity: Start at one-fourth the recommended full replacement dosage, and increase on a weekly basis. Birth-3 months at risk for cardiac failure: Start at a lower starting dosage. Pregnancy (pre-existing): dose may rise by 12.5 to 25 mcg per day; new-onset TSH >=10: 1.6 mcg/kg/day, TSH <10: 1.0 mcg/kg/day. Reduce levothyroxine sodium dosage to pre-pregnancy levels immediately after delivery. Separate by at least 4 hours from calcium carbonate, ferrous sulfate, bile acid sequestrants, antacids. Boxed: should not be used for the treatment of obesity or for weight loss. Contraindicated in patients with uncorrected adrenal insufficiency. Overdose: signs and symptoms of hyperthyroidism; confusion, disorientation. Tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Administer levothyroxine sodium tablets as a single daily dose, on an empty stomach, one-half to one hour before breakfast. Full replacement dose is 1.6 mcg/kg/day. Older/at risk of atrial fibrillation/cardiac disease: Lower starting dose (less than 1.6 mcg/kg/day); titrate every 6 to 8 weeks. Titrate dosage by 12.5 to 25 mcg increments every 4 to 6 weeks. Table 2 (mcg/kg/day): 0-3 months 10-15; 3-6 months 8-10; 6-12 months 6-8; 1-5 years 5-6; 6-12 years 4-5; >12 years incomplete growth and puberty 2-3; growth and puberty complete 1.6. At risk for hyperactivity: Start at one-fourth the recommended full replacement dosage, and increase on a weekly basis. Birth-3 months at risk for cardiac failure: Start at a lower starting dosage. Pregnancy (pre-existing): dose may rise by 12.5 to 25 mcg per day; new-onset TSH >=10: 1.6 mcg/kg/day, TSH <10: 1.0 mcg/kg/day. Reduce levothyroxine sodium dosage to pre-pregnancy levels immediately after delivery. Separate by at least 4 hours from calcium carbonate, ferrous sulfate, bile acid sequestrants, antacids. Boxed: should not be used for the treatment of obesity or for weight loss. Contraindicated in patients with uncorrected adrenal insufficiency. Overdose: signs and symptoms of hyperthyroidism; confusion, disorientation. Tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "NHS, Levothyroxine (last reviewed 6 Jul 2026)",
     "url": "https://www.nhs.uk/medicines/levothyroxine/",
-    "quote": "take it on an empty stomach 30 to 60 minutes before your first meal of the day. Do not take 2 doses at the same time to make up for a missed dose. Taking an extra dose of levothyroxine is unlikely to cause problems. Levothyroxine can be taken during pregnancy if needed. May not be suitable: overactive thyroid, diabetes, adrenal gland condition, heart condition. Interactions: calcium and iron supplements, antacids, omeprazole, carbamazepine, sertraline, beta blockers, digoxin, St John's wort, biotin; take 30 to 60 minutes before tea or coffee. Serious: thyroid crisis (high temperature, fast or irregular heartbeat). No dose numbers on the page. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "take it on an empty stomach 30 to 60 minutes before your first meal of the day. Do not take 2 doses at the same time to make up for a missed dose. Taking an extra dose of levothyroxine is unlikely to cause problems. Levothyroxine can be taken during pregnancy if needed. May not be suitable: overactive thyroid, diabetes, adrenal gland condition, heart condition. Interactions: calcium and iron supplements, antacids, omeprazole, carbamazepine, sertraline, beta blockers, digoxin, St John's wort, biotin; take 30 to 60 minutes before tea or coffee. Serious: thyroid crisis (high temperature, fast or irregular heartbeat). No dose numbers on the page. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -420,7 +435,7 @@
   "adult_dose_mg": null,
   "adult_dose": null,
   "fixed_dose": null,
-  "duration": "lifelong when the thyroid does not work; doses are adjusted by blood tests (TSH) every 4 to 8 weeks (DailyMed)",
+  "duration": "lifelong when the thyroid does not work; DailyMed adult: titrate by 12.5 to 25 mcg every 4 to 6 weeks until TSH normal; older / heart disease / atrial fibrillation risk: titrate every 6 to 8 weeks",
   "strengths": [
    "tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg (DailyMed). 1 mg = 1000 mcg: the calculator shows mg, so 0.1 mg = 100 mcg"
   ],
@@ -437,7 +452,10 @@
    "Older people, heart disease or risk of atrial fibrillation: start LOWER than 1.6 mcg/kg/day and increase every 6 to 8 weeks (DailyMed; no mcg figure on the opened page). NHS: may not be suitable with a heart condition, diabetes or adrenal problems.",
    "Pregnancy: NHS 'can be taken during pregnancy if needed'. DailyMed: known hypothyroidism - dose may rise by 12.5 to 25 mcg per day; new in pregnancy - 1.6 mcg/kg/day if TSH 10 or more, 1.0 mcg/kg/day if TSH under 10; return to pre-pregnancy dose immediately after delivery. Stopping in pregnancy is not advised by any source.",
    "Rationing (writer adaptation, no opened source): none of the opened sources says how to stretch a levothyroxine supply; see round5c_NOTES GAP.",
-   "Child at risk of hyperactivity: start at one-fourth the full dose and increase weekly (DailyMed). Baby 0-3 months at risk of heart failure: start lower (DailyMed). Growth and development need regular checks (writer adaptation)."
+   "Child at risk of hyperactivity: start at one-fourth the full dose and increase weekly (DailyMed). Baby 0-3 months at risk of heart failure: start lower (DailyMed). Growth and development need regular checks (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
+   "Breast-feeding: DailyMed 'No adverse effects on the breastfed infant have been reported' (present in milk); NHS 'You can usually take levothyroxine while breastfeeding but check with a pharmacist or doctor first'. Sources agree.",
+   "Overdose: DailyMed boxed 'Larger doses may produce serious or even life-threatening manifestations of toxicity'; 'Seizures occurred in a 3-year-old child ingesting 3.6 mg' - keep tablets away from children.",
+   "These per-kg figures are STARTING doses: DailyMed Table 2 column is 'Starting Daily Dosage Per Kg Body Weight'. The dose is then adjusted by TSH/T4 blood tests and growth."
   ],
   "seek_help": [
    "Fast or irregular heartbeat, chest pain, high temperature with racing heart (thyroid crisis, NHS) - get help.",
@@ -447,14 +465,14 @@
    {
     "source": "DailyMed, Levothyroxine sodium tablets label (Revised 6/2024; listing updated 17 Oct 2025)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a6233381-3043-4e9a-aaa6-a6b105e5142b",
-    "quote": "Administer levothyroxine sodium tablets as a single daily dose, on an empty stomach, one-half to one hour before breakfast. Full replacement dose is 1.6 mcg/kg/day. Older/at risk of atrial fibrillation/cardiac disease: Lower starting dose (less than 1.6 mcg/kg/day); titrate every 6 to 8 weeks. Titrate dosage by 12.5 to 25 mcg increments every 4 to 6 weeks. Table 2 (mcg/kg/day): 0-3 months 10-15; 3-6 months 8-10; 6-12 months 6-8; 1-5 years 5-6; 6-12 years 4-5; >12 years incomplete growth and puberty 2-3; growth and puberty complete 1.6. At risk for hyperactivity: Start at one-fourth the recommended full replacement dosage, and increase on a weekly basis. Birth-3 months at risk for cardiac failure: Start at a lower starting dosage. Pregnancy (pre-existing): dose may rise by 12.5 to 25 mcg per day; new-onset TSH >=10: 1.6 mcg/kg/day, TSH <10: 1.0 mcg/kg/day. Reduce levothyroxine sodium dosage to pre-pregnancy levels immediately after delivery. Separate by at least 4 hours from calcium carbonate, ferrous sulfate, bile acid sequestrants, antacids. Boxed: should not be used for the treatment of obesity or for weight loss. Contraindicated in patients with uncorrected adrenal insufficiency. Overdose: signs and symptoms of hyperthyroidism; confusion, disorientation. Tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Administer levothyroxine sodium tablets as a single daily dose, on an empty stomach, one-half to one hour before breakfast. Full replacement dose is 1.6 mcg/kg/day. Older/at risk of atrial fibrillation/cardiac disease: Lower starting dose (less than 1.6 mcg/kg/day); titrate every 6 to 8 weeks. Titrate dosage by 12.5 to 25 mcg increments every 4 to 6 weeks. Table 2 (mcg/kg/day): 0-3 months 10-15; 3-6 months 8-10; 6-12 months 6-8; 1-5 years 5-6; 6-12 years 4-5; >12 years incomplete growth and puberty 2-3; growth and puberty complete 1.6. At risk for hyperactivity: Start at one-fourth the recommended full replacement dosage, and increase on a weekly basis. Birth-3 months at risk for cardiac failure: Start at a lower starting dosage. Pregnancy (pre-existing): dose may rise by 12.5 to 25 mcg per day; new-onset TSH >=10: 1.6 mcg/kg/day, TSH <10: 1.0 mcg/kg/day. Reduce levothyroxine sodium dosage to pre-pregnancy levels immediately after delivery. Separate by at least 4 hours from calcium carbonate, ferrous sulfate, bile acid sequestrants, antacids. Boxed: should not be used for the treatment of obesity or for weight loss. Contraindicated in patients with uncorrected adrenal insufficiency. Overdose: signs and symptoms of hyperthyroidism; confusion, disorientation. Tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "NHS, Levothyroxine (last reviewed 6 Jul 2026)",
     "url": "https://www.nhs.uk/medicines/levothyroxine/",
-    "quote": "take it on an empty stomach 30 to 60 minutes before your first meal of the day. Do not take 2 doses at the same time to make up for a missed dose. Taking an extra dose of levothyroxine is unlikely to cause problems. Levothyroxine can be taken during pregnancy if needed. May not be suitable: overactive thyroid, diabetes, adrenal gland condition, heart condition. Interactions: calcium and iron supplements, antacids, omeprazole, carbamazepine, sertraline, beta blockers, digoxin, St John's wort, biotin; take 30 to 60 minutes before tea or coffee. Serious: thyroid crisis (high temperature, fast or irregular heartbeat). No dose numbers on the page. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "take it on an empty stomach 30 to 60 minutes before your first meal of the day. Do not take 2 doses at the same time to make up for a missed dose. Taking an extra dose of levothyroxine is unlikely to cause problems. Levothyroxine can be taken during pregnancy if needed. May not be suitable: overactive thyroid, diabetes, adrenal gland condition, heart condition. Interactions: calcium and iron supplements, antacids, omeprazole, carbamazepine, sertraline, beta blockers, digoxin, St John's wort, biotin; take 30 to 60 minutes before tea or coffee. Serious: thyroid crisis (high temperature, fast or irregular heartbeat). No dose numbers on the page. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -521,7 +539,7 @@
   "adult_dose_mg": null,
   "adult_dose": null,
   "fixed_dose": null,
-  "duration": "lifelong when the thyroid does not work; doses are adjusted by blood tests (TSH) every 4 to 8 weeks (DailyMed)",
+  "duration": "lifelong when the thyroid does not work; DailyMed adult: titrate by 12.5 to 25 mcg every 4 to 6 weeks until TSH normal; older / heart disease / atrial fibrillation risk: titrate every 6 to 8 weeks",
   "strengths": [
    "tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg (DailyMed). 1 mg = 1000 mcg: the calculator shows mg, so 0.1 mg = 100 mcg"
   ],
@@ -537,7 +555,9 @@
    "Too much (overdose / dose too high): signs of overactive thyroid - fast or irregular heartbeat, sweating, anxiety, poor sleep; confusion (DailyMed, NHS).",
    "Older people, heart disease or risk of atrial fibrillation: start LOWER than 1.6 mcg/kg/day and increase every 6 to 8 weeks (DailyMed; no mcg figure on the opened page). NHS: may not be suitable with a heart condition, diabetes or adrenal problems.",
    "Pregnancy: NHS 'can be taken during pregnancy if needed'. DailyMed: known hypothyroidism - dose may rise by 12.5 to 25 mcg per day; new in pregnancy - 1.6 mcg/kg/day if TSH 10 or more, 1.0 mcg/kg/day if TSH under 10; return to pre-pregnancy dose immediately after delivery. Stopping in pregnancy is not advised by any source.",
-   "Rationing (writer adaptation, no opened source): none of the opened sources says how to stretch a levothyroxine supply; see round5c_NOTES GAP."
+   "Rationing (writer adaptation, no opened source): none of the opened sources says how to stretch a levothyroxine supply; see round5c_NOTES GAP.",
+   "Breast-feeding: DailyMed 'No adverse effects on the breastfed infant have been reported' (present in milk); NHS 'You can usually take levothyroxine while breastfeeding but check with a pharmacist or doctor first'. Sources agree.",
+   "Overdose: DailyMed boxed 'Larger doses may produce serious or even life-threatening manifestations of toxicity'; 'Seizures occurred in a 3-year-old child ingesting 3.6 mg' - keep tablets away from children."
   ],
   "seek_help": [
    "Fast or irregular heartbeat, chest pain, high temperature with racing heart (thyroid crisis, NHS) - get help.",
@@ -547,14 +567,14 @@
    {
     "source": "DailyMed, Levothyroxine sodium tablets label (Revised 6/2024; listing updated 17 Oct 2025)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a6233381-3043-4e9a-aaa6-a6b105e5142b",
-    "quote": "Administer levothyroxine sodium tablets as a single daily dose, on an empty stomach, one-half to one hour before breakfast. Full replacement dose is 1.6 mcg/kg/day. Older/at risk of atrial fibrillation/cardiac disease: Lower starting dose (less than 1.6 mcg/kg/day); titrate every 6 to 8 weeks. Titrate dosage by 12.5 to 25 mcg increments every 4 to 6 weeks. Table 2 (mcg/kg/day): 0-3 months 10-15; 3-6 months 8-10; 6-12 months 6-8; 1-5 years 5-6; 6-12 years 4-5; >12 years incomplete growth and puberty 2-3; growth and puberty complete 1.6. At risk for hyperactivity: Start at one-fourth the recommended full replacement dosage, and increase on a weekly basis. Birth-3 months at risk for cardiac failure: Start at a lower starting dosage. Pregnancy (pre-existing): dose may rise by 12.5 to 25 mcg per day; new-onset TSH >=10: 1.6 mcg/kg/day, TSH <10: 1.0 mcg/kg/day. Reduce levothyroxine sodium dosage to pre-pregnancy levels immediately after delivery. Separate by at least 4 hours from calcium carbonate, ferrous sulfate, bile acid sequestrants, antacids. Boxed: should not be used for the treatment of obesity or for weight loss. Contraindicated in patients with uncorrected adrenal insufficiency. Overdose: signs and symptoms of hyperthyroidism; confusion, disorientation. Tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Administer levothyroxine sodium tablets as a single daily dose, on an empty stomach, one-half to one hour before breakfast. Full replacement dose is 1.6 mcg/kg/day. Older/at risk of atrial fibrillation/cardiac disease: Lower starting dose (less than 1.6 mcg/kg/day); titrate every 6 to 8 weeks. Titrate dosage by 12.5 to 25 mcg increments every 4 to 6 weeks. Table 2 (mcg/kg/day): 0-3 months 10-15; 3-6 months 8-10; 6-12 months 6-8; 1-5 years 5-6; 6-12 years 4-5; >12 years incomplete growth and puberty 2-3; growth and puberty complete 1.6. At risk for hyperactivity: Start at one-fourth the recommended full replacement dosage, and increase on a weekly basis. Birth-3 months at risk for cardiac failure: Start at a lower starting dosage. Pregnancy (pre-existing): dose may rise by 12.5 to 25 mcg per day; new-onset TSH >=10: 1.6 mcg/kg/day, TSH <10: 1.0 mcg/kg/day. Reduce levothyroxine sodium dosage to pre-pregnancy levels immediately after delivery. Separate by at least 4 hours from calcium carbonate, ferrous sulfate, bile acid sequestrants, antacids. Boxed: should not be used for the treatment of obesity or for weight loss. Contraindicated in patients with uncorrected adrenal insufficiency. Overdose: signs and symptoms of hyperthyroidism; confusion, disorientation. Tablets 25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300 mcg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "NHS, Levothyroxine (last reviewed 6 Jul 2026)",
     "url": "https://www.nhs.uk/medicines/levothyroxine/",
-    "quote": "take it on an empty stomach 30 to 60 minutes before your first meal of the day. Do not take 2 doses at the same time to make up for a missed dose. Taking an extra dose of levothyroxine is unlikely to cause problems. Levothyroxine can be taken during pregnancy if needed. May not be suitable: overactive thyroid, diabetes, adrenal gland condition, heart condition. Interactions: calcium and iron supplements, antacids, omeprazole, carbamazepine, sertraline, beta blockers, digoxin, St John's wort, biotin; take 30 to 60 minutes before tea or coffee. Serious: thyroid crisis (high temperature, fast or irregular heartbeat). No dose numbers on the page. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "take it on an empty stomach 30 to 60 minutes before your first meal of the day. Do not take 2 doses at the same time to make up for a missed dose. Taking an extra dose of levothyroxine is unlikely to cause problems. Levothyroxine can be taken during pregnancy if needed. May not be suitable: overactive thyroid, diabetes, adrenal gland condition, heart condition. Interactions: calcium and iron supplements, antacids, omeprazole, carbamazepine, sertraline, beta blockers, digoxin, St John's wort, biotin; take 30 to 60 minutes before tea or coffee. Serious: thyroid crisis (high temperature, fast or irregular heartbeat). No dose numbers on the page. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -592,7 +612,7 @@
   "adult_dose_mg": 5,
   "adult_dose": null,
   "fixed_dose": "Adult: 5 mg once daily; increase to 10 mg once daily if needed (max 10 mg daily) (MSF, DailyMed, WHO HEARTS 5 mg -> 10 mg). Elderly, small/fragile, or liver problems: start 2.5 mg once daily (MSF, DailyMed).",
-  "duration": "long term, according to blood pressure (MSF 'According to clinical response'); recheck BP every 4 weeks (MSF) or 30 days (WHO HEARTS) while adjusting",
+  "duration": "long term, according to blood pressure. MSF: if not improved after 4 weeks add a second drug; consultations every 3 months, then every 6 months. WHO HEARTS: re-measure BP after 30 days; Punjab protocol: may titrate every 15 days if required",
   "strengths": [
    "5 mg tablet (MSF)",
    "2.5 mg, 5 mg, 10 mg tablets (DailyMed)",
@@ -608,47 +628,47 @@
    "Do not eat grapefruit or drink grapefruit juice (NHS).",
    "Fluconazole, erythromycin, fluoxetine, ritonavir raise its effect; rifampicin, phenytoin, phenobarbital, carbamazepine weaken it (MSF). Watch BP with other BP-lowering drugs, haloperidol, amitriptyline (MSF).",
    "Missed dose: skip it and take the next as usual; never double (NHS). Extra dose can be dangerous (NHS). Overdose: marked low blood pressure, possibly fast heartbeat (DailyMed).",
-   "Do not stop suddenly: NHS 'Stopping suddenly can be dangerous'; MSF hypertension 'Do not stop treatment abruptly (risk of malaise, angina)'.",
-   "PREGNANCY - sources differ: WHO HEARTS: a calcium channel blocker (CCB) CAN be used in pregnancy / childbearing age (ACE inhibitors, ARBs, thiazides must not); MSF: 'no contra-indication' but for hypertension in pregnancy 'use labetalol'; NHS: 'not usually recommended during pregnancy, as there are similar medicines that are safer'; DailyMed: data 'not sufficient'.",
-   "Breast-feeding: MSF 'avoid'; NHS 'not usually used if you're breastfeeding'."
+   "Do not stop suddenly: NHS 'Stopping suddenly can be dangerous'; MSF hypertension 'do not stop treatment abruptly, particularly if taking beta blockers (risk of malaise, angina)'.",
+   "PREGNANCY - sources differ: WHO HEARTS: a calcium channel blocker (CCB) CAN be used in pregnancy / childbearing age (ACE inhibitors, ARBs, thiazides must not); MSF: 'no contra-indication' but for hypertension in pregnancy 'use labetalol'; NHS: 'not usually recommended during pregnancy, as there are similar medicines that are safer' but may still be used if other medicines don't work; DailyMed: data 'not sufficient'. No opened source says 'avoid' or 'contra-indicated' in pregnancy, so avoid_in_pregnancy stays false (vetter A).",
+   "Breast-feeding - sources differ: MSF 'avoid'; NHS 'not usually used if you're breastfeeding'; DailyMed: amlodipine 'is present in human milk', estimated median relative infant dose 4.2% (no advice to stop). e-lactancia not opened (fetch limit) - vetter B may add."
   ],
   "seek_help": [
    "BP 180/110 or higher: start treatment and refer (WHO HEARTS).",
-   "Fainting, chest pain, very slow or very fast pulse, swelling with breathlessness - get help (writer adaptation from contraindications)."
+   "Fainting, chest pain, very slow or very fast pulse, swelling with breathlessness - get help (writer adaptation from contraindications). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]"
   ],
   "sources": [
    {
     "source": "MSF Essential drugs, AMLODIPINE oral",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/amlodipine-oral-33326940.html",
-    "quote": "Adult: 5 mg once daily. Increase to 10 mg once daily if necessary (max. 10 mg daily). Elderly or hepatic impairment: start with 2.5 mg once daily then increase gradually if necessary. Do not administer to patients with severe hypotension, shock, unstable heart failure after acute myocardial infarction. Pregnancy: no contra-indication. For the management of hypertension in pregnancy, use labetalol. Breast-feeding: avoid. Storage below 25 C. 5 mg tablet. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Adult: 5 mg once daily. Increase to 10 mg once daily if necessary (max. 10 mg daily). Elderly or hepatic impairment: start with 2.5 mg once daily then increase gradually if necessary. Do not administer to patients with severe hypotension, shock, unstable heart failure after acute myocardial infarction. Pregnancy: no contra-indication. For the management of hypertension in pregnancy, use labetalol. Breast-feeding: avoid. Storage below 25 C. 5 mg tablet. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "MSF Clinical guidelines, Essential hypertension in adults (no date shown)",
     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/essential-hypertension-in-adults-18482476.html",
-    "quote": "Hydrochlorothiazide 12.5 to 25 mg once daily in the morning (max 25 mg). Enalapril start 5 mg once daily, increase every 1 to 2 weeks to 10 to 20 mg (max 40 mg); start 2.5 mg for elderly, on diuretics or renal impairment. Amlodipine 5 mg once daily, increase to 10 mg (max 10 mg); start 2.5 mg for elderly or hepatic impairment. Check BP after 4 weeks; add a second drug. Targets below 140/90; below 140/80 in diabetics; below 150/90 over age 80. Avoid ACE inhibitors in Black patients [first-line]. Do not stop treatment abruptly (risk of malaise, angina). Labs (ionogram, serum creatinine) every 6 to 12 months. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Hydrochlorothiazide 12.5 to 25 mg once daily in the morning (max 25 mg). Enalapril start 5 mg once daily, increase every 1 to 2 weeks to 10 to 20 mg (max 40 mg); start 2.5 mg for elderly, on diuretics or renal impairment. Amlodipine 5 mg once daily, increase to 10 mg (max 10 mg); start 2.5 mg for elderly or hepatic impairment. Check BP after 4 weeks; add a second drug. Targets below 140/90; below 140/80 in diabetics; below 150/90 over age 80. Avoid ACE inhibitors in Black patients [first-line]. Do not stop treatment abruptly (risk of malaise, angina). Labs (ionogram, serum creatinine) every 6 to 12 months. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "DailyMed, Amlodipine besylate tablets label (Revised 2/2025)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2b0bcb95-dc85-46f7-8b69-ca55cd58b30e",
-    "quote": "Adult recommended starting dose: 5 mg once daily with maximum dose 10 mg once daily. Small, fragile, or elderly patients, or patients with hepatic insufficiency may be started on 2.5 mg once daily. The effective antihypertensive oral dose in pediatric patients ages 6 to 17 years is 2.5 mg to 5 mg once daily. Doses in excess of 5 mg daily have not been studied in pediatric patients. Angina: 5 to 10 mg. Tablets: 2.5 mg, 5 mg, and 10 mg. Overdosage might be expected to cause excessive peripheral vasodilation with marked hypotension. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Adult recommended starting dose: 5 mg once daily with maximum dose 10 mg once daily. Small, fragile, or elderly patients, or patients with hepatic insufficiency may be started on 2.5 mg once daily. The effective antihypertensive oral dose in pediatric patients ages 6 to 17 years is 2.5 mg to 5 mg once daily. Doses in excess of 5 mg daily have not been studied in pediatric patients. Angina: 5 to 10 mg. Tablets: 2.5 mg, 5 mg, and 10 mg. Overdosage might be expected to cause excessive peripheral vasodilation with marked hypotension. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "WHO HEARTS technical package: Tool for the development of a consensus protocol for treatment of hypertension (WHO/NMH/NVI/19.8, 2018), pp. 10-11 (example country protocols)",
     "url": "https://www.who.int/docs/default-source/ncds/cardiovascular-diseases/heart-package-tool-for-the-development.pdf?sfvrsn=f3436ce5_2",
-    "quote": "Maharashtra protocol: amlodipine 5 mg; after 30 days add telmisartan 40 mg; increase telmisartan to 80 mg; increase amlodipine to 10 mg; add chlorthalidone 6.25 mg; increase chlorthalidone to 12.5 mg; if telmisartan unavailable, enalapril 5 mg (initiation) and 10 mg (intensification). Punjab protocol: amlodipine 5 mg -> 10 mg; telmisartan 40 mg -> 80 mg; chlorthalidone 12.5 mg -> 25 mg; recheck after 30 days at each step (every 15 days if needed); if chlorthalidone unavailable, hydrochlorothiazide 25 mg starting, 50 mg intensification. DO NOT give Telmisartan or Chlorthalidone [pregnant women / women of childbearing age]; statins, ACE inhibitors, ARBs and thiazide/thiazide-like diuretics should not be given to pregnant women or women of childbearing age not using (highly) effective contraception; a calcium channel blocker (CCB) can be used, refer if not controlled at intensification dose. High BP: SBP >=140 or DBP >=90. SBP >=180 and/or DBP >=110: start treatment and refer. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Maharashtra protocol: amlodipine 5 mg; after 30 days add telmisartan 40 mg; increase telmisartan to 80 mg; increase amlodipine to 10 mg; add chlorthalidone 6.25 mg; increase chlorthalidone to 12.5 mg; if telmisartan unavailable, enalapril 5 mg (initiation) and 10 mg (intensification). Punjab protocol: amlodipine 5 mg -> 10 mg; telmisartan 40 mg -> 80 mg; chlorthalidone 12.5 mg -> 25 mg; recheck after 30 days at each step (every 15 days if needed); if chlorthalidone unavailable, hydrochlorothiazide 25 mg starting, 50 mg intensification. DO NOT give Telmisartan or Chlorthalidone [pregnant women / women of childbearing age]; statins, ACE inhibitors, ARBs and thiazide/thiazide-like diuretics should not be given to pregnant women or women of childbearing age not using (highly) effective contraception; a calcium channel blocker (CCB) can be used, refer if not controlled at intensification dose. High BP: SBP >=140 or DBP >=90. SBP >=180 and/or DBP >=110: start treatment and refer. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "NHS, Amlodipine + How and when to take amlodipine (last reviewed 9 Jun 2026)",
     "url": "https://www.nhs.uk/medicines/amlodipine/",
-    "quote": "Most adults and children over the age of 6 can take amlodipine. Amlodipine is not usually recommended during pregnancy, as there are similar medicines that are safer. Not usually used if you're breastfeeding. Do not eat grapefruit or drink grapefruit juice. If you miss a dose, skip the missed dose. Stopping suddenly can be dangerous. No dose numbers on the page. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Most adults and children over the age of 6 can take amlodipine. Amlodipine is not usually recommended during pregnancy, as there are similar medicines that are safer. Not usually used if you're breastfeeding. Do not eat grapefruit or drink grapefruit juice. If you miss a dose, skip the missed dose. Stopping suddenly can be dangerous. No dose numbers on the page. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -706,7 +726,7 @@
   "adult_dose_mg": null,
   "adult_dose": null,
   "fixed_dose": "6 to 17 years: 2.5 mg to 5 mg once daily (DailyMed). Doses over 5 mg a day have not been studied in children (DailyMed).",
-  "duration": "long term, according to blood pressure (MSF 'According to clinical response'); recheck BP every 4 weeks (MSF) or 30 days (WHO HEARTS) while adjusting",
+  "duration": "long term, according to blood pressure. MSF: if not improved after 4 weeks add a second drug; consultations every 3 months, then every 6 months. WHO HEARTS: re-measure BP after 30 days; Punjab protocol: may titrate every 15 days if required",
   "strengths": [
    "5 mg tablet (MSF)",
    "2.5 mg, 5 mg, 10 mg tablets (DailyMed)",
@@ -722,26 +742,26 @@
    "Do not eat grapefruit or drink grapefruit juice (NHS).",
    "Fluconazole, erythromycin, fluoxetine, ritonavir raise its effect; rifampicin, phenytoin, phenobarbital, carbamazepine weaken it (MSF). Watch BP with other BP-lowering drugs, haloperidol, amitriptyline (MSF).",
    "Missed dose: skip it and take the next as usual; never double (NHS). Extra dose can be dangerous (NHS). Overdose: marked low blood pressure, possibly fast heartbeat (DailyMed).",
-   "Do not stop suddenly: NHS 'Stopping suddenly can be dangerous'; MSF hypertension 'Do not stop treatment abruptly (risk of malaise, angina)'.",
-   "PREGNANCY - sources differ: WHO HEARTS: a calcium channel blocker (CCB) CAN be used in pregnancy / childbearing age (ACE inhibitors, ARBs, thiazides must not); MSF: 'no contra-indication' but for hypertension in pregnancy 'use labetalol'; NHS: 'not usually recommended during pregnancy, as there are similar medicines that are safer'; DailyMed: data 'not sufficient'.",
-   "Breast-feeding: MSF 'avoid'; NHS 'not usually used if you're breastfeeding'."
+   "Do not stop suddenly: NHS 'Stopping suddenly can be dangerous'; MSF hypertension 'do not stop treatment abruptly, particularly if taking beta blockers (risk of malaise, angina)'.",
+   "PREGNANCY - sources differ: WHO HEARTS: a calcium channel blocker (CCB) CAN be used in pregnancy / childbearing age (ACE inhibitors, ARBs, thiazides must not); MSF: 'no contra-indication' but for hypertension in pregnancy 'use labetalol'; NHS: 'not usually recommended during pregnancy, as there are similar medicines that are safer' but may still be used if other medicines don't work; DailyMed: data 'not sufficient'. No opened source says 'avoid' or 'contra-indicated' in pregnancy, so avoid_in_pregnancy stays false (vetter A).",
+   "Breast-feeding - sources differ: MSF 'avoid'; NHS 'not usually used if you're breastfeeding'; DailyMed: amlodipine 'is present in human milk', estimated median relative infant dose 4.2% (no advice to stop). e-lactancia not opened (fetch limit) - vetter B may add."
   ],
   "seek_help": [
    "BP 180/110 or higher: start treatment and refer (WHO HEARTS).",
-   "Fainting, chest pain, very slow or very fast pulse, swelling with breathlessness - get help (writer adaptation from contraindications)."
+   "Fainting, chest pain, very slow or very fast pulse, swelling with breathlessness - get help (writer adaptation from contraindications). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]"
   ],
   "sources": [
    {
     "source": "DailyMed, Amlodipine besylate tablets label (Revised 2/2025)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2b0bcb95-dc85-46f7-8b69-ca55cd58b30e",
-    "quote": "Adult recommended starting dose: 5 mg once daily with maximum dose 10 mg once daily. Small, fragile, or elderly patients, or patients with hepatic insufficiency may be started on 2.5 mg once daily. The effective antihypertensive oral dose in pediatric patients ages 6 to 17 years is 2.5 mg to 5 mg once daily. Doses in excess of 5 mg daily have not been studied in pediatric patients. Angina: 5 to 10 mg. Tablets: 2.5 mg, 5 mg, and 10 mg. Overdosage might be expected to cause excessive peripheral vasodilation with marked hypotension. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Adult recommended starting dose: 5 mg once daily with maximum dose 10 mg once daily. Small, fragile, or elderly patients, or patients with hepatic insufficiency may be started on 2.5 mg once daily. The effective antihypertensive oral dose in pediatric patients ages 6 to 17 years is 2.5 mg to 5 mg once daily. Doses in excess of 5 mg daily have not been studied in pediatric patients. Angina: 5 to 10 mg. Tablets: 2.5 mg, 5 mg, and 10 mg. Overdosage might be expected to cause excessive peripheral vasodilation with marked hypotension. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "NHS, Amlodipine + How and when to take amlodipine (last reviewed 9 Jun 2026)",
     "url": "https://www.nhs.uk/medicines/amlodipine/",
-    "quote": "Most adults and children over the age of 6 can take amlodipine. Amlodipine is not usually recommended during pregnancy, as there are similar medicines that are safer. Not usually used if you're breastfeeding. Do not eat grapefruit or drink grapefruit juice. If you miss a dose, skip the missed dose. Stopping suddenly can be dangerous. No dose numbers on the page. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Most adults and children over the age of 6 can take amlodipine. Amlodipine is not usually recommended during pregnancy, as there are similar medicines that are safer. Not usually used if you're breastfeeding. Do not eat grapefruit or drink grapefruit juice. If you miss a dose, skip the missed dose. Stopping suddenly can be dangerous. No dose numbers on the page. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -790,9 +810,10 @@
    "Raises potassium: do not combine with potassium chloride or potassium-sparing diuretics (e.g. spironolactone) without blood tests (MSF, DailyMed). Kidney damage risk with NSAIDs (ibuprofen) and diuretics (MSF).",
    "Dizziness/low BP especially when standing (MSF, NHS); start lower (2.5 mg) in elderly, on a diuretic, or kidney problems (MSF).",
    "Blood tests (potassium, creatinine) every 6 to 12 months if possible (MSF hypertension).",
-   "Do not stop abruptly (MSF hypertension: risk of malaise, angina).",
+   "Do not stop abruptly: MSF hypertension 'do not stop treatment abruptly, particularly if taking beta blockers (risk of malaise, angina)'.",
    "MSF: avoid ACE inhibitors as first choice in Black patients (thiazide or calcium channel blocker first).",
-   "Breast-feeding: no contra-indication at recommended doses (MSF)."
+   "Breast-feeding: no contra-indication at recommended doses (MSF).",
+   "Other effects (MSF): low sodium (hyponatraemia), low blood sugar (hypoglycaemia), blood disorders. Monitor with oral antidiabetics or insulin (low blood sugar risk), haloperidol, amitriptyline (MSF)."
   ],
   "seek_help": [
    "Swollen face, lips, tongue or throat - emergency.",
@@ -802,21 +823,21 @@
    {
     "source": "MSF Essential drugs, ENALAPRIL oral",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/enalapril-oral-16683529.html",
-    "quote": "Hypertension, adult: start with 5 mg once daily, increase every 1 to 2 weeks up to 10 to 20 mg once daily (max. 40 mg daily). Elderly, on a diuretic or renal impairment: start with 2.5 mg once daily then adapt dose according to renal function. Heart failure: 2.5 mg once daily for 3 days then 5 mg once daily (week 1); 10 mg once daily for 3 days then 20 mg once daily (week 2); usual dose 10 to 20 mg once daily or 5 to 10 mg 2 times daily (max. 40 mg daily). Do not administer to patients with history of enalapril-related angioedema. Adverse: hypotension, dizziness, dry cough, renal impairment, hyperkalaemia, hyponatraemia, angioedema, hypoglycaemia. Avoid/monitor potassium-sparing diuretics and/or potassium chloride; NSAIDs and/or diuretics (renal impairment). Pregnancy: CONTRA-INDICATED. Breast-feeding: no contra-indication at recommended doses. 5 mg and 20 mg tablets. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Hypertension, adult: start with 5 mg once daily, increase every 1 to 2 weeks up to 10 to 20 mg once daily (max. 40 mg daily). Elderly, on a diuretic or renal impairment: start with 2.5 mg once daily then adapt dose according to renal function. Heart failure: 2.5 mg once daily for 3 days then 5 mg once daily (week 1); 10 mg once daily for 3 days then 20 mg once daily (week 2); usual dose 10 to 20 mg once daily or 5 to 10 mg 2 times daily (max. 40 mg daily). Do not administer to patients with history of enalapril-related angioedema. Adverse: hypotension, dizziness, dry cough, renal impairment, hyperkalaemia, hyponatraemia, angioedema, hypoglycaemia. Avoid/monitor potassium-sparing diuretics and/or potassium chloride; NSAIDs and/or diuretics (renal impairment). Pregnancy: CONTRA-INDICATED. Breast-feeding: no contra-indication at recommended doses. 5 mg and 20 mg tablets. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "MSF Clinical guidelines, Essential hypertension in adults (no date shown)",
     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/essential-hypertension-in-adults-18482476.html",
-    "quote": "Hydrochlorothiazide 12.5 to 25 mg once daily in the morning (max 25 mg). Enalapril start 5 mg once daily, increase every 1 to 2 weeks to 10 to 20 mg (max 40 mg); start 2.5 mg for elderly, on diuretics or renal impairment. Amlodipine 5 mg once daily, increase to 10 mg (max 10 mg); start 2.5 mg for elderly or hepatic impairment. Check BP after 4 weeks; add a second drug. Targets below 140/90; below 140/80 in diabetics; below 150/90 over age 80. Avoid ACE inhibitors in Black patients [first-line]. Do not stop treatment abruptly (risk of malaise, angina). Labs (ionogram, serum creatinine) every 6 to 12 months. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Hydrochlorothiazide 12.5 to 25 mg once daily in the morning (max 25 mg). Enalapril start 5 mg once daily, increase every 1 to 2 weeks to 10 to 20 mg (max 40 mg); start 2.5 mg for elderly, on diuretics or renal impairment. Amlodipine 5 mg once daily, increase to 10 mg (max 10 mg); start 2.5 mg for elderly or hepatic impairment. Check BP after 4 weeks; add a second drug. Targets below 140/90; below 140/80 in diabetics; below 150/90 over age 80. Avoid ACE inhibitors in Black patients [first-line]. Do not stop treatment abruptly (risk of malaise, angina). Labs (ionogram, serum creatinine) every 6 to 12 months. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "WHO HEARTS technical package: Tool for the development of a consensus protocol for treatment of hypertension (WHO/NMH/NVI/19.8, 2018), pp. 10-11 (example country protocols)",
     "url": "https://www.who.int/docs/default-source/ncds/cardiovascular-diseases/heart-package-tool-for-the-development.pdf?sfvrsn=f3436ce5_2",
-    "quote": "Maharashtra protocol: amlodipine 5 mg; after 30 days add telmisartan 40 mg; increase telmisartan to 80 mg; increase amlodipine to 10 mg; add chlorthalidone 6.25 mg; increase chlorthalidone to 12.5 mg; if telmisartan unavailable, enalapril 5 mg (initiation) and 10 mg (intensification). Punjab protocol: amlodipine 5 mg -> 10 mg; telmisartan 40 mg -> 80 mg; chlorthalidone 12.5 mg -> 25 mg; recheck after 30 days at each step (every 15 days if needed); if chlorthalidone unavailable, hydrochlorothiazide 25 mg starting, 50 mg intensification. DO NOT give Telmisartan or Chlorthalidone [pregnant women / women of childbearing age]; statins, ACE inhibitors, ARBs and thiazide/thiazide-like diuretics should not be given to pregnant women or women of childbearing age not using (highly) effective contraception; a calcium channel blocker (CCB) can be used, refer if not controlled at intensification dose. High BP: SBP >=140 or DBP >=90. SBP >=180 and/or DBP >=110: start treatment and refer. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Maharashtra protocol: amlodipine 5 mg; after 30 days add telmisartan 40 mg; increase telmisartan to 80 mg; increase amlodipine to 10 mg; add chlorthalidone 6.25 mg; increase chlorthalidone to 12.5 mg; if telmisartan unavailable, enalapril 5 mg (initiation) and 10 mg (intensification). Punjab protocol: amlodipine 5 mg -> 10 mg; telmisartan 40 mg -> 80 mg; chlorthalidone 12.5 mg -> 25 mg; recheck after 30 days at each step (every 15 days if needed); if chlorthalidone unavailable, hydrochlorothiazide 25 mg starting, 50 mg intensification. DO NOT give Telmisartan or Chlorthalidone [pregnant women / women of childbearing age]; statins, ACE inhibitors, ARBs and thiazide/thiazide-like diuretics should not be given to pregnant women or women of childbearing age not using (highly) effective contraception; a calcium channel blocker (CCB) can be used, refer if not controlled at intensification dose. High BP: SBP >=140 or DBP >=90. SBP >=180 and/or DBP >=110: start treatment and refer. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -902,9 +923,12 @@
    "Raises potassium: do not combine with potassium chloride or potassium-sparing diuretics (e.g. spironolactone) without blood tests (MSF, DailyMed). Kidney damage risk with NSAIDs (ibuprofen) and diuretics (MSF).",
    "Dizziness/low BP especially when standing (MSF, NHS); start lower (2.5 mg) in elderly, on a diuretic, or kidney problems (MSF).",
    "Blood tests (potassium, creatinine) every 6 to 12 months if possible (MSF hypertension).",
-   "Do not stop abruptly (MSF hypertension: risk of malaise, angina).",
+   "Do not stop abruptly: MSF hypertension 'do not stop treatment abruptly, particularly if taking beta blockers (risk of malaise, angina)'.",
    "MSF: avoid ACE inhibitors as first choice in Black patients (thiazide or calcium channel blocker first).",
-   "Heart failure: start low if BP low, kidney problems or low sodium; keep systolic BP above 90; reduce the diuretic dose if possible when starting (MSF CG)."
+   "Heart failure: start low if BP low, kidney problems or low sodium; keep systolic BP above 90; reduce the diuretic dose if possible when starting (MSF CG).",
+   "Other effects (MSF): low sodium (hyponatraemia), low blood sugar (hypoglycaemia), blood disorders. Monitor with oral antidiabetics or insulin (low blood sugar risk), haloperidol, amitriptyline (MSF).",
+   "Breast-feeding: no contra-indication at recommended doses (MSF).",
+   "MSF heart failure: usual effective dose 20 mg once daily (or 10 mg twice daily); some patients need only 10 mg daily; clinic visits monthly for the first 6 months after stabilisation; reduce salt; normal fluid intake except in very severe oedema."
   ],
   "seek_help": [
    "Swollen face, lips, tongue or throat - emergency.",
@@ -914,20 +938,21 @@
    {
     "source": "MSF Essential drugs, ENALAPRIL oral",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/enalapril-oral-16683529.html",
-    "quote": "Hypertension, adult: start with 5 mg once daily, increase every 1 to 2 weeks up to 10 to 20 mg once daily (max. 40 mg daily). Elderly, on a diuretic or renal impairment: start with 2.5 mg once daily then adapt dose according to renal function. Heart failure: 2.5 mg once daily for 3 days then 5 mg once daily (week 1); 10 mg once daily for 3 days then 20 mg once daily (week 2); usual dose 10 to 20 mg once daily or 5 to 10 mg 2 times daily (max. 40 mg daily). Do not administer to patients with history of enalapril-related angioedema. Adverse: hypotension, dizziness, dry cough, renal impairment, hyperkalaemia, hyponatraemia, angioedema, hypoglycaemia. Avoid/monitor potassium-sparing diuretics and/or potassium chloride; NSAIDs and/or diuretics (renal impairment). Pregnancy: CONTRA-INDICATED. Breast-feeding: no contra-indication at recommended doses. 5 mg and 20 mg tablets. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Hypertension, adult: start with 5 mg once daily, increase every 1 to 2 weeks up to 10 to 20 mg once daily (max. 40 mg daily). Elderly, on a diuretic or renal impairment: start with 2.5 mg once daily then adapt dose according to renal function. Heart failure: 2.5 mg once daily for 3 days then 5 mg once daily (week 1); 10 mg once daily for 3 days then 20 mg once daily (week 2); usual dose 10 to 20 mg once daily or 5 to 10 mg 2 times daily (max. 40 mg daily). Do not administer to patients with history of enalapril-related angioedema. Adverse: hypotension, dizziness, dry cough, renal impairment, hyperkalaemia, hyponatraemia, angioedema, hypoglycaemia. Avoid/monitor potassium-sparing diuretics and/or potassium chloride; NSAIDs and/or diuretics (renal impairment). Pregnancy: CONTRA-INDICATED. Breast-feeding: no contra-indication at recommended doses. 5 mg and 20 mg tablets. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "MSF Clinical guidelines, Chronic heart failure (no date shown)",
     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/chronic-heart-failure-35654120.html?language_content_entity=en",
-    "quote": "Furosemide: start 20 mg once daily, increase as needed; some patients need 80 mg once or twice daily; once oedema falls, 20-40 mg once daily; oedema can take 2-3 weeks to clear; lifelong diuretics not always needed. Resistant oedema: add hydrochlorothiazide 25 mg once or twice daily for a few days, only in hospital with renal monitoring. Enalapril week 1: 2.5 mg daily for 3 days then 5 mg; week 2: 10 mg daily for 3 days then 20 mg; usual effective dose 20 mg daily (or 10 mg twice daily); max 40 mg daily. Bisoprolol: stopping abruptly can lead to acute deterioration of the patient's condition. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Furosemide: start 20 mg once daily, increase as needed; some patients need 80 mg once or twice daily; once oedema falls, 20-40 mg once daily; oedema can take 2-3 weeks to clear; lifelong diuretics not always needed. Resistant oedema: add hydrochlorothiazide 25 mg once or twice daily for a few days, only in hospital with renal monitoring. Enalapril week 1: 2.5 mg daily for 3 days then 5 mg; week 2: 10 mg daily for 3 days then 20 mg; usual effective dose 20 mg daily (or 10 mg twice daily); max 40 mg daily. Bisoprolol: stopping abruptly can lead to acute deterioration of the patient's condition. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
   ],
   "disagreements": [
-   "MSF Essential drugs and MSF Clinical guidelines agree but are the same publisher (one source). Provisional."
+   "MSF Essential drugs and MSF Clinical guidelines agree but are the same publisher (one source). Provisional.",
+   "Same publisher (MSF Essential Drugs: usual 10-20 mg once daily or 5-10 mg twice daily; MSF heart-failure guideline: usual 20 mg once daily or 10 mg twice daily) - consistent ranges, one source."
   ],
   "status": "Provisional",
   "alternative_doses": [],
@@ -956,7 +981,7 @@
   "newborn_ok": false,
   "adult_dose_mg": 10,
   "adult_dose": null,
-  "fixed_dose": "Adult: start 10 mg once daily; usual 20 to 40 mg a day; up to 80 mg has been used without more effect (DailyMed). Already on a diuretic: start 5 mg once daily (DailyMed).",
+  "fixed_dose": "Adult: start 10 mg once daily; usual 20 to 40 mg a day; DailyMed 'Doses up to 80 mg have been used but do not appear to give greater effect'. Already on a diuretic: start 5 mg once daily (DailyMed).",
   "duration": "long term",
   "strengths": [
    "2.5, 5, 10, 20, 30, 40 mg tablets (DailyMed)",
@@ -967,36 +992,36 @@
    "Past angioedema (with an ACE inhibitor, or hereditary/idiopathic); with sacubitril or within 36 hours of it; with aliskiren in diabetes (DailyMed)."
   ],
   "warnings": [
-   "Dry cough, dizziness (NHS). Swollen face/tongue/throat: stop and get help.",
+   "Dry cough, dizziness (NHS). Swollen face/tongue/throat: stop and get help. NHS: angioedema is more likely in people with black skin.",
    "Check potassium; risk higher with kidney problems, diabetes, potassium supplements, potassium salt substitutes, potassium-sparing diuretics (DailyMed).",
-   "Kidney problems: creatinine clearance 10-30: halve the starting dose; under 10: 2.5 mg (DailyMed).",
-   "Breast-feeding: NHS 'may be taken... best to check' (enalapril may be preferred).",
+   "Kidney problems (DailyMed): creatinine clearance over 30: no change; 10 to 30: halve the usual starting dose (hypertension 5 mg, heart failure 2.5 mg, after heart attack 2.5 mg), then up to 40 mg daily; under 10 or on dialysis: 2.5 mg once daily.",
+   "Breast-feeding - sources differ: DailyMed 'advise women not to breastfeed during treatment with lisinopril' (risk of severe reactions in the baby); NHS: it may be taken while breastfeeding but check first, enalapril may be suggested instead. Different strength of advice, same use; not ranked - both shown.",
    "Interactions (NHS): other BP medicines, diuretics, lithium, ibuprofen and other painkillers, heparin; alcohol adds to low BP.",
    "Do not stop unless advised (NHS)."
   ],
   "seek_help": [
    "Swelling of the face, lips, tongue or throat - emergency.",
-   "Fainting, very little urine - get help (writer adaptation)."
+   "Fainting, very little urine - get help (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]"
   ],
   "sources": [
    {
     "source": "DailyMed, Lisinopril tablets label (Revised 09/2021)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f20acd7-2635-4a9b-b732-2a84ea93dea7",
-    "quote": "Hypertension: adult initial 10 mg once daily; usual range 20 to 40 mg per day; doses up to 80 mg have been used but do not appear to give greater effect; on diuretics start 5 mg. Pediatric 6 years and older: 0.07 mg/kg once daily (up to 5 mg total); max 0.61 mg/kg (up to 40 mg); not recommended under 6 years or GFR under 30. Heart failure: 5 mg once daily (2.5 mg if serum sodium under 130 mEq/L), increase to max 40 mg once daily. Acute MI: 5 mg within 24 hours, 5 mg at 24 hours, 10 mg at 48 hours, then 10 mg once daily for at least six weeks. Creatinine clearance 10-30: halve the usual initial dose; under 10 or dialysis: 2.5 mg. Boxed: When pregnancy is detected, discontinue lisinopril tablets as soon as possible. Contraindicated: angioedema history, with sacubitril (36 hours), aliskiren in diabetes. Monitor serum potassium. Strengths 2.5, 5, 10, 20, 30, 40 mg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Hypertension: adult initial 10 mg once daily; usual range 20 to 40 mg per day; doses up to 80 mg have been used but do not appear to give greater effect; on diuretics start 5 mg. Pediatric 6 years and older: 0.07 mg/kg once daily (up to 5 mg total); max 0.61 mg/kg (up to 40 mg); not recommended under 6 years or GFR under 30. Heart failure: 5 mg once daily (2.5 mg if serum sodium under 130 mEq/L), increase to max 40 mg once daily. Acute MI: 5 mg within 24 hours, 5 mg at 24 hours, 10 mg at 48 hours, then 10 mg once daily for at least six weeks. Creatinine clearance 10-30: halve the usual initial dose; under 10 or dialysis: 2.5 mg. Boxed: When pregnancy is detected, discontinue lisinopril tablets as soon as possible. Contraindicated: angioedema history, with sacubitril (36 hours), aliskiren in diabetes. Monitor serum potassium. Strengths 2.5, 5, 10, 20, 30, 40 mg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "NHS, About lisinopril + How and when to take lisinopril (last reviewed 4 Feb 2026)",
     "url": "https://www.nhs.uk/medicines/lisinopril/about-lisinopril/",
-    "quote": "Lisinopril is a medicine for adults and children over 6 years old. Not usually used during pregnancy (kidney, skull, lung, joint development; increase the risk of stillbirth). May be taken while breastfeeding, but it's best to check (enalapril may be suggested). Common: a dry cough that does not go away; dizziness. Your doctor may prescribe a low dose to start with and gradually increase it. Do not take 2 doses to make up for a missed dose. No dose numbers. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Lisinopril is a medicine for adults and children over 6 years old. Not usually used during pregnancy (kidney, skull, lung, joint development; increase the risk of stillbirth). May be taken while breastfeeding, but it's best to check (enalapril may be suggested). Common: a dry cough that does not go away; dizziness. Your doctor may prescribe a low dose to start with and gradually increase it. Do not take 2 doses to make up for a missed dose. No dose numbers. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "WHO HEARTS technical package: Tool for the development of a consensus protocol for treatment of hypertension (WHO/NMH/NVI/19.8, 2018), pp. 10-11 (example country protocols)",
     "url": "https://www.who.int/docs/default-source/ncds/cardiovascular-diseases/heart-package-tool-for-the-development.pdf?sfvrsn=f3436ce5_2",
-    "quote": "Maharashtra protocol: amlodipine 5 mg; after 30 days add telmisartan 40 mg; increase telmisartan to 80 mg; increase amlodipine to 10 mg; add chlorthalidone 6.25 mg; increase chlorthalidone to 12.5 mg; if telmisartan unavailable, enalapril 5 mg (initiation) and 10 mg (intensification). Punjab protocol: amlodipine 5 mg -> 10 mg; telmisartan 40 mg -> 80 mg; chlorthalidone 12.5 mg -> 25 mg; recheck after 30 days at each step (every 15 days if needed); if chlorthalidone unavailable, hydrochlorothiazide 25 mg starting, 50 mg intensification. DO NOT give Telmisartan or Chlorthalidone [pregnant women / women of childbearing age]; statins, ACE inhibitors, ARBs and thiazide/thiazide-like diuretics should not be given to pregnant women or women of childbearing age not using (highly) effective contraception; a calcium channel blocker (CCB) can be used, refer if not controlled at intensification dose. High BP: SBP >=140 or DBP >=90. SBP >=180 and/or DBP >=110: start treatment and refer. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Maharashtra protocol: amlodipine 5 mg; after 30 days add telmisartan 40 mg; increase telmisartan to 80 mg; increase amlodipine to 10 mg; add chlorthalidone 6.25 mg; increase chlorthalidone to 12.5 mg; if telmisartan unavailable, enalapril 5 mg (initiation) and 10 mg (intensification). Punjab protocol: amlodipine 5 mg -> 10 mg; telmisartan 40 mg -> 80 mg; chlorthalidone 12.5 mg -> 25 mg; recheck after 30 days at each step (every 15 days if needed); if chlorthalidone unavailable, hydrochlorothiazide 25 mg starting, 50 mg intensification. DO NOT give Telmisartan or Chlorthalidone [pregnant women / women of childbearing age]; statins, ACE inhibitors, ARBs and thiazide/thiazide-like diuretics should not be given to pregnant women or women of childbearing age not using (highly) effective contraception; a calcium channel blocker (CCB) can be used, refer if not controlled at intensification dose. High BP: SBP >=140 or DBP >=90. SBP >=180 and/or DBP >=110: start treatment and refer. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1045,30 +1070,30 @@
    "Past angioedema (with an ACE inhibitor, or hereditary/idiopathic); with sacubitril or within 36 hours of it; with aliskiren in diabetes (DailyMed)."
   ],
   "warnings": [
-   "Dry cough, dizziness (NHS). Swollen face/tongue/throat: stop and get help.",
+   "Dry cough, dizziness (NHS). Swollen face/tongue/throat: stop and get help. NHS: angioedema is more likely in people with black skin.",
    "Check potassium; risk higher with kidney problems, diabetes, potassium supplements, potassium salt substitutes, potassium-sparing diuretics (DailyMed).",
-   "Kidney problems: creatinine clearance 10-30: halve the starting dose; under 10: 2.5 mg (DailyMed).",
-   "Breast-feeding: NHS 'may be taken... best to check' (enalapril may be preferred).",
+   "Kidney problems (DailyMed): creatinine clearance over 30: no change; 10 to 30: halve the usual starting dose (hypertension 5 mg, heart failure 2.5 mg, after heart attack 2.5 mg), then up to 40 mg daily; under 10 or on dialysis: 2.5 mg once daily.",
+   "Breast-feeding - sources differ: DailyMed 'advise women not to breastfeed during treatment with lisinopril' (risk of severe reactions in the baby); NHS: it may be taken while breastfeeding but check first, enalapril may be suggested instead. Different strength of advice, same use; not ranked - both shown.",
    "Interactions (NHS): other BP medicines, diuretics, lithium, ibuprofen and other painkillers, heparin; alcohol adds to low BP.",
    "Do not stop unless advised (NHS).",
    "Child: starting dose 0.07 mg/kg (up to 5 mg); maximum after increases 0.61 mg/kg (up to 40 mg) once daily; not for under 6 or GFR under 30 (DailyMed)."
   ],
   "seek_help": [
    "Swelling of the face, lips, tongue or throat - emergency.",
-   "Fainting, very little urine - get help (writer adaptation)."
+   "Fainting, very little urine - get help (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]"
   ],
   "sources": [
    {
     "source": "DailyMed, Lisinopril tablets label (Revised 09/2021)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f20acd7-2635-4a9b-b732-2a84ea93dea7",
-    "quote": "Hypertension: adult initial 10 mg once daily; usual range 20 to 40 mg per day; doses up to 80 mg have been used but do not appear to give greater effect; on diuretics start 5 mg. Pediatric 6 years and older: 0.07 mg/kg once daily (up to 5 mg total); max 0.61 mg/kg (up to 40 mg); not recommended under 6 years or GFR under 30. Heart failure: 5 mg once daily (2.5 mg if serum sodium under 130 mEq/L), increase to max 40 mg once daily. Acute MI: 5 mg within 24 hours, 5 mg at 24 hours, 10 mg at 48 hours, then 10 mg once daily for at least six weeks. Creatinine clearance 10-30: halve the usual initial dose; under 10 or dialysis: 2.5 mg. Boxed: When pregnancy is detected, discontinue lisinopril tablets as soon as possible. Contraindicated: angioedema history, with sacubitril (36 hours), aliskiren in diabetes. Monitor serum potassium. Strengths 2.5, 5, 10, 20, 30, 40 mg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Hypertension: adult initial 10 mg once daily; usual range 20 to 40 mg per day; doses up to 80 mg have been used but do not appear to give greater effect; on diuretics start 5 mg. Pediatric 6 years and older: 0.07 mg/kg once daily (up to 5 mg total); max 0.61 mg/kg (up to 40 mg); not recommended under 6 years or GFR under 30. Heart failure: 5 mg once daily (2.5 mg if serum sodium under 130 mEq/L), increase to max 40 mg once daily. Acute MI: 5 mg within 24 hours, 5 mg at 24 hours, 10 mg at 48 hours, then 10 mg once daily for at least six weeks. Creatinine clearance 10-30: halve the usual initial dose; under 10 or dialysis: 2.5 mg. Boxed: When pregnancy is detected, discontinue lisinopril tablets as soon as possible. Contraindicated: angioedema history, with sacubitril (36 hours), aliskiren in diabetes. Monitor serum potassium. Strengths 2.5, 5, 10, 20, 30, 40 mg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "NHS, About lisinopril + How and when to take lisinopril (last reviewed 4 Feb 2026)",
     "url": "https://www.nhs.uk/medicines/lisinopril/about-lisinopril/",
-    "quote": "Lisinopril is a medicine for adults and children over 6 years old. Not usually used during pregnancy (kidney, skull, lung, joint development; increase the risk of stillbirth). May be taken while breastfeeding, but it's best to check (enalapril may be suggested). Common: a dry cough that does not go away; dizziness. Your doctor may prescribe a low dose to start with and gradually increase it. Do not take 2 doses to make up for a missed dose. No dose numbers. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Lisinopril is a medicine for adults and children over 6 years old. Not usually used during pregnancy (kidney, skull, lung, joint development; increase the risk of stillbirth). May be taken while breastfeeding, but it's best to check (enalapril may be suggested). Common: a dry cough that does not go away; dizziness. Your doctor may prescribe a low dose to start with and gradually increase it. Do not take 2 doses to make up for a missed dose. No dose numbers. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1105,7 +1130,7 @@
   "newborn_ok": false,
   "adult_dose_mg": 5,
   "adult_dose": null,
-  "fixed_dose": "Adult: start 5 mg once daily (2.5 mg if serum sodium under 130 mEq/L), increase to a maximum of 40 mg once daily (DailyMed). After a heart attack (acute MI): 5 mg within 24 hours, 5 mg at 24 hours, 10 mg at 48 hours, then 10 mg once daily for at least six weeks (DailyMed).",
+  "fixed_dose": "Adult: start 5 mg once daily (2.5 mg if serum sodium under 130 mEq/L), increase to a maximum of 40 mg once daily (DailyMed). After a heart attack (acute MI): 5 mg within 24 hours, 5 mg at 24 hours, 10 mg at 48 hours, then 10 mg once daily for at least six weeks (DailyMed). After a heart attack with systolic BP 100 to 120 mmHg: start 2.5 mg (DailyMed).",
   "duration": "long term",
   "strengths": [
    "2.5, 5, 10, 20, 30, 40 mg tablets (DailyMed)",
@@ -1116,22 +1141,22 @@
    "Past angioedema (with an ACE inhibitor, or hereditary/idiopathic); with sacubitril or within 36 hours of it; with aliskiren in diabetes (DailyMed)."
   ],
   "warnings": [
-   "Dry cough, dizziness (NHS). Swollen face/tongue/throat: stop and get help.",
+   "Dry cough, dizziness (NHS). Swollen face/tongue/throat: stop and get help. NHS: angioedema is more likely in people with black skin.",
    "Check potassium; risk higher with kidney problems, diabetes, potassium supplements, potassium salt substitutes, potassium-sparing diuretics (DailyMed).",
-   "Kidney problems: creatinine clearance 10-30: halve the starting dose; under 10: 2.5 mg (DailyMed).",
-   "Breast-feeding: NHS 'may be taken... best to check' (enalapril may be preferred).",
+   "Kidney problems (DailyMed): creatinine clearance over 30: no change; 10 to 30: halve the usual starting dose (hypertension 5 mg, heart failure 2.5 mg, after heart attack 2.5 mg), then up to 40 mg daily; under 10 or on dialysis: 2.5 mg once daily.",
+   "Breast-feeding - sources differ: DailyMed 'advise women not to breastfeed during treatment with lisinopril' (risk of severe reactions in the baby); NHS: it may be taken while breastfeeding but check first, enalapril may be suggested instead. Different strength of advice, same use; not ranked - both shown.",
    "Interactions (NHS): other BP medicines, diuretics, lithium, ibuprofen and other painkillers, heparin; alcohol adds to low BP.",
    "Do not stop unless advised (NHS)."
   ],
   "seek_help": [
    "Swelling of the face, lips, tongue or throat - emergency.",
-   "Fainting, very little urine - get help (writer adaptation)."
+   "Fainting, very little urine - get help (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]"
   ],
   "sources": [
    {
     "source": "DailyMed, Lisinopril tablets label (Revised 09/2021)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f20acd7-2635-4a9b-b732-2a84ea93dea7",
-    "quote": "Hypertension: adult initial 10 mg once daily; usual range 20 to 40 mg per day; doses up to 80 mg have been used but do not appear to give greater effect; on diuretics start 5 mg. Pediatric 6 years and older: 0.07 mg/kg once daily (up to 5 mg total); max 0.61 mg/kg (up to 40 mg); not recommended under 6 years or GFR under 30. Heart failure: 5 mg once daily (2.5 mg if serum sodium under 130 mEq/L), increase to max 40 mg once daily. Acute MI: 5 mg within 24 hours, 5 mg at 24 hours, 10 mg at 48 hours, then 10 mg once daily for at least six weeks. Creatinine clearance 10-30: halve the usual initial dose; under 10 or dialysis: 2.5 mg. Boxed: When pregnancy is detected, discontinue lisinopril tablets as soon as possible. Contraindicated: angioedema history, with sacubitril (36 hours), aliskiren in diabetes. Monitor serum potassium. Strengths 2.5, 5, 10, 20, 30, 40 mg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Hypertension: adult initial 10 mg once daily; usual range 20 to 40 mg per day; doses up to 80 mg have been used but do not appear to give greater effect; on diuretics start 5 mg. Pediatric 6 years and older: 0.07 mg/kg once daily (up to 5 mg total); max 0.61 mg/kg (up to 40 mg); not recommended under 6 years or GFR under 30. Heart failure: 5 mg once daily (2.5 mg if serum sodium under 130 mEq/L), increase to max 40 mg once daily. Acute MI: 5 mg within 24 hours, 5 mg at 24 hours, 10 mg at 48 hours, then 10 mg once daily for at least six weeks. Creatinine clearance 10-30: halve the usual initial dose; under 10 or dialysis: 2.5 mg. Boxed: When pregnancy is detected, discontinue lisinopril tablets as soon as possible. Contraindicated: angioedema history, with sacubitril (36 hours), aliskiren in diabetes. Monitor serum potassium. Strengths 2.5, 5, 10, 20, 30, 40 mg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1176,38 +1201,40 @@
    "Aliskiren in diabetes; allergy to losartan (DailyMed)."
   ],
   "warnings": [
-   "Raises potassium: monitor; avoid potassium supplements/salt substitutes without tests (DailyMed; writer adaptation for salt substitutes from lisinopril label class warning).",
+   "Raises potassium: monitor; avoid potassium supplements/salt substitutes without tests (DailyMed; writer adaptation for salt substitutes from lisinopril label class warning). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
    "Dehydrated or on diuretics, or liver problems: start 25 mg (DailyMed).",
-   "Not for GFR under 30 in children (DailyMed)."
+   "Not for GFR under 30 in children (DailyMed).",
+   "Breast-feeding: DailyMed 'It is not known whether losartan is excreted in human milk' (no other opened source). Overdose: DailyMed 'Neither losartan nor its active metabolite can be removed by hemodialysis'."
   ],
   "seek_help": [
-   "Swelling of face/throat, fainting, very little urine - get help (writer adaptation)."
+   "Swelling of face/throat, fainting, very little urine - get help (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]"
   ],
   "sources": [
    {
     "source": "DailyMed, Losartan potassium tablets label (Revised 5/2022)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ca012edc-923d-4ada-a261-db82b71b3c4f",
-    "quote": "The usual starting dose of losartan potassium tablet is 50 mg once daily; 100 mg once daily as needed to control blood pressure. A starting dose of 25 mg is recommended for patients with possible intravascular depletion. Pediatric 6 and older: 0.7 mg per kg once daily (up to 50 mg total); doses above 1.4 mg per kg (or in excess of 100 mg) daily have not been studied. Not recommended in pediatric patients less than 6 years of age, or eGFR less than 30. Mild-to-moderate hepatic impairment: 25 mg. Diabetic nephropathy: 50 mg, increased to 100 mg. Boxed: When pregnancy is detected, discontinue losartan potassium tablets as soon as possible. Contraindicated: hypersensitivity; aliskiren in diabetes. Monitor serum potassium. Tablets 25, 50, 100 mg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "The usual starting dose of losartan potassium tablet is 50 mg once daily; 100 mg once daily as needed to control blood pressure. A starting dose of 25 mg is recommended for patients with possible intravascular depletion. Pediatric 6 and older: 0.7 mg per kg once daily (up to 50 mg total); doses above 1.4 mg per kg (or in excess of 100 mg) daily have not been studied. Not recommended in pediatric patients less than 6 years of age, or eGFR less than 30. Mild-to-moderate hepatic impairment: 25 mg. Diabetic nephropathy: 50 mg, increased to 100 mg. Boxed: When pregnancy is detected, discontinue losartan potassium tablets as soon as possible. Contraindicated: hypersensitivity; aliskiren in diabetes. Monitor serum potassium. Tablets 25, 50, 100 mg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "WHO EML application, triple fixed-dose antihypertensive (The George Institute et al., Dec 2024), p.18 (Nigeria HEARTS-based comparator)",
     "url": "https://cdn.who.int/media/docs/default-source/2025-eml-expert-committee/addition-of-new-medicines/a.29_triple-fdc-antihypertensive.pdf?sfvrsn=9f9eef50_6",
-    "quote": "amlodipine 5 mg, then FDC of amlodipine 5 mg + losartan 50 mg, then FDC of amlodipine 10 mg + losartan 100 mg. Treatment algorithms contraindicated in pregnancy, given the fetal toxicity. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "amlodipine 5 mg, then FDC of amlodipine 5 mg + losartan 50 mg, then FDC of amlodipine 10 mg + losartan 100 mg. Treatment algorithms contraindicated in pregnancy, given the fetal toxicity. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 2,
     "date": "2026-12-17"
    },
    {
     "source": "WHO HEARTS technical package: Tool for the development of a consensus protocol for treatment of hypertension (WHO/NMH/NVI/19.8, 2018), pp. 10-11 (example country protocols)",
     "url": "https://www.who.int/docs/default-source/ncds/cardiovascular-diseases/heart-package-tool-for-the-development.pdf?sfvrsn=f3436ce5_2",
-    "quote": "Maharashtra protocol: amlodipine 5 mg; after 30 days add telmisartan 40 mg; increase telmisartan to 80 mg; increase amlodipine to 10 mg; add chlorthalidone 6.25 mg; increase chlorthalidone to 12.5 mg; if telmisartan unavailable, enalapril 5 mg (initiation) and 10 mg (intensification). Punjab protocol: amlodipine 5 mg -> 10 mg; telmisartan 40 mg -> 80 mg; chlorthalidone 12.5 mg -> 25 mg; recheck after 30 days at each step (every 15 days if needed); if chlorthalidone unavailable, hydrochlorothiazide 25 mg starting, 50 mg intensification. DO NOT give Telmisartan or Chlorthalidone [pregnant women / women of childbearing age]; statins, ACE inhibitors, ARBs and thiazide/thiazide-like diuretics should not be given to pregnant women or women of childbearing age not using (highly) effective contraception; a calcium channel blocker (CCB) can be used, refer if not controlled at intensification dose. High BP: SBP >=140 or DBP >=90. SBP >=180 and/or DBP >=110: start treatment and refer. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Maharashtra protocol: amlodipine 5 mg; after 30 days add telmisartan 40 mg; increase telmisartan to 80 mg; increase amlodipine to 10 mg; add chlorthalidone 6.25 mg; increase chlorthalidone to 12.5 mg; if telmisartan unavailable, enalapril 5 mg (initiation) and 10 mg (intensification). Punjab protocol: amlodipine 5 mg -> 10 mg; telmisartan 40 mg -> 80 mg; chlorthalidone 12.5 mg -> 25 mg; recheck after 30 days at each step (every 15 days if needed); if chlorthalidone unavailable, hydrochlorothiazide 25 mg starting, 50 mg intensification. DO NOT give Telmisartan or Chlorthalidone [pregnant women / women of childbearing age]; statins, ACE inhibitors, ARBs and thiazide/thiazide-like diuretics should not be given to pregnant women or women of childbearing age not using (highly) effective contraception; a calcium channel blocker (CCB) can be used, refer if not controlled at intensification dose. High BP: SBP >=140 or DBP >=90. SBP >=180 and/or DBP >=110: start treatment and refer. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
   ],
   "disagreements": [
-   "DailyMed (50 -> 100 mg) and the Nigeria HEARTS-based protocol in the WHO EML application (50 -> 100 mg, with amlodipine) agree, but the second is a trial comparator written by The George Institute, tier 2; kept Provisional. WHO HEARTS example protocols use telmisartan as the ARB (see telmisartan entry)."
+   "DailyMed (50 -> 100 mg) and the Nigeria HEARTS-based protocol in the WHO EML application (50 -> 100 mg, with amlodipine) agree, but the second is a trial comparator written by The George Institute, tier 2; kept Provisional. WHO HEARTS example protocols use telmisartan as the ARB (see telmisartan entry).",
+   "WHO EML application (Nigeria HEARTS standard care, VERONICA): amlodipine 5 mg -> amlodipine 5 + losartan 50 -> amlodipine 10 + losartan 100 -> plus hydrochlorothiazide 25 mg, steps 'at monthly intervals'; it says the algorithms 'are contraindicated in pregnancy'."
   ],
   "status": "Provisional",
   "alternative_doses": [],
@@ -1249,18 +1276,19 @@
    "Aliskiren in diabetes; allergy to losartan (DailyMed)."
   ],
   "warnings": [
-   "Raises potassium: monitor; avoid potassium supplements/salt substitutes without tests (DailyMed; writer adaptation for salt substitutes from lisinopril label class warning).",
+   "Raises potassium: monitor; avoid potassium supplements/salt substitutes without tests (DailyMed; writer adaptation for salt substitutes from lisinopril label class warning). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
    "Dehydrated or on diuretics, or liver problems: start 25 mg (DailyMed).",
-   "Not for GFR under 30 in children (DailyMed)."
+   "Not for GFR under 30 in children (DailyMed).",
+   "Breast-feeding: DailyMed 'It is not known whether losartan is excreted in human milk' (no other opened source). Overdose: DailyMed 'Neither losartan nor its active metabolite can be removed by hemodialysis'."
   ],
   "seek_help": [
-   "Swelling of face/throat, fainting, very little urine - get help (writer adaptation)."
+   "Swelling of face/throat, fainting, very little urine - get help (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]"
   ],
   "sources": [
    {
     "source": "DailyMed, Losartan potassium tablets label (Revised 5/2022)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ca012edc-923d-4ada-a261-db82b71b3c4f",
-    "quote": "The usual starting dose of losartan potassium tablet is 50 mg once daily; 100 mg once daily as needed to control blood pressure. A starting dose of 25 mg is recommended for patients with possible intravascular depletion. Pediatric 6 and older: 0.7 mg per kg once daily (up to 50 mg total); doses above 1.4 mg per kg (or in excess of 100 mg) daily have not been studied. Not recommended in pediatric patients less than 6 years of age, or eGFR less than 30. Mild-to-moderate hepatic impairment: 25 mg. Diabetic nephropathy: 50 mg, increased to 100 mg. Boxed: When pregnancy is detected, discontinue losartan potassium tablets as soon as possible. Contraindicated: hypersensitivity; aliskiren in diabetes. Monitor serum potassium. Tablets 25, 50, 100 mg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "The usual starting dose of losartan potassium tablet is 50 mg once daily; 100 mg once daily as needed to control blood pressure. A starting dose of 25 mg is recommended for patients with possible intravascular depletion. Pediatric 6 and older: 0.7 mg per kg once daily (up to 50 mg total); doses above 1.4 mg per kg (or in excess of 100 mg) daily have not been studied. Not recommended in pediatric patients less than 6 years of age, or eGFR less than 30. Mild-to-moderate hepatic impairment: 25 mg. Diabetic nephropathy: 50 mg, increased to 100 mg. Boxed: When pregnancy is detected, discontinue losartan potassium tablets as soon as possible. Contraindicated: hypersensitivity; aliskiren in diabetes. Monitor serum potassium. Tablets 25, 50, 100 mg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1303,7 +1331,7 @@
    "PREGNANCY / women of childbearing age: 'DO NOT give Telmisartan' (WHO HEARTS)."
   ],
   "warnings": [
-   "Same class as losartan (ARB): potassium and kidney checks advised (writer adaptation; no opened telmisartan label)."
+   "Blood tests: MSF hypertension (all BP treatment) - ionogram (especially potassium) and creatinine every 6 to 12 months depending on treatment. No telmisartan-specific label opened (GAP)."
   ],
   "seek_help": [
    "BP 180/110 or higher: start treatment and refer (WHO HEARTS)."
@@ -1312,13 +1340,28 @@
    {
     "source": "WHO HEARTS technical package: Tool for the development of a consensus protocol for treatment of hypertension (WHO/NMH/NVI/19.8, 2018), pp. 10-11 (example country protocols)",
     "url": "https://www.who.int/docs/default-source/ncds/cardiovascular-diseases/heart-package-tool-for-the-development.pdf?sfvrsn=f3436ce5_2",
-    "quote": "Maharashtra protocol: amlodipine 5 mg; after 30 days add telmisartan 40 mg; increase telmisartan to 80 mg; increase amlodipine to 10 mg; add chlorthalidone 6.25 mg; increase chlorthalidone to 12.5 mg; if telmisartan unavailable, enalapril 5 mg (initiation) and 10 mg (intensification). Punjab protocol: amlodipine 5 mg -> 10 mg; telmisartan 40 mg -> 80 mg; chlorthalidone 12.5 mg -> 25 mg; recheck after 30 days at each step (every 15 days if needed); if chlorthalidone unavailable, hydrochlorothiazide 25 mg starting, 50 mg intensification. DO NOT give Telmisartan or Chlorthalidone [pregnant women / women of childbearing age]; statins, ACE inhibitors, ARBs and thiazide/thiazide-like diuretics should not be given to pregnant women or women of childbearing age not using (highly) effective contraception; a calcium channel blocker (CCB) can be used, refer if not controlled at intensification dose. High BP: SBP >=140 or DBP >=90. SBP >=180 and/or DBP >=110: start treatment and refer. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Maharashtra protocol: amlodipine 5 mg; after 30 days add telmisartan 40 mg; increase telmisartan to 80 mg; increase amlodipine to 10 mg; add chlorthalidone 6.25 mg; increase chlorthalidone to 12.5 mg; if telmisartan unavailable, enalapril 5 mg (initiation) and 10 mg (intensification). Punjab protocol: amlodipine 5 mg -> 10 mg; telmisartan 40 mg -> 80 mg; chlorthalidone 12.5 mg -> 25 mg; recheck after 30 days at each step (every 15 days if needed); if chlorthalidone unavailable, hydrochlorothiazide 25 mg starting, 50 mg intensification. DO NOT give Telmisartan or Chlorthalidone [pregnant women / women of childbearing age]; statins, ACE inhibitors, ARBs and thiazide/thiazide-like diuretics should not be given to pregnant women or women of childbearing age not using (highly) effective contraception; a calcium channel blocker (CCB) can be used, refer if not controlled at intensification dose. High BP: SBP >=140 or DBP >=90. SBP >=180 and/or DBP >=110: start treatment and refer. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO EML 2025 application A.29, triple fixed-dose antihypertensive (cdn.who.int)",
+    "url": "https://cdn.who.int/media/docs/default-source/2025-eml-expert-committee/addition-of-new-medicines/a.29_triple-fdc-antihypertensive.pdf?sfvrsn=9f9eef50_6",
+    "quote": "TRIUMPH: '20 mg of telmisartan, 2.5 mg of amlodipine, and 12.5 mg of chlorthalidone'; VERONICA low-dose triple 'telmisartan/amlodipine/indapamide 10/1.25/0.625, 20/2.5/1.25 and 40/5/2.5'; treatment algorithms 'contraindicated in pregnancy'. [vetter A opened 2026-12-17; fetch-tool summary] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
+    "tier": 2,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Clinical guidelines, Essential hypertension in adults",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/essential-hypertension-in-adults-18482476.html",
+    "quote": "Laboratory: ionogram (especially serum potassium) and serum creatinine every 6 to 12 months, depending on treatment. [vetter A opened 2026-12-17; fetch-tool summary] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
   ],
   "disagreements": [
-   "Single source (WHO HEARTS example protocols, two states agree: 40 -> 80 mg). Provisional."
+   "Single source (WHO HEARTS example protocols, two states agree: 40 -> 80 mg). Provisional.",
+   "Different use (fixed-dose triple pills in trials, WHO EML application): TRIUMPH telmisartan 20 mg + amlodipine 2.5 mg + chlorthalidone 12.5 mg; GMRx2 telmisartan 20 + amlodipine 2.5 + indapamide 1.25 mg; VERONICA 10/1.25/0.625 to 40/5/2.5. Combination products only - not single-drug doses; not ranked."
   ],
   "status": "Provisional",
   "alternative_doses": [],
@@ -1359,30 +1402,32 @@
   "warnings": [
    "Low potassium and low sodium, dehydration, low BP, sun sensitivity (MSF). Take in the morning (MSF).",
    "Raises lithium levels; kidney risk with NSAIDs; may raise blood sugar with diabetes medicines (MSF).",
-   "Caution in elderly (MSF)."
+   "Caution in elderly (MSF).",
+   "MSF: recommend a potassium-rich diet; if potassium is below 3.5 mmol/litre give a sustained-release potassium supplement. 'Diuretics are not indicated for nutritional oedema' (MSF). Monitor with corticosteroids, laxatives, SSRIs, carbamazepine, calcium, ergocalciferol (MSF).",
+   "Breast-feeding: MSF 'contra-indicated' is the only opened source; e-lactancia not opened (fetch limit) - vetter B may add."
   ],
   "seek_help": [
-   "Weakness, cramps, confusion, fainting (possible low potassium/sodium or dehydration) - get help (writer adaptation)."
+   "Weakness, cramps, confusion, fainting (possible low potassium/sodium or dehydration) - get help (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]"
   ],
   "sources": [
    {
     "source": "MSF Essential drugs, HYDROCHLOROTHIAZIDE oral",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/hydrochlorothiazide-oral-16683854.html",
-    "quote": "Hypertension, Adult: 12.5 to 25 mg once daily in the morning (max. 25 mg daily). Oedema associated with renal, hepatic or congestive heart failure, Adult: 25 mg once daily in the morning or 25 mg 2 times daily (max. 100 mg daily). Do not administer to patients with severe renal failure. Adverse: dehydration, hypotension, hypokalaemia, hyponatraemia, photosensitivity. Caution in hypokalaemia, hyponatraemia, elderly. Lithium levels rise; NSAIDs renal risk; hyperglycaemia with antidiabetics. Pregnancy: CONTRA-INDICATED. Breast-feeding: CONTRA-INDICATED. 12.5 mg and 25 mg tablets. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Hypertension, Adult: 12.5 to 25 mg once daily in the morning (max. 25 mg daily). Oedema associated with renal, hepatic or congestive heart failure, Adult: 25 mg once daily in the morning or 25 mg 2 times daily (max. 100 mg daily). Do not administer to patients with severe renal failure. Adverse: dehydration, hypotension, hypokalaemia, hyponatraemia, photosensitivity. Caution in hypokalaemia, hyponatraemia, elderly. Lithium levels rise; NSAIDs renal risk; hyperglycaemia with antidiabetics. Pregnancy: CONTRA-INDICATED. Breast-feeding: CONTRA-INDICATED. 12.5 mg and 25 mg tablets. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "MSF Clinical guidelines, Essential hypertension in adults (no date shown)",
     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/essential-hypertension-in-adults-18482476.html",
-    "quote": "Hydrochlorothiazide 12.5 to 25 mg once daily in the morning (max 25 mg). Enalapril start 5 mg once daily, increase every 1 to 2 weeks to 10 to 20 mg (max 40 mg); start 2.5 mg for elderly, on diuretics or renal impairment. Amlodipine 5 mg once daily, increase to 10 mg (max 10 mg); start 2.5 mg for elderly or hepatic impairment. Check BP after 4 weeks; add a second drug. Targets below 140/90; below 140/80 in diabetics; below 150/90 over age 80. Avoid ACE inhibitors in Black patients [first-line]. Do not stop treatment abruptly (risk of malaise, angina). Labs (ionogram, serum creatinine) every 6 to 12 months. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Hydrochlorothiazide 12.5 to 25 mg once daily in the morning (max 25 mg). Enalapril start 5 mg once daily, increase every 1 to 2 weeks to 10 to 20 mg (max 40 mg); start 2.5 mg for elderly, on diuretics or renal impairment. Amlodipine 5 mg once daily, increase to 10 mg (max 10 mg); start 2.5 mg for elderly or hepatic impairment. Check BP after 4 weeks; add a second drug. Targets below 140/90; below 140/80 in diabetics; below 150/90 over age 80. Avoid ACE inhibitors in Black patients [first-line]. Do not stop treatment abruptly (risk of malaise, angina). Labs (ionogram, serum creatinine) every 6 to 12 months. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "WHO HEARTS technical package: Tool for the development of a consensus protocol for treatment of hypertension (WHO/NMH/NVI/19.8, 2018), pp. 10-11 (example country protocols)",
     "url": "https://www.who.int/docs/default-source/ncds/cardiovascular-diseases/heart-package-tool-for-the-development.pdf?sfvrsn=f3436ce5_2",
-    "quote": "Maharashtra protocol: amlodipine 5 mg; after 30 days add telmisartan 40 mg; increase telmisartan to 80 mg; increase amlodipine to 10 mg; add chlorthalidone 6.25 mg; increase chlorthalidone to 12.5 mg; if telmisartan unavailable, enalapril 5 mg (initiation) and 10 mg (intensification). Punjab protocol: amlodipine 5 mg -> 10 mg; telmisartan 40 mg -> 80 mg; chlorthalidone 12.5 mg -> 25 mg; recheck after 30 days at each step (every 15 days if needed); if chlorthalidone unavailable, hydrochlorothiazide 25 mg starting, 50 mg intensification. DO NOT give Telmisartan or Chlorthalidone [pregnant women / women of childbearing age]; statins, ACE inhibitors, ARBs and thiazide/thiazide-like diuretics should not be given to pregnant women or women of childbearing age not using (highly) effective contraception; a calcium channel blocker (CCB) can be used, refer if not controlled at intensification dose. High BP: SBP >=140 or DBP >=90. SBP >=180 and/or DBP >=110: start treatment and refer. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Maharashtra protocol: amlodipine 5 mg; after 30 days add telmisartan 40 mg; increase telmisartan to 80 mg; increase amlodipine to 10 mg; add chlorthalidone 6.25 mg; increase chlorthalidone to 12.5 mg; if telmisartan unavailable, enalapril 5 mg (initiation) and 10 mg (intensification). Punjab protocol: amlodipine 5 mg -> 10 mg; telmisartan 40 mg -> 80 mg; chlorthalidone 12.5 mg -> 25 mg; recheck after 30 days at each step (every 15 days if needed); if chlorthalidone unavailable, hydrochlorothiazide 25 mg starting, 50 mg intensification. DO NOT give Telmisartan or Chlorthalidone [pregnant women / women of childbearing age]; statins, ACE inhibitors, ARBs and thiazide/thiazide-like diuretics should not be given to pregnant women or women of childbearing age not using (highly) effective contraception; a calcium channel blocker (CCB) can be used, refer if not controlled at intensification dose. High BP: SBP >=140 or DBP >=90. SBP >=180 and/or DBP >=110: start treatment and refer. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1448,23 +1493,25 @@
   "warnings": [
    "Low potassium and low sodium, dehydration, low BP, sun sensitivity (MSF). Take in the morning (MSF).",
    "Raises lithium levels; kidney risk with NSAIDs; may raise blood sugar with diabetes medicines (MSF).",
-   "Caution in elderly (MSF)."
+   "Caution in elderly (MSF).",
+   "MSF: recommend a potassium-rich diet; if potassium is below 3.5 mmol/litre give a sustained-release potassium supplement. 'Diuretics are not indicated for nutritional oedema' (MSF). Monitor with corticosteroids, laxatives, SSRIs, carbamazepine, calcium, ergocalciferol (MSF).",
+   "Breast-feeding: MSF 'contra-indicated' is the only opened source; e-lactancia not opened (fetch limit) - vetter B may add."
   ],
   "seek_help": [
-   "Weakness, cramps, confusion, fainting (possible low potassium/sodium or dehydration) - get help (writer adaptation)."
+   "Weakness, cramps, confusion, fainting (possible low potassium/sodium or dehydration) - get help (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]"
   ],
   "sources": [
    {
     "source": "MSF Essential drugs, HYDROCHLOROTHIAZIDE oral",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/hydrochlorothiazide-oral-16683854.html",
-    "quote": "Hypertension, Adult: 12.5 to 25 mg once daily in the morning (max. 25 mg daily). Oedema associated with renal, hepatic or congestive heart failure, Adult: 25 mg once daily in the morning or 25 mg 2 times daily (max. 100 mg daily). Do not administer to patients with severe renal failure. Adverse: dehydration, hypotension, hypokalaemia, hyponatraemia, photosensitivity. Caution in hypokalaemia, hyponatraemia, elderly. Lithium levels rise; NSAIDs renal risk; hyperglycaemia with antidiabetics. Pregnancy: CONTRA-INDICATED. Breast-feeding: CONTRA-INDICATED. 12.5 mg and 25 mg tablets. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Hypertension, Adult: 12.5 to 25 mg once daily in the morning (max. 25 mg daily). Oedema associated with renal, hepatic or congestive heart failure, Adult: 25 mg once daily in the morning or 25 mg 2 times daily (max. 100 mg daily). Do not administer to patients with severe renal failure. Adverse: dehydration, hypotension, hypokalaemia, hyponatraemia, photosensitivity. Caution in hypokalaemia, hyponatraemia, elderly. Lithium levels rise; NSAIDs renal risk; hyperglycaemia with antidiabetics. Pregnancy: CONTRA-INDICATED. Breast-feeding: CONTRA-INDICATED. 12.5 mg and 25 mg tablets. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "MSF Clinical guidelines, Chronic heart failure (no date shown)",
     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/chronic-heart-failure-35654120.html?language_content_entity=en",
-    "quote": "Furosemide: start 20 mg once daily, increase as needed; some patients need 80 mg once or twice daily; once oedema falls, 20-40 mg once daily; oedema can take 2-3 weeks to clear; lifelong diuretics not always needed. Resistant oedema: add hydrochlorothiazide 25 mg once or twice daily for a few days, only in hospital with renal monitoring. Enalapril week 1: 2.5 mg daily for 3 days then 5 mg; week 2: 10 mg daily for 3 days then 20 mg; usual effective dose 20 mg daily (or 10 mg twice daily); max 40 mg daily. Bisoprolol: stopping abruptly can lead to acute deterioration of the patient's condition. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Furosemide: start 20 mg once daily, increase as needed; some patients need 80 mg once or twice daily; once oedema falls, 20-40 mg once daily; oedema can take 2-3 weeks to clear; lifelong diuretics not always needed. Resistant oedema: add hydrochlorothiazide 25 mg once or twice daily for a few days, only in hospital with renal monitoring. Enalapril week 1: 2.5 mg daily for 3 days then 5 mg; week 2: 10 mg daily for 3 days then 20 mg; usual effective dose 20 mg daily (or 10 mg twice daily); max 40 mg daily. Bisoprolol: stopping abruptly can lead to acute deterioration of the patient's condition. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1508,7 +1555,7 @@
    "PREGNANCY / childbearing age without effective contraception: 'DO NOT give ... Chlorthalidone' (WHO HEARTS)."
   ],
   "warnings": [
-   "Thiazide-like diuretic: low potassium/sodium and dehydration possible (writer adaptation from MSF hydrochlorothiazide class; no opened chlortalidone label)."
+   "Thiazide-like diuretic: low potassium/sodium and dehydration possible (writer adaptation from MSF hydrochlorothiazide class; no opened chlortalidone label). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]"
   ],
   "seek_help": [
    "If BP still high at the last step: check adherence, then refer (WHO HEARTS)."
@@ -1517,13 +1564,21 @@
    {
     "source": "WHO HEARTS technical package: Tool for the development of a consensus protocol for treatment of hypertension (WHO/NMH/NVI/19.8, 2018), pp. 10-11 (example country protocols)",
     "url": "https://www.who.int/docs/default-source/ncds/cardiovascular-diseases/heart-package-tool-for-the-development.pdf?sfvrsn=f3436ce5_2",
-    "quote": "Maharashtra protocol: amlodipine 5 mg; after 30 days add telmisartan 40 mg; increase telmisartan to 80 mg; increase amlodipine to 10 mg; add chlorthalidone 6.25 mg; increase chlorthalidone to 12.5 mg; if telmisartan unavailable, enalapril 5 mg (initiation) and 10 mg (intensification). Punjab protocol: amlodipine 5 mg -> 10 mg; telmisartan 40 mg -> 80 mg; chlorthalidone 12.5 mg -> 25 mg; recheck after 30 days at each step (every 15 days if needed); if chlorthalidone unavailable, hydrochlorothiazide 25 mg starting, 50 mg intensification. DO NOT give Telmisartan or Chlorthalidone [pregnant women / women of childbearing age]; statins, ACE inhibitors, ARBs and thiazide/thiazide-like diuretics should not be given to pregnant women or women of childbearing age not using (highly) effective contraception; a calcium channel blocker (CCB) can be used, refer if not controlled at intensification dose. High BP: SBP >=140 or DBP >=90. SBP >=180 and/or DBP >=110: start treatment and refer. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Maharashtra protocol: amlodipine 5 mg; after 30 days add telmisartan 40 mg; increase telmisartan to 80 mg; increase amlodipine to 10 mg; add chlorthalidone 6.25 mg; increase chlorthalidone to 12.5 mg; if telmisartan unavailable, enalapril 5 mg (initiation) and 10 mg (intensification). Punjab protocol: amlodipine 5 mg -> 10 mg; telmisartan 40 mg -> 80 mg; chlorthalidone 12.5 mg -> 25 mg; recheck after 30 days at each step (every 15 days if needed); if chlorthalidone unavailable, hydrochlorothiazide 25 mg starting, 50 mg intensification. DO NOT give Telmisartan or Chlorthalidone [pregnant women / women of childbearing age]; statins, ACE inhibitors, ARBs and thiazide/thiazide-like diuretics should not be given to pregnant women or women of childbearing age not using (highly) effective contraception; a calcium channel blocker (CCB) can be used, refer if not controlled at intensification dose. High BP: SBP >=140 or DBP >=90. SBP >=180 and/or DBP >=110: start treatment and refer. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO EML 2025 application A.29, triple fixed-dose antihypertensive (cdn.who.int)",
+    "url": "https://cdn.who.int/media/docs/default-source/2025-eml-expert-committee/addition-of-new-medicines/a.29_triple-fdc-antihypertensive.pdf?sfvrsn=9f9eef50_6",
+    "quote": "TRIUMPH: '20 mg of telmisartan, 2.5 mg of amlodipine, and 12.5 mg of chlorthalidone'; VERONICA low-dose triple 'telmisartan/amlodipine/indapamide 10/1.25/0.625, 20/2.5/1.25 and 40/5/2.5'; treatment algorithms 'contraindicated in pregnancy'. [vetter A opened 2026-12-17; fetch-tool summary] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
+    "tier": 2,
     "date": "2026-12-17"
    }
   ],
   "disagreements": [
-   "Two example protocols in the same WHO document differ (6.25->12.5 vs 12.5->25 mg); same use and quantity. Main = Maharashtra (stricter: max 12.5 mg); Punjab shown as an alternative. One WHO document = one source. Provisional."
+   "Two example protocols in the same WHO document differ (6.25->12.5 vs 12.5->25 mg); same use and quantity. Main = Maharashtra (stricter: max 12.5 mg); Punjab shown as an alternative. One WHO document = one source. Provisional.",
+   "Different use (WHO EML application, TRIUMPH triple pill): chlorthalidone 12.5 mg inside a fixed-dose combination with telmisartan 20 mg and amlodipine 2.5 mg. Not ranked."
   ],
   "status": "Provisional",
   "alternative_doses": [
@@ -1589,8 +1644,11 @@
    "Low potassium is common: eat potassium-rich food (dates, bananas, mangos, oranges, tomatoes - MSF potassium page); if potassium is below 3.5 mmol/litre give sustained-release potassium (MSF).",
    "Ringing ears or hearing loss possible; worse with gentamicin/other ear-toxic drugs and quinine (MSF, DailyMed). Kidney risk with NSAIDs and ACE inhibitors; raises lithium (MSF).",
    "Take in the morning (second dose late afternoon) so it does not wake you at night (MSF, NHS).",
-   "PREGNANCY - sources: MSF 'administer only if clearly needed'; DailyMed 'only if the potential benefit justifies the potential risk'; NHS 'not usually used during pregnancy'.",
-   "Weigh daily if possible to judge fluid (writer adaptation; MSF only lists a weight curve at visits)."
+   "PREGNANCY - sources: MSF 'administer only if clearly needed'; DailyMed 'only if the potential benefit justifies the potential risk'; NHS 'not usually used during pregnancy'. DailyMed also: 'unexplained maternal deaths and abortions in rabbits' (Category C). No opened source says 'avoid' or 'contra-indicated', so avoid_in_pregnancy stays false (vetter A).",
+   "Weigh daily if possible to judge fluid (writer adaptation; MSF only lists a weight curve at visits). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
+   "MSF: 'Diuretics are not indicated for nutritional oedema or pre-eclampsia oedema' (swelling from starvation or in pregnancy with high BP is NOT treated with furosemide).",
+   "Breast-feeding - sources differ: MSF 'CONTRA-INDICATED' (excreted in milk and reduces milk production); NHS 'not usually used while breastfeeding'; DailyMed 'caution should be exercised'. Not ranked (different strength of advice). e-lactancia not opened (fetch limit).",
+   "Older people: DailyMed 'usually starting at the low end of the dosing range'. Contraindicated with anuria or furosemide allergy (DailyMed)."
   ],
   "seek_help": [
    "Very dizzy, fainting, very thirsty with little urine, confusion, muscle weakness or cramps - get help.",
@@ -1600,28 +1658,28 @@
    {
     "source": "MSF Essential drugs, FUROSEMIDE oral",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/furosemide-oral-16683798.html",
-    "quote": "Oedema associated with renal, hepatic or congestive heart failure. Adult: start with 20 mg once daily; increase if necessary to 80 mg once daily or 2 times daily (max. 160 mg daily); once oedema decreases, 20 to 40 mg once daily. Do not administer to patients with dehydration, severe hypokalaemia and hyponatraemia. Adverse: dehydration, hypotension, hypokalaemia, hyponatraemia, hyperuricaemia, renal impairment, deafness, photosensitivity. Preferably in the morning; potassium-rich diet; if potassium below 3.5 mmol/litre give sustained-release potassium. Pregnancy: administer only if clearly needed. Breast-feeding: contra-indicated (passes into milk, reduces milk production). 20 mg and 40 mg tablets. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Oedema associated with renal, hepatic or congestive heart failure. Adult: start with 20 mg once daily; increase if necessary to 80 mg once daily or 2 times daily (max. 160 mg daily); once oedema decreases, 20 to 40 mg once daily. Do not administer to patients with dehydration, severe hypokalaemia and hyponatraemia. Adverse: dehydration, hypotension, hypokalaemia, hyponatraemia, hyperuricaemia, renal impairment, deafness, photosensitivity. Preferably in the morning; potassium-rich diet; if potassium below 3.5 mmol/litre give sustained-release potassium. Pregnancy: administer only if clearly needed. Breast-feeding: contra-indicated (passes into milk, reduces milk production). 20 mg and 40 mg tablets. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "MSF Clinical guidelines, Chronic heart failure (no date shown)",
     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/chronic-heart-failure-35654120.html?language_content_entity=en",
-    "quote": "Furosemide: start 20 mg once daily, increase as needed; some patients need 80 mg once or twice daily; once oedema falls, 20-40 mg once daily; oedema can take 2-3 weeks to clear; lifelong diuretics not always needed. Resistant oedema: add hydrochlorothiazide 25 mg once or twice daily for a few days, only in hospital with renal monitoring. Enalapril week 1: 2.5 mg daily for 3 days then 5 mg; week 2: 10 mg daily for 3 days then 20 mg; usual effective dose 20 mg daily (or 10 mg twice daily); max 40 mg daily. Bisoprolol: stopping abruptly can lead to acute deterioration of the patient's condition. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Furosemide: start 20 mg once daily, increase as needed; some patients need 80 mg once or twice daily; once oedema falls, 20-40 mg once daily; oedema can take 2-3 weeks to clear; lifelong diuretics not always needed. Resistant oedema: add hydrochlorothiazide 25 mg once or twice daily for a few days, only in hospital with renal monitoring. Enalapril week 1: 2.5 mg daily for 3 days then 5 mg; week 2: 10 mg daily for 3 days then 20 mg; usual effective dose 20 mg daily (or 10 mg twice daily); max 40 mg daily. Bisoprolol: stopping abruptly can lead to acute deterioration of the patient's condition. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "DailyMed, Furosemide tablets USP label (updated 28 Aug 2012)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=79d9aef8-cfb9-4f6e-ac15-f830d7ea2324",
-    "quote": "Edema adults: usual initial dose 20 to 80 mg given as a single dose; increase by 20 or 40 mg not sooner than 6 to 8 hours after the previous dose; once or twice daily; intermittent 2 to 4 consecutive days each week; may be carefully titrated up to 600 mg/day in patients with clinically severe edematous states. Pediatric: 2 mg/kg body weight, given as a single dose; increase by 1 or 2 mg/kg no sooner than 6 to 8 hours after the previous dose; Doses greater than 6 mg/kg body weight are not recommended. Hypertension adults: 80 mg, usually divided into 40 mg twice a day. Contraindicated in anuria. Overdose: dehydration, blood volume reduction, hypotension. Tinnitus and hearing impairment reported. Tablets 20, 40, 80 mg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Edema adults: usual initial dose 20 to 80 mg given as a single dose; increase by 20 or 40 mg not sooner than 6 to 8 hours after the previous dose; once or twice daily; intermittent 2 to 4 consecutive days each week; may be carefully titrated up to 600 mg/day in patients with clinically severe edematous states. Pediatric: 2 mg/kg body weight, given as a single dose; increase by 1 or 2 mg/kg no sooner than 6 to 8 hours after the previous dose; Doses greater than 6 mg/kg body weight are not recommended. Hypertension adults: 80 mg, usually divided into 40 mg twice a day. Contraindicated in anuria. Overdose: dehydration, blood volume reduction, hypotension. Tinnitus and hearing impairment reported. Tablets 20, 40, 80 mg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "NHS, How and when to take furosemide (last reviewed 7 Jul 2026)",
     "url": "https://www.nhs.uk/medicines/furosemide/how-and-when-to-take-furosemide/",
-    "quote": "Usually once a day at first; may become twice a day. Once daily ideally every morning; twice daily morning and late afternoon. Furosemide is not usually used during pregnancy. Not usually used when breastfeeding. Extra dose can be dangerous. Keep taking your medicine unless you're advised to stop. No dose numbers. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Usually once a day at first; may become twice a day. Once daily ideally every morning; twice daily morning and late afternoon. Furosemide is not usually used during pregnancy. Not usually used when breastfeeding. Extra dose can be dangerous. Keep taking your medicine unless you're advised to stop. No dose numbers. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1688,9 +1746,9 @@
    2
   ],
   "frequency": "once (single dose); may repeat/increase after 6 to 8 hours",
-  "max_single_dose_mg": null,
-  "max_daily_mg": null,
-  "max_daily_mg_per_kg": null,
+  "max_single_dose_mg": 80,
+  "max_daily_mg": 160,
+  "max_daily_mg_per_kg": 6,
   "min_age_years": 0.083,
   "max_age_years": 17.99,
   "min_weight_kg": null,
@@ -1715,10 +1773,12 @@
    "Low potassium is common: eat potassium-rich food (dates, bananas, mangos, oranges, tomatoes - MSF potassium page); if potassium is below 3.5 mmol/litre give sustained-release potassium (MSF).",
    "Ringing ears or hearing loss possible; worse with gentamicin/other ear-toxic drugs and quinine (MSF, DailyMed). Kidney risk with NSAIDs and ACE inhibitors; raises lithium (MSF).",
    "Take in the morning (second dose late afternoon) so it does not wake you at night (MSF, NHS).",
-   "PREGNANCY - sources: MSF 'administer only if clearly needed'; DailyMed 'only if the potential benefit justifies the potential risk'; NHS 'not usually used during pregnancy'.",
-   "Weigh daily if possible to judge fluid (writer adaptation; MSF only lists a weight curve at visits).",
-   "No opened source caps the child dose in mg: at 2 mg/kg a teen near adult weight gets more than the adult STARTING dose (MSF adult 20 mg; DailyMed adult 20 to 80 mg) - writer note; for 45 kg and over consider the adult entry and get help.",
-   "Child (DailyMed): start 2 mg/kg as a single dose; if not enough, increase by 1 or 2 mg/kg no sooner than 6 to 8 hours after the previous dose; 'Doses greater than 6 mg/kg body weight are not recommended'."
+   "PREGNANCY - sources: MSF 'administer only if clearly needed'; DailyMed 'only if the potential benefit justifies the potential risk'; NHS 'not usually used during pregnancy'. DailyMed also: 'unexplained maternal deaths and abortions in rabbits' (Category C). No opened source says 'avoid' or 'contra-indicated', so avoid_in_pregnancy stays false (vetter A).",
+   "Weigh daily if possible to judge fluid (writer adaptation; MSF only lists a weight curve at visits). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
+   "Child (DailyMed): start 2 mg/kg as a single dose; if not enough, increase by 1 or 2 mg/kg no sooner than 6 to 8 hours after the previous dose; 'Doses greater than 6 mg/kg body weight are not recommended'.",
+   "MSF: 'Diuretics are not indicated for nutritional oedema or pre-eclampsia oedema' (swelling from starvation or in pregnancy with high BP is NOT treated with furosemide).",
+   "Breast-feeding - sources differ: MSF 'CONTRA-INDICATED' (excreted in milk and reduces milk production); NHS 'not usually used while breastfeeding'; DailyMed 'caution should be exercised'. Not ranked (different strength of advice). e-lactancia not opened (fetch limit).",
+   "CAPS (vetter A adaptation, labelled): no opened source prints a child mg cap. The child dose is capped at 80 mg per dose (top of DailyMed's ADULT usual initial single dose, 20 to 80 mg) and 160 mg a day (MSF adult daily maximum), so a heavy teen never gets more than an adult. 6 mg/kg is stored as a DAILY limit (stricter reading of DailyMed 'Doses greater than 6 mg/kg body weight are not recommended', which does not say per dose or per day). MSF adult start is 20 mg once daily - a lower start for teens near adult weight."
   ],
   "seek_help": [
    "Very dizzy, fainting, very thirsty with little urine, confusion, muscle weakness or cramps - get help.",
@@ -1728,14 +1788,14 @@
    {
     "source": "DailyMed, Furosemide tablets USP label (updated 28 Aug 2012)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=79d9aef8-cfb9-4f6e-ac15-f830d7ea2324",
-    "quote": "Edema adults: usual initial dose 20 to 80 mg given as a single dose; increase by 20 or 40 mg not sooner than 6 to 8 hours after the previous dose; once or twice daily; intermittent 2 to 4 consecutive days each week; may be carefully titrated up to 600 mg/day in patients with clinically severe edematous states. Pediatric: 2 mg/kg body weight, given as a single dose; increase by 1 or 2 mg/kg no sooner than 6 to 8 hours after the previous dose; Doses greater than 6 mg/kg body weight are not recommended. Hypertension adults: 80 mg, usually divided into 40 mg twice a day. Contraindicated in anuria. Overdose: dehydration, blood volume reduction, hypotension. Tinnitus and hearing impairment reported. Tablets 20, 40, 80 mg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Edema adults: usual initial dose 20 to 80 mg given as a single dose; increase by 20 or 40 mg not sooner than 6 to 8 hours after the previous dose; once or twice daily; intermittent 2 to 4 consecutive days each week; may be carefully titrated up to 600 mg/day in patients with clinically severe edematous states. Pediatric: 2 mg/kg body weight, given as a single dose; increase by 1 or 2 mg/kg no sooner than 6 to 8 hours after the previous dose; Doses greater than 6 mg/kg body weight are not recommended. Hypertension adults: 80 mg, usually divided into 40 mg twice a day. Contraindicated in anuria. Overdose: dehydration, blood volume reduction, hypotension. Tinnitus and hearing impairment reported. Tablets 20, 40, 80 mg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "NHS, How and when to take furosemide (last reviewed 7 Jul 2026)",
     "url": "https://www.nhs.uk/medicines/furosemide/how-and-when-to-take-furosemide/",
-    "quote": "Usually once a day at first; may become twice a day. Once daily ideally every morning; twice daily morning and late afternoon. Furosemide is not usually used during pregnancy. Not usually used when breastfeeding. Extra dose can be dangerous. Keep taking your medicine unless you're advised to stop. No dose numbers. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Usually once a day at first; may become twice a day. Once daily ideally every morning; twice daily morning and late afternoon. Furosemide is not usually used during pregnancy. Not usually used when breastfeeding. Extra dose can be dangerous. Keep taking your medicine unless you're advised to stop. No dose numbers. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1746,7 +1806,8 @@
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
-   "min_age 1 month chosen by the drafter: the opened page did not address newborns/premature babies (GAP). The 6 mg/kg ceiling is kept as text because the label does not say per dose or per day."
+   "min_age 1 month chosen by the drafter: the opened page did not address newborns/premature babies (GAP). The 6 mg/kg ceiling is kept as text because the label does not say per dose or per day.",
+   "Vetter A: max_single_dose_mg 80, max_daily_mg 160, max_daily_mg_per_kg 6 are vetter adaptations from adult figures / the label's 6 mg/kg sentence (see warnings). A design of experiment would not help (label mapping); BNFc/SmPC child cap not opened (fetch limit) - vetter B should try medicines.org.uk furosemide SmPC 4.2."
   ],
   "avoid_in_pregnancy": false,
   "id": "furosemide_oedema_child",
@@ -1785,19 +1846,19 @@
   ],
   "warnings": [
    "Doses are in mmol (millimoles) of potassium, NOT mg - the calculator cannot convert; read the text. MSF: 600 mg SR tablet = 8 mmol; syrup 7.5% = 1 mmol per ml.",
-   "Take with or at the end of meals (stomach/gut ulcers) (MSF). Swallow SR tablets whole (writer adaptation).",
-   "Without a blood test: MSF 'If serum potassium cannot be measured, do not exceed the indicated doses'. Too much potassium can stop the heart (writer adaptation; MSF lists hyperkalaemia).",
+   "Take with or at the end of meals (stomach/gut ulcers) (MSF). Swallow SR tablets whole (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
+   "Without a blood test: MSF 'If serum potassium cannot be measured, do not exceed the indicated doses'. Too much potassium can stop the heart (writer adaptation; MSF lists hyperkalaemia). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
    "Food alternative (MSF): dates, bananas, mangos, oranges, tomatoes.",
    "Pregnancy and breast-feeding: no contra-indication (MSF)."
   ],
   "seek_help": [
-   "Weakness, palpitations or irregular pulse, very little urine - stop and get help (writer adaptation)."
+   "Weakness, palpitations or irregular pulse, very little urine - stop and get help (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]"
   ],
   "sources": [
    {
     "source": "MSF Essential drugs, POTASSIUM CHLORIDE sustained-release oral",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/potassium-chloride-sustained-release-oral-16684469.html",
-    "quote": "Hypokalaemia caused by thiazide diuretics or loop diuretics. 600 mg sustained-release tablet (8 mmol of K+). Adult: 15 to 25 mmol daily (1 tablet 2 to 3 times daily). If serum potassium cannot be measured, do not exceed the indicated doses. Reduce dose in elderly and renal impairment (hyperkalaemia). Do not combine with spironolactone or ACE inhibitors. Hyperkalaemia, gastroduodenal ulceration, diarrhoea, nausea, vomiting. Take with or at the end of meals. Hypokalaemia: serum potassium below 3.5 mmol/litre. If unavailable, diet rich in dates, bananas, mangos, oranges, tomatoes. Pregnancy and breast-feeding: no contra-indication. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Hypokalaemia caused by thiazide diuretics or loop diuretics. 600 mg sustained-release tablet (8 mmol of K+). Adult: 15 to 25 mmol daily (1 tablet 2 to 3 times daily). If serum potassium cannot be measured, do not exceed the indicated doses. Reduce dose in elderly and renal impairment (hyperkalaemia). Do not combine with spironolactone or ACE inhibitors. Hyperkalaemia, gastroduodenal ulceration, diarrhoea, nausea, vomiting. Take with or at the end of meals. Hypokalaemia: serum potassium below 3.5 mmol/litre. If unavailable, diet rich in dates, bananas, mangos, oranges, tomatoes. Pregnancy and breast-feeding: no contra-indication. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1807,7 +1868,9 @@
   ],
   "status": "Provisional",
   "alternative_doses": [],
-  "field_notes": [],
+  "field_notes": [
+   "Vetter arithmetic: 1 tablet (8 mmol) 2 to 3 times daily = 16 to 24 mmol a day, inside MSF's 15 to 25 mmol."
+  ],
   "avoid_in_pregnancy": false,
   "id": "potassium_chloride_diuretic_adult",
   "indication": "low potassium from water pills (hypokalaemia with furosemide or hydrochlorothiazide; long-term): adult (sustained-release tablet)",
@@ -1823,7 +1886,7 @@
    "Klor-Con"
   ],
   "dose_mg_per_kg": null,
-  "frequency": "daily, split into 2 doses (MSF table)",
+  "frequency": "2 or 3 times daily (MSF table: x 2 under 25 kg; x 3 from 25 kg to under 45 kg)",
   "max_single_dose_mg": null,
   "max_daily_mg": null,
   "max_daily_mg_per_kg": null,
@@ -1834,7 +1897,7 @@
   "newborn_ok": true,
   "adult_dose_mg": null,
   "adult_dose": null,
-  "fixed_dose": "Under 45 kg: 2 mmol/kg a day = 2 ml/kg a day of 7.5% syrup (1 mmol/ml), split as in the MSF table (e.g. under 2 months and under 5 kg: 4 ml x 2) (MSF).",
+  "fixed_dose": "Under 45 kg: 2 mmol/kg a day = 2 ml/kg a day of 7.5% syrup (1 mmol/ml). MSF table: under 2 months / under 5 kg 4 ml x 2; 2 months-<1 y / 5-<10 kg 6 ml x 2; 1-<3 y / 10-<15 kg 12 ml x 2; 3-<5 y / 15-<20 kg 20 ml x 2; 5-<7 y / 20-<25 kg 25 ml x 2; 7-<9 y / 25-<30 kg 20 ml x 3; 9-<13 y / 30-<45 kg 25 ml x 3 (MSF).",
   "duration": "usually 1 to 2 days when the person can drink ORS and eat (MSF)",
   "strengths": [
    "7.5% potassium chloride syrup, 1 mmol K+ per ml (MSF)"
@@ -1845,19 +1908,20 @@
   ],
   "warnings": [
    "Doses are in mmol (millimoles) of potassium, NOT mg - the calculator cannot convert; read the text. MSF: 600 mg SR tablet = 8 mmol; syrup 7.5% = 1 mmol per ml.",
-   "Take with or at the end of meals (stomach/gut ulcers) (MSF). Swallow SR tablets whole (writer adaptation).",
-   "Without a blood test: MSF 'If serum potassium cannot be measured, do not exceed the indicated doses'. Too much potassium can stop the heart (writer adaptation; MSF lists hyperkalaemia).",
+   "Take with or at the end of meals (stomach/gut ulcers) (MSF). Swallow SR tablets whole (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
+   "Without a blood test: MSF 'If serum potassium cannot be measured, do not exceed the indicated doses'. Too much potassium can stop the heart (writer adaptation; MSF lists hyperkalaemia). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
    "Food alternative (MSF): dates, bananas, mangos, oranges, tomatoes.",
-   "Pregnancy and breast-feeding: no contra-indication (MSF)."
+   "Pregnancy and breast-feeding: no contra-indication (MSF).",
+   "MSF syrup page: for moderate low potassium; 'For long-term use, such as with potassium-depleting diuretics, use only sustained-release formulations'; use with caution with a stomach ulcer; reduce dose in older people and kidney problems. One to two days is usually enough once the person can drink ORS and eat."
   ],
   "seek_help": [
-   "Weakness, palpitations or irregular pulse, very little urine - stop and get help (writer adaptation)."
+   "Weakness, palpitations or irregular pulse, very little urine - stop and get help (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]"
   ],
   "sources": [
    {
     "source": "MSF Essential drugs, POTASSIUM CHLORIDE immediate-release oral",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/potassium-chloride-immediate-release-oral-16684457.html",
-    "quote": "Treatment of moderate hypokalaemia. 7.5% potassium chloride syrup (1 mmol of K+/ml). Under 45 kg: 2 mmol/kg (2 ml/kg) daily (table, e.g. under 2 months and under 5 kg: 4 ml x 2). 45 kg and over and adults: 30 mmol (30 ml) 3 times daily. Usually 1 to 2 days when the patient can drink ORS and eat. Do not combine with spironolactone and ACE inhibitors. Reduce dosage in older patients and renal impairment. Caution in gastrointestinal ulcer. Long-term use with diuretics: sustained-release only. Pregnancy/breast-feeding: no contra-indication. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Treatment of moderate hypokalaemia. 7.5% potassium chloride syrup (1 mmol of K+/ml). Under 45 kg: 2 mmol/kg (2 ml/kg) daily (table, e.g. under 2 months and under 5 kg: 4 ml x 2). 45 kg and over and adults: 30 mmol (30 ml) 3 times daily. Usually 1 to 2 days when the patient can drink ORS and eat. Do not combine with spironolactone and ACE inhibitors. Reduce dosage in older patients and renal impairment. Caution in gastrointestinal ulcer. Long-term use with diuretics: sustained-release only. Pregnancy/breast-feeding: no contra-indication. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1907,19 +1971,20 @@
   ],
   "warnings": [
    "Doses are in mmol (millimoles) of potassium, NOT mg - the calculator cannot convert; read the text. MSF: 600 mg SR tablet = 8 mmol; syrup 7.5% = 1 mmol per ml.",
-   "Take with or at the end of meals (stomach/gut ulcers) (MSF). Swallow SR tablets whole (writer adaptation).",
-   "Without a blood test: MSF 'If serum potassium cannot be measured, do not exceed the indicated doses'. Too much potassium can stop the heart (writer adaptation; MSF lists hyperkalaemia).",
+   "Take with or at the end of meals (stomach/gut ulcers) (MSF). Swallow SR tablets whole (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
+   "Without a blood test: MSF 'If serum potassium cannot be measured, do not exceed the indicated doses'. Too much potassium can stop the heart (writer adaptation; MSF lists hyperkalaemia). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
    "Food alternative (MSF): dates, bananas, mangos, oranges, tomatoes.",
-   "Pregnancy and breast-feeding: no contra-indication (MSF)."
+   "Pregnancy and breast-feeding: no contra-indication (MSF).",
+   "MSF syrup page: for moderate low potassium; 'For long-term use, such as with potassium-depleting diuretics, use only sustained-release formulations'; use with caution with a stomach ulcer; reduce dose in older people and kidney problems. One to two days is usually enough once the person can drink ORS and eat."
   ],
   "seek_help": [
-   "Weakness, palpitations or irregular pulse, very little urine - stop and get help (writer adaptation)."
+   "Weakness, palpitations or irregular pulse, very little urine - stop and get help (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]"
   ],
   "sources": [
    {
     "source": "MSF Essential drugs, POTASSIUM CHLORIDE immediate-release oral",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/potassium-chloride-immediate-release-oral-16684457.html",
-    "quote": "Treatment of moderate hypokalaemia. 7.5% potassium chloride syrup (1 mmol of K+/ml). Under 45 kg: 2 mmol/kg (2 ml/kg) daily (table, e.g. under 2 months and under 5 kg: 4 ml x 2). 45 kg and over and adults: 30 mmol (30 ml) 3 times daily. Usually 1 to 2 days when the patient can drink ORS and eat. Do not combine with spironolactone and ACE inhibitors. Reduce dosage in older patients and renal impairment. Caution in gastrointestinal ulcer. Long-term use with diuretics: sustained-release only. Pregnancy/breast-feeding: no contra-indication. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "Treatment of moderate hypokalaemia. 7.5% potassium chloride syrup (1 mmol of K+/ml). Under 45 kg: 2 mmol/kg (2 ml/kg) daily (table, e.g. under 2 months and under 5 kg: 4 ml x 2). 45 kg and over and adults: 30 mmol (30 ml) 3 times daily. Usually 1 to 2 days when the patient can drink ORS and eat. Do not combine with spironolactone and ACE inhibitors. Reduce dosage in older patients and renal impairment. Caution in gastrointestinal ulcer. Long-term use with diuretics: sustained-release only. Pregnancy/breast-feeding: no contra-indication. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1960,22 +2025,22 @@
   ],
   "contraindications": [
    "High blood levels before feeding (NICE: supplement unless pre-feeding plasma levels are high).",
-   "Kidney failure: writer adaptation - potassium, phosphate and magnesium build up; get help."
+   "Kidney failure: writer adaptation - potassium, phosphate and magnesium build up; get help. [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]"
   ],
   "warnings": [
    "REFEEDING: a starved adult (see NICE risk list in sources) must be fed SLOWLY: start at most 10 kcal/kg/day (5 kcal/kg/day if BMI under 14 or almost no food for more than 15 days), reaching full needs by 4 to 7 days (NICE).",
-   "NICE assumes blood tests: 'supplement unless pre-feeding plasma levels are high'; measure magnesium and phosphate daily at first. Without blood tests the risk of giving too much (especially potassium with kidney failure) cannot be checked - writer adaptation: watch urine output and pulse.",
+   "NICE assumes blood tests: 'supplement unless pre-feeding plasma levels are high'; measure magnesium and phosphate daily at first. Without blood tests the risk of giving too much (especially potassium with kidney failure) cannot be checked - writer adaptation: watch urine output and pulse. [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
    "Doses are mmol per kg per DAY (millimoles of the mineral, not mg of the salt); the calculator does not convert. Example 50 kg adult, potassium 2-4 mmol/kg/day = 100-200 mmol a day (writer arithmetic).",
    "These are NICE 'likely requirements' for adults in hospital-style nutrition support, oral OR enteral OR IV; no opened source prints a child refeeding electrolyte dose (GAP; see MSF severe acute malnutrition for children)."
   ],
   "seek_help": [
-   "Swelling, breathlessness, irregular heartbeat, confusion or seizures during refeeding - slow feeding and get help (writer adaptation)."
+   "Swelling, breathlessness, irregular heartbeat, confusion or seizures during refeeding - slow feeding and get help (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]"
   ],
   "sources": [
    {
     "source": "NICE CG32 Nutrition support for adults, recommendations section 1.4 / Box 1 / Table 2",
     "url": "https://www.nice.org.uk/guidance/cg32/chapter/recommendations",
-    "quote": "High risk: one or more of BMI less than 16 kg/m2; unintentional weight loss greater than 15% within the last 3 to 6 months; little or no nutritional intake for more than 10 days; low potassium, phosphate or magnesium before feeding; or two or more of BMI less than 18.5; weight loss greater than 10% in 3 to 6 months; little or no intake for more than 5 days; history of alcohol abuse or drugs including insulin, chemotherapy, antacids or diuretics. Start at a maximum of 10 kcal/kg/day, increase slowly to meet or exceed full needs by 4 to 7 days; extreme cases (BMI under 14 or negligible intake more than 15 days) 5 kcal/kg/day. Oral thiamin 200 to 300 mg daily immediately before and during the first 10 days; vitamin B co-strong 1 or 2 tablets three times a day; balanced multivitamin/trace element once daily. Potassium likely requirement 2 to 4 mmol/kg/day; phosphate 0.3 to 0.6 mmol/kg/day; magnesium 0.2 mmol/kg/day intravenously, or 0.4 mmol/kg/day orally; supplement unless pre-feeding plasma levels are high; correcting low levels before feeding is unnecessary. Monitor magnesium and phosphate daily if risk of refeeding syndrome. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "High risk: one or more of BMI less than 16 kg/m2; unintentional weight loss greater than 15% within the last 3 to 6 months; little or no nutritional intake for more than 10 days; low potassium, phosphate or magnesium before feeding; or two or more of BMI less than 18.5; weight loss greater than 10% in 3 to 6 months; little or no intake for more than 5 days; history of alcohol abuse or drugs including insulin, chemotherapy, antacids or diuretics. Start at a maximum of 10 kcal/kg/day, increase slowly to meet or exceed full needs by 4 to 7 days; extreme cases (BMI under 14 or negligible intake more than 15 days) 5 kcal/kg/day. Oral thiamin 200 to 300 mg daily immediately before and during the first 10 days; vitamin B co-strong 1 or 2 tablets three times a day; balanced multivitamin/trace element once daily. Potassium likely requirement 2 to 4 mmol/kg/day; phosphate 0.3 to 0.6 mmol/kg/day; magnesium 0.2 mmol/kg/day intravenously, or 0.4 mmol/kg/day orally; supplement unless pre-feeding plasma levels are high; correcting low levels before feeding is unnecessary. Monitor magnesium and phosphate daily if risk of refeeding syndrome. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -2017,22 +2082,22 @@
   ],
   "contraindications": [
    "High blood levels before feeding (NICE: supplement unless pre-feeding plasma levels are high).",
-   "Kidney failure: writer adaptation - potassium, phosphate and magnesium build up; get help."
+   "Kidney failure: writer adaptation - potassium, phosphate and magnesium build up; get help. [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]"
   ],
   "warnings": [
    "REFEEDING: a starved adult (see NICE risk list in sources) must be fed SLOWLY: start at most 10 kcal/kg/day (5 kcal/kg/day if BMI under 14 or almost no food for more than 15 days), reaching full needs by 4 to 7 days (NICE).",
-   "NICE assumes blood tests: 'supplement unless pre-feeding plasma levels are high'; measure magnesium and phosphate daily at first. Without blood tests the risk of giving too much (especially potassium with kidney failure) cannot be checked - writer adaptation: watch urine output and pulse.",
+   "NICE assumes blood tests: 'supplement unless pre-feeding plasma levels are high'; measure magnesium and phosphate daily at first. Without blood tests the risk of giving too much (especially potassium with kidney failure) cannot be checked - writer adaptation: watch urine output and pulse. [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
    "Doses are mmol per kg per DAY (millimoles of the mineral, not mg of the salt); the calculator does not convert. Example 50 kg adult, potassium 2-4 mmol/kg/day = 100-200 mmol a day (writer arithmetic).",
    "These are NICE 'likely requirements' for adults in hospital-style nutrition support, oral OR enteral OR IV; no opened source prints a child refeeding electrolyte dose (GAP; see MSF severe acute malnutrition for children)."
   ],
   "seek_help": [
-   "Swelling, breathlessness, irregular heartbeat, confusion or seizures during refeeding - slow feeding and get help (writer adaptation)."
+   "Swelling, breathlessness, irregular heartbeat, confusion or seizures during refeeding - slow feeding and get help (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]"
   ],
   "sources": [
    {
     "source": "NICE CG32 Nutrition support for adults, recommendations section 1.4 / Box 1 / Table 2",
     "url": "https://www.nice.org.uk/guidance/cg32/chapter/recommendations",
-    "quote": "High risk: one or more of BMI less than 16 kg/m2; unintentional weight loss greater than 15% within the last 3 to 6 months; little or no nutritional intake for more than 10 days; low potassium, phosphate or magnesium before feeding; or two or more of BMI less than 18.5; weight loss greater than 10% in 3 to 6 months; little or no intake for more than 5 days; history of alcohol abuse or drugs including insulin, chemotherapy, antacids or diuretics. Start at a maximum of 10 kcal/kg/day, increase slowly to meet or exceed full needs by 4 to 7 days; extreme cases (BMI under 14 or negligible intake more than 15 days) 5 kcal/kg/day. Oral thiamin 200 to 300 mg daily immediately before and during the first 10 days; vitamin B co-strong 1 or 2 tablets three times a day; balanced multivitamin/trace element once daily. Potassium likely requirement 2 to 4 mmol/kg/day; phosphate 0.3 to 0.6 mmol/kg/day; magnesium 0.2 mmol/kg/day intravenously, or 0.4 mmol/kg/day orally; supplement unless pre-feeding plasma levels are high; correcting low levels before feeding is unnecessary. Monitor magnesium and phosphate daily if risk of refeeding syndrome. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "High risk: one or more of BMI less than 16 kg/m2; unintentional weight loss greater than 15% within the last 3 to 6 months; little or no nutritional intake for more than 10 days; low potassium, phosphate or magnesium before feeding; or two or more of BMI less than 18.5; weight loss greater than 10% in 3 to 6 months; little or no intake for more than 5 days; history of alcohol abuse or drugs including insulin, chemotherapy, antacids or diuretics. Start at a maximum of 10 kcal/kg/day, increase slowly to meet or exceed full needs by 4 to 7 days; extreme cases (BMI under 14 or negligible intake more than 15 days) 5 kcal/kg/day. Oral thiamin 200 to 300 mg daily immediately before and during the first 10 days; vitamin B co-strong 1 or 2 tablets three times a day; balanced multivitamin/trace element once daily. Potassium likely requirement 2 to 4 mmol/kg/day; phosphate 0.3 to 0.6 mmol/kg/day; magnesium 0.2 mmol/kg/day intravenously, or 0.4 mmol/kg/day orally; supplement unless pre-feeding plasma levels are high; correcting low levels before feeding is unnecessary. Monitor magnesium and phosphate daily if risk of refeeding syndrome. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -2074,22 +2139,22 @@
   ],
   "contraindications": [
    "High blood levels before feeding (NICE: supplement unless pre-feeding plasma levels are high).",
-   "Kidney failure: writer adaptation - potassium, phosphate and magnesium build up; get help."
+   "Kidney failure: writer adaptation - potassium, phosphate and magnesium build up; get help. [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]"
   ],
   "warnings": [
    "REFEEDING: a starved adult (see NICE risk list in sources) must be fed SLOWLY: start at most 10 kcal/kg/day (5 kcal/kg/day if BMI under 14 or almost no food for more than 15 days), reaching full needs by 4 to 7 days (NICE).",
-   "NICE assumes blood tests: 'supplement unless pre-feeding plasma levels are high'; measure magnesium and phosphate daily at first. Without blood tests the risk of giving too much (especially potassium with kidney failure) cannot be checked - writer adaptation: watch urine output and pulse.",
+   "NICE assumes blood tests: 'supplement unless pre-feeding plasma levels are high'; measure magnesium and phosphate daily at first. Without blood tests the risk of giving too much (especially potassium with kidney failure) cannot be checked - writer adaptation: watch urine output and pulse. [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
    "Doses are mmol per kg per DAY (millimoles of the mineral, not mg of the salt); the calculator does not convert. Example 50 kg adult, potassium 2-4 mmol/kg/day = 100-200 mmol a day (writer arithmetic).",
    "These are NICE 'likely requirements' for adults in hospital-style nutrition support, oral OR enteral OR IV; no opened source prints a child refeeding electrolyte dose (GAP; see MSF severe acute malnutrition for children)."
   ],
   "seek_help": [
-   "Swelling, breathlessness, irregular heartbeat, confusion or seizures during refeeding - slow feeding and get help (writer adaptation)."
+   "Swelling, breathlessness, irregular heartbeat, confusion or seizures during refeeding - slow feeding and get help (writer adaptation). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]"
   ],
   "sources": [
    {
     "source": "NICE CG32 Nutrition support for adults, recommendations section 1.4 / Box 1 / Table 2",
     "url": "https://www.nice.org.uk/guidance/cg32/chapter/recommendations",
-    "quote": "High risk: one or more of BMI less than 16 kg/m2; unintentional weight loss greater than 15% within the last 3 to 6 months; little or no nutritional intake for more than 10 days; low potassium, phosphate or magnesium before feeding; or two or more of BMI less than 18.5; weight loss greater than 10% in 3 to 6 months; little or no intake for more than 5 days; history of alcohol abuse or drugs including insulin, chemotherapy, antacids or diuretics. Start at a maximum of 10 kcal/kg/day, increase slowly to meet or exceed full needs by 4 to 7 days; extreme cases (BMI under 14 or negligible intake more than 15 days) 5 kcal/kg/day. Oral thiamin 200 to 300 mg daily immediately before and during the first 10 days; vitamin B co-strong 1 or 2 tablets three times a day; balanced multivitamin/trace element once daily. Potassium likely requirement 2 to 4 mmol/kg/day; phosphate 0.3 to 0.6 mmol/kg/day; magnesium 0.2 mmol/kg/day intravenously, or 0.4 mmol/kg/day orally; supplement unless pre-feeding plasma levels are high; correcting low levels before feeding is unnecessary. Monitor magnesium and phosphate daily if risk of refeeding syndrome. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "High risk: one or more of BMI less than 16 kg/m2; unintentional weight loss greater than 15% within the last 3 to 6 months; little or no nutritional intake for more than 10 days; low potassium, phosphate or magnesium before feeding; or two or more of BMI less than 18.5; weight loss greater than 10% in 3 to 6 months; little or no intake for more than 5 days; history of alcohol abuse or drugs including insulin, chemotherapy, antacids or diuretics. Start at a maximum of 10 kcal/kg/day, increase slowly to meet or exceed full needs by 4 to 7 days; extreme cases (BMI under 14 or negligible intake more than 15 days) 5 kcal/kg/day. Oral thiamin 200 to 300 mg daily immediately before and during the first 10 days; vitamin B co-strong 1 or 2 tablets three times a day; balanced multivitamin/trace element once daily. Potassium likely requirement 2 to 4 mmol/kg/day; phosphate 0.3 to 0.6 mmol/kg/day; magnesium 0.2 mmol/kg/day intravenously, or 0.4 mmol/kg/day orally; supplement unless pre-feeding plasma levels are high; correcting low levels before feeding is unnecessary. Monitor magnesium and phosphate daily if risk of refeeding syndrome. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -2139,7 +2204,7 @@
    {
     "source": "NICE CG32 Nutrition support for adults, recommendations section 1.4 / Box 1 / Table 2",
     "url": "https://www.nice.org.uk/guidance/cg32/chapter/recommendations",
-    "quote": "High risk: one or more of BMI less than 16 kg/m2; unintentional weight loss greater than 15% within the last 3 to 6 months; little or no nutritional intake for more than 10 days; low potassium, phosphate or magnesium before feeding; or two or more of BMI less than 18.5; weight loss greater than 10% in 3 to 6 months; little or no intake for more than 5 days; history of alcohol abuse or drugs including insulin, chemotherapy, antacids or diuretics. Start at a maximum of 10 kcal/kg/day, increase slowly to meet or exceed full needs by 4 to 7 days; extreme cases (BMI under 14 or negligible intake more than 15 days) 5 kcal/kg/day. Oral thiamin 200 to 300 mg daily immediately before and during the first 10 days; vitamin B co-strong 1 or 2 tablets three times a day; balanced multivitamin/trace element once daily. Potassium likely requirement 2 to 4 mmol/kg/day; phosphate 0.3 to 0.6 mmol/kg/day; magnesium 0.2 mmol/kg/day intravenously, or 0.4 mmol/kg/day orally; supplement unless pre-feeding plasma levels are high; correcting low levels before feeding is unnecessary. Monitor magnesium and phosphate daily if risk of refeeding syndrome. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "High risk: one or more of BMI less than 16 kg/m2; unintentional weight loss greater than 15% within the last 3 to 6 months; little or no nutritional intake for more than 10 days; low potassium, phosphate or magnesium before feeding; or two or more of BMI less than 18.5; weight loss greater than 10% in 3 to 6 months; little or no intake for more than 5 days; history of alcohol abuse or drugs including insulin, chemotherapy, antacids or diuretics. Start at a maximum of 10 kcal/kg/day, increase slowly to meet or exceed full needs by 4 to 7 days; extreme cases (BMI under 14 or negligible intake more than 15 days) 5 kcal/kg/day. Oral thiamin 200 to 300 mg daily immediately before and during the first 10 days; vitamin B co-strong 1 or 2 tablets three times a day; balanced multivitamin/trace element once daily. Potassium likely requirement 2 to 4 mmol/kg/day; phosphate 0.3 to 0.6 mmol/kg/day; magnesium 0.2 mmol/kg/day intravenously, or 0.4 mmol/kg/day orally; supplement unless pre-feeding plasma levels are high; correcting low levels before feeding is unnecessary. Monitor magnesium and phosphate daily if risk of refeeding syndrome. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -2185,12 +2250,12 @@
   ],
   "warnings": [
    "Take with meals; build up slowly to limit stomach upset (MSF).",
-   "LACTIC ACIDOSIS (rare, dangerous): more likely with dehydration, heavy alcohol, kidney or liver problems, heart failure, age 80+ (MSF, DailyMed). Writer adaptation: during vomiting, diarrhoea or dehydration no opened source gives a 'pause' rule - see NOTES GAP.",
+   "LACTIC ACIDOSIS (rare, dangerous): more likely with dehydration, heavy alcohol, kidney or liver problems, heart failure (MSF, DailyMed). DailyMed: 'should not be initiated in patients >=80 years of age' (label: unless kidney function is shown to be normal - not re-read by vetter A). Writer adaptation: during vomiting, diarrhoea or dehydration no opened source gives a 'pause' rule - see NOTES GAP.",
    "Stop before surgery or X-ray contrast; restart 48 hours later after checking kidneys (MSF, DailyMed).",
    "Moderate kidney problems: max 1 g a day (MSF).",
    "Low blood sugar is rare alone; more likely with insulin, sulfonylureas (glibenclamide), little food, alcohol (DailyMed).",
    "Long-term: vitamin B12 may fall (anaemia) (MSF, DailyMed).",
-   "Pregnancy: MSF 'insulin is the drug of choice' but metformin 'not contraindicated'; DailyMed 'should not be used during pregnancy unless clearly needed'. Breast-feeding: no contra-indication (MSF).",
+   "Pregnancy - sources differ: MSF 'insulin is the drug of choice' for type 2 diabetes in pregnancy, metformin 'not contra-indicated'; DailyMed 'should not be used during pregnancy unless clearly needed'. Neither says avoid; avoid_in_pregnancy false. Breast-feeding - sources differ: MSF 'no contra-indication'; DailyMed 'a decision should be made whether to discontinue nursing or to discontinue the drug'.",
    "Running out (no opened source gives a rationing rule): see NOTES GAP. Writer adaptation: diet and activity remain first-line (MSF 'when diet and lifestyle alone are insufficient')."
   ],
   "seek_help": [
@@ -2201,14 +2266,14 @@
    {
     "source": "MSF Essential drugs, METFORMIN oral",
     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/metformin-oral-27983919.html",
-    "quote": "First-line treatment of type 2 diabetes. 500 mg and 1 g tablets. Adult: week 1: 500 mg once daily in the morning; week 2: 500 mg 2 times daily (morning and evening); increase by 500 mg per week as needed to a maximum of 2 g daily (1 g morning and evening). Take with meals. Contraindicated: ketoacidosis; cardiac, respiratory, hepatic or severe renal impairment. Stop before surgery or iodinated contrast; resume 48 hours later after checking renal function. Rare lactic acidosis (acute alcohol intoxication, dehydration, drugs that alter renal function); reduced vitamin B12. Moderate renal impairment: max 1 g daily. Pregnancy: insulin is the drug of choice; metformin not contraindicated. Breast-feeding: no contra-indication. Storage below 25 C. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "First-line treatment of type 2 diabetes. 500 mg and 1 g tablets. Adult: week 1: 500 mg once daily in the morning; week 2: 500 mg 2 times daily (morning and evening); increase by 500 mg per week as needed to a maximum of 2 g daily (1 g morning and evening). Take with meals. Contraindicated: ketoacidosis; cardiac, respiratory, hepatic or severe renal impairment. Stop before surgery or iodinated contrast; resume 48 hours later after checking renal function. Rare lactic acidosis (acute alcohol intoxication, dehydration, drugs that alter renal function); reduced vitamin B12. Moderate renal impairment: max 1 g daily. Pregnancy: insulin is the drug of choice; metformin not contraindicated. Breast-feeding: no contra-indication. Storage below 25 C. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    },
    {
     "source": "DailyMed, Metformin hydrochloride tablets label (Revised 07/03)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=99eb1a81-8472-4cfb-bad8-739636ab5bec",
-    "quote": "The usual starting dose of metformin hydrochloride tablets is 500 mg twice a day or 850 mg once a day, given with meals. Increase by 500 mg weekly or 850 mg every 2 weeks up to 2000 mg/day; maximum 2550 mg/day. Pediatric 10 years and older: 500 mg twice daily with meals, increase by 500 mg weekly to a maximum of 2000 mg/day. Contraindicated: renal disease (serum creatinine >=1.5 mg/dL males, >=1.4 mg/dL females), metabolic acidosis including diabetic ketoacidosis. Lactic acidosis risk: kidney or liver problems, heart failure, heavy alcohol, dehydration, contrast dye, surgery, age 80 or older without kidney testing. Hypoglycemia rare alone. Vitamin B12 subnormal in about 7%. Tablets 500, 850, 1000 mg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "The usual starting dose of metformin hydrochloride tablets is 500 mg twice a day or 850 mg once a day, given with meals. Increase by 500 mg weekly or 850 mg every 2 weeks up to 2000 mg/day; maximum 2550 mg/day. Pediatric 10 years and older: 500 mg twice daily with meals, increase by 500 mg weekly to a maximum of 2000 mg/day. Contraindicated: renal disease (serum creatinine >=1.5 mg/dL males, >=1.4 mg/dL females), metabolic acidosis including diabetic ketoacidosis. Lactic acidosis risk: kidney or liver problems, heart failure, heavy alcohol, dehydration, contrast dye, surgery, age 80 or older without kidney testing. Hypoglycemia rare alone. Vitamin B12 subnormal in about 7%. Tablets 500, 850, 1000 mg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -2273,12 +2338,12 @@
   ],
   "warnings": [
    "Take with meals; build up slowly to limit stomach upset (MSF).",
-   "LACTIC ACIDOSIS (rare, dangerous): more likely with dehydration, heavy alcohol, kidney or liver problems, heart failure, age 80+ (MSF, DailyMed). Writer adaptation: during vomiting, diarrhoea or dehydration no opened source gives a 'pause' rule - see NOTES GAP.",
+   "LACTIC ACIDOSIS (rare, dangerous): more likely with dehydration, heavy alcohol, kidney or liver problems, heart failure (MSF, DailyMed). DailyMed: 'should not be initiated in patients >=80 years of age' (label: unless kidney function is shown to be normal - not re-read by vetter A). Writer adaptation: during vomiting, diarrhoea or dehydration no opened source gives a 'pause' rule - see NOTES GAP.",
    "Stop before surgery or X-ray contrast; restart 48 hours later after checking kidneys (MSF, DailyMed).",
    "Moderate kidney problems: max 1 g a day (MSF).",
    "Low blood sugar is rare alone; more likely with insulin, sulfonylureas (glibenclamide), little food, alcohol (DailyMed).",
    "Long-term: vitamin B12 may fall (anaemia) (MSF, DailyMed).",
-   "Pregnancy: MSF 'insulin is the drug of choice' but metformin 'not contraindicated'; DailyMed 'should not be used during pregnancy unless clearly needed'. Breast-feeding: no contra-indication (MSF).",
+   "Pregnancy - sources differ: MSF 'insulin is the drug of choice' for type 2 diabetes in pregnancy, metformin 'not contra-indicated'; DailyMed 'should not be used during pregnancy unless clearly needed'. Neither says avoid; avoid_in_pregnancy false. Breast-feeding - sources differ: MSF 'no contra-indication'; DailyMed 'a decision should be made whether to discontinue nursing or to discontinue the drug'.",
    "Running out (no opened source gives a rationing rule): see NOTES GAP. Writer adaptation: diet and activity remain first-line (MSF 'when diet and lifestyle alone are insufficient')."
   ],
   "seek_help": [
@@ -2289,7 +2354,7 @@
    {
     "source": "DailyMed, Metformin hydrochloride tablets label (Revised 07/03)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=99eb1a81-8472-4cfb-bad8-739636ab5bec",
-    "quote": "The usual starting dose of metformin hydrochloride tablets is 500 mg twice a day or 850 mg once a day, given with meals. Increase by 500 mg weekly or 850 mg every 2 weeks up to 2000 mg/day; maximum 2550 mg/day. Pediatric 10 years and older: 500 mg twice daily with meals, increase by 500 mg weekly to a maximum of 2000 mg/day. Contraindicated: renal disease (serum creatinine >=1.5 mg/dL males, >=1.4 mg/dL females), metabolic acidosis including diabetic ketoacidosis. Lactic acidosis risk: kidney or liver problems, heart failure, heavy alcohol, dehydration, contrast dye, surgery, age 80 or older without kidney testing. Hypoglycemia rare alone. Vitamin B12 subnormal in about 7%. Tablets 500, 850, 1000 mg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text]",
+    "quote": "The usual starting dose of metformin hydrochloride tablets is 500 mg twice a day or 850 mg once a day, given with meals. Increase by 500 mg weekly or 850 mg every 2 weeks up to 2000 mg/day; maximum 2550 mg/day. Pediatric 10 years and older: 500 mg twice daily with meals, increase by 500 mg weekly to a maximum of 2000 mg/day. Contraindicated: renal disease (serum creatinine >=1.5 mg/dL males, >=1.4 mg/dL females), metabolic acidosis including diabetic ketoacidosis. Lactic acidosis risk: kidney or liver problems, heart failure, heavy alcohol, dehydration, contrast dye, surgery, age 80 or older without kidney testing. Hypoglycemia rare alone. Vitamin B12 subnormal in about 7%. Tablets 500, 850, 1000 mg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy]",
     "tier": 1,
     "date": "2026-12-17"
    }
