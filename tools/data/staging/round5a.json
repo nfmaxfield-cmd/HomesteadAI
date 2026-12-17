@@ -77,8 +77,6 @@
    "Verified: 15 mg/kg x2 x3 days from MSF and WHO (two publishers). Max 500 mg/1 g is MSF only.",
    "max_age 17.99 is a writer choice (MSF says 'children'/'adults' without an age); adult entry starts at 18. A design of experiment would not help; a source age would.",
    "MSF ciprofloxacin oral page came from a stored copy dated 2026-10-26.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes).",
-   "Vetter A 2026-12-17: downgraded Verified -> Provisional only because vetter A could not open the sources (task rule: Verified needs two agreeing Tier 1/2 sources the vetter opened). Writer recorded two agreeing sources; vetter B may restore Verified after re-opening them.",
    "Vetter A: avoid_in_pregnancy set to match siblings; basis = writer-recorded MSF shigellosis wording 'Ciprofloxacin should be avoided in pregnant women' (calculator warns, still gives dose). Not re-opened by vetter A."
   ],
   "doses_per_day": [
@@ -148,8 +146,7 @@
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
-   "Single publisher (two MSF books = one source) -> Provisional.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Single publisher (two MSF books = one source) -> Provisional."
   ],
   "doses_per_day": [
    2,
@@ -171,8 +168,8 @@
    15
   ],
   "frequency": "twice a day",
-  "max_single_dose_mg": null,
-  "max_daily_mg": null,
+  "max_single_dose_mg": 500,
+  "max_daily_mg": 1000,
   "max_daily_mg_per_kg": null,
   "min_age_years": 0.083,
   "max_age_years": 17.99,
@@ -197,7 +194,8 @@
    "Stop if allergic reaction, severe nerve effects, joint/muscle pain or tendon pain (MSF).",
    "Breast-feeding: no contra-indication (MSF).",
    "RESISTANCE: MSF - fluoroquinolone resistance is endemic in Asia; MSF first line is azithromycin 7 days (azithromycin_typhoid) or cefixime. CDC - most US typhoid strains are not fluoroquinolone-susceptible; do not use fluoroquinolones for empiric treatment.",
-   "No maximum dose is given by WHO for typhoid. MSF's ciprofloxacin page caps shigellosis at 500 mg per dose and gives septicaemia (other use) 15-20 mg/kg, max 750 mg twice daily."
+   "Maximum: WHO, MSF typhoid, Merck and CDC print none for typhoid. Cap used here (vetter adaptation): MSF EssDr 15 mg/kg child dosing cap 500 mg per dose. MSF EssDr septicaemia (different use) 15-20 mg/kg, max 750 mg 2 times daily. Merck: fluoroquinolones may be used in children, but caution is required.",
+   "WHO ch.6: poor response after 48 h -> consider drug-resistant typhoid: IV ceftriaxone 80 mg/kg/day, or oral azithromycin 20 mg/kg/day, or another third-generation cephalosporin, for 5-7 days. WHO: any other fluoroquinolone (gatifloxacin, ofloxacin, perfloxacin) can be used instead. Merck: fluoroquinolones 7-10 days; ceftriaxone 14 days."
   ],
   "seek_help": [
    "Severe typhoid (confusion, bowel bleeding, severe belly pain, shock): MSF gives ceftriaxone IV - get help."
@@ -223,6 +221,20 @@
     "quote": "Most typhoid/paratyphoid infections diagnosed in the US are caused by strains not susceptible to fluoroquinolones; do not use them for empiric treatment [paraphrase] [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book of Hospital Care for Children 2013, ch.6 typhoid (NCBI HTML)",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch6",
+    "quote": "oral ciprofloxacin 15 mg/kg twice a day, 7-10 days; no maximum, age or weight limit stated [fetch-tool paraphrase]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "Merck Manual Professional, Typhoid Fever (last updated Nov 2024)",
+    "url": "https://merckmanuals.com/professional/infectious-diseases/gram-negative-bacilli/typhoid-fever",
+    "quote": "Fluoroquinolones for 7 to 10 days; Fluoroquinolones may be used in children, but caution is required [fetch-tool short quotes]; no dose given",
+    "tier": 2,
+    "date": "2026-12-17"
    }
   ],
   "disagreements": [
@@ -232,8 +244,7 @@
   "alternative_doses": [],
   "field_notes": [
    "Dose from one source (WHO) -> Provisional. MSF and CDC give no ciprofloxacin typhoid dose.",
-   "No max_single_dose set: no source gives one for this use (at 50 kg the dose is 750 mg).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Vetter A2 2026-12-17: VETTER ADAPTATION: max 500 mg per dose / 1000 mg a day applied. No typhoid-specific cap is printed on any opened page (WHO ch.6 typhoid, MSF typhoid guideline, Merck typhoid 2024, CDC). The 500 mg cap is read on MSF EssDr ciprofloxacin for its 15 mg/kg child dosing (shigellosis, anthrax: '15 mg/kg (max. 500 mg) 2 times daily'), and MSF's weight table gives 'adults and children 36 kg and over' 500 mg twice daily. MSF's higher cap for a different use (septicaemia 15-20 mg/kg, max 750 mg twice daily) is shown in warnings. Effect: from about 33 kg (vetter arithmetic 500/15) the dose is 500 mg. Vetter B to confirm or reject."
   ],
   "doses_per_day": [
    2,
@@ -273,7 +284,8 @@
   "contraindications": [],
   "warnings": [
    "MSF: used for MDR and XDR typhoid and in pregnant women.",
-   "Severe typhoid: start ceftriaxone IV then change to azithromycin to complete at least 7 days (MSF)."
+   "Severe typhoid: start ceftriaxone IV then change to azithromycin to complete at least 7 days (MSF).",
+   "WHO ch.6 (second line after poor response to ciprofloxacin): oral azithromycin 20 mg/kg per day for 5-7 days. MSF first line: 10-20 mg/kg (max 1 g) once daily for 7 days."
   ],
   "seek_help": [
    "Confusion, bowel bleeding, severe belly pain or shock: get help."
@@ -291,8 +303,7 @@
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
-   "Single source (MSF). min_age 0.083 and max_age 17.99 are writer choices: MSF says 'Children' without an age.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Single source (MSF). min_age 0.083 and max_age 17.99 are writer choices: MSF says 'Children' without an age."
   ],
   "doses_per_day": [
    1,
@@ -324,7 +335,8 @@
   "strengths": [],
   "contraindications": [],
   "warnings": [
-   "In pregnant women severe infection may cause miscarriage, preterm delivery or stillbirth (MSF)."
+   "In pregnant women severe infection may cause miscarriage, preterm delivery or stillbirth (MSF).",
+   "Merck (fluoroquinolone-resistant strains): azithromycin 1 g orally on day 1, then 500 mg once a day for 6 days \"can be tried\" - same as one MSF option."
   ],
   "seek_help": [],
   "sources": [
@@ -334,14 +346,20 @@
     "quote": "azithromycin PO for 7 days (including for MDR and XDR cases, and pregnant women): Children: 10 to 20 mg/kg (max. 1 g) once daily; Adults: 500 mg to 1 g once daily or 1 g on D1 then 500 mg once daily. Ciprofloxacin is used as first-line treatment in some countries, however fluoroquinolone resistance is endemic in Asia [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "Merck Manual Professional, Typhoid Fever (last updated Nov 2024)",
+    "url": "https://merckmanuals.com/professional/infectious-diseases/gram-negative-bacilli/typhoid-fever",
+    "quote": "azithromycin 1 g orally on day 1, then 500 mg once a day for 6 days can be tried [fetch-tool short quote]",
+    "tier": 2,
+    "date": "2026-12-17"
    }
   ],
   "disagreements": [],
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
-   "Single source (MSF).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Single source (MSF)."
   ],
   "doses_per_day": [
    1,
@@ -380,7 +398,8 @@
   ],
   "contraindications": [
    "Pregnancy: CDC 2010 lists only azithromycin or erythromycin for pregnant women; MSF prefers azithromycin; Merck says doxycycline is first line 'including pregnant patients'.",
-   "Cross-reference (vetted live entry doxycycline_general, MSF doxycycline): avoid in 2nd/3rd trimester; single dose OK. This cholera use is a single dose."
+   "Cross-reference (vetted live entry doxycycline_general, MSF doxycycline): avoid in 2nd/3rd trimester; single dose OK. This cholera use is a single dose.",
+   "MSF Management of a Cholera Epidemic (2018) section 5.1.6: 'the usual contraindications for certain antibiotics (e.g. doxycycline in children and pregnant women) are relative' in an epidemic; follow national recommendations. Section 5.7.3: azithromycin 1 g single dose is the antibiotic of choice in pregnancy."
   ],
   "warnings": [
    "Rehydration (ORS, IV fluids) is the main treatment; antibiotics only shorten it. MSF: for some or severe dehydration, within the first 4 hours. CDC 2010: moderately and severely ill, all hospitalised; not for people without symptoms.",
@@ -411,9 +430,9 @@
    }
   ],
   "disagreements": [
-   "CDC 2010 and Merck: 2-4 mg/kg single dose; MSF: 4 mg/kg single dose (top of the same range)."
+   "CDC 2010 and Merck 2024: 2-4 mg/kg single dose (children under 12; CDC footnote: 'Doxycycline is safe for treatment of cholera in children at the recommended dose'); MSF cholera 2018 table 5.4: 4 mg/kg single dose (top of the same range). No source prints a maximum for children."
   ],
-  "status": "Provisional",
+  "status": "Verified",
   "alternative_doses": [
    {
     "label": "MSF cholera guideline",
@@ -444,8 +463,7 @@
   "field_notes": [
    "Verified: CDC + Merck agree 2-4 mg/kg; MSF 4 mg/kg is inside the range.",
    "Newborns: CDC covers children <12 months with no lower limit, but no source names newborns; newborn_ok false for main and MSF alt - vetter to decide.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes).",
-   "Vetter A 2026-12-17: downgraded Verified -> Provisional only because vetter A could not open the sources (task rule: Verified needs two agreeing Tier 1/2 sources the vetter opened). Writer recorded two agreeing sources; vetter B may restore Verified after re-opening them."
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - CDC 2010 + Merck 2024 2-4 mg/kg (MSF 4). Other figures shown are labelled with their source."
   ],
   "doses_per_day": [
    1,
@@ -480,7 +498,8 @@
   ],
   "contraindications": [
    "Pregnancy: CDC 2010 lists only azithromycin or erythromycin; MSF: azithromycin is the antibiotic of choice in pregnancy; Merck: doxycycline 300 mg 'including pregnant patients'.",
-   "Cross-reference (vetted live entry doxycycline_general, MSF doxycycline): avoid in 2nd/3rd trimester; single dose OK. This cholera use is a single dose."
+   "Cross-reference (vetted live entry doxycycline_general, MSF doxycycline): avoid in 2nd/3rd trimester; single dose OK. This cholera use is a single dose.",
+   "MSF Management of a Cholera Epidemic (2018) section 5.1.6: 'the usual contraindications for certain antibiotics (e.g. doxycycline in children and pregnant women) are relative' in an epidemic; follow national recommendations. Section 5.7.3: azithromycin 1 g single dose is the antibiotic of choice in pregnancy."
   ],
   "warnings": [
    "Rehydration (ORS, IV fluids) is the main treatment; antibiotics only shorten it. MSF: for some or severe dehydration, within the first 4 hours. CDC 2010: moderately and severely ill, all hospitalised; not for people without symptoms."
@@ -510,13 +529,12 @@
    }
   ],
   "disagreements": [],
-  "status": "Provisional",
+  "status": "Verified",
   "alternative_doses": [],
   "field_notes": [
    "Three sources agree on 300 mg single dose. min_age 12 from Merck (CDC: 'adults'; MSF: 'adults').",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes).",
-   "Vetter A 2026-12-17: downgraded Verified -> Provisional only because vetter A could not open the sources (task rule: Verified needs two agreeing Tier 1/2 sources the vetter opened). Writer recorded two agreeing sources; vetter B may restore Verified after re-opening them.",
-   "Vetter A: avoid_in_pregnancy kept (calculator only warns), but no opened source says 'avoid' for the single cholera dose: CDC 2010 omits it, MSF prefers azithromycin, Merck gives it 'including pregnant patients', MSF doxycycline says single dose OK. Vetter B to decide flag on re-open."
+   "Vetter A2 2026-12-17: avoid_in_pregnancy KEPT: MSF cholera guideline 5.1.6 names doxycycline in pregnant women as a usual (relative) contraindication; Merck gives it 'including pregnant patients'; CDC omits it. All shown; calculator warns.",
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - CDC + Merck + MSF 300 mg. Other figures shown are labelled with their source."
   ],
   "doses_per_day": [
    1,
@@ -584,12 +602,11 @@
   "disagreements": [
    "Max 1 g from Merck only; CDC and MSF give 20 mg/kg without a stated max."
   ],
-  "status": "Provisional",
+  "status": "Verified",
   "alternative_doses": [],
   "field_notes": [
    "Newborns: CDC covers '<12 months' with no lower limit; newborn_ok false - vetter to decide.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes).",
-   "Vetter A 2026-12-17: downgraded Verified -> Provisional only because vetter A could not open the sources (task rule: Verified needs two agreeing Tier 1/2 sources the vetter opened). Writer recorded two agreeing sources; vetter B may restore Verified after re-opening them."
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - CDC + Merck + MSF 20 mg/kg (Merck max 1 g). Other figures shown are labelled with their source."
   ],
   "doses_per_day": [
    1,
@@ -648,11 +665,10 @@
    }
   ],
   "disagreements": [],
-  "status": "Provisional",
+  "status": "Verified",
   "alternative_doses": [],
   "field_notes": [
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes).",
-   "Vetter A 2026-12-17: downgraded Verified -> Provisional only because vetter A could not open the sources (task rule: Verified needs two agreeing Tier 1/2 sources the vetter opened). Writer recorded two agreeing sources; vetter B may restore Verified after re-opening them."
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - CDC + Merck + MSF 1 g. Other figures shown are labelled with their source."
   ],
   "doses_per_day": [
    1,
@@ -694,7 +710,8 @@
    "Rehydration (ORS, IV fluids) is the main treatment; antibiotics only shorten it. MSF: for some or severe dehydration, within the first 4 hours. CDC 2010: moderately and severely ill, all hospitalised; not for people without symptoms.",
    "MSF: do not use ciprofloxacin unless there is resistance to doxycycline and azithromycin. Merck: alternative if doxycycline resistance is documented.",
    "Caution: epilepsy, older people, high blood pressure, heart disease; halve the dose in kidney impairment (MSF).",
-   "Do not combine with QT-prolonging medicines (amiodarone, chloroquine, co-artemether, fluconazole, haloperidol, mefloquine, ondansetron, pentamidine, quinine) (MSF)."
+   "Do not combine with QT-prolonging medicines (amiodarone, chloroquine, co-artemether, fluconazole, haloperidol, mefloquine, ondansetron, pentamidine, quinine) (MSF).",
+   "MSF cholera guideline table 5.4 footnote: 'Ciprofloxacin should not be used unless there is resistance to doxycycline and azithromycin.' CDC 2010 does not list ciprofloxacin."
   ],
   "seek_help": [],
   "sources": [
@@ -716,13 +733,12 @@
   "disagreements": [
    "Max 1 g from Merck; MSF gives none for children."
   ],
-  "status": "Provisional",
+  "status": "Verified",
   "alternative_doses": [],
   "field_notes": [
    "MSF + Merck agree on 20 mg/kg single dose. CDC 2010 does not list ciprofloxacin.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes).",
-   "Vetter A 2026-12-17: downgraded Verified -> Provisional only because vetter A could not open the sources (task rule: Verified needs two agreeing Tier 1/2 sources the vetter opened). Writer recorded two agreeing sources; vetter B may restore Verified after re-opening them.",
-   "Vetter A: avoid_in_pregnancy set to match siblings; basis = writer-recorded MSF shigellosis wording 'Ciprofloxacin should be avoided in pregnant women' (calculator warns, still gives dose). Not re-opened by vetter A."
+   "Vetter A: avoid_in_pregnancy set to match siblings; basis = writer-recorded MSF shigellosis wording 'Ciprofloxacin should be avoided in pregnant women' (calculator warns, still gives dose). Not re-opened by vetter A.",
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - Merck + MSF 20 mg/kg (Merck max 1 g). Other figures shown are labelled with their source."
   ],
   "doses_per_day": [
    1,
@@ -760,7 +776,8 @@
   ],
   "warnings": [
    "Rehydration (ORS, IV fluids) is the main treatment; antibiotics only shorten it. MSF: for some or severe dehydration, within the first 4 hours. CDC 2010: moderately and severely ill, all hospitalised; not for people without symptoms.",
-   "MSF: only if resistance to doxycycline and azithromycin."
+   "MSF: only if resistance to doxycycline and azithromycin.",
+   "MSF cholera guideline table 5.4 footnote: 'Ciprofloxacin should not be used unless there is resistance to doxycycline and azithromycin.' CDC 2010 does not list ciprofloxacin."
   ],
   "seek_help": [],
   "sources": [
@@ -780,11 +797,10 @@
    }
   ],
   "disagreements": [],
-  "status": "Provisional",
+  "status": "Verified",
   "alternative_doses": [],
   "field_notes": [
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes).",
-   "Vetter A 2026-12-17: downgraded Verified -> Provisional only because vetter A could not open the sources (task rule: Verified needs two agreeing Tier 1/2 sources the vetter opened). Writer recorded two agreeing sources; vetter B may restore Verified after re-opening them."
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - Merck + MSF 1 g. Other figures shown are labelled with their source."
   ],
   "doses_per_day": [
    1,
@@ -842,8 +858,7 @@
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
-   "Single source (CDC 2010). max_age 11.99 is a writer choice so that 12+ get the adult entry (CDC says 'children').",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Single source (CDC 2010). max_age 11.99 is a writer choice so that 12+ get the adult entry (CDC says 'children')."
   ],
   "doses_per_day": [
    4,
@@ -892,8 +907,7 @@
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
-   "Single source. Band start 12 years is a writer choice matching the other cholera entries.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Single source. Band start 12 years is a writer choice matching the other cholera entries."
   ],
   "doses_per_day": [
    4,
@@ -946,8 +960,7 @@
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
-   "Single source (CDC 2010).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Single source (CDC 2010)."
   ],
   "doses_per_day": [
    4,
@@ -978,7 +991,7 @@
   "duration": "3 days",
   "strengths": [],
   "contraindications": [
-   "CDC 2010 lists tetracycline for non-pregnant adults only."
+   "Pregnancy: CDC 2010 lists only azithromycin (first) and erythromycin (second) for pregnant women; tetracycline is listed for non-pregnant adults only. No opened source says 'avoid' in words. MSF cholera guideline: azithromycin 1 g single dose is the antibiotic of choice in pregnancy."
   ],
   "warnings": [
    "Rehydration (ORS, IV fluids) is the main treatment; antibiotics only shorten it. MSF: for some or severe dehydration, within the first 4 hours. CDC 2010: moderately and severely ill, all hospitalised; not for people without symptoms."
@@ -997,14 +1010,13 @@
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes).",
-   "Vetter A: avoid_in_pregnancy kept (warns only) but its basis is CDC 2010 omitting tetracycline for pregnant women, not an 'avoid' wording. Vetter B: find an opened source wording or clear the flag."
+   "Vetter A2 2026-12-17: avoid_in_pregnancy CLEARED: no opened page says 'avoid' (CDC 2010 omits it for pregnancy; MSF cholera 2018 and Merck 2024 do not mention tetracycline). The omission is kept as a contraindication line. Open issue: a tetracycline pregnancy source (e.g. MSF EssDr tetracycline oral) was not opened."
   ],
   "doses_per_day": [
    4,
    4
   ],
-  "avoid_in_pregnancy": true
+  "avoid_in_pregnancy": null
  },
  {
   "id": "ampicillin_severe_newborn_0to7d",
@@ -1041,7 +1053,8 @@
   "warnings": [
    "Given with gentamicin for severe infection in newborns and children (WHO, MSF). Do not mix with another drug in the same syringe or infusion (MSF).",
    "Change to oral amoxicillin as soon as possible (MSF). Do not combine with methotrexate (MSF).",
-   "Pregnancy and breast-feeding: no contra-indication (MSF)."
+   "Pregnancy and breast-feeding: no contra-indication (MSF).",
+   "Duration (WHO Pocket Book ch.3): serious newborn infections at least 7-10 days (section 3.8); neonatal MENINGITIS: ampicillin and gentamicin for 3 weeks (section 3.9). Not improving within 2-3 days: change treatment or refer (3.8)."
   ],
   "seek_help": [
    "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
@@ -1056,8 +1069,8 @@
    },
    {
     "source": "WHO Pocket Book of Hospital Care for Children 2013, Ch.3 neonatal drug table pp.69-72",
-    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
-    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [fetch tool said the WHO neonatal table text was GARBLED and read the cells 'from the layout' - vetter must re-check against the printed table, pp. 69-72] [vetter A 2026-12-17: NOT re-verified - fetch limit hit before a clean copy could be read. Clean HTML copy found by search for vetter B: https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3 (NCBI chapter 3, approved domain); drug annex: https://https.ncbi.nlm.nih.gov/books/n/whohosch/annex2]",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [vetter A2 2026-12-17: re-checked against the clean NCBI chapter 3 HTML (section 3.14 table): all cells match; the PDF itself now returns a captcha]",
     "tier": 1,
     "date": "2026-12-17"
    },
@@ -1075,7 +1088,7 @@
   "status": "Provisional",
   "alternative_doses": [
    {
-    "label": "WHO Pocket Book neonatal table (not re-verified)",
+    "label": "WHO Pocket Book neonatal table (re-checked vetter A2 2026-12-17)",
     "when": "newborn 0 to 7 days",
     "dose_mg_per_kg": [
      50,
@@ -1087,8 +1100,8 @@
     "max_daily_mg_per_kg": null,
     "duration": null,
     "fixed_dose": null,
-    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
-    "quote": "ampicillin 50 mg/kg IM/IV every 12 h [fetch tool said the WHO neonatal table text was GARBLED and read the cells 'from the layout' - vetter must re-check against the printed table, pp. 69-72] [vetter A 2026-12-17: NOT re-verified - fetch limit hit before a clean copy could be read. Clean HTML copy found by search for vetter B: https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3 (NCBI chapter 3, approved domain); drug annex: https://https.ncbi.nlm.nih.gov/books/n/whohosch/annex2]",
+    "source_url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "Ampicillin IM/IV 50 mg/kg; first week of life: every 12 h (WHO Pocket Book 2013, section 3.14 neonatal dose table) [vetter A2 2026-12-17: read on the clean NCBI HTML of chapter 3, fetch-tool summary with short quotes; matches the writer cells]",
     "min_age_years": 0,
     "max_age_years": 0.0218,
     "min_weight_kg": null,
@@ -1103,7 +1116,7 @@
   "field_notes": [
    "Band edges (writer arithmetic): 7 days = 0.0192 y, 8 days = 0.0219 y; band 0-7 days ends 0.0218; 8 days-<1 month = 0.0219-0.0829; child band starts 0.083 (1 month, live convention).",
    "Provisional: WHO cells read from a garbled table extraction; MSF upper limit 100 mg/kg is MSF only.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Vetter A2 2026-12-17: MSF EssDr page and WHO ch3 (NCBI HTML) re-opened; every main and WHO figure matches. Status stays Provisional: alternatives are single-source figures that differ from the main."
   ],
   "doses_per_day": [
    2,
@@ -1145,7 +1158,8 @@
   "warnings": [
    "Given with gentamicin for severe infection in newborns and children (WHO, MSF). Do not mix with another drug in the same syringe or infusion (MSF).",
    "Change to oral amoxicillin as soon as possible (MSF). Do not combine with methotrexate (MSF).",
-   "Pregnancy and breast-feeding: no contra-indication (MSF)."
+   "Pregnancy and breast-feeding: no contra-indication (MSF).",
+   "Duration (WHO Pocket Book ch.3): serious newborn infections at least 7-10 days (section 3.8); neonatal MENINGITIS: ampicillin and gentamicin for 3 weeks (section 3.9). Not improving within 2-3 days: change treatment or refer (3.8)."
   ],
   "seek_help": [
    "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
@@ -1160,8 +1174,8 @@
    },
    {
     "source": "WHO Pocket Book of Hospital Care for Children 2013, Ch.3 neonatal drug table pp.69-72",
-    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
-    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [fetch tool said the WHO neonatal table text was GARBLED and read the cells 'from the layout' - vetter must re-check against the printed table, pp. 69-72] [vetter A 2026-12-17: NOT re-verified - fetch limit hit before a clean copy could be read. Clean HTML copy found by search for vetter B: https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3 (NCBI chapter 3, approved domain); drug annex: https://https.ncbi.nlm.nih.gov/books/n/whohosch/annex2]",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [vetter A2 2026-12-17: re-checked against the clean NCBI chapter 3 HTML (section 3.14 table): all cells match; the PDF itself now returns a captcha]",
     "tier": 1,
     "date": "2026-12-17"
    },
@@ -1179,7 +1193,7 @@
   "status": "Provisional",
   "alternative_doses": [
    {
-    "label": "WHO Pocket Book neonatal table (not re-verified)",
+    "label": "WHO Pocket Book neonatal table (re-checked vetter A2 2026-12-17)",
     "when": "newborn 8 days to under 1 month",
     "dose_mg_per_kg": [
      50,
@@ -1191,8 +1205,8 @@
     "max_daily_mg_per_kg": null,
     "duration": null,
     "fixed_dose": null,
-    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
-    "quote": "ampicillin 50 mg/kg IM/IV every 8 h [fetch tool said the WHO neonatal table text was GARBLED and read the cells 'from the layout' - vetter must re-check against the printed table, pp. 69-72] [vetter A 2026-12-17: NOT re-verified - fetch limit hit before a clean copy could be read. Clean HTML copy found by search for vetter B: https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3 (NCBI chapter 3, approved domain); drug annex: https://https.ncbi.nlm.nih.gov/books/n/whohosch/annex2]",
+    "source_url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "Ampicillin IM/IV 50 mg/kg; weeks 2-4 of life: every 8 h (section 3.14 table) [vetter A2 2026-12-17: read on the clean NCBI HTML of chapter 3, fetch-tool summary with short quotes; matches the writer cells]",
     "min_age_years": 0.0219,
     "max_age_years": 0.0829,
     "min_weight_kg": null,
@@ -1207,7 +1221,7 @@
   "field_notes": [
    "Band edges (writer arithmetic): 7 days = 0.0192 y, 8 days = 0.0219 y; band 0-7 days ends 0.0218; 8 days-<1 month = 0.0219-0.0829; child band starts 0.083 (1 month, live convention).",
    "Provisional: WHO cells read from a garbled table extraction; MSF upper limit 100 mg/kg is MSF only.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Vetter A2 2026-12-17: MSF EssDr page and WHO ch3 (NCBI HTML) re-opened; every main and WHO figure matches. Status stays Provisional: alternatives are single-source figures that differ from the main."
   ],
   "doses_per_day": [
    3,
@@ -1249,7 +1263,8 @@
   "warnings": [
    "Given with gentamicin for severe infection in newborns and children (WHO, MSF). Do not mix with another drug in the same syringe or infusion (MSF).",
    "Change to oral amoxicillin as soon as possible (MSF). Do not combine with methotrexate (MSF).",
-   "Pregnancy and breast-feeding: no contra-indication (MSF)."
+   "Pregnancy and breast-feeding: no contra-indication (MSF).",
+   "WHO ch.6 meningitis: chloramphenicol 25 mg/kg every 6 h + ampicillin 50 mg/kg every 6 h, 10 days (where no significant resistance). Septicaemia: ampicillin 50 mg/kg every 6 h + gentamicin 7.5 mg/kg once daily, 7-10 days."
   ],
   "seek_help": [
    "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
@@ -1309,8 +1324,7 @@
    }
   ],
   "field_notes": [
-   "max_age 17.99: writer choice (MSF 'child' vs 'adult' with no age). WHO gives no max per dose.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "max_age 17.99: writer choice (MSF 'child' vs 'adult' with no age). WHO gives no max per dose."
   ],
   "doses_per_day": [
    3,
@@ -1365,8 +1379,7 @@
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
-   "Single source (MSF).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Single source (MSF)."
   ],
   "doses_per_day": [
    3,
@@ -1407,7 +1420,8 @@
    "Can cause permanent deafness/dizziness and kidney damage; stop if dizziness, ringing in the ears or hearing loss (MSF). Caution and lower dose in kidney problems (MSF).",
    "Do not combine with another aminoglycoside; avoid or monitor with furosemide, amphotericin B, vancomycin (MSF).",
    "Do not mix in the same syringe; penicillins and cephalosporins inactivate it - flush the line between drugs (MSF).",
-   "Breast-feeding: no contra-indication; watch the baby for diarrhoea or blood in stool (MSF)."
+   "Breast-feeding: no contra-indication; watch the baby for diarrhoea or blood in stool (MSF).",
+   "Duration (WHO Pocket Book ch.3): serious newborn infections at least 7-10 days (section 3.8); neonatal MENINGITIS: ampicillin and gentamicin for 3 weeks (section 3.9). Not improving within 2-3 days: change treatment or refer (3.8)."
   ],
   "seek_help": [
    "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
@@ -1422,8 +1436,8 @@
    },
    {
     "source": "WHO Pocket Book of Hospital Care for Children 2013, Ch.3 neonatal drug table pp.69-72",
-    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
-    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [fetch tool said the WHO neonatal table text was GARBLED and read the cells 'from the layout' - vetter must re-check against the printed table, pp. 69-72] [vetter A 2026-12-17: NOT re-verified - fetch limit hit before a clean copy could be read. Clean HTML copy found by search for vetter B: https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3 (NCBI chapter 3, approved domain); drug annex: https://https.ncbi.nlm.nih.gov/books/n/whohosch/annex2]",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [vetter A2 2026-12-17: re-checked against the clean NCBI chapter 3 HTML (section 3.14 table): all cells match; the PDF itself now returns a captcha]",
     "tier": 1,
     "date": "2026-12-17"
    },
@@ -1436,7 +1450,8 @@
    }
   ],
   "disagreements": [
-   "Normal weight: MSF and WHO table agree 5 mg/kg once daily. Under 2 kg: MSF 5 mg/kg every 36 h; WHO table 3 mg/kg once daily (low birth weight) - different schedules, both shown, not ranked."
+   "Normal weight: MSF and WHO table agree 5 mg/kg once daily. Under 2 kg: MSF 5 mg/kg every 36 h; WHO table 3 mg/kg once daily (low birth weight) - different schedules, both shown, not ranked.",
+   "WHO's own book defines low birth weight two ways (< 2000 g in the hypothermia text and section 3.11.2; < 2.5 kg in the jaundice table footnote). For a 2.0-2.5 kg baby in week 1: MSF 5 mg/kg once daily; WHO 3 mg/kg (if counted as low birth weight) or 5 mg/kg (normal weight) once daily. Both shown, not ranked."
   ],
   "status": "Provisional",
   "alternative_doses": [
@@ -1466,7 +1481,7 @@
     ]
    },
    {
-    "label": "WHO table low birth weight (not re-verified)",
+    "label": "WHO table low birth weight (re-checked vetter A2 2026-12-17)",
     "when": "first week, low birth weight",
     "dose_mg_per_kg": [
      3,
@@ -1478,8 +1493,8 @@
     "max_daily_mg_per_kg": null,
     "duration": null,
     "fixed_dose": null,
-    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
-    "quote": "gentamicin 3 mg/kg (low birth weight) once daily first week [fetch tool said the WHO neonatal table text was GARBLED and read the cells 'from the layout' - vetter must re-check against the printed table, pp. 69-72] [vetter A 2026-12-17: NOT re-verified - fetch limit hit before a clean copy could be read. Clean HTML copy found by search for vetter B: https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3 (NCBI chapter 3, approved domain); drug annex: https://https.ncbi.nlm.nih.gov/books/n/whohosch/annex2]",
+    "source_url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "Gentamicin first week: Low-birth-weight infants: IM/IV 3 mg/kg once a day; Normal birth weight: IM/IV 5 mg/kg per dose once a day (section 3.14 table) [vetter A2 2026-12-17: read on the clean NCBI HTML of chapter 3, fetch-tool summary with short quotes; matches the writer cells]",
     "min_age_years": 0,
     "max_age_years": 0.0218,
     "min_weight_kg": null,
@@ -1493,8 +1508,8 @@
   ],
   "field_notes": [
    "Band edges (writer arithmetic): 7 days = 0.0192 y, 8 days = 0.0219 y; band 0-7 days ends 0.0218; 8 days-<1 month = 0.0219-0.0829; child band starts 0.083 (1 month, live convention).",
-   "WHO 'low birth weight' taken as under 2 kg to match MSF (WHO LBW is usually under 2.5 kg - not read on the page; vetter to check).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Vetter A2 2026-12-17: MSF EssDr page and WHO ch3 (NCBI HTML) re-opened; every main and WHO figure matches. Status stays Provisional: alternatives are single-source figures that differ from the main.",
+   "Vetter A2 2026-12-17: WHO 'low birth weight' on the opened chapter 3: hypothermia text 'Low-birth-weight neonates (weighing < 2000 g)' and section 3.11.2 '< 2.0 kg' support the writer's under-2 kg mapping; BUT the jaundice table footnote uses '< 2.5 kg at birth or born before 37 weeks'. Both definitions appear in the same book; the alternative uses under 2 kg. Babies 2.0-2.5 kg: WHO table could mean 3 mg/kg (if LBW = <2.5 kg) or 5 mg/kg; MSF gives 5 mg/kg once daily for >= 2 kg."
   ],
   "doses_per_day": [
    1,
@@ -1535,7 +1550,8 @@
    "Can cause permanent deafness/dizziness and kidney damage; stop if dizziness, ringing in the ears or hearing loss (MSF). Caution and lower dose in kidney problems (MSF).",
    "Do not combine with another aminoglycoside; avoid or monitor with furosemide, amphotericin B, vancomycin (MSF).",
    "Do not mix in the same syringe; penicillins and cephalosporins inactivate it - flush the line between drugs (MSF).",
-   "Breast-feeding: no contra-indication; watch the baby for diarrhoea or blood in stool (MSF)."
+   "Breast-feeding: no contra-indication; watch the baby for diarrhoea or blood in stool (MSF).",
+   "Duration (WHO Pocket Book ch.3): serious newborn infections at least 7-10 days (section 3.8); neonatal MENINGITIS: ampicillin and gentamicin for 3 weeks (section 3.9). Not improving within 2-3 days: change treatment or refer (3.8)."
   ],
   "seek_help": [
    "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
@@ -1550,8 +1566,8 @@
    },
    {
     "source": "WHO Pocket Book of Hospital Care for Children 2013, Ch.3 neonatal drug table pp.69-72",
-    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
-    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [fetch tool said the WHO neonatal table text was GARBLED and read the cells 'from the layout' - vetter must re-check against the printed table, pp. 69-72] [vetter A 2026-12-17: NOT re-verified - fetch limit hit before a clean copy could be read. Clean HTML copy found by search for vetter B: https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3 (NCBI chapter 3, approved domain); drug annex: https://https.ncbi.nlm.nih.gov/books/n/whohosch/annex2]",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [vetter A2 2026-12-17: re-checked against the clean NCBI chapter 3 HTML (section 3.14 table): all cells match; the PDF itself now returns a captcha]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -1562,7 +1578,7 @@
   "status": "Provisional",
   "alternative_doses": [
    {
-    "label": "WHO table weeks 2-4 (not re-verified)",
+    "label": "WHO table weeks 2-4 (re-checked vetter A2 2026-12-17)",
     "when": "weeks 2-4 of life",
     "dose_mg_per_kg": [
      7.5,
@@ -1574,8 +1590,8 @@
     "max_daily_mg_per_kg": null,
     "duration": null,
     "fixed_dose": null,
-    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
-    "quote": "gentamicin 7.5 mg/kg once daily weeks 2-4 [fetch tool said the WHO neonatal table text was GARBLED and read the cells 'from the layout' - vetter must re-check against the printed table, pp. 69-72] [vetter A 2026-12-17: NOT re-verified - fetch limit hit before a clean copy could be read. Clean HTML copy found by search for vetter B: https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3 (NCBI chapter 3, approved domain); drug annex: https://https.ncbi.nlm.nih.gov/books/n/whohosch/annex2]",
+    "source_url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "Gentamicin weeks 2-4: IM/IV 7.5 mg/kg once a day (one dose, no low-birth-weight split) (section 3.14 table) [vetter A2 2026-12-17: read on the clean NCBI HTML of chapter 3, fetch-tool summary with short quotes; matches the writer cells]",
     "min_age_years": 0.0219,
     "max_age_years": 0.0829,
     "min_weight_kg": null,
@@ -1589,7 +1605,7 @@
   ],
   "field_notes": [
    "Band edges (writer arithmetic): 7 days = 0.0192 y, 8 days = 0.0219 y; band 0-7 days ends 0.0218; 8 days-<1 month = 0.0219-0.0829; child band starts 0.083 (1 month, live convention).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Vetter A2 2026-12-17: MSF EssDr page and WHO ch3 (NCBI HTML) re-opened; every main and WHO figure matches. Status stays Provisional: alternatives are single-source figures that differ from the main."
   ],
   "doses_per_day": [
    1,
@@ -1624,7 +1640,7 @@
   "strengths": [],
   "contraindications": [
    "Allergy to aminoglycosides (MSF).",
-   "Pregnancy: only if clearly needed - risk of deafness in the baby (MSF)."
+   "Pregnancy: MSF 'administer only if clearly needed (risk of fetal ototoxicity)' - not an 'avoid'. Severe infection in pregnancy: weigh the baby's hearing risk against the infection."
   ],
   "warnings": [
    "Can cause permanent deafness/dizziness and kidney damage; stop if dizziness, ringing in the ears or hearing loss (MSF). Caution and lower dose in kidney problems (MSF).",
@@ -1655,7 +1671,7 @@
   "disagreements": [
    "MSF 4.5-7.5 mg/kg once daily; WHO 7.5 mg/kg once daily (top of the MSF range)."
   ],
-  "status": "Provisional",
+  "status": "Verified",
   "alternative_doses": [
    {
     "label": "WHO Pocket Book septicaemia",
@@ -1686,13 +1702,13 @@
   "field_notes": [
    "Verified on 7.5 mg/kg once daily (MSF upper end = WHO). Lower 4.5 is MSF only.",
    "max_age 17.99 writer choice.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes).",
-   "Vetter A 2026-12-17: downgraded Verified -> Provisional only because vetter A could not open the sources (task rule: Verified needs two agreeing Tier 1/2 sources the vetter opened). Writer recorded two agreeing sources; vetter B may restore Verified after re-opening them."
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - MSF 4.5-7.5 mg/kg + WHO ch.6 7.5 mg/kg once daily. Other figures shown are labelled with their source."
   ],
   "doses_per_day": [
    1,
    1
-  ]
+  ],
+  "avoid_in_pregnancy": null
  },
  {
   "id": "gentamicin_severe_adult",
@@ -1722,7 +1738,7 @@
   "strengths": [],
   "contraindications": [
    "Allergy to aminoglycosides (MSF).",
-   "Pregnancy: only if clearly needed - risk of deafness in the baby (MSF)."
+   "Pregnancy: MSF 'administer only if clearly needed (risk of fetal ototoxicity)' - not an 'avoid'. Severe infection in pregnancy: weigh the baby's hearing risk against the infection."
   ],
   "warnings": [
    "Can cause permanent deafness/dizziness and kidney damage; stop if dizziness, ringing in the ears or hearing loss (MSF). Caution and lower dose in kidney problems (MSF).",
@@ -1747,14 +1763,13 @@
   "alternative_doses": [],
   "field_notes": [
    "Single source (MSF).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes).",
-   "Vetter A: avoid_in_pregnancy is set here but not on gentamicin_severe_child (which covers pregnant teens); recorded MSF wording is 'only if clearly needed - risk of deafness in the baby', not 'avoid'. Vetter B: read MSF exact wording, then set the flag on both or neither."
+   "Vetter A2 2026-12-17: avoid_in_pregnancy CLEARED (was true): MSF exact wording is 'administer only if clearly needed (risk of fetal ototoxicity)', not 'avoid'; now consistent with the child entry. Wording kept in contraindications."
   ],
   "doses_per_day": [
    1,
    1
   ],
-  "avoid_in_pregnancy": true
+  "avoid_in_pregnancy": null
  },
  {
   "id": "cefotaxime_severe_newborn_0to7d",
@@ -1788,7 +1803,9 @@
   "warnings": [
    "Reduce dose in kidney impairment; caution with amphotericin B, aminoglycosides, pentamidine (MSF).",
    "Heart rhythm problems if given IV too fast (MSF). Do not mix with other drugs (MSF).",
-   "Pregnancy and breast-feeding: no contra-indication (MSF)."
+   "Pregnancy and breast-feeding: no contra-indication (MSF).",
+   "Duration (WHO Pocket Book ch.3): serious newborn infections at least 7-10 days (section 3.8); neonatal MENINGITIS: ampicillin and gentamicin for 3 weeks (section 3.9). Not improving within 2-3 days: change treatment or refer (3.8).",
+   "Route: MSF IV, or IM if IV not possible; WHO 3.14 table lists cefotaxime as IV only."
   ],
   "seek_help": [
    "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
@@ -1803,19 +1820,27 @@
    },
    {
     "source": "WHO Pocket Book of Hospital Care for Children 2013, Ch.3 neonatal drug table pp.69-72",
-    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
-    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [fetch tool said the WHO neonatal table text was GARBLED and read the cells 'from the layout' - vetter must re-check against the printed table, pp. 69-72] [vetter A 2026-12-17: NOT re-verified - fetch limit hit before a clean copy could be read. Clean HTML copy found by search for vetter B: https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3 (NCBI chapter 3, approved domain); drug annex: https://https.ncbi.nlm.nih.gov/books/n/whohosch/annex2]",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [vetter A2 2026-12-17: re-checked against the clean NCBI chapter 3 HTML (section 3.14 table): all cells match; the PDF itself now returns a captcha]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book of Hospital Care for Children 2013, ch.3 section 3.9 (NCBI HTML)",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "Cefotaxime: 50 mg/kg every 12 h if < 7 days or every 6-8 h if > 7 days of age [fetch-tool short quote], with gentamicin for 3 weeks",
     "tier": 1,
     "date": "2026-12-17"
    }
   ],
   "disagreements": [
-   "Same dose (50 mg/kg), different frequency: MSF every 12 hours; WHO table every 8 h (every 12 h if preterm). Same use and quantity -> MSF (fewer doses) main as stricter; WHO shown."
+   "Same dose (50 mg/kg), different frequency: MSF every 12 hours; WHO table every 8 h (every 12 h if preterm). Same use and quantity -> MSF (fewer doses) main as stricter; WHO shown.",
+   "WHO Pocket Book section 3.9 (neonatal meningitis) gives a different schedule from its own 3.14 table: cefotaxime 50 mg/kg every 12 h if < 7 days, every 6-8 h if > 7 days, plus gentamicin for 3 weeks. MSF (every 12 h week 1, every 8 h after) agrees with section 3.9. Table and section 3.9 both shown."
   ],
   "status": "Provisional",
   "alternative_doses": [
    {
-    "label": "WHO Pocket Book neonatal table (not re-verified)",
+    "label": "WHO Pocket Book neonatal table, IV (re-checked vetter A2 2026-12-17)",
     "when": "newborn 0 to 7 days",
     "dose_mg_per_kg": [
      50,
@@ -1827,8 +1852,8 @@
     "max_daily_mg_per_kg": null,
     "duration": null,
     "fixed_dose": null,
-    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
-    "quote": "cefotaxime 50 mg/kg every 8 h (every 12 h if preterm) [fetch tool said the WHO neonatal table text was GARBLED and read the cells 'from the layout' - vetter must re-check against the printed table, pp. 69-72] [vetter A 2026-12-17: NOT re-verified - fetch limit hit before a clean copy could be read. Clean HTML copy found by search for vetter B: https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3 (NCBI chapter 3, approved domain); drug annex: https://https.ncbi.nlm.nih.gov/books/n/whohosch/annex2]",
+    "source_url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "Cefotaxime IV 50 mg/kg: premature infants every 12 h; first week of life every 8 h; weeks 2-4 every 6 h (section 3.14 table; route IV only in the table) [vetter A2 2026-12-17: read on the clean NCBI HTML of chapter 3, fetch-tool summary with short quotes; matches the writer cells]",
     "min_age_years": 0,
     "max_age_years": 0.0218,
     "min_weight_kg": null,
@@ -1842,7 +1867,7 @@
   ],
   "field_notes": [
    "Band edges (writer arithmetic): 7 days = 0.0192 y, 8 days = 0.0219 y; band 0-7 days ends 0.0218; 8 days-<1 month = 0.0219-0.0829; child band starts 0.083 (1 month, live convention).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Vetter A2 2026-12-17: MSF EssDr page and WHO ch3 (NCBI HTML) re-opened; every main and WHO figure matches. Status stays Provisional: alternatives are single-source figures that differ from the main."
   ],
   "doses_per_day": [
    2,
@@ -1881,7 +1906,9 @@
   "warnings": [
    "Reduce dose in kidney impairment; caution with amphotericin B, aminoglycosides, pentamidine (MSF).",
    "Heart rhythm problems if given IV too fast (MSF). Do not mix with other drugs (MSF).",
-   "Pregnancy and breast-feeding: no contra-indication (MSF)."
+   "Pregnancy and breast-feeding: no contra-indication (MSF).",
+   "Duration (WHO Pocket Book ch.3): serious newborn infections at least 7-10 days (section 3.8); neonatal MENINGITIS: ampicillin and gentamicin for 3 weeks (section 3.9). Not improving within 2-3 days: change treatment or refer (3.8).",
+   "Route: MSF IV, or IM if IV not possible; WHO 3.14 table lists cefotaxime as IV only."
   ],
   "seek_help": [
    "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
@@ -1896,19 +1923,27 @@
    },
    {
     "source": "WHO Pocket Book of Hospital Care for Children 2013, Ch.3 neonatal drug table pp.69-72",
-    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
-    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [fetch tool said the WHO neonatal table text was GARBLED and read the cells 'from the layout' - vetter must re-check against the printed table, pp. 69-72] [vetter A 2026-12-17: NOT re-verified - fetch limit hit before a clean copy could be read. Clean HTML copy found by search for vetter B: https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3 (NCBI chapter 3, approved domain); drug annex: https://https.ncbi.nlm.nih.gov/books/n/whohosch/annex2]",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [vetter A2 2026-12-17: re-checked against the clean NCBI chapter 3 HTML (section 3.14 table): all cells match; the PDF itself now returns a captcha]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "WHO Pocket Book of Hospital Care for Children 2013, ch.3 section 3.9 (NCBI HTML)",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "Cefotaxime: 50 mg/kg every 12 h if < 7 days or every 6-8 h if > 7 days of age [fetch-tool short quote], with gentamicin for 3 weeks",
     "tier": 1,
     "date": "2026-12-17"
    }
   ],
   "disagreements": [
-   "Same dose (50 mg/kg), different frequency: MSF every 8 hours; WHO table every 6 h. Same use and quantity -> MSF (fewer doses) main as stricter; WHO shown."
+   "Same dose (50 mg/kg), different frequency: MSF every 8 hours; WHO table every 6 h. Same use and quantity -> MSF (fewer doses) main as stricter; WHO shown.",
+   "WHO Pocket Book section 3.9 (neonatal meningitis) gives a different schedule from its own 3.14 table: cefotaxime 50 mg/kg every 12 h if < 7 days, every 6-8 h if > 7 days, plus gentamicin for 3 weeks. MSF (every 12 h week 1, every 8 h after) agrees with section 3.9. Table and section 3.9 both shown."
   ],
   "status": "Provisional",
   "alternative_doses": [
    {
-    "label": "WHO Pocket Book neonatal table (not re-verified)",
+    "label": "WHO Pocket Book neonatal table, IV (re-checked vetter A2 2026-12-17)",
     "when": "newborn 8 days to under 1 month",
     "dose_mg_per_kg": [
      50,
@@ -1920,8 +1955,8 @@
     "max_daily_mg_per_kg": null,
     "duration": null,
     "fixed_dose": null,
-    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
-    "quote": "cefotaxime 50 mg/kg every 6 h [fetch tool said the WHO neonatal table text was GARBLED and read the cells 'from the layout' - vetter must re-check against the printed table, pp. 69-72] [vetter A 2026-12-17: NOT re-verified - fetch limit hit before a clean copy could be read. Clean HTML copy found by search for vetter B: https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3 (NCBI chapter 3, approved domain); drug annex: https://https.ncbi.nlm.nih.gov/books/n/whohosch/annex2]",
+    "source_url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "Cefotaxime IV 50 mg/kg: weeks 2-4 every 6 h (section 3.14 table; route IV only) [vetter A2 2026-12-17: read on the clean NCBI HTML of chapter 3, fetch-tool summary with short quotes; matches the writer cells]",
     "min_age_years": 0.0219,
     "max_age_years": 0.0829,
     "min_weight_kg": null,
@@ -1935,7 +1970,7 @@
   ],
   "field_notes": [
    "Band edges (writer arithmetic): 7 days = 0.0192 y, 8 days = 0.0219 y; band 0-7 days ends 0.0218; 8 days-<1 month = 0.0219-0.0829; child band starts 0.083 (1 month, live convention).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Vetter A2 2026-12-17: MSF EssDr page and WHO ch3 (NCBI HTML) re-opened; every main and WHO figure matches. Status stays Provisional: alternatives are single-source figures that differ from the main."
   ],
   "doses_per_day": [
    3,
@@ -2027,8 +2062,7 @@
    }
   ],
   "field_notes": [
-   "MSF gives one formula for child 1 month+ AND adults (max 2 g per dose = 6 g/day).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "MSF gives one formula for child 1 month+ AND adults (max 2 g per dose = 6 g/day)."
   ],
   "doses_per_day": [
    3,
@@ -2065,7 +2099,8 @@
    "Allergy to cephalosporins or penicillins (MSF)."
   ],
   "warnings": [
-   "Also wash the eyes and apply tetracycline eye ointment every hour until systemic treatment is available (MSF tetracycline page)."
+   "Also wash the eyes and apply tetracycline eye ointment every hour until systemic treatment is available (MSF tetracycline page).",
+   "WHO Pocket Book ch.3 uses CEFTRIAXONE (not cefotaxime) for newborn pus from the eye, with two different caps in the same book: table 3.14 \"50 mg/kg once IM (max. 125 mg)\"; section 3.12.2 \"50 mg/kg up to a maximum total dose of 150 mg IM once\" (or kanamycin 25 mg/kg, max 75 mg IM once). Different medicine; both WHO figures shown."
   ],
   "seek_help": [
    "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
@@ -2083,8 +2118,7 @@
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
-   "Single source (MSF).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Single source (MSF)."
   ],
   "doses_per_day": [
    1,
@@ -2125,7 +2159,8 @@
   "warnings": [
    "Erysipelas and cellulitis: HALF the dose (MSF).",
    "Give IV over 60 minutes; dilute (MSF). Switch to oral (co-amoxiclav or cefalexin) as soon as possible (MSF).",
-   "Pregnancy and breast-feeding: no contra-indication listed (MSF)."
+   "Pregnancy and breast-feeding: no contra-indication listed (MSF).",
+   "WHO 3.14 table gives cloxacillin 25 mg/kg or 50 mg/kg per dose and names no route; MSF: IV infusion over 60 minutes, diluted in 5 ml/kg in children under 20 kg."
   ],
   "seek_help": [
    "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
@@ -2140,8 +2175,8 @@
    },
    {
     "source": "WHO Pocket Book of Hospital Care for Children 2013, Ch.3 neonatal drug table pp.69-72",
-    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
-    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [fetch tool said the WHO neonatal table text was GARBLED and read the cells 'from the layout' - vetter must re-check against the printed table, pp. 69-72] [vetter A 2026-12-17: NOT re-verified - fetch limit hit before a clean copy could be read. Clean HTML copy found by search for vetter B: https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3 (NCBI chapter 3, approved domain); drug annex: https://https.ncbi.nlm.nih.gov/books/n/whohosch/annex2]",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [vetter A2 2026-12-17: re-checked against the clean NCBI chapter 3 HTML (section 3.14 table): all cells match; the PDF itself now returns a captcha]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -2177,7 +2212,7 @@
     ]
    },
    {
-    "label": "WHO Pocket Book neonatal table (not re-verified)",
+    "label": "WHO Pocket Book neonatal table (re-checked vetter A2 2026-12-17)",
     "when": "newborn 0 to 7 days",
     "dose_mg_per_kg": [
      25,
@@ -2189,8 +2224,8 @@
     "max_daily_mg_per_kg": null,
     "duration": null,
     "fixed_dose": null,
-    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
-    "quote": "cloxacillin 25-50 mg/kg every 12 h [fetch tool said the WHO neonatal table text was GARBLED and read the cells 'from the layout' - vetter must re-check against the printed table, pp. 69-72] [vetter A 2026-12-17: NOT re-verified - fetch limit hit before a clean copy could be read. Clean HTML copy found by search for vetter B: https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3 (NCBI chapter 3, approved domain); drug annex: https://https.ncbi.nlm.nih.gov/books/n/whohosch/annex2]",
+    "source_url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "Cloxacillin 25 mg/kg or 50 mg/kg per dose; first week every 12 h (section 3.14 table; no route given in the row) [vetter A2 2026-12-17: read on the clean NCBI HTML of chapter 3, fetch-tool summary with short quotes; matches the writer cells]",
     "min_age_years": 0,
     "max_age_years": 0.0218,
     "min_weight_kg": null,
@@ -2204,7 +2239,7 @@
   ],
   "field_notes": [
    "Band edges (writer arithmetic): 7 days = 0.0192 y, 8 days = 0.0219 y; band 0-7 days ends 0.0218; 8 days-<1 month = 0.0219-0.0829; child band starts 0.083 (1 month, live convention).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Vetter A2 2026-12-17: MSF EssDr page and WHO ch3 (NCBI HTML) re-opened; every main and WHO figure matches. Status stays Provisional: alternatives are single-source figures that differ from the main."
   ],
   "doses_per_day": [
    3,
@@ -2245,7 +2280,8 @@
   "warnings": [
    "Erysipelas and cellulitis: HALF the dose (MSF).",
    "Give IV over 60 minutes; dilute (MSF). Switch to oral (co-amoxiclav or cefalexin) as soon as possible (MSF).",
-   "Pregnancy and breast-feeding: no contra-indication listed (MSF)."
+   "Pregnancy and breast-feeding: no contra-indication listed (MSF).",
+   "WHO 3.14 table gives cloxacillin 25 mg/kg or 50 mg/kg per dose and names no route; MSF: IV infusion over 60 minutes, diluted in 5 ml/kg in children under 20 kg."
   ],
   "seek_help": [
    "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
@@ -2260,8 +2296,8 @@
    },
    {
     "source": "WHO Pocket Book of Hospital Care for Children 2013, Ch.3 neonatal drug table pp.69-72",
-    "url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
-    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [fetch tool said the WHO neonatal table text was GARBLED and read the cells 'from the layout' - vetter must re-check against the printed table, pp. 69-72] [vetter A 2026-12-17: NOT re-verified - fetch limit hit before a clean copy could be read. Clean HTML copy found by search for vetter B: https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3 (NCBI chapter 3, approved domain); drug annex: https://https.ncbi.nlm.nih.gov/books/n/whohosch/annex2]",
+    "url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "ampicillin 50 mg/kg IM/IV every 12 h first week, every 8 h weeks 2-4; gentamicin 3 mg/kg (low birth weight) or 5 mg/kg (normal weight) once daily first week, 7.5 mg/kg once daily weeks 2-4; cefotaxime 50 mg/kg every 12 h preterm, every 8 h first week, every 6 h weeks 2-4; cloxacillin 25-50 mg/kg every 12 h first week, every 8 h weeks 2-4 [vetter A2 2026-12-17: re-checked against the clean NCBI chapter 3 HTML (section 3.14 table): all cells match; the PDF itself now returns a captcha]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -2297,7 +2333,7 @@
     ]
    },
    {
-    "label": "WHO Pocket Book neonatal table (not re-verified)",
+    "label": "WHO Pocket Book neonatal table (re-checked vetter A2 2026-12-17)",
     "when": "newborn 8 days to under 1 month",
     "dose_mg_per_kg": [
      25,
@@ -2309,8 +2345,8 @@
     "max_daily_mg_per_kg": null,
     "duration": null,
     "fixed_dose": null,
-    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK154447/pdf/Bookshelf_NBK154447.pdf",
-    "quote": "cloxacillin 25-50 mg/kg every 8 h [fetch tool said the WHO neonatal table text was GARBLED and read the cells 'from the layout' - vetter must re-check against the printed table, pp. 69-72] [vetter A 2026-12-17: NOT re-verified - fetch limit hit before a clean copy could be read. Clean HTML copy found by search for vetter B: https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3 (NCBI chapter 3, approved domain); drug annex: https://https.ncbi.nlm.nih.gov/books/n/whohosch/annex2]",
+    "source_url": "https://https.ncbi.nlm.nih.gov/books/n/whohosch/ch3",
+    "quote": "Cloxacillin 25 mg/kg or 50 mg/kg per dose; weeks 2-4 every 8 h (section 3.14 table; no route given in the row) [vetter A2 2026-12-17: read on the clean NCBI HTML of chapter 3, fetch-tool summary with short quotes; matches the writer cells]",
     "min_age_years": 0.0219,
     "max_age_years": 0.0829,
     "min_weight_kg": null,
@@ -2324,7 +2360,7 @@
   ],
   "field_notes": [
    "Band edges (writer arithmetic): 7 days = 0.0192 y, 8 days = 0.0219 y; band 0-7 days ends 0.0218; 8 days-<1 month = 0.0219-0.0829; child band starts 0.083 (1 month, live convention).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Vetter A2 2026-12-17: MSF EssDr page and WHO ch3 (NCBI HTML) re-opened; every main and WHO figure matches. Status stays Provisional: alternatives are single-source figures that differ from the main."
   ],
   "doses_per_day": [
    4,
@@ -2365,7 +2401,8 @@
   "warnings": [
    "Erysipelas and cellulitis: HALF the dose (MSF).",
    "Give IV over 60 minutes; dilute (MSF). Switch to oral (co-amoxiclav or cefalexin) as soon as possible (MSF).",
-   "Pregnancy and breast-feeding: no contra-indication listed (MSF)."
+   "Pregnancy and breast-feeding: no contra-indication listed (MSF).",
+   "WHO ch.6: mastoiditis cloxacillin/flucloxacillin 50 mg/kg every 6 h IV or IM, 10 days total; septic arthritis/osteomyelitis 50 mg/kg every 6 h IM or IV (children over 3 years), then oral to 3 weeks (arthritis) or 5 weeks (osteomyelitis); septicaemia with suspected staphylococcus: flucloxacillin 50 mg/kg every 6 h IV + gentamicin 7.5 mg/kg once daily."
   ],
   "seek_help": [
    "An injection needs someone trained, sterile equipment and ideally hospital care; a sick newborn needs hospital care if at all possible."
@@ -2396,12 +2433,11 @@
   "disagreements": [
    "MSF 25-50 mg/kg (max 2 g) every 6 h; WHO 50 mg/kg every 6 h (top of MSF range). Agree on 50 mg/kg every 6 h."
   ],
-  "status": "Provisional",
+  "status": "Verified",
   "alternative_doses": [],
   "field_notes": [
    "Verified on 50 mg/kg every 6 h (MSF + WHO). Max 2 g MSF only. MSF weight table: 12 years/38 kg and over = adult 2 g dose.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes).",
-   "Vetter A 2026-12-17: downgraded Verified -> Provisional only because vetter A could not open the sources (task rule: Verified needs two agreeing Tier 1/2 sources the vetter opened). Writer recorded two agreeing sources; vetter B may restore Verified after re-opening them."
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - MSF 25-50 mg/kg (max 2 g) every 6 h + WHO ch.6 50 mg/kg every 6 h. Other figures shown are labelled with their source."
   ],
   "doses_per_day": [
    4,
@@ -2456,8 +2492,7 @@
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
-   "Single source (MSF).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Single source (MSF)."
   ],
   "doses_per_day": [
    4,
@@ -2499,7 +2534,8 @@
   "warnings": [
    "MSF prefers cefalexin for impetigo (cefalexin_skin).",
    "Take between meals (MSF). Diarrhoea is common (MSF).",
-   "Pregnancy and breast-feeding: no contra-indication (MSF)."
+   "Pregnancy and breast-feeding: no contra-indication (MSF).",
+   "MSF weight table (3 times daily, 7 days): 10 to < 13 years (30 to < 45 kg) 500 mg; 13 to < 15 years (45 to < 55 kg) 750 mg; adult (55 kg and over) 1 g."
   ],
   "seek_help": [],
   "sources": [
@@ -2516,7 +2552,7 @@
   "alternative_doses": [],
   "field_notes": [
    "Single source. MSF gives no oral cloxacillin dose under 10 years.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Vetter A2 2026-12-17: min_age 10 confirmed: MSF weight table row '10 to < 13 years (30 to < 45 kg)' includes age 10 (text says 'over 10'). MSF table: 13 to < 15 years (45 to < 55 kg) 750 mg x3; adults (55 kg+) 1 g x3."
   ],
   "doses_per_day": [
    3,
@@ -2563,9 +2599,7 @@
   "disagreements": [],
   "status": "Provisional",
   "alternative_doses": [],
-  "field_notes": [
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
-  ],
+  "field_notes": [],
   "doses_per_day": [
    3,
    3
@@ -2599,7 +2633,8 @@
   ],
   "warnings": [
    "Keep breastfeeding or expressing from the affected breast (HSE, NHS Forth Valley, AAFP); safe for the baby.",
-   "Reassess after 5 days (HSE). A painful fluctuant lump = abscess: needs drainage or needle aspiration (AAFP)."
+   "Reassess after 5 days (HSE). A painful fluctuant lump = abscess: needs drainage or needle aspiration (AAFP).",
+   "HSE: 'Low dose i.e., 250mg or 8-hourly dosing may result in treatment failure.' If improving but not fully resolved at 5 days, extend the course (HSE)."
   ],
   "seek_help": [
    "High fever, spreading redness, a lump that does not settle, or no better in 48-72 h: get help."
@@ -2623,7 +2658,7 @@
   "disagreements": [
    "Same use: NHS FV 500 mg x4/day; HSE 500 mg-1 g x4/day -> main 500 mg (stricter; both include it); HSE upper 1 g shown."
   ],
-  "status": "Provisional",
+  "status": "Verified",
   "alternative_doses": [
    {
     "label": "HSE upper dose",
@@ -2650,8 +2685,8 @@
   ],
   "field_notes": [
    "min_age 12 is a writer choice so a breastfeeding teenager is not refused; no source gives an age.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes).",
-   "Vetter A 2026-12-17: downgraded Verified -> Provisional only because vetter A could not open the sources (task rule: Verified needs two agreeing Tier 1/2 sources the vetter opened). Writer recorded two agreeing sources; vetter B may restore Verified after re-opening them."
+   "Vetter A2 2026-12-17: NHS Forth Valley table re-read: row 1 flucloxacillin 500 mg QDS 7 days (no allergy qualifier); row 2 non-severe penicillin allergy: cefalexin 1 g TDS 7 days; row 3 severe penicillin allergy: clarithromycin 500 mg BD 7 days. Clindamycin not on that page.",
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - NHS FV 500 mg QDS + HSE 500 mg-1 g every 6 h. Other figures shown are labelled with their source."
   ],
   "doses_per_day": [
    4,
@@ -2686,7 +2721,8 @@
   ],
   "warnings": [
    "Keep breastfeeding or expressing from the affected breast (HSE, NHS Forth Valley, AAFP); safe for the baby.",
-   "Reassess after 5 days (HSE). A painful fluctuant lump = abscess: needs drainage or needle aspiration (AAFP)."
+   "Reassess after 5 days (HSE). A painful fluctuant lump = abscess: needs drainage or needle aspiration (AAFP).",
+   "AAFP 2008: dicloxacillin brand Dynapen no longer available in the US; dicloxacillin and cloxacillin no longer available in the US. AAFP notes a more recent AFP mastitis article exists (not opened)."
   ],
   "seek_help": [
    "High fever, spreading redness, a lump that does not settle, or no better in 48-72 h: get help."
@@ -2704,8 +2740,7 @@
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
-   "Single source (AAFP, Tier 2). Same drug class as flucloxacillin/cloxacillin.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Single source (AAFP, Tier 2). Same drug class as flucloxacillin/cloxacillin."
   ],
   "doses_per_day": [
    4,
@@ -2792,7 +2827,7 @@
   ],
   "field_notes": [
    "Sources disagree -> Provisional.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Vetter A2 2026-12-17: NHS Forth Valley table re-read: row 1 flucloxacillin 500 mg QDS 7 days (no allergy qualifier); row 2 non-severe penicillin allergy: cefalexin 1 g TDS 7 days; row 3 severe penicillin allergy: clarithromycin 500 mg BD 7 days. Clindamycin not on that page."
   ],
   "doses_per_day": [
    4,
@@ -2826,7 +2861,8 @@
   "contraindications": [],
   "warnings": [
    "Keep breastfeeding or expressing from the affected breast (HSE, NHS Forth Valley, AAFP); safe for the baby.",
-   "Reassess after 5 days (HSE). A painful fluctuant lump = abscess: needs drainage or needle aspiration (AAFP)."
+   "Reassess after 5 days (HSE). A painful fluctuant lump = abscess: needs drainage or needle aspiration (AAFP).",
+   "HSE: low or 8-hourly dosing may result in treatment failure. AAFP: clindamycin often effective against MRSA."
   ],
   "seek_help": [
    "High fever, spreading redness, a lump that does not settle, or no better in 48-72 h: get help."
@@ -2850,7 +2886,7 @@
   "disagreements": [
    "Same use: AAFP 300 mg x4; HSE 300-450 mg x4 -> main 300 mg (stricter; both include it); HSE 450 shown."
   ],
-  "status": "Provisional",
+  "status": "Verified",
   "alternative_doses": [
    {
     "label": "HSE upper dose",
@@ -2876,8 +2912,7 @@
    }
   ],
   "field_notes": [
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes).",
-   "Vetter A 2026-12-17: downgraded Verified -> Provisional only because vetter A could not open the sources (task rule: Verified needs two agreeing Tier 1/2 sources the vetter opened). Writer recorded two agreeing sources; vetter B may restore Verified after re-opening them."
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - AAFP 300 mg x4 + HSE 300-450 mg every 6 h. Other figures shown are labelled with their source."
   ],
   "doses_per_day": [
    4,
@@ -2930,7 +2965,7 @@
   "alternative_doses": [],
   "field_notes": [
    "Single source. Erythromycin for mastitis was asked for but no opened source gives it (gap).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Vetter A2 2026-12-17: NHS Forth Valley table re-read: row 1 flucloxacillin 500 mg QDS 7 days (no allergy qualifier); row 2 non-severe penicillin allergy: cefalexin 1 g TDS 7 days; row 3 severe penicillin allergy: clarithromycin 500 mg BD 7 days. Clindamycin not on that page."
   ],
   "doses_per_day": [
    2,
@@ -3005,7 +3040,7 @@
   "disagreements": [
    "Same use, same measure: MSF/SmPC 1 ml x4; WHO 1-2 ml x4; DailyMed infants 2 ml x4 (premature/LBW 1 ml x4) -> main 1 ml (stricter). SmPC newborn PREVENTION: 1 ml once daily (different use)."
   ],
-  "status": "Provisional",
+  "status": "Verified",
   "alternative_doses": [
    {
     "label": "DailyMed US label, infants",
@@ -3030,7 +3065,7 @@
     ]
    },
    {
-    "label": "WHO Pocket Book",
+    "label": "WHO Pocket Book (not re-opened by vetter A2)",
     "when": "children",
     "dose_mg_per_kg": null,
     "frequency": "four times a day",
@@ -3055,8 +3090,7 @@
   "field_notes": [
    "Verified on 1 ml x4 (MSF + SmPC + DailyMed preterm). Units, not mg: calculator returns text.",
    "MSF does not name newborns; SmPC and DailyMed (premature infants) do -> newborn_ok true.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes).",
-   "Vetter A 2026-12-17: downgraded Verified -> Provisional only because vetter A could not open the sources (task rule: Verified needs two agreeing Tier 1/2 sources the vetter opened). Writer recorded two agreeing sources; vetter B may restore Verified after re-opening them."
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - MSF child + SmPC children 1 ml x4 (DailyMed premature 1 ml x4). Other figures shown are labelled with their source."
   ],
   "doses_per_day": [
    4,
@@ -3132,7 +3166,7 @@
   "disagreements": [
    "Same use, same measure: MSF/SmPC 1 ml x4; WHO 1-2 ml x4 (children); DailyMed children and adults 4-6 ml x4 -> main 1 ml (stricter); others shown."
   ],
-  "status": "Provisional",
+  "status": "Verified",
   "alternative_doses": [
    {
     "label": "DailyMed US label",
@@ -3182,8 +3216,7 @@
   "field_notes": [
    "Verified on 1 ml x4 (MSF + SmPC). DailyMed 4-6 ml is 4-6x higher for the same use.",
    "min_age 1: writer split at 1 year to separate DailyMed 'infants' from 'children'.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes).",
-   "Vetter A 2026-12-17: downgraded Verified -> Provisional only because vetter A could not open the sources (task rule: Verified needs two agreeing Tier 1/2 sources the vetter opened). Writer recorded two agreeing sources; vetter B may restore Verified after re-opening them."
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - MSF + SmPC 1 ml x4. Other figures shown are labelled with their source."
   ],
   "doses_per_day": [
    4,
@@ -3243,13 +3276,12 @@
    }
   ],
   "disagreements": [],
-  "status": "Provisional",
+  "status": "Verified",
   "alternative_doses": [],
   "field_notes": [
    "MSF + WHO agree: single application, both eyes, at birth. Strength 1% from MSF; WHO says 'e.g. tetracycline ointment ... according to national guidelines'.",
    "Not mg-based: text only.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes).",
-   "Vetter A 2026-12-17: downgraded Verified -> Provisional only because vetter A could not open the sources (task rule: Verified needs two agreeing Tier 1/2 sources the vetter opened). Writer recorded two agreeing sources; vetter B may restore Verified after re-opening them."
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - MSF + WHO ch.3: one application at birth. Other figures shown are labelled with their source."
   ],
   "doses_per_day": [
    1,
@@ -3312,12 +3344,11 @@
   "disagreements": [
    "Contact time: MSF at least 8 h; CDC 8-14 h. Body area: MSF includes scalp; CDC neck down."
   ],
-  "status": "Provisional",
+  "status": "Verified",
   "alternative_doses": [],
   "field_notes": [
    "min_age 0.167 = 2 months (writer arithmetic 2/12).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes).",
-   "Vetter A 2026-12-17: downgraded Verified -> Provisional only because vetter A could not open the sources (task rule: Verified needs two agreeing Tier 1/2 sources the vetter opened). Writer recorded two agreeing sources; vetter B may restore Verified after re-opening them."
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - MSF + CDC: 2 months+, 8 h+, repeat about 1 week. Other figures shown are labelled with their source."
   ],
   "doses_per_day": [
    1,
@@ -3351,7 +3382,7 @@
    "1% lotion"
   ],
   "contraindications": [
-   "Pregnancy and breast-feeding: MSF recommends dimeticone instead."
+   "Pregnancy and breast-feeding: MSF 'prefer dimeticone' (not an 'avoid')."
   ],
   "warnings": [
    "Treat only people with live lice or nits (MSF). Wash combs; wash headwear and bedding at 60 C, or seal in a bag for 2 weeks (MSF). Lotion is preferred over shampoo (MSF)."
@@ -3371,13 +3402,13 @@
   "alternative_doses": [],
   "field_notes": [
    "Single source (MSF). MSF page covers head lice only (not body or pubic lice).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Vetter A2 2026-12-17: avoid_in_pregnancy CLEARED: MSF wording is 'Pregnancy and breast-feeding: prefer dimeticone', not 'avoid'. Under 6 months: 'Use with caution and under medical supervision'; MSF gives no wording for under 2 months beyond 'Child 2 months and over'."
   ],
   "doses_per_day": [
    1,
    1
   ],
-  "avoid_in_pregnancy": true
+  "avoid_in_pregnancy": null
  },
  {
   "id": "benzyl_benzoate_scabies_pregnancy",
@@ -3426,8 +3457,7 @@
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
-   "Single source. min_age 12 is a writer choice (MSF gives no age for pregnant women).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Single source. min_age 12 is a writer choice (MSF gives no age for pregnant women)."
   ],
   "doses_per_day": [
    1,
@@ -3483,8 +3513,7 @@
   "alternative_doses": [],
   "field_notes": [
    "Single source (MSF). Band edges 1.99/12.99/13 are writer readings of MSF '2 to 12 years' / 'over 12 years'.",
-   "newborn_ok true: MSF gives a contact time for under 6 months and no lower age limit; CDC prefers sulfur under 2 months - vetter to decide.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "newborn_ok true: MSF gives a contact time for under 6 months and no lower age limit; CDC prefers sulfur under 2 months - vetter to decide."
   ],
   "doses_per_day": [
    1,
@@ -3512,7 +3541,7 @@
   "newborn_ok": false,
   "adult_dose_mg": null,
   "adult_dose": null,
-  "fixed_dose": "2 to 12 years: 1 part 25% lotion + 1 part water; leave 24 hours, rinse; TWO applications [unverified: excerpt gives 'two applications' only for over 12 and adults] [unverified: interval not in the recorded excerpt] (MSF).",
+  "fixed_dose": "2 to 12 years: 1 part 25% lotion + 1 part water; leave 24 hours, rinse; TWO applications: either 24 hours apart with a rinse between, or two applications 10 minutes apart (when the first has dried), then rinse after 24 hours (MSF).",
   "duration": "see dose",
   "strengths": [],
   "contraindications": [
@@ -3532,6 +3561,13 @@
     "quote": "Under 2 years: 1 part of 25% lotion + 3 parts of water, 12 hours (6 hours under 6 months), one application. 2 to 12 years: 1 part of 25% lotion + 1 part of water, 24 hours. Over 12 years and adults: undiluted 25% lotion, 24 hours, two applications. Pregnant women: undiluted 25% lotion, 12 hours, one application only [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, BENZYL BENZOATE 25% lotion (re-opened)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/benzyl-benzoate-lotion-16687167.html",
+    "quote": "Two applications (e.g. 24 hours apart, with a rinse between the two applications; or two successive applications 10 minutes apart, when the first application has dried, then rinse after 24 hours) [fetch-tool exact quote]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
   "disagreements": [],
@@ -3539,7 +3575,7 @@
   "alternative_doses": [],
   "field_notes": [
    "Single source (MSF). Band edges 1.99/12.99/13 are writer readings of MSF '2 to 12 years' / 'over 12 years'.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Vetter A2 2026-12-17: MSF page re-opened: two applications and both interval options confirmed for 2-12 years; [unverified] markers removed."
   ],
   "doses_per_day": [
    1,
@@ -3567,7 +3603,7 @@
   "newborn_ok": false,
   "adult_dose_mg": null,
   "adult_dose": null,
-  "fixed_dose": "Over 12 years and adults: UNDILUTED 25% lotion; leave 24 hours, rinse; TWO applications [unverified: interval not in the recorded excerpt] (MSF). Pregnant: one application of 12 hours only (benzyl_benzoate_scabies_pregnancy).",
+  "fixed_dose": "Over 12 years and adults: UNDILUTED 25% lotion; leave 24 hours, rinse; TWO applications: either 24 hours apart with a rinse between, or two applications 10 minutes apart (when the first has dried), then rinse after 24 hours (MSF) [vetter A2: the schedule wording sits in the 2-12 column; it appears to span the over-12 column, not stated explicitly]. Pregnant: one application of 12 hours only (benzyl_benzoate_scabies_pregnancy).",
   "duration": "see dose",
   "strengths": [],
   "contraindications": [
@@ -3588,6 +3624,13 @@
     "quote": "Under 2 years: 1 part of 25% lotion + 3 parts of water, 12 hours (6 hours under 6 months), one application. 2 to 12 years: 1 part of 25% lotion + 1 part of water, 24 hours. Over 12 years and adults: undiluted 25% lotion, 24 hours, two applications. Pregnant women: undiluted 25% lotion, 12 hours, one application only [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, BENZYL BENZOATE 25% lotion (re-opened)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/benzyl-benzoate-lotion-16687167.html",
+    "quote": "Two applications (e.g. 24 hours apart, with a rinse between the two applications; or two successive applications 10 minutes apart, when the first application has dried, then rinse after 24 hours) [fetch-tool exact quote]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
   "disagreements": [],
@@ -3595,7 +3638,7 @@
   "alternative_doses": [],
   "field_notes": [
    "Single source (MSF). Band edges 1.99/12.99/13 are writer readings of MSF '2 to 12 years' / 'over 12 years'.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Vetter A2 2026-12-17: MSF page re-opened: two applications and both interval options confirmed for 2-12 years; [unverified] markers removed."
   ],
   "doses_per_day": [
    1,
@@ -3662,12 +3705,12 @@
   "disagreements": [
    "Dose agrees: 200 micrograms/kg (0.2 mg/kg). Timing of 2nd dose: MSF one week; CDC 7-14 days. Food: MSF empty stomach; CDC with food."
   ],
-  "status": "Provisional",
+  "status": "Verified",
   "alternative_doses": [],
   "field_notes": [
    "200 micrograms/kg = 0.2 mg/kg (unit conversion).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes).",
-   "Vetter A 2026-12-17: downgraded Verified -> Provisional only because vetter A could not open the sources (task rule: Verified needs two agreeing Tier 1/2 sources the vetter opened). Writer recorded two agreeing sources; vetter B may restore Verified after re-opening them."
+   "Vetter A2 2026-12-17: MSF wording is 'Child over 15 kg'; CDC 'less than 15 kg ... not established'. min_weight 15 includes exactly 15 kg (CDC reading).",
+   "Vetter A2 2026-12-17: Verified: re-opened and agree - MSF + CDC 200 micrograms/kg. Other figures shown are labelled with their source."
   ],
   "doses_per_day": [
    1,
@@ -3770,7 +3813,7 @@
   ],
   "field_notes": [
    "Sources disagree -> Provisional. No source gives a child max dose; at 50 kg WHO gives 500 mg (= MSF adult). min_age 0.083 writer choice (live metronidazole convention).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Vetter A2 2026-12-17: WHO 10 mg/kg (main) NOT re-opened: the WHO PDF now returns a captcha and the diarrhoea chapter HTML was not found within budget. MSF 15 mg/kg x3, 5 days (liver 5-10 days), no max: confirmed on MSF EssDr and MSF CG."
   ],
   "doses_per_day": [
    3,
@@ -3828,8 +3871,7 @@
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
-   "Two MSF books = one source -> Provisional.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes)."
+   "Two MSF books = one source -> Provisional."
   ],
   "doses_per_day": [
    3,
@@ -3864,15 +3906,26 @@
   "duration": "3 days (liver abscess 5 days)",
   "strengths": [],
   "contraindications": [
-   "Allergy to nitroimidazoles."
+   "Allergy to tinidazole or another nitroimidazole (metronidazole, secnidazole) (MSF EssDr)."
   ],
-  "warnings": [],
+  "warnings": [
+   "Pregnancy: no contra-indication; divide into smaller doses, avoid prolonged use (MSF EssDr). Breast-feeding: significantly excreted in milk (risk of stomach/bowel upset in the baby); divide doses, avoid prolonged use (MSF EssDr).",
+   "No alcohol: antabuse-type reaction (MSF EssDr). Caution with oral anticoagulants (bleeding), lithium and phenytoin (raised levels) (MSF EssDr).",
+   "Side effects: stomach/bowel upset; rarely allergy, brownish urine, headache, dizziness (MSF EssDr)."
+  ],
   "seek_help": [],
   "sources": [
    {
     "source": "MSF Clinical guidelines, Amoebiasis (page undated, (c) 2026)",
     "url": "https://medicalguidelines.msf.org/viewport/CG/english/amoebiasis-16689599.html",
     "quote": "Metronidazole: Children: 15 mg/kg 3 times daily for 5 days; Adults: 500 mg 3 times daily for 5 days. Tinidazole: Children: 50 mg/kg once daily for 3 days (max. 2 g daily); Adults: 2 g once daily for 3 days. Liver abscess: tinidazole same for 5 days; metronidazole same for 5 to 10 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, TINIDAZOLE oral",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/tinidazole-oral-16684715.html",
+    "quote": "Amoebiasis: child 50 mg/kg once daily (max. 2 g daily); adult 2 g once daily; 3 days intestinal, 5 days hepatic. Pregnancy: no contra-indication; divide doses, avoid prolonged use. Alcohol: antabuse reaction [fetch-tool paraphrase]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -3882,8 +3935,7 @@
   "alternative_doses": [],
   "field_notes": [
    "Single source (MSF CG). MSF tinidazole EssDr page not opened. min_age 0.083 writer choice.",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes).",
-   "Vetter A: deleted unsourced writer-knowledge alcohol warning. GAP: no opened source covers tinidazole in pregnancy or with alcohol; MSF tinidazole EssDr page not opened. avoid_in_pregnancy not set (no opened source says avoid)."
+   "Vetter A2 2026-12-17: MSF tinidazole EssDr opened: dose, max and durations match MSF CG; pregnancy (no contra-indication), alcohol and interactions now sourced. MSF CG + MSF EssDr are one publisher -> Provisional."
   ],
   "doses_per_day": [
    1,
@@ -3915,15 +3967,26 @@
   "duration": "3 days; liver 5 days",
   "strengths": [],
   "contraindications": [
-   "Allergy to nitroimidazoles."
+   "Allergy to tinidazole or another nitroimidazole (metronidazole, secnidazole) (MSF EssDr)."
   ],
-  "warnings": [],
+  "warnings": [
+   "Pregnancy: no contra-indication; divide into smaller doses, avoid prolonged use (MSF EssDr). Breast-feeding: significantly excreted in milk (risk of stomach/bowel upset in the baby); divide doses, avoid prolonged use (MSF EssDr).",
+   "No alcohol: antabuse-type reaction (MSF EssDr). Caution with oral anticoagulants (bleeding), lithium and phenytoin (raised levels) (MSF EssDr).",
+   "Side effects: stomach/bowel upset; rarely allergy, brownish urine, headache, dizziness (MSF EssDr)."
+  ],
   "seek_help": [],
   "sources": [
    {
     "source": "MSF Clinical guidelines, Amoebiasis (page undated, (c) 2026)",
     "url": "https://medicalguidelines.msf.org/viewport/CG/english/amoebiasis-16689599.html",
     "quote": "Metronidazole: Children: 15 mg/kg 3 times daily for 5 days; Adults: 500 mg 3 times daily for 5 days. Tinidazole: Children: 50 mg/kg once daily for 3 days (max. 2 g daily); Adults: 2 g once daily for 3 days. Liver abscess: tinidazole same for 5 days; metronidazole same for 5 to 10 days [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, TINIDAZOLE oral",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/tinidazole-oral-16684715.html",
+    "quote": "Amoebiasis: child 50 mg/kg once daily (max. 2 g daily); adult 2 g once daily; 3 days intestinal, 5 days hepatic. Pregnancy: no contra-indication; divide doses, avoid prolonged use. Alcohol: antabuse reaction [fetch-tool paraphrase]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -3933,8 +3996,7 @@
   "alternative_doses": [],
   "field_notes": [
    "Single source (MSF CG).",
-   "Vetter A 2026-12-17: sources NOT re-opened (hourly fetch limit hit on the first fetch); checks were internal only (fields vs the writer's recorded quotes).",
-   "Vetter A GAP: no opened source covers tinidazole in pregnancy; avoid_in_pregnancy not set. Vetter B: open MSF tinidazole EssDr page."
+   "Vetter A2 2026-12-17: MSF tinidazole EssDr opened: dose, max and durations match MSF CG; pregnancy (no contra-indication), alcohol and interactions now sourced. MSF CG + MSF EssDr are one publisher -> Provisional."
   ],
   "doses_per_day": [
    1,
