@@ -1996,7 +1996,7 @@
    }
   ],
   "field_notes": [],
-  "avoid_in_pregnancy": false,
+  "avoid_in_pregnancy": true,
   "id": "furosemide_oedema_adult",
   "indication": "fluid swelling (oedema; heart failure, kidney or liver disease): adult 18 and over",
   "name": "Furosemide",
@@ -2141,7 +2141,7 @@
    "min_age 1 month chosen by the drafter: the opened page did not address newborns/premature babies (GAP). The 6 mg/kg ceiling is kept as text because the label does not say per dose or per day.",
    "Vetter B: main changed from DailyMed 2 mg/kg (caps 80/160/6 mg/kg mapped by vetter A) to UK SmPC 1-3 mg/kg daily, max 40 mg/day (printed child cap). Old main kept whole as the first alternative. min_age 1 month is still the drafter's choice (neither SmPC gives neonatal dosing)."
   ],
-  "avoid_in_pregnancy": false,
+  "avoid_in_pregnancy": true,
   "id": "furosemide_oedema_child",
   "indication": "fluid swelling (oedema; heart failure, kidney or liver disease): child",
   "name": "Furosemide",
@@ -2653,7 +2653,7 @@
    }
   ],
   "field_notes": [],
-  "avoid_in_pregnancy": false,
+  "avoid_in_pregnancy": true,
   "id": "metformin_adult",
   "indication": "type 2 diabetes (long-term): adult 18 and over",
   "name": "Metformin",
@@ -2727,7 +2727,7 @@
   "field_notes": [
    "Vetter B: DailyMed pediatric dosing is printed for 10-16 years (indicated '10 years of age and older'); band edge 17.99 is a writer choice. Label date: entry says 'Revised 07/03'; B's re-open summary called it a 2007 label - date unresolved."
   ],
-  "avoid_in_pregnancy": false,
+  "avoid_in_pregnancy": true,
   "id": "metformin_child",
   "indication": "type 2 diabetes (long-term): child 10 to 17 years",
   "name": "Metformin",
