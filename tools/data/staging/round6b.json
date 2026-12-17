@@ -1,0 +1,2221 @@
+[
+ {
+  "id": "paracetamol_oral_sam",
+  "name": "paracetamol",
+  "alternative_names": [
+   "acetaminophen",
+   "Tylenol",
+   "Calpol",
+   "Panadol"
+  ],
+  "route": "oral",
+  "indication": "severe acute malnutrition: fever causing discomfort, child (lower MSF dose)",
+  "dose_mg_per_kg": [
+   10,
+   10
+  ],
+  "frequency": "no more than 3 times in 24 hours",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "only while fever causes discomfort",
+  "strengths": [
+   "120 mg/5 mL suspension",
+   "100 mg or 500 mg tablet (see paracetamol entries)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "MSF SAM: first undress the child; give paracetamol only if that is not enough; encourage fluids, including breast milk.",
+   "This is LOWER than the ordinary child dose (live entry paracetamol_oral_child: 15 mg/kg up to 4 times in 24 h). Use this entry for a child with severe acute malnutrition.",
+   "MSF SAM: in a malnourished child, \"classic signs of infection, such as fever, may be absent\" - no fever does not rule out infection."
+  ],
+  "seek_help": [
+   "Fever in a child with severe acute malnutrition can mean serious infection: MSF treats SAM complications in hospital (inpatient) care."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Severe acute malnutrition (last updated February 2024)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/severe-acute-malnutrition-16689141.html",
+    "quote": "For fever causing discomfort: undress the child first; if not enough, oral paracetamol at a low dose of \"10 mg/kg\", at most 3 times in 24 hours; encourage oral fluids incl. breast milk. No explicit statement that drug doses differ in malnutrition. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Different use (severe acute malnutrition) vs ordinary fever: MSF SAM 10 mg/kg at most 3 times in 24 h vs MSF Essential Drugs / STM 15 mg/kg 3-4 times daily (max 60 mg/kg/day) in paracetamol_oral_child. Labelled as different uses, not ranked."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source (MSF SAM chapter); WHO Pocket Book SAM section was not reachable (fetch returned only chapter 1).",
+   "No age, maximum single dose or daily cap printed on the page read; none set. The SAM chapter is for children; the page's age range was not captured by the fetch - vetter to confirm (min_age not set, newborns refused by the default rule)."
+  ],
+  "doses_per_day": [
+   1,
+   3
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "albendazole_worms_sam",
+  "name": "Albendazole",
+  "alternative_names": [
+   "Zentel",
+   "Eskazole"
+  ],
+  "route": "oral",
+  "indication": "severe acute malnutrition: routine deworming, child 12 months and over, single dose",
+  "dose_mg_per_kg": null,
+  "frequency": "once",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 1,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Single dose: 12 to 23 months 200 mg; 24 months and over 400 mg (MSF SAM; given in the transition phase or at outpatient admission).",
+  "duration": "single dose",
+  "strengths": [
+   "400 mg tablet",
+   "200 mg tablet"
+  ],
+  "contraindications": [
+   "Under 12 months: no routine SAM deworming dose on the MSF SAM page."
+  ],
+  "warnings": [
+   "Timing (MSF SAM): transition phase or at outpatient admission - not during the first (stabilisation) phase.",
+   "Pregnancy guidance carried in live albendazole_worms field notes: MSF 'avoid during the first trimester' (not re-read in 6b)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Severe acute malnutrition (last updated February 2024)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/severe-acute-malnutrition-16689141.html",
+    "quote": "Albendazole in the transition phase or at outpatient admission: \"Children 12 to 23 months: 200 mg single dose\"; \"Children 24 months and over: 400 mg single dose.\" Mebendazole not mentioned. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Different use from live albendazole_worms (MSF Essential Drugs treatment of worms): that entry starts at 6 months and splits by WEIGHT (under 10 kg 200 mg; 10 kg and over 400 mg); the SAM routine dose starts at 12 months and splits by AGE (12-23 months 200 mg; 24 months+ 400 mg). A 2-year-old under 10 kg gets 400 mg by SAM bands and 200 mg by weight bands. Both shown, not ranked."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source (MSF SAM chapter)."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "ors_plan_a_sam",
+  "name": "oral rehydration salts",
+  "alternative_names": [
+   "ORS",
+   "oral rehydration solution"
+  ],
+  "route": "oral",
+  "indication": "severe acute malnutrition diarrhoea: Plan A (no dehydration), outpatient, standard ORS",
+  "dose_mg_per_kg": null,
+  "frequency": "after each loose stool",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "mL, not mg. Standard ORS 5 ml/kg after each loose stool (MSF SAM Plan A, outpatient).",
+  "duration": null,
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Inpatient with frequent or abundant stools: MSF uses ReSoMal 5 ml/kg after each loose stool instead (see resomal_sam).",
+   "ReSoMal has \"less sodium and more potassium than standard ORS\" (MSF SAM)."
+  ],
+  "seek_help": [
+   "Signs of dehydration or shock in a malnourished child: MSF Plans B/C use ReSoMal under medical supervision; shock needs hospital care."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Severe acute malnutrition (last updated February 2024)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/severe-acute-malnutrition-16689141.html",
+    "quote": "Plan A, outpatient: standard ORS \"5 ml/kg after each loose stool.\" Inpatient with frequent or abundant stools: \"ReSoMal PO or by nasogastric tube (NGT): 5 ml/kg after each loose stool.\" [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Different use from live ors_plan_a_no_dehydration (children without SAM: 50-300 ml per stool by weight or 50 to at least 250 ml by age). SAM uses 5 ml/kg per stool. Not ranked."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source. Newborns refused by default rule (SAM page does not cover them in the text read)."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "resomal_sam",
+  "name": "ReSoMal",
+  "alternative_names": [
+   "rehydration solution for malnutrition",
+   "ReSoMal ORS"
+  ],
+  "route": "oral or nasogastric tube",
+  "indication": "severe acute malnutrition: rehydration (Plans A inpatient, B and C), child",
+  "dose_mg_per_kg": null,
+  "frequency": "see fixed_dose",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "mL, not mg. MSF SAM: Plan A inpatient (frequent/abundant stools): 5 ml/kg after each loose stool. Plan B (some dehydration): 20 ml/kg/hour for 2 hours, plus 5 ml/kg after each loose stool if tolerated; reduce to 10 ml/kg/hour once improving. Plan C (severe dehydration WITHOUT circulatory impairment): 20 ml/kg over 1 hour.",
+  "duration": null,
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "MSF footnote: ReSoMal \"should be administered under medical supervision to avoid overdosing and hyponatremia.\"",
+   "Fluid overload risk is high in severe malnutrition (MSF Shock lists severely malnourished children as at risk)."
+  ],
+  "seek_help": [
+   "Shock or circulatory impairment in SAM: not covered by Plan C here - hospital care."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Severe acute malnutrition (last updated February 2024)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/severe-acute-malnutrition-16689141.html",
+    "quote": "Plan B: ReSoMal \"20 ml/kg/hour for 2 hours,\" plus 5 ml/kg after each loose stool if tolerated, then \"10 ml/kg/hour\" once improvement is seen. Plan C, severe dehydration without circulatory impairment: \"ReSoMal PO or by NGT: 20 ml/kg over 1 hour.\" ReSoMal \"should be administered under medical supervision to avoid overdosing and hyponatremia.\" [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source. Plan B/C duration after the first hours and reassessment rules were not captured by the fetch: GAP."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "vitamin_a_routine_under6m",
+  "name": "Vitamin A",
+  "alternative_names": [
+   "retinol"
+  ],
+  "route": "oral",
+  "indication": "routine vitamin A supplementation (prevention): under 6 months, single dose (MSF only)",
+  "dose_mg_per_kg": null,
+  "frequency": "once",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0,
+  "max_age_years": 0.499,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": true,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Under 6 months: 50,000 IU single dose (MSF prevention) = 2 drops from a 200,000 IU capsule (1 drop = 25,000 IU).",
+  "duration": null,
+  "strengths": [
+   "200,000 IU capsule, about 8 drops (1 drop = 25,000 IU) (MSF)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Only MSF gives a routine dose under 6 months; the WHO page read covers 6-59 months only.",
+   "MSF: \"Do not exceed indicated doses.\" Overdose: gastrointestinal upset, headache, raised intracranial pressure (bulging fontanelle in infants).",
+   "Do not swallow the capsule whole: cut the end and squeeze the drops into the mouth (MSF)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, RETINOL = VITAMIN A oral (no page date; (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/retinol-vitamin-a-oral-16684581.html",
+    "quote": "Prevention: \"Child under 6 months: 50 000 IU single dose\"; table: under 6 months 2 drops (prevention). \"Do not exceed indicated doses.\" [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "WHO NLIS page describes routine supplementation for 6-59 months only and gives no under-6-month dose; MSF gives 50,000 IU once. Shown as MSF only."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: single source (MSF)."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "vitamin_a_routine_6to11m",
+  "name": "Vitamin A",
+  "alternative_names": [
+   "retinol"
+  ],
+  "route": "oral",
+  "indication": "routine vitamin A supplementation (prevention): 6 to 11 months",
+  "dose_mg_per_kg": null,
+  "frequency": "once every 4 to 6 months",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.5,
+  "max_age_years": 0.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "6 to 11 months: 100,000 IU by mouth once, repeated every 4 to 6 months (WHO NLIS; MSF '6 to 12 months') = 4 drops from a 200,000 IU capsule.",
+  "duration": null,
+  "strengths": [
+   "200,000 IU capsule, about 8 drops (1 drop = 25,000 IU) (MSF)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "WHO: for areas where vitamin A deficiency is a public health problem ('affected areas').",
+   "MSF: \"Do not exceed indicated doses.\" Overdose: GI upset, headache, raised intracranial pressure (bulging fontanelle).",
+   "If the child has measles or eye signs of deficiency, use the treatment entries (vitamin_a_measles_*) instead."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "WHO Nutrition Landscape Information System: Children 6-59 months receiving vitamin A supplements",
+    "url": "https://www.who.int/data/nutrition/nlis/info/children-6-59-months-receiving-vitamin-a-supplements",
+    "quote": "High-dose vitamin A every 4 to 6 months for children 6-59 months in affected areas: 100,000 IU for infants 6-11 months, 200,000 IU for children 12-59 months. [paraphrase] [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, RETINOL = VITAMIN A oral (no page date; (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/retinol-vitamin-a-oral-16684581.html",
+    "quote": "Prevention: \"Child from 6 to 12 months: one dose of 100 000 IU every 4 to 6 months\"; table: 6 months to under 1 year 4 drops. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Age band edge only: MSF '6 to 12 months' vs WHO '6-11 months' - same 100,000 IU."
+  ],
+  "status": "Verified",
+  "alternative_doses": [],
+  "field_notes": [
+   "Verified: WHO NLIS (Tier 1) and MSF (Tier 1) agree on 100,000 IU every 4-6 months. Note the WHO line is a fetch-tool paraphrase; the WHO guideline PDF (iris.who.int) failed to load."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "vitamin_a_routine_12to59m",
+  "name": "Vitamin A",
+  "alternative_names": [
+   "retinol"
+  ],
+  "route": "oral",
+  "indication": "routine vitamin A supplementation (prevention): 12 to 59 months",
+  "dose_mg_per_kg": null,
+  "frequency": "once every 4 to 6 months",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 1,
+  "max_age_years": 4.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "12 to 59 months: 200,000 IU by mouth once (1 capsule), repeated every 4 to 6 months (WHO NLIS; MSF 'over 1 year').",
+  "duration": null,
+  "strengths": [
+   "200,000 IU capsule (MSF)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "WHO: for areas where vitamin A deficiency is a public health problem.",
+   "MSF table: 5 years and adult - no prevention dose.",
+   "MSF: \"Do not exceed indicated doses.\" Overdose: GI upset, headache, raised intracranial pressure; foetal abnormalities (in pregnancy).",
+   "Measles or eye signs: use vitamin_a_measles (treatment) instead."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "WHO Nutrition Landscape Information System: Children 6-59 months receiving vitamin A supplements",
+    "url": "https://www.who.int/data/nutrition/nlis/info/children-6-59-months-receiving-vitamin-a-supplements",
+    "quote": "100,000 IU for infants aged 6 to 11 months and 200,000 IU for children aged 12 to 59 months, every 4 to 6 months. [paraphrase] [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, RETINOL = VITAMIN A oral (no page date; (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/retinol-vitamin-a-oral-16684581.html",
+    "quote": "Prevention: \"Child over 1 year: one dose of 200 000 IU every 4 to 6 months\"; table: 1 to under 5 years 1 capsule; 5 years and adult: no prevention dose. Pregnancy prevention: \"after delivery only, 200 000 IU single dose\". [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Verified",
+  "alternative_doses": [],
+  "field_notes": [
+   "Verified: WHO NLIS and MSF agree (200,000 IU every 4-6 months, 1 to under 5 years).",
+   "MSF also prints a postpartum prevention dose (\"after delivery only, 200 000 IU single dose\") - not drafted as an entry (outside the 6-59 month brief); listed in round6b_NOTES."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "hydralazine_severe_hypertension_pregnancy",
+  "name": "hydralazine",
+  "alternative_names": [
+   "Apresoline"
+  ],
+  "route": "IV (slow diluted injection or infusion)",
+  "indication": "severe high blood pressure in pregnancy (severe pre-eclampsia; diastolic 110 or more): pregnant woman",
+  "dose_mg_per_kg": null,
+  "frequency": "every 20 minutes if needed (bolus)",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Slow IV bolus (MSF): dilute one 20 mg vial (dissolved in 1 ml water) in 9 ml 0.9% sodium chloride = 10 ml at 2 mg/ml. Give 5 mg (2.5 ml) over 2 to 4 minutes; check BP for 20 minutes; repeat if still uncontrolled, at least 20 minutes apart; maximum 20 mg in total.",
+  "duration": "until BP controlled, then oral labetalol or methyldopa",
+  "strengths": [
+   "20 mg powder vial, dissolve in 1 ml water for injection (MSF)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Treat when systolic >= 160 mmHg or diastolic >= 110 mmHg; aim for about 140/90; diastolic must NOT go below 90 mmHg (MSF).",
+   "Too much, or too fast, can cause a sudden fall in the mother's blood pressure, placental hypoperfusion and fetal death (MSF). Check BP and fetal heart rate.",
+   "MSF: diuretics and ACE inhibitors are contraindicated in hypertensive disorders of pregnancy; methylergometrine is contraindicated.",
+   "Give magnesium sulfate for severe pre-eclampsia/eclampsia (see magnesium_sulfate_eclampsia); keep calcium gluconate 1 g ready as antidote (MSF).",
+   "Caution: heart failure, coronary insufficiency, recent heart attack, severe tachycardia, prior stroke; reduce dose in kidney or liver impairment (MSF).",
+   "Side effects: hypotension, tachycardia, headache, GI upset (MSF). If BP falls too low: Ringer lactate to keep diastolic >= 90 mmHg (MSF).",
+   "Infusion stopped abruptly can trigger a hypertensive crisis: taper (MSF)."
+  ],
+  "seek_help": [
+   "Fits, severe headache, visual disturbance, upper abdominal pain, reduced urine: eclampsia/severe pre-eclampsia - delivery is the definitive treatment."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, HYDRALAZINE injectable (last updated October 2024)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/hydralazine-injectable-16682780.html",
+    "quote": "\"Hypertension in pregnancy, in case of severe symptoms or when oral treatment is not possible.\" Slow IV: 20 mg in 9 ml saline = 2 mg/ml; 5 mg (2.5 ml) over 2-4 minutes, check BP 20 minutes, repeat with 20 minutes between doses, max 20 mg total. Infusion 100 mg in 500 ml (200 micrograms/ml): start 200-300 micrograms/min, maintain 50-150 micrograms/min; taper; abrupt stop may cause hypertensive crisis. Target 140/90, diastolic not below 90. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential obstetric and newborn care, 4.5 Hypertensive disorders in pregnancy (no page date; (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/4-5-hypertensive-disorders-in-pregnancy-51416716.html",
+    "quote": "Treat if \"systolic blood pressure is >= 160 mmHg or if diastolic blood pressure is >= 110 mmHg\"; target \"around 140/90 mmHg\"; \"DBP should not go below 90 mmHg.\" Hydralazine slow IV 5 mg over 2-4 min, repeat, max 20 mg; infusion as EssDr. Diuretics and ACE inhibitors contraindicated. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "IV infusion (MSF)",
+    "when": "when a drip can be run and monitored",
+    "dose_mg_per_kg": null,
+    "frequency": "continuous",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "Dilute 100 mg (5 vials) in 500 ml 0.9% sodium chloride or Ringer lactate (200 micrograms/ml). Start 200 to 300 micrograms/min, maintain 50 to 150 micrograms/min, adjusting to BP checked every 5 minutes (MSF EssDr: up to 20 drops/min, max 30). Once controlled, taper to 15, then 10, then 5 drops/min before stopping.",
+    "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/hydralazine-injectable-16682780.html",
+    "quote": "Infusion 100 mg in 500 ml (200 micrograms/ml): start 200-300 micrograms/min, maintain 50-150 micrograms/min; taper 15, 10, 5 drops/min. [fetch tool paraphrase]",
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "Provisional: MSF Essential Drugs and MSF Obstetric guide are two books from one publisher = one source (CLAUDE.md rule). No second publisher opened (NICE NG133 page prints no hydralazine dose in the excerpt held in the live table).",
+   "pregnancy_only: the MSF indication is hypertension in pregnancy."
+  ],
+  "pregnancy_only": true,
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "labetalol_iv_severe_hypertension_pregnancy",
+  "name": "labetalol",
+  "alternative_names": [
+   "Trandate"
+  ],
+  "route": "IV (slow)",
+  "indication": "severe high blood pressure in pregnancy (severe pre-eclampsia; diastolic 110 or more): pregnant woman, IV",
+  "dose_mg_per_kg": null,
+  "frequency": "every 10 minutes if needed",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Slow IV (MSF): 20 mg (4 ml) over at least 1 minute; check BP at 5 and 10 minutes. If still uncontrolled, further doses of 20 mg, 40 mg, then 80 mg, 10 minutes apart. Do not exceed a total dose of 300 mg.",
+  "duration": "until BP controlled, then oral",
+  "strengths": [
+   "5 mg/ml injection (20 mg = 4 ml) (MSF)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Treat when systolic >= 160 mmHg or diastolic >= 110 mmHg; aim for about 140/90; diastolic must NOT go below 90 mmHg (MSF).",
+   "Too much, or too fast, can cause a sudden fall in the mother's blood pressure, placental hypoperfusion and fetal death (MSF). Check BP and fetal heart rate.",
+   "MSF: diuretics and ACE inhibitors are contraindicated in hypertensive disorders of pregnancy; methylergometrine is contraindicated.",
+   "Give magnesium sulfate for severe pre-eclampsia/eclampsia (see magnesium_sulfate_eclampsia); keep calcium gluconate 1 g ready as antidote (MSF)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential obstetric and newborn care, 4.5 Hypertensive disorders in pregnancy (no page date; (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/4-5-hypertensive-disorders-in-pregnancy-51416716.html",
+    "quote": "Labetalol slow IV: 20 mg (4 ml) over at least one minute; check BP at 5 and 10 minutes; if still uncontrolled, further doses of 20, 40, then 80 mg, 10 minutes apart. \"Do not exceed a total dose of 300 mg.\" [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source. MSF's 300 mg is a TOTAL for the IV course, kept in the text only (not max_daily_mg, which the calculator would read as a 24-hour limit). The escalation after 80 mg (whether 80 mg repeats) was not clear in the fetch: vetter to re-read. 5 mg/ml strength is writer arithmetic from '20 mg (4 ml)'."
+  ],
+  "pregnancy_only": true,
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "labetalol_oral_hypertension_pregnancy",
+  "name": "labetalol",
+  "alternative_names": [
+   "Trandate"
+  ],
+  "route": "oral",
+  "indication": "high blood pressure in pregnancy (not severe; or after IV control): pregnant woman, by mouth",
+  "dose_mg_per_kg": null,
+  "frequency": "twice daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": 2400,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "100 mg twice daily, increased as needed; usually 200 to 400 mg twice daily; maximum 2.4 g a day (MSF).",
+  "duration": null,
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Treat when systolic >= 160 mmHg or diastolic >= 110 mmHg; aim for about 140/90; diastolic must NOT go below 90 mmHg (MSF).",
+   "Too much, or too fast, can cause a sudden fall in the mother's blood pressure, placental hypoperfusion and fetal death (MSF). Check BP and fetal heart rate.",
+   "MSF: diuretics and ACE inhibitors are contraindicated in hypertensive disorders of pregnancy; methylergometrine is contraindicated.",
+   "Give magnesium sulfate for severe pre-eclampsia/eclampsia (see magnesium_sulfate_eclampsia); keep calcium gluconate 1 g ready as antidote (MSF)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential obstetric and newborn care, 4.5 Hypertensive disorders in pregnancy (no page date; (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/4-5-hypertensive-disorders-in-pregnancy-51416716.html",
+    "quote": "Labetalol PO: 100 mg twice daily, increased as needed, usually 200-400 mg twice daily. Maximum 2.4 g/day. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source."
+  ],
+  "pregnancy_only": true,
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "methyldopa_oral_hypertension_pregnancy",
+  "name": "methyldopa",
+  "alternative_names": [
+   "Aldomet"
+  ],
+  "route": "oral",
+  "indication": "high blood pressure in pregnancy (not severe; or after IV control): pregnant woman, by mouth",
+  "dose_mg_per_kg": null,
+  "frequency": "2 or 3 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": 3000,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "250 mg 2 or 3 times daily for 2 days, then increase if necessary; usually about 1.5 g a day; maximum 3 g a day (MSF).",
+  "duration": null,
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Treat when systolic >= 160 mmHg or diastolic >= 110 mmHg; aim for about 140/90; diastolic must NOT go below 90 mmHg (MSF).",
+   "Too much, or too fast, can cause a sudden fall in the mother's blood pressure, placental hypoperfusion and fetal death (MSF). Check BP and fetal heart rate.",
+   "MSF: diuretics and ACE inhibitors are contraindicated in hypertensive disorders of pregnancy; methylergometrine is contraindicated.",
+   "Give magnesium sulfate for severe pre-eclampsia/eclampsia (see magnesium_sulfate_eclampsia); keep calcium gluconate 1 g ready as antidote (MSF)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential obstetric and newborn care, 4.5 Hypertensive disorders in pregnancy (no page date; (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/4-5-hypertensive-disorders-in-pregnancy-51416716.html",
+    "quote": "Methyldopa PO: \"250 mg 2 or 3 times daily for 2 days, then increase if necessary.\" Usually about 1.5 g/day, maximum 3 g/day. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source."
+  ],
+  "pregnancy_only": true,
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "calcium_gluconate_magnesium_toxicity_under20kg",
+  "name": "calcium gluconate",
+  "alternative_names": [
+   "calcium gluconate 10%"
+  ],
+  "route": "slow IV (over at least 5 minutes)",
+  "indication": "magnesium sulfate overdose (antidote): child under 20 kg",
+  "dose_mg_per_kg": [
+   50,
+   50
+  ],
+  "frequency": "once",
+  "max_single_dose_mg": 1000,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": 20,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "0.5 ml/kg of 10% calcium gluconate (max 10 ml) by slow IV over at least 5 minutes (MSF). Paediatric slow IV: dilute 1 part in 4 parts diluent; may be given undiluted in an emergency (MSF).",
+  "duration": null,
+  "strengths": [
+   "10% solution, 1 g in 10 ml ampoule (100 mg/ml)"
+  ],
+  "contraindications": [
+   "Severe kidney disease (MSF).",
+   "Receiving cardiac glycosides such as digoxin (MSF)."
+  ],
+  "warnings": [
+   "Stop the magnesium sulfate first (MSF). Seizures may recur after the antidote (MSF).",
+   "NEVER by IM or SC injection (MSF). Extravasation can cause tissue necrosis. Lie flat before injection and for 30 to 60 minutes after (MSF).",
+   "Too fast or too much: high calcium; monitor serum calcium and ECG where possible (MSF).",
+   "Do not give ceftriaxone to newborns receiving calcium gluconate (calcium-ceftriaxone precipitation) (MSF).",
+   "10% solution = 100 mg/ml; 1 g = 2.2 mmol or 4.5 mEq, about 89 mg calcium (MSF)."
+  ],
+  "seek_help": [
+   "Magnesium overdose signs (MSF): mother - knee (patellar) reflex weak then absent (early sign), low BP, drowsiness, confusion, slurred speech, slow pulse, breathing under 12/minute; newborn - floppy, apnoea, slow breathing. Urine under 30 ml/hour or 100 ml/4 hours: stop magnesium."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, CALCIUM GLUCONATE injectable (last updated November 2022)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/calcium-gluconate-injectable-16682510.html",
+    "quote": "Magnesium sulfate intoxication: child under 20 kg \"0.5 ml/kg (max. 10 ml)\" slow IV; child 20 kg and over and adult \"10 ml\" slow IV; slow IV \"over at least 5 minutes\". 1 g ampoule (100 mg/ml, 10 ml; 10% solution). \"NEVER USE BY IM OR SC INJECTION.\" \"Do not administer to patients with severe renal disease or patients receiving cardiac glycosides.\" [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source. dose_mg_per_kg 50 and cap 1000 mg are WRITER ARITHMETIC from the printed 0.5 ml/kg (max 10 ml) of a 100 mg/ml solution, so the calculator can give mL (strength_per_ml=100).",
+   "Newborns refused by default rule: MSF's Mg-intoxication line says 'child under 20 kg' with no newborn wording (its hypocalcaemia line says 'neonate and child'). Vetter to decide."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "calcium_gluconate_magnesium_toxicity_20kg",
+  "name": "calcium gluconate",
+  "alternative_names": [
+   "calcium gluconate 10%"
+  ],
+  "route": "slow IV (over at least 5 minutes)",
+  "indication": "magnesium sulfate overdose (antidote): 20 kg and over and adults (incl. pregnancy)",
+  "dose_mg_per_kg": null,
+  "frequency": "once",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": 20,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 1000,
+  "adult_dose": "1 g (10 ml of 10%) slow IV",
+  "fixed_dose": "1 g = 10 ml of 10% calcium gluconate by slow IV over at least 5 minutes (MSF Essential Drugs: '10 ml'; MSF magnesium sulfate page and MSF obstetric guide: '1 g').",
+  "duration": null,
+  "strengths": [
+   "10% solution, 1 g in 10 ml ampoule (100 mg/ml)"
+  ],
+  "contraindications": [
+   "Severe kidney disease (MSF).",
+   "Receiving cardiac glycosides such as digoxin (MSF)."
+  ],
+  "warnings": [
+   "Stop the magnesium sulfate first (MSF). Seizures may recur after the antidote (MSF).",
+   "NEVER by IM or SC injection (MSF). Extravasation can cause tissue necrosis. Lie flat before injection and for 30 to 60 minutes after (MSF).",
+   "Too fast or too much: high calcium; monitor serum calcium and ECG where possible (MSF).",
+   "Do not give ceftriaxone to newborns receiving calcium gluconate (calcium-ceftriaxone precipitation) (MSF).",
+   "10% solution = 100 mg/ml; 1 g = 2.2 mmol or 4.5 mEq, about 89 mg calcium (MSF).",
+   "Pregnancy and breastfeeding: no contraindication (MSF)."
+  ],
+  "seek_help": [
+   "Magnesium overdose signs (MSF): mother - knee (patellar) reflex weak then absent (early sign), low BP, drowsiness, confusion, slurred speech, slow pulse, breathing under 12/minute; newborn - floppy, apnoea, slow breathing. Urine under 30 ml/hour or 100 ml/4 hours: stop magnesium."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, CALCIUM GLUCONATE injectable (last updated November 2022)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/calcium-gluconate-injectable-16682510.html",
+    "quote": "Magnesium sulfate intoxication: child under 20 kg \"0.5 ml/kg (max. 10 ml)\" slow IV; child 20 kg and over and adult \"10 ml\" slow IV; slow IV \"over at least 5 minutes\". 1 g ampoule (100 mg/ml, 10 ml; 10% solution). \"NEVER USE BY IM OR SC INJECTION.\" \"Do not administer to patients with severe renal disease or patients receiving cardiac glycosides.\" [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, MAGNESIUM SULFATE injectable (last updated October 2024)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/magnesium-sulfate-mgso4-injectable-16682893.html",
+    "quote": "\"If signs of overdosage are observed: stop magnesium sulfate and give 1 g calcium gluconate by slow IV route as an antidote\" \"(in this event, seizures may recur).\" Signs: \"diminished then absent patellar reflex (early sign)\" ... \"respiratory depression (respiratory rate < 12/minute).\" Urine \"< 30 ml/hour or 100 ml/4 hour\". [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential obstetric and newborn care, 4.5 Hypertensive disorders in pregnancy (no page date; (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/4-5-hypertensive-disorders-in-pregnancy-51416716.html",
+    "quote": "\"If the patellar reflex disappears, stop magnesium sulfate immediately and administer calcium gluconate (1 g IV).\" \"Have calcium gluconate, the antidote of magnesium sulfate, immediately available (1 g ampoule).\" [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: three MSF books agree (10 ml of 10% = 1 g) but are one publisher = one source.",
+   "Not pregnancy_only: MSF EssDr gives the antidote for any magnesium sulfate intoxication, child or adult."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "chlorhexidine_cord_gel",
+  "name": "chlorhexidine 7.1% gel",
+  "alternative_names": [
+   "chlorhexidine digluconate 7.1%",
+   "chlorhexidine cord gel",
+   "chlorhexidine"
+  ],
+  "route": "topical (umbilical cord stump)",
+  "indication": "newborn cord care (umbilical cord antisepsis, in specific settings): newborn",
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0,
+  "max_age_years": 0.08,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": true,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "3 g (one sachet) applied to the stump AND base of the umbilical cord once daily for 7 days, starting as soon as possible after birth (MSF). Home births: start within the first 7 days of life (MSF).",
+  "duration": "7 days",
+  "strengths": [
+   "7.1% chlorhexidine (di)gluconate gel, 3 g single-dose sachet; 20 g tube (one patient only) (MSF)"
+  ],
+  "contraindications": [
+   "Do not use on other parts of the body (MSF)."
+  ],
+  "warnings": [
+   "Eye contact: rinse immediately with water - risk of eye damage (MSF).",
+   "Do not use with soap, creams, lotions or another antiseptic (incompatibility) (MSF).",
+   "Prefer 3 g sachets; a 20 g tube is for one baby only (MSF).",
+   "MSF indication is 'in specific settings' - WHO guidance on which settings was not opened (GAP)."
+  ],
+  "seek_help": [
+   "Redness spreading onto the belly skin, pus or bad smell from the cord, fever or poor feeding: omphalitis / newborn infection - needs antibiotics."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, CHLORHEXIDINE 7.1%, dermal gel (last updated January 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/chlorhexidine-7-1-dermal-gel-16687056.html",
+    "quote": "\"7.1% chlorhexidine (di)gluconate dermal gel, in 3 g single-dose sachet and 20 g tube.\" \"Antisepsis of umbilical cord (in specific settings)\"; 3 g per application, once daily for 7 days, \"starting as soon as possible after birth\" (home births \"within the first 7 days of life\"). \"The gel should be applied to the stump and base of the umbilical cord.\" Omphalitis: 3 times daily \"as long as required.\" [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "Omphalitis, adjunct to antibiotics (MSF; related but different use)",
+    "when": "infected cord (omphalitis), with systemic antibiotics",
+    "dose_mg_per_kg": null,
+    "frequency": "3 times daily",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "3 g to the stump and base 3 times daily, as long as required (MSF)",
+    "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/chlorhexidine-7-1-dermal-gel-16687056.html",
+    "quote": "Adjunctive treatment of omphalitis: 3 times daily \"as long as required.\" [fetch tool paraphrase]",
+    "min_age_years": 0,
+    "max_age_years": 0.08,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "Provisional: one source (MSF). WHO recommendation on chlorhexidine cord care not opened (search budget).",
+   "max_age_years 0.08 (about 1 month) is a WRITER ADAPTATION to keep the entry to newborns; the source's limit is 'start within the first 7 days', 7-day course."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "ringer_lactate_haemorrhagic_shock",
+  "name": "Ringer lactate",
+  "alternative_names": [
+   "Ringer's lactate",
+   "lactated Ringer's",
+   "Hartmann's solution",
+   "RL",
+   "LR",
+   "IV fluids"
+  ],
+  "route": "IV",
+  "indication": "haemorrhagic shock (shock from blood loss): child and adult, while blood is not available",
+  "dose_mg_per_kg": null,
+  "frequency": "bolus, repeat after reassessment",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "mL, not mg. While blood is unavailable (MSF): children 20 ml/kg as fast as possible; adults 250 to 500 ml as fast as possible. Stop RL once blood is available. Blood (MSF): under 20 kg 20 ml/kg whole blood; 20 kg and over and adults one adult unit; repeat if needed.",
+  "duration": null,
+  "strengths": [
+   "500 ml and 1000 ml bags"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Watch for fluid overload during RL (MSF Shock). If it occurs: sit up, slow the drip to a minimum, IV furosemide (child 0.5 mg/kg; adult 40 mg), watch 30 minutes; if fluids still needed restart at half the previous rate. At risk: severely malnourished children, severe malaria, heart disease, severe anaemia, older people (MSF).",
+   "Trauma within 3 hours: tranexamic acid (see tranexamic_acid_trauma_*) (MSF).",
+   "MSF Essential Drugs (live entry ringer_lactate_severe_dehydration): replace blood loss with 3 times the lost volume ONLY if loss is not over 1500 ml in adults and heart and kidneys are normal - related figure, different framing."
+  ],
+  "seek_help": [
+   "Stop the bleeding (pressure, tourniquet) - fluids do not replace blood. Blood transfusion is the treatment (MSF)."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Shock (last updated September 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/shock-16689371.html",
+    "quote": "Haemorrhagic shock: blood under 20 kg 20 ml/kg whole blood, 20 kg+ and adults one adult unit, repeat if needed. RL while blood unavailable: children 20 ml/kg bolus as fast as possible; adults 250 to 500 ml as fast as possible; stop RL once blood is available. Fluid overload: furosemide 0.5 mg/kg children, 40 mg adults; restart at half rate. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Child/adult boundary for the RL bolus is not printed in the text read (blood uses 20 kg). Not ranked; vetter to read."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source (MSF Shock; MSF Essential Drugs RL is same publisher). Newborns refused by the default rule."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "ringer_lactate_anaphylactic_shock",
+  "name": "Ringer lactate",
+  "alternative_names": [
+   "Ringer's lactate",
+   "lactated Ringer's",
+   "Hartmann's solution",
+   "RL",
+   "LR",
+   "IV fluids"
+  ],
+  "route": "IV",
+  "indication": "anaphylactic shock: child and adult, with IM epinephrine",
+  "dose_mg_per_kg": null,
+  "frequency": "bolus; repeat once after 15 minutes if needed",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "mL, not mg. MSF: children 10 ml/kg as fast as possible; adults 500 ml as fast as possible; repeat once if poor perfusion persists after 15 minutes.",
+  "duration": null,
+  "strengths": [
+   "500 ml and 1000 ml bags"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Watch for fluid overload during RL (MSF Shock). If it occurs: sit up, slow the drip to a minimum, IV furosemide (child 0.5 mg/kg; adult 40 mg), watch 30 minutes; if fluids still needed restart at half the previous rate. At risk: severely malnourished children, severe malaria, heart disease, severe anaemia, older people (MSF).",
+   "Epinephrine IM comes FIRST (see epinephrine_im_anaphylaxis_*). Stridor: nebulised epinephrine (epinephrine_nebulised_stridor)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Shock (last updated September 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/shock-16689371.html",
+    "quote": "Anaphylactic shock RL bolus: children 10 ml/kg as fast as possible; adults 500 ml as fast as possible; repeat once if poor perfusion persists after 15 minutes. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "ringer_lactate_septic_shock",
+  "name": "Ringer lactate",
+  "alternative_names": [
+   "Ringer's lactate",
+   "lactated Ringer's",
+   "Hartmann's solution",
+   "RL",
+   "LR",
+   "IV fluids"
+  ],
+  "route": "IV",
+  "indication": "septic shock: 15 years and over and adults (children: maintenance only)",
+  "dose_mg_per_kg": null,
+  "frequency": "one bolus",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 15,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "mL, not mg. MSF: adolescents 15 years and over and adults: one bolus of 250 to 500 ml RL as fast as possible. Children and adolescents under 15: G5%-RL as maintenance fluid only (MSF Appendix 1 - not opened: GAP).",
+  "duration": null,
+  "strengths": [
+   "500 ml and 1000 ml bags"
+  ],
+  "contraindications": [
+   "Under 15: MSF gives no RL bolus for septic shock - maintenance fluid only (Appendix 1 rates not opened)."
+  ],
+  "warnings": [
+   "Watch for fluid overload during RL (MSF Shock). If it occurs: sit up, slow the drip to a minimum, IV furosemide (child 0.5 mg/kg; adult 40 mg), watch 30 minutes; if fluids still needed restart at half the previous rate. At risk: severely malnourished children, severe malaria, heart disease, severe anaemia, older people (MSF).",
+   "Give antibiotics at once (MSF Shock table; see ceftriaxone/ampicillin/gentamicin severe entries)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Shock (last updated September 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/shock-16689371.html",
+    "quote": "Septic shock fluids: children and adolescents under 15 get G5%-RL as maintenance fluid (see Appendix 1); adolescents 15 and over and adults get one bolus of 250 to 500 ml RL as fast as possible. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "ringer_lactate_hypovolaemic_shock",
+  "name": "Ringer lactate",
+  "alternative_names": [
+   "Ringer's lactate",
+   "lactated Ringer's",
+   "Hartmann's solution",
+   "RL",
+   "LR",
+   "IV fluids"
+  ],
+  "route": "IV",
+  "indication": "hypovolaemic shock not from bleeding (e.g. fluid loss): child and adult",
+  "dose_mg_per_kg": null,
+  "frequency": "see fixed_dose",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "mL, not mg. MSF: under 1 year 30 ml/kg over 1 hour, then 70 ml/kg over 5 hours; 1 to 14 years 30 ml/kg over 30 minutes, then 70 ml/kg over 2.5 hours; 15 years and over and adults 250 to 500 ml as fast as possible, repeated once if needed, then adjusted up to 70 ml/kg over 2.5 hours.",
+  "duration": null,
+  "strengths": [
+   "500 ml and 1000 ml bags"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Watch for fluid overload during RL (MSF Shock). If it occurs: sit up, slow the drip to a minimum, IV furosemide (child 0.5 mg/kg; adult 40 mg), watch 30 minutes; if fluids still needed restart at half the previous rate. At risk: severely malnourished children, severe malaria, heart disease, severe anaemia, older people (MSF)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Shock (last updated September 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/shock-16689371.html",
+    "quote": "Hypovolaemic non-haemorrhagic shock RL: under 1 year 30 ml/kg over 1 hour then 70 ml/kg over 5 hours; 1 to 14 years 30 ml/kg over 30 minutes then 70 ml/kg over 2.5 hours; 15 and over and adults 250 to 500 ml as fast as possible, repeated once if needed, then up to 70 ml/kg over 2.5 hours. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Adults: MSF Shock 250-500 ml boluses then up to 70 ml/kg over 2.5 h vs WHO Plan C (live ringer_lactate_severe_dehydration) 30 ml/kg over 30 min then 70 ml/kg over 2.5 h - different uses (shock vs severe dehydration). Children 1-14 years match Plan C."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source. Not in the brief (bonus: printed on the same page)."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "ringer_lactate_burns",
+  "name": "Ringer lactate",
+  "alternative_names": [
+   "Ringer's lactate",
+   "lactated Ringer's",
+   "Hartmann's solution",
+   "RL",
+   "LR",
+   "IV fluids"
+  ],
+  "route": "IV",
+  "indication": "burns: fluid resuscitation in the first 48 hours (formula), child and adult",
+  "dose_mg_per_kg": null,
+  "frequency": "see fixed_dose",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "mL, not mg. MSF burns formula: first 8 hours and hours 8-24: 2 ml/kg x % body surface area (BSA) of RL in each period; children under 12 also get maintenance fluid (alternate RL and 5% glucose); 12 and over and adults RL alone. Hours 24-48: children under 12 daily maintenance IV fluid minus oral intake; 12 and over and adults 40 ml/kg RL minus oral intake. Inhalation or electrical burns: increase by 50% (3 ml/kg x % BSA for the first 8 h). Use at most 50% BSA in the calculation.",
+  "duration": "48 hours, then adjust",
+  "strengths": [
+   "500 ml and 1000 ml bags"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Adjust to urine output (MSF): under 1 year 1-2 ml/kg/h; 1-12 years 1-1.5 ml/kg/h; 12 and over 0.5-1 ml/kg/h; electrical burns 1-2 ml/kg/h.",
+   "Systolic BP targets (MSF): under 1 year at least 60 mmHg; 1-12 years 70-90 + (2 x age); 12 and over at least 100 mmHg.",
+   "Severe burn (MSF): over 10% BSA in children, over 15% in adults. Urinary catheter over 15% BSA; nasogastric tube over 20% BSA (MSF).",
+   "Oral milk, broth and tube feeds are subtracted from the day-2 IV volume; drinking water is not counted (MSF)."
+  ],
+  "seek_help": [
+   "Burns over 10% (child) or 15% (adult), face/airway burns, electrical burns: severe - specialist care."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Burns (last updated August 2022)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/burns-18482397.html",
+    "quote": "Children under 12 and adults: 2 ml/kg x % BSA of RL plus maintenance over hours 0-8 and 8-24; adults and 12+ RL alone. Day 2: under 12 maintenance minus oral intake; 12+ 40 ml/kg RL minus oral intake. +50% (3 ml/kg x % BSA first 8 h) for inhalation or electrical burns. BSA capped at 50%. \"Maintenance fluid: alternate RL and 5% glucose\". Urine and BP targets as in warnings. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source; the formula came back as a fetch-tool PARAPHRASE - vetter must re-read the table (especially whether 2 ml/kg x %BSA is given in EACH of the 0-8 h and 8-24 h periods).",
+   "No IV-start BSA threshold printed on the page read (GAP). Maintenance rates by weight not captured (GAP)."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "epinephrine_nebulised_stridor",
+  "name": "epinephrine",
+  "alternative_names": [
+   "adrenaline",
+   "nebulised adrenaline"
+  ],
+  "route": "nebulised",
+  "indication": "stridor in anaphylaxis (noisy breathing from throat swelling): by nebuliser, child and adult, after IM epinephrine",
+  "dose_mg_per_kg": [
+   0.5,
+   0.5
+  ],
+  "frequency": "per nebulisation (repeat interval not printed on the page read)",
+  "max_single_dose_mg": 5,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "0.5 mg/kg per dose (max 5 mg) of 1 mg/ml epinephrine in 5 ml 0.9% sodium chloride, nebulised over 10 to 15 minutes (MSF).",
+  "duration": null,
+  "strengths": [
+   "1 mg/ml (1:1000) ampoule - 0.5 mg/kg = 0.5 ml/kg (writer arithmetic), max 5 ml"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "IM epinephrine comes first in anaphylaxis (see epinephrine_im_anaphylaxis_*); nebulised epinephrine is added for stridor (MSF).",
+   "Croup is a different use (not drafted; WHO Pocket Book croup section not reachable).",
+   "doses_per_day=1 is set only so the calculator does not invent a daily total; the page read gives no repeat interval."
+  ],
+  "seek_help": [
+   "Stridor at rest, drooling, cannot swallow, blue lips: airway emergency."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Shock (last updated September 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/shock-16689371.html",
+    "quote": "Anaphylactic shock, nebulised epinephrine for stridor: 0.5 mg/kg/dose (max 5 mg) in 5 ml of 0.9% sodium chloride over 10 to 15 minutes. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source (MSF Shock). Newborns refused by the default rule (no age printed)."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "hydrocortisone_cream_skin",
+  "name": "hydrocortisone cream",
+  "alternative_names": [
+   "hydrocortisone 1% cream",
+   "hydrocortisone ointment",
+   "hydrocortisone for skin",
+   "Cortaid"
+  ],
+  "route": "topical (skin)",
+  "indication": "itchy or inflamed skin (eczema, insect bites, chilblain itch): thin layer, 10 years and over",
+  "dose_mg_per_kg": null,
+  "frequency": "once or twice a day",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 10,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Thin layer to cover the affected area, usually once or twice a day. One fingertip unit (tip of the finger to the first crease) covers an area about twice the size of the palm. Not longer than 7 days unless a pharmacist or doctor says so (NHS).",
+  "duration": "no more than 7 days without advice",
+  "strengths": [
+   "0.5% and 1% cream or ointment (over the counter); the NHS page read does not state a strength"
+  ],
+  "contraindications": [
+   "Cuts or wounds (NHS).",
+   "Acne or rosacea, cold sores, perioral dermatitis, bacterial skin infections, chickenpox or shingles (NHS).",
+   "Children under 10: only if a doctor or pharmacist advises (NHS)."
+  ],
+  "warnings": [
+   "Not on the face, penis or vulva without first talking to a pharmacist or doctor (NHS).",
+   "Do not cover the treated area with a dressing or plaster (NHS). Do not swallow.",
+   "Long-term prescribed use: do not stop suddenly (withdrawal reaction) (NHS).",
+   "Treated clothing and bedding burn more easily: keep away from flames (NHS)."
+  ],
+  "seek_help": [
+   "No better after 7 days, or skin looks infected (pus, spreading redness)."
+  ],
+  "sources": [
+   {
+    "source": "NHS, How and when to use hydrocortisone for skin (reviewed 28 August 2025)",
+    "url": "https://www.nhs.uk/medicines/hydrocortisone-for-skin/how-and-when-to-use-hydrocortisone-for-skin/",
+    "quote": "Thin layer, fingertip unit covers about twice the palm, usually once or twice a day, not more than 7 days unless a pharmacist or doctor advises; adults and children 10 and over; under 10 only if a doctor or pharmacist advises; not on cuts or wounds; not on face, penis or vulva without advice; do not cover with a dressing. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source. Not a medicine weight dose: application amount only."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "naloxone_opioid_overdose_child",
+  "name": "naloxone",
+  "alternative_names": [
+   "Narcan",
+   "naloxone hydrochloride"
+  ],
+  "route": "IV (IM or SC if no IV)",
+  "indication": "opioid overdose (slow or stopped breathing, pinpoint pupils): newborn and child under 18",
+  "dose_mg_per_kg": [
+   0.01,
+   0.01
+  ],
+  "frequency": "initial dose; may repeat (see alternative 0.1 mg/kg if no response)",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": true,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": null,
+  "strengths": [
+   "1 mg/ml injection (2 mg in 2 ml prefilled syringe)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Opioid-dependent person: abrupt reversal \"may precipitate an acute withdrawal syndrome\" (label).",
+   "Some opioids last longer than naloxone: keep watching and repeat doses as needed (label).",
+   "Breathing support (rescue breaths) matters as much as the drug.",
+   "Nasal spray products not covered here (no nasal label opened: GAP)."
+  ],
+  "seek_help": [
+   "No response: question whether opioids are the cause (label)."
+  ],
+  "sources": [
+   {
+    "source": "DailyMed FDA label: Naloxone Hydrochloride Injection USP 1 mg/ml (Eugia; revised January 2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bcf426a-b4fc-4f24-9ad0-fb26168a0b56",
+    "quote": "Adults: \"An initial dose of 0.4 mg to 2 mg of naloxone hydrochloride injection may be administered intravenously\", repeat at 2- to 3-minute intervals; \"If no response is observed after 10 mg ... have been administered\" question the diagnosis. IM or SC if IV not available. Paediatric: \"The usual initial dose in pediatric patients is 0.01 mg/kg body weight given intravenously\"; if not effective 0.1 mg/kg; IM/SC in divided doses if no IV. Neonates: \"The usual initial dose is 0.01 mg/kg body weight administered intravenously, intramuscularly or subcutaneously.\" Strength 2 mg per 2 mL (1 mg/mL). [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "Second dose if the first is not effective (same label)",
+    "when": "child: first dose 0.01 mg/kg gave no response",
+    "dose_mg_per_kg": [
+     0.1,
+     0.1
+    ],
+    "frequency": "once",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bcf426a-b4fc-4f24-9ad0-fb26168a0b56",
+    "quote": "if the first dose is not effective, a dose of 0.1 mg/kg may be given [fetch tool paraphrase]",
+    "min_age_years": 0,
+    "max_age_years": 17.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     1,
+     1
+    ]
+   }
+  ],
+  "field_notes": [
+   "Provisional: one source (one FDA label). max_age 17.99 / adult from 18 is a WRITER ADAPTATION: the label's 'pediatric' age limit was not captured.",
+   "doses_per_day=1 stops the calculator inventing a daily total; the drug may be repeated as needed."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "naloxone_opioid_overdose_adult",
+  "name": "naloxone",
+  "alternative_names": [
+   "Narcan",
+   "naloxone hydrochloride"
+  ],
+  "route": "IV (IM or SC if no IV)",
+  "indication": "opioid overdose (slow or stopped breathing, pinpoint pupils): adult",
+  "dose_mg_per_kg": null,
+  "frequency": "every 2 to 3 minutes as needed",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": "0.4 to 2 mg IV, repeat every 2-3 min; reconsider after 10 mg",
+  "fixed_dose": "0.4 mg to 2 mg IV; repeat every 2 to 3 minutes if the response is not enough. If no response after 10 mg in total, question the diagnosis. IM or SC if no IV (FDA label).",
+  "duration": null,
+  "strengths": [
+   "1 mg/ml injection (2 mg in 2 ml prefilled syringe)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Opioid-dependent person: abrupt reversal \"may precipitate an acute withdrawal syndrome\" (label).",
+   "Some opioids last longer than naloxone: keep watching and repeat doses as needed (label).",
+   "Breathing support (rescue breaths) matters as much as the drug.",
+   "Nasal spray products not covered here (no nasal label opened: GAP)."
+  ],
+  "seek_help": [
+   "No response after 10 mg total: probably not (only) opioids (label)."
+  ],
+  "sources": [
+   {
+    "source": "DailyMed FDA label: Naloxone Hydrochloride Injection USP 1 mg/ml (Eugia; revised January 2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bcf426a-b4fc-4f24-9ad0-fb26168a0b56",
+    "quote": "Adults: \"An initial dose of 0.4 mg to 2 mg of naloxone hydrochloride injection may be administered intravenously\", repeat at 2- to 3-minute intervals; \"If no response is observed after 10 mg ... have been administered\" question the diagnosis. IM or SC if IV not available. Paediatric: \"The usual initial dose in pediatric patients is 0.01 mg/kg body weight given intravenously\"; if not effective 0.1 mg/kg; IM/SC in divided doses if no IV. Neonates: \"The usual initial dose is 0.01 mg/kg body weight administered intravenously, intramuscularly or subcutaneously.\" Strength 2 mg per 2 mL (1 mg/mL). [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "valproate_epilepsy_2to11",
+  "name": "valproate",
+  "alternative_names": [
+   "sodium valproate",
+   "valproic acid",
+   "VPA",
+   "Depakote",
+   "Epilim",
+   "Depakine"
+  ],
+  "route": "oral",
+  "indication": "epilepsy (long-term seizure prevention): child 2 to 11 years",
+  "dose_mg_per_kg": [
+   5,
+   7.5
+  ],
+  "frequency": "twice daily (starting dose); increase weekly",
+  "max_single_dose_mg": 600,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 2,
+  "max_age_years": 11.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Start 10 to 15 mg/kg once daily OR 5 to 7.5 mg/kg twice daily; increase by 5 to 10 mg/kg each week up to 12.5 to 15 mg/kg twice daily; maximum 600 mg twice daily (MSF).",
+  "duration": "long-term",
+  "strengths": [],
+  "contraindications": [
+   "Pregnancy: \"VPA must not be prescribed in pregnant women and girls.\" (MSF Epilepsy) - highest risk of major congenital malformations and neurodevelopmental disorders. If VPA is the only option in pregnancy, divide doses through the day to reduce peak levels (MSF, paraphrase).",
+   "MSF Seizures page: contraindicated in women and girls who are or may become pregnant; every effort to find a safer alternative; if VPA is the only drug for prolonged status epilepticus, use the lowest possible dose (paraphrase).",
+   "Women and girls who could become pregnant: use only if other medicines fail or are not tolerated; pregnancy test before starting and regularly if not on effective contraception (MSF Epilepsy, paraphrase).",
+   "\"VPA is contraindicated in children less than 2 years (increased risk of hepatotoxicity).\" (MSF Epilepsy)",
+   "Liver disease (MSF Seizures)."
+  ],
+  "warnings": [
+   "Long-term, daily, without interruption; stopping or cutting a dose suddenly can provoke seizures (MSF).",
+   "Stopping may be considered after at least 2 years without seizures: taper slowly (e.g. 10% every 2 weeks) over at least 3 months (MSF).",
+   "Contraception: with levetiracetam or valproate, implants and oral contraceptives can also be used (MSF).",
+   "Reduce dose in kidney impairment (MSF Seizures, IV loading context).",
+   "Different use (status epilepticus, IV loading, MSF Seizures): child 2 years+ 20 mg/kg (max 1.5 g) over 5 min, repeat once (total cap 40 mg/kg or 3 g), then 5-7.5 mg/kg (max 600 mg) twice daily by mouth from 6-8 h; adult 40 mg/kg (max 3 g) over 10 min, then 1 g twice daily by mouth from 12 h. Pregnant woman: 20 mg/kg over 5 min option."
+  ],
+  "seek_help": [
+   "Yellow eyes, vomiting, drowsiness or loss of seizure control: possible liver damage - stop and get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Epilepsy (last updated October 2024)",
+    "url": "https://medicalguidelines.msf.org/en/node/2149",
+    "quote": "Valproic acid oral, children 2 to 11 years: start 10 to 15 mg/kg once daily or 5 to 7.5 mg/kg twice daily; increase by 5 to 10 mg/kg weekly up to 12.5 to 15 mg/kg twice daily; maximum 600 mg twice daily. \"VPA is contraindicated in children less than 2 years (increased risk of hepatotoxicity).\" \"VPA must not be prescribed in pregnant women and girls.\" [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Clinical guidelines, Generalised tonic-clonic seizures and convulsive status epilepticus (last updated October 2024)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/seizures-16688992.html",
+    "quote": "VPA contraindicated in children under 2 and liver disease, and in women and girls who are or may become pregnant; if VPA is the only drug, lowest possible dose. [paraphrase] [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "Once-daily start (MSF)",
+    "when": "same use, once-daily start",
+    "dose_mg_per_kg": [
+     10,
+     15
+    ],
+    "frequency": "once daily",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://medicalguidelines.msf.org/en/node/2149",
+    "quote": "start at 10 to 15 mg/kg once daily [fetch tool paraphrase]",
+    "min_age_years": 2,
+    "max_age_years": 11.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     1,
+     1
+    ]
+   },
+   {
+    "label": "Target after weekly increases (MSF)",
+    "when": "after titration",
+    "dose_mg_per_kg": [
+     12.5,
+     15
+    ],
+    "frequency": "twice daily",
+    "max_single_dose_mg": 600,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://medicalguidelines.msf.org/en/node/2149",
+    "quote": "up to 12.5 to 15 mg/kg twice daily. Maximum 600 mg twice daily [fetch tool paraphrase]",
+    "min_age_years": 2,
+    "max_age_years": 11.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     2,
+     2
+    ]
+   }
+  ],
+  "field_notes": [
+   "Provisional: one source (MSF Epilepsy and MSF Seizures are one publisher).",
+   "avoid_in_pregnancy: MSF says VPA must not be prescribed in pregnant women and girls."
+  ],
+  "avoid_in_pregnancy": true
+ },
+ {
+  "id": "valproate_epilepsy_12plus",
+  "name": "valproate",
+  "alternative_names": [
+   "sodium valproate",
+   "valproic acid",
+   "VPA",
+   "Depakote",
+   "Epilim",
+   "Depakine"
+  ],
+  "route": "oral",
+  "indication": "epilepsy (long-term seizure prevention): 12 years and over and adults",
+  "dose_mg_per_kg": null,
+  "frequency": "once daily at start, then twice daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": 2500,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": "500-600 mg once daily, titrate to 500 mg-1 g twice daily, max 2.5 g/day",
+  "fixed_dose": "Start 500 to 600 mg once daily; increase by 200 mg every 3 days up to 500 mg to 1 g twice daily; maximum 2.5 g a day (MSF).",
+  "duration": "long-term",
+  "strengths": [],
+  "contraindications": [
+   "Pregnancy: \"VPA must not be prescribed in pregnant women and girls.\" (MSF Epilepsy) - highest risk of major congenital malformations and neurodevelopmental disorders. If VPA is the only option in pregnancy, divide doses through the day to reduce peak levels (MSF, paraphrase).",
+   "MSF Seizures page: contraindicated in women and girls who are or may become pregnant; every effort to find a safer alternative; if VPA is the only drug for prolonged status epilepticus, use the lowest possible dose (paraphrase).",
+   "Women and girls who could become pregnant: use only if other medicines fail or are not tolerated; pregnancy test before starting and regularly if not on effective contraception (MSF Epilepsy, paraphrase).",
+   "\"VPA is contraindicated in children less than 2 years (increased risk of hepatotoxicity).\" (MSF Epilepsy)",
+   "Liver disease (MSF Seizures)."
+  ],
+  "warnings": [
+   "Long-term, daily, without interruption; stopping or cutting a dose suddenly can provoke seizures (MSF).",
+   "Stopping may be considered after at least 2 years without seizures: taper slowly (e.g. 10% every 2 weeks) over at least 3 months (MSF).",
+   "Contraception: with levetiracetam or valproate, implants and oral contraceptives can also be used (MSF).",
+   "Reduce dose in kidney impairment (MSF Seizures, IV loading context).",
+   "Different use (status epilepticus, IV loading, MSF Seizures): child 2 years+ 20 mg/kg (max 1.5 g) over 5 min, repeat once (total cap 40 mg/kg or 3 g), then 5-7.5 mg/kg (max 600 mg) twice daily by mouth from 6-8 h; adult 40 mg/kg (max 3 g) over 10 min, then 1 g twice daily by mouth from 12 h. Pregnant woman: 20 mg/kg over 5 min option."
+  ],
+  "seek_help": [
+   "Yellow eyes, vomiting, drowsiness or loss of seizure control: possible liver damage - stop and get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Epilepsy (last updated October 2024)",
+    "url": "https://medicalguidelines.msf.org/en/node/2149",
+    "quote": "Adults and children 12 and over: start 500 to 600 mg once daily; increase by 200 mg every 3 days up to 500 mg to 1 g twice daily; maximum 2.5 g daily. \"VPA must not be prescribed in pregnant women and girls.\" [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Clinical guidelines, Generalised tonic-clonic seizures and convulsive status epilepticus (last updated October 2024)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/seizures-16688992.html",
+    "quote": "VPA contraindicated in women and girls who are or may become pregnant; if the only drug, lowest possible dose; reduce dose in renal impairment. [paraphrase] [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source (one publisher)."
+  ],
+  "avoid_in_pregnancy": true
+ },
+ {
+  "id": "levetiracetam_epilepsy_1to5m",
+  "name": "levetiracetam",
+  "alternative_names": [
+   "Keppra",
+   "LEV"
+  ],
+  "route": "oral",
+  "indication": "epilepsy (long-term seizure prevention): infant 1 to 5 months",
+  "dose_mg_per_kg": [
+   7,
+   7
+  ],
+  "frequency": "once daily (starting dose); increase to at most 21 mg/kg twice daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.08,
+  "max_age_years": 0.49,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Start 7 mg/kg once daily; maximum 21 mg/kg twice daily (MSF).",
+  "duration": "long-term",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Long-term, daily; do not stop suddenly (MSF).",
+   "Caution in kidney impairment or heart disorders (MSF Seizures).",
+   "Different use (status epilepticus loading, MSF Seizures): child from 1 month 40 mg/kg (max 3 g), possible half-dose repeat; adult 60 mg/kg (max 4.5 g); maintenance from 12 h: 1-5 months 7 mg/kg every 12 h; 6 months-15 years 10 mg/kg every 12 h; adults 1 to 1.5 g every 12 h."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Epilepsy (last updated October 2024)",
+    "url": "https://medicalguidelines.msf.org/en/node/2149",
+    "quote": "Levetiracetam oral: infants 1 to 5 months start 7 mg/kg once daily, maximum 21 mg/kg twice daily; children 6 months to 17 years under 50 kg start 10 mg/kg once daily, maximum 30 mg/kg twice daily; children 50 kg and over and adults start 250 mg twice daily, maximum 1.5 g twice daily. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "Top of titration (MSF)",
+    "when": "after increases",
+    "dose_mg_per_kg": [
+     21,
+     21
+    ],
+    "frequency": "twice daily",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://medicalguidelines.msf.org/en/node/2149",
+    "quote": "Maximum 21 mg/kg twice daily [fetch tool paraphrase]",
+    "min_age_years": 0.08,
+    "max_age_years": 0.49,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     2,
+     2
+    ]
+   }
+  ],
+  "field_notes": [
+   "Provisional: one source. Step size between start and maximum not captured (GAP)."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "levetiracetam_epilepsy_child",
+  "name": "levetiracetam",
+  "alternative_names": [
+   "Keppra",
+   "LEV"
+  ],
+  "route": "oral",
+  "indication": "epilepsy (long-term seizure prevention): child 6 months to 17 years under 50 kg",
+  "dose_mg_per_kg": [
+   10,
+   10
+  ],
+  "frequency": "once daily (starting dose); increase to at most 30 mg/kg twice daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.5,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": 50,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Start 10 mg/kg once daily; maximum 30 mg/kg twice daily (MSF).",
+  "duration": "long-term",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Long-term, daily; do not stop suddenly (MSF).",
+   "Caution in kidney impairment or heart disorders (MSF Seizures).",
+   "Different use (status epilepticus loading, MSF Seizures): child from 1 month 40 mg/kg (max 3 g), possible half-dose repeat; adult 60 mg/kg (max 4.5 g); maintenance from 12 h: 1-5 months 7 mg/kg every 12 h; 6 months-15 years 10 mg/kg every 12 h; adults 1 to 1.5 g every 12 h."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Epilepsy (last updated October 2024)",
+    "url": "https://medicalguidelines.msf.org/en/node/2149",
+    "quote": "Children 6 months to 17 years under 50 kg: start 10 mg/kg once daily; maximum 30 mg/kg twice daily. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "Top of titration (MSF)",
+    "when": "after increases",
+    "dose_mg_per_kg": [
+     30,
+     30
+    ],
+    "frequency": "twice daily",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://medicalguidelines.msf.org/en/node/2149",
+    "quote": "Maximum 30 mg/kg twice daily [fetch tool paraphrase]",
+    "min_age_years": 0.5,
+    "max_age_years": 17.99,
+    "min_weight_kg": null,
+    "max_weight_kg": 50,
+    "covers_outside_main": false,
+    "doses_per_day": [
+     2,
+     2
+    ]
+   }
+  ],
+  "field_notes": [
+   "Provisional: one source."
+  ],
+  "doses_per_day": [
+   1,
+   1
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "levetiracetam_epilepsy_50kg",
+  "name": "levetiracetam",
+  "alternative_names": [
+   "Keppra",
+   "LEV"
+  ],
+  "route": "oral",
+  "indication": "epilepsy (long-term seizure prevention): child 50 kg and over",
+  "dose_mg_per_kg": null,
+  "frequency": "twice daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": 3000,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": 50,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Child 50 kg and over and adult: start 250 mg twice daily; maximum 1.5 g twice daily (MSF).",
+  "duration": "long-term",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Long-term, daily; do not stop suddenly (MSF).",
+   "Caution in kidney impairment or heart disorders (MSF Seizures).",
+   "Different use (status epilepticus loading, MSF Seizures): child from 1 month 40 mg/kg (max 3 g), possible half-dose repeat; adult 60 mg/kg (max 4.5 g); maintenance from 12 h: 1-5 months 7 mg/kg every 12 h; 6 months-15 years 10 mg/kg every 12 h; adults 1 to 1.5 g every 12 h."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Epilepsy (last updated October 2024)",
+    "url": "https://medicalguidelines.msf.org/en/node/2149",
+    "quote": "Children 50 kg and over and adults: start at 250 mg twice daily. Maximum 1.5 g twice daily. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source. max_daily_mg 3000 = writer arithmetic from '1.5 g twice daily'.",
+   "Same MSF dose as levetiracetam_epilepsy_adult; split in two so the calculator can express 'child 50 kg and over OR adult' (min_weight 50 here; min_age 18 there)."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "levetiracetam_epilepsy_adult",
+  "name": "levetiracetam",
+  "alternative_names": [
+   "Keppra",
+   "LEV"
+  ],
+  "route": "oral",
+  "indication": "epilepsy (long-term seizure prevention): adult 18 and over (any weight)",
+  "dose_mg_per_kg": null,
+  "frequency": "twice daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": 3000,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Child 50 kg and over and adult: start 250 mg twice daily; maximum 1.5 g twice daily (MSF).",
+  "duration": "long-term",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Long-term, daily; do not stop suddenly (MSF).",
+   "Caution in kidney impairment or heart disorders (MSF Seizures).",
+   "Different use (status epilepticus loading, MSF Seizures): child from 1 month 40 mg/kg (max 3 g), possible half-dose repeat; adult 60 mg/kg (max 4.5 g); maintenance from 12 h: 1-5 months 7 mg/kg every 12 h; 6 months-15 years 10 mg/kg every 12 h; adults 1 to 1.5 g every 12 h."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Epilepsy (last updated October 2024)",
+    "url": "https://medicalguidelines.msf.org/en/node/2149",
+    "quote": "Children 50 kg and over and adults: start at 250 mg twice daily. Maximum 1.5 g twice daily. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source. max_daily_mg 3000 = writer arithmetic from '1.5 g twice daily'.",
+   "Same MSF dose as levetiracetam_epilepsy_50kg (MSF: 'children 50 kg and over and adults')."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "haloperidol_agitation_psychosis_adult",
+  "name": "haloperidol",
+  "alternative_names": [
+   "Haldol"
+  ],
+  "route": "oral or IM",
+  "indication": "severe agitation or aggression in psychosis (not already on antipsychotics): adult, with promethazine",
+  "dose_mg_per_kg": null,
+  "frequency": "may repeat once after 30-60 minutes",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 5,
+  "adult_dose": "5 mg PO or IM (+ promethazine)",
+  "fixed_dose": "Adult: haloperidol 5 mg by mouth + promethazine 25 mg by mouth; repeat after 60 minutes if needed; then promethazine 50 mg IM after a further 60 minutes if still needed. Hostile or aggressive: the same doses IM, repeating after 30 minutes, then promethazine 50 mg IM after a further 30 minutes (MSF Chronic psychoses). MSF EssDr: 5 mg IM with promethazine, repeatable after 30 minutes.",
+  "duration": null,
+  "strengths": [],
+  "contraindications": [
+   "Heart disorders (heart failure, recent heart attack, conduction disorders, slow pulse), dementia, Parkinson's disease, past neuroleptic malignant syndrome (MSF EssDr)."
+  ],
+  "warnings": [
+   "Older people: halve the dose (MSF); injectable maximum 5 mg a day in older people (MSF EssDr).",
+   "Side effects: drowsiness, extrapyramidal effects (stiffness, tremor, abnormal movements), QT prolongation and ventricular arrhythmia, low BP on standing; neuroleptic malignant syndrome (rare - stop at once) (MSF).",
+   "Severe extrapyramidal effects: reduce the dose; biperiden 2 mg once daily by mouth, up to 2 mg 2-3 times daily (trihexyphenidyl same dose if no biperiden) (MSF Chronic psychoses).",
+   "Pregnancy: lowest effective dose; watch the newborn for extrapyramidal signs the first days if used in the third trimester (MSF). Breastfeeding: if absolutely necessary, not over 10 mg daily (MSF EssDr); haloperidol preferred for postpartum psychosis in a breastfeeding woman (MSF).",
+   "Do not combine two antipsychotics (MSF).",
+   "MSF uses diazepam (controlled; outside this table) for severe agitation that is not from delirium or alcohol, and for agitation in people already on antipsychotics - not in this table (library limit)."
+  ],
+  "seek_help": [
+   "Fever with rigid muscles and confusion after haloperidol: neuroleptic malignant syndrome - stop it."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Chronic psychoses (last updated July 2022)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/chronic-psychoses-18482457.html",
+    "quote": "Acute agitation, not on antipsychotics: haloperidol 5 mg PO plus promethazine 25 mg PO, repeat after 60 minutes; then promethazine 50 mg IM after a further 60 minutes. Hostile/aggressive: same doses IM, repeat after 30 minutes, then promethazine 50 mg IM. Already on antipsychotics: diazepam. Elderly: halve the dose. Pregnancy: minimal effective dose. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential Drugs, HALOPERIDOL injectable (last updated February 2024)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/haloperidol-injectable-16682758.html",
+    "quote": "5 mg/ml ampoule, IM only. Agitation or aggressive behaviour in acute or chronic psychosis with promethazine: adults 5 mg, repeatable after 30 minutes. Older patients: halve dose, max 5 mg daily. No paediatric dose. Breastfeeding: if absolutely necessary not over 10 mg daily. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source (two MSF books). WHO mhGAP not opened (page budget): GAP.",
+   "Adult only: fixed_dose starts with 'Adult' so the calculator refuses under 18 (MSF gives no child dose)."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "haloperidol_psychosis_oral_adult",
+  "name": "haloperidol",
+  "alternative_names": [
+   "Haldol"
+  ],
+  "route": "oral",
+  "indication": "psychosis (chronic or first episode; long-term): adult",
+  "dose_mg_per_kg": null,
+  "frequency": "twice daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": 15,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": "0.5 mg twice daily rising to 2.5-5 mg twice daily; max 15 mg/day",
+  "fixed_dose": "Adult: 0.5 mg twice daily for 3 days, then 1 mg twice daily to the end of week 1, then 2.5 mg twice daily in week 2; after 2 weeks check effect and adherence; if needed 5 mg twice daily. Maximum 15 mg a day (MSF).",
+  "duration": "long-term",
+  "strengths": [],
+  "contraindications": [
+   "Heart disorders (heart failure, recent heart attack, conduction disorders, slow pulse), dementia, Parkinson's disease, past neuroleptic malignant syndrome (MSF EssDr)."
+  ],
+  "warnings": [
+   "Older people: halve the dose (MSF); injectable maximum 5 mg a day in older people (MSF EssDr).",
+   "Side effects: drowsiness, extrapyramidal effects (stiffness, tremor, abnormal movements), QT prolongation and ventricular arrhythmia, low BP on standing; neuroleptic malignant syndrome (rare - stop at once) (MSF).",
+   "Severe extrapyramidal effects: reduce the dose; biperiden 2 mg once daily by mouth, up to 2 mg 2-3 times daily (trihexyphenidyl same dose if no biperiden) (MSF Chronic psychoses).",
+   "Pregnancy: lowest effective dose; watch the newborn for extrapyramidal signs the first days if used in the third trimester (MSF). Breastfeeding: if absolutely necessary, not over 10 mg daily (MSF EssDr); haloperidol preferred for postpartum psychosis in a breastfeeding woman (MSF).",
+   "Do not combine two antipsychotics (MSF).",
+   "MSF uses diazepam (controlled; outside this table) for severe agitation that is not from delirium or alcohol, and for agitation in people already on antipsychotics - not in this table (library limit).",
+   "Long-acting haloperidol decanoate (every 3-4 weeks) only after stabilising on tablets; equivalents 2.5 mg/day oral = 25 mg monthly, 5 = 50, 10 = 100, 15 = 150 (MSF). MSF: \"Long-acting antipsychotics should not be administered\" in pregnancy/breastfeeding context."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Chronic psychoses (last updated July 2022)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/chronic-psychoses-18482457.html",
+    "quote": "Oral haloperidol: \"start with 0.5 mg 2 times daily for 3 days\", then 1 mg twice daily through week 1, then 2.5 mg twice daily in week 2; after 2 weeks if ineffective check adherence then 5 mg twice daily. Maximum 15 mg/day. Alternatives: risperidone 1-3 mg twice daily (max 10 mg/day), olanzapine 10-20 mg/day, chlorpromazine 25-50 mg evening rising to 100 mg three times daily. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source. Alternatives (risperidone, olanzapine, chlorpromazine) printed but not drafted as entries: see NOTES."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "haloperidol_delirium_adult",
+  "name": "haloperidol",
+  "alternative_names": [
+   "Haldol"
+  ],
+  "route": "IM",
+  "indication": "delirium (acute confusional state) or acute alcohol intoxication with agitation: adult",
+  "dose_mg_per_kg": null,
+  "frequency": "every 4 hours if needed",
+  "max_single_dose_mg": null,
+  "max_daily_mg": 5,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 1,
+  "adult_dose": null,
+  "fixed_dose": "Adult: 0.5 to 1 mg IM; repeat after 30 to 60 minutes if needed; further doses every 4 hours if needed; maximum 5 mg a day; no more than 7 days (MSF EssDr).",
+  "duration": "no more than 7 days",
+  "strengths": [],
+  "contraindications": [
+   "Heart disorders (heart failure, recent heart attack, conduction disorders, slow pulse), dementia, Parkinson's disease, past neuroleptic malignant syndrome (MSF EssDr)."
+  ],
+  "warnings": [
+   "Older people: halve the dose (MSF); injectable maximum 5 mg a day in older people (MSF EssDr).",
+   "Side effects: drowsiness, extrapyramidal effects (stiffness, tremor, abnormal movements), QT prolongation and ventricular arrhythmia, low BP on standing; neuroleptic malignant syndrome (rare - stop at once) (MSF).",
+   "Severe extrapyramidal effects: reduce the dose; biperiden 2 mg once daily by mouth, up to 2 mg 2-3 times daily (trihexyphenidyl same dose if no biperiden) (MSF Chronic psychoses).",
+   "Pregnancy: lowest effective dose; watch the newborn for extrapyramidal signs the first days if used in the third trimester (MSF). Breastfeeding: if absolutely necessary, not over 10 mg daily (MSF EssDr); haloperidol preferred for postpartum psychosis in a breastfeeding woman (MSF).",
+   "Do not combine two antipsychotics (MSF).",
+   "MSF uses diazepam (controlled; outside this table) for severe agitation that is not from delirium or alcohol, and for agitation in people already on antipsychotics - not in this table (library limit).",
+   "Switch to oral treatment as soon as possible (MSF). MSF Agitation: avoid diazepam in alcohol intoxication or delirium; use haloperidol."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, HALOPERIDOL injectable (last updated February 2024)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/haloperidol-injectable-16682758.html",
+    "quote": "Acute confusional state (delirium) and acute alcohol intoxication: adults 0.5 to 1 mg, repeatable after 30 to 60 minutes; further doses every 4 hours, maximum 5 mg, 7-day limit. [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Clinical guidelines, Agitation (last updated November 2021)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/agitation-18482441.html",
+    "quote": "\"Avoid diazepam if agitation is related to acute alcohol intoxication or in case of delirium.\" Delirium-related agitation: \"Use haloperidol\" (dose on the Acute confusional state page). [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source (MSF). max_daily_mg 5 reads MSF's 'maximum 5 mg' as per day - vetter to confirm wording."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "pyridoxine_isoniazid_prevention",
+  "name": "pyridoxine",
+  "alternative_names": [
+   "vitamin B6"
+  ],
+  "route": "oral",
+  "indication": "prevention of nerve damage from isoniazid (TB medicine): child and adult",
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Child under 5 kg: 5 mg once daily. Child over 5 kg and adult: 10 mg once daily. For as long as isoniazid continues (MSF).",
+  "duration": "as long as isoniazid continues",
+  "strengths": [
+   "25 mg tablet (also 10 mg and 50 mg) (MSF)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Long use at 200 mg a day or more can itself cause nerve damage (MSF).",
+   "Pregnancy and breastfeeding: no contraindication (MSF).",
+   "Not a dietary B6-deficiency dose: no deficiency indication on the MSF page (GAP)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, PYRIDOXINE = VITAMIN B6 oral (no page date; (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/pyridoxine-vitamin-b6-oral-16684535.html",
+    "quote": "Prevention of isoniazid neuropathy: child under 5 kg 5 mg once daily; child over 5 kg and adult 10 mg once daily, as long as isoniazid continues. Treatment: child 50 mg once daily; adult 50 mg 3 times daily, generally 3 weeks or less, then the preventive dose. May cause \"peripheral neuropathy in the event of prolonged use with doses >= 200 mg daily.\" Pregnancy and breastfeeding: no contraindication. 25 mg tablet (also 10 mg and 50 mg). [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source. Newborns refused by the default rule even though 'child under 5 kg' may include them - vetter to decide."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "pyridoxine_isoniazid_neuropathy",
+  "name": "pyridoxine",
+  "alternative_names": [
+   "vitamin B6"
+  ],
+  "route": "oral",
+  "indication": "treatment of nerve damage from isoniazid (numbness; burning feet): child and adult",
+  "dose_mg_per_kg": null,
+  "frequency": "once daily (child) / 3 times daily (adult)",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Child: 50 mg once daily. Adult: 50 mg 3 times daily. Generally 3 weeks or less, then the preventive dose while isoniazid continues (MSF).",
+  "duration": "generally 3 weeks or less",
+  "strengths": [
+   "25 mg tablet (also 10 mg and 50 mg) (MSF)"
+  ],
+  "contraindications": [],
+  "warnings": [
+   "Long use at 200 mg a day or more can itself cause nerve damage (MSF).",
+   "Pregnancy and breastfeeding: no contraindication (MSF)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, PYRIDOXINE = VITAMIN B6 oral (no page date; (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/pyridoxine-vitamin-b6-oral-16684535.html",
+    "quote": "Prevention of isoniazid neuropathy: child under 5 kg 5 mg once daily; child over 5 kg and adult 10 mg once daily, as long as isoniazid continues. Treatment: child 50 mg once daily; adult 50 mg 3 times daily, generally 3 weeks or less, then the preventive dose. May cause \"peripheral neuropathy in the event of prolonged use with doses >= 200 mg daily.\" Pregnancy and breastfeeding: no contraindication. 25 mg tablet (also 10 mg and 50 mg). [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: one source. Child/adult boundary not printed; newborns refused by default rule."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "lidocaine_digital_block",
+  "name": "lidocaine",
+  "alternative_names": [
+   "lignocaine",
+   "Xylocaine",
+   "lidocaine 1%",
+   "lidocaine 2%"
+  ],
+  "route": "injection around the base of a finger or toe (ring/digital block)",
+  "indication": "digital nerve block (finger or toe; nail removal; ingrown toenail; finger repair): maximum per procedure",
+  "dose_mg_per_kg": null,
+  "frequency": null,
+  "max_single_dose_mg": 200,
+  "max_daily_mg": 200,
+  "max_daily_mg_per_kg": 4.5,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Plain lidocaine 1% WITHOUT epinephrine, injected distally in a circle around the base of the finger or toe, without a tourniquet (MSF). Maximum per procedure: 4.5 mg/kg (FDA) and never over 200 mg total in an adult (MSF; FDA 300 mg); MSF child 5 mg/kg per injection. 1% = 10 mg/ml. Volume per digit: not printed on pages read (GAP).",
+  "duration": null,
+  "strengths": [
+   "10 mg/mL (1%)",
+   "20 mg/mL (2%)"
+  ],
+  "contraindications": [
+   "NEVER use lidocaine with epinephrine on fingers, toes or penis (MSF).",
+   "Known lidocaine allergy; impaired cardiac conduction (MSF)."
+  ],
+  "warnings": [
+   "No tourniquet (MSF).",
+   "Do not use lidocaine to incise an abscess (spreads infection) (MSF).",
+   "Pregnancy and breastfeeding: no contraindication (MSF)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, LIDOCAINE = LIGNOCAINE injectable (no page date; (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/lidocaine-lignocaine-injectable-16682881.html",
+    "quote": "\"minor operations: 1% lidocaine\"; \"dental surgery: 2% lidocaine (plain or with epinephrine)\". \"Child: 5 mg/kg/injection.\" \"Adult: 200 mg = 20 ml of lidocaine 1% or 10 ml of lidocaine 2%.\" \"Do not administer if known allergy to lidocaine, impaired cardiac conduction.\" \"never use solutions with epinephrine for the anaesthesia of extremities (fingers, penile nerve block).\" Extremities: inject distally, in a circle, without tourniquet and without epinephrine. Pregnancy and breastfeeding: no contraindication. \"Do not use lidocaine for the incision of abscesses\". [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "DailyMed FDA label: Lidocaine HCl injection (Hikma source NDC 0143-9577, Sportpharm repackager) [page date: revised 2026-04]",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7adb9ab0-ef91-4c51-baa3-a0b7e12df077",
+    "quote": "the maximum individual dose should not exceed 4.5 mg/kg of body weight ... the maximum total dose does not exceed 300 mg ... [5-year-old ~23 kg] should not exceed approximately 75 mg to 100 mg (3.3 mg/kg to 4.4 mg/kg) [carried from live entry lidocaine_local_infiltration; opened 2026-12-17 by an earlier writer, NOT re-opened in round 6b]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Per-kg cap: FDA 4.5 mg/kg vs MSF child 5 mg/kg per injection - same use (maximum per procedure); 4.5 is the stricter and is held in max_daily_mg_per_kg.",
+   "Total cap: MSF adult 200 mg vs FDA 300 mg - same use; 200 mg is the stricter and is held in max_daily_mg. Both shown."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: MSF and FDA disagree on the total cap (both shown); no technique source (volume per digit, injection sites) opened: GAP.",
+   "Newborns refused by the default rule (as the live infiltration entry)."
+  ],
+  "avoid_in_pregnancy": null
+ },
+ {
+  "id": "lidocaine_dental",
+  "name": "lidocaine",
+  "alternative_names": [
+   "lignocaine",
+   "Xylocaine",
+   "lidocaine 1%",
+   "lidocaine 2%"
+  ],
+  "route": "dental injection (infiltration or nerve block in the mouth)",
+  "indication": "dental anaesthesia (tooth extraction; dental work): maximum per procedure",
+  "dose_mg_per_kg": null,
+  "frequency": null,
+  "max_single_dose_mg": 200,
+  "max_daily_mg": 200,
+  "max_daily_mg_per_kg": 4.5,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Lidocaine 2% (plain or with epinephrine) for dental surgery (MSF). Maximum per procedure: 4.5 mg/kg (FDA) and never over 200 mg total in an adult = 10 ml of 2% (MSF; FDA 300 mg); MSF child 5 mg/kg per injection. 2% = 20 mg/ml. Cartridge size and the heart-disease cartridge limit: NOT on pages read (GAP).",
+  "duration": null,
+  "strengths": [
+   "10 mg/mL (1%)",
+   "20 mg/mL (2%)"
+  ],
+  "contraindications": [
+   "Known lidocaine allergy; impaired cardiac conduction (MSF)."
+  ],
+  "warnings": [
+   "Heart disease: the cartridge limit for lidocaine with epinephrine was NOT found on an opened page (GAP) - do not guess.",
+   "Do not use lidocaine to incise an abscess (MSF).",
+   "Pregnancy and breastfeeding: no contraindication (MSF)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs, LIDOCAINE = LIGNOCAINE injectable (no page date; (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/lidocaine-lignocaine-injectable-16682881.html",
+    "quote": "\"minor operations: 1% lidocaine\"; \"dental surgery: 2% lidocaine (plain or with epinephrine)\". \"Child: 5 mg/kg/injection.\" \"Adult: 200 mg = 20 ml of lidocaine 1% or 10 ml of lidocaine 2%.\" \"Do not administer if known allergy to lidocaine, impaired cardiac conduction.\" \"never use solutions with epinephrine for the anaesthesia of extremities (fingers, penile nerve block).\" Extremities: inject distally, in a circle, without tourniquet and without epinephrine. Pregnancy and breastfeeding: no contraindication. \"Do not use lidocaine for the incision of abscesses\". [fetch tool output 2026-12-17: model summary of a stored copy; quoted fragments are as the tool returned them, the rest is paraphrase - not raw page text]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "DailyMed FDA label: Lidocaine HCl injection (Hikma source NDC 0143-9577, Sportpharm repackager) [page date: revised 2026-04]",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7adb9ab0-ef91-4c51-baa3-a0b7e12df077",
+    "quote": "the maximum individual dose should not exceed 4.5 mg/kg of body weight ... the maximum total dose does not exceed 300 mg ... [5-year-old ~23 kg] should not exceed approximately 75 mg to 100 mg (3.3 mg/kg to 4.4 mg/kg) [carried from live entry lidocaine_local_infiltration; opened 2026-12-17 by an earlier writer, NOT re-opened in round 6b]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Per-kg cap: FDA 4.5 mg/kg vs MSF child 5 mg/kg per injection - same use (maximum per procedure); 4.5 is the stricter and is held in max_daily_mg_per_kg.",
+   "Total cap: MSF adult 200 mg vs FDA 300 mg - same use; 200 mg is the stricter and is held in max_daily_mg. Both shown."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: MSF/FDA caps disagree (both shown); the FDA label figures are for lidocaine without epinephrine in the label read; dental cartridge and with-epinephrine maxima not opened: GAP."
+  ],
+  "avoid_in_pregnancy": null
+ }
+]
