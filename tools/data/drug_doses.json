@@ -21340,6 +21340,379 @@
     1,
     2
    ]
+  },
+  {
+   "alternative_names": [
+    "frusemide",
+    "Lasix",
+    "loop diuretic",
+    "water pill"
+   ],
+   "dose_mg_per_kg": null,
+   "frequency": "once or 2 times daily",
+   "max_single_dose_mg": null,
+   "max_daily_mg": 160,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 18,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 20,
+   "adult_dose": null,
+   "fixed_dose": "Adult: start 20 mg once daily; increase if needed to 80 mg once or 2 times daily (max 160 mg daily); when swelling goes down, 20 to 40 mg once daily (MSF EssDr and MSF heart failure).",
+   "duration": "according to response; oedema can take 2-3 weeks to clear; lifelong diuretics not always needed (MSF)",
+   "strengths": [
+    "20 mg and 40 mg tablets (MSF)",
+    "20, 40, 80 mg tablets (DailyMed)",
+    "liquid exists (NHS)"
+   ],
+   "contraindications": [
+    "Dehydration, severe low potassium or low sodium (MSF).",
+    "No urine at all (anuria) (DailyMed).",
+    "Breast-feeding: contra-indicated (MSF); NHS: not usually used; DailyMed: caution.",
+    "Pregnancy - sources differ, all shown: UK SmPCs 'It must not be given during pregnancy unless there are compelling medical reasons' (tablets 12129; Frusol 107 same, paraphrase) and 'should not be given during pregnancy unless there are compelling' [medical reasons] (oral solution 4576); tablets: 'Treatment during pregnancy requires monitoring of fetal growth.' Milder: MSF 'administer only if clearly needed'; DailyMed 'only if the potential benefit justifies the potential risk to the fetus' (rabbit maternal deaths/abortions); NHS 'not usually used during pregnancy'. MSF: not for pre-eclampsia oedema."
+   ],
+   "warnings": [
+    "Strong water pill: too much causes dehydration, low blood volume, low BP (DailyMed).",
+    "Low potassium is common: eat potassium-rich food (dates, bananas, mangos, oranges, tomatoes - MSF potassium page); if potassium is below 3.5 mmol/litre give sustained-release potassium (MSF).",
+    "Ringing ears or hearing loss possible; worse with gentamicin/other ear-toxic drugs and quinine (MSF, DailyMed). Kidney risk with NSAIDs and ACE inhibitors; raises lithium (MSF).",
+    "Take in the morning (second dose late afternoon) so it does not wake you at night (MSF, NHS).",
+    "PREGNANCY - sources: MSF 'administer only if clearly needed'; DailyMed 'only if the potential benefit justifies the potential risk'; NHS 'not usually used during pregnancy'. DailyMed also: 'unexplained maternal deaths and abortions in rabbits' (Category C). No opened source uses the word 'avoid' or 'contra-indicated'; vetters A and B left avoid_in_pregnancy false, the coordinator later set it TRUE because the UK SmPCs say 'must not be given' / 'should not be given' during pregnancy unless there are compelling medical reasons (see the UK SmPC pregnancy line).",
+    "Weigh daily if possible to judge fluid (writer adaptation; MSF only lists a weight curve at visits). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
+    "MSF: 'Diuretics are not indicated for nutritional oedema or pre-eclampsia oedema' (swelling from starvation or in pregnancy with high BP is NOT treated with furosemide).",
+    "Breast-feeding - sources differ: MSF 'CONTRA-INDICATED' (excreted in milk and reduces milk production); NHS 'not usually used while breastfeeding'; DailyMed 'caution should be exercised'. Not ranked (different strength of advice). e-lactancia: see next line.",
+    "Older people: DailyMed 'usually starting at the low end of the dosing range'. Contraindicated with anuria or furosemide allergy (DailyMed).",
+    "Breast-feeding, e-lactancia.org (updated 16 Apr 2024): 'Compatibilidad probable' (fairly safe; follow-up recommended); no published milk data, passage unlikely (high protein binding); no problems seen in infants; no scientific evidence diuretics reduce milk production (one unverified report of less milk from day 7); prolonged use may dehydrate the mother - reduce dose by milk output and watch supply; prefers hydrochlorothiazide or chlorothiazide. UK SmPC (tablets): 'Women must not breastfeed if they are treated with furosemide'. Shown with MSF/NHS/DailyMed; not ranked.",
+    "Pregnancy, UK SmPCs: tablets (rev. 26/05/2025) 'It must not be given during pregnancy unless there are compelling medical reasons.' and 'Treatment during pregnancy requires monitoring of fetal growth.'; oral solution 4576 (rev. 25/11/2024) 'should not be given during pregnancy unless there are compelling' [medical reasons]; Frusol oral solution: must not be given unless compelling reasons (paraphrase). Tablets SmPC also: 'clinical evidence of safety of the drug in the third trimester'; 'furosemide crosses the placental barrier'. avoid_in_pregnancy is TRUE (coordinator); vetters A and B had left it false.",
+    "UK SmPC (tablets) contraindications also list: allergy to sulphonamides/sulphonamide derivatives/amiloride; impaired renal function with creatinine clearance below 30 mL/min/1.73 m2; electrolyte disturbance, dehydration or low BP; CONCURRENT POTASSIUM SUPPLEMENTS or potassium-sparing diuretics; pre-coma/coma with cirrhosis; Addison's disease; digitalis intoxication; breastfeeding. NOTE the conflict: MSF gives sustained-release potassium with furosemide when potassium is below 3.5 mmol/l; the UK SmPC contraindicates concurrent potassium supplements. Both shown. Which SmPCs list it: tablets 12129 and Frusol oral solution 107 list concomitant potassium supplements; oral solution 4576 does NOT (its only potassium item is severe hypokalaemia). 4576 also lists porphyria; tablets also list renal failure from nephrotoxic or hepatotoxic poisoning.",
+    "DailyMed (vetter B re-open): 'Doses above 80 mg/day for prolonged periods' need careful clinical observation and lab monitoring; giving it on 2 to 4 consecutive days each week may clear oedema more efficiently and safely.",
+    "UK SmPC oral solution 4576 also: resistant oedema 'daily doses of 80mg and above may be used as one or two dose daily, or intermittently' (quote shortened by fetch tool); elderly 'furosemide is generally eliminated more slowly' (tablets: 'The dosage should be titrated until the required response is achieved'); breast-feeding 'contraindicated as it passes into breast milk and may inhibit lactation'. [furosemide 2nd-look vetter re-opened 2026-12-17; fetch-tool summary]"
+   ],
+   "seek_help": [
+    "Very dizzy, fainting, very thirsty with little urine, confusion, muscle weakness or cramps - get help.",
+    "Breathless lying flat or swelling getting worse despite the dose - get help."
+   ],
+   "sources": [
+    {
+     "source": "MSF Essential drugs, FUROSEMIDE oral",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/furosemide-oral-16683798.html",
+     "quote": "Oedema associated with renal, hepatic or congestive heart failure. Adult: start with 20 mg once daily; increase if necessary to 80 mg once daily or 2 times daily (max. 160 mg daily); once oedema decreases, 20 to 40 mg once daily. Do not administer to patients with dehydration, severe hypokalaemia and hyponatraemia. Adverse: dehydration, hypotension, hypokalaemia, hyponatraemia, hyperuricaemia, renal impairment, deafness, photosensitivity. Preferably in the morning; potassium-rich diet; if potassium below 3.5 mmol/litre give sustained-release potassium. Pregnancy: administer only if clearly needed. Breast-feeding: contra-indicated (passes into milk, reduces milk production). 20 mg and 40 mg tablets. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy] [vetter B re-opened 2026-12-17; fetch-tool summary of stored copy]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Clinical guidelines, Chronic heart failure (no date shown)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/chronic-heart-failure-35654120.html?language_content_entity=en",
+     "quote": "Furosemide: start 20 mg once daily, increase as needed; some patients need 80 mg once or twice daily; once oedema falls, 20-40 mg once daily; oedema can take 2-3 weeks to clear; lifelong diuretics not always needed. Resistant oedema: add hydrochlorothiazide 25 mg once or twice daily for a few days, only in hospital with renal monitoring. Enalapril week 1: 2.5 mg daily for 3 days then 5 mg; week 2: 10 mg daily for 3 days then 20 mg; usual effective dose 20 mg daily (or 10 mg twice daily); max 40 mg daily. Bisoprolol: stopping abruptly can lead to acute deterioration of the patient's condition. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy] [vetter B re-opened 2026-12-17; fetch-tool summary of stored copy]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "DailyMed, Furosemide tablets USP label (updated 28 Aug 2012)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=79d9aef8-cfb9-4f6e-ac15-f830d7ea2324",
+     "quote": "Edema adults: usual initial dose 20 to 80 mg given as a single dose; increase by 20 or 40 mg not sooner than 6 to 8 hours after the previous dose; once or twice daily; intermittent 2 to 4 consecutive days each week; may be carefully titrated up to 600 mg/day in patients with clinically severe edematous states. Pediatric: 2 mg/kg body weight, given as a single dose; increase by 1 or 2 mg/kg no sooner than 6 to 8 hours after the previous dose; Doses greater than 6 mg/kg body weight are not recommended. Hypertension adults: 80 mg, usually divided into 40 mg twice a day. Contraindicated in anuria. Overdose: dehydration, blood volume reduction, hypotension. Tinnitus and hearing impairment reported. Tablets 20, 40, 80 mg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy] [vetter B re-opened 2026-12-17; fetch-tool summary of stored copy] [furosemide 2nd-look vetter re-opened 2026-12-17; fetch-tool summary]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "NHS, How and when to take furosemide (last reviewed 7 Jul 2026)",
+     "url": "https://www.nhs.uk/medicines/furosemide/how-and-when-to-take-furosemide/",
+     "quote": "Usually once a day at first; may become twice a day. Once daily ideally every morning; twice daily morning and late afternoon. Furosemide is not usually used during pregnancy. Not usually used when breastfeeding. Extra dose can be dangerous. Keep taking your medicine unless you're advised to stop. No dose numbers. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy] [vetter B re-opened 2026-12-17; fetch-tool summary of stored copy]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "e-lactancia.org (APILAM; breastfeeding risk database), Furosemide",
+     "url": "https://www.e-lactancia.org/breastfeeding/furosemide/product/",
+     "quote": "Risk: Compatibilidad probable. No published milk data; no infant problems; no scientific evidence diuretics reduce milk production; reduce dose by milk output; alternatives chlorothiazide, hydrochlorothiazide. Last update 16 Apr 2024. [vetter B re-opened 2026-12-17; fetch-tool summary of stored copy]",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "UK SmPC, Furosemide 40 mg tablets (emc; rev. 26/05/2025, emc updated 15 Jul 2025)",
+     "url": "https://www.medicines.org.uk/emc/product/12129/smpc",
+     "quote": "4.2 adults and children over 12: oedema 'Initially 40mg daily in the morning'; 'Maintenance dose is 20mg daily or 40mg on alternate days, increased in resistant oedema to 80mg daily.' Hypertension '20-40mg twice daily'. Children under 12: 'A more suitable dosage form should be used'. 4.3: sulphonamide allergy, anuria, CrCl below 30, electrolyte disturbance/dehydration/hypotension, concurrent potassium supplements or potassium-sparing diuretics, cirrhotic pre-coma, Addison's, digitalis intoxication, breastfeeding. 4.6: 'It must not be given during pregnancy unless there are compelling medical reasons.' 'Women must not breastfeed if they are treated with furosemide.' [vetter B re-opened 2026-12-17; fetch-tool summary of stored copy] [furosemide 2nd-look vetter re-opened 2026-12-17; fetch-tool summary]",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "UK SmPC, Furosemide 20 mg/5 ml oral solution (emc; rev. 25/11/2024)",
+     "url": "https://www.medicines.org.uk/emc/product/4576/smpc",
+     "quote": "4.2 'Children: Oral doses for children range from 1 to 3 mg/Kg body weight daily up to a maximum total dose of 40 mg/day.' Adults: 'The recommended initial daily dose is 40mg'; severe cases titrated 'up to 600mg daily'; 'The recommended maximum daily dose of furosemide administration is 1500mg.' [vetter B re-opened 2026-12-17; fetch-tool summary of stored copy] [furosemide 2nd-look vetter re-opened 2026-12-17; fetch-tool summary]",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "UK SmPC, Frusol 20mg/5ml Oral Solution (emc; rev. 22/02/2024)",
+     "url": "https://www.medicines.org.uk/emc/product/107/smpc/print",
+     "quote": "4.2 Adults: usual initial daily dose 40 mg, adjusted until effective. Children: 1 to 3 mg/kg body weight daily, maximum total 40 mg per day. Elderly: cleared more slowly, titrate to response. 4.3: contraindicated with concomitant potassium supplements or potassium-sparing diuretics. 4.6: must not be given during pregnancy unless there are compelling medical reasons; women must not breastfeed while treated. [furosemide 2nd-look vetter opened 2026-12-17; fetch-tool paraphrase, not verbatim]",
+     "tier": 2,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Start: MSF 20 mg sits inside DailyMed's 20-80 mg. Maximum, SAME use (oedema) and same quantity (daily): MSF 160 mg vs DailyMed 600 mg (severe oedema). MSF (stricter) is main; DailyMed shown. Provisional.",
+    "Hypertension: DailyMed only (80 mg/day); MSF lists no hypertension use for furosemide.",
+    "Vetter B: UK SmPCs add two more figures for the SAME use (oedema, daily maximum): tablets SmPC up to 80 mg daily in resistant oedema (stricter than MSF 160 mg); oral-solution SmPC up to 600 mg daily in severe cases and maximum 1500 mg daily. Start also differs: MSF 20 mg, DailyMed 20-80 mg, SmPC 40 mg. All shown as alternatives. The strictest printed daily cap for the same use is the UK tablets SmPC 80 mg; MSF 160 mg stays the main dose (field manual for this setting) and the SmPC 80 mg is labelled as the stricter figure - not re-ranked by vetter B to avoid changing the main dose without coordinator review."
+   ],
+   "status": "Provisional",
+   "alternative_doses": [
+    {
+     "label": "DailyMed label (US)",
+     "when": "oedema; US label allows higher doses for severe oedema under supervision",
+     "dose_mg_per_kg": null,
+     "frequency": "once or 2 times daily",
+     "max_single_dose_mg": null,
+     "max_daily_mg": 600,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "20 to 80 mg as a single dose; increase by 20 or 40 mg not sooner than 6 to 8 hours after the previous dose; once or twice daily; up to 600 mg/day in clinically severe oedema",
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=79d9aef8-cfb9-4f6e-ac15-f830d7ea2324",
+     "quote": "usual initial dose 20 to 80 mg given as a single dose ... may be carefully titrated up to 600 mg/day in patients with clinically severe edematous states.",
+     "min_age_years": 18,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    },
+    {
+     "label": "DailyMed: high blood pressure",
+     "when": "hypertension (different use)",
+     "dose_mg_per_kg": null,
+     "frequency": "2 times daily",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "80 mg a day, usually divided into 40 mg twice a day (DailyMed: when added to other BP medicines, reduce those by at least 50%)",
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=79d9aef8-cfb9-4f6e-ac15-f830d7ea2324",
+     "quote": "The usual initial dose of FUROSEMIDE TABLETS for hypertension is 80 mg, usually divided into 40 mg twice a day.",
+     "min_age_years": 18,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    },
+    {
+     "label": "UK SmPC tablets (adults and children over 12)",
+     "when": "oedema; UK product licence",
+     "dose_mg_per_kg": null,
+     "frequency": "once daily in the morning",
+     "max_single_dose_mg": null,
+     "max_daily_mg": 80,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "Initially 40 mg daily in the morning; maintenance 20 mg daily or 40 mg on alternate days; resistant oedema up to 80 mg daily",
+     "source_url": "https://www.medicines.org.uk/emc/product/12129/smpc",
+     "quote": "Initially 40mg daily in the morning ... Maintenance dose is 20mg daily or 40mg on alternate days, increased in resistant oedema to 80mg daily.",
+     "min_age_years": 18,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    },
+    {
+     "label": "UK SmPC oral solution (adults)",
+     "when": "oedema; UK oral-solution licence, severe cases under supervision",
+     "dose_mg_per_kg": null,
+     "frequency": "daily",
+     "max_single_dose_mg": null,
+     "max_daily_mg": 1500,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "Initial 40 mg daily; severe cases may be titrated up to 600 mg daily; recommended maximum daily dose 1500 mg",
+     "source_url": "https://www.medicines.org.uk/emc/product/4576/smpc",
+     "quote": "The recommended initial daily dose is 40mg ... up to 600mg daily ... The recommended maximum daily dose of furosemide administration is 1500mg.",
+     "min_age_years": 18,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    },
+    {
+     "label": "UK SmPC tablets: high blood pressure",
+     "when": "hypertension (different use)",
+     "dose_mg_per_kg": null,
+     "frequency": "2 times daily",
+     "max_single_dose_mg": null,
+     "max_daily_mg": null,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "20 to 40 mg twice daily",
+     "source_url": "https://www.medicines.org.uk/emc/product/12129/smpc",
+     "quote": "Hypertension: 20-40mg twice daily",
+     "min_age_years": 18,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": [
+    "2nd-look vetter (2026-12-17): re-opened UK SmPCs 4576 and 12129, Frusol 107 and the DailyMed label; every dose figure on this entry matched. Wording fixes logged in MED_VET_5c_furosemide.md."
+   ],
+   "avoid_in_pregnancy": true,
+   "id": "furosemide_oedema_adult",
+   "indication": "fluid swelling (oedema; heart failure, kidney or liver disease): adult 18 and over",
+   "name": "Furosemide",
+   "route": "oral"
+  },
+  {
+   "alternative_names": [
+    "frusemide",
+    "Lasix",
+    "loop diuretic",
+    "water pill"
+   ],
+   "dose_mg_per_kg": [
+    1,
+    3
+   ],
+   "frequency": "daily (UK SmPC '1 to 3 mg/Kg body weight daily'; once or split not stated)",
+   "max_single_dose_mg": 40,
+   "max_daily_mg": 40,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0.083,
+   "max_age_years": 17.99,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": null,
+   "duration": "according to response",
+   "strengths": [
+    "20 mg and 40 mg tablets (MSF)",
+    "20, 40, 80 mg tablets (DailyMed)",
+    "liquid exists (NHS)"
+   ],
+   "contraindications": [
+    "Dehydration, severe low potassium or low sodium (MSF).",
+    "No urine at all (anuria) (DailyMed).",
+    "Breast-feeding: contra-indicated (MSF); NHS: not usually used; DailyMed: caution.",
+    "Pregnancy - sources differ, all shown: UK SmPCs 'It must not be given during pregnancy unless there are compelling medical reasons' (tablets 12129; Frusol 107 same, paraphrase) and 'should not be given during pregnancy unless there are compelling' [medical reasons] (oral solution 4576); tablets: 'Treatment during pregnancy requires monitoring of fetal growth.' Milder: MSF 'administer only if clearly needed'; DailyMed 'only if the potential benefit justifies the potential risk to the fetus' (rabbit maternal deaths/abortions); NHS 'not usually used during pregnancy'. MSF: not for pre-eclampsia oedema."
+   ],
+   "warnings": [
+    "Strong water pill: too much causes dehydration, low blood volume, low BP (DailyMed).",
+    "Low potassium is common: eat potassium-rich food (dates, bananas, mangos, oranges, tomatoes - MSF potassium page); if potassium is below 3.5 mmol/litre give sustained-release potassium (MSF).",
+    "Ringing ears or hearing loss possible; worse with gentamicin/other ear-toxic drugs and quinine (MSF, DailyMed). Kidney risk with NSAIDs and ACE inhibitors; raises lithium (MSF).",
+    "Take in the morning (second dose late afternoon) so it does not wake you at night (MSF, NHS).",
+    "PREGNANCY - sources: MSF 'administer only if clearly needed'; DailyMed 'only if the potential benefit justifies the potential risk'; NHS 'not usually used during pregnancy'. DailyMed also: 'unexplained maternal deaths and abortions in rabbits' (Category C). No opened source uses the word 'avoid' or 'contra-indicated'; vetters A and B left avoid_in_pregnancy false, the coordinator later set it TRUE because the UK SmPCs say 'must not be given' / 'should not be given' during pregnancy unless there are compelling medical reasons (see the UK SmPC pregnancy line).",
+    "Weigh daily if possible to judge fluid (writer adaptation; MSF only lists a weight curve at visits). [unsupported: vetter A - no opened page prints this; kept per first-vetter rule, treat as advice not source]",
+    "Child (DailyMed): start 2 mg/kg as a single dose; if not enough, increase by 1 or 2 mg/kg no sooner than 6 to 8 hours after the previous dose; 'Doses greater than 6 mg/kg body weight are not recommended'.",
+    "MSF: 'Diuretics are not indicated for nutritional oedema or pre-eclampsia oedema' (swelling from starvation or in pregnancy with high BP is NOT treated with furosemide).",
+    "Breast-feeding - sources differ: MSF 'CONTRA-INDICATED' (excreted in milk and reduces milk production); NHS 'not usually used while breastfeeding'; DailyMed 'caution should be exercised'. Not ranked (different strength of advice). e-lactancia: see next line.",
+    "CAPS - vetter B found a PRINTED child maximum: UK SmPC (oral solution) 'Oral doses for children range from 1 to 3 mg/Kg body weight daily up to a maximum total dose of 40 mg/day' - now the main dose. A second UK SmPC (Frusol 20mg/5ml oral solution, emc 107) prints the same: 1 to 3 mg/kg daily, max 40 mg/day (2nd-look vetter). max_single_dose_mg 40 = vetter arithmetic (one dose cannot exceed the 40 mg daily maximum). The DailyMed scheme (2 mg/kg, +1-2 mg/kg after 6-8 h, not over 6 mg/kg) is kept as an alternative with vetter A's adult-mapped caps (80 mg/dose, 160 mg/day, 6 mg/kg/day - vetter adaptation, labelled); it allows much more than 40 mg/day. UK tablets SmPC: children over 12 use the adult scheme (40 mg start, up to 80 mg daily in resistant oedema); under 12 'a more suitable dosage form should be used' (liquid).",
+    "Breast-feeding, e-lactancia.org (updated 16 Apr 2024): 'Compatibilidad probable' (fairly safe; follow-up recommended); no published milk data, passage unlikely (high protein binding); no problems seen in infants; no scientific evidence diuretics reduce milk production (one unverified report of less milk from day 7); prolonged use may dehydrate the mother - reduce dose by milk output and watch supply; prefers hydrochlorothiazide or chlorothiazide. UK SmPC (tablets): 'Women must not breastfeed if they are treated with furosemide'. Shown with MSF/NHS/DailyMed; not ranked.",
+    "Pregnancy, UK SmPCs: tablets (rev. 26/05/2025) 'It must not be given during pregnancy unless there are compelling medical reasons.' and 'Treatment during pregnancy requires monitoring of fetal growth.'; oral solution 4576 (rev. 25/11/2024) 'should not be given during pregnancy unless there are compelling' [medical reasons]; Frusol oral solution: must not be given unless compelling reasons (paraphrase). Tablets SmPC also: 'clinical evidence of safety of the drug in the third trimester'; 'furosemide crosses the placental barrier'. avoid_in_pregnancy is TRUE (coordinator); vetters A and B had left it false.",
+    "UK SmPC (tablets) contraindications also list: allergy to sulphonamides/sulphonamide derivatives/amiloride; impaired renal function with creatinine clearance below 30 mL/min/1.73 m2; electrolyte disturbance, dehydration or low BP; CONCURRENT POTASSIUM SUPPLEMENTS or potassium-sparing diuretics; pre-coma/coma with cirrhosis; Addison's disease; digitalis intoxication; breastfeeding. NOTE the conflict: MSF gives sustained-release potassium with furosemide when potassium is below 3.5 mmol/l; the UK SmPC contraindicates concurrent potassium supplements. Both shown. Which SmPCs list it: tablets 12129 and Frusol oral solution 107 list concomitant potassium supplements; oral solution 4576 does NOT (its only potassium item is severe hypokalaemia). 4576 also lists porphyria; tablets also list renal failure from nephrotoxic or hepatotoxic poisoning.",
+    "UK SmPC oral solution 4576 also: resistant oedema 'daily doses of 80mg and above may be used as one or two dose daily, or intermittently' (quote shortened by fetch tool); elderly 'furosemide is generally eliminated more slowly' (tablets: 'The dosage should be titrated until the required response is achieved'); breast-feeding 'contraindicated as it passes into breast milk and may inhibit lactation'. [furosemide 2nd-look vetter re-opened 2026-12-17; fetch-tool summary]",
+    "DailyMed child maintenance: 'the dose should be adjusted to the minimum effective level.' [furosemide 2nd-look vetter re-opened 2026-12-17; fetch-tool summary]"
+   ],
+   "seek_help": [
+    "Very dizzy, fainting, very thirsty with little urine, confusion, muscle weakness or cramps - get help.",
+    "Breathless lying flat or swelling getting worse despite the dose - get help."
+   ],
+   "sources": [
+    {
+     "source": "DailyMed, Furosemide tablets USP label (updated 28 Aug 2012)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=79d9aef8-cfb9-4f6e-ac15-f830d7ea2324",
+     "quote": "Edema adults: usual initial dose 20 to 80 mg given as a single dose; increase by 20 or 40 mg not sooner than 6 to 8 hours after the previous dose; once or twice daily; intermittent 2 to 4 consecutive days each week; may be carefully titrated up to 600 mg/day in patients with clinically severe edematous states. Pediatric: 2 mg/kg body weight, given as a single dose; increase by 1 or 2 mg/kg no sooner than 6 to 8 hours after the previous dose; Doses greater than 6 mg/kg body weight are not recommended. Hypertension adults: 80 mg, usually divided into 40 mg twice a day. Contraindicated in anuria. Overdose: dehydration, blood volume reduction, hypotension. Tinnitus and hearing impairment reported. Tablets 20, 40, 80 mg. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy] [vetter B re-opened 2026-12-17; fetch-tool summary of stored copy] [furosemide 2nd-look vetter re-opened 2026-12-17; fetch-tool summary]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "NHS, How and when to take furosemide (last reviewed 7 Jul 2026)",
+     "url": "https://www.nhs.uk/medicines/furosemide/how-and-when-to-take-furosemide/",
+     "quote": "Usually once a day at first; may become twice a day. Once daily ideally every morning; twice daily morning and late afternoon. Furosemide is not usually used during pregnancy. Not usually used when breastfeeding. Extra dose can be dangerous. Keep taking your medicine unless you're advised to stop. No dose numbers. [drafter 5c opened 2026-12-17; fetch-tool summary, not raw page text] [vetter A re-opened 2026-12-17; fetch-tool summary of stored copy] [vetter B re-opened 2026-12-17; fetch-tool summary of stored copy]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "e-lactancia.org (APILAM; breastfeeding risk database), Furosemide",
+     "url": "https://www.e-lactancia.org/breastfeeding/furosemide/product/",
+     "quote": "Risk: Compatibilidad probable. No published milk data; no infant problems; no scientific evidence diuretics reduce milk production; reduce dose by milk output; alternatives chlorothiazide, hydrochlorothiazide. Last update 16 Apr 2024. [vetter B re-opened 2026-12-17; fetch-tool summary of stored copy]",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "UK SmPC, Furosemide 40 mg tablets (emc; rev. 26/05/2025, emc updated 15 Jul 2025)",
+     "url": "https://www.medicines.org.uk/emc/product/12129/smpc",
+     "quote": "4.2 adults and children over 12: oedema 'Initially 40mg daily in the morning'; 'Maintenance dose is 20mg daily or 40mg on alternate days, increased in resistant oedema to 80mg daily.' Hypertension '20-40mg twice daily'. Children under 12: 'A more suitable dosage form should be used'. 4.3: sulphonamide allergy, anuria, CrCl below 30, electrolyte disturbance/dehydration/hypotension, concurrent potassium supplements or potassium-sparing diuretics, cirrhotic pre-coma, Addison's, digitalis intoxication, breastfeeding. 4.6: 'It must not be given during pregnancy unless there are compelling medical reasons.' 'Women must not breastfeed if they are treated with furosemide.' [vetter B re-opened 2026-12-17; fetch-tool summary of stored copy] [furosemide 2nd-look vetter re-opened 2026-12-17; fetch-tool summary]",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "UK SmPC, Furosemide 20 mg/5 ml oral solution (emc; rev. 25/11/2024)",
+     "url": "https://www.medicines.org.uk/emc/product/4576/smpc",
+     "quote": "4.2 'Children: Oral doses for children range from 1 to 3 mg/Kg body weight daily up to a maximum total dose of 40 mg/day.' Adults: 'The recommended initial daily dose is 40mg'; severe cases titrated 'up to 600mg daily'; 'The recommended maximum daily dose of furosemide administration is 1500mg.' [vetter B re-opened 2026-12-17; fetch-tool summary of stored copy] [furosemide 2nd-look vetter re-opened 2026-12-17; fetch-tool summary]",
+     "tier": 2,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "UK SmPC, Frusol 20mg/5ml Oral Solution (emc; rev. 22/02/2024)",
+     "url": "https://www.medicines.org.uk/emc/product/107/smpc/print",
+     "quote": "4.2 Adults: usual initial daily dose 40 mg, adjusted until effective. Children: 1 to 3 mg/kg body weight daily, maximum total 40 mg per day. Elderly: cleared more slowly, titrate to response. 4.3: contraindicated with concomitant potassium supplements or potassium-sparing diuretics. 4.6: must not be given during pregnancy unless there are compelling medical reasons; women must not breastfeed while treated. [furosemide 2nd-look vetter opened 2026-12-17; fetch-tool paraphrase, not verbatim]",
+     "tier": 2,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "SAME use (child oedema), same quantity (daily maximum): UK SmPC oral solution 40 mg/day (printed in two UK SmPCs, emc 4576 and Frusol 107; stricter, main) vs DailyMed 6 mg/kg ceiling with no mg cap (alternative, with vetter A's mapped 160 mg/day). Dose scheme differs too: SmPC 1-3 mg/kg daily; DailyMed 2 mg/kg single dose stepping up by 1-2 mg/kg. UK tablets SmPC over 12: adult scheme to 80 mg/day. Each source's main dose from one source only -> Provisional. MSF gives no child dose."
+   ],
+   "status": "Provisional",
+   "alternative_doses": [
+    {
+     "label": "DailyMed (US label) child scheme, with vetter A's adult-mapped caps",
+     "when": "US label stepwise scheme; caps are vetter A adaptations, not printed for children",
+     "dose_mg_per_kg": [
+      2,
+      2
+     ],
+     "frequency": "once (single dose); may repeat/increase after 6 to 8 hours",
+     "max_single_dose_mg": 80,
+     "max_daily_mg": 160,
+     "max_daily_mg_per_kg": 6,
+     "duration": null,
+     "fixed_dose": null,
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=79d9aef8-cfb9-4f6e-ac15-f830d7ea2324",
+     "quote": "Pediatric: 2 mg/kg body weight, given as a single dose; increase by 1 or 2 mg/kg no sooner than 6 to 8 hours after the previous dose; Doses greater than 6 mg/kg body weight are not recommended. (80 mg/dose and 160 mg/day caps: vetter A mapping from adult figures; 6 mg/kg stored as daily = stricter reading)",
+     "min_age_years": 0.083,
+     "max_age_years": 17.99,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    },
+    {
+     "label": "UK SmPC tablets: child over 12 (adult dosing)",
+     "when": "child over 12 on tablets; UK tablet licence gives the adult scheme",
+     "dose_mg_per_kg": null,
+     "frequency": "once daily in the morning",
+     "max_single_dose_mg": null,
+     "max_daily_mg": 80,
+     "max_daily_mg_per_kg": null,
+     "duration": null,
+     "fixed_dose": "Initially 40 mg daily in the morning; maintenance 20 mg daily or 40 mg on alternate days; resistant oedema up to 80 mg daily",
+     "source_url": "https://www.medicines.org.uk/emc/product/12129/smpc",
+     "quote": "(adults and children over 12) Initially 40mg daily in the morning ... increased in resistant oedema to 80mg daily.",
+     "min_age_years": 12.01,
+     "max_age_years": 17.99,
+     "min_weight_kg": null,
+     "max_weight_kg": null,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": [
+    "min_age 1 month chosen by the drafter: the opened page did not address newborns/premature babies (GAP). The 6 mg/kg ceiling is kept as text because the label does not say per dose or per day.",
+    "Vetter B: main changed from DailyMed 2 mg/kg (caps 80/160/6 mg/kg mapped by vetter A) to UK SmPC 1-3 mg/kg daily, max 40 mg/day (printed child cap). Old main kept whole as the first alternative. min_age 1 month is still the drafter's choice (neither SmPC gives neonatal dosing).",
+    "2nd-look vetter (2026-12-17): re-opened UK SmPCs 4576 and 12129, Frusol 107 and the DailyMed label; every dose figure on this entry matched. Wording fixes logged in MED_VET_5c_furosemide.md."
+   ],
+   "avoid_in_pregnancy": true,
+   "id": "furosemide_oedema_child",
+   "indication": "fluid swelling (oedema; heart failure, kidney or liver disease): child",
+   "name": "Furosemide",
+   "route": "oral"
   }
  ],
  "merge_log": [
@@ -21379,6 +21752,11 @@
    "date": "2026-12-17",
    "by": "lead",
    "change": "merged round5b (25 entries) after vet A (partial) and vet B (re-opened all incl. the 11 vet A missed). Levonorgestrel under-16 lower age 10 is a labelled chosen number pending owner confirmation (no source prints a lower age). Lead checked glucagon at 24.9/25/25.1 kg resolves; methylergometrine has no numeric max (MSF 'max. 1 g' kept verbatim as misprint note; FDA prints none)."
+  },
+  {
+   "date": "2026-12-17",
+   "by": "lead",
+   "change": "merged furosemide_oedema_adult/_child after vet A, vet B and a third look (MED_VET_5c_furosemide.md) confirming the UK SmPC figures"
   }
  ]
 }
