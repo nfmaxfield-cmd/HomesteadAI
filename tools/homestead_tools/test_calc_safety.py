@@ -273,8 +273,8 @@ def test_pregnancy_only_refuses_unless_pregnant():
     assert "error" not in r, r
 
 
-def test_avoid_in_pregnancy_refuses_when_pregnant():
+def test_avoid_in_pregnancy_warns_when_pregnant():
     r = drug_dose("testpreg", 30, 60, indication="TEST-avoidpreg", pregnant=True)
-    assert "error" in r and "pregnancy" in r["error"].lower(), r
+    assert "error" not in r and "pregnancy_warning" in r, r
     r = drug_dose("testpreg", 30, 60, indication="TEST-avoidpreg")
-    assert "error" not in r, r
+    assert "error" not in r and "pregnancy_warning" not in r, r

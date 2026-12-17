@@ -127,15 +127,15 @@ _PREG_ONLY_MSG = ("This dose is only for pregnancy, labour or just after giving 
                   "otherwise there is no vetted dose here - get help.")
 
 
-_AVOID_PREG_MSG = ("The sources say not to use this medicine in pregnancy (see contraindications); "
-                   "no vetted dose for a pregnant person here - get help or use another vetted medicine.")
+_AVOID_PREG_MSG = ("PREGNANCY WARNING: at least one source says to avoid this medicine in pregnancy "
+                   "(exact wording, trimester and exceptions in pregnancy_cautions). The dose is shown "
+                   "because the owner's rule is to give all information; prefer another vetted "
+                   "medicine unless the sources' exceptions apply.")
 
 
 def _entry_refusal(e, age, weight, pregnant=None):
     if e.get("pregnancy_only") and pregnant is not True:
         return _PREG_ONLY_MSG
-    if e.get("avoid_in_pregnancy") and pregnant is True:
-        return _AVOID_PREG_MSG
     return _refusal(e, age, weight, newborn_ok=bool(e.get("newborn_ok")))
 
 
@@ -332,6 +332,19 @@ def _match_indication(cands, indication):
 # ---------------------------------------------------------------- main API
 def drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
               strength_mg=None, strength_per_ml=None, pregnant=None):
+    res = _drug_dose(medicine, age_years, weight_kg, indication, route,
+                     strength_mg, strength_per_ml, pregnant)
+    if pregnant is True and isinstance(res, dict) and res.get("id"):
+        e = next((x for x in load_table().get("entries", []) if x.get("id") == res["id"]), None)
+        if e and e.get("avoid_in_pregnancy"):
+            res["pregnancy_warning"] = _AVOID_PREG_MSG
+            res["pregnancy_cautions"] = [c for c in (e.get("contraindications") or [])
+                                         if "pregnan" in str(c).lower() or "trimester" in str(c).lower()]
+    return res
+
+
+def _drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
+               strength_mg=None, strength_per_ml=None, pregnant=None):
     try:
         age = float(age_years)
         weight = float(weight_kg)
@@ -386,7 +399,7 @@ def drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
 
     alts = e.get("alternative_doses") or []
     newborn_ok = bool(e.get("newborn_ok"))
-    if reason in (_PREG_ONLY_MSG, _AVOID_PREG_MSG):
+    if reason == _PREG_ONLY_MSG:
         return {"error": reason, "id": e.get("id"), "seek_help": res.get("seek_help")}
     if reason:
         covering = []
