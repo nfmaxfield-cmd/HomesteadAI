@@ -1,0 +1,449 @@
+[
+ {
+  "name": "diazepam",
+  "alternative_names": [
+   "diazepam rectal gel",
+   "Diastat",
+   "Diastat AcuDial",
+   "Stesolid rectal tube",
+   "rectal diazepam"
+  ],
+  "route": "rectal",
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_weight_kg": 3,
+  "max_weight_kg": null,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": null,
+  "contraindications": [
+   "severe breathing problems (respiratory insufficiency)",
+   "severe liver disease",
+   "allergy to diazepam",
+   "newborns (MSF: product contains benzyl alcohol)"
+  ],
+  "seek_help": [
+   "breathing slows, stops or lips turn blue",
+   "seizure not stopped after the second dose",
+   "first seizure ever, or seizure with fever, head injury or poisoning",
+   "person does not wake up as expected"
+  ],
+  "alternative_doses": [],
+  "id": "diazepam_rectal_status_child",
+  "indication": "Seizure that will not stop (convulsive status epilepticus): rectal diazepam, MSF (child 1 month to 11 years)",
+  "dose_mg_per_kg": [
+   0.5,
+   0.5
+  ],
+  "frequency": "once; if the seizure has not stopped 5 minutes after the first dose, give the same dose once more (no more than 2 doses in total)",
+  "doses_per_day": [
+   1,
+   2
+  ],
+  "max_single_dose_mg": 10,
+  "min_age_years": 0.08,
+  "max_age_years": 11.99,
+  "newborn_ok": false,
+  "strengths": [
+   "5 mg/mL injection (10 mg in 2 mL), given rectally with the needle removed"
+  ],
+  "warnings": [
+   "Can slow or stop breathing - have a bag-valve mask ready and watch breathing (MSF)",
+   "Never combine with opioids or alcohol (FDA boxed warning: profound sedation, breathing stopping, death)",
+   "Lay the person on their side; hold the buttocks together for at least 1 minute after giving (MSF)",
+   "Controlled substance (US Schedule IV); owner exception in CLAUDE.md",
+   "Rectal technique (MSF): up to 1 mL use a 1 mL syringe with the needle removed, 1-3 cm into the rectum; over 1 mL use a 2 mL syringe with a cut 8 Fr nasogastric tube (2-3 cm)",
+   "MSF weight table (mL of 5 mg/mL): 3-<6 kg 0.4; 6-<10 kg 0.7; 10-<15 kg 1.2; 15-<20 kg 1.5; 20-<40 kg 2",
+   "Kidney or liver disease: halve the dose (MSF)"
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs: Diazepam injectable (rectal route) [page date: last updated 2024-10]",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/diazepam-solution-16682644.html",
+    "quote": "[paraphrased by fetch tool] Convulsive status epilepticus, rectal: child 1 month to under 12 years 0.5 mg/kg (0.1 ml/kg), max 10 mg (2 ml); child 12 years and over and adult 10 to 20 mg (2 to 4 ml); older patients 10 mg (2 ml). If seizures continue 5 minutes after the first dose, repeat once (max 2 doses). Not for neonates. Halve the dose in renal or hepatic impairment.",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Different use from the FDA rectal gel entries (seizure clusters, 0.5/0.3/0.2 mg/kg by age, second dose after 4-12 h): MSF is for a seizure that will not stop, second dose after 5 min. Not compared as stricter/looser."
+  ],
+  "status": "Provisional",
+  "field_notes": "VETTER A: single source (MSF) -> Provisional. CONVERTED: 1 month = 0.08 y; under 12 = max_age 11.99. min_weight 3 kg = first row of the MSF weight table. MSF page text was paraphrased by the fetch tool (too long to quote)."
+ },
+ {
+  "name": "diazepam",
+  "alternative_names": [
+   "diazepam rectal gel",
+   "Diastat",
+   "Diastat AcuDial",
+   "Stesolid rectal tube",
+   "rectal diazepam"
+  ],
+  "route": "rectal",
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "10-20 mg (2-4 mL of 5 mg/mL) rectally",
+  "duration": null,
+  "contraindications": [
+   "severe breathing problems (respiratory insufficiency)",
+   "severe liver disease",
+   "allergy to diazepam",
+   "newborns (MSF: product contains benzyl alcohol)"
+  ],
+  "seek_help": [
+   "breathing slows, stops or lips turn blue",
+   "seizure not stopped after the second dose",
+   "first seizure ever, or seizure with fever, head injury or poisoning",
+   "person does not wake up as expected"
+  ],
+  "alternative_doses": [],
+  "id": "diazepam_rectal_status_adult",
+  "indication": "Seizure that will not stop (convulsive status epilepticus): rectal diazepam, MSF (12 to 64 years)",
+  "dose_mg_per_kg": null,
+  "frequency": "once; if the seizure has not stopped 5 minutes after the first dose, give the same dose once more (no more than 2 doses in total)",
+  "doses_per_day": [
+   1,
+   2
+  ],
+  "max_single_dose_mg": 20,
+  "min_age_years": 12,
+  "max_age_years": 64.99,
+  "newborn_ok": false,
+  "strengths": [
+   "5 mg/mL injection (10 mg in 2 mL)"
+  ],
+  "warnings": [
+   "Can slow or stop breathing - have a bag-valve mask ready and watch breathing (MSF)",
+   "Never combine with opioids or alcohol (FDA boxed warning: profound sedation, breathing stopping, death)",
+   "Lay the person on their side; hold the buttocks together for at least 1 minute after giving (MSF)",
+   "Controlled substance (US Schedule IV); owner exception in CLAUDE.md",
+   "Kidney or liver disease: halve the dose (MSF)"
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs: Diazepam injectable (rectal route) [page date: last updated 2024-10]",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/diazepam-solution-16682644.html",
+    "quote": "[paraphrased by fetch tool] Convulsive status epilepticus, rectal: child 1 month to under 12 years 0.5 mg/kg (0.1 ml/kg), max 10 mg (2 ml); child 12 years and over and adult 10 to 20 mg (2 to 4 ml); older patients 10 mg (2 ml). If seizures continue 5 minutes after the first dose, repeat once (max 2 doses). Not for neonates. Halve the dose in renal or hepatic impairment.",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Different use from the FDA rectal gel entry for 12+ (0.2 mg/kg for seizure clusters)."
+  ],
+  "status": "Provisional",
+  "field_notes": "VETTER A: single source (MSF) -> Provisional. CHOSEN: 65 as the start of \"older patients\" (MSF gives no age). A design of experiment does not apply; a clinician source with an age would replace it."
+ },
+ {
+  "name": "diazepam",
+  "alternative_names": [
+   "diazepam rectal gel",
+   "Diastat",
+   "Diastat AcuDial",
+   "Stesolid rectal tube",
+   "rectal diazepam"
+  ],
+  "route": "rectal",
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "10 mg (2 mL of 5 mg/mL) rectally",
+  "duration": null,
+  "contraindications": [
+   "severe breathing problems (respiratory insufficiency)",
+   "severe liver disease",
+   "allergy to diazepam",
+   "newborns (MSF: product contains benzyl alcohol)"
+  ],
+  "seek_help": [
+   "breathing slows, stops or lips turn blue",
+   "seizure not stopped after the second dose",
+   "first seizure ever, or seizure with fever, head injury or poisoning",
+   "person does not wake up as expected"
+  ],
+  "alternative_doses": [],
+  "id": "diazepam_rectal_status_older",
+  "indication": "Seizure that will not stop (convulsive status epilepticus): rectal diazepam, MSF (65 and over)",
+  "dose_mg_per_kg": null,
+  "frequency": "once; if the seizure has not stopped 5 minutes after the first dose, give the same dose once more (no more than 2 doses in total)",
+  "doses_per_day": [
+   1,
+   2
+  ],
+  "max_single_dose_mg": 10,
+  "min_age_years": 65,
+  "max_age_years": null,
+  "newborn_ok": false,
+  "strengths": [
+   "5 mg/mL injection (10 mg in 2 mL)"
+  ],
+  "warnings": [
+   "Can slow or stop breathing - have a bag-valve mask ready and watch breathing (MSF)",
+   "Never combine with opioids or alcohol (FDA boxed warning: profound sedation, breathing stopping, death)",
+   "Lay the person on their side; hold the buttocks together for at least 1 minute after giving (MSF)",
+   "Controlled substance (US Schedule IV); owner exception in CLAUDE.md",
+   "Older people: more risk of oversedation and falls",
+   "Kidney or liver disease: halve the dose (MSF)"
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential Drugs: Diazepam injectable (rectal route) [page date: last updated 2024-10]",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/diazepam-solution-16682644.html",
+    "quote": "[paraphrased by fetch tool] Convulsive status epilepticus, rectal: child 1 month to under 12 years 0.5 mg/kg (0.1 ml/kg), max 10 mg (2 ml); child 12 years and over and adult 10 to 20 mg (2 to 4 ml); older patients 10 mg (2 ml). If seizures continue 5 minutes after the first dose, repeat once (max 2 doses). Not for neonates. Halve the dose in renal or hepatic impairment.",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "field_notes": "VETTER A: single source (MSF \"older patients: 10 mg\") -> Provisional. CHOSEN: age 65 cut-off (MSF gives no age)."
+ },
+ {
+  "name": "diazepam",
+  "alternative_names": [
+   "diazepam rectal gel",
+   "Diastat",
+   "Diastat AcuDial",
+   "Stesolid rectal tube",
+   "rectal diazepam"
+  ],
+  "route": "rectal",
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": null,
+  "contraindications": [
+   "severe breathing problems (respiratory insufficiency)",
+   "severe liver disease",
+   "allergy to diazepam",
+   "newborns (MSF: product contains benzyl alcohol)"
+  ],
+  "seek_help": [
+   "breathing slows, stops or lips turn blue",
+   "seizure not stopped after the second dose",
+   "first seizure ever, or seizure with fever, head injury or poisoning",
+   "person does not wake up as expected"
+  ],
+  "alternative_doses": [],
+  "id": "diazepam_rectal_cluster_2_5",
+  "indication": "Seizure clusters in a person with known epilepsy: diazepam rectal gel, FDA label (age 2-5)",
+  "dose_mg_per_kg": [
+   0.5,
+   0.5
+  ],
+  "frequency": "once; a second dose may be given 4-12 hours after the first if needed; treat no more than 5 episodes a month and no more than 1 episode every 5 days",
+  "doses_per_day": [
+   1,
+   2
+  ],
+  "max_single_dose_mg": 20,
+  "min_age_years": 2,
+  "max_age_years": 5.99,
+  "newborn_ok": false,
+  "strengths": [
+   "rectal gel delivery systems 2.5 mg, 10 mg (5/7.5/10) and 20 mg (12.5/15/17.5/20)"
+  ],
+  "warnings": [
+   "Can slow or stop breathing - have a bag-valve mask ready and watch breathing (MSF)",
+   "Never combine with opioids or alcohol (FDA boxed warning: profound sedation, breathing stopping, death)",
+   "Lay the person on their side; hold the buttocks together for at least 1 minute after giving (MSF)",
+   "Controlled substance (US Schedule IV); owner exception in CLAUDE.md",
+   "FDA label: round the calculated dose UP to the next available unit dose (2.5, 5, 7.5, 10, 12.5, 15, 17.5 or 20 mg); the label tables give 90-180% of the calculated dose",
+   "Only for a person whose doctor has identified their seizure clusters; not a general seizure treatment",
+   "Not recommended under 6 months; not studied under 2 years (FDA)"
+  ],
+  "sources": [
+   {
+    "source": "DailyMed FDA label: Diazepam Rectal Gel (Navinta; generic of Diastat AcuDial) [page date: updated 2026-05-28]",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b5b17a28-2cab-4c0d-8f9d-7b224e4d0989",
+    "quote": "[paraphrased by fetch tool] 0.5 mg/kg for ages 2-5, 0.3 mg/kg for ages 6-11, 0.2 mg/kg for ages 12 and older, rounded up to the next available unit dose. Second dose 4 to 12 hours after the first. No more than five episodes per month and no more than one episode every five days. Not recommended under six months.",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "FDA label: Diastat (diazepam rectal gel), accessdata.fda.gov [page date: rev 2005-09]",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2005/020648s008lbl.pdf",
+    "quote": "[paraphrased by fetch tool] 2-5 years 0.5 mg/kg; 6-11 years 0.3 mg/kg; 12 years and older 0.2 mg/kg; rounded up to the next available unit dose (2.5 to 20 mg); elderly or debilitated: reduce dose; second dose 4-12 hours after the first; no more than 5 episodes per month and no more than 1 episode every 5 days; maximum unit dose 20 mg.",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Different use from the MSF entries (seizure that will not stop: 0.5 mg/kg to age 11 max 10 mg, 10-20 mg from 12; repeat after 5 min). Not compared as stricter/looser."
+  ],
+  "status": "Verified",
+  "field_notes": "VETTER A: two FDA-approved labels (Diastat 2005 on accessdata.fda.gov; Navinta generic on DailyMed 2026) agree on 0.5 mg/kg. Both fetches were paraphrased by the fetch tool. max_single 20 mg = largest unit dose (FDA). CONVERTED: \"2-5\" -> max_age 5.99 etc."
+ },
+ {
+  "name": "diazepam",
+  "alternative_names": [
+   "diazepam rectal gel",
+   "Diastat",
+   "Diastat AcuDial",
+   "Stesolid rectal tube",
+   "rectal diazepam"
+  ],
+  "route": "rectal",
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": null,
+  "contraindications": [
+   "severe breathing problems (respiratory insufficiency)",
+   "severe liver disease",
+   "allergy to diazepam",
+   "newborns (MSF: product contains benzyl alcohol)"
+  ],
+  "seek_help": [
+   "breathing slows, stops or lips turn blue",
+   "seizure not stopped after the second dose",
+   "first seizure ever, or seizure with fever, head injury or poisoning",
+   "person does not wake up as expected"
+  ],
+  "alternative_doses": [],
+  "id": "diazepam_rectal_cluster_6_11",
+  "indication": "Seizure clusters in a person with known epilepsy: diazepam rectal gel, FDA label (age 6-11)",
+  "dose_mg_per_kg": [
+   0.3,
+   0.3
+  ],
+  "frequency": "once; a second dose may be given 4-12 hours after the first if needed; treat no more than 5 episodes a month and no more than 1 episode every 5 days",
+  "doses_per_day": [
+   1,
+   2
+  ],
+  "max_single_dose_mg": 20,
+  "min_age_years": 6,
+  "max_age_years": 11.99,
+  "newborn_ok": false,
+  "strengths": [
+   "rectal gel delivery systems 2.5 mg, 10 mg (5/7.5/10) and 20 mg (12.5/15/17.5/20)"
+  ],
+  "warnings": [
+   "Can slow or stop breathing - have a bag-valve mask ready and watch breathing (MSF)",
+   "Never combine with opioids or alcohol (FDA boxed warning: profound sedation, breathing stopping, death)",
+   "Lay the person on their side; hold the buttocks together for at least 1 minute after giving (MSF)",
+   "Controlled substance (US Schedule IV); owner exception in CLAUDE.md",
+   "FDA label: round the calculated dose UP to the next available unit dose (2.5, 5, 7.5, 10, 12.5, 15, 17.5 or 20 mg); the label tables give 90-180% of the calculated dose",
+   "Only for a person whose doctor has identified their seizure clusters; not a general seizure treatment"
+  ],
+  "sources": [
+   {
+    "source": "DailyMed FDA label: Diazepam Rectal Gel (Navinta; generic of Diastat AcuDial) [page date: updated 2026-05-28]",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b5b17a28-2cab-4c0d-8f9d-7b224e4d0989",
+    "quote": "[paraphrased by fetch tool] 0.5 mg/kg for ages 2-5, 0.3 mg/kg for ages 6-11, 0.2 mg/kg for ages 12 and older, rounded up to the next available unit dose. Second dose 4 to 12 hours after the first. No more than five episodes per month and no more than one episode every five days. Not recommended under six months.",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "FDA label: Diastat (diazepam rectal gel), accessdata.fda.gov [page date: rev 2005-09]",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2005/020648s008lbl.pdf",
+    "quote": "[paraphrased by fetch tool] 2-5 years 0.5 mg/kg; 6-11 years 0.3 mg/kg; 12 years and older 0.2 mg/kg; rounded up to the next available unit dose (2.5 to 20 mg); elderly or debilitated: reduce dose; second dose 4-12 hours after the first; no more than 5 episodes per month and no more than 1 episode every 5 days; maximum unit dose 20 mg.",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Different use from the MSF entries (seizure that will not stop: 0.5 mg/kg to age 11 max 10 mg, 10-20 mg from 12; repeat after 5 min). Not compared as stricter/looser."
+  ],
+  "status": "Verified",
+  "field_notes": "VETTER A: two FDA-approved labels (Diastat 2005 on accessdata.fda.gov; Navinta generic on DailyMed 2026) agree on 0.3 mg/kg. Both fetches were paraphrased by the fetch tool. max_single 20 mg = largest unit dose (FDA). CONVERTED: \"2-5\" -> max_age 5.99 etc."
+ },
+ {
+  "name": "diazepam",
+  "alternative_names": [
+   "diazepam rectal gel",
+   "Diastat",
+   "Diastat AcuDial",
+   "Stesolid rectal tube",
+   "rectal diazepam"
+  ],
+  "route": "rectal",
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": null,
+  "contraindications": [
+   "severe breathing problems (respiratory insufficiency)",
+   "severe liver disease",
+   "allergy to diazepam",
+   "newborns (MSF: product contains benzyl alcohol)"
+  ],
+  "seek_help": [
+   "breathing slows, stops or lips turn blue",
+   "seizure not stopped after the second dose",
+   "first seizure ever, or seizure with fever, head injury or poisoning",
+   "person does not wake up as expected"
+  ],
+  "alternative_doses": [],
+  "id": "diazepam_rectal_cluster_12_plus",
+  "indication": "Seizure clusters in a person with known epilepsy: diazepam rectal gel, FDA label (age 12 and over)",
+  "dose_mg_per_kg": [
+   0.2,
+   0.2
+  ],
+  "frequency": "once; a second dose may be given 4-12 hours after the first if needed; treat no more than 5 episodes a month and no more than 1 episode every 5 days",
+  "doses_per_day": [
+   1,
+   2
+  ],
+  "max_single_dose_mg": 20,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "newborn_ok": false,
+  "strengths": [
+   "rectal gel delivery systems 2.5 mg, 10 mg (5/7.5/10) and 20 mg (12.5/15/17.5/20)"
+  ],
+  "warnings": [
+   "Can slow or stop breathing - have a bag-valve mask ready and watch breathing (MSF)",
+   "Never combine with opioids or alcohol (FDA boxed warning: profound sedation, breathing stopping, death)",
+   "Lay the person on their side; hold the buttocks together for at least 1 minute after giving (MSF)",
+   "Controlled substance (US Schedule IV); owner exception in CLAUDE.md",
+   "FDA label: round the calculated dose UP to the next available unit dose (2.5, 5, 7.5, 10, 12.5, 15, 17.5 or 20 mg); the label tables give 90-180% of the calculated dose",
+   "Only for a person whose doctor has identified their seizure clusters; not a general seizure treatment",
+   "Elderly or debilitated: reduce the dose (FDA; no number given)"
+  ],
+  "sources": [
+   {
+    "source": "DailyMed FDA label: Diazepam Rectal Gel (Navinta; generic of Diastat AcuDial) [page date: updated 2026-05-28]",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b5b17a28-2cab-4c0d-8f9d-7b224e4d0989",
+    "quote": "[paraphrased by fetch tool] 0.5 mg/kg for ages 2-5, 0.3 mg/kg for ages 6-11, 0.2 mg/kg for ages 12 and older, rounded up to the next available unit dose. Second dose 4 to 12 hours after the first. No more than five episodes per month and no more than one episode every five days. Not recommended under six months.",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "FDA label: Diastat (diazepam rectal gel), accessdata.fda.gov [page date: rev 2005-09]",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2005/020648s008lbl.pdf",
+    "quote": "[paraphrased by fetch tool] 2-5 years 0.5 mg/kg; 6-11 years 0.3 mg/kg; 12 years and older 0.2 mg/kg; rounded up to the next available unit dose (2.5 to 20 mg); elderly or debilitated: reduce dose; second dose 4-12 hours after the first; no more than 5 episodes per month and no more than 1 episode every 5 days; maximum unit dose 20 mg.",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Different use from the MSF entries (seizure that will not stop: 0.5 mg/kg to age 11 max 10 mg, 10-20 mg from 12; repeat after 5 min). Not compared as stricter/looser."
+  ],
+  "status": "Verified",
+  "field_notes": "VETTER A: two FDA-approved labels (Diastat 2005 on accessdata.fda.gov; Navinta generic on DailyMed 2026) agree on 0.2 mg/kg. Both fetches were paraphrased by the fetch tool. max_single 20 mg = largest unit dose (FDA). CONVERTED: \"2-5\" -> max_age 5.99 etc."
+ }
+]

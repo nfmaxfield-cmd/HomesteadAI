@@ -20,3 +20,16 @@ rebuild | med | aafp.org | https://www.aafp.org/pubs/afp/issues/2006/0715/p333.h
 rebuild | med | medicines.org.uk | https://www.medicines.org.uk/emc/product/3006/smpc | UK SmPCs (Tier 1 labels) as second agreeing source  [APPROVED by owner 2026-12-17 - resolved]
 rebuild | med | pfizermedical.com | https://www.pfizermedical.com/lidocaine/dosage-admin | pfizermedicalinformation.com (approved) now redirects here; Pfizer/Hospira US labels (lidocaine, diazepam)
 rebuild | med | ecfr.gov | https://www.ecfr.gov/current/title-21/chapter-I/subchapter-D/part-343/subpart-C/section-343.80 | FDA professional labeling for aspirin in suspected heart attack (21 CFR 343.80); vetter A1 could not open
+automation | plan | arduino.cc | https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloading-and-installing | Arduino IDE, board packages, language reference
+automation | plan | raspberrypi.com | https://www.raspberrypi.com/documentation/computers/imager.html | Pi Imager, Pi OS images and documentation
+automation | plan | nodered.org | https://nodered.org | Node-RED install and offline node packing
+automation | plan | nodejs.org | https://nodejs.org | Node.js LTS (needed by Node-RED)
+automation | plan | mosquitto.org | https://mosquitto.org/download | Mosquitto MQTT broker installers
+automation | plan | kicad.org | https://www.kicad.org/download/windows/ | KiCad installer
+automation | plan | espressif.com | https://dl.espressif.com/dl/esp-idf | ESP-IDF offline installer, EIM and ESP32 docs
+automation | plan | platformio.org | https://platformio.org | PlatformIO offline packages
+automation | plan | devdocs.io | https://devdocs.io | Offline programming docs
+automation | plan | kiwix.org | https://www.kiwix.org/faq/ | ZIM sizes for Stack Exchange sets (library.kiwix.org)
+automation | plan | pypi.org | https://pypi.org | Python wheels for offline cache
+automation | plan | st.com | https://www.st.com | STM32CubeIDE and firmware packages
+automation | plan | meshtastic.org | https://meshtastic.org | LoRa mesh for sensors and messaging

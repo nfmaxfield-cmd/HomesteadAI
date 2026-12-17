@@ -1,0 +1,23 @@
+name|version|official URL|approx size|platform|why|priority
+Arduino IDE 2 (.exe + portable .zip)|2.3.10|https://github.com/arduino/arduino-ide/releases|151 MB exe; 196 MB zip (opened)|Windows 64-bit|Program AVR/ESP32/STM32 boards; keep zip as portable spare|P1
+Arduino board packages (AVR, ESP32, STM32) + libraries|latest stable|https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloading-and-installing|estimate 2-4 GB (unverified)|Windows|Install once online, then back up the IDE data folders|P1
+Python|3.15.3 (latest); 3.14.10 also listed|https://www.python.org/downloads/windows|33.5 MB for 3.14.10 amd64 (opened); 3.15.3 not listed|Windows 64-bit|Scripts, data logging, Pi programs|P1
+Python wheels cache (pyserial, paho-mqtt, etc.)|latest stable|https://pypi.org|estimate under 500 MB (unverified)|Windows + Pi (aarch64)|pip install with no internet|P2
+ESP-IDF offline installer / EIM offline archive|latest stable|https://dl.espressif.com/dl/esp-idf|estimate 1-2 GB (unverified)|Windows|Native ESP32 development offline; installer deprecated from v6.0, use EIM|P2
+PlatformIO (VS Code extension + platforms)|latest stable|https://platformio.org|unverified|Windows|Alternative to Arduino IDE inside VS Code|P3
+Raspberry Pi Imager|latest stable|https://www.raspberrypi.com/software/|unverified|Windows|Write Pi OS / HA OS images to SD cards|P1
+Raspberry Pi OS 64-bit (Lite + Desktop)|latest stable|https://raspberrypi.com/software/operating-systems|unverified|Raspberry Pi|Base OS for hub and camera Pis|P1
+Home Assistant OS (RPi 4 / RPi 5 image)|18.5|https://www.home-assistant.io/installation/raspberry-pi|unverified; needs >=32 GB A2 microSD, Pi with >=2 GB RAM (opened)|Raspberry Pi 4/5|Local-only automation hub; install with internet, then image the card|P2
+Node.js LTS|latest LTS|https://nodejs.org|unverified|Windows + Pi|Required by Node-RED|P2
+Node-RED (+ used nodes packed offline)|latest stable|https://nodered.org|unverified|Windows + Pi|Flow-based automation he already uses|P2
+Eclipse Mosquitto|latest stable|https://mosquitto.org/download|unverified|Windows x64 + Pi|Local MQTT broker linking sensors and hub|P2
+Frigate NVR|latest stable|https://docs.frigate.video/frigate/installation|unverified (Docker image)|Linux mini PC (Intel, OpenVINO) or Pi 5 + Hailo-8L|Own-property camera recording and motion/object alerts|P2
+MotionEye|latest stable|https://github.com/motioneye-project/motioneye|unverified|Raspberry Pi|Lighter camera fallback (URL from memory, needs search+approval check)|P3
+KiCad|latest stable|https://www.kicad.org/download/windows/|unverified|Windows|Design circuit boards and wiring diagrams|P3
+DevDocs (offline docs: Python, C/C++, JS)|latest|https://devdocs.io|unverified|Windows (browser)|Offline language reference for checking AI code|P2
+Python HTML documentation|matching Python version|https://docs.python.org|unverified|Windows|Offline Python reference|P2
+ESP-IDF documentation (PDF)|matching ESP-IDF version|https://docs.espressif.com|unverified|Windows|ESP32 reference|P2
+Raspberry Pi documentation|latest|https://www.raspberrypi.com/documentation/|unverified|Windows|Pi reference (save pages/PDFs)|P2
+Kiwix ZIM electronics.stackexchange.com|latest|https://library.kiwix.org|4.0 GB (docs/build_instructions.md)|Kiwix|Electronics Q&A|P1
+Kiwix ZIM arduino / raspberrypi / iot stackexchange|latest|https://library.kiwix.org|unverified (read in Kiwix)|Kiwix|Board-specific Q&A|P2
+STM32CubeIDE + STM32 packages|latest stable|https://www.st.com|unverified|Windows|He already uses it; back up installer and firmware packages|P3
