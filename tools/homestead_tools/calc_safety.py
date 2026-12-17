@@ -449,10 +449,15 @@ def _drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
 
 if __name__ == "__main__":
     import sys
-    args = sys.argv[1:]
-    if len(args) < 3:
-        print("usage: calc_safety.py MEDICINE AGE_YEARS WEIGHT_KG [INDICATION] [ROUTE]")
+    raw = sys.argv[1:]
+    pregnant = None
+    if "--pregnant" in raw:
+        pregnant = True
+        raw = [a for a in raw if a != "--pregnant"]
+    if len(raw) < 3:
+        print("usage: calc_safety.py MEDICINE AGE_YEARS WEIGHT_KG [INDICATION] [ROUTE] [--pregnant]")
         sys.exit(2)
-    print(json.dumps(drug_dose(args[0], args[1], args[2],
-                               args[3] if len(args) > 3 else None,
-                               args[4] if len(args) > 4 else None), indent=1))
+    print(json.dumps(drug_dose(raw[0], raw[1], raw[2],
+                               raw[3] if len(raw) > 3 else None,
+                               raw[4] if len(raw) > 4 else None,
+                               pregnant=pregnant), indent=1))
