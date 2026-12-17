@@ -266,8 +266,15 @@ if __name__ == "__main__":
 
 def test_pregnancy_only_refuses_unless_pregnant():
     for age, w in [(1, 10), (5, 18), (30, 60)]:
-        r = drug_dose("testpreg", age, w)
+        r = drug_dose("testpreg", age, w, indication="TEST-pregonly")
         assert "error" in r and "pregnancy" in r["error"].lower(), r
         assert "doses" not in r
-    r = drug_dose("testpreg", 30, 60, pregnant=True)
+    r = drug_dose("testpreg", 30, 60, indication="TEST-pregonly", pregnant=True)
+    assert "error" not in r, r
+
+
+def test_avoid_in_pregnancy_refuses_when_pregnant():
+    r = drug_dose("testpreg", 30, 60, indication="TEST-avoidpreg", pregnant=True)
+    assert "error" in r and "pregnancy" in r["error"].lower(), r
+    r = drug_dose("testpreg", 30, 60, indication="TEST-avoidpreg")
     assert "error" not in r, r

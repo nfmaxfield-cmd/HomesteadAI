@@ -127,9 +127,15 @@ _PREG_ONLY_MSG = ("This dose is only for pregnancy, labour or just after giving 
                   "otherwise there is no vetted dose here - get help.")
 
 
+_AVOID_PREG_MSG = ("The sources say not to use this medicine in pregnancy (see contraindications); "
+                   "no vetted dose for a pregnant person here - get help or use another vetted medicine.")
+
+
 def _entry_refusal(e, age, weight, pregnant=None):
     if e.get("pregnancy_only") and pregnant is not True:
         return _PREG_ONLY_MSG
+    if e.get("avoid_in_pregnancy") and pregnant is True:
+        return _AVOID_PREG_MSG
     return _refusal(e, age, weight, newborn_ok=bool(e.get("newborn_ok")))
 
 
@@ -380,7 +386,7 @@ def drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
 
     alts = e.get("alternative_doses") or []
     newborn_ok = bool(e.get("newborn_ok"))
-    if reason == _PREG_ONLY_MSG:
+    if reason in (_PREG_ONLY_MSG, _AVOID_PREG_MSG):
         return {"error": reason, "id": e.get("id"), "seek_help": res.get("seek_help")}
     if reason:
         covering = []
