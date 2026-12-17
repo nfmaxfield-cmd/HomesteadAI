@@ -1,0 +1,495 @@
+round5a calculator run on merged temp copy (HOMESTEAD_TOOLDATA=/home/claude/scratch/m5a/data; live 112 + 52 = 164 entries), called with indication=<entry id>.
+Newborn 0.02 y = 7.3 days, so it falls in the 0-7 day bands; EXTRA rows (3 days 1.5 kg, 18 days 3.5 kg) added for newborn entries.
+
+## ciprofloxacin_shigellosis
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  15-15 mg/kg x 10 kg = 150-150 mg per dose; 150 mg x 2 doses a day = 300 mg a day
+  5 y 18 kg                  15-15 mg/kg x 18 kg = 270-270 mg per dose; 270 mg x 2 doses a day = 540 mg a day
+  10 y 30 kg                 15-15 mg/kg x 30 kg = 450-450 mg per dose; 450 mg x 2 doses a day = 900 mg a day
+  15 y 50 kg                 15-15 mg/kg x 50 kg = 750-750 mg per dose; capped at the maximum single dose of 500 mg; 500 mg x 2 doses a day = 1000 mg a day
+  adult 70 kg                REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> ciprofloxacin_shigellosis_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> ciprofloxacin_shigellosis_adult
+
+## ciprofloxacin_shigellosis_adult
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with -> ciprofloxacin_shigellosis
+  5 y 18 kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with -> ciprofloxacin_shigellosis
+  10 y 30 kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again wit -> ciprofloxacin_shigellosis
+  15 y 50 kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again wit -> ciprofloxacin_shigellosis
+  adult 70 kg                500 mg x 2 doses a day = 1000 mg a day
+  pregnant adult 70 kg       500 mg x 2 doses a day = 1000 mg a day | PREGNANCY WARNING
+
+## ciprofloxacin_typhoid
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  15-15 mg/kg x 10 kg = 150-150 mg per dose; 150 mg x 2 doses a day = 300 mg a day
+  5 y 18 kg                  15-15 mg/kg x 18 kg = 270-270 mg per dose; 270 mg x 2 doses a day = 540 mg a day
+  10 y 30 kg                 15-15 mg/kg x 30 kg = 450-450 mg per dose; 450 mg x 2 doses a day = 900 mg a day
+  15 y 50 kg                 15-15 mg/kg x 50 kg = 750-750 mg per dose; 750 mg x 2 doses a day = 1500 mg a day
+  adult 70 kg                REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult 70 kg       REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+
+## azithromycin_typhoid
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  10-20 mg/kg x 10 kg = 100-200 mg per dose; 200 mg x 1 doses a day = 200 mg a day
+  5 y 18 kg                  10-20 mg/kg x 18 kg = 180-360 mg per dose; 360 mg x 1 doses a day = 360 mg a day
+  10 y 30 kg                 10-20 mg/kg x 30 kg = 300-600 mg per dose; 600 mg x 1 doses a day = 600 mg a day
+  15 y 50 kg                 10-20 mg/kg x 50 kg = 500-1000 mg per dose; 1000 mg x 1 doses a day = 1000 mg a day
+  adult 70 kg                REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> azithromycin_typhoid_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> azithromycin_typhoid_adult
+
+## azithromycin_typhoid_adult
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with -> azithromycin_typhoid
+  5 y 18 kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with -> azithromycin_typhoid
+  10 y 30 kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again wit -> azithromycin_typhoid
+  15 y 50 kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again wit -> azithromycin_typhoid
+  adult 70 kg                500 mg x 1 doses a day = 500 mg a day
+  pregnant adult 70 kg       500 mg x 1 doses a day = 500 mg a day
+
+## doxycycline_cholera
+  newborn 0.02 y 3 kg        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1 y 10 kg                  2-4 mg/kg x 10 kg = 20-40 mg per dose; 40 mg x 1 doses a day = 40 mg a day | alts: MSF cholera guideline
+  5 y 18 kg                  2-4 mg/kg x 18 kg = 36-72 mg per dose; 72 mg x 1 doses a day = 72 mg a day | alts: MSF cholera guideline
+  10 y 30 kg                 2-4 mg/kg x 30 kg = 60-120 mg per dose; 120 mg x 1 doses a day = 120 mg a day | alts: MSF cholera guideline
+  15 y 50 kg                 REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again  -> doxycycline_cholera_adult
+  adult 70 kg                REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> doxycycline_cholera_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> doxycycline_cholera_adult
+
+## doxycycline_cholera_adult
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with -> doxycycline_cholera
+  5 y 18 kg                  REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with -> doxycycline_cholera
+  10 y 30 kg                 REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again wit -> doxycycline_cholera
+  15 y 50 kg                 Fixed dose (not weight-based): 12 years and over and adults: 300 mg as one single dose (CDC, Merck, MSF).
+  adult 70 kg                Fixed dose (not weight-based): 12 years and over and adults: 300 mg as one single dose (CDC, Merck, MSF).
+  pregnant adult 70 kg       Fixed dose (not weight-based): 12 years and over and adults: 300 mg as one single dose (CDC, Merck, MSF). | PREGNANCY WARNING
+
+## azithromycin_cholera
+  newborn 0.02 y 3 kg        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1 y 10 kg                  20-20 mg/kg x 10 kg = 200-200 mg per dose; 200 mg x 1 doses a day = 200 mg a day
+  5 y 18 kg                  20-20 mg/kg x 18 kg = 360-360 mg per dose; 360 mg x 1 doses a day = 360 mg a day
+  10 y 30 kg                 20-20 mg/kg x 30 kg = 600-600 mg per dose; 600 mg x 1 doses a day = 600 mg a day
+  15 y 50 kg                 REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again  -> azithromycin_cholera_adult
+  adult 70 kg                REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> azithromycin_cholera_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> azithromycin_cholera_adult
+
+## azithromycin_cholera_adult
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with -> azithromycin_cholera
+  5 y 18 kg                  REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with -> azithromycin_cholera
+  10 y 30 kg                 REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again wit -> azithromycin_cholera
+  15 y 50 kg                 Fixed dose (not weight-based): 12 years and over, adults and pregnant women: 1 g as one single dose (CDC, Merck, MSF; MSF: antibiotic of choice in pregnancy).
+  adult 70 kg                Fixed dose (not weight-based): 12 years and over, adults and pregnant women: 1 g as one single dose (CDC, Merck, MSF; MSF: antibiotic of choice in pregnancy).
+  pregnant adult 70 kg       Fixed dose (not weight-based): 12 years and over, adults and pregnant women: 1 g as one single dose (CDC, Merck, MSF; MSF: antibiotic of choice in pregnancy).
+
+## ciprofloxacin_cholera
+  newborn 0.02 y 3 kg        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1 y 10 kg                  20-20 mg/kg x 10 kg = 200-200 mg per dose; 200 mg x 1 doses a day = 200 mg a day
+  5 y 18 kg                  20-20 mg/kg x 18 kg = 360-360 mg per dose; 360 mg x 1 doses a day = 360 mg a day
+  10 y 30 kg                 20-20 mg/kg x 30 kg = 600-600 mg per dose; 600 mg x 1 doses a day = 600 mg a day
+  15 y 50 kg                 REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again  -> ciprofloxacin_cholera_adult
+  adult 70 kg                REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> ciprofloxacin_cholera_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> ciprofloxacin_cholera_adult
+
+## ciprofloxacin_cholera_adult
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with -> ciprofloxacin_cholera
+  5 y 18 kg                  REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with -> ciprofloxacin_cholera
+  10 y 30 kg                 REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again wit -> ciprofloxacin_cholera
+  15 y 50 kg                 Fixed dose (not weight-based): 12 years and over and adults: 1 g as one single dose (MSF, Merck; Merck: 'including pregnant patients').
+  adult 70 kg                Fixed dose (not weight-based): 12 years and over and adults: 1 g as one single dose (MSF, Merck; Merck: 'including pregnant patients').
+  pregnant adult 70 kg       Fixed dose (not weight-based): 12 years and over and adults: 1 g as one single dose (MSF, Merck; Merck: 'including pregnant patients'). | PREGNANCY WARNING
+
+## erythromycin_cholera
+  newborn 0.02 y 3 kg        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1 y 10 kg                  12.5-12.5 mg/kg x 10 kg = 125-125 mg per dose; 125 mg x 4 doses a day = 500 mg a day
+  5 y 18 kg                  12.5-12.5 mg/kg x 18 kg = 225-225 mg per dose; 225 mg x 4 doses a day = 900 mg a day
+  10 y 30 kg                 12.5-12.5 mg/kg x 30 kg = 375-375 mg per dose; 375 mg x 4 doses a day = 1500 mg a day
+  15 y 50 kg                 REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again  -> erythromycin_cholera_adult
+  adult 70 kg                REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> erythromycin_cholera_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> erythromycin_cholera_adult
+
+## erythromycin_cholera_adult
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with -> erythromycin_cholera
+  5 y 18 kg                  REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with -> erythromycin_cholera
+  10 y 30 kg                 REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again wit -> erythromycin_cholera
+  15 y 50 kg                 Fixed dose (not weight-based): 12 years and over, adults and pregnant women: 500 mg 4 times a day for 3 days (CDC 2010).
+  adult 70 kg                Fixed dose (not weight-based): 12 years and over, adults and pregnant women: 500 mg 4 times a day for 3 days (CDC 2010).
+  pregnant adult 70 kg       Fixed dose (not weight-based): 12 years and over, adults and pregnant women: 500 mg 4 times a day for 3 days (CDC 2010).
+
+## tetracycline_cholera
+  newborn 0.02 y 3 kg        REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1 y 10 kg                  12.5-12.5 mg/kg x 10 kg = 125-125 mg per dose; 125 mg x 4 doses a day = 500 mg a day
+  5 y 18 kg                  12.5-12.5 mg/kg x 18 kg = 225-225 mg per dose; 225 mg x 4 doses a day = 900 mg a day
+  10 y 30 kg                 12.5-12.5 mg/kg x 30 kg = 375-375 mg per dose; 375 mg x 4 doses a day = 1500 mg a day
+  15 y 50 kg                 REFUSED: Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again  -> tetracycline_cholera_adult
+  adult 70 kg                REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> tetracycline_cholera_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> tetracycline_cholera_adult
+
+## tetracycline_cholera_adult
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  REFUSED: Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with -> tetracycline_cholera
+  5 y 18 kg                  REFUSED: Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with -> tetracycline_cholera
+  10 y 30 kg                 REFUSED: Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again wit -> tetracycline_cholera
+  15 y 50 kg                 Fixed dose (not weight-based): 12 years and over and adults (not pregnant): 500 mg 4 times a day for 3 days (CDC 2010).
+  adult 70 kg                Fixed dose (not weight-based): 12 years and over and adults (not pregnant): 500 mg 4 times a day for 3 days (CDC 2010).
+  pregnant adult 70 kg       Fixed dose (not weight-based): 12 years and over and adults (not pregnant): 500 mg 4 times a day for 3 days (CDC 2010). | PREGNANCY WARNING
+
+## ampicillin_severe_newborn_0to7d
+  newborn 0.02 y 3 kg        50-100 mg/kg x 3 kg = 150-300 mg per dose; 300 mg x 2 doses a day = 600 mg a day | alts: WHO Pocket Book neonatal table
+  1 y 10 kg                  REFUSED: Not covered above age 0.02 years (person is 1). Another vetted entry covers this age and weight; call again wi -> ampicillin_severe_child
+  5 y 18 kg                  REFUSED: Not covered above age 0.02 years (person is 5). Another vetted entry covers this age and weight; call again wi -> ampicillin_severe_child
+  10 y 30 kg                 REFUSED: Not covered above age 0.02 years (person is 10). Another vetted entry covers this age and weight; call again w -> ampicillin_severe_child
+  15 y 50 kg                 REFUSED: Not covered above age 0.02 years (person is 15). Another vetted entry covers this age and weight; call again w -> ampicillin_severe_child
+  adult 70 kg                REFUSED: Not covered above age 0.02 years (person is 30). Another vetted entry covers this age and weight; call again w -> ampicillin_severe_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 0.02 years (person is 30). Another vetted entry covers this age and weight; call again w -> ampicillin_severe_adult
+  EXTRA newborn 3 d 1.5 kg   50-100 mg/kg x 1.5 kg = 75-150 mg per dose; 150 mg x 2 doses a day = 300 mg a day | alts: WHO Pocket Book neonatal table
+  EXTRA newborn 18 d 3.5 kg  REFUSED: Not covered above age 0.02 years (person is 0.05). Another vetted entry covers this age and weight; call again -> ampicillin_severe_newborn_8to28d
+
+## ampicillin_severe_newborn_8to28d
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 0.02 years (person is 0.02). Another vetted entry covers this age and weight; call again -> ampicillin_severe_newborn_0to7d
+  1 y 10 kg                  REFUSED: Not covered above age 0.08 years (person is 1). Another vetted entry covers this age and weight; call again wi -> ampicillin_severe_child
+  5 y 18 kg                  REFUSED: Not covered above age 0.08 years (person is 5). Another vetted entry covers this age and weight; call again wi -> ampicillin_severe_child
+  10 y 30 kg                 REFUSED: Not covered above age 0.08 years (person is 10). Another vetted entry covers this age and weight; call again w -> ampicillin_severe_child
+  15 y 50 kg                 REFUSED: Not covered above age 0.08 years (person is 15). Another vetted entry covers this age and weight; call again w -> ampicillin_severe_child
+  adult 70 kg                REFUSED: Not covered above age 0.08 years (person is 30). Another vetted entry covers this age and weight; call again w -> ampicillin_severe_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 0.08 years (person is 30). Another vetted entry covers this age and weight; call again w -> ampicillin_severe_adult
+  EXTRA newborn 3 d 1.5 kg   REFUSED: Not covered under age 0.02 years (person is 0.01). Another vetted entry covers this age and weight; call again -> ampicillin_severe_newborn_0to7d
+  EXTRA newborn 18 d 3.5 kg  50-100 mg/kg x 3.5 kg = 175-350 mg per dose; 350 mg x 3 doses a day = 1050 mg a day | alts: WHO Pocket Book neonatal table
+
+## ampicillin_severe_child
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 0.08 years (person is 0.02). Another vetted entry covers this age and weight; call again -> ampicillin_severe_newborn_0to7d
+  1 y 10 kg                  50-100 mg/kg x 10 kg = 500-1000 mg per dose; 1000 mg x 3 doses a day = 3000 mg a day | alts: WHO Pocket Book septicaemia/meningitis
+  5 y 18 kg                  50-100 mg/kg x 18 kg = 900-1800 mg per dose; 1800 mg x 3 doses a day = 5400 mg a day | alts: WHO Pocket Book septicaemia/meningitis
+  10 y 30 kg                 50-100 mg/kg x 30 kg = 1500-3000 mg per dose; capped at the maximum single dose of 2000 mg; 2000 mg x 3 doses a day = 6000 mg a day | alts: WHO Pocket Book septicaemia/meningitis
+  15 y 50 kg                 50-100 mg/kg x 50 kg = 2500-5000 mg per dose; capped at the maximum single dose of 2000 mg; 2000 mg x 3 doses a day = 6000 mg a day | alts: WHO Pocket Book septicaemia/meningitis
+  adult 70 kg                REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> ampicillin_severe_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> ampicillin_severe_adult
+
+## ampicillin_severe_adult
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 18 years (person is 0.02). Another vetted entry covers this age and weight; call again w -> ampicillin_severe_newborn_0to7d
+  1 y 10 kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with -> ampicillin_severe_child
+  5 y 18 kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with -> ampicillin_severe_child
+  10 y 30 kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again wit -> ampicillin_severe_child
+  15 y 50 kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again wit -> ampicillin_severe_child
+  adult 70 kg                1000 mg x 4 doses a day = 4000 mg a day
+  pregnant adult 70 kg       1000 mg x 4 doses a day = 4000 mg a day
+
+## gentamicin_severe_newborn_0to7d
+  newborn 0.02 y 3 kg        5-5 mg/kg x 3 kg = 15-15 mg per dose; 15 mg x 1 doses a day = 15 mg a day | alts: MSF under 2 kg (n/a), WHO table low birth weight (n/a)
+  1 y 10 kg                  REFUSED: Not covered above age 0.02 years (person is 1). Another vetted entry covers this age and weight; call again wi -> gentamicin_severe_child
+  5 y 18 kg                  REFUSED: Not covered above age 0.02 years (person is 5). Another vetted entry covers this age and weight; call again wi -> gentamicin_severe_child
+  10 y 30 kg                 REFUSED: Not covered above age 0.02 years (person is 10). Another vetted entry covers this age and weight; call again w -> gentamicin_severe_child
+  15 y 50 kg                 REFUSED: Not covered above age 0.02 years (person is 15). Another vetted entry covers this age and weight; call again w -> gentamicin_severe_child
+  adult 70 kg                REFUSED: Not covered above age 0.02 years (person is 30). Another vetted entry covers this age and weight; call again w -> gentamicin_severe_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 0.02 years (person is 30). Another vetted entry covers this age and weight; call again w -> gentamicin_severe_adult
+  EXTRA newborn 3 d 1.5 kg   MAIN WITHHELD; shown: MSF under 2 kg: 5-5 mg/kg x 1.5 kg = 7.5-7.5 mg per dose; 7.5 mg x 0.67 doses a day = 5 mg a day; WHO table low birth weight: 3-3 mg/kg x 1.5 kg = 4.5-4.5 mg per dose; 4.5 mg x 1 doses a day = 4.5 mg a day
+  EXTRA newborn 18 d 3.5 kg  REFUSED: Not covered above age 0.02 years (person is 0.05). Another vetted entry covers this age and weight; call again -> gentamicin_severe_newborn_8to28d
+
+## gentamicin_severe_newborn_8to28d
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 0.02 years (person is 0.02). Another vetted entry covers this age and weight; call again -> gentamicin_severe_newborn_0to7d
+  1 y 10 kg                  REFUSED: Not covered above age 0.08 years (person is 1). Another vetted entry covers this age and weight; call again wi -> gentamicin_severe_child
+  5 y 18 kg                  REFUSED: Not covered above age 0.08 years (person is 5). Another vetted entry covers this age and weight; call again wi -> gentamicin_severe_child
+  10 y 30 kg                 REFUSED: Not covered above age 0.08 years (person is 10). Another vetted entry covers this age and weight; call again w -> gentamicin_severe_child
+  15 y 50 kg                 REFUSED: Not covered above age 0.08 years (person is 15). Another vetted entry covers this age and weight; call again w -> gentamicin_severe_child
+  adult 70 kg                REFUSED: Not covered above age 0.08 years (person is 30). Another vetted entry covers this age and weight; call again w -> gentamicin_severe_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 0.08 years (person is 30). Another vetted entry covers this age and weight; call again w -> gentamicin_severe_adult
+  EXTRA newborn 3 d 1.5 kg   REFUSED: Not covered under age 0.02 years (person is 0.01). No vetted dose covers this person; get help.
+  EXTRA newborn 18 d 3.5 kg  5-5 mg/kg x 3.5 kg = 17.5-17.5 mg per dose; 17.5 mg x 1 doses a day = 17.5 mg a day | alts: WHO table weeks 2-4
+
+## gentamicin_severe_child
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 0.08 years (person is 0.02). Another vetted entry covers this age and weight; call again -> gentamicin_severe_newborn_0to7d
+  1 y 10 kg                  4.5-7.5 mg/kg x 10 kg = 45-75 mg per dose; 75 mg x 1 doses a day = 75 mg a day | alts: WHO Pocket Book septicaemia
+  5 y 18 kg                  4.5-7.5 mg/kg x 18 kg = 81-135 mg per dose; 135 mg x 1 doses a day = 135 mg a day | alts: WHO Pocket Book septicaemia
+  10 y 30 kg                 4.5-7.5 mg/kg x 30 kg = 135-225 mg per dose; 225 mg x 1 doses a day = 225 mg a day | alts: WHO Pocket Book septicaemia
+  15 y 50 kg                 4.5-7.5 mg/kg x 50 kg = 225-375 mg per dose; 375 mg x 1 doses a day = 375 mg a day | alts: WHO Pocket Book septicaemia
+  adult 70 kg                REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> gentamicin_severe_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> gentamicin_severe_adult
+
+## gentamicin_severe_adult
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 18 years (person is 0.02). Another vetted entry covers this age and weight; call again w -> gentamicin_severe_newborn_0to7d
+  1 y 10 kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with -> gentamicin_severe_child
+  5 y 18 kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with -> gentamicin_severe_child
+  10 y 30 kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again wit -> gentamicin_severe_child
+  15 y 50 kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again wit -> gentamicin_severe_child
+  adult 70 kg                5-6 mg/kg x 70 kg = 350-420 mg per dose; 420 mg x 1 doses a day = 420 mg a day
+  pregnant adult 70 kg       5-6 mg/kg x 70 kg = 350-420 mg per dose; 420 mg x 1 doses a day = 420 mg a day | PREGNANCY WARNING
+
+## cefotaxime_severe_newborn_0to7d
+  newborn 0.02 y 3 kg        50-50 mg/kg x 3 kg = 150-150 mg per dose; 150 mg x 2 doses a day = 300 mg a day | alts: WHO Pocket Book neonatal table
+  1 y 10 kg                  REFUSED: Not covered above age 0.02 years (person is 1). Another vetted entry covers this age and weight; call again wi -> cefotaxime_severe
+  5 y 18 kg                  REFUSED: Not covered above age 0.02 years (person is 5). Another vetted entry covers this age and weight; call again wi -> cefotaxime_severe
+  10 y 30 kg                 REFUSED: Not covered above age 0.02 years (person is 10). Another vetted entry covers this age and weight; call again w -> cefotaxime_severe
+  15 y 50 kg                 REFUSED: Not covered above age 0.02 years (person is 15). Another vetted entry covers this age and weight; call again w -> cefotaxime_severe
+  adult 70 kg                REFUSED: Not covered above age 0.02 years (person is 30). Another vetted entry covers this age and weight; call again w -> cefotaxime_severe
+  pregnant adult 70 kg       REFUSED: Not covered above age 0.02 years (person is 30). Another vetted entry covers this age and weight; call again w -> cefotaxime_severe
+  EXTRA newborn 3 d 1.5 kg   50-50 mg/kg x 1.5 kg = 75-75 mg per dose; 75 mg x 2 doses a day = 150 mg a day | alts: WHO Pocket Book neonatal table
+  EXTRA newborn 18 d 3.5 kg  REFUSED: Not covered above age 0.02 years (person is 0.05). Another vetted entry covers this age and weight; call again -> cefotaxime_severe_newborn_8to28d
+
+## cefotaxime_severe_newborn_8to28d
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 0.02 years (person is 0.02). Another vetted entry covers this age and weight; call again -> cefotaxime_severe_newborn_0to7d
+  1 y 10 kg                  REFUSED: Not covered above age 0.08 years (person is 1). Another vetted entry covers this age and weight; call again wi -> cefotaxime_severe
+  5 y 18 kg                  REFUSED: Not covered above age 0.08 years (person is 5). Another vetted entry covers this age and weight; call again wi -> cefotaxime_severe
+  10 y 30 kg                 REFUSED: Not covered above age 0.08 years (person is 10). Another vetted entry covers this age and weight; call again w -> cefotaxime_severe
+  15 y 50 kg                 REFUSED: Not covered above age 0.08 years (person is 15). Another vetted entry covers this age and weight; call again w -> cefotaxime_severe
+  adult 70 kg                REFUSED: Not covered above age 0.08 years (person is 30). Another vetted entry covers this age and weight; call again w -> cefotaxime_severe
+  pregnant adult 70 kg       REFUSED: Not covered above age 0.08 years (person is 30). Another vetted entry covers this age and weight; call again w -> cefotaxime_severe
+  EXTRA newborn 3 d 1.5 kg   REFUSED: Not covered under age 0.02 years (person is 0.01). Another vetted entry covers this age and weight; call again -> cefotaxime_severe_newborn_0to7d
+  EXTRA newborn 18 d 3.5 kg  50-50 mg/kg x 3.5 kg = 175-175 mg per dose; 175 mg x 3 doses a day = 525 mg a day | alts: WHO Pocket Book neonatal table
+
+## cefotaxime_severe
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 0.08 years (person is 0.02). Another vetted entry covers this age and weight; call again -> cefotaxime_severe_newborn_0to7d
+  1 y 10 kg                  50-50 mg/kg x 10 kg = 500-500 mg per dose; 500 mg x 3 doses a day = 1500 mg a day | alts: WHO Pocket Book meningitis (children)
+  5 y 18 kg                  50-50 mg/kg x 18 kg = 900-900 mg per dose; 900 mg x 3 doses a day = 2700 mg a day | alts: WHO Pocket Book meningitis (children)
+  10 y 30 kg                 50-50 mg/kg x 30 kg = 1500-1500 mg per dose; 1500 mg x 3 doses a day = 4500 mg a day | alts: WHO Pocket Book meningitis (children)
+  15 y 50 kg                 50-50 mg/kg x 50 kg = 2500-2500 mg per dose; capped at the maximum single dose of 2000 mg; 2000 mg x 3 doses a day = 6000 mg a day | alts: WHO Pocket Book meningitis (children)
+  adult 70 kg                50-50 mg/kg x 70 kg = 3500-3500 mg per dose; capped at the maximum single dose of 2000 mg; 2000 mg x 3 doses a day = 6000 mg a day | alts: WHO Pocket Book meningitis (children) (n/a)
+  pregnant adult 70 kg       50-50 mg/kg x 70 kg = 3500-3500 mg per dose; capped at the maximum single dose of 2000 mg; 2000 mg x 3 doses a day = 6000 mg a day | alts: WHO Pocket Book meningitis (children) (n/a)
+
+## cefotaxime_newborn_eye
+  newborn 0.02 y 3 kg        100-100 mg/kg x 3 kg = 300-300 mg per dose; 300 mg x 1 doses a day = 300 mg a day
+  1 y 10 kg                  REFUSED: Not covered above age 0.08 years (person is 1). No vetted dose covers this person; get help.
+  5 y 18 kg                  REFUSED: Not covered above age 0.08 years (person is 5). No vetted dose covers this person; get help.
+  10 y 30 kg                 REFUSED: Not covered above age 0.08 years (person is 10). No vetted dose covers this person; get help.
+  15 y 50 kg                 REFUSED: Not covered above age 0.08 years (person is 15). No vetted dose covers this person; get help.
+  adult 70 kg                REFUSED: Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult 70 kg       REFUSED: Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+  EXTRA newborn 3 d 1.5 kg   100-100 mg/kg x 1.5 kg = 150-150 mg per dose; 150 mg x 1 doses a day = 150 mg a day
+  EXTRA newborn 18 d 3.5 kg  100-100 mg/kg x 3.5 kg = 350-350 mg per dose; 350 mg x 1 doses a day = 350 mg a day
+
+## cloxacillin_iv_newborn_0to7d
+  newborn 0.02 y 3 kg        50-50 mg/kg x 3 kg = 150-150 mg per dose; 150 mg x 3 doses a day = 450 mg a day | alts: MSF under 2 kg (n/a), WHO Pocket Book neonatal table
+  1 y 10 kg                  REFUSED: Not covered above age 0.02 years (person is 1). Another vetted entry covers this age and weight; call again wi -> cloxacillin_iv_child
+  5 y 18 kg                  REFUSED: Not covered above age 0.02 years (person is 5). Another vetted entry covers this age and weight; call again wi -> cloxacillin_iv_child
+  10 y 30 kg                 REFUSED: Not covered above age 0.02 years (person is 10). Another vetted entry covers this age and weight; call again w -> cloxacillin_iv_child
+  15 y 50 kg                 REFUSED: Not covered above age 0.02 years (person is 15). Another vetted entry covers this age and weight; call again w -> cloxacillin_iv_child
+  adult 70 kg                REFUSED: Not covered above age 0.02 years (person is 30). Another vetted entry covers this age and weight; call again w -> cloxacillin_iv_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 0.02 years (person is 30). Another vetted entry covers this age and weight; call again w -> cloxacillin_iv_adult
+  EXTRA newborn 3 d 1.5 kg   MAIN WITHHELD; shown: MSF under 2 kg: 50-50 mg/kg x 1.5 kg = 75-75 mg per dose; 75 mg x 2 doses a day = 150 mg a day; WHO Pocket Book neonatal table: 25-50 mg/kg x 1.5 kg = 37.5-75 mg per dose; 75 mg x 2 doses a day = 150 mg a day
+  EXTRA newborn 18 d 3.5 kg  REFUSED: Not covered above age 0.02 years (person is 0.05). Another vetted entry covers this age and weight; call again -> cloxacillin_iv_newborn_8to28d
+
+## cloxacillin_iv_newborn_8to28d
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 0.02 years (person is 0.02). Another vetted entry covers this age and weight; call again -> cloxacillin_iv_newborn_0to7d
+  1 y 10 kg                  REFUSED: Not covered above age 0.08 years (person is 1). Another vetted entry covers this age and weight; call again wi -> cloxacillin_iv_child
+  5 y 18 kg                  REFUSED: Not covered above age 0.08 years (person is 5). Another vetted entry covers this age and weight; call again wi -> cloxacillin_iv_child
+  10 y 30 kg                 REFUSED: Not covered above age 0.08 years (person is 10). Another vetted entry covers this age and weight; call again w -> cloxacillin_iv_child
+  15 y 50 kg                 REFUSED: Not covered above age 0.08 years (person is 15). Another vetted entry covers this age and weight; call again w -> cloxacillin_iv_child
+  adult 70 kg                REFUSED: Not covered above age 0.08 years (person is 30). Another vetted entry covers this age and weight; call again w -> cloxacillin_iv_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 0.08 years (person is 30). Another vetted entry covers this age and weight; call again w -> cloxacillin_iv_adult
+  EXTRA newborn 3 d 1.5 kg   REFUSED: Not covered under age 0.02 years (person is 0.01). No vetted dose covers this person; get help.
+  EXTRA newborn 18 d 3.5 kg  50-50 mg/kg x 3.5 kg = 175-175 mg per dose; 175 mg x 4 doses a day = 700 mg a day | alts: MSF under 2 kg (n/a), WHO Pocket Book neonatal table
+
+## cloxacillin_iv_child
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 0.08 years (person is 0.02). Another vetted entry covers this age and weight; call again -> cloxacillin_iv_newborn_0to7d
+  1 y 10 kg                  25-50 mg/kg x 10 kg = 250-500 mg per dose; 500 mg x 4 doses a day = 2000 mg a day
+  5 y 18 kg                  25-50 mg/kg x 18 kg = 450-900 mg per dose; 900 mg x 4 doses a day = 3600 mg a day
+  10 y 30 kg                 25-50 mg/kg x 30 kg = 750-1500 mg per dose; 1500 mg x 4 doses a day = 6000 mg a day
+  15 y 50 kg                 25-50 mg/kg x 50 kg = 1250-2500 mg per dose; capped at the maximum single dose of 2000 mg; 2000 mg x 4 doses a day = 8000 mg a day
+  adult 70 kg                REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> cloxacillin_iv_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> cloxacillin_iv_adult
+
+## cloxacillin_iv_adult
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 18 years (person is 0.02). Another vetted entry covers this age and weight; call again w -> cloxacillin_iv_newborn_0to7d
+  1 y 10 kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with -> cloxacillin_iv_child
+  5 y 18 kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with -> cloxacillin_iv_child
+  10 y 30 kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again wit -> cloxacillin_iv_child
+  15 y 50 kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again wit -> cloxacillin_iv_child
+  adult 70 kg                2000 mg x 4 doses a day = 8000 mg a day
+  pregnant adult 70 kg       2000 mg x 4 doses a day = 8000 mg a day
+
+## cloxacillin_impetigo
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 10 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  REFUSED: Not covered under age 10 years (person is 1). No vetted dose covers this person; get help.
+  5 y 18 kg                  REFUSED: Not covered under age 10 years (person is 5). No vetted dose covers this person; get help.
+  10 y 30 kg                 15-15 mg/kg x 30 kg = 450-450 mg per dose; 450 mg x 3 doses a day = 1350 mg a day
+  15 y 50 kg                 15-15 mg/kg x 50 kg = 750-750 mg per dose; 750 mg x 3 doses a day = 2250 mg a day
+  adult 70 kg                REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> cloxacillin_impetigo_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> cloxacillin_impetigo_adult
+
+## cloxacillin_impetigo_adult
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5 y 18 kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10 y 30 kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again wit -> cloxacillin_impetigo
+  15 y 50 kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again wit -> cloxacillin_impetigo
+  adult 70 kg                1000 mg x 3 doses a day = 3000 mg a day
+  pregnant adult 70 kg       1000 mg x 3 doses a day = 3000 mg a day
+
+## flucloxacillin_mastitis
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  REFUSED: Not covered under age 12 years (person is 1). No vetted dose covers this person; get help.
+  5 y 18 kg                  REFUSED: Not covered under age 12 years (person is 5). No vetted dose covers this person; get help.
+  10 y 30 kg                 REFUSED: Not covered under age 12 years (person is 10). No vetted dose covers this person; get help.
+  15 y 50 kg                 Fixed dose (not weight-based): Breastfeeding women: 500 mg every 6 hours (4 times daily) for 7 days (NHS Forth Valley); HSE: 500 mg to 1 g every 6 hours for 5 to 10 days. | alts: HSE upper dose
+  adult 70 kg                Fixed dose (not weight-based): Breastfeeding women: 500 mg every 6 hours (4 times daily) for 7 days (NHS Forth Valley); HSE: 500 mg to 1 g every 6 hours for 5 to 10 days. | alts: HSE upper dose
+  pregnant adult 70 kg       Fixed dose (not weight-based): Breastfeeding women: 500 mg every 6 hours (4 times daily) for 7 days (NHS Forth Valley); HSE: 500 mg to 1 g every 6 hours for 5 to 10 days. | alts: HSE upper dose
+
+## dicloxacillin_mastitis
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  REFUSED: Not covered under age 12 years (person is 1). No vetted dose covers this person; get help.
+  5 y 18 kg                  REFUSED: Not covered under age 12 years (person is 5). No vetted dose covers this person; get help.
+  10 y 30 kg                 REFUSED: Not covered under age 12 years (person is 10). No vetted dose covers this person; get help.
+  15 y 50 kg                 Fixed dose (not weight-based): Breastfeeding women: 500 mg four times daily; usual course 10 to 14 days (AAFP 2008).
+  adult 70 kg                Fixed dose (not weight-based): Breastfeeding women: 500 mg four times daily; usual course 10 to 14 days (AAFP 2008).
+  pregnant adult 70 kg       Fixed dose (not weight-based): Breastfeeding women: 500 mg four times daily; usual course 10 to 14 days (AAFP 2008).
+
+## cefalexin_mastitis
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  REFUSED: Not covered under age 12 years (person is 1). No vetted dose covers this person; get help.
+  5 y 18 kg                  REFUSED: Not covered under age 12 years (person is 5). No vetted dose covers this person; get help.
+  10 y 30 kg                 REFUSED: Not covered under age 12 years (person is 10). No vetted dose covers this person; get help.
+  15 y 50 kg                 Fixed dose (not weight-based): Breastfeeding women: 500 mg four times daily (AAFP 2008); NHS Forth Valley (non-severe penicillin allergy): 1 g three times daily for 7 day | alts: NHS Forth Valley
+  adult 70 kg                Fixed dose (not weight-based): Breastfeeding women: 500 mg four times daily (AAFP 2008); NHS Forth Valley (non-severe penicillin allergy): 1 g three times daily for 7 day | alts: NHS Forth Valley
+  pregnant adult 70 kg       Fixed dose (not weight-based): Breastfeeding women: 500 mg four times daily (AAFP 2008); NHS Forth Valley (non-severe penicillin allergy): 1 g three times daily for 7 day | alts: NHS Forth Valley
+
+## clindamycin_mastitis
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  REFUSED: Not covered under age 12 years (person is 1). No vetted dose covers this person; get help.
+  5 y 18 kg                  REFUSED: Not covered under age 12 years (person is 5). No vetted dose covers this person; get help.
+  10 y 30 kg                 REFUSED: Not covered under age 12 years (person is 10). No vetted dose covers this person; get help.
+  15 y 50 kg                 Fixed dose (not weight-based): Breastfeeding women: 300 mg four times daily (AAFP; HSE 300-450 mg every 6 hours for 5 to 10 days). | alts: HSE upper dose
+  adult 70 kg                Fixed dose (not weight-based): Breastfeeding women: 300 mg four times daily (AAFP; HSE 300-450 mg every 6 hours for 5 to 10 days). | alts: HSE upper dose
+  pregnant adult 70 kg       Fixed dose (not weight-based): Breastfeeding women: 300 mg four times daily (AAFP; HSE 300-450 mg every 6 hours for 5 to 10 days). | alts: HSE upper dose
+
+## clarithromycin_mastitis
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  REFUSED: Not covered under age 12 years (person is 1). No vetted dose covers this person; get help.
+  5 y 18 kg                  REFUSED: Not covered under age 12 years (person is 5). No vetted dose covers this person; get help.
+  10 y 30 kg                 REFUSED: Not covered under age 12 years (person is 10). No vetted dose covers this person; get help.
+  15 y 50 kg                 Fixed dose (not weight-based): Breastfeeding women with severe penicillin allergy: 500 mg twice daily for 7 days (NHS Forth Valley).
+  adult 70 kg                Fixed dose (not weight-based): Breastfeeding women with severe penicillin allergy: 500 mg twice daily for 7 days (NHS Forth Valley).
+  pregnant adult 70 kg       Fixed dose (not weight-based): Breastfeeding women with severe penicillin allergy: 500 mg twice daily for 7 days (NHS Forth Valley).
+
+## nystatin_thrush_infant
+  newborn 0.02 y 3 kg        Fixed dose (not weight-based): 1 ml (100,000 units) of 100,000 units/ml suspension into the mouth 4 times a day for 7 days (MSF child dose; SmPC children; DailyMed premat | alts: DailyMed US label, infants, WHO Pocket Book
+  1 y 10 kg                  REFUSED: Not covered above age 0.99 years (person is 1). Another vetted entry covers this age and weight; call again wi -> nystatin_thrush
+  5 y 18 kg                  REFUSED: Not covered above age 0.99 years (person is 5). Another vetted entry covers this age and weight; call again wi -> nystatin_thrush
+  10 y 30 kg                 REFUSED: Not covered above age 0.99 years (person is 10). Another vetted entry covers this age and weight; call again w -> nystatin_thrush
+  15 y 50 kg                 REFUSED: Not covered above age 0.99 years (person is 15). Another vetted entry covers this age and weight; call again w -> nystatin_thrush
+  adult 70 kg                REFUSED: Not covered above age 0.99 years (person is 30). Another vetted entry covers this age and weight; call again w -> nystatin_thrush
+  pregnant adult 70 kg       REFUSED: Not covered above age 0.99 years (person is 30). Another vetted entry covers this age and weight; call again w -> nystatin_thrush
+  EXTRA newborn 3 d 1.5 kg   Fixed dose (not weight-based): 1 ml (100,000 units) of 100,000 units/ml suspension into the mouth 4 times a day for 7 days (MSF child dose; SmPC children; DailyMed premat | alts: DailyMed US label, infants, WHO Pocket Book
+  EXTRA newborn 18 d 3.5 kg  Fixed dose (not weight-based): 1 ml (100,000 units) of 100,000 units/ml suspension into the mouth 4 times a day for 7 days (MSF child dose; SmPC children; DailyMed premat | alts: DailyMed US label, infants, WHO Pocket Book
+
+## nystatin_thrush
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 1 years (person is 0.02). Another vetted entry covers this age and weight; call again wi -> nystatin_thrush_infant
+  1 y 10 kg                  Fixed dose (not weight-based): 1 ml (100,000 units) of 100,000 units/ml suspension into the mouth 4 times a day for 7 days (MSF child and adult; SmPC adults and children) | alts: DailyMed US label, WHO Pocket Book
+  5 y 18 kg                  Fixed dose (not weight-based): 1 ml (100,000 units) of 100,000 units/ml suspension into the mouth 4 times a day for 7 days (MSF child and adult; SmPC adults and children) | alts: DailyMed US label, WHO Pocket Book
+  10 y 30 kg                 Fixed dose (not weight-based): 1 ml (100,000 units) of 100,000 units/ml suspension into the mouth 4 times a day for 7 days (MSF child and adult; SmPC adults and children) | alts: DailyMed US label, WHO Pocket Book
+  15 y 50 kg                 Fixed dose (not weight-based): 1 ml (100,000 units) of 100,000 units/ml suspension into the mouth 4 times a day for 7 days (MSF child and adult; SmPC adults and children) | alts: DailyMed US label, WHO Pocket Book
+  adult 70 kg                Fixed dose (not weight-based): 1 ml (100,000 units) of 100,000 units/ml suspension into the mouth 4 times a day for 7 days (MSF child and adult; SmPC adults and children) | alts: DailyMed US label, WHO Pocket Book (n/a)
+  pregnant adult 70 kg       Fixed dose (not weight-based): 1 ml (100,000 units) of 100,000 units/ml suspension into the mouth 4 times a day for 7 days (MSF child and adult; SmPC adults and children) | alts: DailyMed US label, WHO Pocket Book (n/a)
+
+## tetracycline_eye_newborn
+  newborn 0.02 y 3 kg        Fixed dose (not weight-based): Newborn: one application of tetracycline 1% EYE ointment into both eyes, once, immediately after birth (MSF; WHO: once, e.g. tetracycline o
+  1 y 10 kg                  REFUSED: Not covered above age 0.08 years (person is 1). No vetted dose covers this person; get help.
+  5 y 18 kg                  REFUSED: Not covered above age 0.08 years (person is 5). No vetted dose covers this person; get help.
+  10 y 30 kg                 REFUSED: Not covered above age 0.08 years (person is 10). No vetted dose covers this person; get help.
+  15 y 50 kg                 REFUSED: Not covered above age 0.08 years (person is 15). No vetted dose covers this person; get help.
+  adult 70 kg                REFUSED: Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult 70 kg       REFUSED: Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+  EXTRA newborn 3 d 1.5 kg   Fixed dose (not weight-based): Newborn: one application of tetracycline 1% EYE ointment into both eyes, once, immediately after birth (MSF; WHO: once, e.g. tetracycline o
+  EXTRA newborn 18 d 3.5 kg  Fixed dose (not weight-based): Newborn: one application of tetracycline 1% EYE ointment into both eyes, once, immediately after birth (MSF; WHO: once, e.g. tetracycline o
+
+## permethrin_scabies
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 0.17 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  Fixed dose (not weight-based): Permethrin 5% cream over the whole body (MSF: including scalp, not the face; CDC: neck down), especially skin creases; leave on at least 8 
+  5 y 18 kg                  Fixed dose (not weight-based): Permethrin 5% cream over the whole body (MSF: including scalp, not the face; CDC: neck down), especially skin creases; leave on at least 8 
+  10 y 30 kg                 Fixed dose (not weight-based): Permethrin 5% cream over the whole body (MSF: including scalp, not the face; CDC: neck down), especially skin creases; leave on at least 8 
+  15 y 50 kg                 Fixed dose (not weight-based): Permethrin 5% cream over the whole body (MSF: including scalp, not the face; CDC: neck down), especially skin creases; leave on at least 8 
+  adult 70 kg                Fixed dose (not weight-based): Permethrin 5% cream over the whole body (MSF: including scalp, not the face; CDC: neck down), especially skin creases; leave on at least 8 
+  pregnant adult 70 kg       Fixed dose (not weight-based): Permethrin 5% cream over the whole body (MSF: including scalp, not the face; CDC: neck down), especially skin creases; leave on at least 8 
+
+## permethrin_head_lice
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 0.17 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  Fixed dose (not weight-based): Permethrin 1% lotion on the scalp and whole hair length (behind ears, nape); leave 10 minutes, rinse; repeat after 7 days (MSF). Under 6 mo
+  5 y 18 kg                  Fixed dose (not weight-based): Permethrin 1% lotion on the scalp and whole hair length (behind ears, nape); leave 10 minutes, rinse; repeat after 7 days (MSF). Under 6 mo
+  10 y 30 kg                 Fixed dose (not weight-based): Permethrin 1% lotion on the scalp and whole hair length (behind ears, nape); leave 10 minutes, rinse; repeat after 7 days (MSF). Under 6 mo
+  15 y 50 kg                 Fixed dose (not weight-based): Permethrin 1% lotion on the scalp and whole hair length (behind ears, nape); leave 10 minutes, rinse; repeat after 7 days (MSF). Under 6 mo
+  adult 70 kg                Fixed dose (not weight-based): Permethrin 1% lotion on the scalp and whole hair length (behind ears, nape); leave 10 minutes, rinse; repeat after 7 days (MSF). Under 6 mo
+  pregnant adult 70 kg       Fixed dose (not weight-based): Permethrin 1% lotion on the scalp and whole hair length (behind ears, nape); leave 10 minutes, rinse; repeat after 7 days (MSF). Under 6 mo | PREGNANCY WARNING
+
+## benzyl_benzoate_scabies_pregnancy
+  newborn 0.02 y 3 kg        REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  1 y 10 kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  5 y 18 kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  10 y 30 kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  15 y 50 kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  adult 70 kg                REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just
+  pregnant adult 70 kg       Fixed dose (not weight-based): Pregnant women: UNDILUTED 25% lotion over the whole body including scalp; leave 12 hours, then rinse; ONE application only (MSF).
+
+## benzyl_benzoate_scabies_under2
+  newborn 0.02 y 3 kg        Fixed dose (not weight-based): Under 2 years: 1 part 25% lotion + 3 parts water; leave 12 hours (6 hours under 6 months), then rinse; ONE application only (MSF).
+  1 y 10 kg                  Fixed dose (not weight-based): Under 2 years: 1 part 25% lotion + 3 parts water; leave 12 hours (6 hours under 6 months), then rinse; ONE application only (MSF).
+  5 y 18 kg                  REFUSED: Not covered above age 1.99 years (person is 5). Another vetted entry covers this age and weight; call again wi -> benzyl_benzoate_scabies_2to12
+  10 y 30 kg                 REFUSED: Not covered above age 1.99 years (person is 10). Another vetted entry covers this age and weight; call again w -> benzyl_benzoate_scabies_2to12
+  15 y 50 kg                 REFUSED: Not covered above age 1.99 years (person is 15). Another vetted entry covers this age and weight; call again w -> benzyl_benzoate_scabies_adult
+  adult 70 kg                REFUSED: Not covered above age 1.99 years (person is 30). Another vetted entry covers this age and weight; call again w -> benzyl_benzoate_scabies_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 1.99 years (person is 30). Another vetted entry covers this age and weight; call again w -> benzyl_benzoate_scabies_pregnancy,benzyl_benzoate_scabies_adult
+  EXTRA newborn 3 d 1.5 kg   Fixed dose (not weight-based): Under 2 years: 1 part 25% lotion + 3 parts water; leave 12 hours (6 hours under 6 months), then rinse; ONE application only (MSF).
+  EXTRA newborn 18 d 3.5 kg  Fixed dose (not weight-based): Under 2 years: 1 part 25% lotion + 3 parts water; leave 12 hours (6 hours under 6 months), then rinse; ONE application only (MSF).
+
+## benzyl_benzoate_scabies_2to12
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 2 years (person is 0.02). Another vetted entry covers this age and weight; call again wi -> benzyl_benzoate_scabies_under2
+  1 y 10 kg                  REFUSED: Not covered under age 2 years (person is 1). Another vetted entry covers this age and weight; call again with  -> benzyl_benzoate_scabies_under2
+  5 y 18 kg                  Fixed dose (not weight-based): 2 to 12 years: 1 part 25% lotion + 1 part water; leave 24 hours, rinse; TWO applications (e.g. 24 hours apart with a rinse between) (MSF).
+  10 y 30 kg                 Fixed dose (not weight-based): 2 to 12 years: 1 part 25% lotion + 1 part water; leave 24 hours, rinse; TWO applications (e.g. 24 hours apart with a rinse between) (MSF).
+  15 y 50 kg                 REFUSED: Not covered above age 12.99 years (person is 15). Another vetted entry covers this age and weight; call again  -> benzyl_benzoate_scabies_adult
+  adult 70 kg                REFUSED: Not covered above age 12.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> benzyl_benzoate_scabies_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 12.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> benzyl_benzoate_scabies_pregnancy,benzyl_benzoate_scabies_adult
+
+## benzyl_benzoate_scabies_adult
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 13 years (person is 0.02). Another vetted entry covers this age and weight; call again w -> benzyl_benzoate_scabies_under2
+  1 y 10 kg                  REFUSED: Not covered under age 13 years (person is 1). Another vetted entry covers this age and weight; call again with -> benzyl_benzoate_scabies_under2
+  5 y 18 kg                  REFUSED: Not covered under age 13 years (person is 5). Another vetted entry covers this age and weight; call again with -> benzyl_benzoate_scabies_2to12
+  10 y 30 kg                 REFUSED: Not covered under age 13 years (person is 10). Another vetted entry covers this age and weight; call again wit -> benzyl_benzoate_scabies_2to12
+  15 y 50 kg                 Fixed dose (not weight-based): Over 12 years and adults: UNDILUTED 25% lotion; leave 24 hours, rinse; TWO applications (e.g. 24 hours apart) (MSF). Pregnant: one applicat
+  adult 70 kg                Fixed dose (not weight-based): Over 12 years and adults: UNDILUTED 25% lotion; leave 24 hours, rinse; TWO applications (e.g. 24 hours apart) (MSF). Pregnant: one applicat
+  pregnant adult 70 kg       Fixed dose (not weight-based): Over 12 years and adults: UNDILUTED 25% lotion; leave 24 hours, rinse; TWO applications (e.g. 24 hours apart) (MSF). Pregnant: one applicat
+
+## ivermectin_scabies
+  newborn 0.02 y 3 kg        REFUSED: Not covered under 15 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1 y 10 kg                  REFUSED: Not covered under 15 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5 y 18 kg                  0.2-0.2 mg/kg x 18 kg = 3.6-3.6 mg per dose; 3.6 mg x 1 doses a day = 3.6 mg a day
+  10 y 30 kg                 0.2-0.2 mg/kg x 30 kg = 6-6 mg per dose; 6 mg x 1 doses a day = 6 mg a day
+  15 y 50 kg                 0.2-0.2 mg/kg x 50 kg = 10-10 mg per dose; 10 mg x 1 doses a day = 10 mg a day
+  adult 70 kg                0.2-0.2 mg/kg x 70 kg = 14-14 mg per dose; 14 mg x 1 doses a day = 14 mg a day
+  pregnant adult 70 kg       0.2-0.2 mg/kg x 70 kg = 14-14 mg per dose; 14 mg x 1 doses a day = 14 mg a day | PREGNANCY WARNING
+
+## metronidazole_amoebic
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  10-10 mg/kg x 10 kg = 100-100 mg per dose; 100 mg x 3 doses a day = 300 mg a day | alts: MSF amoebiasis
+  5 y 18 kg                  10-10 mg/kg x 18 kg = 180-180 mg per dose; 180 mg x 3 doses a day = 540 mg a day | alts: MSF amoebiasis
+  10 y 30 kg                 10-10 mg/kg x 30 kg = 300-300 mg per dose; 300 mg x 3 doses a day = 900 mg a day | alts: MSF amoebiasis
+  15 y 50 kg                 10-10 mg/kg x 50 kg = 500-500 mg per dose; 500 mg x 3 doses a day = 1500 mg a day | alts: MSF amoebiasis
+  adult 70 kg                REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> metronidazole_amoebic_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> metronidazole_amoebic_adult
+
+## metronidazole_amoebic_adult
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with -> metronidazole_amoebic
+  5 y 18 kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with -> metronidazole_amoebic
+  10 y 30 kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again wit -> metronidazole_amoebic
+  15 y 50 kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again wit -> metronidazole_amoebic
+  adult 70 kg                500 mg x 3 doses a day = 1500 mg a day
+  pregnant adult 70 kg       500 mg x 3 doses a day = 1500 mg a day
+
+## tinidazole_amoebic
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  50-50 mg/kg x 10 kg = 500-500 mg per dose; 500 mg x 1 doses a day = 500 mg a day
+  5 y 18 kg                  50-50 mg/kg x 18 kg = 900-900 mg per dose; 900 mg x 1 doses a day = 900 mg a day
+  10 y 30 kg                 50-50 mg/kg x 30 kg = 1500-1500 mg per dose; 1500 mg x 1 doses a day = 1500 mg a day
+  15 y 50 kg                 50-50 mg/kg x 50 kg = 2500-2500 mg per dose; capped at the maximum single dose of 2000 mg; 2000 mg x 1 doses a day = 2000 mg a day
+  adult 70 kg                REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> tinidazole_amoebic_adult
+  pregnant adult 70 kg       REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again  -> tinidazole_amoebic_adult
+
+## tinidazole_amoebic_adult
+  newborn 0.02 y 3 kg        REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1 y 10 kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with -> tinidazole_amoebic
+  5 y 18 kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with -> tinidazole_amoebic
+  10 y 30 kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again wit -> tinidazole_amoebic
+  15 y 50 kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again wit -> tinidazole_amoebic
+  adult 70 kg                2000 mg x 1 doses a day = 2000 mg a day
+  pregnant adult 70 kg       2000 mg x 1 doses a day = 2000 mg a day
+
