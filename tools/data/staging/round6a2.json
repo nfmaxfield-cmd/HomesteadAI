@@ -185,12 +185,13 @@
    "pregnancy_only: the calculator gives this only with pregnant=True (pregnant or just given birth/aborted). min_age 12 is a writer choice (MSF gives no age).",
    "Two MSF books = one source.",
    "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
-   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md.",
+   "Vetter B 2026-12-17: indication corrected: MSF 2019 and 11.4 give amoxicillin + metronidazole PO for septic-abortion step-down and retained placenta, not for postpartum endometritis (that is amoxicillin-clavulanate IV/PO)."
   ],
   "id": "amoxicillin_obstetric_infection_oral",
   "name": "Amoxicillin",
   "route": "oral",
-  "indication": "pelvic infection after abortion, miscarriage or birth (septic abortion; postpartum endometritis): by mouth with metronidazole (step-down, or retained placenta)",
+  "indication": "pelvic infection after abortion, miscarriage or birth: by mouth with metronidazole - septic abortion step-down after IV, or suspected retained placenta after birth (MSF; MSF gives amoxicillin-clavulanate, not this pair, for early minor endometritis)",
   "doses_per_day": [
    3,
    3
@@ -247,12 +248,13 @@
    "pregnancy_only: the calculator gives this only with pregnant=True (pregnant or just given birth/aborted). min_age 12 is a writer choice (MSF gives no age).",
    "Two MSF books = one source.",
    "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
-   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md.",
+   "Vetter B 2026-12-17: indication corrected: MSF 2019 and 11.4 give amoxicillin + metronidazole PO for septic-abortion step-down and retained placenta, not for postpartum endometritis (that is amoxicillin-clavulanate IV/PO)."
   ],
   "id": "metronidazole_obstetric_infection_oral",
   "name": "Metronidazole",
   "route": "oral",
-  "indication": "pelvic infection after abortion, miscarriage or birth (septic abortion; postpartum endometritis): by mouth with amoxicillin (step-down, or retained placenta)",
+  "indication": "pelvic infection after abortion, miscarriage or birth: by mouth with amoxicillin - septic abortion step-down after IV, or suspected retained placenta after birth (MSF; MSF gives amoxicillin-clavulanate, not this pair, for early minor endometritis)",
   "doses_per_day": [
    3,
    3
@@ -281,13 +283,14 @@
   "strengths": [],
   "contraindications": [],
   "warnings": [
-   "Localised dental abscess: treatment is ONLY surgical (drain/extract) - no antibiotic (MSF). Antibiotic is for an abscess spreading into bone and tissue, AFTER drainage or extraction (start first if the procedure must wait).",
+   "Localised dental abscess: treatment is ONLY surgical (drain/extract) - no antibiotic (MSF). Antibiotic is for an abscess spreading into bone and tissue, AFTER drainage or extraction (writer adaptation, not on the MSF page: start first if the procedure must wait).",
    "Cervico-facial spread (swelling of face/neck with signs of septicaemia) is not treated with this oral course: MSF sends it to intensive care with high-dose antibiotics (see seek_help).",
    "Check for improvement 'within 48 to 72 hours after the dental procedure'; if none: 'do not change antibiotic, but start a new procedure on the tooth' (MSF).",
    "Penicillin allergy: no option on the MSF page (GAP)."
   ],
   "seek_help": [
-   "'Extremely serious cellulitis, with rapidly spreading cervical or facial tissue necrosis and signs of septicaemia': 'treatment in an intensive care unit', 'high dose antibiotic treatment' (MSF: see Necrotising infections of the skin and soft tissues) and extraction of the tooth (MSF)."
+   "'Extremely serious cellulitis, with rapidly spreading cervical or facial tissue necrosis and signs of septicaemia': 'treatment in an intensive care unit', 'high dose antibiotic treatment' (MSF: see Necrotising infections of the skin and soft tissues) and extraction of the tooth (MSF).",
+   "AIRWAY DANGER - infection spreading under the tongue/jaw from a lower back tooth (submandibular space infection, MSD; commonly called Ludwig angina - name is vetter note, not confirmed on the opened page): tender swelling under the chin and tongue, hard floor of the mouth, firm swollen upper neck, drooling, cannot open the mouth (trismus), trouble swallowing, noisy breathing (stridor), tongue pushed up; fever, chills, fast pulse. It 'can block the airway within hours' (MSD paraphrase): keeping the airway open is 'of the highest priority', then surgical drainage and antibiotics covering mouth bacteria (clindamycin, ampicillin/sulbactam or high-dose penicillin - MSD prints no doses). This oral amoxicillin course is NOT the treatment."
   ],
   "sources": [
    {
@@ -295,6 +298,13 @@
     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/dental-infections-18482435.html",
     "quote": "Dento-alveolar abscess (infection extending to adjacent structures): 'amoxicillin PO' 'Children: 25 mg/kg 2 times daily' 'Adults: 1 g 2 times daily'; 'antibiotic treatment for 5 days following the procedure'; localised abscess: 'Treatment is only surgical (the source of infection is inaccessible to antibiotics)'; no maximum, Ludwig angina or penicillin-allergy option printed. [vetter A re-read 2026-12-17; fetch-tool excerpt, stored copy Oct 2026]",
     "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSD Manual Professional Edition, Submandibular Space Infection (full review/last updated June 2026)",
+    "url": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/submandibular-space-infection",
+    "quote": "Usually odontogenic (2nd and 3rd lower molars); 'not a true abscess'. Signs: tender swelling under chin and tongue, rigid floor of mouth, firm swollen neck above hyoid; drooling, trismus, dysphagia, stridor, tongue pushed against palate; fever, chills, tachycardia. Can obstruct the airway within hours; mortality about 0.3%. Airway 'of the highest priority'; incision and drainage; antibiotics covering oral anaerobes and aerobes (clindamycin, ampicillin/sulbactam, high-dose penicillin) - no doses printed. [vetter B 2026-12-17; fetch-tool PARAPHRASE with short quotes]",
+    "tier": 2,
     "date": "2026-12-17"
    }
   ],
@@ -309,7 +319,8 @@
    "WRITER ADAPTATION: the page prints no child maximum; max_single_dose_mg 1000 mg = the same page's ADULT dose, used as a cap so a heavy child never gets more than an adult. Vetters: keep, or replace with a printed maximum.",
    "Vetter A 2026-12-17: seek_help replaced. Removed unsourced drafter wording: 'Swelling spreading to the neck or floor of the mouth, trouble swallowing or breathing: emergency - high-dose IV antibiotics and surgery (MSF).' (floor of mouth, swallowing/breathing, IV, surgery are not on the MSF page). Vetter B: source Ludwig angina / airway danger signs.",
    "Vetter A 2026-12-17: Child cap: vetter A asked the page directly - 'Maximums: not printed'. The 1000 mg cap stays, labelled VETTER/DRAFTER ADAPTATION (= the same page's adult dose).",
-   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md.",
+   "Vetter B 2026-12-17: Airway danger (Ludwig/submandibular space) sourced from MSD Manual Professional (Tier 2, single source, paraphrase) and added to seek_help. '(start first if the procedure must wait)' is not on the MSF page - now labelled writer adaptation."
   ],
   "id": "amoxicillin_dental_abscess",
   "name": "Amoxicillin",
@@ -339,13 +350,14 @@
   "strengths": [],
   "contraindications": [],
   "warnings": [
-   "Localised dental abscess: treatment is ONLY surgical (drain/extract) - no antibiotic (MSF). Antibiotic is for an abscess spreading into bone and tissue, AFTER drainage or extraction (start first if the procedure must wait).",
+   "Localised dental abscess: treatment is ONLY surgical (drain/extract) - no antibiotic (MSF). Antibiotic is for an abscess spreading into bone and tissue, AFTER drainage or extraction (writer adaptation, not on the MSF page: start first if the procedure must wait).",
    "Cervico-facial spread (swelling of face/neck with signs of septicaemia) is not treated with this oral course: MSF sends it to intensive care with high-dose antibiotics (see seek_help).",
    "Check for improvement 'within 48 to 72 hours after the dental procedure'; if none: 'do not change antibiotic, but start a new procedure on the tooth' (MSF).",
    "Penicillin allergy: no option on the MSF page (GAP)."
   ],
   "seek_help": [
-   "'Extremely serious cellulitis, with rapidly spreading cervical or facial tissue necrosis and signs of septicaemia': 'treatment in an intensive care unit', 'high dose antibiotic treatment' (MSF: see Necrotising infections of the skin and soft tissues) and extraction of the tooth (MSF)."
+   "'Extremely serious cellulitis, with rapidly spreading cervical or facial tissue necrosis and signs of septicaemia': 'treatment in an intensive care unit', 'high dose antibiotic treatment' (MSF: see Necrotising infections of the skin and soft tissues) and extraction of the tooth (MSF).",
+   "AIRWAY DANGER - infection spreading under the tongue/jaw from a lower back tooth (submandibular space infection, MSD; commonly called Ludwig angina - name is vetter note, not confirmed on the opened page): tender swelling under the chin and tongue, hard floor of the mouth, firm swollen upper neck, drooling, cannot open the mouth (trismus), trouble swallowing, noisy breathing (stridor), tongue pushed up; fever, chills, fast pulse. It 'can block the airway within hours' (MSD paraphrase): keeping the airway open is 'of the highest priority', then surgical drainage and antibiotics covering mouth bacteria (clindamycin, ampicillin/sulbactam or high-dose penicillin - MSD prints no doses). This oral amoxicillin course is NOT the treatment."
   ],
   "sources": [
    {
@@ -353,6 +365,13 @@
     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/dental-infections-18482435.html",
     "quote": "Dento-alveolar abscess (infection extending to adjacent structures): 'amoxicillin PO' 'Children: 25 mg/kg 2 times daily' 'Adults: 1 g 2 times daily'; 'antibiotic treatment for 5 days following the procedure'; localised abscess: 'Treatment is only surgical (the source of infection is inaccessible to antibiotics)'; no maximum, Ludwig angina or penicillin-allergy option printed. [vetter A re-read 2026-12-17; fetch-tool excerpt, stored copy Oct 2026]",
     "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSD Manual Professional Edition, Submandibular Space Infection (full review/last updated June 2026)",
+    "url": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/submandibular-space-infection",
+    "quote": "Usually odontogenic (2nd and 3rd lower molars); 'not a true abscess'. Signs: tender swelling under chin and tongue, rigid floor of mouth, firm swollen neck above hyoid; drooling, trismus, dysphagia, stridor, tongue pushed against palate; fever, chills, tachycardia. Can obstruct the airway within hours; mortality about 0.3%. Airway 'of the highest priority'; incision and drainage; antibiotics covering oral anaerobes and aerobes (clindamycin, ampicillin/sulbactam, high-dose penicillin) - no doses printed. [vetter B 2026-12-17; fetch-tool PARAPHRASE with short quotes]",
+    "tier": 2,
     "date": "2026-12-17"
    }
   ],
@@ -363,7 +382,8 @@
    "Single source -> Provisional.",
    "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-17: seek_help replaced. Removed unsourced drafter wording: 'Swelling spreading to the neck or floor of the mouth, trouble swallowing or breathing: emergency - high-dose IV antibiotics and surgery (MSF).' (floor of mouth, swallowing/breathing, IV, surgery are not on the MSF page). Vetter B: source Ludwig angina / airway danger signs.",
-   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md.",
+   "Vetter B 2026-12-17: Airway danger (Ludwig/submandibular space) sourced from MSD Manual Professional (Tier 2, single source, paraphrase) and added to seek_help. '(start first if the procedure must wait)' is not on the MSF page - now labelled writer adaptation."
   ],
   "id": "amoxicillin_dental_abscess_adult",
   "name": "Amoxicillin",
@@ -670,16 +690,36 @@
    "Pad: double eye pad for 12-24 hours; it 'can be removed if this is uncomfortable' (sunglasses) (Moorfields).",
    "Pain: 'Advise oral analgesia, ibuprofen based if able to tolerate' (Moorfields).",
    "Before treating: look for a foreign body or corneal clouding with white light; evert the upper eyelid if any history of a foreign body (Moorfields).",
-   "'beware the possibility of a corneal ulcer in contact lens wearers, especially those who wear soft lenses' (Moorfields)."
+   "'beware the possibility of a corneal ulcer in contact lens wearers, especially those who wear soft lenses' (Moorfields).",
+   "PATCHING - sources differ (all kept): Moorfields (2017) uses a double eye pad for 12-24 h; AAFP (2013): 'Patching is not recommended because it does not improve pain and has the potential to delay healing'; contact-lens abrasions must not be patched (AAFP). Same use, different advice; not ranked.",
+   "Contact lens wearers: Moorfields 'beware the possibility of a corneal ulcer'; AAFP: give antipseudomonal cover (a fluoroquinolone or aminoglycoside eye drop - no dose on this entry; GAP) rather than only the usual drops, no patch, check daily; CUH: no contact lenses until one week after healing. Chloramphenicol is not named by AAFP.",
+   "AAFP: avoid neomycin eye preparations and drops combined with steroids.",
+   "Recheck: AAFP - re-examine in 24 hours (small <=4 mm uncomplicated abrasions with normal vision may not need it); most heal in 24-48 h. CUH - return if pain has not started to improve after 48 hours. Both kept (different thresholds: AAFP is a clinician recheck, CUH a patient return rule)."
   ],
   "seek_help": [
-   "'Watch out for signs of a corneal laceration such as a shallow AC [anterior chamber] or distorted pupil' - a cut through the eye needs skilled eye care (Moorfields; 'needs skilled eye care' is writer wording). Follow-up: 'Review as appropriate' (Moorfields)."
+   "'Watch out for signs of a corneal laceration such as a shallow AC [anterior chamber] or distorted pupil' - a cut through the eye needs skilled eye care (Moorfields; 'needs skilled eye care' is writer wording). Follow-up: 'Review as appropriate' (Moorfields).",
+   "Get skilled eye care urgently (AAFP): vision worse than 20/40 (cannot read normal print with that eye - vetter plain-words note), signs of a penetrating injury (eye contents coming out, pupil wide, not reacting or irregular), blood or pus visible in the front of the eye (hyphema/hypopyon), a white spot or ulcer on the cornea (infiltrate), a branching pattern (herpes), a chemical in the eye (rinse 20-30 minutes first, then refer), a foreign body you cannot remove, a rust ring (within a few days), not healed after 3-4 days, or symptoms that do not improve or get worse.",
+   "CUH (patient leaflet): 'if after 48 hours the pain in your eye has not started to improve or if the vision or pain worsens significantly' get eye care; severe pain - emergency department."
   ],
   "sources": [
    {
     "source": "Moorfields Eye Hospital NHS Foundation Trust, Corneal abrasions - health professionals (last updated Nov 2017)",
     "url": "https://moorfields.nhs.uk/for-health-professionals/common-eye-condition-management/corneal-abrasions",
     "quote": "'Instil chloramphenicol ointment 1% stat.' 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded.' 'Advise oral analgesia, ibuprofen based if able to tolerate.' Pad to 'remain on for 12 - 24 hours'. [vetter A re-read 2026-12-17, fetch-tool excerpt; page last updated Nov 2017]",
+    "tier": 2,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "AAFP, Evaluation and Management of Corneal Abrasions, Am Fam Physician 2013;87(2):114-120",
+    "url": "https://www.aafp.org/pubs/afp/issues/2013/0115/p114.pdf",
+    "quote": "Urgent ophthalmology referral: vision worse than 20/40; penetrating injury (extruded contents, dilated/nonreactive/irregular pupil); hyphema or hypopyon; corneal infiltrate or ulcer; dendritic pattern; chemical burn (irrigate 20-30 min then refer); foreign body that cannot be removed; rust ring (within days); not healed after 3-4 days. 'Referral is indicated for any patient with symptoms that do not improve or that worsen.' 'All other patients should be reevaluated in 24 hours.' 'Patching is not recommended because it does not improve pain and has the potential to delay healing.' Contact lens wearers: no patch, antipseudomonal cover (fluoroquinolone or aminoglycoside), daily follow-up. Avoid neomycin and steroid combinations. Chloramphenicol not mentioned. [vetter B 2026-12-17; fetch-tool PARAPHRASE with short quotes]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "Cambridge University Hospitals NHS FT, Corneal abrasion patient information (v2, approved 08 Jan 2026)",
+    "url": "https://www.cuh.nhs.uk/patient-information/corneal-abrasion/",
+    "quote": "'the nurse or doctor will usually prescribe antibiotic drops or ointment for a few days' (no drug or dose named). Return 'if after 48 hours the pain in your eye has not started to improve or if the vision or pain worsens significantly'. 'You can also attend the Emergency Department if the pain is severe.' 'You should not use contact lenses again until one week after the corneal abrasion has healed.' [vetter B 2026-12-17; fetch-tool excerpt]",
     "tier": 2,
     "date": "2026-12-17"
    }
@@ -692,7 +732,8 @@
    "Age range not stated by the source; newborns refused by the default rule (writer choice).",
    "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-17: Removed unsourced drafter seek_help: 'Pain or redness getting worse, a white spot on the cornea, worse vision, or a chemical or high-speed injury: get skilled eye care (writer adaptation - Moorfields only says 'Review as appropriate').'. Vetter B: source worsening-pain / white-spot / chemical / high-velocity red flags (e.g. NHS or AAO page).",
-   "Vetter A 2026-12-17: all sources re-opened (moorfields.nhs.uk); fixes logged in MED_VET_6a2_A.md."
+   "Vetter A 2026-12-17: all sources re-opened (moorfields.nhs.uk); fixes logged in MED_VET_6a2_A.md.",
+   "Vetter B 2026-12-17: AAFP 2013 (Tier 1 peer-reviewed journal) and CUH NHS leaflet (Tier 2) opened for red flags; added to seek_help/warnings. Patching conflict (Moorfields pad vs AAFP no patch) shown, not ranked. Dose still single source (Moorfields) -> Provisional. '20/40' plain-words gloss is vetter wording."
   ],
   "id": "chloramphenicol_eye_corneal_abrasion",
   "name": "chloramphenicol eye ointment",
@@ -790,7 +831,8 @@
    "Verified: MSF + CDC agree on 100 mg x2 x3 days (two publishers).",
    "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-17: Status Verified kept: dose, frequency and days read on two Tier 1 publishers (MSF + CDC), both re-opened. Lower age limit is MSF-only with CDC cautions shown; duration difference (trichinellosis) shown. Vetter B: confirm.",
-   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org, www.cdc.gov); fixes logged in MED_VET_6a2_A.md."
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org, www.cdc.gov); fixes logged in MED_VET_6a2_A.md.",
+   "Vetter B 2026-12-17: Verified confirmed: MSF and CDC re-opened; dose, frequency and days agree (trichinellosis adult: durations differ, MSF 10-15 d / CDC 8-14 d, both shown)."
   ],
   "id": "mebendazole_worms",
   "name": "Mebendazole",
@@ -909,7 +951,8 @@
   "field_notes": [
    "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-17: Status Verified kept: dose, frequency and days read on two Tier 1 publishers (MSF + CDC), both re-opened. Lower age limit is MSF-only with CDC cautions shown; duration difference (trichinellosis) shown. Vetter B: confirm.",
-   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org, www.cdc.gov); fixes logged in MED_VET_6a2_A.md."
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org, www.cdc.gov); fixes logged in MED_VET_6a2_A.md.",
+   "Vetter B 2026-12-17: Verified confirmed: MSF and CDC re-opened; dose, frequency and days agree (trichinellosis adult: durations differ, MSF 10-15 d / CDC 8-14 d, both shown)."
   ],
   "id": "albendazole_whipworm",
   "name": "Albendazole",
@@ -1061,7 +1104,7 @@
   ],
   "warnings": [
    "MSF: add prednisolone 0.5-1 mg/kg once daily for the whole course (prednisolone_trichinellosis). CDC: steroids 'sometimes required in more severe cases'.",
-   "Long courses: blood counts for bone-marrow suppression (CDC) - not possible off-grid; watch for infection, bleeding, pallor.",
+   "CDC: 'Both drugs are considered relatively safe but have been associated with side effects including bone marrow suppression.' 'Patients on longer courses of therapy should be monitored by serial complete blood counts to detect any adverse effects' promptly and discontinue treatment. Off-grid blood counts are usually impossible: watch for infection, bleeding, pallor and stop if they appear (writer adaptation).",
    "Breastfeeding: 'Albendazole is minimally excreted in human milk' (CDC); CDC trichinellosis adds WHO says a single oral dose can be given to lactating women.",
    "'The safety of albendazole in children less than 6 years old is not certain' (CDC). MSF gives it to children over 2."
   ],
@@ -1146,7 +1189,7 @@
   ],
   "warnings": [
    "MSF: add prednisolone 0.5-1 mg/kg once daily for the whole course (prednisolone_trichinellosis). CDC: steroids 'sometimes required in more severe cases'.",
-   "Long courses: blood counts for bone-marrow suppression (CDC) - not possible off-grid; watch for infection, bleeding, pallor.",
+   "CDC: 'Both drugs are considered relatively safe but have been associated with side effects including bone marrow suppression.' 'Patients on longer courses of therapy should be monitored by serial complete blood counts to detect any adverse effects' promptly and discontinue treatment. Off-grid blood counts are usually impossible: watch for infection, bleeding, pallor and stop if they appear (writer adaptation).",
    "Breastfeeding: 'Albendazole is minimally excreted in human milk' (CDC); CDC trichinellosis adds WHO says a single oral dose can be given to lactating women."
   ],
   "seek_help": [],
@@ -1174,7 +1217,8 @@
   "field_notes": [
    "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-17: Status Verified kept: dose, frequency and days read on two Tier 1 publishers (MSF + CDC), both re-opened. Lower age limit is MSF-only with CDC cautions shown; duration difference (trichinellosis) shown. Vetter B: confirm.",
-   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org, www.cdc.gov); fixes logged in MED_VET_6a2_A.md."
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org, www.cdc.gov); fixes logged in MED_VET_6a2_A.md.",
+   "Vetter B 2026-12-17: Verified confirmed: MSF and CDC re-opened; dose, frequency and days agree (trichinellosis adult: durations differ, MSF 10-15 d / CDC 8-14 d, both shown)."
   ],
   "id": "albendazole_trichinellosis_adult",
   "name": "Albendazole",
@@ -1212,7 +1256,7 @@
   ],
   "warnings": [
    "MSF: add prednisolone 0.5-1 mg/kg once daily for the whole course (prednisolone_trichinellosis). CDC: steroids 'sometimes required in more severe cases'.",
-   "Long courses: blood counts for bone-marrow suppression (CDC) - not possible off-grid; watch for infection, bleeding, pallor.",
+   "CDC: 'Both drugs are considered relatively safe but have been associated with side effects including bone marrow suppression.' 'Patients on longer courses of therapy should be monitored by serial complete blood counts to detect any adverse effects' promptly and discontinue treatment. Off-grid blood counts are usually impossible: watch for infection, bleeding, pallor and stop if they appear (writer adaptation).",
    "Breastfeeding: 'WHO classifies mebendazole as compatible with breastfeeding and allows its use in lactating women' (CDC).",
    "'There are limited data in children under 2 years old' (CDC). MSF gives it to children over 2."
   ],
@@ -1295,7 +1339,7 @@
   ],
   "warnings": [
    "MSF: add prednisolone 0.5-1 mg/kg once daily for the whole course (prednisolone_trichinellosis). CDC: steroids 'sometimes required in more severe cases'.",
-   "Long courses: blood counts for bone-marrow suppression (CDC) - not possible off-grid; watch for infection, bleeding, pallor.",
+   "CDC: 'Both drugs are considered relatively safe but have been associated with side effects including bone marrow suppression.' 'Patients on longer courses of therapy should be monitored by serial complete blood counts to detect any adverse effects' promptly and discontinue treatment. Off-grid blood counts are usually impossible: watch for infection, bleeding, pallor and stop if they appear (writer adaptation).",
    "Breastfeeding: 'WHO classifies mebendazole as compatible with breastfeeding and allows its use in lactating women' (CDC)."
   ],
   "seek_help": [],
@@ -1729,10 +1773,11 @@
   "strengths": [],
   "contraindications": [],
   "warnings": [
-   "MSF lists doxycycline first for the mild form: PO 7 days, 'Children under 45 kg: 2 to 2.2 mg/kg (max. 100 mg) 2 times daily', 'Children 45 kg and over and adults: 100 mg 2 times daily' (MSF leptospirosis page; no doxycycline_leptospirosis entry yet - live doxycycline_general covers leptospirosis from age 8). Azithromycin: 'particularly in pregnant women'; amoxicillin: 'if not available'.",
+   "MSF lists doxycycline first for the mild form (7 days; children under 45 kg 2 to 2.2 mg/kg, max 100 mg, 2 times daily; 45 kg and over and adults 100 mg 2 times daily) - entries doxycycline_leptospirosis / doxycycline_leptospirosis_adult. CDC also: doxycycline is the drug of choice 'if not contraindicated'. MSF: azithromycin 'particularly in pregnant women'; amoxicillin if the others are not available.",
    "'It is recommended to monitor the patient for 2 hours after the first dose of antibiotic' (MSF; Jarisch-Herxheimer reaction).",
    "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain.",
-   "Main dose is DAY 1. Days 2-3: 5 mg/kg (max 250 mg) - alternative."
+   "Main dose is DAY 1. Days 2-3: 5 mg/kg (max 250 mg) - alternative.",
+   "CDC: 'For patients with high clinical suspicion, start antibiotics as soon as possible without waiting for lab results' (paraphrase)."
   ],
   "seek_help": [
    "Severe form - jaundice, 'widespread haemorrhages (purpura, ecchymoses, epistaxis, haemoptysis, etc.)', 'renal disorders (oliguria or polyuria)', 'pulmonary signs (chest pain)' - is treated as an inpatient with IV ceftriaxone or benzylpenicillin (MSF)."
@@ -1744,9 +1789,18 @@
     "quote": "Mild form: doxycycline 7 days (children < 45 kg 2-2.2 mg/kg max 100 mg 2 times daily; adults 100 mg 2 times daily). Alternative, particularly in pregnant women: azithromycin PO 3 days: children 10 mg/kg (max. 500 mg) D1 then 5 mg/kg (max. 250 mg) D2 and D3; adults 1 g D1 then 500 mg D2 and D3. If not available: amoxicillin PO 7 days: children 25 mg/kg (max. 1 g) 2 times daily; adults 1 g 2 times daily. Severe form: ceftriaxone IV 7 days once daily: children 80 to 100 mg/kg (max. 2 g); adults 2 g. Or benzylpenicillin IV 7 days: children 50 000 IU (30 mg)/kg (max. 2 MIU or 1200 mg) every 6 hours; adults 1 to 2 MIU (600 to 1200 mg) every 6 hours. Aspirin contraindicated. Watch for Jarisch-Herxheimer reaction 2 hours after first dose. No antibiotic prophylaxis listed. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Clinical Overview of Leptospirosis (HCP)",
+    "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/index.html",
+    "quote": "Mild, doxycycline (drug of choice if not contraindicated): 'Adults should receive 100 mg orally twice daily for 7 days'; 'children should receive 2 mg/kg per day in two equally divided doses (not to exceed 200 mg daily) for 7 days.' Alternatives: azithromycin '500 mg orally, once daily for 3 days'; ampicillin '500-750 mg orally, every 6 hours for 7 days'; amoxicillin '500 mg orally, every 6 hours for 7 days'. Severe: IV penicillin '1.5 million units IV, every 6 hours'; ceftriaxone '1 g IV, every 24 hours'. No paediatric doses except doxycycline; no pregnancy text; no standard PEP recommendation (case by case; no PEP dose printed). [vetter B 2026-12-17; fetch-tool excerpt]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
-  "disagreements": [],
+  "disagreements": [
+   "Vetter B 2026-12-17: CDC prints no paediatric dose for this medicine (only for doxycycline); MSF child dose is single-source."
+  ],
   "status": "Provisional",
   "alternative_doses": [
    {
@@ -1776,7 +1830,8 @@
    "Child 1 month to 17 years: max_age 17.99 / min_age 0.083 are writer choices (source says only 'children'/'adults'). A source age would settle it; a design of experiment would not help.",
    "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-17: J-H symptom list 'fever, chills, low blood pressure' and 'breathing trouble' were drafter wording not re-read on the page - removed; MSF severe-form signs quoted instead.",
-   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md.",
+   "Vetter B 2026-12-17: CDC leptospirosis opened (no child dose for this medicine). Provisional."
   ],
   "id": "azithromycin_leptospirosis",
   "name": "Azithromycin",
@@ -1808,9 +1863,10 @@
   "strengths": [],
   "contraindications": [],
   "warnings": [
-   "MSF lists doxycycline first for the mild form: PO 7 days, 'Children under 45 kg: 2 to 2.2 mg/kg (max. 100 mg) 2 times daily', 'Children 45 kg and over and adults: 100 mg 2 times daily' (MSF leptospirosis page; no doxycycline_leptospirosis entry yet - live doxycycline_general covers leptospirosis from age 8). Azithromycin: 'particularly in pregnant women'; amoxicillin: 'if not available'.",
+   "MSF lists doxycycline first for the mild form (7 days; children under 45 kg 2 to 2.2 mg/kg, max 100 mg, 2 times daily; 45 kg and over and adults 100 mg 2 times daily) - entries doxycycline_leptospirosis / doxycycline_leptospirosis_adult. CDC also: doxycycline is the drug of choice 'if not contraindicated'. MSF: azithromycin 'particularly in pregnant women'; amoxicillin if the others are not available.",
    "'It is recommended to monitor the patient for 2 hours after the first dose of antibiotic' (MSF; Jarisch-Herxheimer reaction).",
-   "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain."
+   "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain.",
+   "CDC: 'For patients with high clinical suspicion, start antibiotics as soon as possible without waiting for lab results' (paraphrase)."
   ],
   "seek_help": [
    "Severe form - jaundice, 'widespread haemorrhages (purpura, ecchymoses, epistaxis, haemoptysis, etc.)', 'renal disorders (oliguria or polyuria)', 'pulmonary signs (chest pain)' - is treated as an inpatient with IV ceftriaxone or benzylpenicillin (MSF)."
@@ -1822,16 +1878,45 @@
     "quote": "Mild form: doxycycline 7 days (children < 45 kg 2-2.2 mg/kg max 100 mg 2 times daily; adults 100 mg 2 times daily). Alternative, particularly in pregnant women: azithromycin PO 3 days: children 10 mg/kg (max. 500 mg) D1 then 5 mg/kg (max. 250 mg) D2 and D3; adults 1 g D1 then 500 mg D2 and D3. If not available: amoxicillin PO 7 days: children 25 mg/kg (max. 1 g) 2 times daily; adults 1 g 2 times daily. Severe form: ceftriaxone IV 7 days once daily: children 80 to 100 mg/kg (max. 2 g); adults 2 g. Or benzylpenicillin IV 7 days: children 50 000 IU (30 mg)/kg (max. 2 MIU or 1200 mg) every 6 hours; adults 1 to 2 MIU (600 to 1200 mg) every 6 hours. Aspirin contraindicated. Watch for Jarisch-Herxheimer reaction 2 hours after first dose. No antibiotic prophylaxis listed. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Clinical Overview of Leptospirosis (HCP)",
+    "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/index.html",
+    "quote": "Mild, doxycycline (drug of choice if not contraindicated): 'Adults should receive 100 mg orally twice daily for 7 days'; 'children should receive 2 mg/kg per day in two equally divided doses (not to exceed 200 mg daily) for 7 days.' Alternatives: azithromycin '500 mg orally, once daily for 3 days'; ampicillin '500-750 mg orally, every 6 hours for 7 days'; amoxicillin '500 mg orally, every 6 hours for 7 days'. Severe: IV penicillin '1.5 million units IV, every 6 hours'; ceftriaxone '1 g IV, every 24 hours'. No paediatric doses except doxycycline; no pregnancy text; no standard PEP recommendation (case by case; no PEP dose printed). [vetter B 2026-12-17; fetch-tool excerpt]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
-  "disagreements": [],
+  "disagreements": [
+   "Vetter B 2026-12-17: MSF: 1 g day 1 then 500 mg days 2-3 (total 2 g); CDC: 500 mg daily for 3 days (total 1.5 g, vetter arithmetic). Same use (mild leptospirosis), different regimen - both kept; CDC lower on day 1."
+  ],
   "status": "Provisional",
-  "alternative_doses": [],
+  "alternative_doses": [
+   {
+    "label": "CDC adult dose",
+    "when": "same use; CDC adult regimen",
+    "dose_mg_per_kg": null,
+    "frequency": "once daily",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "3 days",
+    "fixed_dose": "500 mg orally once daily for 3 days",
+    "source_url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/index.html",
+    "quote": "500 mg orally once daily for 3 days (CDC clinical overview)",
+    "min_age_years": 18,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
   "field_notes": [
    "Single source -> Provisional.",
    "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-17: J-H symptom list 'fever, chills, low blood pressure' and 'breathing trouble' were drafter wording not re-read on the page - removed; MSF severe-form signs quoted instead.",
-   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md.",
+   "Vetter B 2026-12-17: CDC leptospirosis opened: CDC adult regimen added as an alternative (all figures kept, 12-17 rule). Main stays MSF. Still Provisional (doses differ)."
   ],
   "id": "azithromycin_leptospirosis_adult",
   "name": "Azithromycin",
@@ -1866,9 +1951,10 @@
    "Penicillin allergy. Live vetted entry amoxicillin_mild (Medsafe 4.3): previous severe immediate allergy (anaphylaxis) to a penicillin, cephalosporin or other beta-lactam [cross-reference; not re-opened by vetter A]."
   ],
   "warnings": [
-   "MSF lists doxycycline first for the mild form: PO 7 days, 'Children under 45 kg: 2 to 2.2 mg/kg (max. 100 mg) 2 times daily', 'Children 45 kg and over and adults: 100 mg 2 times daily' (MSF leptospirosis page; no doxycycline_leptospirosis entry yet - live doxycycline_general covers leptospirosis from age 8). Azithromycin: 'particularly in pregnant women'; amoxicillin: 'if not available'.",
+   "MSF lists doxycycline first for the mild form (7 days; children under 45 kg 2 to 2.2 mg/kg, max 100 mg, 2 times daily; 45 kg and over and adults 100 mg 2 times daily) - entries doxycycline_leptospirosis / doxycycline_leptospirosis_adult. CDC also: doxycycline is the drug of choice 'if not contraindicated'. MSF: azithromycin 'particularly in pregnant women'; amoxicillin if the others are not available.",
    "'It is recommended to monitor the patient for 2 hours after the first dose of antibiotic' (MSF; Jarisch-Herxheimer reaction).",
-   "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain."
+   "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain.",
+   "CDC: 'For patients with high clinical suspicion, start antibiotics as soon as possible without waiting for lab results' (paraphrase)."
   ],
   "seek_help": [
    "Severe form - jaundice, 'widespread haemorrhages (purpura, ecchymoses, epistaxis, haemoptysis, etc.)', 'renal disorders (oliguria or polyuria)', 'pulmonary signs (chest pain)' - is treated as an inpatient with IV ceftriaxone or benzylpenicillin (MSF)."
@@ -1880,9 +1966,18 @@
     "quote": "Mild form: doxycycline 7 days (children < 45 kg 2-2.2 mg/kg max 100 mg 2 times daily; adults 100 mg 2 times daily). Alternative, particularly in pregnant women: azithromycin PO 3 days: children 10 mg/kg (max. 500 mg) D1 then 5 mg/kg (max. 250 mg) D2 and D3; adults 1 g D1 then 500 mg D2 and D3. If not available: amoxicillin PO 7 days: children 25 mg/kg (max. 1 g) 2 times daily; adults 1 g 2 times daily. Severe form: ceftriaxone IV 7 days once daily: children 80 to 100 mg/kg (max. 2 g); adults 2 g. Or benzylpenicillin IV 7 days: children 50 000 IU (30 mg)/kg (max. 2 MIU or 1200 mg) every 6 hours; adults 1 to 2 MIU (600 to 1200 mg) every 6 hours. Aspirin contraindicated. Watch for Jarisch-Herxheimer reaction 2 hours after first dose. No antibiotic prophylaxis listed. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Clinical Overview of Leptospirosis (HCP)",
+    "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/index.html",
+    "quote": "Mild, doxycycline (drug of choice if not contraindicated): 'Adults should receive 100 mg orally twice daily for 7 days'; 'children should receive 2 mg/kg per day in two equally divided doses (not to exceed 200 mg daily) for 7 days.' Alternatives: azithromycin '500 mg orally, once daily for 3 days'; ampicillin '500-750 mg orally, every 6 hours for 7 days'; amoxicillin '500 mg orally, every 6 hours for 7 days'. Severe: IV penicillin '1.5 million units IV, every 6 hours'; ceftriaxone '1 g IV, every 24 hours'. No paediatric doses except doxycycline; no pregnancy text; no standard PEP recommendation (case by case; no PEP dose printed). [vetter B 2026-12-17; fetch-tool excerpt]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
-  "disagreements": [],
+  "disagreements": [
+   "Vetter B 2026-12-17: CDC prints no paediatric dose for this medicine (only for doxycycline); MSF child dose is single-source."
+  ],
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
@@ -1890,12 +1985,13 @@
    "Child 1 month to 17 years: max_age 17.99 / min_age 0.083 are writer choices (source says only 'children'/'adults'). A source age would settle it; a design of experiment would not help.",
    "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-17: J-H symptom list 'fever, chills, low blood pressure' and 'breathing trouble' were drafter wording not re-read on the page - removed; MSF severe-form signs quoted instead.",
-   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md.",
+   "Vetter B 2026-12-17: CDC leptospirosis opened (no child dose for this medicine). Provisional."
   ],
   "id": "amoxicillin_leptospirosis",
   "name": "Amoxicillin",
   "route": "oral",
-  "indication": "leptospirosis, mild, if azithromycin is not available: child 1 month to 17 years",
+  "indication": "leptospirosis, mild, if doxycycline or azithromycin is not available (MSF 'If not available'): child 1 month to 17 years",
   "doses_per_day": [
    2,
    2
@@ -1922,9 +2018,10 @@
    "Penicillin allergy. Live vetted entry amoxicillin_mild (Medsafe 4.3): previous severe immediate allergy (anaphylaxis) to a penicillin, cephalosporin or other beta-lactam [cross-reference; not re-opened by vetter A]."
   ],
   "warnings": [
-   "MSF lists doxycycline first for the mild form: PO 7 days, 'Children under 45 kg: 2 to 2.2 mg/kg (max. 100 mg) 2 times daily', 'Children 45 kg and over and adults: 100 mg 2 times daily' (MSF leptospirosis page; no doxycycline_leptospirosis entry yet - live doxycycline_general covers leptospirosis from age 8). Azithromycin: 'particularly in pregnant women'; amoxicillin: 'if not available'.",
+   "MSF lists doxycycline first for the mild form (7 days; children under 45 kg 2 to 2.2 mg/kg, max 100 mg, 2 times daily; 45 kg and over and adults 100 mg 2 times daily) - entries doxycycline_leptospirosis / doxycycline_leptospirosis_adult. CDC also: doxycycline is the drug of choice 'if not contraindicated'. MSF: azithromycin 'particularly in pregnant women'; amoxicillin if the others are not available.",
    "'It is recommended to monitor the patient for 2 hours after the first dose of antibiotic' (MSF; Jarisch-Herxheimer reaction).",
-   "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain."
+   "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain.",
+   "CDC: 'For patients with high clinical suspicion, start antibiotics as soon as possible without waiting for lab results' (paraphrase)."
   ],
   "seek_help": [
    "Severe form - jaundice, 'widespread haemorrhages (purpura, ecchymoses, epistaxis, haemoptysis, etc.)', 'renal disorders (oliguria or polyuria)', 'pulmonary signs (chest pain)' - is treated as an inpatient with IV ceftriaxone or benzylpenicillin (MSF)."
@@ -1936,21 +2033,50 @@
     "quote": "Mild form: doxycycline 7 days (children < 45 kg 2-2.2 mg/kg max 100 mg 2 times daily; adults 100 mg 2 times daily). Alternative, particularly in pregnant women: azithromycin PO 3 days: children 10 mg/kg (max. 500 mg) D1 then 5 mg/kg (max. 250 mg) D2 and D3; adults 1 g D1 then 500 mg D2 and D3. If not available: amoxicillin PO 7 days: children 25 mg/kg (max. 1 g) 2 times daily; adults 1 g 2 times daily. Severe form: ceftriaxone IV 7 days once daily: children 80 to 100 mg/kg (max. 2 g); adults 2 g. Or benzylpenicillin IV 7 days: children 50 000 IU (30 mg)/kg (max. 2 MIU or 1200 mg) every 6 hours; adults 1 to 2 MIU (600 to 1200 mg) every 6 hours. Aspirin contraindicated. Watch for Jarisch-Herxheimer reaction 2 hours after first dose. No antibiotic prophylaxis listed. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Clinical Overview of Leptospirosis (HCP)",
+    "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/index.html",
+    "quote": "Mild, doxycycline (drug of choice if not contraindicated): 'Adults should receive 100 mg orally twice daily for 7 days'; 'children should receive 2 mg/kg per day in two equally divided doses (not to exceed 200 mg daily) for 7 days.' Alternatives: azithromycin '500 mg orally, once daily for 3 days'; ampicillin '500-750 mg orally, every 6 hours for 7 days'; amoxicillin '500 mg orally, every 6 hours for 7 days'. Severe: IV penicillin '1.5 million units IV, every 6 hours'; ceftriaxone '1 g IV, every 24 hours'. No paediatric doses except doxycycline; no pregnancy text; no standard PEP recommendation (case by case; no PEP dose printed). [vetter B 2026-12-17; fetch-tool excerpt]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
-  "disagreements": [],
+  "disagreements": [
+   "Vetter B 2026-12-17: MSF: 1 g 2 times daily (2 g/day); CDC: 500 mg every 6 hours (2 g/day, vetter arithmetic). Same daily total, different split - both kept. CDC also lists ampicillin 500-750 mg orally every 6 hours for 7 days (no entry)."
+  ],
   "status": "Provisional",
-  "alternative_doses": [],
+  "alternative_doses": [
+   {
+    "label": "CDC adult dose",
+    "when": "same use; CDC adult regimen",
+    "dose_mg_per_kg": null,
+    "frequency": "every 6 hours",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "7 days",
+    "fixed_dose": "500 mg orally every 6 hours for 7 days",
+    "source_url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/index.html",
+    "quote": "500 mg orally every 6 hours for 7 days (CDC clinical overview)",
+    "min_age_years": 18,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
   "field_notes": [
    "Single source -> Provisional.",
    "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-17: J-H symptom list 'fever, chills, low blood pressure' and 'breathing trouble' were drafter wording not re-read on the page - removed; MSF severe-form signs quoted instead.",
-   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md.",
+   "Vetter B 2026-12-17: CDC leptospirosis opened: CDC adult regimen added as an alternative (all figures kept, 12-17 rule). Main stays MSF. Still Provisional (doses differ)."
   ],
   "id": "amoxicillin_leptospirosis_adult",
   "name": "Amoxicillin",
   "route": "oral",
-  "indication": "leptospirosis, mild, if azithromycin is not available: adults",
+  "indication": "leptospirosis, mild, if doxycycline or azithromycin is not available (MSF 'If not available'): adults",
   "doses_per_day": [
    2,
    2
@@ -1985,7 +2111,8 @@
    "'It is recommended to monitor the patient for 2 hours after the first dose of antibiotic' (MSF; Jarisch-Herxheimer reaction).",
    "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain.",
    "Dilute only with water for injection (MSF).",
-   "An injection needs someone trained and sterile equipment; this is hospital-level care if at all possible."
+   "An injection needs someone trained and sterile equipment; this is hospital-level care if at all possible.",
+   "CDC: 'For patients with high clinical suspicion, start antibiotics as soon as possible without waiting for lab results' (paraphrase)."
   ],
   "seek_help": [
    "Severe form - jaundice, 'widespread haemorrhages (purpura, ecchymoses, epistaxis, haemoptysis, etc.)', 'renal disorders (oliguria or polyuria)', 'pulmonary signs (chest pain)' - is treated as an inpatient with IV ceftriaxone or benzylpenicillin (MSF)."
@@ -1997,9 +2124,18 @@
     "quote": "Mild form: doxycycline 7 days (children < 45 kg 2-2.2 mg/kg max 100 mg 2 times daily; adults 100 mg 2 times daily). Alternative, particularly in pregnant women: azithromycin PO 3 days: children 10 mg/kg (max. 500 mg) D1 then 5 mg/kg (max. 250 mg) D2 and D3; adults 1 g D1 then 500 mg D2 and D3. If not available: amoxicillin PO 7 days: children 25 mg/kg (max. 1 g) 2 times daily; adults 1 g 2 times daily. Severe form: ceftriaxone IV 7 days once daily: children 80 to 100 mg/kg (max. 2 g); adults 2 g. Or benzylpenicillin IV 7 days: children 50 000 IU (30 mg)/kg (max. 2 MIU or 1200 mg) every 6 hours; adults 1 to 2 MIU (600 to 1200 mg) every 6 hours. Aspirin contraindicated. Watch for Jarisch-Herxheimer reaction 2 hours after first dose. No antibiotic prophylaxis listed. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Clinical Overview of Leptospirosis (HCP)",
+    "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/index.html",
+    "quote": "Mild, doxycycline (drug of choice if not contraindicated): 'Adults should receive 100 mg orally twice daily for 7 days'; 'children should receive 2 mg/kg per day in two equally divided doses (not to exceed 200 mg daily) for 7 days.' Alternatives: azithromycin '500 mg orally, once daily for 3 days'; ampicillin '500-750 mg orally, every 6 hours for 7 days'; amoxicillin '500 mg orally, every 6 hours for 7 days'. Severe: IV penicillin '1.5 million units IV, every 6 hours'; ceftriaxone '1 g IV, every 24 hours'. No paediatric doses except doxycycline; no pregnancy text; no standard PEP recommendation (case by case; no PEP dose printed). [vetter B 2026-12-17; fetch-tool excerpt]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
-  "disagreements": [],
+  "disagreements": [
+   "Vetter B 2026-12-17: CDC prints no paediatric dose for this medicine (only for doxycycline); MSF child dose is single-source."
+  ],
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
@@ -2007,7 +2143,8 @@
    "Child 1 month to 17 years: max_age 17.99 / min_age 0.083 are writer choices (source says only 'children'/'adults'). A source age would settle it; a design of experiment would not help.",
    "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-17: J-H symptom list 'fever, chills, low blood pressure' and 'breathing trouble' were drafter wording not re-read on the page - removed; MSF severe-form signs quoted instead.",
-   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md.",
+   "Vetter B 2026-12-17: CDC leptospirosis opened (no child dose for this medicine). Provisional."
   ],
   "id": "ceftriaxone_leptospirosis",
   "name": "Ceftriaxone",
@@ -2044,7 +2181,8 @@
    "'It is recommended to monitor the patient for 2 hours after the first dose of antibiotic' (MSF; Jarisch-Herxheimer reaction).",
    "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain.",
    "Dilute only with water for injection (MSF).",
-   "An injection needs someone trained and sterile equipment; this is hospital-level care if at all possible."
+   "An injection needs someone trained and sterile equipment; this is hospital-level care if at all possible.",
+   "CDC: 'For patients with high clinical suspicion, start antibiotics as soon as possible without waiting for lab results' (paraphrase)."
   ],
   "seek_help": [
    "Severe form - jaundice, 'widespread haemorrhages (purpura, ecchymoses, epistaxis, haemoptysis, etc.)', 'renal disorders (oliguria or polyuria)', 'pulmonary signs (chest pain)' - is treated as an inpatient with IV ceftriaxone or benzylpenicillin (MSF)."
@@ -2056,16 +2194,45 @@
     "quote": "Mild form: doxycycline 7 days (children < 45 kg 2-2.2 mg/kg max 100 mg 2 times daily; adults 100 mg 2 times daily). Alternative, particularly in pregnant women: azithromycin PO 3 days: children 10 mg/kg (max. 500 mg) D1 then 5 mg/kg (max. 250 mg) D2 and D3; adults 1 g D1 then 500 mg D2 and D3. If not available: amoxicillin PO 7 days: children 25 mg/kg (max. 1 g) 2 times daily; adults 1 g 2 times daily. Severe form: ceftriaxone IV 7 days once daily: children 80 to 100 mg/kg (max. 2 g); adults 2 g. Or benzylpenicillin IV 7 days: children 50 000 IU (30 mg)/kg (max. 2 MIU or 1200 mg) every 6 hours; adults 1 to 2 MIU (600 to 1200 mg) every 6 hours. Aspirin contraindicated. Watch for Jarisch-Herxheimer reaction 2 hours after first dose. No antibiotic prophylaxis listed. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Clinical Overview of Leptospirosis (HCP)",
+    "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/index.html",
+    "quote": "Mild, doxycycline (drug of choice if not contraindicated): 'Adults should receive 100 mg orally twice daily for 7 days'; 'children should receive 2 mg/kg per day in two equally divided doses (not to exceed 200 mg daily) for 7 days.' Alternatives: azithromycin '500 mg orally, once daily for 3 days'; ampicillin '500-750 mg orally, every 6 hours for 7 days'; amoxicillin '500 mg orally, every 6 hours for 7 days'. Severe: IV penicillin '1.5 million units IV, every 6 hours'; ceftriaxone '1 g IV, every 24 hours'. No paediatric doses except doxycycline; no pregnancy text; no standard PEP recommendation (case by case; no PEP dose printed). [vetter B 2026-12-17; fetch-tool excerpt]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
-  "disagreements": [],
+  "disagreements": [
+   "Vetter B 2026-12-17: MSF: 2 g IV once daily 7 days; CDC: 1 g IV every 24 hours (no duration printed on the CDC page). Same use (severe), CDC lower - both kept, CDC labelled lower."
+  ],
   "status": "Provisional",
-  "alternative_doses": [],
+  "alternative_doses": [
+   {
+    "label": "CDC adult dose",
+    "when": "same use; CDC adult regimen",
+    "dose_mg_per_kg": null,
+    "frequency": "every 24 hours",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "1 g IV every 24 hours",
+    "source_url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/index.html",
+    "quote": "1 g IV every 24 hours (CDC clinical overview)",
+    "min_age_years": 18,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
   "field_notes": [
    "Single source -> Provisional.",
    "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-17: J-H symptom list 'fever, chills, low blood pressure' and 'breathing trouble' were drafter wording not re-read on the page - removed; MSF severe-form signs quoted instead.",
-   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md.",
+   "Vetter B 2026-12-17: CDC leptospirosis opened: CDC adult regimen added as an alternative (all figures kept, 12-17 rule). Main stays MSF. Still Provisional (doses differ)."
   ],
   "id": "ceftriaxone_leptospirosis_adult",
   "name": "Ceftriaxone",
@@ -2106,7 +2273,8 @@
    "'It is recommended to monitor the patient for 2 hours after the first dose of antibiotic' (MSF; Jarisch-Herxheimer reaction).",
    "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain.",
    "MSF prints 50 000 IU (30 mg)/kg, max 2 MIU (1200 mg). The mg figures are MSF's own conversion.",
-   "An injection needs someone trained and sterile equipment; this is hospital-level care if at all possible."
+   "An injection needs someone trained and sterile equipment; this is hospital-level care if at all possible.",
+   "CDC: 'For patients with high clinical suspicion, start antibiotics as soon as possible without waiting for lab results' (paraphrase)."
   ],
   "seek_help": [
    "Severe form - jaundice, 'widespread haemorrhages (purpura, ecchymoses, epistaxis, haemoptysis, etc.)', 'renal disorders (oliguria or polyuria)', 'pulmonary signs (chest pain)' - is treated as an inpatient with IV ceftriaxone or benzylpenicillin (MSF)."
@@ -2118,9 +2286,18 @@
     "quote": "Mild form: doxycycline 7 days (children < 45 kg 2-2.2 mg/kg max 100 mg 2 times daily; adults 100 mg 2 times daily). Alternative, particularly in pregnant women: azithromycin PO 3 days: children 10 mg/kg (max. 500 mg) D1 then 5 mg/kg (max. 250 mg) D2 and D3; adults 1 g D1 then 500 mg D2 and D3. If not available: amoxicillin PO 7 days: children 25 mg/kg (max. 1 g) 2 times daily; adults 1 g 2 times daily. Severe form: ceftriaxone IV 7 days once daily: children 80 to 100 mg/kg (max. 2 g); adults 2 g. Or benzylpenicillin IV 7 days: children 50 000 IU (30 mg)/kg (max. 2 MIU or 1200 mg) every 6 hours; adults 1 to 2 MIU (600 to 1200 mg) every 6 hours. Aspirin contraindicated. Watch for Jarisch-Herxheimer reaction 2 hours after first dose. No antibiotic prophylaxis listed. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Clinical Overview of Leptospirosis (HCP)",
+    "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/index.html",
+    "quote": "Mild, doxycycline (drug of choice if not contraindicated): 'Adults should receive 100 mg orally twice daily for 7 days'; 'children should receive 2 mg/kg per day in two equally divided doses (not to exceed 200 mg daily) for 7 days.' Alternatives: azithromycin '500 mg orally, once daily for 3 days'; ampicillin '500-750 mg orally, every 6 hours for 7 days'; amoxicillin '500 mg orally, every 6 hours for 7 days'. Severe: IV penicillin '1.5 million units IV, every 6 hours'; ceftriaxone '1 g IV, every 24 hours'. No paediatric doses except doxycycline; no pregnancy text; no standard PEP recommendation (case by case; no PEP dose printed). [vetter B 2026-12-17; fetch-tool excerpt]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
-  "disagreements": [],
+  "disagreements": [
+   "Vetter B 2026-12-17: CDC prints no paediatric dose for this medicine (only for doxycycline); MSF child dose is single-source."
+  ],
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
@@ -2128,7 +2305,8 @@
    "Child 1 month to 17 years: max_age 17.99 / min_age 0.083 are writer choices (source says only 'children'/'adults'). A source age would settle it; a design of experiment would not help.",
    "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-17: J-H symptom list 'fever, chills, low blood pressure' and 'breathing trouble' were drafter wording not re-read on the page - removed; MSF severe-form signs quoted instead.",
-   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md.",
+   "Vetter B 2026-12-17: CDC leptospirosis opened (no child dose for this medicine). Provisional."
   ],
   "id": "benzylpenicillin_leptospirosis",
   "name": "Benzylpenicillin",
@@ -2165,7 +2343,8 @@
   "warnings": [
    "'It is recommended to monitor the patient for 2 hours after the first dose of antibiotic' (MSF; Jarisch-Herxheimer reaction).",
    "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain.",
-   "An injection needs someone trained and sterile equipment; this is hospital-level care if at all possible."
+   "An injection needs someone trained and sterile equipment; this is hospital-level care if at all possible.",
+   "CDC: 'For patients with high clinical suspicion, start antibiotics as soon as possible without waiting for lab results' (paraphrase)."
   ],
   "seek_help": [
    "Severe form - jaundice, 'widespread haemorrhages (purpura, ecchymoses, epistaxis, haemoptysis, etc.)', 'renal disorders (oliguria or polyuria)', 'pulmonary signs (chest pain)' - is treated as an inpatient with IV ceftriaxone or benzylpenicillin (MSF)."
@@ -2177,16 +2356,45 @@
     "quote": "Mild form: doxycycline 7 days (children < 45 kg 2-2.2 mg/kg max 100 mg 2 times daily; adults 100 mg 2 times daily). Alternative, particularly in pregnant women: azithromycin PO 3 days: children 10 mg/kg (max. 500 mg) D1 then 5 mg/kg (max. 250 mg) D2 and D3; adults 1 g D1 then 500 mg D2 and D3. If not available: amoxicillin PO 7 days: children 25 mg/kg (max. 1 g) 2 times daily; adults 1 g 2 times daily. Severe form: ceftriaxone IV 7 days once daily: children 80 to 100 mg/kg (max. 2 g); adults 2 g. Or benzylpenicillin IV 7 days: children 50 000 IU (30 mg)/kg (max. 2 MIU or 1200 mg) every 6 hours; adults 1 to 2 MIU (600 to 1200 mg) every 6 hours. Aspirin contraindicated. Watch for Jarisch-Herxheimer reaction 2 hours after first dose. No antibiotic prophylaxis listed. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Clinical Overview of Leptospirosis (HCP)",
+    "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/index.html",
+    "quote": "Mild, doxycycline (drug of choice if not contraindicated): 'Adults should receive 100 mg orally twice daily for 7 days'; 'children should receive 2 mg/kg per day in two equally divided doses (not to exceed 200 mg daily) for 7 days.' Alternatives: azithromycin '500 mg orally, once daily for 3 days'; ampicillin '500-750 mg orally, every 6 hours for 7 days'; amoxicillin '500 mg orally, every 6 hours for 7 days'. Severe: IV penicillin '1.5 million units IV, every 6 hours'; ceftriaxone '1 g IV, every 24 hours'. No paediatric doses except doxycycline; no pregnancy text; no standard PEP recommendation (case by case; no PEP dose printed). [vetter B 2026-12-17; fetch-tool excerpt]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
-  "disagreements": [],
+  "disagreements": [
+   "Vetter B 2026-12-17: MSF: 1 to 2 MIU (600 to 1200 mg) IV every 6 hours 7 days; CDC: 1.5 million units IV every 6 hours (inside the MSF range). Both kept; no mg conversion written for CDC (the MSF 600 mg = 1 MIU ratio would give 900 mg - vetter arithmetic, not printed by CDC)."
+  ],
   "status": "Provisional",
-  "alternative_doses": [],
+  "alternative_doses": [
+   {
+    "label": "CDC adult dose",
+    "when": "same use; CDC adult regimen",
+    "dose_mg_per_kg": null,
+    "frequency": "every 6 hours",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "1.5 million units IV every 6 hours (CDC prints units only, no mg)",
+    "source_url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/index.html",
+    "quote": "1.5 million units IV every 6 hours (CDC prints units only, no mg) (CDC clinical overview)",
+    "min_age_years": 18,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
   "field_notes": [
    "Single source -> Provisional.",
    "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-17: J-H symptom list 'fever, chills, low blood pressure' and 'breathing trouble' were drafter wording not re-read on the page - removed; MSF severe-form signs quoted instead.",
-   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md.",
+   "Vetter B 2026-12-17: CDC leptospirosis opened: CDC adult regimen added as an alternative (all figures kept, 12-17 rule). Main stays MSF. Still Provisional (doses differ)."
   ],
   "id": "benzylpenicillin_leptospirosis_adult",
   "name": "Benzylpenicillin",
@@ -2425,7 +2633,7 @@
   "max_single_dose_mg": 800,
   "max_daily_mg": null,
   "max_daily_mg_per_kg": null,
-  "min_age_years": 0.083,
+  "min_age_years": 0.115,
   "max_age_years": 17.99,
   "min_weight_kg": null,
   "max_weight_kg": null,
@@ -2434,13 +2642,23 @@
   "adult_dose": null,
   "fixed_dose": null,
   "duration": "14 days",
-  "strengths": [],
-  "contraindications": [],
+  "strengths": [
+   "400 mg SMX/80 mg TMP tablet",
+   "800 mg SMX/160 mg TMP tablet",
+   "100 mg SMX/20 mg TMP dispersible tablet (MSF EssDr)"
+  ],
+  "contraindications": [
+   "Pregnancy (MSF EssDr co-trimoxazole, paraphrase): risk of congenital malformations in the 1st trimester and of newborn haemolysis/jaundice after 36 weeks; for indications other than pneumocystosis in HIV 'avoid if possible'; if used after 36 weeks watch the baby for anaemia or jaundice. MSF typhoid page itself gives azithromycin (first line) 'including for ... pregnant women'.",
+   "Breast-feeding (MSF EssDr, paraphrase): avoid when breastfeeding a newborn or a premature, low-birth-weight, jaundiced or ill infant; if used, watch the baby for anaemia or jaundice.",
+   "Do not give to children under 6 weeks (risk of newborn jaundice and haemolysis) (MSF EssDr).",
+   "Sulfonamide (sulfa) allergy; severe kidney or liver impairment (MSF EssDr)."
+  ],
   "warnings": [
    "MSF 'First-line antibiotics': azithromycin PO 7 days ('including for MDR and XDR cases, and pregnant women') or cefixime PO 10-14 days ('except for third-generation cephalosporin resistance and XDR cases'). Severe cases: ceftriaxone IV first.",
    "'Alternatives include, only if recent data show susceptibility of strains to these antibiotics in the region' (MSF). Off-grid this is usually unknown, so azithromycin or cefixime is the safer choice (writer adaptation).",
-   "The mg/kg and maximum here are the SULFAMETHOXAZOLE (SMX) part: 20 mg SMX + 4 mg TMP per kg, max 800 mg SMX + 160 mg TMP (MSF).",
-   "Pregnancy: not addressed on the MSF typhoid page - GAP for this use. Co-trimoxazole contains trimethoprim; the round 6a1 trimethoprim_cystitis entries carry a NICE pregnancy contraindication (staging, not re-opened by vetter A)."
+   "The mg/kg and maximum here are the SULFAMETHOXAZOLE (SMX) part: '20 mg SMX + 4 mg TMP/kg (max. 800 mg SMX + 160 mg TMP) 2 times daily' (MSF typhoid). Tablets: 100/20 dispersible, 400/80, 800/160 (MSF EssDr). The calculator's mg figure is the SMX part; the TMP part is one fifth of it (vetter arithmetic from the 20:4 ratio).",
+   "Stop at once and get help for fever, rash, mouth ulcers or bleeding: possible Stevens-Johnson/Lyell/DRESS reaction (MSF EssDr).",
+   "G6PD deficiency: can cause haemolytic anaemia (MSF EssDr)."
   ],
   "seek_help": [],
   "sources": [
@@ -2450,6 +2668,13 @@
     "quote": "Cefixime PO for 10 to 14 days (except for third-generation cephalosporin resistance and XDR cases): Children: 10 mg/kg (max. 200 mg) 2 times daily; Adults: 200 mg 2 times daily. Alternatives only if recent regional data show susceptibility: amoxicillin PO for 14 days: Children: 30 mg/kg (max. 1 g) 3 times daily; Adults: 1 g 3 times daily. Co-trimoxazole PO for 14 days: Children: 20 mg SMX + 4 mg TMP/kg (max. 800 mg SMX + 160 mg TMP) 2 times daily; Adults: 800 mg SMX + 160 mg TMP 2 times daily. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
     "tier": 1,
     "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential drugs, Co-trimoxazole = sulfamethoxazole (SMX)/trimethoprim (TMP) oral",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/co-trimoxazole-sulfamethoxazole-smx-trimethoprim-tmp-oral-16683418.html",
+    "quote": "Forms: '400 mg SMX/80 mg TMP and 800 mg SMX/160 mg TMP tablets'; '100 mg SMX/20 mg TMP dispersible tablet'. Do not administer 'to children under 6 weeks (risk of neonatal hyperbilirubinemia and haemolysis)' (except pneumocystosis); severe renal or hepatic impairment; sulfonamide allergy. Pregnancy: risk of congenital malformations (1st trimester) and neonatal haemolysis/hyperbilirubinaemia (after 36 weeks); pneumocystosis in HIV: benefits outweigh risks; other indications: avoid if possible; if used after 36 weeks watch the child for anaemia/jaundice. Breast-feeding: avoid in women breastfeeding neonates or premature, low-birth-weight, jaundiced or ill infants. G6PD: haemolytic anaemia. Stevens-Johnson/Lyell/DRESS: stop at fever, rash, mouth ulcers, bleeding. [vetter B 2026-12-17; tablet strengths and under-6-weeks line fetch-tool excerpt; pregnancy/breast-feeding fetch-tool PARAPHRASE]",
+    "tier": 1,
+    "date": "2026-12-17"
    }
   ],
   "disagreements": [],
@@ -2457,19 +2682,21 @@
   "alternative_doses": [],
   "field_notes": [
    "Single source -> Provisional.",
-   "Child 1 month to 17 years: max_age 17.99 / min_age 0.083 are writer choices (source says only 'children'/'adults'). A source age would settle it; a design of experiment would not help.",
+   "min_age 0.115 y (= 6 weeks, vetter arithmetic 42/365) from MSF EssDr 'children under 6 weeks' contraindication; was 0.083 (writer choice, 1 month) - FIXED by vetter B. max_age 17.99 writer choice.",
    "MSF does not address pregnancy for co-trimoxazole in typhoid.",
    "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
-   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md.",
+   "Vetter B 2026-12-17: MSF EssDr co-trimoxazole opened: pregnancy/breast-feeding/under-6-weeks contraindications and tablet strengths added; avoid_in_pregnancy set (EssDr 'avoid if possible' for non-pneumocystosis uses). The old 'Pregnancy GAP' warning removed (now sourced)."
   ],
   "id": "cotrimoxazole_typhoid",
   "name": "Co-trimoxazole",
   "route": "oral",
-  "indication": "typhoid fever (enteric fever), only if known susceptible: child 1 month to 17 years",
+  "indication": "typhoid fever (enteric fever), only if known susceptible: child 6 weeks to 17 years",
   "doses_per_day": [
    2,
    2
-  ]
+  ],
+  "avoid_in_pregnancy": true
  },
  {
   "alternative_names": [
@@ -2491,13 +2718,24 @@
   "newborn_ok": false,
   "adult_dose_mg": 800,
   "adult_dose": null,
-  "fixed_dose": "Adults: 800 mg SMX + 160 mg TMP 2 times daily for 14 days (MSF). adult_dose_mg 800 = the sulfamethoxazole (SMX) part, the same convention as the child entry and live cotrimoxazole_brucellosis / _q_fever_pregnancy (one 800/160 tablet = 960 mg combined).",
+  "fixed_dose": "Adults: 800 mg sulfamethoxazole (SMX) + 160 mg trimethoprim (TMP) 2 times daily for 14 days (MSF typhoid: '800 mg SMX + 160 mg TMP 2 times daily'). That is ONE 800 mg SMX/160 mg TMP tablet 2 times daily, or two 400 mg SMX/80 mg TMP tablets 2 times daily (tablet strengths printed by MSF EssDr; tablet count is vetter arithmetic). adult_dose_mg 800 = the SMX part only (same convention as the child entry and live cotrimoxazole_brucellosis); 800 + 160 = 960 mg combined (vetter arithmetic).",
   "duration": "14 days",
-  "strengths": [],
-  "contraindications": [],
+  "strengths": [
+   "400 mg SMX/80 mg TMP tablet",
+   "800 mg SMX/160 mg TMP tablet",
+   "100 mg SMX/20 mg TMP dispersible tablet (MSF EssDr)"
+  ],
+  "contraindications": [
+   "Pregnancy (MSF EssDr co-trimoxazole, paraphrase): risk of congenital malformations in the 1st trimester and of newborn haemolysis/jaundice after 36 weeks; for indications other than pneumocystosis in HIV 'avoid if possible'; if used after 36 weeks watch the baby for anaemia or jaundice. MSF typhoid page itself gives azithromycin (first line) 'including for ... pregnant women'.",
+   "Breast-feeding (MSF EssDr, paraphrase): avoid when breastfeeding a newborn or a premature, low-birth-weight, jaundiced or ill infant; if used, watch the baby for anaemia or jaundice.",
+   "Do not give to children under 6 weeks (risk of newborn jaundice and haemolysis) (MSF EssDr).",
+   "Sulfonamide (sulfa) allergy; severe kidney or liver impairment (MSF EssDr)."
+  ],
   "warnings": [
    "MSF 'First-line antibiotics': azithromycin PO 7 days ('including for MDR and XDR cases, and pregnant women') or cefixime PO 10-14 days ('except for third-generation cephalosporin resistance and XDR cases'). Severe cases: ceftriaxone IV first.",
-   "'Alternatives include, only if recent data show susceptibility of strains to these antibiotics in the region' (MSF). Off-grid this is usually unknown, so azithromycin or cefixime is the safer choice (writer adaptation)."
+   "'Alternatives include, only if recent data show susceptibility of strains to these antibiotics in the region' (MSF). Off-grid this is usually unknown, so azithromycin or cefixime is the safer choice (writer adaptation).",
+   "Stop at once and get help for fever, rash, mouth ulcers or bleeding: possible Stevens-Johnson/Lyell/DRESS reaction (MSF EssDr).",
+   "G6PD deficiency: can cause haemolytic anaemia (MSF EssDr)."
   ],
   "seek_help": [],
   "sources": [
@@ -2505,6 +2743,13 @@
     "source": "MSF Clinical guidelines, Enteric (typhoid and paratyphoid) fevers (last updated Mar 2024)",
     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/enteric-typhoid-and-paratyphoid-fevers-16689926.html",
     "quote": "Cefixime PO for 10 to 14 days (except for third-generation cephalosporin resistance and XDR cases): Children: 10 mg/kg (max. 200 mg) 2 times daily; Adults: 200 mg 2 times daily. Alternatives only if recent regional data show susceptibility: amoxicillin PO for 14 days: Children: 30 mg/kg (max. 1 g) 3 times daily; Adults: 1 g 3 times daily. Co-trimoxazole PO for 14 days: Children: 20 mg SMX + 4 mg TMP/kg (max. 800 mg SMX + 160 mg TMP) 2 times daily; Adults: 800 mg SMX + 160 mg TMP 2 times daily. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential drugs, Co-trimoxazole = sulfamethoxazole (SMX)/trimethoprim (TMP) oral",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/co-trimoxazole-sulfamethoxazole-smx-trimethoprim-tmp-oral-16683418.html",
+    "quote": "Forms: '400 mg SMX/80 mg TMP and 800 mg SMX/160 mg TMP tablets'; '100 mg SMX/20 mg TMP dispersible tablet'. Do not administer 'to children under 6 weeks (risk of neonatal hyperbilirubinemia and haemolysis)' (except pneumocystosis); severe renal or hepatic impairment; sulfonamide allergy. Pregnancy: risk of congenital malformations (1st trimester) and neonatal haemolysis/hyperbilirubinaemia (after 36 weeks); pneumocystosis in HIV: benefits outweigh risks; other indications: avoid if possible; if used after 36 weeks watch the child for anaemia/jaundice. Breast-feeding: avoid in women breastfeeding neonates or premature, low-birth-weight, jaundiced or ill infants. G6PD: haemolytic anaemia. Stevens-Johnson/Lyell/DRESS: stop at fever, rash, mouth ulcers, bleeding. [vetter B 2026-12-17; tablet strengths and under-6-weeks line fetch-tool excerpt; pregnancy/breast-feeding fetch-tool PARAPHRASE]",
     "tier": 1,
     "date": "2026-12-17"
    }
@@ -2516,7 +2761,8 @@
    "Single source -> Provisional.",
    "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-17: adult_dose_mg 960 (combined, drafter arithmetic) -> 800 (SMX part) to match the child entry's SMX mg/kg and max 800 mg and the live co-trimoxazole entries; 960 = 800 + 160 is vetter arithmetic shown in fixed_dose only.",
-   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md.",
+   "Vetter B 2026-12-17: MSF EssDr co-trimoxazole opened: pregnancy/breast-feeding/under-6-weeks contraindications and tablet strengths added; avoid_in_pregnancy set (EssDr 'avoid if possible' for non-pneumocystosis uses). The old 'Pregnancy GAP' warning removed (now sourced)."
   ],
   "id": "cotrimoxazole_typhoid_adult",
   "name": "Co-trimoxazole",
@@ -2525,7 +2771,8 @@
   "doses_per_day": [
    2,
    2
-  ]
+  ],
+  "avoid_in_pregnancy": true
  },
  {
   "alternative_names": [
@@ -2628,5 +2875,187 @@
   "name": "hepatitis A immune globulin",
   "route": "IM",
   "indication": "hepatitis A post-exposure (after contact with a case): IG"
+ },
+ {
+  "id": "doxycycline_leptospirosis",
+  "name": "Doxycycline",
+  "alternative_names": [
+   "Vibramycin"
+  ],
+  "route": "oral",
+  "indication": "leptospirosis, mild (first choice, MSF and CDC): child under 45 kg",
+  "dose_mg_per_kg": [
+   2,
+   2.2
+  ],
+  "frequency": "2 times daily",
+  "max_single_dose_mg": 100,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": 45,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "7 days",
+  "strengths": [
+   "100 mg tablet (MSF EssDr)"
+  ],
+  "contraindications": [
+   "Allergy to cyclines (tetracyclines) (MSF EssDr).",
+   "Pregnancy: MSF EssDr doxycycline - 'avoid during the 2nd and 3rd trimester (risk of discolouration and malformation of teeth)'; 'No contra-indication for single dose treatments' (this is a 7-day course). MSF leptospirosis page gives azithromycin 'particularly in pregnant women' (azithromycin_leptospirosis_adult). CDC leptospirosis page has no pregnancy text.",
+   "Breast-feeding: 'avoid if possible (risk of infant teeth discolouration) or do not exceed 10 days of treatment if there is no alternative' (MSF EssDr) - the 7-day course is within 10 days."
+  ],
+  "warnings": [
+   "Children under 8: MSF EssDr - 'Do not administer treatments longer than 21 days in children under 8 years (risk of discolouration of teeth)'; this course is 7 days. Neither leptospirosis page sets an age limit.",
+   "CDC: doxycycline is the drug of choice for mild leptospirosis 'if not contraindicated'; start without waiting for lab results when suspicion is high (paraphrase).",
+   "'It is recommended to monitor the patient for 2 hours after the first dose of antibiotic' (MSF; Jarisch-Herxheimer reaction).",
+   "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain."
+  ],
+  "seek_help": [
+   "Severe form - jaundice, 'widespread haemorrhages (purpura, ecchymoses, epistaxis, haemoptysis, etc.)', 'renal disorders (oliguria or polyuria)', 'pulmonary signs (chest pain)' - is treated as an inpatient with IV ceftriaxone or benzylpenicillin (MSF)."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Leptospirosis",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/leptospirosis-16689941.html",
+    "quote": "'doxycycline PO for 7 days' 'Children under 45 kg: 2 to 2.2 mg/kg (max. 100 mg) 2 times daily' 'Children 45 kg and over and adults: 100 mg 2 times daily'. Monitor 2 hours after first dose (Jarisch-Herxheimer); aspirin contra-indicated. [vetter B 2026-12-17; fetch-tool excerpt]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Clinical Overview of Leptospirosis (HCP)",
+    "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/index.html",
+    "quote": "Mild, doxycycline (drug of choice if not contraindicated): 'Adults should receive 100 mg orally twice daily for 7 days'; 'children should receive 2 mg/kg per day in two equally divided doses (not to exceed 200 mg daily) for 7 days.' Alternatives: azithromycin '500 mg orally, once daily for 3 days'; ampicillin '500-750 mg orally, every 6 hours for 7 days'; amoxicillin '500 mg orally, every 6 hours for 7 days'. Severe: IV penicillin '1.5 million units IV, every 6 hours'; ceftriaxone '1 g IV, every 24 hours'. No paediatric doses except doxycycline; no pregnancy text; no standard PEP recommendation (case by case; no PEP dose printed). [vetter B 2026-12-17; fetch-tool excerpt]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential drugs, Doxycycline oral",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/doxycycline-oral-16683506.html",
+    "quote": "'Do not administer to patients with allergy to cyclines.' 'Do not administer treatments longer than 21 days in children under 8 years (risk of discolouration of teeth).' Pregnancy: 'avoid during the 2nd and 3rd trimester (risk of discolouration and malformation of teeth)'; 'No contra-indication for single dose treatments.' Breast-feeding: 'avoid if possible (risk of infant teeth discolouration) or do not exceed 10 days of treatment if there is no alternative.' '100 mg tablet'. 'Leptospirosis, cervicitis and urethritis due to C. trachomatis: 7 days.' [vetter B 2026-12-17; fetch-tool excerpt]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Vetter B 2026-12-17: Same use (mild leptospirosis, child), same quantity: MSF 2 to 2.2 mg/kg PER DOSE 2 times daily (max 100 mg per dose) vs CDC '2 mg/kg per day in two equally divided doses (not to exceed 200 mg daily)' = 1 mg/kg per dose (vetter arithmetic). CDC is LOWER (stricter on quantity); both kept. MSF is entered as main because its per-dose figure matches MSF/CDC doxycycline doses elsewhere in the live table (e.g. CDC Lyme 4.4 mg/kg/day) and CDC's own 200 mg daily cap is only reached at 100 kg under its 2 mg/kg/day figure - the CDC figure may be a page wording error (vetter note; not settled by any opened page)."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "CDC child dose",
+    "when": "same use; CDC wording (lower)",
+    "dose_mg_per_kg": [
+     1,
+     1
+    ],
+    "frequency": "2 times daily (2 mg/kg per day in two equally divided doses)",
+    "max_single_dose_mg": null,
+    "max_daily_mg": 200,
+    "max_daily_mg_per_kg": null,
+    "duration": "7 days",
+    "fixed_dose": null,
+    "source_url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/index.html",
+    "quote": "'children should receive 2 mg/kg per day in two equally divided doses (not to exceed 200 mg daily) for 7 days.' 1 mg/kg per dose is vetter arithmetic.",
+    "min_age_years": 0.083,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": 45,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "Vetter B 2026-12-17: NEW entry (task: add only if an opened source prints it - MSF and CDC both print it). Child doses disagree -> Provisional.",
+   "min_age 0.083 is a writer choice (sibling convention; neither page gives a lower age). A source would settle it; a design of experiment would not help.",
+   "avoid_in_pregnancy set from MSF EssDr doxycycline 'avoid during the 2nd and 3rd trimester'.",
+   "alternative_names are writer knowledge."
+  ],
+  "avoid_in_pregnancy": true,
+  "doses_per_day": [
+   2,
+   2
+  ]
+ },
+ {
+  "id": "doxycycline_leptospirosis_adult",
+  "name": "Doxycycline",
+  "alternative_names": [
+   "Vibramycin"
+  ],
+  "route": "oral",
+  "indication": "leptospirosis, mild (first choice, MSF and CDC): 45 kg and over and adults",
+  "dose_mg_per_kg": null,
+  "frequency": "2 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": 45,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 100,
+  "adult_dose": null,
+  "fixed_dose": "100 mg 2 times daily for 7 days (MSF: 'Children 45 kg and over and adults'; CDC: 'Adults should receive 100 mg orally twice daily for 7 days').",
+  "duration": "7 days",
+  "strengths": [
+   "100 mg tablet (MSF EssDr)"
+  ],
+  "contraindications": [
+   "Allergy to cyclines (tetracyclines) (MSF EssDr).",
+   "Pregnancy: MSF EssDr doxycycline - 'avoid during the 2nd and 3rd trimester (risk of discolouration and malformation of teeth)'; 'No contra-indication for single dose treatments' (this is a 7-day course). MSF leptospirosis page gives azithromycin 'particularly in pregnant women' (azithromycin_leptospirosis_adult). CDC leptospirosis page has no pregnancy text.",
+   "Breast-feeding: 'avoid if possible (risk of infant teeth discolouration) or do not exceed 10 days of treatment if there is no alternative' (MSF EssDr) - the 7-day course is within 10 days."
+  ],
+  "warnings": [
+   "Children under 8: MSF EssDr - 'Do not administer treatments longer than 21 days in children under 8 years (risk of discolouration of teeth)'; this course is 7 days. Neither leptospirosis page sets an age limit.",
+   "CDC: doxycycline is the drug of choice for mild leptospirosis 'if not contraindicated'; start without waiting for lab results when suspicion is high (paraphrase).",
+   "'It is recommended to monitor the patient for 2 hours after the first dose of antibiotic' (MSF; Jarisch-Herxheimer reaction).",
+   "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain."
+  ],
+  "seek_help": [
+   "Severe form - jaundice, 'widespread haemorrhages (purpura, ecchymoses, epistaxis, haemoptysis, etc.)', 'renal disorders (oliguria or polyuria)', 'pulmonary signs (chest pain)' - is treated as an inpatient with IV ceftriaxone or benzylpenicillin (MSF)."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Leptospirosis",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/leptospirosis-16689941.html",
+    "quote": "'Children 45 kg and over and adults: 100 mg 2 times daily' 'doxycycline PO for 7 days'. [vetter B 2026-12-17; fetch-tool excerpt]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "CDC, Clinical Overview of Leptospirosis (HCP)",
+    "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/index.html",
+    "quote": "Mild, doxycycline (drug of choice if not contraindicated): 'Adults should receive 100 mg orally twice daily for 7 days'; 'children should receive 2 mg/kg per day in two equally divided doses (not to exceed 200 mg daily) for 7 days.' Alternatives: azithromycin '500 mg orally, once daily for 3 days'; ampicillin '500-750 mg orally, every 6 hours for 7 days'; amoxicillin '500 mg orally, every 6 hours for 7 days'. Severe: IV penicillin '1.5 million units IV, every 6 hours'; ceftriaxone '1 g IV, every 24 hours'. No paediatric doses except doxycycline; no pregnancy text; no standard PEP recommendation (case by case; no PEP dose printed). [vetter B 2026-12-17; fetch-tool excerpt]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential drugs, Doxycycline oral",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/doxycycline-oral-16683506.html",
+    "quote": "'Do not administer to patients with allergy to cyclines.' 'Do not administer treatments longer than 21 days in children under 8 years (risk of discolouration of teeth).' Pregnancy: 'avoid during the 2nd and 3rd trimester (risk of discolouration and malformation of teeth)'; 'No contra-indication for single dose treatments.' Breast-feeding: 'avoid if possible (risk of infant teeth discolouration) or do not exceed 10 days of treatment if there is no alternative.' '100 mg tablet'. 'Leptospirosis, cervicitis and urethritis due to C. trachomatis: 7 days.' [vetter B 2026-12-17; fetch-tool excerpt]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Vetter B 2026-12-17: MSF and CDC agree for adults (100 mg twice daily, 7 days). The 45 kg+ CHILD part of this band is MSF only (CDC gives children 2 mg/kg per day, max 200 mg daily - see doxycycline_leptospirosis)."
+  ],
+  "status": "Verified",
+  "alternative_doses": [],
+  "field_notes": [
+   "Vetter B 2026-12-17: NEW entry. Verified: adult dose, frequency and duration read on two Tier 1 publishers (MSF CG + CDC), both opened by vetter B; the 45 kg+ child band is MSF-only (same convention as vetter A's Verified mebendazole_worms, whose lower age is MSF-only).",
+   "avoid_in_pregnancy set from MSF EssDr doxycycline 'avoid during the 2nd and 3rd trimester'.",
+   "alternative_names are writer knowledge."
+  ],
+  "avoid_in_pregnancy": true,
+  "doses_per_day": [
+   2,
+   2
+  ]
  }
 ]

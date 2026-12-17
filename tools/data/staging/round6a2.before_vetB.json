@@ -1,0 +1,2632 @@
+[
+ {
+  "alternative_names": [
+   "Garamycin"
+  ],
+  "dose_mg_per_kg": [
+   5,
+   5
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "see warnings (septic abortion vs endometritis)",
+  "strengths": [],
+  "contraindications": [
+   "Pregnancy: MSF 'administer only if clearly needed (risk of fetal ototoxicity)' - not an 'avoid' (MSF EssDr gentamicin wording as quoted in the vetted live entry gentamicin_severe_adult; vetter A did not re-open that page). In this use the pregnancy has usually ended (septic abortion, postpartum) (writer note)."
+  ],
+  "warnings": [
+   "MSF regimens: (A) amoxicillin-clavulanate IV 1 g every 8 h + gentamicin IM 5 mg/kg once daily, OR (B) ampicillin IV 2 g every 8 h + metronidazole IV 500 mg every 8 h + gentamicin IM 5 mg/kg once daily.",
+   "Can cause permanent deafness/dizziness and kidney damage; stop if dizziness, ringing in the ears or hearing loss. Caution and lower dose in kidney problems (MSF EssDr, as in live gentamicin_severe_adult; cross-reference, not re-opened by vetter A).",
+   "Septic abortion: continue until fever gone at least 48 h, then by mouth to complete 5 days; perforated uterus or peritonitis: 10 days (MSF 2019). Endometritis: continue 48 h after fever and signs resolve (MSF 11.4).",
+   "Uterine evacuation, two different situations (MSF): septic abortion - 'Perform uterine evacuation as soon as possible, irrespective of gestational age' and 'Administer antibiotherapy as soon as possible' (MSF 2019 ch. 2.1.3); postpartum suspected retained placenta - 'perform uterine evacuation after 24 to 48 hours of antibiotherapy', or immediately if unstable from haemorrhage or infection (MSF 11.4).",
+   "An injection needs someone trained and sterile equipment; this is hospital-level care if at all possible."
+  ],
+  "seek_help": [
+   "Fever, belly pain, tender womb or foul discharge after abortion, miscarriage or birth can kill within days: give the first dose and get skilled help."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential obstetric and newborn care, 2019 ed., ch. 2.1.3 (septic abortion; p.30-31 - vetter A's fetch located it on p.31)",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-449-en.pdf",
+    "quote": "In the event of septic abortion (fever, abdominal pain, tender uterus, foul-smelling discharge): amoxicillin/clavulanic acid IV (dose expressed in amoxicillin): 1 g every 8 hours + gentamicin IM: 5 mg/kg once daily, or ampicillin IV: 2 g every 8 hours + metronidazole IV: 500 mg every 8 hours + gentamicin IM: 5 mg/kg once daily. Continue until the fever disappears (at least 48 hours), then change to amoxicillin/clavulanic acid PO to complete 5 days: Ratio 8:1: 3000 mg daily (= 2 tablets of 500/62.5 mg 3 times daily) or Ratio 7:1: 2625 mg daily (= 1 tablet of 875/125 mg 3 times daily); or amoxicillin PO 1 g 3 times daily + metronidazole PO 500 mg 3 times daily, 5 days. Infected perforated uterus or peritonitis: treat for 10 days. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary] (2019 PDF: amoxicillin + metronidazole oral step-down is 'to complete 5 days'; the PDF gives no set interval for antibiotics before evacuation)",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential obstetric and newborn care (online), 11.4 Postpartum complications (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/11-4-postpartum-complications-51418102.html",
+    "quote": "Endometritis/salpingitis: amoxicillin/clavulanic acid IV (dose expressed in amoxicillin): 1 g every 8 hours + gentamicin IM: 5 mg/kg once daily, or ampicillin IV: 2 g every 8 hours + metronidazole IV: 500 mg every 8 hours + gentamicin IM: 5 mg/kg once daily. Continue this treatment 48 hours after resolution of fever and other clinical signs. For early, minor forms (no fever, minor pain), outpatient treatment is possible with amoxicillin/clavulanic acid PO for 5 to 7 days: Ratio 8:1: 3000 mg daily (2 tablets of 500/62.5 mg 3 times daily); Ratio 7:1: 2625 mg daily (1 tablet of 875/125 mg 3 times daily). Retained placenta: amoxicillin PO: 1 g 3 times daily + metronidazole PO: 500 mg 3 times daily, 5 days. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary] (11.4: retained placenta = 'Antibiotherapy for 5 days' with amoxicillin/clavulanic acid PO (same 8:1/7:1 doses) OR amoxicillin + metronidazole PO)",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "pregnancy_only: the calculator gives this only with pregnant=True (pregnant or just given birth/aborted). min_age 12 is a writer choice (MSF gives no age).",
+   "Two MSF books (2019 PDF and online 11.4) count as ONE source -> Provisional.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "gentamicin_obstetric_infection",
+  "name": "Gentamicin",
+  "route": "IM",
+  "indication": "pelvic infection after abortion, miscarriage or birth (septic abortion; postpartum endometritis): first doses (IV/IM)",
+  "pregnancy_only": true,
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "alternative_names": [
+   "co-amoxiclav",
+   "amoxicillin/clavulanic acid",
+   "Augmentin"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "3 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Ratio 8:1: 3000 mg a day (2 tablets of 500/62.5 mg 3 times daily) OR ratio 7:1: 2625 mg a day (1 tablet of 875/125 mg 3 times daily) (MSF).",
+  "duration": "septic abortion: after IV, by mouth to complete 5 days (10 days if perforated uterus/peritonitis); early minor endometritis (no fever, minor pain): 5 to 7 days; suspected retained placenta: 5 days (MSF 11.4)",
+  "strengths": [],
+  "contraindications": [
+   "Penicillin allergy. Live vetted entry amoxicillin_mild (Medsafe 4.3): previous severe immediate allergy (anaphylaxis) to a penicillin, cephalosporin or other beta-lactam [cross-reference; not re-opened by vetter A]."
+  ],
+  "warnings": [
+   "Septic abortion: continue until fever gone at least 48 h, then by mouth to complete 5 days; perforated uterus or peritonitis: 10 days (MSF 2019). Endometritis: continue 48 h after fever and signs resolve (MSF 11.4).",
+   "Uterine evacuation, two different situations (MSF): septic abortion - 'Perform uterine evacuation as soon as possible, irrespective of gestational age' and 'Administer antibiotherapy as soon as possible' (MSF 2019 ch. 2.1.3); postpartum suspected retained placenta - 'perform uterine evacuation after 24 to 48 hours of antibiotherapy', or immediately if unstable from haemorrhage or infection (MSF 11.4)."
+  ],
+  "seek_help": [
+   "Fever, belly pain, tender womb or foul discharge after abortion, miscarriage or birth can kill within days: give the first dose and get skilled help."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential obstetric and newborn care, 2019 ed., ch. 2.1.3 (septic abortion; p.30-31 - vetter A's fetch located it on p.31)",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-449-en.pdf",
+    "quote": "In the event of septic abortion (fever, abdominal pain, tender uterus, foul-smelling discharge): amoxicillin/clavulanic acid IV (dose expressed in amoxicillin): 1 g every 8 hours + gentamicin IM: 5 mg/kg once daily, or ampicillin IV: 2 g every 8 hours + metronidazole IV: 500 mg every 8 hours + gentamicin IM: 5 mg/kg once daily. Continue until the fever disappears (at least 48 hours), then change to amoxicillin/clavulanic acid PO to complete 5 days: Ratio 8:1: 3000 mg daily (= 2 tablets of 500/62.5 mg 3 times daily) or Ratio 7:1: 2625 mg daily (= 1 tablet of 875/125 mg 3 times daily); or amoxicillin PO 1 g 3 times daily + metronidazole PO 500 mg 3 times daily, 5 days. Infected perforated uterus or peritonitis: treat for 10 days. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary] (2019 PDF: amoxicillin + metronidazole oral step-down is 'to complete 5 days'; the PDF gives no set interval for antibiotics before evacuation)",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential obstetric and newborn care (online), 11.4 Postpartum complications (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/11-4-postpartum-complications-51418102.html",
+    "quote": "Endometritis/salpingitis: amoxicillin/clavulanic acid IV (dose expressed in amoxicillin): 1 g every 8 hours + gentamicin IM: 5 mg/kg once daily, or ampicillin IV: 2 g every 8 hours + metronidazole IV: 500 mg every 8 hours + gentamicin IM: 5 mg/kg once daily. Continue this treatment 48 hours after resolution of fever and other clinical signs. For early, minor forms (no fever, minor pain), outpatient treatment is possible with amoxicillin/clavulanic acid PO for 5 to 7 days: Ratio 8:1: 3000 mg daily (2 tablets of 500/62.5 mg 3 times daily); Ratio 7:1: 2625 mg daily (1 tablet of 875/125 mg 3 times daily). Retained placenta: amoxicillin PO: 1 g 3 times daily + metronidazole PO: 500 mg 3 times daily, 5 days. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary] (11.4: retained placenta = 'Antibiotherapy for 5 days' with amoxicillin/clavulanic acid PO (same 8:1/7:1 doses) OR amoxicillin + metronidazole PO)",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "pregnancy_only: the calculator gives this only with pregnant=True (pregnant or just given birth/aborted). min_age 12 is a writer choice (MSF gives no age).",
+   "Two MSF books = one source.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "amoxicillin_clavulanate_obstetric_infection_oral",
+  "name": "Amoxicillin-clavulanate",
+  "route": "oral",
+  "indication": "pelvic infection after abortion, miscarriage or birth (septic abortion; postpartum endometritis; suspected retained placenta): by mouth (step-down after IV, early minor endometritis, or retained placenta)",
+  "doses_per_day": [
+   3,
+   3
+  ],
+  "pregnancy_only": true
+ },
+ {
+  "alternative_names": [],
+  "dose_mg_per_kg": null,
+  "frequency": "3 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "1 g 3 times daily WITH metronidazole 500 mg 3 times daily, 5 days (MSF).",
+  "duration": "septic abortion: by mouth to complete 5 days after IV (10 days if perforated uterus/peritonitis); suspected retained placenta: 5 days",
+  "strengths": [],
+  "contraindications": [
+   "Penicillin allergy. Live vetted entry amoxicillin_mild (Medsafe 4.3): previous severe immediate allergy (anaphylaxis) to a penicillin, cephalosporin or other beta-lactam [cross-reference; not re-opened by vetter A]."
+  ],
+  "warnings": [
+   "Septic abortion: continue until fever gone at least 48 h, then by mouth to complete 5 days; perforated uterus or peritonitis: 10 days (MSF 2019). Endometritis: continue 48 h after fever and signs resolve (MSF 11.4).",
+   "Uterine evacuation, two different situations (MSF): septic abortion - 'Perform uterine evacuation as soon as possible, irrespective of gestational age' and 'Administer antibiotherapy as soon as possible' (MSF 2019 ch. 2.1.3); postpartum suspected retained placenta - 'perform uterine evacuation after 24 to 48 hours of antibiotherapy', or immediately if unstable from haemorrhage or infection (MSF 11.4)."
+  ],
+  "seek_help": [
+   "Fever, belly pain, tender womb or foul discharge after abortion, miscarriage or birth can kill within days: give the first dose and get skilled help."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential obstetric and newborn care, 2019 ed., ch. 2.1.3 (septic abortion; p.30-31 - vetter A's fetch located it on p.31)",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-449-en.pdf",
+    "quote": "In the event of septic abortion (fever, abdominal pain, tender uterus, foul-smelling discharge): amoxicillin/clavulanic acid IV (dose expressed in amoxicillin): 1 g every 8 hours + gentamicin IM: 5 mg/kg once daily, or ampicillin IV: 2 g every 8 hours + metronidazole IV: 500 mg every 8 hours + gentamicin IM: 5 mg/kg once daily. Continue until the fever disappears (at least 48 hours), then change to amoxicillin/clavulanic acid PO to complete 5 days: Ratio 8:1: 3000 mg daily (= 2 tablets of 500/62.5 mg 3 times daily) or Ratio 7:1: 2625 mg daily (= 1 tablet of 875/125 mg 3 times daily); or amoxicillin PO 1 g 3 times daily + metronidazole PO 500 mg 3 times daily, 5 days. Infected perforated uterus or peritonitis: treat for 10 days. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary] (2019 PDF: amoxicillin + metronidazole oral step-down is 'to complete 5 days'; the PDF gives no set interval for antibiotics before evacuation)",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential obstetric and newborn care (online), 11.4 Postpartum complications (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/11-4-postpartum-complications-51418102.html",
+    "quote": "Endometritis/salpingitis: amoxicillin/clavulanic acid IV (dose expressed in amoxicillin): 1 g every 8 hours + gentamicin IM: 5 mg/kg once daily, or ampicillin IV: 2 g every 8 hours + metronidazole IV: 500 mg every 8 hours + gentamicin IM: 5 mg/kg once daily. Continue this treatment 48 hours after resolution of fever and other clinical signs. For early, minor forms (no fever, minor pain), outpatient treatment is possible with amoxicillin/clavulanic acid PO for 5 to 7 days: Ratio 8:1: 3000 mg daily (2 tablets of 500/62.5 mg 3 times daily); Ratio 7:1: 2625 mg daily (1 tablet of 875/125 mg 3 times daily). Retained placenta: amoxicillin PO: 1 g 3 times daily + metronidazole PO: 500 mg 3 times daily, 5 days. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary] (11.4: retained placenta = 'Antibiotherapy for 5 days' with amoxicillin/clavulanic acid PO (same 8:1/7:1 doses) OR amoxicillin + metronidazole PO)",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "pregnancy_only: the calculator gives this only with pregnant=True (pregnant or just given birth/aborted). min_age 12 is a writer choice (MSF gives no age).",
+   "Two MSF books = one source.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "amoxicillin_obstetric_infection_oral",
+  "name": "Amoxicillin",
+  "route": "oral",
+  "indication": "pelvic infection after abortion, miscarriage or birth (septic abortion; postpartum endometritis): by mouth with metronidazole (step-down, or retained placenta)",
+  "doses_per_day": [
+   3,
+   3
+  ],
+  "pregnancy_only": true
+ },
+ {
+  "alternative_names": [
+   "Flagyl"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "3 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "500 mg 3 times daily WITH amoxicillin 1 g 3 times daily, 5 days (MSF).",
+  "duration": "septic abortion: by mouth to complete 5 days after IV (10 days if perforated uterus/peritonitis); suspected retained placenta: 5 days",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Septic abortion: continue until fever gone at least 48 h, then by mouth to complete 5 days; perforated uterus or peritonitis: 10 days (MSF 2019). Endometritis: continue 48 h after fever and signs resolve (MSF 11.4).",
+   "Uterine evacuation, two different situations (MSF): septic abortion - 'Perform uterine evacuation as soon as possible, irrespective of gestational age' and 'Administer antibiotherapy as soon as possible' (MSF 2019 ch. 2.1.3); postpartum suspected retained placenta - 'perform uterine evacuation after 24 to 48 hours of antibiotherapy', or immediately if unstable from haemorrhage or infection (MSF 11.4)."
+  ],
+  "seek_help": [
+   "Fever, belly pain, tender womb or foul discharge after abortion, miscarriage or birth can kill within days: give the first dose and get skilled help."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential obstetric and newborn care, 2019 ed., ch. 2.1.3 (septic abortion; p.30-31 - vetter A's fetch located it on p.31)",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-449-en.pdf",
+    "quote": "In the event of septic abortion (fever, abdominal pain, tender uterus, foul-smelling discharge): amoxicillin/clavulanic acid IV (dose expressed in amoxicillin): 1 g every 8 hours + gentamicin IM: 5 mg/kg once daily, or ampicillin IV: 2 g every 8 hours + metronidazole IV: 500 mg every 8 hours + gentamicin IM: 5 mg/kg once daily. Continue until the fever disappears (at least 48 hours), then change to amoxicillin/clavulanic acid PO to complete 5 days: Ratio 8:1: 3000 mg daily (= 2 tablets of 500/62.5 mg 3 times daily) or Ratio 7:1: 2625 mg daily (= 1 tablet of 875/125 mg 3 times daily); or amoxicillin PO 1 g 3 times daily + metronidazole PO 500 mg 3 times daily, 5 days. Infected perforated uterus or peritonitis: treat for 10 days. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary] (2019 PDF: amoxicillin + metronidazole oral step-down is 'to complete 5 days'; the PDF gives no set interval for antibiotics before evacuation)",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "MSF Essential obstetric and newborn care (online), 11.4 Postpartum complications (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/11-4-postpartum-complications-51418102.html",
+    "quote": "Endometritis/salpingitis: amoxicillin/clavulanic acid IV (dose expressed in amoxicillin): 1 g every 8 hours + gentamicin IM: 5 mg/kg once daily, or ampicillin IV: 2 g every 8 hours + metronidazole IV: 500 mg every 8 hours + gentamicin IM: 5 mg/kg once daily. Continue this treatment 48 hours after resolution of fever and other clinical signs. For early, minor forms (no fever, minor pain), outpatient treatment is possible with amoxicillin/clavulanic acid PO for 5 to 7 days: Ratio 8:1: 3000 mg daily (2 tablets of 500/62.5 mg 3 times daily); Ratio 7:1: 2625 mg daily (1 tablet of 875/125 mg 3 times daily). Retained placenta: amoxicillin PO: 1 g 3 times daily + metronidazole PO: 500 mg 3 times daily, 5 days. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary] (11.4: retained placenta = 'Antibiotherapy for 5 days' with amoxicillin/clavulanic acid PO (same 8:1/7:1 doses) OR amoxicillin + metronidazole PO)",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "pregnancy_only: the calculator gives this only with pregnant=True (pregnant or just given birth/aborted). min_age 12 is a writer choice (MSF gives no age).",
+   "Two MSF books = one source.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "metronidazole_obstetric_infection_oral",
+  "name": "Metronidazole",
+  "route": "oral",
+  "indication": "pelvic infection after abortion, miscarriage or birth (septic abortion; postpartum endometritis): by mouth with amoxicillin (step-down, or retained placenta)",
+  "doses_per_day": [
+   3,
+   3
+  ],
+  "pregnancy_only": true
+ },
+ {
+  "alternative_names": [],
+  "dose_mg_per_kg": [
+   25,
+   25
+  ],
+  "frequency": "2 times daily",
+  "max_single_dose_mg": 1000,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "5 days",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Localised dental abscess: treatment is ONLY surgical (drain/extract) - no antibiotic (MSF). Antibiotic is for an abscess spreading into bone and tissue, AFTER drainage or extraction (start first if the procedure must wait).",
+   "Cervico-facial spread (swelling of face/neck with signs of septicaemia) is not treated with this oral course: MSF sends it to intensive care with high-dose antibiotics (see seek_help).",
+   "Check for improvement 'within 48 to 72 hours after the dental procedure'; if none: 'do not change antibiotic, but start a new procedure on the tooth' (MSF).",
+   "Penicillin allergy: no option on the MSF page (GAP)."
+  ],
+  "seek_help": [
+   "'Extremely serious cellulitis, with rapidly spreading cervical or facial tissue necrosis and signs of septicaemia': 'treatment in an intensive care unit', 'high dose antibiotic treatment' (MSF: see Necrotising infections of the skin and soft tissues) and extraction of the tooth (MSF)."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Dental infections (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/dental-infections-18482435.html",
+    "quote": "Dento-alveolar abscess (infection extending to adjacent structures): 'amoxicillin PO' 'Children: 25 mg/kg 2 times daily' 'Adults: 1 g 2 times daily'; 'antibiotic treatment for 5 days following the procedure'; localised abscess: 'Treatment is only surgical (the source of infection is inaccessible to antibiotics)'; no maximum, Ludwig angina or penicillin-allergy option printed. [vetter A re-read 2026-12-17; fetch-tool excerpt, stored copy Oct 2026]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Child 1 month to 17 years: max_age 17.99 / min_age 0.083 are writer choices (source says only 'children'/'adults'). A source age would settle it; a design of experiment would not help.",
+   "MSF gives no maximum on this page.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "WRITER ADAPTATION: the page prints no child maximum; max_single_dose_mg 1000 mg = the same page's ADULT dose, used as a cap so a heavy child never gets more than an adult. Vetters: keep, or replace with a printed maximum.",
+   "Vetter A 2026-12-17: seek_help replaced. Removed unsourced drafter wording: 'Swelling spreading to the neck or floor of the mouth, trouble swallowing or breathing: emergency - high-dose IV antibiotics and surgery (MSF).' (floor of mouth, swallowing/breathing, IV, surgery are not on the MSF page). Vetter B: source Ludwig angina / airway danger signs.",
+   "Vetter A 2026-12-17: Child cap: vetter A asked the page directly - 'Maximums: not printed'. The 1000 mg cap stays, labelled VETTER/DRAFTER ADAPTATION (= the same page's adult dose).",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "amoxicillin_dental_abscess",
+  "name": "Amoxicillin",
+  "route": "oral",
+  "indication": "dental abscess spreading into bone/tissue (dento-alveolar abscess), after drainage or extraction: child 1 month to 17 years",
+  "doses_per_day": [
+   2,
+   2
+  ]
+ },
+ {
+  "alternative_names": [],
+  "dose_mg_per_kg": null,
+  "frequency": "2 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 1000,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 1 g 2 times daily for 5 days (MSF).",
+  "duration": "5 days",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Localised dental abscess: treatment is ONLY surgical (drain/extract) - no antibiotic (MSF). Antibiotic is for an abscess spreading into bone and tissue, AFTER drainage or extraction (start first if the procedure must wait).",
+   "Cervico-facial spread (swelling of face/neck with signs of septicaemia) is not treated with this oral course: MSF sends it to intensive care with high-dose antibiotics (see seek_help).",
+   "Check for improvement 'within 48 to 72 hours after the dental procedure'; if none: 'do not change antibiotic, but start a new procedure on the tooth' (MSF).",
+   "Penicillin allergy: no option on the MSF page (GAP)."
+  ],
+  "seek_help": [
+   "'Extremely serious cellulitis, with rapidly spreading cervical or facial tissue necrosis and signs of septicaemia': 'treatment in an intensive care unit', 'high dose antibiotic treatment' (MSF: see Necrotising infections of the skin and soft tissues) and extraction of the tooth (MSF)."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Dental infections (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/dental-infections-18482435.html",
+    "quote": "Dento-alveolar abscess (infection extending to adjacent structures): 'amoxicillin PO' 'Children: 25 mg/kg 2 times daily' 'Adults: 1 g 2 times daily'; 'antibiotic treatment for 5 days following the procedure'; localised abscess: 'Treatment is only surgical (the source of infection is inaccessible to antibiotics)'; no maximum, Ludwig angina or penicillin-allergy option printed. [vetter A re-read 2026-12-17; fetch-tool excerpt, stored copy Oct 2026]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: seek_help replaced. Removed unsourced drafter wording: 'Swelling spreading to the neck or floor of the mouth, trouble swallowing or breathing: emergency - high-dose IV antibiotics and surgery (MSF).' (floor of mouth, swallowing/breathing, IV, surgery are not on the MSF page). Vetter B: source Ludwig angina / airway danger signs.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "amoxicillin_dental_abscess_adult",
+  "name": "Amoxicillin",
+  "route": "oral",
+  "indication": "dental abscess spreading into bone/tissue (dento-alveolar abscess), after drainage or extraction: adults",
+  "doses_per_day": [
+   2,
+   2
+  ]
+ },
+ {
+  "alternative_names": [
+   "Flagyl"
+  ],
+  "dose_mg_per_kg": [
+   7.5,
+   7.5
+  ],
+  "frequency": "every 12 hours (from 24 h after the day-1 dose)",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0,
+  "max_age_years": 0.0218,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": true,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "7 days",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Part of tetanus treatment with tetanus immune globulin (live tetanus_immune_globulin_treatment), wound care and spasm control. MSF: 'Clindamycin IV for 7 days is an alternative (for doses, see Periorbital and orbital cellulitis, Chapter 5)' - no clindamycin dose on the tetanus page.",
+   "An injection needs someone trained and sterile equipment; this is hospital-level care if at all possible.",
+   "Infuse over 30 minutes (60 minutes in newborns) (MSF).",
+   "Day 1: ONE dose of 15 mg/kg; after 24 hours start 7.5 mg/kg every 12 hours (MSF)."
+  ],
+  "seek_help": [
+   "Tetanus needs hospital/ICU-level care; spasms can stop breathing."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Tetanus (last updated Aug 2022)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/tetanus-16689919.html",
+    "quote": "metronidazole IV infusion (30 minutes; 60 minutes in neonates) for 7 days: Neonates 0 to 7 days: 15 mg/kg on D1 then, after 24 hours, 7.5 mg/kg every 12 hours; 8 days to < 1 month (< 2 kg): same doses; 8 days to < 1 month (>= 2 kg): 15 mg/kg every 12 hours; Children 1 month and over: 10 mg/kg every 8 hours (max. 1500 mg daily); Adults: 500 mg every 8 hours. Alternative: clindamycin IV 7 days. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary] (verbatim on re-read)",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "day-1 dose (MSF)",
+    "when": "first day only",
+    "dose_mg_per_kg": [
+     15,
+     15
+    ],
+    "frequency": "once",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "day 1",
+    "fixed_dose": null,
+    "source_url": "https://medicalguidelines.msf.org/en/viewport/CG/english/tetanus-16689919.html",
+    "quote": "15 mg/kg on D1 then, after 24 hours, 7.5 mg/kg every 12 hours [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "min_age_years": 0,
+    "max_age_years": 0.0218,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Newborn band edges 0.0218 (7 days) and 0.0829 (<1 month) copied from round 5a conventions.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "metronidazole_tetanus_newborn_0to7d",
+  "name": "Metronidazole",
+  "route": "IV",
+  "indication": "tetanus: newborn 0 to 7 days",
+  "doses_per_day": [
+   2,
+   2
+  ]
+ },
+ {
+  "alternative_names": [
+   "Flagyl"
+  ],
+  "dose_mg_per_kg": [
+   15,
+   15
+  ],
+  "frequency": "every 12 hours",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.0219,
+  "max_age_years": 0.0829,
+  "min_weight_kg": 2,
+  "max_weight_kg": null,
+  "newborn_ok": true,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "7 days",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Part of tetanus treatment with tetanus immune globulin (live tetanus_immune_globulin_treatment), wound care and spasm control. MSF: 'Clindamycin IV for 7 days is an alternative (for doses, see Periorbital and orbital cellulitis, Chapter 5)' - no clindamycin dose on the tetanus page.",
+   "An injection needs someone trained and sterile equipment; this is hospital-level care if at all possible.",
+   "Infuse over 30 minutes (60 minutes in newborns) (MSF)."
+  ],
+  "seek_help": [
+   "Tetanus needs hospital/ICU-level care; spasms can stop breathing."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Tetanus (last updated Aug 2022)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/tetanus-16689919.html",
+    "quote": "metronidazole IV infusion (30 minutes; 60 minutes in neonates) for 7 days: Neonates 0 to 7 days: 15 mg/kg on D1 then, after 24 hours, 7.5 mg/kg every 12 hours; 8 days to < 1 month (< 2 kg): same doses; 8 days to < 1 month (>= 2 kg): 15 mg/kg every 12 hours; Children 1 month and over: 10 mg/kg every 8 hours (max. 1500 mg daily); Adults: 500 mg every 8 hours. Alternative: clindamycin IV 7 days. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary] (verbatim on re-read)",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "under 2 kg (MSF)",
+    "when": "8 days to <1 month and under 2 kg: same as 0-7 days",
+    "dose_mg_per_kg": [
+     7.5,
+     7.5
+    ],
+    "frequency": "every 12 hours (after a 15 mg/kg day-1 dose)",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "7 days",
+    "fixed_dose": null,
+    "source_url": "https://medicalguidelines.msf.org/en/viewport/CG/english/tetanus-16689919.html",
+    "quote": "8 days to < 1 month (< 2 kg): same doses [as 0-7 days: 15 mg/kg on D1 then, after 24 hours, 7.5 mg/kg every 12 hours] [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "min_age_years": 0.0219,
+    "max_age_years": 0.0829,
+    "min_weight_kg": null,
+    "max_weight_kg": 2,
+    "covers_outside_main": true
+   }
+  ],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "metronidazole_tetanus_newborn_8to28d",
+  "name": "Metronidazole",
+  "route": "IV",
+  "indication": "tetanus: newborn 8 days to under 1 month",
+  "doses_per_day": [
+   2,
+   2
+  ]
+ },
+ {
+  "alternative_names": [
+   "Flagyl"
+  ],
+  "dose_mg_per_kg": [
+   10,
+   10
+  ],
+  "frequency": "every 8 hours",
+  "max_single_dose_mg": null,
+  "max_daily_mg": 1500,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "7 days",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Part of tetanus treatment with tetanus immune globulin (live tetanus_immune_globulin_treatment), wound care and spasm control. MSF: 'Clindamycin IV for 7 days is an alternative (for doses, see Periorbital and orbital cellulitis, Chapter 5)' - no clindamycin dose on the tetanus page.",
+   "An injection needs someone trained and sterile equipment; this is hospital-level care if at all possible.",
+   "Infuse over 30 minutes (60 minutes in newborns) (MSF)."
+  ],
+  "seek_help": [
+   "Tetanus needs hospital/ICU-level care; spasms can stop breathing."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Tetanus (last updated Aug 2022)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/tetanus-16689919.html",
+    "quote": "metronidazole IV infusion (30 minutes; 60 minutes in neonates) for 7 days: Neonates 0 to 7 days: 15 mg/kg on D1 then, after 24 hours, 7.5 mg/kg every 12 hours; 8 days to < 1 month (< 2 kg): same doses; 8 days to < 1 month (>= 2 kg): 15 mg/kg every 12 hours; Children 1 month and over: 10 mg/kg every 8 hours (max. 1500 mg daily); Adults: 500 mg every 8 hours. Alternative: clindamycin IV 7 days. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary] (verbatim on re-read)",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Child 1 month to 17 years: max_age 17.99 / min_age 0.083 are writer choices (source says only 'children'/'adults'). A source age would settle it; a design of experiment would not help.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "metronidazole_tetanus_child",
+  "name": "Metronidazole",
+  "route": "IV",
+  "indication": "tetanus: child 1 month to 17 years",
+  "doses_per_day": [
+   3,
+   3
+  ]
+ },
+ {
+  "alternative_names": [
+   "Flagyl"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "every 8 hours",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 500,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 500 mg IV every 8 hours for 7 days (MSF).",
+  "duration": "7 days",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Part of tetanus treatment with tetanus immune globulin (live tetanus_immune_globulin_treatment), wound care and spasm control. MSF: 'Clindamycin IV for 7 days is an alternative (for doses, see Periorbital and orbital cellulitis, Chapter 5)' - no clindamycin dose on the tetanus page.",
+   "An injection needs someone trained and sterile equipment; this is hospital-level care if at all possible.",
+   "Infuse over 30 minutes (60 minutes in newborns) (MSF)."
+  ],
+  "seek_help": [
+   "Tetanus needs hospital/ICU-level care; spasms can stop breathing."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Tetanus (last updated Aug 2022)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/tetanus-16689919.html",
+    "quote": "metronidazole IV infusion (30 minutes; 60 minutes in neonates) for 7 days: Neonates 0 to 7 days: 15 mg/kg on D1 then, after 24 hours, 7.5 mg/kg every 12 hours; 8 days to < 1 month (< 2 kg): same doses; 8 days to < 1 month (>= 2 kg): 15 mg/kg every 12 hours; Children 1 month and over: 10 mg/kg every 8 hours (max. 1500 mg daily); Adults: 500 mg every 8 hours. Alternative: clindamycin IV 7 days. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary] (verbatim on re-read)",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "metronidazole_tetanus_adult",
+  "name": "Metronidazole",
+  "route": "IV",
+  "indication": "tetanus: adults",
+  "doses_per_day": [
+   3,
+   3
+  ]
+ },
+ {
+  "alternative_names": [
+   "chloramphenicol"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "four times a day",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).",
+  "duration": "5 days",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Pad: double eye pad for 12-24 hours; it 'can be removed if this is uncomfortable' (sunglasses) (Moorfields).",
+   "Pain: 'Advise oral analgesia, ibuprofen based if able to tolerate' (Moorfields).",
+   "Before treating: look for a foreign body or corneal clouding with white light; evert the upper eyelid if any history of a foreign body (Moorfields).",
+   "'beware the possibility of a corneal ulcer in contact lens wearers, especially those who wear soft lenses' (Moorfields)."
+  ],
+  "seek_help": [
+   "'Watch out for signs of a corneal laceration such as a shallow AC [anterior chamber] or distorted pupil' - a cut through the eye needs skilled eye care (Moorfields; 'needs skilled eye care' is writer wording). Follow-up: 'Review as appropriate' (Moorfields)."
+  ],
+  "sources": [
+   {
+    "source": "Moorfields Eye Hospital NHS Foundation Trust, Corneal abrasions - health professionals (last updated Nov 2017)",
+    "url": "https://moorfields.nhs.uk/for-health-professionals/common-eye-condition-management/corneal-abrasions",
+    "quote": "'Instil chloramphenicol ointment 1% stat.' 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded.' 'Advise oral analgesia, ibuprofen based if able to tolerate.' Pad to 'remain on for 12 - 24 hours'. [vetter A re-read 2026-12-17, fetch-tool excerpt; page last updated Nov 2017]",
+    "tier": 2,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Age range not stated by the source; newborns refused by the default rule (writer choice).",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: Removed unsourced drafter seek_help: 'Pain or redness getting worse, a white spot on the cornea, worse vision, or a chemical or high-speed injury: get skilled eye care (writer adaptation - Moorfields only says 'Review as appropriate').'. Vetter B: source worsening-pain / white-spot / chemical / high-velocity red flags (e.g. NHS or AAO page).",
+   "Vetter A 2026-12-17: all sources re-opened (moorfields.nhs.uk); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "chloramphenicol_eye_corneal_abrasion",
+  "name": "chloramphenicol eye ointment",
+  "route": "eye (ointment)",
+  "indication": "scratched eye surface (corneal abrasion)"
+ },
+ {
+  "alternative_names": [
+   "Vermox"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "2 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.5,
+  "max_age_years": null,
+  "min_weight_kg": 10,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).",
+  "duration": "3 days",
+  "strengths": [],
+  "contraindications": [
+   "Pregnancy (CDC STH): 'Mebendazole is a pregnancy category C drug'; 'WHO allows use of mebendazole in the 2nd and 3rd trimesters of pregnancy.' CDC trichinellosis: 'Albendazole and mebendazole are not approved for use in pregnant women or children under the age of 2 years.'"
+  ],
+  "warnings": [
+   "'There are limited data in children under 2 years old' (CDC STH); CDC trichinellosis: not approved for children under 2. MSF uses it from over 6 months. Both shown.",
+   "A single dose is often insufficient for whipworm (MSF). CDC also gives 500 mg once for roundworm/hookworm (not whipworm) - alternative.",
+   "Pinworm: 100 mg single dose; 'A second dose may be given after 2 to 4 weeks' (MSF).",
+   "Breastfeeding: 'WHO classifies mebendazole as compatible with breastfeeding and allows its use in lactating women' (CDC)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Nematode infections (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/nematode-infections-16689807.html",
+    "quote": "Trichuriasis: albendazole PO for 3 days: 400 mg once daily children over 6 months and adults; 200 mg once daily children under 10 kg; or mebendazole PO 3 days as for ascariasis (100 mg 2 times daily; 50 mg 2 times daily children over 6 months under 10 kg). A single dose of albendazole or mebendazole is often insufficient. Enterobiasis: mebendazole single dose 100 mg (50 mg under 10 kg), repeat after 2-4 weeks. Trichinellosis 10 to 15 days: albendazole 5 mg/kg 2 times daily children over 2 years, 400 mg 2 times daily adults; or mebendazole 2.5 mg/kg 2 times daily children over 2 years, 200 mg 2 times daily adults; add prednisolone PO 0.5 to 1 mg/kg once daily for the duration of treatment. Strongyloidiasis: ivermectin 200 micrograms/kg single dose, children over 15 kg and adults. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "CDC Clinical Care of Soil-transmitted Helminths (June 2024)",
+    "url": "https://www.cdc.gov/sth/hcp/clinical-care/index.html",
+    "quote": "Whipworm: Albendazole: 400 mg orally once daily for 3 days. Take on an empty stomach. Mebendazole: 100 mg orally twice a day for 3 days. Ivermectin: 200 mcg/kg/day orally for 3 days. Take with water on an empty stomach. (Albendazole and ivermectin not FDA-approved for whipworm.) Ascariasis/hookworm: mebendazole 100 mg orally twice daily for 3 days or 500 mg orally once. Dosage guidelines are the same for adults and children. There are limited data in children under 2 years old (mebendazole). The safe use of ivermectin in children weighing less than 15 kg (33 lbs) is unclear. The safety of albendazole in children less than 6 years old is not certain. Pregnancy category C; WHO allows albendazole and mebendazole in 2nd and 3rd trimesters in mass campaigns and excludes pregnant women from ivermectin campaigns. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Dose agrees (MSF and CDC: 100 mg twice daily 3 days). Lower age: MSF 'over 6 months'; CDC 'limited data under 2 years' - MSF limit used, CDC caution shown."
+  ],
+  "status": "Verified",
+  "alternative_doses": [
+   {
+    "label": "500 mg single dose (CDC)",
+    "when": "roundworm or hookworm only (NOT whipworm)",
+    "dose_mg_per_kg": null,
+    "frequency": "once",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "500 mg once",
+    "source_url": "https://www.cdc.gov/sth/hcp/clinical-care/index.html",
+    "quote": "Ascariasis: 'Mebendazole: 100 mg orally twice daily for 3 days or 500 mg orally once' (CDC); hookworm uses the ascariasis doses (CDC) [vetter A re-read]",
+    "min_age_years": 0.5,
+    "max_age_years": null,
+    "min_weight_kg": 10,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   },
+   {
+    "label": "pinworm single dose (MSF)",
+    "when": "pinworm (enterobiasis)",
+    "dose_mg_per_kg": null,
+    "frequency": "once",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "100 mg once; a second dose may be given after 2 to 4 weeks",
+    "source_url": "https://medicalguidelines.msf.org/en/viewport/CG/english/nematode-infections-16689807.html",
+    "quote": "'mebendazole PO single dose' 'Children > 6 months and adults: 100 mg (50 mg in children > 6 months but < 10 kg)' 'A second dose may be given after 2 to 4 weeks.' [vetter A re-read, fetch-tool excerpt]",
+    "min_age_years": 0.5,
+    "max_age_years": null,
+    "min_weight_kg": 10,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "Verified: MSF + CDC agree on 100 mg x2 x3 days (two publishers).",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: Status Verified kept: dose, frequency and days read on two Tier 1 publishers (MSF + CDC), both re-opened. Lower age limit is MSF-only with CDC cautions shown; duration difference (trichinellosis) shown. Vetter B: confirm.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org, www.cdc.gov); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "mebendazole_worms",
+  "name": "Mebendazole",
+  "route": "oral",
+  "indication": "worms (whipworm; roundworm; hookworm), 3-day course: 10 kg and over (over 6 months)",
+  "doses_per_day": [
+   2,
+   2
+  ]
+ },
+ {
+  "alternative_names": [
+   "Vermox"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "2 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.5,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": 10,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "50 mg 2 times daily for 3 days (MSF, children over 6 months under 10 kg). Pinworm: 50 mg once.",
+  "duration": "3 days",
+  "strengths": [],
+  "contraindications": [
+   "Pregnancy (CDC STH): 'Mebendazole is a pregnancy category C drug'; 'WHO allows use of mebendazole in the 2nd and 3rd trimesters of pregnancy.' CDC trichinellosis: 'Albendazole and mebendazole are not approved for use in pregnant women or children under the age of 2 years.'"
+  ],
+  "warnings": [
+   "'There are limited data in children under 2 years old' (CDC STH); CDC trichinellosis: not approved for children under 2. MSF uses it from over 6 months. Both shown.",
+   "Breastfeeding: 'WHO classifies mebendazole as compatible with breastfeeding and allows its use in lactating women' (CDC).",
+   "MSF pinworm: 50 mg single dose under 10 kg; 'A second dose may be given after 2 to 4 weeks.'"
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Nematode infections (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/nematode-infections-16689807.html",
+    "quote": "Trichuriasis: albendazole PO for 3 days: 400 mg once daily children over 6 months and adults; 200 mg once daily children under 10 kg; or mebendazole PO 3 days as for ascariasis (100 mg 2 times daily; 50 mg 2 times daily children over 6 months under 10 kg). A single dose of albendazole or mebendazole is often insufficient. Enterobiasis: mebendazole single dose 100 mg (50 mg under 10 kg), repeat after 2-4 weeks. Trichinellosis 10 to 15 days: albendazole 5 mg/kg 2 times daily children over 2 years, 400 mg 2 times daily adults; or mebendazole 2.5 mg/kg 2 times daily children over 2 years, 200 mg 2 times daily adults; add prednisolone PO 0.5 to 1 mg/kg once daily for the duration of treatment. Strongyloidiasis: ivermectin 200 micrograms/kg single dose, children over 15 kg and adults. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "mebendazole_worms_under10kg",
+  "name": "Mebendazole",
+  "route": "oral",
+  "indication": "worms (whipworm; roundworm; hookworm), 3-day course: child over 6 months, under 10 kg",
+  "doses_per_day": [
+   2,
+   2
+  ]
+ },
+ {
+  "alternative_names": [
+   "Zentel",
+   "Eskazole"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.5,
+  "max_age_years": null,
+  "min_weight_kg": 10,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "400 mg once daily for 3 days (MSF; CDC - on an empty stomach).",
+  "duration": "3 days",
+  "strengths": [],
+  "contraindications": [
+   "Pregnancy (CDC STH): 'Albendazole is a pregnancy category C drug'; 'WHO allows use of albendazole in the 2nd and 3rd trimesters of pregnancy in these campaigns' [mass drug campaigns]. CDC trichinellosis: 'Albendazole and mebendazole are not approved for use in pregnant women or children under the age of 2 years.'"
+  ],
+  "warnings": [
+   "A single dose is often insufficient for whipworm (MSF) - this is a different use from the live single-dose albendazole_worms.",
+   "'The safety of albendazole in children less than 6 years old is not certain' (CDC; it has been used in children as young as one year); CDC trichinellosis: not approved for children under 2. MSF uses it from over 6 months. All shown.",
+   "CDC: take on an empty stomach.",
+   "Breastfeeding: 'Albendazole is minimally excreted in human milk' (CDC); CDC trichinellosis adds WHO says a single oral dose can be given to lactating women."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Nematode infections (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/nematode-infections-16689807.html",
+    "quote": "Trichuriasis: albendazole PO for 3 days: 400 mg once daily children over 6 months and adults; 200 mg once daily children under 10 kg; or mebendazole PO 3 days as for ascariasis (100 mg 2 times daily; 50 mg 2 times daily children over 6 months under 10 kg). A single dose of albendazole or mebendazole is often insufficient. Enterobiasis: mebendazole single dose 100 mg (50 mg under 10 kg), repeat after 2-4 weeks. Trichinellosis 10 to 15 days: albendazole 5 mg/kg 2 times daily children over 2 years, 400 mg 2 times daily adults; or mebendazole 2.5 mg/kg 2 times daily children over 2 years, 200 mg 2 times daily adults; add prednisolone PO 0.5 to 1 mg/kg once daily for the duration of treatment. Strongyloidiasis: ivermectin 200 micrograms/kg single dose, children over 15 kg and adults. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "CDC Clinical Care of Soil-transmitted Helminths (June 2024)",
+    "url": "https://www.cdc.gov/sth/hcp/clinical-care/index.html",
+    "quote": "Whipworm: Albendazole: 400 mg orally once daily for 3 days. Take on an empty stomach. Mebendazole: 100 mg orally twice a day for 3 days. Ivermectin: 200 mcg/kg/day orally for 3 days. Take with water on an empty stomach. (Albendazole and ivermectin not FDA-approved for whipworm.) Ascariasis/hookworm: mebendazole 100 mg orally twice daily for 3 days or 500 mg orally once. Dosage guidelines are the same for adults and children. There are limited data in children under 2 years old (mebendazole). The safe use of ivermectin in children weighing less than 15 kg (33 lbs) is unclear. The safety of albendazole in children less than 6 years old is not certain. Pregnancy category C; WHO allows albendazole and mebendazole in 2nd and 3rd trimesters in mass campaigns and excludes pregnant women from ivermectin campaigns. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Dose agrees (MSF and CDC 400 mg once daily 3 days). Age: MSF over 6 months; CDC 'safety in children less than 6 years old is not certain' - both shown."
+  ],
+  "status": "Verified",
+  "alternative_doses": [],
+  "field_notes": [
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: Status Verified kept: dose, frequency and days read on two Tier 1 publishers (MSF + CDC), both re-opened. Lower age limit is MSF-only with CDC cautions shown; duration difference (trichinellosis) shown. Vetter B: confirm.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org, www.cdc.gov); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "albendazole_whipworm",
+  "name": "Albendazole",
+  "route": "oral",
+  "indication": "whipworm (trichuriasis), 3-day course: 10 kg and over (over 6 months)",
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "alternative_names": [
+   "Zentel",
+   "Eskazole"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.5,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": 10,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "200 mg once daily for 3 days (MSF).",
+  "duration": "3 days",
+  "strengths": [],
+  "contraindications": [
+   "Pregnancy (CDC STH): 'Albendazole is a pregnancy category C drug'; 'WHO allows use of albendazole in the 2nd and 3rd trimesters of pregnancy in these campaigns' [mass drug campaigns]. CDC trichinellosis: 'Albendazole and mebendazole are not approved for use in pregnant women or children under the age of 2 years.'"
+  ],
+  "warnings": [
+   "Breastfeeding: 'Albendazole is minimally excreted in human milk' (CDC); CDC trichinellosis adds WHO says a single oral dose can be given to lactating women.",
+   "'The safety of albendazole in children less than 6 years old is not certain' (CDC STH); CDC: not approved for children under 2. MSF uses 200 mg once daily from over 6 months under 10 kg. All shown."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Nematode infections (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/nematode-infections-16689807.html",
+    "quote": "Trichuriasis: albendazole PO for 3 days: 400 mg once daily children over 6 months and adults; 200 mg once daily children under 10 kg; or mebendazole PO 3 days as for ascariasis (100 mg 2 times daily; 50 mg 2 times daily children over 6 months under 10 kg). A single dose of albendazole or mebendazole is often insufficient. Enterobiasis: mebendazole single dose 100 mg (50 mg under 10 kg), repeat after 2-4 weeks. Trichinellosis 10 to 15 days: albendazole 5 mg/kg 2 times daily children over 2 years, 400 mg 2 times daily adults; or mebendazole 2.5 mg/kg 2 times daily children over 2 years, 200 mg 2 times daily adults; add prednisolone PO 0.5 to 1 mg/kg once daily for the duration of treatment. Strongyloidiasis: ivermectin 200 micrograms/kg single dose, children over 15 kg and adults. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "albendazole_whipworm_under10kg",
+  "name": "Albendazole",
+  "route": "oral",
+  "indication": "whipworm (trichuriasis), 3-day course: child over 6 months, under 10 kg",
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "alternative_names": [
+   "Stromectol"
+  ],
+  "dose_mg_per_kg": [
+   0.2,
+   0.2
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": 15,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "3 days",
+  "strengths": [],
+  "contraindications": [
+   "Pregnancy (CDC): 'Ivermectin is a pregnancy category C drug.' 'The World Health Organization (WHO) excludes pregnant women from mass drug administration campaigns that use ivermectin.' 'Prescribe ivermectin only if the potential benefits in the woman justify the potential risks to the fetus.'"
+  ],
+  "warnings": [
+   "Take with water on an empty stomach (CDC). Not FDA-approved for whipworm (CDC).",
+   "The ivermectin + albendazole COMBINATION for whipworm is not on any opened page (GAP); this is ivermectin alone (CDC).",
+   "Breastfeeding (CDC): 'Ivermectin is excreted in low concentrations in human milk'; treat breastfeeding women only when the risks of disease progression in the untreated mother outweigh the risks to the infant.",
+   "Children: 'The safe use of ivermectin in children weighing less than 15 kg (33 lbs) is unclear' (CDC); 'According to the WHO guidelines for mass drug administration campaigns, ivermectin can safely treat children at least 90 cm (35 in) tall' (CDC). Both shown; min_weight 15 kg follows the first."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "CDC Clinical Care of Soil-transmitted Helminths (June 2024)",
+    "url": "https://www.cdc.gov/sth/hcp/clinical-care/index.html",
+    "quote": "Whipworm: Albendazole: 400 mg orally once daily for 3 days. Take on an empty stomach. Mebendazole: 100 mg orally twice a day for 3 days. Ivermectin: 200 mcg/kg/day orally for 3 days. Take with water on an empty stomach. (Albendazole and ivermectin not FDA-approved for whipworm.) Ascariasis/hookworm: mebendazole 100 mg orally twice daily for 3 days or 500 mg orally once. Dosage guidelines are the same for adults and children. There are limited data in children under 2 years old (mebendazole). The safe use of ivermectin in children weighing less than 15 kg (33 lbs) is unclear. The safety of albendazole in children less than 6 years old is not certain. Pregnancy category C; WHO allows albendazole and mebendazole in 2nd and 3rd trimesters in mass campaigns and excludes pregnant women from ivermectin campaigns. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "0.2 mg/kg = 200 mcg/kg (unit conversion). min_weight 15 from CDC 'safe use ... less than 15 kg is unclear'.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (www.cdc.gov); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "ivermectin_whipworm",
+  "name": "Ivermectin",
+  "route": "oral",
+  "indication": "whipworm (trichuriasis), 3-day course: 15 kg and over",
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "alternative_names": [
+   "Zentel",
+   "Eskazole"
+  ],
+  "dose_mg_per_kg": [
+   5,
+   5
+  ],
+  "frequency": "2 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 2,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "10 to 15 days (MSF)",
+  "strengths": [],
+  "contraindications": [
+   "Pregnancy (CDC STH): 'Albendazole is a pregnancy category C drug'; 'WHO allows use of albendazole in the 2nd and 3rd trimesters of pregnancy in these campaigns' [mass drug campaigns]. CDC trichinellosis: 'Albendazole and mebendazole are not approved for use in pregnant women or children under the age of 2 years.'"
+  ],
+  "warnings": [
+   "MSF: add prednisolone 0.5-1 mg/kg once daily for the whole course (prednisolone_trichinellosis). CDC: steroids 'sometimes required in more severe cases'.",
+   "Long courses: blood counts for bone-marrow suppression (CDC) - not possible off-grid; watch for infection, bleeding, pallor.",
+   "Breastfeeding: 'Albendazole is minimally excreted in human milk' (CDC); CDC trichinellosis adds WHO says a single oral dose can be given to lactating women.",
+   "'The safety of albendazole in children less than 6 years old is not certain' (CDC). MSF gives it to children over 2."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Nematode infections (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/nematode-infections-16689807.html",
+    "quote": "'albendazole PO for 10 to 15 days Children > 2 years: 5 mg/kg 2 times daily Adults: 400 mg 2 times daily' 'or mebendazole PO for 10 to 15 days Children > 2 years: 2.5 mg/kg 2 times daily Adults: 200 mg 2 times daily' 'plus, regardless of which anti- helminthic is chosen: prednisolone PO 0.5 to 1 mg/kg once daily for the duration of treatment' [vetter A re-read, fetch-tool excerpt]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "CDC Clinical Care of Trichinellosis (Mar 2024)",
+    "url": "https://www.cdc.gov/trichinellosis/hcp/clinical-care/",
+    "quote": "'Adult and pediatric dose: 400 mg twice a day by mouth for 8 - 14 days' (CDC trichinellosis table, verbatim on vetter A re-read); 'In addition to antiparasitic medication, treatment with steroids is sometimes required in more severe cases.'",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use, same quantity (mg per dose): MSF 5 mg/kg twice daily for children over 2 is lower (stricter) than CDC's 400 mg twice daily for all ages - MSF main, CDC shown. Duration MSF 10-15 days vs CDC 8-14 days.",
+   "Vetter A 2026-12-17: SAME USE confirmed - CDC's table row is trichinellosis 'Adult and pediatric dose'; MSF's row is trichinellosis 'Children > 2 years'. Same quantity (mg per dose). MSF stays main as stricter; CDC shown."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "CDC adult and pediatric dose",
+    "when": "same use; CDC gives one dose for adults and children",
+    "dose_mg_per_kg": null,
+    "frequency": "twice a day",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "8 to 14 days",
+    "fixed_dose": "400 mg twice a day for 8-14 days",
+    "source_url": "https://www.cdc.gov/trichinellosis/hcp/clinical-care/",
+    "quote": "'Adult and pediatric dose: 400 mg twice a day by mouth for 8 - 14 days' (CDC trichinellosis table, verbatim on vetter A re-read)",
+    "min_age_years": 2,
+    "max_age_years": 17.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "Provisional: the two sources disagree for children. Both opened.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org, www.cdc.gov); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "albendazole_trichinellosis",
+  "name": "Albendazole",
+  "route": "oral",
+  "indication": "trichinellosis (trichinosis; from undercooked pork, bear or wild game): child 2 to 17 years",
+  "doses_per_day": [
+   2,
+   2
+  ]
+ },
+ {
+  "alternative_names": [
+   "Zentel",
+   "Eskazole"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "2 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 400,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 400 mg 2 times daily; MSF 10 to 15 days, CDC 8 to 14 days.",
+  "duration": "MSF 10-15 days; CDC 8-14 days",
+  "strengths": [],
+  "contraindications": [
+   "Pregnancy (CDC STH): 'Albendazole is a pregnancy category C drug'; 'WHO allows use of albendazole in the 2nd and 3rd trimesters of pregnancy in these campaigns' [mass drug campaigns]. CDC trichinellosis: 'Albendazole and mebendazole are not approved for use in pregnant women or children under the age of 2 years.'"
+  ],
+  "warnings": [
+   "MSF: add prednisolone 0.5-1 mg/kg once daily for the whole course (prednisolone_trichinellosis). CDC: steroids 'sometimes required in more severe cases'.",
+   "Long courses: blood counts for bone-marrow suppression (CDC) - not possible off-grid; watch for infection, bleeding, pallor.",
+   "Breastfeeding: 'Albendazole is minimally excreted in human milk' (CDC); CDC trichinellosis adds WHO says a single oral dose can be given to lactating women."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Nematode infections (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/nematode-infections-16689807.html",
+    "quote": "'albendazole PO for 10 to 15 days Children > 2 years: 5 mg/kg 2 times daily Adults: 400 mg 2 times daily' 'or mebendazole PO for 10 to 15 days Children > 2 years: 2.5 mg/kg 2 times daily Adults: 200 mg 2 times daily' 'plus, regardless of which anti- helminthic is chosen: prednisolone PO 0.5 to 1 mg/kg once daily for the duration of treatment' [vetter A re-read, fetch-tool excerpt]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "CDC Clinical Care of Trichinellosis (Mar 2024)",
+    "url": "https://www.cdc.gov/trichinellosis/hcp/clinical-care/",
+    "quote": "'Adult and pediatric dose: 400 mg twice a day by mouth for 8 - 14 days' (CDC trichinellosis table, verbatim on vetter A re-read); 'In addition to antiparasitic medication, treatment with steroids is sometimes required in more severe cases.'",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Dose agrees (400 mg twice daily). Duration differs: MSF 10-15 days, CDC 8-14 days - both shown."
+  ],
+  "status": "Verified",
+  "alternative_doses": [],
+  "field_notes": [
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: Status Verified kept: dose, frequency and days read on two Tier 1 publishers (MSF + CDC), both re-opened. Lower age limit is MSF-only with CDC cautions shown; duration difference (trichinellosis) shown. Vetter B: confirm.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org, www.cdc.gov); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "albendazole_trichinellosis_adult",
+  "name": "Albendazole",
+  "route": "oral",
+  "indication": "trichinellosis (trichinosis; from undercooked pork, bear or wild game): adults",
+  "doses_per_day": [
+   2,
+   2
+  ]
+ },
+ {
+  "alternative_names": [
+   "Vermox"
+  ],
+  "dose_mg_per_kg": [
+   2.5,
+   2.5
+  ],
+  "frequency": "2 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 2,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "10 to 15 days (MSF)",
+  "strengths": [],
+  "contraindications": [
+   "Pregnancy (CDC STH): 'Mebendazole is a pregnancy category C drug'; 'WHO allows use of mebendazole in the 2nd and 3rd trimesters of pregnancy.' CDC trichinellosis: 'Albendazole and mebendazole are not approved for use in pregnant women or children under the age of 2 years.'"
+  ],
+  "warnings": [
+   "MSF: add prednisolone 0.5-1 mg/kg once daily for the whole course (prednisolone_trichinellosis). CDC: steroids 'sometimes required in more severe cases'.",
+   "Long courses: blood counts for bone-marrow suppression (CDC) - not possible off-grid; watch for infection, bleeding, pallor.",
+   "Breastfeeding: 'WHO classifies mebendazole as compatible with breastfeeding and allows its use in lactating women' (CDC).",
+   "'There are limited data in children under 2 years old' (CDC). MSF gives it to children over 2."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Nematode infections (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/nematode-infections-16689807.html",
+    "quote": "'albendazole PO for 10 to 15 days Children > 2 years: 5 mg/kg 2 times daily Adults: 400 mg 2 times daily' 'or mebendazole PO for 10 to 15 days Children > 2 years: 2.5 mg/kg 2 times daily Adults: 200 mg 2 times daily' 'plus, regardless of which anti- helminthic is chosen: prednisolone PO 0.5 to 1 mg/kg once daily for the duration of treatment' [vetter A re-read, fetch-tool excerpt]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "CDC Clinical Care of Trichinellosis (Mar 2024)",
+    "url": "https://www.cdc.gov/trichinellosis/hcp/clinical-care/",
+    "quote": "'Adult and pediatric dose: 200 - 400 mg three times a day by mouth for 3 days, then 400 - 500 mg' three times a day for 10 days (CDC trichinellosis table; vetter A re-read, quote cut at the tool's 125-character limit); 'In addition to antiparasitic medication, treatment with steroids is sometimes required in more severe cases.'",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use: MSF 2.5 mg/kg twice daily (children over 2) is far lower than CDC 200-500 mg three times daily - MSF main as stricter; CDC shown.",
+   "Vetter A 2026-12-17: SAME USE confirmed - CDC's table row is trichinellosis 'Adult and pediatric dose'; MSF's row is trichinellosis 'Children > 2 years'. Same quantity (mg per dose). MSF stays main as stricter; CDC shown."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "CDC adult and pediatric dose",
+    "when": "same use",
+    "dose_mg_per_kg": null,
+    "frequency": "three times a day",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "13 days",
+    "fixed_dose": "200-400 mg three times a day for 3 days, then 400-500 mg three times a day for 10 days",
+    "source_url": "https://www.cdc.gov/trichinellosis/hcp/clinical-care/",
+    "quote": "'Adult and pediatric dose: 200 - 400 mg three times a day by mouth for 3 days, then 400 - 500 mg' three times a day for 10 days (CDC trichinellosis table; vetter A re-read, quote cut at the tool's 125-character limit)",
+    "min_age_years": 2,
+    "max_age_years": 17.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org, www.cdc.gov); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "mebendazole_trichinellosis",
+  "name": "Mebendazole",
+  "route": "oral",
+  "indication": "trichinellosis (trichinosis): child 2 to 17 years",
+  "doses_per_day": [
+   2,
+   2
+  ]
+ },
+ {
+  "alternative_names": [
+   "Vermox"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "2 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 200,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 200 mg 2 times daily for 10 to 15 days (MSF).",
+  "duration": "10 to 15 days",
+  "strengths": [],
+  "contraindications": [
+   "Pregnancy (CDC STH): 'Mebendazole is a pregnancy category C drug'; 'WHO allows use of mebendazole in the 2nd and 3rd trimesters of pregnancy.' CDC trichinellosis: 'Albendazole and mebendazole are not approved for use in pregnant women or children under the age of 2 years.'"
+  ],
+  "warnings": [
+   "MSF: add prednisolone 0.5-1 mg/kg once daily for the whole course (prednisolone_trichinellosis). CDC: steroids 'sometimes required in more severe cases'.",
+   "Long courses: blood counts for bone-marrow suppression (CDC) - not possible off-grid; watch for infection, bleeding, pallor.",
+   "Breastfeeding: 'WHO classifies mebendazole as compatible with breastfeeding and allows its use in lactating women' (CDC)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Nematode infections (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/nematode-infections-16689807.html",
+    "quote": "'albendazole PO for 10 to 15 days Children > 2 years: 5 mg/kg 2 times daily Adults: 400 mg 2 times daily' 'or mebendazole PO for 10 to 15 days Children > 2 years: 2.5 mg/kg 2 times daily Adults: 200 mg 2 times daily' 'plus, regardless of which anti- helminthic is chosen: prednisolone PO 0.5 to 1 mg/kg once daily for the duration of treatment' [vetter A re-read, fetch-tool excerpt]",
+    "tier": 1,
+    "date": "2026-12-17"
+   },
+   {
+    "source": "CDC Clinical Care of Trichinellosis (Mar 2024)",
+    "url": "https://www.cdc.gov/trichinellosis/hcp/clinical-care/",
+    "quote": "'Adult and pediatric dose: 200 - 400 mg three times a day by mouth for 3 days, then 400 - 500 mg' three times a day for 10 days (CDC trichinellosis table; vetter A re-read, quote cut at the tool's 125-character limit); 'In addition to antiparasitic medication, treatment with steroids is sometimes required in more severe cases.'",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [
+   "Same use, same quantity: MSF 200 mg twice daily vs CDC 200-400 mg three times daily for 3 days then 400-500 mg three times daily for 10 days. MSF is stricter and main; CDC shown."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "CDC dose",
+    "when": "same use",
+    "dose_mg_per_kg": null,
+    "frequency": "three times a day",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "13 days",
+    "fixed_dose": "200-400 mg three times a day for 3 days, then 400-500 mg three times a day for 10 days",
+    "source_url": "https://www.cdc.gov/trichinellosis/hcp/clinical-care/",
+    "quote": "'Adult and pediatric dose: 200 - 400 mg three times a day by mouth for 3 days, then 400 - 500 mg' three times a day for 10 days (CDC trichinellosis table; vetter A re-read, quote cut at the tool's 125-character limit)",
+    "min_age_years": 18,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org, www.cdc.gov); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "mebendazole_trichinellosis_adult",
+  "name": "Mebendazole",
+  "route": "oral",
+  "indication": "trichinellosis (trichinosis): adults",
+  "doses_per_day": [
+   2,
+   2
+  ]
+ },
+ {
+  "alternative_names": [
+   "prednisone"
+  ],
+  "dose_mg_per_kg": [
+   0.5,
+   1
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 2,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "for the whole anthelmintic course (10 to 15 days) (MSF)",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Given WITH the worm medicine, never alone (MSF).",
+   "CDC prints no steroid dose ('sometimes required in more severe cases')."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Nematode infections (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/nematode-infections-16689807.html",
+    "quote": "'albendazole PO for 10 to 15 days Children > 2 years: 5 mg/kg 2 times daily Adults: 400 mg 2 times daily' 'or mebendazole PO for 10 to 15 days Children > 2 years: 2.5 mg/kg 2 times daily Adults: 200 mg 2 times daily' 'plus, regardless of which anti- helminthic is chosen: prednisolone PO 0.5 to 1 mg/kg once daily for the duration of treatment' [vetter A re-read, fetch-tool excerpt]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "MSF gives no maximum mg for this use; none entered.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "prednisolone_trichinellosis",
+  "name": "prednisolone",
+  "route": "oral",
+  "indication": "trichinellosis (trichinosis), with albendazole or mebendazole: child over 2 years and adults",
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "alternative_names": [
+   "Bactroban"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "3 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).",
+  "duration": "7 days",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Mupirocin is for localised non-bullous impetigo: 'max. 5 lesions in a single skin area' (MSF). 'Reassess after 3 days. If there is no response, switch to oral antibiotic therapy' (MSF).",
+   "Oral antibiotics instead for: more than 5 lesions or more than one skin area, bullous impetigo, ecthyma, impetigo with abscess, immunocompromised patients, or failed topical treatment (MSF) - live cefalexin_skin, cloxacillin_impetigo.",
+   "Newborns: 'in newborns with lesions located around the umbilicus, administer cloxacillin IV' (MSF)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Impetigo (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/impetigo-16689666.html",
+    "quote": "'2% mupirocin ointment: one application 3 times daily for 7 days.' 'Reassess after 3 days.' 'If there is no response, switch to oral antibiotic therapy' [vetter A re-read, fetch-tool excerpt]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "No age limit stated by MSF; newborns refused by the default rule (writer choice).",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "mupirocin_impetigo",
+  "name": "Mupirocin",
+  "route": "topical (skin)",
+  "indication": "impetigo (crusted skin sores), few lesions"
+ },
+ {
+  "alternative_names": [],
+  "dose_mg_per_kg": null,
+  "frequency": "2 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).",
+  "duration": "2 to 4 weeks",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Scalp ringworm needs oral treatment too (griseofulvin or itraconazole), except in pregnancy/breastfeeding where cream is used until oral treatment is possible (MSF)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Superficial fungal infections (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/superficial-fungal-infections-16689659.html",
+    "quote": "miconazole 2% cream, one application 2 times daily for 2 to 4 weeks (skin folds); body ringworm 2 to 4 weeks or for 2 weeks after clinical resolution; scalp local 2 times daily 2 weeks or longer. Scalp ringworm: griseofulvin PO for 6 weeks minimum (up to 8 to 12 weeks): children 1 to 12 years: 10 to 20 mg/kg once daily (max. 500 mg daily); children 12 and older and adults: 500 mg to 1 g once daily, depending on severity. Itraconazole: children 3 to 5 mg/kg once daily for 4 to 6 weeks (max. 200 mg daily); adults 200 mg once daily for 2 to 4 weeks. Pregnancy and breastfeeding: oral antifungals are contraindicated; use topical treatment. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "clotrimazole_skin (live) is for the same use from other sources.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "miconazole_skin",
+  "name": "Miconazole",
+  "route": "topical (skin)",
+  "indication": "fungal skin infection (ringworm; skin-fold candidiasis)"
+ },
+ {
+  "alternative_names": [],
+  "dose_mg_per_kg": [
+   10,
+   20
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": 500,
+  "max_daily_mg": 500,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 1,
+  "max_age_years": 11.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "6 weeks minimum (up to 8 to 12 weeks)",
+  "strengths": [],
+  "contraindications": [
+   "Pregnancy and breastfeeding: 'In pregnant lactating/breastfeeding women: oral antifungals are contraindicated' (MSF, verbatim); apply a topical treatment (miconazole 2% cream or Whitfield's ointment) to limit spread until oral treatment is possible."
+  ],
+  "warnings": [],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Superficial fungal infections (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/superficial-fungal-infections-16689659.html",
+    "quote": "miconazole 2% cream, one application 2 times daily for 2 to 4 weeks (skin folds); body ringworm 2 to 4 weeks or for 2 weeks after clinical resolution; scalp local 2 times daily 2 weeks or longer. Scalp ringworm: griseofulvin PO for 6 weeks minimum (up to 8 to 12 weeks): children 1 to 12 years: 10 to 20 mg/kg once daily (max. 500 mg daily); children 12 and older and adults: 500 mg to 1 g once daily, depending on severity. Itraconazole: children 3 to 5 mg/kg once daily for 4 to 6 weeks (max. 200 mg daily); adults 200 mg once daily for 2 to 4 weeks. Pregnancy and breastfeeding: oral antifungals are contraindicated; use topical treatment. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "MSF band '1 to 12 years' and '12 and older' overlap at 12; split at 12 (writer choice).",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "griseofulvin_scalp_ringworm",
+  "name": "Griseofulvin",
+  "route": "oral",
+  "indication": "scalp ringworm (tinea capitis): child 1 to 11 years",
+  "doses_per_day": [
+   1,
+   1
+  ],
+  "avoid_in_pregnancy": true
+ },
+ {
+  "alternative_names": [],
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 12,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "500 mg to 1 g once daily, depending on severity, for 6 weeks minimum (up to 8 to 12 weeks) (MSF).",
+  "duration": "6 weeks minimum (up to 8 to 12 weeks)",
+  "strengths": [],
+  "contraindications": [
+   "Pregnancy and breastfeeding: 'In pregnant lactating/breastfeeding women: oral antifungals are contraindicated' (MSF, verbatim); apply a topical treatment (miconazole 2% cream or Whitfield's ointment) to limit spread until oral treatment is possible."
+  ],
+  "warnings": [],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Superficial fungal infections (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/superficial-fungal-infections-16689659.html",
+    "quote": "miconazole 2% cream, one application 2 times daily for 2 to 4 weeks (skin folds); body ringworm 2 to 4 weeks or for 2 weeks after clinical resolution; scalp local 2 times daily 2 weeks or longer. Scalp ringworm: griseofulvin PO for 6 weeks minimum (up to 8 to 12 weeks): children 1 to 12 years: 10 to 20 mg/kg once daily (max. 500 mg daily); children 12 and older and adults: 500 mg to 1 g once daily, depending on severity. Itraconazole: children 3 to 5 mg/kg once daily for 4 to 6 weeks (max. 200 mg daily); adults 200 mg once daily for 2 to 4 weeks. Pregnancy and breastfeeding: oral antifungals are contraindicated; use topical treatment. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "griseofulvin_scalp_ringworm_12plus",
+  "name": "Griseofulvin",
+  "route": "oral",
+  "indication": "scalp ringworm (tinea capitis): 12 years and over and adults",
+  "doses_per_day": [
+   1,
+   1
+  ],
+  "avoid_in_pregnancy": true
+ },
+ {
+  "alternative_names": [],
+  "dose_mg_per_kg": [
+   3,
+   5
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": 200,
+  "max_daily_mg": 200,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 1,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "4 to 6 weeks",
+  "strengths": [],
+  "contraindications": [
+   "Pregnancy and breastfeeding: 'In pregnant lactating/breastfeeding women: oral antifungals are contraindicated' (MSF, verbatim); apply a topical treatment (miconazole 2% cream or Whitfield's ointment) to limit spread until oral treatment is possible."
+  ],
+  "warnings": [],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Superficial fungal infections (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/superficial-fungal-infections-16689659.html",
+    "quote": "miconazole 2% cream, one application 2 times daily for 2 to 4 weeks (skin folds); body ringworm 2 to 4 weeks or for 2 weeks after clinical resolution; scalp local 2 times daily 2 weeks or longer. Scalp ringworm: griseofulvin PO for 6 weeks minimum (up to 8 to 12 weeks): children 1 to 12 years: 10 to 20 mg/kg once daily (max. 500 mg daily); children 12 and older and adults: 500 mg to 1 g once daily, depending on severity. Itraconazole: children 3 to 5 mg/kg once daily for 4 to 6 weeks (max. 200 mg daily); adults 200 mg once daily for 2 to 4 weeks. Pregnancy and breastfeeding: oral antifungals are contraindicated; use topical treatment. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "MSF gives no child age range for itraconazole; min_age 1 copied from the griseofulvin band and max 17.99 are writer choices.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "itraconazole_scalp_ringworm",
+  "name": "Itraconazole",
+  "route": "oral",
+  "indication": "scalp ringworm (tinea capitis): child",
+  "doses_per_day": [
+   1,
+   1
+  ],
+  "avoid_in_pregnancy": true
+ },
+ {
+  "alternative_names": [],
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 200,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 200 mg once daily for 2 to 4 weeks (MSF).",
+  "duration": "2 to 4 weeks",
+  "strengths": [],
+  "contraindications": [
+   "Pregnancy and breastfeeding: 'In pregnant lactating/breastfeeding women: oral antifungals are contraindicated' (MSF, verbatim); apply a topical treatment (miconazole 2% cream or Whitfield's ointment) to limit spread until oral treatment is possible."
+  ],
+  "warnings": [],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Superficial fungal infections (page undated, (c) 2026)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/superficial-fungal-infections-16689659.html",
+    "quote": "miconazole 2% cream, one application 2 times daily for 2 to 4 weeks (skin folds); body ringworm 2 to 4 weeks or for 2 weeks after clinical resolution; scalp local 2 times daily 2 weeks or longer. Scalp ringworm: griseofulvin PO for 6 weeks minimum (up to 8 to 12 weeks): children 1 to 12 years: 10 to 20 mg/kg once daily (max. 500 mg daily); children 12 and older and adults: 500 mg to 1 g once daily, depending on severity. Itraconazole: children 3 to 5 mg/kg once daily for 4 to 6 weeks (max. 200 mg daily); adults 200 mg once daily for 2 to 4 weeks. Pregnancy and breastfeeding: oral antifungals are contraindicated; use topical treatment. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "itraconazole_scalp_ringworm_adult",
+  "name": "Itraconazole",
+  "route": "oral",
+  "indication": "scalp ringworm (tinea capitis): adults",
+  "doses_per_day": [
+   1,
+   1
+  ],
+  "avoid_in_pregnancy": true
+ },
+ {
+  "alternative_names": [
+   "Zithromax"
+  ],
+  "dose_mg_per_kg": [
+   10,
+   10
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": 500,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "3 days: 10 mg/kg (max 500 mg) day 1, then 5 mg/kg (max 250 mg) days 2 and 3",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "MSF lists doxycycline first for the mild form: PO 7 days, 'Children under 45 kg: 2 to 2.2 mg/kg (max. 100 mg) 2 times daily', 'Children 45 kg and over and adults: 100 mg 2 times daily' (MSF leptospirosis page; no doxycycline_leptospirosis entry yet - live doxycycline_general covers leptospirosis from age 8). Azithromycin: 'particularly in pregnant women'; amoxicillin: 'if not available'.",
+   "'It is recommended to monitor the patient for 2 hours after the first dose of antibiotic' (MSF; Jarisch-Herxheimer reaction).",
+   "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain.",
+   "Main dose is DAY 1. Days 2-3: 5 mg/kg (max 250 mg) - alternative."
+  ],
+  "seek_help": [
+   "Severe form - jaundice, 'widespread haemorrhages (purpura, ecchymoses, epistaxis, haemoptysis, etc.)', 'renal disorders (oliguria or polyuria)', 'pulmonary signs (chest pain)' - is treated as an inpatient with IV ceftriaxone or benzylpenicillin (MSF)."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Leptospirosis (last updated Oct 2022)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/leptospirosis-16689941.html",
+    "quote": "Mild form: doxycycline 7 days (children < 45 kg 2-2.2 mg/kg max 100 mg 2 times daily; adults 100 mg 2 times daily). Alternative, particularly in pregnant women: azithromycin PO 3 days: children 10 mg/kg (max. 500 mg) D1 then 5 mg/kg (max. 250 mg) D2 and D3; adults 1 g D1 then 500 mg D2 and D3. If not available: amoxicillin PO 7 days: children 25 mg/kg (max. 1 g) 2 times daily; adults 1 g 2 times daily. Severe form: ceftriaxone IV 7 days once daily: children 80 to 100 mg/kg (max. 2 g); adults 2 g. Or benzylpenicillin IV 7 days: children 50 000 IU (30 mg)/kg (max. 2 MIU or 1200 mg) every 6 hours; adults 1 to 2 MIU (600 to 1200 mg) every 6 hours. Aspirin contraindicated. Watch for Jarisch-Herxheimer reaction 2 hours after first dose. No antibiotic prophylaxis listed. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "days 2 and 3 (MSF)",
+    "when": "after day 1",
+    "dose_mg_per_kg": [
+     5,
+     5
+    ],
+    "frequency": "once daily",
+    "max_single_dose_mg": 250,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "days 2 and 3",
+    "fixed_dose": null,
+    "source_url": "https://medicalguidelines.msf.org/en/viewport/CG/english/leptospirosis-16689941.html",
+    "quote": "'10 mg/kg (max. 500 mg) on D1 then 5 mg/kg (max. 250 mg) once daily on D2 and D3' (MSF) [vetter A re-read]",
+    "min_age_years": 0.083,
+    "max_age_years": 17.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Child 1 month to 17 years: max_age 17.99 / min_age 0.083 are writer choices (source says only 'children'/'adults'). A source age would settle it; a design of experiment would not help.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: J-H symptom list 'fever, chills, low blood pressure' and 'breathing trouble' were drafter wording not re-read on the page - removed; MSF severe-form signs quoted instead.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "azithromycin_leptospirosis",
+  "name": "Azithromycin",
+  "route": "oral",
+  "indication": "leptospirosis, mild (MSF: 'particularly in pregnant women'): child 1 month to 17 years",
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "alternative_names": [
+   "Zithromax"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 1000,
+  "adult_dose": null,
+  "fixed_dose": "Adults (MSF: particularly pregnant women): 1 g on day 1, then 500 mg once daily on days 2 and 3.",
+  "duration": "3 days",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "MSF lists doxycycline first for the mild form: PO 7 days, 'Children under 45 kg: 2 to 2.2 mg/kg (max. 100 mg) 2 times daily', 'Children 45 kg and over and adults: 100 mg 2 times daily' (MSF leptospirosis page; no doxycycline_leptospirosis entry yet - live doxycycline_general covers leptospirosis from age 8). Azithromycin: 'particularly in pregnant women'; amoxicillin: 'if not available'.",
+   "'It is recommended to monitor the patient for 2 hours after the first dose of antibiotic' (MSF; Jarisch-Herxheimer reaction).",
+   "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain."
+  ],
+  "seek_help": [
+   "Severe form - jaundice, 'widespread haemorrhages (purpura, ecchymoses, epistaxis, haemoptysis, etc.)', 'renal disorders (oliguria or polyuria)', 'pulmonary signs (chest pain)' - is treated as an inpatient with IV ceftriaxone or benzylpenicillin (MSF)."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Leptospirosis (last updated Oct 2022)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/leptospirosis-16689941.html",
+    "quote": "Mild form: doxycycline 7 days (children < 45 kg 2-2.2 mg/kg max 100 mg 2 times daily; adults 100 mg 2 times daily). Alternative, particularly in pregnant women: azithromycin PO 3 days: children 10 mg/kg (max. 500 mg) D1 then 5 mg/kg (max. 250 mg) D2 and D3; adults 1 g D1 then 500 mg D2 and D3. If not available: amoxicillin PO 7 days: children 25 mg/kg (max. 1 g) 2 times daily; adults 1 g 2 times daily. Severe form: ceftriaxone IV 7 days once daily: children 80 to 100 mg/kg (max. 2 g); adults 2 g. Or benzylpenicillin IV 7 days: children 50 000 IU (30 mg)/kg (max. 2 MIU or 1200 mg) every 6 hours; adults 1 to 2 MIU (600 to 1200 mg) every 6 hours. Aspirin contraindicated. Watch for Jarisch-Herxheimer reaction 2 hours after first dose. No antibiotic prophylaxis listed. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: J-H symptom list 'fever, chills, low blood pressure' and 'breathing trouble' were drafter wording not re-read on the page - removed; MSF severe-form signs quoted instead.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "azithromycin_leptospirosis_adult",
+  "name": "Azithromycin",
+  "route": "oral",
+  "indication": "leptospirosis, mild (MSF: 'particularly in pregnant women'): adults",
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "alternative_names": [],
+  "dose_mg_per_kg": [
+   25,
+   25
+  ],
+  "frequency": "2 times daily",
+  "max_single_dose_mg": 1000,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "7 days",
+  "strengths": [],
+  "contraindications": [
+   "Penicillin allergy. Live vetted entry amoxicillin_mild (Medsafe 4.3): previous severe immediate allergy (anaphylaxis) to a penicillin, cephalosporin or other beta-lactam [cross-reference; not re-opened by vetter A]."
+  ],
+  "warnings": [
+   "MSF lists doxycycline first for the mild form: PO 7 days, 'Children under 45 kg: 2 to 2.2 mg/kg (max. 100 mg) 2 times daily', 'Children 45 kg and over and adults: 100 mg 2 times daily' (MSF leptospirosis page; no doxycycline_leptospirosis entry yet - live doxycycline_general covers leptospirosis from age 8). Azithromycin: 'particularly in pregnant women'; amoxicillin: 'if not available'.",
+   "'It is recommended to monitor the patient for 2 hours after the first dose of antibiotic' (MSF; Jarisch-Herxheimer reaction).",
+   "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain."
+  ],
+  "seek_help": [
+   "Severe form - jaundice, 'widespread haemorrhages (purpura, ecchymoses, epistaxis, haemoptysis, etc.)', 'renal disorders (oliguria or polyuria)', 'pulmonary signs (chest pain)' - is treated as an inpatient with IV ceftriaxone or benzylpenicillin (MSF)."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Leptospirosis (last updated Oct 2022)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/leptospirosis-16689941.html",
+    "quote": "Mild form: doxycycline 7 days (children < 45 kg 2-2.2 mg/kg max 100 mg 2 times daily; adults 100 mg 2 times daily). Alternative, particularly in pregnant women: azithromycin PO 3 days: children 10 mg/kg (max. 500 mg) D1 then 5 mg/kg (max. 250 mg) D2 and D3; adults 1 g D1 then 500 mg D2 and D3. If not available: amoxicillin PO 7 days: children 25 mg/kg (max. 1 g) 2 times daily; adults 1 g 2 times daily. Severe form: ceftriaxone IV 7 days once daily: children 80 to 100 mg/kg (max. 2 g); adults 2 g. Or benzylpenicillin IV 7 days: children 50 000 IU (30 mg)/kg (max. 2 MIU or 1200 mg) every 6 hours; adults 1 to 2 MIU (600 to 1200 mg) every 6 hours. Aspirin contraindicated. Watch for Jarisch-Herxheimer reaction 2 hours after first dose. No antibiotic prophylaxis listed. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Child 1 month to 17 years: max_age 17.99 / min_age 0.083 are writer choices (source says only 'children'/'adults'). A source age would settle it; a design of experiment would not help.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: J-H symptom list 'fever, chills, low blood pressure' and 'breathing trouble' were drafter wording not re-read on the page - removed; MSF severe-form signs quoted instead.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "amoxicillin_leptospirosis",
+  "name": "Amoxicillin",
+  "route": "oral",
+  "indication": "leptospirosis, mild, if azithromycin is not available: child 1 month to 17 years",
+  "doses_per_day": [
+   2,
+   2
+  ]
+ },
+ {
+  "alternative_names": [],
+  "dose_mg_per_kg": null,
+  "frequency": "2 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 1000,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 1 g 2 times daily for 7 days (MSF).",
+  "duration": "7 days",
+  "strengths": [],
+  "contraindications": [
+   "Penicillin allergy. Live vetted entry amoxicillin_mild (Medsafe 4.3): previous severe immediate allergy (anaphylaxis) to a penicillin, cephalosporin or other beta-lactam [cross-reference; not re-opened by vetter A]."
+  ],
+  "warnings": [
+   "MSF lists doxycycline first for the mild form: PO 7 days, 'Children under 45 kg: 2 to 2.2 mg/kg (max. 100 mg) 2 times daily', 'Children 45 kg and over and adults: 100 mg 2 times daily' (MSF leptospirosis page; no doxycycline_leptospirosis entry yet - live doxycycline_general covers leptospirosis from age 8). Azithromycin: 'particularly in pregnant women'; amoxicillin: 'if not available'.",
+   "'It is recommended to monitor the patient for 2 hours after the first dose of antibiotic' (MSF; Jarisch-Herxheimer reaction).",
+   "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain."
+  ],
+  "seek_help": [
+   "Severe form - jaundice, 'widespread haemorrhages (purpura, ecchymoses, epistaxis, haemoptysis, etc.)', 'renal disorders (oliguria or polyuria)', 'pulmonary signs (chest pain)' - is treated as an inpatient with IV ceftriaxone or benzylpenicillin (MSF)."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Leptospirosis (last updated Oct 2022)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/leptospirosis-16689941.html",
+    "quote": "Mild form: doxycycline 7 days (children < 45 kg 2-2.2 mg/kg max 100 mg 2 times daily; adults 100 mg 2 times daily). Alternative, particularly in pregnant women: azithromycin PO 3 days: children 10 mg/kg (max. 500 mg) D1 then 5 mg/kg (max. 250 mg) D2 and D3; adults 1 g D1 then 500 mg D2 and D3. If not available: amoxicillin PO 7 days: children 25 mg/kg (max. 1 g) 2 times daily; adults 1 g 2 times daily. Severe form: ceftriaxone IV 7 days once daily: children 80 to 100 mg/kg (max. 2 g); adults 2 g. Or benzylpenicillin IV 7 days: children 50 000 IU (30 mg)/kg (max. 2 MIU or 1200 mg) every 6 hours; adults 1 to 2 MIU (600 to 1200 mg) every 6 hours. Aspirin contraindicated. Watch for Jarisch-Herxheimer reaction 2 hours after first dose. No antibiotic prophylaxis listed. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: J-H symptom list 'fever, chills, low blood pressure' and 'breathing trouble' were drafter wording not re-read on the page - removed; MSF severe-form signs quoted instead.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "amoxicillin_leptospirosis_adult",
+  "name": "Amoxicillin",
+  "route": "oral",
+  "indication": "leptospirosis, mild, if azithromycin is not available: adults",
+  "doses_per_day": [
+   2,
+   2
+  ]
+ },
+ {
+  "alternative_names": [
+   "Rocephin"
+  ],
+  "dose_mg_per_kg": [
+   80,
+   100
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": 2000,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "7 days",
+  "strengths": [],
+  "contraindications": [
+   "Allergy to cephalosporins or penicillins (cross-sensitivity) (MSF wording in live vetted ceftriaxone_severe_child/cefotaxime entries; class cross-reference, not re-opened by vetter A)."
+  ],
+  "warnings": [
+   "'It is recommended to monitor the patient for 2 hours after the first dose of antibiotic' (MSF; Jarisch-Herxheimer reaction).",
+   "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain.",
+   "Dilute only with water for injection (MSF).",
+   "An injection needs someone trained and sterile equipment; this is hospital-level care if at all possible."
+  ],
+  "seek_help": [
+   "Severe form - jaundice, 'widespread haemorrhages (purpura, ecchymoses, epistaxis, haemoptysis, etc.)', 'renal disorders (oliguria or polyuria)', 'pulmonary signs (chest pain)' - is treated as an inpatient with IV ceftriaxone or benzylpenicillin (MSF)."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Leptospirosis (last updated Oct 2022)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/leptospirosis-16689941.html",
+    "quote": "Mild form: doxycycline 7 days (children < 45 kg 2-2.2 mg/kg max 100 mg 2 times daily; adults 100 mg 2 times daily). Alternative, particularly in pregnant women: azithromycin PO 3 days: children 10 mg/kg (max. 500 mg) D1 then 5 mg/kg (max. 250 mg) D2 and D3; adults 1 g D1 then 500 mg D2 and D3. If not available: amoxicillin PO 7 days: children 25 mg/kg (max. 1 g) 2 times daily; adults 1 g 2 times daily. Severe form: ceftriaxone IV 7 days once daily: children 80 to 100 mg/kg (max. 2 g); adults 2 g. Or benzylpenicillin IV 7 days: children 50 000 IU (30 mg)/kg (max. 2 MIU or 1200 mg) every 6 hours; adults 1 to 2 MIU (600 to 1200 mg) every 6 hours. Aspirin contraindicated. Watch for Jarisch-Herxheimer reaction 2 hours after first dose. No antibiotic prophylaxis listed. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Child 1 month to 17 years: max_age 17.99 / min_age 0.083 are writer choices (source says only 'children'/'adults'). A source age would settle it; a design of experiment would not help.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: J-H symptom list 'fever, chills, low blood pressure' and 'breathing trouble' were drafter wording not re-read on the page - removed; MSF severe-form signs quoted instead.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "ceftriaxone_leptospirosis",
+  "name": "Ceftriaxone",
+  "route": "IV",
+  "indication": "leptospirosis, severe: child 1 month to 17 years",
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "alternative_names": [
+   "Rocephin"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 2000,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 2 g IV once daily for 7 days (MSF).",
+  "duration": "7 days",
+  "strengths": [],
+  "contraindications": [
+   "Allergy to cephalosporins or penicillins (cross-sensitivity) (MSF wording in live vetted ceftriaxone_severe_child/cefotaxime entries; class cross-reference, not re-opened by vetter A)."
+  ],
+  "warnings": [
+   "'It is recommended to monitor the patient for 2 hours after the first dose of antibiotic' (MSF; Jarisch-Herxheimer reaction).",
+   "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain.",
+   "Dilute only with water for injection (MSF).",
+   "An injection needs someone trained and sterile equipment; this is hospital-level care if at all possible."
+  ],
+  "seek_help": [
+   "Severe form - jaundice, 'widespread haemorrhages (purpura, ecchymoses, epistaxis, haemoptysis, etc.)', 'renal disorders (oliguria or polyuria)', 'pulmonary signs (chest pain)' - is treated as an inpatient with IV ceftriaxone or benzylpenicillin (MSF)."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Leptospirosis (last updated Oct 2022)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/leptospirosis-16689941.html",
+    "quote": "Mild form: doxycycline 7 days (children < 45 kg 2-2.2 mg/kg max 100 mg 2 times daily; adults 100 mg 2 times daily). Alternative, particularly in pregnant women: azithromycin PO 3 days: children 10 mg/kg (max. 500 mg) D1 then 5 mg/kg (max. 250 mg) D2 and D3; adults 1 g D1 then 500 mg D2 and D3. If not available: amoxicillin PO 7 days: children 25 mg/kg (max. 1 g) 2 times daily; adults 1 g 2 times daily. Severe form: ceftriaxone IV 7 days once daily: children 80 to 100 mg/kg (max. 2 g); adults 2 g. Or benzylpenicillin IV 7 days: children 50 000 IU (30 mg)/kg (max. 2 MIU or 1200 mg) every 6 hours; adults 1 to 2 MIU (600 to 1200 mg) every 6 hours. Aspirin contraindicated. Watch for Jarisch-Herxheimer reaction 2 hours after first dose. No antibiotic prophylaxis listed. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: J-H symptom list 'fever, chills, low blood pressure' and 'breathing trouble' were drafter wording not re-read on the page - removed; MSF severe-form signs quoted instead.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "ceftriaxone_leptospirosis_adult",
+  "name": "Ceftriaxone",
+  "route": "IV",
+  "indication": "leptospirosis, severe: adults",
+  "doses_per_day": [
+   1,
+   1
+  ]
+ },
+ {
+  "alternative_names": [
+   "penicillin G",
+   "crystalline penicillin"
+  ],
+  "dose_mg_per_kg": [
+   30,
+   30
+  ],
+  "frequency": "every 6 hours",
+  "max_single_dose_mg": 1200,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "7 days",
+  "strengths": [],
+  "contraindications": [
+   "Penicillin allergy. Live vetted entry amoxicillin_mild (Medsafe 4.3): previous severe immediate allergy (anaphylaxis) to a penicillin, cephalosporin or other beta-lactam [cross-reference; not re-opened by vetter A]."
+  ],
+  "warnings": [
+   "'It is recommended to monitor the patient for 2 hours after the first dose of antibiotic' (MSF; Jarisch-Herxheimer reaction).",
+   "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain.",
+   "MSF prints 50 000 IU (30 mg)/kg, max 2 MIU (1200 mg). The mg figures are MSF's own conversion.",
+   "An injection needs someone trained and sterile equipment; this is hospital-level care if at all possible."
+  ],
+  "seek_help": [
+   "Severe form - jaundice, 'widespread haemorrhages (purpura, ecchymoses, epistaxis, haemoptysis, etc.)', 'renal disorders (oliguria or polyuria)', 'pulmonary signs (chest pain)' - is treated as an inpatient with IV ceftriaxone or benzylpenicillin (MSF)."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Leptospirosis (last updated Oct 2022)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/leptospirosis-16689941.html",
+    "quote": "Mild form: doxycycline 7 days (children < 45 kg 2-2.2 mg/kg max 100 mg 2 times daily; adults 100 mg 2 times daily). Alternative, particularly in pregnant women: azithromycin PO 3 days: children 10 mg/kg (max. 500 mg) D1 then 5 mg/kg (max. 250 mg) D2 and D3; adults 1 g D1 then 500 mg D2 and D3. If not available: amoxicillin PO 7 days: children 25 mg/kg (max. 1 g) 2 times daily; adults 1 g 2 times daily. Severe form: ceftriaxone IV 7 days once daily: children 80 to 100 mg/kg (max. 2 g); adults 2 g. Or benzylpenicillin IV 7 days: children 50 000 IU (30 mg)/kg (max. 2 MIU or 1200 mg) every 6 hours; adults 1 to 2 MIU (600 to 1200 mg) every 6 hours. Aspirin contraindicated. Watch for Jarisch-Herxheimer reaction 2 hours after first dose. No antibiotic prophylaxis listed. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Child 1 month to 17 years: max_age 17.99 / min_age 0.083 are writer choices (source says only 'children'/'adults'). A source age would settle it; a design of experiment would not help.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: J-H symptom list 'fever, chills, low blood pressure' and 'breathing trouble' were drafter wording not re-read on the page - removed; MSF severe-form signs quoted instead.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "benzylpenicillin_leptospirosis",
+  "name": "Benzylpenicillin",
+  "route": "IV",
+  "indication": "leptospirosis, severe (alternative to ceftriaxone): child 1 month to 17 years",
+  "doses_per_day": [
+   4,
+   4
+  ]
+ },
+ {
+  "alternative_names": [
+   "penicillin G",
+   "crystalline penicillin"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "every 6 hours",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 1200,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 1 to 2 MIU (600 to 1200 mg) IV every 6 hours for 7 days (MSF).",
+  "duration": "7 days",
+  "strengths": [],
+  "contraindications": [
+   "Penicillin allergy. Live vetted entry amoxicillin_mild (Medsafe 4.3): previous severe immediate allergy (anaphylaxis) to a penicillin, cephalosporin or other beta-lactam [cross-reference; not re-opened by vetter A]."
+  ],
+  "warnings": [
+   "'It is recommended to monitor the patient for 2 hours after the first dose of antibiotic' (MSF; Jarisch-Herxheimer reaction).",
+   "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain.",
+   "An injection needs someone trained and sterile equipment; this is hospital-level care if at all possible."
+  ],
+  "seek_help": [
+   "Severe form - jaundice, 'widespread haemorrhages (purpura, ecchymoses, epistaxis, haemoptysis, etc.)', 'renal disorders (oliguria or polyuria)', 'pulmonary signs (chest pain)' - is treated as an inpatient with IV ceftriaxone or benzylpenicillin (MSF)."
+  ],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Leptospirosis (last updated Oct 2022)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/leptospirosis-16689941.html",
+    "quote": "Mild form: doxycycline 7 days (children < 45 kg 2-2.2 mg/kg max 100 mg 2 times daily; adults 100 mg 2 times daily). Alternative, particularly in pregnant women: azithromycin PO 3 days: children 10 mg/kg (max. 500 mg) D1 then 5 mg/kg (max. 250 mg) D2 and D3; adults 1 g D1 then 500 mg D2 and D3. If not available: amoxicillin PO 7 days: children 25 mg/kg (max. 1 g) 2 times daily; adults 1 g 2 times daily. Severe form: ceftriaxone IV 7 days once daily: children 80 to 100 mg/kg (max. 2 g); adults 2 g. Or benzylpenicillin IV 7 days: children 50 000 IU (30 mg)/kg (max. 2 MIU or 1200 mg) every 6 hours; adults 1 to 2 MIU (600 to 1200 mg) every 6 hours. Aspirin contraindicated. Watch for Jarisch-Herxheimer reaction 2 hours after first dose. No antibiotic prophylaxis listed. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: J-H symptom list 'fever, chills, low blood pressure' and 'breathing trouble' were drafter wording not re-read on the page - removed; MSF severe-form signs quoted instead.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "benzylpenicillin_leptospirosis_adult",
+  "name": "Benzylpenicillin",
+  "route": "IV",
+  "indication": "leptospirosis, severe (alternative to ceftriaxone): adults",
+  "doses_per_day": [
+   4,
+   4
+  ]
+ },
+ {
+  "alternative_names": [
+   "Suprax"
+  ],
+  "dose_mg_per_kg": [
+   10,
+   10
+  ],
+  "frequency": "2 times daily",
+  "max_single_dose_mg": 200,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "10 to 14 days",
+  "strengths": [],
+  "contraindications": [
+   "Allergy to cephalosporins or penicillins (cross-sensitivity) (MSF wording in live vetted ceftriaxone_severe_child/cefotaxime entries; class cross-reference, not re-opened by vetter A)."
+  ],
+  "warnings": [
+   "MSF 'First-line antibiotics': azithromycin PO 7 days ('including for MDR and XDR cases, and pregnant women') or cefixime PO 10-14 days ('except for third-generation cephalosporin resistance and XDR cases'). Severe cases: ceftriaxone IV first.",
+   "Not for third-generation-cephalosporin-resistant or XDR typhoid (MSF). MSF does not say whether cefixime suits pregnancy."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Enteric (typhoid and paratyphoid) fevers (last updated Mar 2024)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/enteric-typhoid-and-paratyphoid-fevers-16689926.html",
+    "quote": "Cefixime PO for 10 to 14 days (except for third-generation cephalosporin resistance and XDR cases): Children: 10 mg/kg (max. 200 mg) 2 times daily; Adults: 200 mg 2 times daily. Alternatives only if recent regional data show susceptibility: amoxicillin PO for 14 days: Children: 30 mg/kg (max. 1 g) 3 times daily; Adults: 1 g 3 times daily. Co-trimoxazole PO for 14 days: Children: 20 mg SMX + 4 mg TMP/kg (max. 800 mg SMX + 160 mg TMP) 2 times daily; Adults: 800 mg SMX + 160 mg TMP 2 times daily. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Child 1 month to 17 years: max_age 17.99 / min_age 0.083 are writer choices (source says only 'children'/'adults'). A source age would settle it; a design of experiment would not help.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "cefixime_typhoid",
+  "name": "Cefixime",
+  "route": "oral",
+  "indication": "typhoid fever (enteric fever), uncomplicated: child 1 month to 17 years",
+  "doses_per_day": [
+   2,
+   2
+  ]
+ },
+ {
+  "alternative_names": [
+   "Suprax"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "2 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 200,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 200 mg 2 times daily for 10 to 14 days (MSF).",
+  "duration": "10 to 14 days",
+  "strengths": [],
+  "contraindications": [
+   "Allergy to cephalosporins or penicillins (cross-sensitivity) (MSF wording in live vetted ceftriaxone_severe_child/cefotaxime entries; class cross-reference, not re-opened by vetter A)."
+  ],
+  "warnings": [
+   "MSF 'First-line antibiotics': azithromycin PO 7 days ('including for MDR and XDR cases, and pregnant women') or cefixime PO 10-14 days ('except for third-generation cephalosporin resistance and XDR cases'). Severe cases: ceftriaxone IV first.",
+   "Not for cephalosporin-resistant or XDR typhoid (MSF)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Enteric (typhoid and paratyphoid) fevers (last updated Mar 2024)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/enteric-typhoid-and-paratyphoid-fevers-16689926.html",
+    "quote": "Cefixime PO for 10 to 14 days (except for third-generation cephalosporin resistance and XDR cases): Children: 10 mg/kg (max. 200 mg) 2 times daily; Adults: 200 mg 2 times daily. Alternatives only if recent regional data show susceptibility: amoxicillin PO for 14 days: Children: 30 mg/kg (max. 1 g) 3 times daily; Adults: 1 g 3 times daily. Co-trimoxazole PO for 14 days: Children: 20 mg SMX + 4 mg TMP/kg (max. 800 mg SMX + 160 mg TMP) 2 times daily; Adults: 800 mg SMX + 160 mg TMP 2 times daily. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "cefixime_typhoid_adult",
+  "name": "Cefixime",
+  "route": "oral",
+  "indication": "typhoid fever (enteric fever), uncomplicated: adults",
+  "doses_per_day": [
+   2,
+   2
+  ]
+ },
+ {
+  "alternative_names": [],
+  "dose_mg_per_kg": [
+   30,
+   30
+  ],
+  "frequency": "3 times daily",
+  "max_single_dose_mg": 1000,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "14 days",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "MSF 'First-line antibiotics': azithromycin PO 7 days ('including for MDR and XDR cases, and pregnant women') or cefixime PO 10-14 days ('except for third-generation cephalosporin resistance and XDR cases'). Severe cases: ceftriaxone IV first.",
+   "'Alternatives include, only if recent data show susceptibility of strains to these antibiotics in the region' (MSF). Off-grid this is usually unknown, so azithromycin or cefixime is the safer choice (writer adaptation)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Enteric (typhoid and paratyphoid) fevers (last updated Mar 2024)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/enteric-typhoid-and-paratyphoid-fevers-16689926.html",
+    "quote": "Cefixime PO for 10 to 14 days (except for third-generation cephalosporin resistance and XDR cases): Children: 10 mg/kg (max. 200 mg) 2 times daily; Adults: 200 mg 2 times daily. Alternatives only if recent regional data show susceptibility: amoxicillin PO for 14 days: Children: 30 mg/kg (max. 1 g) 3 times daily; Adults: 1 g 3 times daily. Co-trimoxazole PO for 14 days: Children: 20 mg SMX + 4 mg TMP/kg (max. 800 mg SMX + 160 mg TMP) 2 times daily; Adults: 800 mg SMX + 160 mg TMP 2 times daily. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Child 1 month to 17 years: max_age 17.99 / min_age 0.083 are writer choices (source says only 'children'/'adults'). A source age would settle it; a design of experiment would not help.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "amoxicillin_typhoid",
+  "name": "Amoxicillin",
+  "route": "oral",
+  "indication": "typhoid fever (enteric fever), only if known susceptible: child 1 month to 17 years",
+  "doses_per_day": [
+   3,
+   3
+  ]
+ },
+ {
+  "alternative_names": [],
+  "dose_mg_per_kg": null,
+  "frequency": "3 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 1000,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 1 g 3 times daily for 14 days (MSF).",
+  "duration": "14 days",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "MSF 'First-line antibiotics': azithromycin PO 7 days ('including for MDR and XDR cases, and pregnant women') or cefixime PO 10-14 days ('except for third-generation cephalosporin resistance and XDR cases'). Severe cases: ceftriaxone IV first.",
+   "'Alternatives include, only if recent data show susceptibility of strains to these antibiotics in the region' (MSF). Off-grid this is usually unknown, so azithromycin or cefixime is the safer choice (writer adaptation)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Enteric (typhoid and paratyphoid) fevers (last updated Mar 2024)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/enteric-typhoid-and-paratyphoid-fevers-16689926.html",
+    "quote": "Cefixime PO for 10 to 14 days (except for third-generation cephalosporin resistance and XDR cases): Children: 10 mg/kg (max. 200 mg) 2 times daily; Adults: 200 mg 2 times daily. Alternatives only if recent regional data show susceptibility: amoxicillin PO for 14 days: Children: 30 mg/kg (max. 1 g) 3 times daily; Adults: 1 g 3 times daily. Co-trimoxazole PO for 14 days: Children: 20 mg SMX + 4 mg TMP/kg (max. 800 mg SMX + 160 mg TMP) 2 times daily; Adults: 800 mg SMX + 160 mg TMP 2 times daily. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "amoxicillin_typhoid_adult",
+  "name": "Amoxicillin",
+  "route": "oral",
+  "indication": "typhoid fever (enteric fever), only if known susceptible: adults",
+  "doses_per_day": [
+   3,
+   3
+  ]
+ },
+ {
+  "alternative_names": [
+   "trimethoprim-sulfamethoxazole",
+   "TMP-SMX",
+   "sulfamethoxazole-trimethoprim",
+   "Bactrim",
+   "Septra"
+  ],
+  "dose_mg_per_kg": [
+   20,
+   20
+  ],
+  "frequency": "2 times daily",
+  "max_single_dose_mg": 800,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "14 days",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "MSF 'First-line antibiotics': azithromycin PO 7 days ('including for MDR and XDR cases, and pregnant women') or cefixime PO 10-14 days ('except for third-generation cephalosporin resistance and XDR cases'). Severe cases: ceftriaxone IV first.",
+   "'Alternatives include, only if recent data show susceptibility of strains to these antibiotics in the region' (MSF). Off-grid this is usually unknown, so azithromycin or cefixime is the safer choice (writer adaptation).",
+   "The mg/kg and maximum here are the SULFAMETHOXAZOLE (SMX) part: 20 mg SMX + 4 mg TMP per kg, max 800 mg SMX + 160 mg TMP (MSF).",
+   "Pregnancy: not addressed on the MSF typhoid page - GAP for this use. Co-trimoxazole contains trimethoprim; the round 6a1 trimethoprim_cystitis entries carry a NICE pregnancy contraindication (staging, not re-opened by vetter A)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Enteric (typhoid and paratyphoid) fevers (last updated Mar 2024)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/enteric-typhoid-and-paratyphoid-fevers-16689926.html",
+    "quote": "Cefixime PO for 10 to 14 days (except for third-generation cephalosporin resistance and XDR cases): Children: 10 mg/kg (max. 200 mg) 2 times daily; Adults: 200 mg 2 times daily. Alternatives only if recent regional data show susceptibility: amoxicillin PO for 14 days: Children: 30 mg/kg (max. 1 g) 3 times daily; Adults: 1 g 3 times daily. Co-trimoxazole PO for 14 days: Children: 20 mg SMX + 4 mg TMP/kg (max. 800 mg SMX + 160 mg TMP) 2 times daily; Adults: 800 mg SMX + 160 mg TMP 2 times daily. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Child 1 month to 17 years: max_age 17.99 / min_age 0.083 are writer choices (source says only 'children'/'adults'). A source age would settle it; a design of experiment would not help.",
+   "MSF does not address pregnancy for co-trimoxazole in typhoid.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "cotrimoxazole_typhoid",
+  "name": "Co-trimoxazole",
+  "route": "oral",
+  "indication": "typhoid fever (enteric fever), only if known susceptible: child 1 month to 17 years",
+  "doses_per_day": [
+   2,
+   2
+  ]
+ },
+ {
+  "alternative_names": [
+   "trimethoprim-sulfamethoxazole",
+   "TMP-SMX",
+   "sulfamethoxazole-trimethoprim",
+   "Bactrim",
+   "Septra"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "2 times daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 800,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 800 mg SMX + 160 mg TMP 2 times daily for 14 days (MSF). adult_dose_mg 800 = the sulfamethoxazole (SMX) part, the same convention as the child entry and live cotrimoxazole_brucellosis / _q_fever_pregnancy (one 800/160 tablet = 960 mg combined).",
+  "duration": "14 days",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "MSF 'First-line antibiotics': azithromycin PO 7 days ('including for MDR and XDR cases, and pregnant women') or cefixime PO 10-14 days ('except for third-generation cephalosporin resistance and XDR cases'). Severe cases: ceftriaxone IV first.",
+   "'Alternatives include, only if recent data show susceptibility of strains to these antibiotics in the region' (MSF). Off-grid this is usually unknown, so azithromycin or cefixime is the safer choice (writer adaptation)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Clinical guidelines, Enteric (typhoid and paratyphoid) fevers (last updated Mar 2024)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/enteric-typhoid-and-paratyphoid-fevers-16689926.html",
+    "quote": "Cefixime PO for 10 to 14 days (except for third-generation cephalosporin resistance and XDR cases): Children: 10 mg/kg (max. 200 mg) 2 times daily; Adults: 200 mg 2 times daily. Alternatives only if recent regional data show susceptibility: amoxicillin PO for 14 days: Children: 30 mg/kg (max. 1 g) 3 times daily; Adults: 1 g 3 times daily. Co-trimoxazole PO for 14 days: Children: 20 mg SMX + 4 mg TMP/kg (max. 800 mg SMX + 160 mg TMP) 2 times daily; Adults: 800 mg SMX + 160 mg TMP 2 times daily. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary]",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: adult_dose_mg 960 (combined, drafter arithmetic) -> 800 (SMX part) to match the child entry's SMX mg/kg and max 800 mg and the live co-trimoxazole entries; 960 = 800 + 160 is vetter arithmetic shown in fixed_dose only.",
+   "Vetter A 2026-12-17: all sources re-opened (medicalguidelines.msf.org); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "cotrimoxazole_typhoid_adult",
+  "name": "Co-trimoxazole",
+  "route": "oral",
+  "indication": "typhoid fever (enteric fever), only if known susceptible: adults",
+  "doses_per_day": [
+   2,
+   2
+  ]
+ },
+ {
+  "alternative_names": [
+   "HAV vaccine",
+   "Havrix",
+   "Vaqta"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "once",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 1,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).",
+  "duration": "one dose (finish the 2-dose series later)",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Immunocompromised or chronic liver disease (exposed within 2 weeks, series not completed): give BOTH immune globulin and vaccine simultaneously, in different places on the body (CDC). 'If this is the exposed individual's first time receiving a dose of hepatitis A vaccine', 'administer a second dose 6 months after for long-term protection' (CDC).",
+   "Combined hepatitis A/B vaccine (Twinrix) is not recommended for PEP (CDC).",
+   "Pregnancy: no observed increase in maternal or infant adverse events with vaccine or IG (CDC).",
+   "Under 12 months: the CDC page gives no post-exposure guidance (its infant guidance covers travel only) - GAP."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "CDC Clinical Care of Hepatitis A (updated Jan 2025, reviewed Oct 2026)",
+    "url": "https://www.cdc.gov/hepatitis-a/hcp/clinical-care/",
+    "quote": "a dose of single-antigen hepatitis A vaccine should be administered as soon as possible within 2 weeks of exposure (unvaccinated people 12 months and older). Immune globulin must be given within 2 weeks after exposure for maximum protection; PEP dose of GamaSTAN S/D is 0.1 mL/kg. Immunocompromised or chronic liver disease: receive both immune globulin and hepatitis A vaccine simultaneously (different sites). Pregnancy: There has been no observed increase in maternal or infant adverse events. Twinrix not recommended for PEP. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary] (page 'Reviewed: October 27, 2026')",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "Age bands for vaccine vs IG (e.g. over 40, under 12 months) are in MMWR 2020, not on the opened page - GAP.",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (www.cdc.gov); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "hepatitis_a_vaccine_pep",
+  "name": "hepatitis A vaccine",
+  "route": "IM",
+  "indication": "hepatitis A post-exposure (after contact with a case): unvaccinated, 12 months and over"
+ },
+ {
+  "alternative_names": [
+   "immune globulin",
+   "GamaSTAN"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "once",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).",
+  "duration": "one dose",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Who gets IG (besides vaccine) depends on age and health - CDC refers to MMWR 2020 (not opened). Immunocompromised/chronic liver disease: IG + vaccine together (CDC).",
+   "Pregnant patients with increased exposure risk can receive IG (CDC).",
+   "Under 12 months: the CDC page gives no post-exposure guidance (its infant guidance covers travel only) - GAP."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "CDC Clinical Care of Hepatitis A (updated Jan 2025, reviewed Oct 2026)",
+    "url": "https://www.cdc.gov/hepatitis-a/hcp/clinical-care/",
+    "quote": "a dose of single-antigen hepatitis A vaccine should be administered as soon as possible within 2 weeks of exposure (unvaccinated people 12 months and older). Immune globulin must be given within 2 weeks after exposure for maximum protection; PEP dose of GamaSTAN S/D is 0.1 mL/kg. Immunocompromised or chronic liver disease: receive both immune globulin and hepatitis A vaccine simultaneously (different sites). Pregnancy: There has been no observed increase in maternal or infant adverse events. Twinrix not recommended for PEP. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] [vetter A re-opened 2026-12-17: figures match; fetch tool again returned a summary] (page 'Reviewed: October 27, 2026')",
+    "tier": 1,
+    "date": "2026-12-17"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "The dose is in mL/kg, so it is text only (the calculator computes mg). Age limits not read; newborns refused by the default rule (writer choice).",
+   "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-17: all sources re-opened (www.cdc.gov); fixes logged in MED_VET_6a2_A.md."
+  ],
+  "id": "hepatitis_a_immune_globulin_pep",
+  "name": "hepatitis A immune globulin",
+  "route": "IM",
+  "indication": "hepatitis A post-exposure (after contact with a case): IG"
+ }
+]

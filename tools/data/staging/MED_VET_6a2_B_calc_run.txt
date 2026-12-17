@@ -1,0 +1,724 @@
+Vetter B calculator run, round6a2 (43 + 2 new doxycycline_leptospirosis entries) merged onto drug_doses.json (temp copy /home/claude/scratch/vet6a2B/data), 2026-12-17
+live entries 247, staged 45, merged 292
+duplicate ids with live table: []
+validate(): 0 errors []
+
+=== gentamicin_obstetric_infection (Gentamicin; pelvic infection after abortion, miscarriage or birth (septic abortion; postpartum endomet)
+  newborn 0.02y 3kg: id=gentamicin_obstetric_infection status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  1y 10kg: id=gentamicin_obstetric_infection status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  5y 18kg: id=gentamicin_obstetric_infection status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  10y 30kg: id=gentamicin_obstetric_infection status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  15y 50kg: id=gentamicin_obstetric_infection status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  adult 70kg: id=gentamicin_obstetric_infection status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  pregnant adult 70kg: id=gentamicin_obstetric_infection status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "see warnings (septic abortion vs endometritis)", "capped_at_max_single_dose": false, "mg_per_kg": [5.0, 5.0], "mg_low": 350.0, "mg_high": 350.0, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 350.0, "arithmetic": "5-5 mg/kg x 70 kg = 350-350 mg per dose; 350 mg x 1 doses a day = 350 mg a day"}, "arithmetic": "5-5 mg/kg x 70 kg = 350-350 mg per dose; 350 mg x 1 doses a day = 350 mg a day", "duration": "see warnings (septic abortion vs endometritis)"}
+
+=== amoxicillin_clavulanate_obstetric_infection_oral (Amoxicillin-clavulanate; pelvic infection after abortion, miscarriage or birth (septic abortion; postpartum endomet)
+  newborn 0.02y 3kg: id=amoxicillin_clavulanate_obstetric_infection_oral status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  1y 10kg: id=amoxicillin_clavulanate_obstetric_infection_oral status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  5y 18kg: id=amoxicillin_clavulanate_obstetric_infection_oral status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  10y 30kg: id=amoxicillin_clavulanate_obstetric_infection_oral status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  15y 50kg: id=amoxicillin_clavulanate_obstetric_infection_oral status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  adult 70kg: id=amoxicillin_clavulanate_obstetric_infection_oral status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  pregnant adult 70kg: id=amoxicillin_clavulanate_obstetric_infection_oral status=Provisional
+    {"dose": {"frequency": "3 times daily", "duration": "septic abortion: after IV, by mouth to complete 5 days (10 days if perforated uterus/peritonitis); early minor endometritis (no fever, minor pain): 5 to 7 days; suspected retained placenta: 5 days (MSF 11.4)", "fixed_dose": "Ratio 8:1: 3000 mg a day (2 tablets of 500/62.5 mg 3 times daily) OR ratio 7:1: 2625 mg a day (1 tablet of 875/125 mg 3 times daily) (MSF).", "arithmetic": "Fixed dose (not weight-based): Ratio 8:1: 3000 mg a day (2 tablets of 500/62.5 mg 3 times daily) OR ratio 7:1: 2625 mg a day (1 tablet of 875/125 mg 3 times daily) (MSF).", "max_daily_mg_for_this_person": null, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): Ratio 8:1: 3000 mg a day (2 tablets of 500/62.5 mg 3 times daily) OR ratio 7:1: 2625 mg a day (1 tablet of 875/125 mg 3 times daily) (MSF).", "duration": "septic abortion: after IV, by mouth to complete 5 days (10 days if perforated uterus/peritonitis); early minor endometritis (no fever, minor pain): 5 to 7 days; suspected retained placenta: 5 days (MSF 11.4)"}
+
+=== amoxicillin_obstetric_infection_oral (Amoxicillin; pelvic infection after abortion, miscarriage or birth: by mouth with metronidazole - septi)
+  newborn 0.02y 3kg: id=amoxicillin_obstetric_infection_oral status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  1y 10kg: id=amoxicillin_obstetric_infection_oral status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  5y 18kg: id=amoxicillin_obstetric_infection_oral status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  10y 30kg: id=amoxicillin_obstetric_infection_oral status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  15y 50kg: id=amoxicillin_obstetric_infection_oral status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  adult 70kg: id=amoxicillin_obstetric_infection_oral status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  pregnant adult 70kg: id=amoxicillin_obstetric_infection_oral status=Provisional
+    {"dose": {"frequency": "3 times daily", "duration": "septic abortion: by mouth to complete 5 days after IV (10 days if perforated uterus/peritonitis); suspected retained placenta: 5 days", "fixed_dose": "1 g 3 times daily WITH metronidazole 500 mg 3 times daily, 5 days (MSF).", "arithmetic": "Fixed dose (not weight-based): 1 g 3 times daily WITH metronidazole 500 mg 3 times daily, 5 days (MSF).", "max_daily_mg_for_this_person": null, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 1 g 3 times daily WITH metronidazole 500 mg 3 times daily, 5 days (MSF).", "duration": "septic abortion: by mouth to complete 5 days after IV (10 days if perforated uterus/peritonitis); suspected retained placenta: 5 days"}
+
+=== metronidazole_obstetric_infection_oral (Metronidazole; pelvic infection after abortion, miscarriage or birth: by mouth with amoxicillin - septic )
+  newborn 0.02y 3kg: id=metronidazole_obstetric_infection_oral status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  1y 10kg: id=metronidazole_obstetric_infection_oral status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  5y 18kg: id=metronidazole_obstetric_infection_oral status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  10y 30kg: id=metronidazole_obstetric_infection_oral status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  15y 50kg: id=metronidazole_obstetric_infection_oral status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  adult 70kg: id=metronidazole_obstetric_infection_oral status=None
+    {"error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+  pregnant adult 70kg: id=metronidazole_obstetric_infection_oral status=Provisional
+    {"dose": {"frequency": "3 times daily", "duration": "septic abortion: by mouth to complete 5 days after IV (10 days if perforated uterus/peritonitis); suspected retained placenta: 5 days", "fixed_dose": "500 mg 3 times daily WITH amoxicillin 1 g 3 times daily, 5 days (MSF).", "arithmetic": "Fixed dose (not weight-based): 500 mg 3 times daily WITH amoxicillin 1 g 3 times daily, 5 days (MSF).", "max_daily_mg_for_this_person": null, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 500 mg 3 times daily WITH amoxicillin 1 g 3 times daily, 5 days (MSF).", "duration": "septic abortion: by mouth to complete 5 days after IV (10 days if perforated uterus/peritonitis); suspected retained placenta: 5 days"}
+
+=== amoxicillin_dental_abscess (Amoxicillin; dental abscess spreading into bone/tissue (dento-alveolar abscess), after drainage or extr)
+  newborn 0.02y 3kg: id=amoxicillin_dental_abscess status=None
+    {"error": "Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=amoxicillin_dental_abscess status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "5 days", "capped_at_max_single_dose": false, "mg_per_kg": [25.0, 25.0], "mg_low": 250.0, "mg_high": 250.0, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 500.0, "arithmetic": "25-25 mg/kg x 10 kg = 250-250 mg per dose; 250 mg x 2 doses a day = 500 mg a day"}, "arithmetic": "25-25 mg/kg x 10 kg = 250-250 mg per dose; 250 mg x 2 doses a day = 500 mg a day", "duration": "5 days"}
+  5y 18kg: id=amoxicillin_dental_abscess status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "5 days", "capped_at_max_single_dose": false, "mg_per_kg": [25.0, 25.0], "mg_low": 450.0, "mg_high": 450.0, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 900.0, "arithmetic": "25-25 mg/kg x 18 kg = 450-450 mg per dose; 450 mg x 2 doses a day = 900 mg a day"}, "arithmetic": "25-25 mg/kg x 18 kg = 450-450 mg per dose; 450 mg x 2 doses a day = 900 mg a day", "duration": "5 days"}
+  10y 30kg: id=amoxicillin_dental_abscess status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "5 days", "capped_at_max_single_dose": false, "mg_per_kg": [25.0, 25.0], "mg_low": 750.0, "mg_high": 750.0, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 1500.0, "arithmetic": "25-25 mg/kg x 30 kg = 750-750 mg per dose; 750 mg x 2 doses a day = 1500 mg a day"}, "arithmetic": "25-25 mg/kg x 30 kg = 750-750 mg per dose; 750 mg x 2 doses a day = 1500 mg a day", "duration": "5 days"}
+  15y 50kg: id=amoxicillin_dental_abscess status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "5 days", "capped_at_max_single_dose": true, "mg_per_kg": [25.0, 25.0], "mg_low": 1000, "mg_high": 1000, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 2000.0, "arithmetic": "25-25 mg/kg x 50 kg = 1250-1250 mg per dose; capped at the maximum single dose of 1000 mg; 1000 mg x 2 doses a day = 2000 mg a day"}, "arithmetic": "25-25 mg/kg x 50 kg = 1250-1250 mg per dose; capped at the maximum single dose of 1000 mg; 1000 mg x 2 doses a day = 2000 mg a day", "duration": "5 days"}
+  adult 70kg: id=amoxicillin_dental_abscess status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  pregnant adult 70kg: id=amoxicillin_dental_abscess status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+
+=== amoxicillin_dental_abscess_adult (Amoxicillin; dental abscess spreading into bone/tissue (dento-alveolar abscess), after drainage or extr)
+  newborn 0.02y 3kg: id=amoxicillin_dental_abscess_adult status=None
+    {"error": "Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=amoxicillin_dental_abscess_adult status=None
+    {"error": "Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  5y 18kg: id=amoxicillin_dental_abscess_adult status=None
+    {"error": "Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  10y 30kg: id=amoxicillin_dental_abscess_adult status=None
+    {"error": "Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  15y 50kg: id=amoxicillin_dental_abscess_adult status=None
+    {"error": "Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  adult 70kg: id=amoxicillin_dental_abscess_adult status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "5 days", "fixed_dose": "Adults: 1 g 2 times daily for 5 days (MSF).", "adult_dose_mg": 1000, "arithmetic": "1000 mg x 2 doses a day = 2000 mg a day", "mg_low": 1000, "mg_high": 1000, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 2000.0}, "arithmetic": "1000 mg x 2 doses a day = 2000 mg a day", "duration": "5 days"}
+  pregnant adult 70kg: id=amoxicillin_dental_abscess_adult status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "5 days", "fixed_dose": "Adults: 1 g 2 times daily for 5 days (MSF).", "adult_dose_mg": 1000, "arithmetic": "1000 mg x 2 doses a day = 2000 mg a day", "mg_low": 1000, "mg_high": 1000, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 2000.0}, "arithmetic": "1000 mg x 2 doses a day = 2000 mg a day", "duration": "5 days"}
+
+=== metronidazole_tetanus_newborn_0to7d (Metronidazole; tetanus: newborn 0 to 7 days)
+  newborn 0.02y 3kg: id=metronidazole_tetanus_newborn_0to7d status=Provisional
+    {"dose": {"frequency": "every 12 hours (from 24 h after the day-1 dose)", "duration": "7 days", "capped_at_max_single_dose": false, "mg_per_kg": [7.5, 7.5], "mg_low": 22.5, "mg_high": 22.5, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 45.0, "arithmetic": "7.5-7.5 mg/kg x 3 kg = 22.5-22.5 mg per dose; 22.5 mg x 2 doses a day = 45 mg a day"}, "arithmetic": "7.5-7.5 mg/kg x 3 kg = 22.5-22.5 mg per dose; 22.5 mg x 2 doses a day = 45 mg a day", "duration": "7 days"}
+  1y 10kg: id=metronidazole_tetanus_newborn_0to7d status=None
+    {"error": "Not covered above age 0.02 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  5y 18kg: id=metronidazole_tetanus_newborn_0to7d status=None
+    {"error": "Not covered above age 0.02 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  10y 30kg: id=metronidazole_tetanus_newborn_0to7d status=None
+    {"error": "Not covered above age 0.02 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  15y 50kg: id=metronidazole_tetanus_newborn_0to7d status=None
+    {"error": "Not covered above age 0.02 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  adult 70kg: id=metronidazole_tetanus_newborn_0to7d status=None
+    {"error": "Not covered above age 0.02 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  pregnant adult 70kg: id=metronidazole_tetanus_newborn_0to7d status=None
+    {"error": "Not covered above age 0.02 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+
+=== metronidazole_tetanus_newborn_8to28d (Metronidazole; tetanus: newborn 8 days to under 1 month)
+  newborn 0.02y 3kg: id=metronidazole_tetanus_newborn_8to28d status=None
+    {"error": "Not covered under age 0.02 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  1y 10kg: id=metronidazole_tetanus_newborn_8to28d status=None
+    {"error": "Not covered above age 0.08 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  5y 18kg: id=metronidazole_tetanus_newborn_8to28d status=None
+    {"error": "Not covered above age 0.08 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  10y 30kg: id=metronidazole_tetanus_newborn_8to28d status=None
+    {"error": "Not covered above age 0.08 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  15y 50kg: id=metronidazole_tetanus_newborn_8to28d status=None
+    {"error": "Not covered above age 0.08 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  adult 70kg: id=metronidazole_tetanus_newborn_8to28d status=None
+    {"error": "Not covered above age 0.08 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  pregnant adult 70kg: id=metronidazole_tetanus_newborn_8to28d status=None
+    {"error": "Not covered above age 0.08 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+
+=== metronidazole_tetanus_child (Metronidazole; tetanus: child 1 month to 17 years)
+  newborn 0.02y 3kg: id=metronidazole_tetanus_child status=None
+    {"error": "Not covered under age 0.08 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  1y 10kg: id=metronidazole_tetanus_child status=Provisional
+    {"dose": {"frequency": "every 8 hours", "duration": "7 days", "capped_at_max_single_dose": false, "mg_per_kg": [10.0, 10.0], "mg_low": 100.0, "mg_high": 100.0, "max_daily_mg_for_this_person": 1500.0, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 300.0, "arithmetic": "10-10 mg/kg x 10 kg = 100-100 mg per dose; 100 mg x 3 doses a day = 300 mg a day"}, "arithmetic": "10-10 mg/kg x 10 kg = 100-100 mg per dose; 100 mg x 3 doses a day = 300 mg a day", "duration": "7 days"}
+  5y 18kg: id=metronidazole_tetanus_child status=Provisional
+    {"dose": {"frequency": "every 8 hours", "duration": "7 days", "capped_at_max_single_dose": false, "mg_per_kg": [10.0, 10.0], "mg_low": 180.0, "mg_high": 180.0, "max_daily_mg_for_this_person": 1500.0, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 540.0, "arithmetic": "10-10 mg/kg x 18 kg = 180-180 mg per dose; 180 mg x 3 doses a day = 540 mg a day"}, "arithmetic": "10-10 mg/kg x 18 kg = 180-180 mg per dose; 180 mg x 3 doses a day = 540 mg a day", "duration": "7 days"}
+  10y 30kg: id=metronidazole_tetanus_child status=Provisional
+    {"dose": {"frequency": "every 8 hours", "duration": "7 days", "capped_at_max_single_dose": false, "mg_per_kg": [10.0, 10.0], "mg_low": 300.0, "mg_high": 300.0, "max_daily_mg_for_this_person": 1500.0, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 900.0, "arithmetic": "10-10 mg/kg x 30 kg = 300-300 mg per dose; 300 mg x 3 doses a day = 900 mg a day"}, "arithmetic": "10-10 mg/kg x 30 kg = 300-300 mg per dose; 300 mg x 3 doses a day = 900 mg a day", "duration": "7 days"}
+  15y 50kg: id=metronidazole_tetanus_child status=Provisional
+    {"dose": {"frequency": "every 8 hours", "duration": "7 days", "capped_at_max_single_dose": false, "mg_per_kg": [10.0, 10.0], "mg_low": 500.0, "mg_high": 500.0, "max_daily_mg_for_this_person": 1500.0, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 1500.0, "arithmetic": "10-10 mg/kg x 50 kg = 500-500 mg per dose; 500 mg x 3 doses a day = 1500 mg a day"}, "arithmetic": "10-10 mg/kg x 50 kg = 500-500 mg per dose; 500 mg x 3 doses a day = 1500 mg a day", "duration": "7 days"}
+  adult 70kg: id=metronidazole_tetanus_child status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  pregnant adult 70kg: id=metronidazole_tetanus_child status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+
+=== metronidazole_tetanus_adult (Metronidazole; tetanus: adults)
+  newborn 0.02y 3kg: id=metronidazole_tetanus_adult status=None
+    {"error": "Not covered under age 18 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  1y 10kg: id=metronidazole_tetanus_adult status=None
+    {"error": "Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  5y 18kg: id=metronidazole_tetanus_adult status=None
+    {"error": "Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  10y 30kg: id=metronidazole_tetanus_adult status=None
+    {"error": "Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  15y 50kg: id=metronidazole_tetanus_adult status=None
+    {"error": "Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  adult 70kg: id=metronidazole_tetanus_adult status=Provisional
+    {"dose": {"frequency": "every 8 hours", "duration": "7 days", "fixed_dose": "Adults: 500 mg IV every 8 hours for 7 days (MSF).", "adult_dose_mg": 500, "arithmetic": "500 mg x 3 doses a day = 1500 mg a day", "mg_low": 500, "mg_high": 500, "max_daily_mg_for_this_person": null, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 1500.0}, "arithmetic": "500 mg x 3 doses a day = 1500 mg a day", "duration": "7 days"}
+  pregnant adult 70kg: id=metronidazole_tetanus_adult status=Provisional
+    {"dose": {"frequency": "every 8 hours", "duration": "7 days", "fixed_dose": "Adults: 500 mg IV every 8 hours for 7 days (MSF).", "adult_dose_mg": 500, "arithmetic": "500 mg x 3 doses a day = 1500 mg a day", "mg_low": 500, "mg_high": 500, "max_daily_mg_for_this_person": null, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 1500.0}, "arithmetic": "500 mg x 3 doses a day = 1500 mg a day", "duration": "7 days"}
+
+=== chloramphenicol_eye_corneal_abrasion (chloramphenicol eye ointment; scratched eye surface (corneal abrasion))
+  newborn 0.02y 3kg: id=chloramphenicol_eye_corneal_abrasion status=None
+    {"error": "Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help."}
+  1y 10kg: id=chloramphenicol_eye_corneal_abrasion status=Provisional
+    {"dose": {"frequency": "four times a day", "duration": "5 days", "fixed_dose": "Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).", "arithmetic": "Fixed dose (not weight-based): Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).", "max_daily_mg_for_this_person": null, "doses_per_day": [4.0, 4.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).", "duration": "5 days"}
+  5y 18kg: id=chloramphenicol_eye_corneal_abrasion status=Provisional
+    {"dose": {"frequency": "four times a day", "duration": "5 days", "fixed_dose": "Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).", "arithmetic": "Fixed dose (not weight-based): Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).", "max_daily_mg_for_this_person": null, "doses_per_day": [4.0, 4.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).", "duration": "5 days"}
+  10y 30kg: id=chloramphenicol_eye_corneal_abrasion status=Provisional
+    {"dose": {"frequency": "four times a day", "duration": "5 days", "fixed_dose": "Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).", "arithmetic": "Fixed dose (not weight-based): Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).", "max_daily_mg_for_this_person": null, "doses_per_day": [4.0, 4.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).", "duration": "5 days"}
+  15y 50kg: id=chloramphenicol_eye_corneal_abrasion status=Provisional
+    {"dose": {"frequency": "four times a day", "duration": "5 days", "fixed_dose": "Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).", "arithmetic": "Fixed dose (not weight-based): Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).", "max_daily_mg_for_this_person": null, "doses_per_day": [4.0, 4.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).", "duration": "5 days"}
+  adult 70kg: id=chloramphenicol_eye_corneal_abrasion status=Provisional
+    {"dose": {"frequency": "four times a day", "duration": "5 days", "fixed_dose": "Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).", "arithmetic": "Fixed dose (not weight-based): Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).", "max_daily_mg_for_this_person": null, "doses_per_day": [4.0, 4.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).", "duration": "5 days"}
+  pregnant adult 70kg: id=chloramphenicol_eye_corneal_abrasion status=Provisional
+    {"dose": {"frequency": "four times a day", "duration": "5 days", "fixed_dose": "Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).", "arithmetic": "Fixed dose (not weight-based): Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).", "max_daily_mg_for_this_person": null, "doses_per_day": [4.0, 4.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): Moorfields: 'Instil chloramphenicol ointment 1% stat' (once straight away), then 'Oc chloramphenicol qds for 5 days after removal of pad or immediately in patients not padded' (four times a day, 5 days). The strength/form of the 5-day course is not printed ('Oc' usually means eye ointment - vetter note, not page text).", "duration": "5 days"}
+
+=== mebendazole_worms (Mebendazole; worms (whipworm; roundworm; hookworm), 3-day course: 10 kg and over (over 6 months))
+  newborn 0.02y 3kg: id=mebendazole_worms status=None
+    {"error": "Not covered under age 0.5 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=mebendazole_worms status=Verified
+    {"dose": {"frequency": "2 times daily", "duration": "3 days", "fixed_dose": "100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).", "arithmetic": "Fixed dose (not weight-based): 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).", "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).", "duration": "3 days"}
+  5y 18kg: id=mebendazole_worms status=Verified
+    {"dose": {"frequency": "2 times daily", "duration": "3 days", "fixed_dose": "100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).", "arithmetic": "Fixed dose (not weight-based): 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).", "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).", "duration": "3 days"}
+  10y 30kg: id=mebendazole_worms status=Verified
+    {"dose": {"frequency": "2 times daily", "duration": "3 days", "fixed_dose": "100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).", "arithmetic": "Fixed dose (not weight-based): 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).", "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).", "duration": "3 days"}
+  15y 50kg: id=mebendazole_worms status=Verified
+    {"dose": {"frequency": "2 times daily", "duration": "3 days", "fixed_dose": "100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).", "arithmetic": "Fixed dose (not weight-based): 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).", "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).", "duration": "3 days"}
+  adult 70kg: id=mebendazole_worms status=Verified
+    {"dose": {"frequency": "2 times daily", "duration": "3 days", "fixed_dose": "100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).", "arithmetic": "Fixed dose (not weight-based): 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).", "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).", "duration": "3 days"}
+  pregnant adult 70kg: id=mebendazole_worms status=Verified
+    {"dose": {"frequency": "2 times daily", "duration": "3 days", "fixed_dose": "100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).", "arithmetic": "Fixed dose (not weight-based): 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).", "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 100 mg 2 times daily for 3 days (MSF; CDC - same for adults and children).", "duration": "3 days"}
+
+=== mebendazole_worms_under10kg (Mebendazole; worms (whipworm; roundworm; hookworm), 3-day course: child over 6 months, under 10 kg)
+  newborn 0.02y 3kg: id=mebendazole_worms_under10kg status=None
+    {"error": "Not covered under age 0.5 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=mebendazole_worms_under10kg status=None
+    {"error": "Only covers weight under 10 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  5y 18kg: id=mebendazole_worms_under10kg status=None
+    {"error": "Only covers weight under 10 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  10y 30kg: id=mebendazole_worms_under10kg status=None
+    {"error": "Only covers weight under 10 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  15y 50kg: id=mebendazole_worms_under10kg status=None
+    {"error": "Only covers weight under 10 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  adult 70kg: id=mebendazole_worms_under10kg status=None
+    {"error": "Only covers weight under 10 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  pregnant adult 70kg: id=mebendazole_worms_under10kg status=None
+    {"error": "Only covers weight under 10 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id."}
+
+=== albendazole_whipworm (Albendazole; whipworm (trichuriasis), 3-day course: 10 kg and over (over 6 months))
+  newborn 0.02y 3kg: id=albendazole_whipworm status=None
+    {"error": "Not covered under age 0.5 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=albendazole_whipworm status=Verified
+    {"dose": {"frequency": "once daily", "duration": "3 days", "fixed_dose": "400 mg once daily for 3 days (MSF; CDC - on an empty stomach).", "arithmetic": "Fixed dose (not weight-based): 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).", "duration": "3 days"}
+  5y 18kg: id=albendazole_whipworm status=Verified
+    {"dose": {"frequency": "once daily", "duration": "3 days", "fixed_dose": "400 mg once daily for 3 days (MSF; CDC - on an empty stomach).", "arithmetic": "Fixed dose (not weight-based): 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).", "duration": "3 days"}
+  10y 30kg: id=albendazole_whipworm status=Verified
+    {"dose": {"frequency": "once daily", "duration": "3 days", "fixed_dose": "400 mg once daily for 3 days (MSF; CDC - on an empty stomach).", "arithmetic": "Fixed dose (not weight-based): 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).", "duration": "3 days"}
+  15y 50kg: id=albendazole_whipworm status=Verified
+    {"dose": {"frequency": "once daily", "duration": "3 days", "fixed_dose": "400 mg once daily for 3 days (MSF; CDC - on an empty stomach).", "arithmetic": "Fixed dose (not weight-based): 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).", "duration": "3 days"}
+  adult 70kg: id=albendazole_whipworm status=Verified
+    {"dose": {"frequency": "once daily", "duration": "3 days", "fixed_dose": "400 mg once daily for 3 days (MSF; CDC - on an empty stomach).", "arithmetic": "Fixed dose (not weight-based): 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).", "duration": "3 days"}
+  pregnant adult 70kg: id=albendazole_whipworm status=Verified
+    {"dose": {"frequency": "once daily", "duration": "3 days", "fixed_dose": "400 mg once daily for 3 days (MSF; CDC - on an empty stomach).", "arithmetic": "Fixed dose (not weight-based): 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 400 mg once daily for 3 days (MSF; CDC - on an empty stomach).", "duration": "3 days"}
+
+=== albendazole_whipworm_under10kg (Albendazole; whipworm (trichuriasis), 3-day course: child over 6 months, under 10 kg)
+  newborn 0.02y 3kg: id=albendazole_whipworm_under10kg status=None
+    {"error": "Not covered under age 0.5 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=albendazole_whipworm_under10kg status=None
+    {"error": "Only covers weight under 10 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  5y 18kg: id=albendazole_whipworm_under10kg status=None
+    {"error": "Only covers weight under 10 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  10y 30kg: id=albendazole_whipworm_under10kg status=None
+    {"error": "Only covers weight under 10 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  15y 50kg: id=albendazole_whipworm_under10kg status=None
+    {"error": "Only covers weight under 10 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  adult 70kg: id=albendazole_whipworm_under10kg status=None
+    {"error": "Only covers weight under 10 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  pregnant adult 70kg: id=albendazole_whipworm_under10kg status=None
+    {"error": "Only covers weight under 10 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id."}
+
+=== ivermectin_whipworm (Ivermectin; whipworm (trichuriasis), 3-day course: 15 kg and over)
+  newborn 0.02y 3kg: id=ivermectin_whipworm status=None
+    {"error": "Not covered under 15 kg (person is 3 kg). No vetted dose covers this person; get help."}
+  1y 10kg: id=ivermectin_whipworm status=None
+    {"error": "Not covered under 15 kg (person is 10 kg). No vetted dose covers this person; get help."}
+  5y 18kg: id=ivermectin_whipworm status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "3 days", "capped_at_max_single_dose": false, "mg_per_kg": [0.2, 0.2], "mg_low": 3.6, "mg_high": 3.6, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 3.6, "arithmetic": "0.2-0.2 mg/kg x 18 kg = 3.6-3.6 mg per dose; 3.6 mg x 1 doses a day = 3.6 mg a day"}, "arithmetic": "0.2-0.2 mg/kg x 18 kg = 3.6-3.6 mg per dose; 3.6 mg x 1 doses a day = 3.6 mg a day", "duration": "3 days"}
+  10y 30kg: id=ivermectin_whipworm status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "3 days", "capped_at_max_single_dose": false, "mg_per_kg": [0.2, 0.2], "mg_low": 6.0, "mg_high": 6.0, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 6.0, "arithmetic": "0.2-0.2 mg/kg x 30 kg = 6-6 mg per dose; 6 mg x 1 doses a day = 6 mg a day"}, "arithmetic": "0.2-0.2 mg/kg x 30 kg = 6-6 mg per dose; 6 mg x 1 doses a day = 6 mg a day", "duration": "3 days"}
+  15y 50kg: id=ivermectin_whipworm status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "3 days", "capped_at_max_single_dose": false, "mg_per_kg": [0.2, 0.2], "mg_low": 10.0, "mg_high": 10.0, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 10.0, "arithmetic": "0.2-0.2 mg/kg x 50 kg = 10-10 mg per dose; 10 mg x 1 doses a day = 10 mg a day"}, "arithmetic": "0.2-0.2 mg/kg x 50 kg = 10-10 mg per dose; 10 mg x 1 doses a day = 10 mg a day", "duration": "3 days"}
+  adult 70kg: id=ivermectin_whipworm status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "3 days", "capped_at_max_single_dose": false, "mg_per_kg": [0.2, 0.2], "mg_low": 14.0, "mg_high": 14.0, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 14.0, "arithmetic": "0.2-0.2 mg/kg x 70 kg = 14-14 mg per dose; 14 mg x 1 doses a day = 14 mg a day"}, "arithmetic": "0.2-0.2 mg/kg x 70 kg = 14-14 mg per dose; 14 mg x 1 doses a day = 14 mg a day", "duration": "3 days"}
+  pregnant adult 70kg: id=ivermectin_whipworm status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "3 days", "capped_at_max_single_dose": false, "mg_per_kg": [0.2, 0.2], "mg_low": 14.0, "mg_high": 14.0, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 14.0, "arithmetic": "0.2-0.2 mg/kg x 70 kg = 14-14 mg per dose; 14 mg x 1 doses a day = 14 mg a day"}, "arithmetic": "0.2-0.2 mg/kg x 70 kg = 14-14 mg per dose; 14 mg x 1 doses a day = 14 mg a day", "duration": "3 days"}
+
+=== albendazole_trichinellosis (Albendazole; trichinellosis (trichinosis; from undercooked pork, bear or wild game): child 2 to 17 year)
+  newborn 0.02y 3kg: id=albendazole_trichinellosis status=None
+    {"error": "Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=albendazole_trichinellosis status=None
+    {"error": "Not covered under age 2 years (person is 1). No vetted dose covers this person; get help."}
+  5y 18kg: id=albendazole_trichinellosis status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "10 to 15 days (MSF)", "capped_at_max_single_dose": false, "mg_per_kg": [5.0, 5.0], "mg_low": 90.0, "mg_high": 90.0, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 180.0, "arithmetic": "5-5 mg/kg x 18 kg = 90-90 mg per dose; 90 mg x 2 doses a day = 180 mg a day"}, "arithmetic": "5-5 mg/kg x 18 kg = 90-90 mg per dose; 90 mg x 2 doses a day = 180 mg a day", "duration": "10 to 15 days (MSF)"}
+  10y 30kg: id=albendazole_trichinellosis status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "10 to 15 days (MSF)", "capped_at_max_single_dose": false, "mg_per_kg": [5.0, 5.0], "mg_low": 150.0, "mg_high": 150.0, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 300.0, "arithmetic": "5-5 mg/kg x 30 kg = 150-150 mg per dose; 150 mg x 2 doses a day = 300 mg a day"}, "arithmetic": "5-5 mg/kg x 30 kg = 150-150 mg per dose; 150 mg x 2 doses a day = 300 mg a day", "duration": "10 to 15 days (MSF)"}
+  15y 50kg: id=albendazole_trichinellosis status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "10 to 15 days (MSF)", "capped_at_max_single_dose": false, "mg_per_kg": [5.0, 5.0], "mg_low": 250.0, "mg_high": 250.0, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 500.0, "arithmetic": "5-5 mg/kg x 50 kg = 250-250 mg per dose; 250 mg x 2 doses a day = 500 mg a day"}, "arithmetic": "5-5 mg/kg x 50 kg = 250-250 mg per dose; 250 mg x 2 doses a day = 500 mg a day", "duration": "10 to 15 days (MSF)"}
+  adult 70kg: id=albendazole_trichinellosis status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  pregnant adult 70kg: id=albendazole_trichinellosis status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+
+=== albendazole_trichinellosis_adult (Albendazole; trichinellosis (trichinosis; from undercooked pork, bear or wild game): adults)
+  newborn 0.02y 3kg: id=albendazole_trichinellosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=albendazole_trichinellosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 1). No vetted dose covers this person; get help."}
+  5y 18kg: id=albendazole_trichinellosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  10y 30kg: id=albendazole_trichinellosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  15y 50kg: id=albendazole_trichinellosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  adult 70kg: id=albendazole_trichinellosis_adult status=Verified
+    {"dose": {"frequency": "2 times daily", "duration": "MSF 10-15 days; CDC 8-14 days", "fixed_dose": "Adults: 400 mg 2 times daily; MSF 10 to 15 days, CDC 8 to 14 days.", "adult_dose_mg": 400, "arithmetic": "400 mg x 2 doses a day = 800 mg a day", "mg_low": 400, "mg_high": 400, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 800.0}, "arithmetic": "400 mg x 2 doses a day = 800 mg a day", "duration": "MSF 10-15 days; CDC 8-14 days"}
+  pregnant adult 70kg: id=albendazole_trichinellosis_adult status=Verified
+    {"dose": {"frequency": "2 times daily", "duration": "MSF 10-15 days; CDC 8-14 days", "fixed_dose": "Adults: 400 mg 2 times daily; MSF 10 to 15 days, CDC 8 to 14 days.", "adult_dose_mg": 400, "arithmetic": "400 mg x 2 doses a day = 800 mg a day", "mg_low": 400, "mg_high": 400, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 800.0}, "arithmetic": "400 mg x 2 doses a day = 800 mg a day", "duration": "MSF 10-15 days; CDC 8-14 days"}
+
+=== mebendazole_trichinellosis (Mebendazole; trichinellosis (trichinosis): child 2 to 17 years)
+  newborn 0.02y 3kg: id=mebendazole_trichinellosis status=None
+    {"error": "Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=mebendazole_trichinellosis status=None
+    {"error": "Not covered under age 2 years (person is 1). No vetted dose covers this person; get help."}
+  5y 18kg: id=mebendazole_trichinellosis status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "10 to 15 days (MSF)", "capped_at_max_single_dose": false, "mg_per_kg": [2.5, 2.5], "mg_low": 45.0, "mg_high": 45.0, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 90.0, "arithmetic": "2.5-2.5 mg/kg x 18 kg = 45-45 mg per dose; 45 mg x 2 doses a day = 90 mg a day"}, "arithmetic": "2.5-2.5 mg/kg x 18 kg = 45-45 mg per dose; 45 mg x 2 doses a day = 90 mg a day", "duration": "10 to 15 days (MSF)"}
+  10y 30kg: id=mebendazole_trichinellosis status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "10 to 15 days (MSF)", "capped_at_max_single_dose": false, "mg_per_kg": [2.5, 2.5], "mg_low": 75.0, "mg_high": 75.0, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 150.0, "arithmetic": "2.5-2.5 mg/kg x 30 kg = 75-75 mg per dose; 75 mg x 2 doses a day = 150 mg a day"}, "arithmetic": "2.5-2.5 mg/kg x 30 kg = 75-75 mg per dose; 75 mg x 2 doses a day = 150 mg a day", "duration": "10 to 15 days (MSF)"}
+  15y 50kg: id=mebendazole_trichinellosis status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "10 to 15 days (MSF)", "capped_at_max_single_dose": false, "mg_per_kg": [2.5, 2.5], "mg_low": 125.0, "mg_high": 125.0, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 250.0, "arithmetic": "2.5-2.5 mg/kg x 50 kg = 125-125 mg per dose; 125 mg x 2 doses a day = 250 mg a day"}, "arithmetic": "2.5-2.5 mg/kg x 50 kg = 125-125 mg per dose; 125 mg x 2 doses a day = 250 mg a day", "duration": "10 to 15 days (MSF)"}
+  adult 70kg: id=mebendazole_trichinellosis status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  pregnant adult 70kg: id=mebendazole_trichinellosis status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+
+=== mebendazole_trichinellosis_adult (Mebendazole; trichinellosis (trichinosis): adults)
+  newborn 0.02y 3kg: id=mebendazole_trichinellosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=mebendazole_trichinellosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 1). No vetted dose covers this person; get help."}
+  5y 18kg: id=mebendazole_trichinellosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  10y 30kg: id=mebendazole_trichinellosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  15y 50kg: id=mebendazole_trichinellosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  adult 70kg: id=mebendazole_trichinellosis_adult status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "10 to 15 days", "fixed_dose": "Adults: 200 mg 2 times daily for 10 to 15 days (MSF).", "adult_dose_mg": 200, "arithmetic": "200 mg x 2 doses a day = 400 mg a day", "mg_low": 200, "mg_high": 200, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 400.0}, "arithmetic": "200 mg x 2 doses a day = 400 mg a day", "duration": "10 to 15 days"}
+  pregnant adult 70kg: id=mebendazole_trichinellosis_adult status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "10 to 15 days", "fixed_dose": "Adults: 200 mg 2 times daily for 10 to 15 days (MSF).", "adult_dose_mg": 200, "arithmetic": "200 mg x 2 doses a day = 400 mg a day", "mg_low": 200, "mg_high": 200, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 400.0}, "arithmetic": "200 mg x 2 doses a day = 400 mg a day", "duration": "10 to 15 days"}
+
+=== prednisolone_trichinellosis (prednisolone; trichinellosis (trichinosis), with albendazole or mebendazole: child over 2 years and adul)
+  newborn 0.02y 3kg: id=prednisolone_trichinellosis status=None
+    {"error": "Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=prednisolone_trichinellosis status=None
+    {"error": "Not covered under age 2 years (person is 1). No vetted dose covers this person; get help."}
+  5y 18kg: id=prednisolone_trichinellosis status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "for the whole anthelmintic course (10 to 15 days) (MSF)", "capped_at_max_single_dose": false, "mg_per_kg": [0.5, 1.0], "mg_low": 9.0, "mg_high": 18.0, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 18.0, "arithmetic": "0.5-1 mg/kg x 18 kg = 9-18 mg per dose; 18 mg x 1 doses a day = 18 mg a day"}, "arithmetic": "0.5-1 mg/kg x 18 kg = 9-18 mg per dose; 18 mg x 1 doses a day = 18 mg a day", "duration": "for the whole anthelmintic course (10 to 15 days) (MSF)"}
+  10y 30kg: id=prednisolone_trichinellosis status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "for the whole anthelmintic course (10 to 15 days) (MSF)", "capped_at_max_single_dose": false, "mg_per_kg": [0.5, 1.0], "mg_low": 15.0, "mg_high": 30.0, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 30.0, "arithmetic": "0.5-1 mg/kg x 30 kg = 15-30 mg per dose; 30 mg x 1 doses a day = 30 mg a day"}, "arithmetic": "0.5-1 mg/kg x 30 kg = 15-30 mg per dose; 30 mg x 1 doses a day = 30 mg a day", "duration": "for the whole anthelmintic course (10 to 15 days) (MSF)"}
+  15y 50kg: id=prednisolone_trichinellosis status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "for the whole anthelmintic course (10 to 15 days) (MSF)", "capped_at_max_single_dose": false, "mg_per_kg": [0.5, 1.0], "mg_low": 25.0, "mg_high": 50.0, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 50.0, "arithmetic": "0.5-1 mg/kg x 50 kg = 25-50 mg per dose; 50 mg x 1 doses a day = 50 mg a day"}, "arithmetic": "0.5-1 mg/kg x 50 kg = 25-50 mg per dose; 50 mg x 1 doses a day = 50 mg a day", "duration": "for the whole anthelmintic course (10 to 15 days) (MSF)"}
+  adult 70kg: id=prednisolone_trichinellosis status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "for the whole anthelmintic course (10 to 15 days) (MSF)", "capped_at_max_single_dose": false, "mg_per_kg": [0.5, 1.0], "mg_low": 35.0, "mg_high": 70.0, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 70.0, "arithmetic": "0.5-1 mg/kg x 70 kg = 35-70 mg per dose; 70 mg x 1 doses a day = 70 mg a day"}, "arithmetic": "0.5-1 mg/kg x 70 kg = 35-70 mg per dose; 70 mg x 1 doses a day = 70 mg a day", "duration": "for the whole anthelmintic course (10 to 15 days) (MSF)"}
+  pregnant adult 70kg: id=prednisolone_trichinellosis status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "for the whole anthelmintic course (10 to 15 days) (MSF)", "capped_at_max_single_dose": false, "mg_per_kg": [0.5, 1.0], "mg_low": 35.0, "mg_high": 70.0, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 70.0, "arithmetic": "0.5-1 mg/kg x 70 kg = 35-70 mg per dose; 70 mg x 1 doses a day = 70 mg a day"}, "arithmetic": "0.5-1 mg/kg x 70 kg = 35-70 mg per dose; 70 mg x 1 doses a day = 70 mg a day", "duration": "for the whole anthelmintic course (10 to 15 days) (MSF)"}
+
+=== mupirocin_impetigo (Mupirocin; impetigo (crusted skin sores), few lesions)
+  newborn 0.02y 3kg: id=mupirocin_impetigo status=None
+    {"error": "Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help."}
+  1y 10kg: id=mupirocin_impetigo status=Provisional
+    {"dose": {"frequency": "3 times daily", "duration": "7 days", "fixed_dose": "2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).", "arithmetic": "Fixed dose (not weight-based): 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).", "max_daily_mg_for_this_person": null, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).", "duration": "7 days"}
+  5y 18kg: id=mupirocin_impetigo status=Provisional
+    {"dose": {"frequency": "3 times daily", "duration": "7 days", "fixed_dose": "2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).", "arithmetic": "Fixed dose (not weight-based): 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).", "max_daily_mg_for_this_person": null, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).", "duration": "7 days"}
+  10y 30kg: id=mupirocin_impetigo status=Provisional
+    {"dose": {"frequency": "3 times daily", "duration": "7 days", "fixed_dose": "2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).", "arithmetic": "Fixed dose (not weight-based): 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).", "max_daily_mg_for_this_person": null, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).", "duration": "7 days"}
+  15y 50kg: id=mupirocin_impetigo status=Provisional
+    {"dose": {"frequency": "3 times daily", "duration": "7 days", "fixed_dose": "2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).", "arithmetic": "Fixed dose (not weight-based): 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).", "max_daily_mg_for_this_person": null, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).", "duration": "7 days"}
+  adult 70kg: id=mupirocin_impetigo status=Provisional
+    {"dose": {"frequency": "3 times daily", "duration": "7 days", "fixed_dose": "2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).", "arithmetic": "Fixed dose (not weight-based): 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).", "max_daily_mg_for_this_person": null, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).", "duration": "7 days"}
+  pregnant adult 70kg: id=mupirocin_impetigo status=Provisional
+    {"dose": {"frequency": "3 times daily", "duration": "7 days", "fixed_dose": "2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).", "arithmetic": "Fixed dose (not weight-based): 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).", "max_daily_mg_for_this_person": null, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 2% mupirocin ointment: one application 3 times daily for 7 days; reassess after 3 days (MSF).", "duration": "7 days"}
+
+=== miconazole_skin (Miconazole; fungal skin infection (ringworm; skin-fold candidiasis))
+  newborn 0.02y 3kg: id=miconazole_skin status=None
+    {"error": "Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help."}
+  1y 10kg: id=miconazole_skin status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "2 to 4 weeks", "fixed_dose": "Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).", "arithmetic": "Fixed dose (not weight-based): Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).", "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).", "duration": "2 to 4 weeks"}
+  5y 18kg: id=miconazole_skin status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "2 to 4 weeks", "fixed_dose": "Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).", "arithmetic": "Fixed dose (not weight-based): Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).", "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).", "duration": "2 to 4 weeks"}
+  10y 30kg: id=miconazole_skin status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "2 to 4 weeks", "fixed_dose": "Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).", "arithmetic": "Fixed dose (not weight-based): Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).", "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).", "duration": "2 to 4 weeks"}
+  15y 50kg: id=miconazole_skin status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "2 to 4 weeks", "fixed_dose": "Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).", "arithmetic": "Fixed dose (not weight-based): Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).", "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).", "duration": "2 to 4 weeks"}
+  adult 70kg: id=miconazole_skin status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "2 to 4 weeks", "fixed_dose": "Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).", "arithmetic": "Fixed dose (not weight-based): Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).", "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).", "duration": "2 to 4 weeks"}
+  pregnant adult 70kg: id=miconazole_skin status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "2 to 4 weeks", "fixed_dose": "Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).", "arithmetic": "Fixed dose (not weight-based): Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).", "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): Miconazole 2% cream: one application 2 times daily; skin folds 2 to 4 weeks; body ringworm 2 to 4 weeks or until 2 weeks after it clears; scalp ringworm (with oral treatment) 2 weeks or longer (MSF).", "duration": "2 to 4 weeks"}
+
+=== griseofulvin_scalp_ringworm (Griseofulvin; scalp ringworm (tinea capitis): child 1 to 11 years)
+  newborn 0.02y 3kg: id=griseofulvin_scalp_ringworm status=None
+    {"error": "Not covered under age 1 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=griseofulvin_scalp_ringworm status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "6 weeks minimum (up to 8 to 12 weeks)", "capped_at_max_single_dose": false, "mg_per_kg": [10.0, 20.0], "mg_low": 100.0, "mg_high": 200.0, "max_daily_mg_for_this_person": 500.0, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 200.0, "arithmetic": "10-20 mg/kg x 10 kg = 100-200 mg per dose; 200 mg x 1 doses a day = 200 mg a day"}, "arithmetic": "10-20 mg/kg x 10 kg = 100-200 mg per dose; 200 mg x 1 doses a day = 200 mg a day", "duration": "6 weeks minimum (up to 8 to 12 weeks)"}
+  5y 18kg: id=griseofulvin_scalp_ringworm status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "6 weeks minimum (up to 8 to 12 weeks)", "capped_at_max_single_dose": false, "mg_per_kg": [10.0, 20.0], "mg_low": 180.0, "mg_high": 360.0, "max_daily_mg_for_this_person": 500.0, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 360.0, "arithmetic": "10-20 mg/kg x 18 kg = 180-360 mg per dose; 360 mg x 1 doses a day = 360 mg a day"}, "arithmetic": "10-20 mg/kg x 18 kg = 180-360 mg per dose; 360 mg x 1 doses a day = 360 mg a day", "duration": "6 weeks minimum (up to 8 to 12 weeks)"}
+  10y 30kg: id=griseofulvin_scalp_ringworm status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "6 weeks minimum (up to 8 to 12 weeks)", "capped_at_max_single_dose": true, "mg_per_kg": [10.0, 20.0], "mg_low": 300.0, "mg_high": 500, "max_daily_mg_for_this_person": 500.0, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 500.0, "arithmetic": "10-20 mg/kg x 30 kg = 300-600 mg per dose; capped at the maximum single dose of 500 mg; 500 mg x 1 doses a day = 500 mg a day"}, "arithmetic": "10-20 mg/kg x 30 kg = 300-600 mg per dose; capped at the maximum single dose of 500 mg; 500 mg x 1 doses a day = 500 mg a day", "duration": "6 weeks minimum (up to 8 to 12 weeks)"}
+  15y 50kg: id=griseofulvin_scalp_ringworm status=None
+    {"error": "Not covered above age 11.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  adult 70kg: id=griseofulvin_scalp_ringworm status=None
+    {"error": "Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  pregnant adult 70kg: id=griseofulvin_scalp_ringworm status=None
+    {"error": "Not covered above age 11.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.", "pregnancy_warning": "PREGNANCY WARNING: at least one source says to avoid this medicine in pregnancy (exact wording, trimester and exceptions in pregnancy_cautions). The dose is shown because the owner's rule is to give all information; prefer another vetted medicine unless the sources' exceptions apply.", "pregnancy_cautions": ["Pregnancy and breastfeeding: 'In pregnant lactating/breastfeeding women: oral antifungals are contraindicated' (MSF, verbatim); apply a topical treatment (miconazole 2% cream or Whitfield's ointment) to limit spread until oral treatment is possible."]}
+
+=== griseofulvin_scalp_ringworm_12plus (Griseofulvin; scalp ringworm (tinea capitis): 12 years and over and adults)
+  newborn 0.02y 3kg: id=griseofulvin_scalp_ringworm_12plus status=None
+    {"error": "Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=griseofulvin_scalp_ringworm_12plus status=None
+    {"error": "Not covered under age 12 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  5y 18kg: id=griseofulvin_scalp_ringworm_12plus status=None
+    {"error": "Not covered under age 12 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  10y 30kg: id=griseofulvin_scalp_ringworm_12plus status=None
+    {"error": "Not covered under age 12 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  15y 50kg: id=griseofulvin_scalp_ringworm_12plus status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "6 weeks minimum (up to 8 to 12 weeks)", "fixed_dose": "500 mg to 1 g once daily, depending on severity, for 6 weeks minimum (up to 8 to 12 weeks) (MSF).", "arithmetic": "Fixed dose (not weight-based): 500 mg to 1 g once daily, depending on severity, for 6 weeks minimum (up to 8 to 12 weeks) (MSF).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 500 mg to 1 g once daily, depending on severity, for 6 weeks minimum (up to 8 to 12 weeks) (MSF).", "duration": "6 weeks minimum (up to 8 to 12 weeks)"}
+  adult 70kg: id=griseofulvin_scalp_ringworm_12plus status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "6 weeks minimum (up to 8 to 12 weeks)", "fixed_dose": "500 mg to 1 g once daily, depending on severity, for 6 weeks minimum (up to 8 to 12 weeks) (MSF).", "arithmetic": "Fixed dose (not weight-based): 500 mg to 1 g once daily, depending on severity, for 6 weeks minimum (up to 8 to 12 weeks) (MSF).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 500 mg to 1 g once daily, depending on severity, for 6 weeks minimum (up to 8 to 12 weeks) (MSF).", "duration": "6 weeks minimum (up to 8 to 12 weeks)"}
+  pregnant adult 70kg: id=griseofulvin_scalp_ringworm_12plus status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "6 weeks minimum (up to 8 to 12 weeks)", "fixed_dose": "500 mg to 1 g once daily, depending on severity, for 6 weeks minimum (up to 8 to 12 weeks) (MSF).", "arithmetic": "Fixed dose (not weight-based): 500 mg to 1 g once daily, depending on severity, for 6 weeks minimum (up to 8 to 12 weeks) (MSF).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 500 mg to 1 g once daily, depending on severity, for 6 weeks minimum (up to 8 to 12 weeks) (MSF).", "duration": "6 weeks minimum (up to 8 to 12 weeks)", "pregnancy_warning": "PREGNANCY WARNING: at least one source says to avoid this medicine in pregnancy (exact wording, trimester and exceptions in pregnancy_cautions). The dose is shown because the owner's rule is to give all information; prefer another vetted medicine unless the sources' exceptions apply.", "pregnancy_cautions": ["Pregnancy and breastfeeding: 'In pregnant lactating/breastfeeding women: oral antifungals are contraindicated' (MSF, verbatim); apply a topical treatment (miconazole 2% cream or Whitfield's ointment) to limit spread until oral treatment is possible."]}
+
+=== itraconazole_scalp_ringworm (Itraconazole; scalp ringworm (tinea capitis): child)
+  newborn 0.02y 3kg: id=itraconazole_scalp_ringworm status=None
+    {"error": "Not covered under age 1 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=itraconazole_scalp_ringworm status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "4 to 6 weeks", "capped_at_max_single_dose": false, "mg_per_kg": [3.0, 5.0], "mg_low": 30.0, "mg_high": 50.0, "max_daily_mg_for_this_person": 200.0, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 50.0, "arithmetic": "3-5 mg/kg x 10 kg = 30-50 mg per dose; 50 mg x 1 doses a day = 50 mg a day"}, "arithmetic": "3-5 mg/kg x 10 kg = 30-50 mg per dose; 50 mg x 1 doses a day = 50 mg a day", "duration": "4 to 6 weeks"}
+  5y 18kg: id=itraconazole_scalp_ringworm status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "4 to 6 weeks", "capped_at_max_single_dose": false, "mg_per_kg": [3.0, 5.0], "mg_low": 54.0, "mg_high": 90.0, "max_daily_mg_for_this_person": 200.0, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 90.0, "arithmetic": "3-5 mg/kg x 18 kg = 54-90 mg per dose; 90 mg x 1 doses a day = 90 mg a day"}, "arithmetic": "3-5 mg/kg x 18 kg = 54-90 mg per dose; 90 mg x 1 doses a day = 90 mg a day", "duration": "4 to 6 weeks"}
+  10y 30kg: id=itraconazole_scalp_ringworm status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "4 to 6 weeks", "capped_at_max_single_dose": false, "mg_per_kg": [3.0, 5.0], "mg_low": 90.0, "mg_high": 150.0, "max_daily_mg_for_this_person": 200.0, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 150.0, "arithmetic": "3-5 mg/kg x 30 kg = 90-150 mg per dose; 150 mg x 1 doses a day = 150 mg a day"}, "arithmetic": "3-5 mg/kg x 30 kg = 90-150 mg per dose; 150 mg x 1 doses a day = 150 mg a day", "duration": "4 to 6 weeks"}
+  15y 50kg: id=itraconazole_scalp_ringworm status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "4 to 6 weeks", "capped_at_max_single_dose": true, "mg_per_kg": [3.0, 5.0], "mg_low": 150.0, "mg_high": 200, "max_daily_mg_for_this_person": 200.0, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 200.0, "arithmetic": "3-5 mg/kg x 50 kg = 150-250 mg per dose; capped at the maximum single dose of 200 mg; 200 mg x 1 doses a day = 200 mg a day"}, "arithmetic": "3-5 mg/kg x 50 kg = 150-250 mg per dose; capped at the maximum single dose of 200 mg; 200 mg x 1 doses a day = 200 mg a day", "duration": "4 to 6 weeks"}
+  adult 70kg: id=itraconazole_scalp_ringworm status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  pregnant adult 70kg: id=itraconazole_scalp_ringworm status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.", "pregnancy_warning": "PREGNANCY WARNING: at least one source says to avoid this medicine in pregnancy (exact wording, trimester and exceptions in pregnancy_cautions). The dose is shown because the owner's rule is to give all information; prefer another vetted medicine unless the sources' exceptions apply.", "pregnancy_cautions": ["Pregnancy and breastfeeding: 'In pregnant lactating/breastfeeding women: oral antifungals are contraindicated' (MSF, verbatim); apply a topical treatment (miconazole 2% cream or Whitfield's ointment) to limit spread until oral treatment is possible."]}
+
+=== itraconazole_scalp_ringworm_adult (Itraconazole; scalp ringworm (tinea capitis): adults)
+  newborn 0.02y 3kg: id=itraconazole_scalp_ringworm_adult status=None
+    {"error": "Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=itraconazole_scalp_ringworm_adult status=None
+    {"error": "Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  5y 18kg: id=itraconazole_scalp_ringworm_adult status=None
+    {"error": "Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  10y 30kg: id=itraconazole_scalp_ringworm_adult status=None
+    {"error": "Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  15y 50kg: id=itraconazole_scalp_ringworm_adult status=None
+    {"error": "Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  adult 70kg: id=itraconazole_scalp_ringworm_adult status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "2 to 4 weeks", "fixed_dose": "Adults: 200 mg once daily for 2 to 4 weeks (MSF).", "adult_dose_mg": 200, "arithmetic": "200 mg x 1 doses a day = 200 mg a day", "mg_low": 200, "mg_high": 200, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 200.0}, "arithmetic": "200 mg x 1 doses a day = 200 mg a day", "duration": "2 to 4 weeks"}
+  pregnant adult 70kg: id=itraconazole_scalp_ringworm_adult status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "2 to 4 weeks", "fixed_dose": "Adults: 200 mg once daily for 2 to 4 weeks (MSF).", "adult_dose_mg": 200, "arithmetic": "200 mg x 1 doses a day = 200 mg a day", "mg_low": 200, "mg_high": 200, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 200.0}, "arithmetic": "200 mg x 1 doses a day = 200 mg a day", "duration": "2 to 4 weeks", "pregnancy_warning": "PREGNANCY WARNING: at least one source says to avoid this medicine in pregnancy (exact wording, trimester and exceptions in pregnancy_cautions). The dose is shown because the owner's rule is to give all information; prefer another vetted medicine unless the sources' exceptions apply.", "pregnancy_cautions": ["Pregnancy and breastfeeding: 'In pregnant lactating/breastfeeding women: oral antifungals are contraindicated' (MSF, verbatim); apply a topical treatment (miconazole 2% cream or Whitfield's ointment) to limit spread until oral treatment is possible."]}
+
+=== azithromycin_leptospirosis (Azithromycin; leptospirosis, mild (MSF: 'particularly in pregnant women'): child 1 month to 17 years)
+  newborn 0.02y 3kg: id=azithromycin_leptospirosis status=None
+    {"error": "Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=azithromycin_leptospirosis status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "3 days: 10 mg/kg (max 500 mg) day 1, then 5 mg/kg (max 250 mg) days 2 and 3", "capped_at_max_single_dose": false, "mg_per_kg": [10.0, 10.0], "mg_low": 100.0, "mg_high": 100.0, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 100.0, "arithmetic": "10-10 mg/kg x 10 kg = 100-100 mg per dose; 100 mg x 1 doses a day = 100 mg a day"}, "arithmetic": "10-10 mg/kg x 10 kg = 100-100 mg per dose; 100 mg x 1 doses a day = 100 mg a day", "duration": "3 days: 10 mg/kg (max 500 mg) day 1, then 5 mg/kg (max 250 mg) days 2 and 3"}
+  5y 18kg: id=azithromycin_leptospirosis status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "3 days: 10 mg/kg (max 500 mg) day 1, then 5 mg/kg (max 250 mg) days 2 and 3", "capped_at_max_single_dose": false, "mg_per_kg": [10.0, 10.0], "mg_low": 180.0, "mg_high": 180.0, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 180.0, "arithmetic": "10-10 mg/kg x 18 kg = 180-180 mg per dose; 180 mg x 1 doses a day = 180 mg a day"}, "arithmetic": "10-10 mg/kg x 18 kg = 180-180 mg per dose; 180 mg x 1 doses a day = 180 mg a day", "duration": "3 days: 10 mg/kg (max 500 mg) day 1, then 5 mg/kg (max 250 mg) days 2 and 3"}
+  10y 30kg: id=azithromycin_leptospirosis status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "3 days: 10 mg/kg (max 500 mg) day 1, then 5 mg/kg (max 250 mg) days 2 and 3", "capped_at_max_single_dose": false, "mg_per_kg": [10.0, 10.0], "mg_low": 300.0, "mg_high": 300.0, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 300.0, "arithmetic": "10-10 mg/kg x 30 kg = 300-300 mg per dose; 300 mg x 1 doses a day = 300 mg a day"}, "arithmetic": "10-10 mg/kg x 30 kg = 300-300 mg per dose; 300 mg x 1 doses a day = 300 mg a day", "duration": "3 days: 10 mg/kg (max 500 mg) day 1, then 5 mg/kg (max 250 mg) days 2 and 3"}
+  15y 50kg: id=azithromycin_leptospirosis status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "3 days: 10 mg/kg (max 500 mg) day 1, then 5 mg/kg (max 250 mg) days 2 and 3", "capped_at_max_single_dose": false, "mg_per_kg": [10.0, 10.0], "mg_low": 500.0, "mg_high": 500.0, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 500.0, "arithmetic": "10-10 mg/kg x 50 kg = 500-500 mg per dose; 500 mg x 1 doses a day = 500 mg a day"}, "arithmetic": "10-10 mg/kg x 50 kg = 500-500 mg per dose; 500 mg x 1 doses a day = 500 mg a day", "duration": "3 days: 10 mg/kg (max 500 mg) day 1, then 5 mg/kg (max 250 mg) days 2 and 3"}
+  adult 70kg: id=azithromycin_leptospirosis status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  pregnant adult 70kg: id=azithromycin_leptospirosis status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+
+=== azithromycin_leptospirosis_adult (Azithromycin; leptospirosis, mild (MSF: 'particularly in pregnant women'): adults)
+  newborn 0.02y 3kg: id=azithromycin_leptospirosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=azithromycin_leptospirosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  5y 18kg: id=azithromycin_leptospirosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  10y 30kg: id=azithromycin_leptospirosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  15y 50kg: id=azithromycin_leptospirosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  adult 70kg: id=azithromycin_leptospirosis_adult status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "3 days", "fixed_dose": "Adults (MSF: particularly pregnant women): 1 g on day 1, then 500 mg once daily on days 2 and 3.", "adult_dose_mg": 1000, "arithmetic": "1000 mg x 1 doses a day = 1000 mg a day", "mg_low": 1000, "mg_high": 1000, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 1000.0}, "arithmetic": "1000 mg x 1 doses a day = 1000 mg a day", "duration": "3 days"}
+  pregnant adult 70kg: id=azithromycin_leptospirosis_adult status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "3 days", "fixed_dose": "Adults (MSF: particularly pregnant women): 1 g on day 1, then 500 mg once daily on days 2 and 3.", "adult_dose_mg": 1000, "arithmetic": "1000 mg x 1 doses a day = 1000 mg a day", "mg_low": 1000, "mg_high": 1000, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 1000.0}, "arithmetic": "1000 mg x 1 doses a day = 1000 mg a day", "duration": "3 days"}
+
+=== amoxicillin_leptospirosis (Amoxicillin; leptospirosis, mild, if doxycycline or azithromycin is not available (MSF 'If not availabl)
+  newborn 0.02y 3kg: id=amoxicillin_leptospirosis status=None
+    {"error": "Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=amoxicillin_leptospirosis status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "7 days", "capped_at_max_single_dose": false, "mg_per_kg": [25.0, 25.0], "mg_low": 250.0, "mg_high": 250.0, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 500.0, "arithmetic": "25-25 mg/kg x 10 kg = 250-250 mg per dose; 250 mg x 2 doses a day = 500 mg a day"}, "arithmetic": "25-25 mg/kg x 10 kg = 250-250 mg per dose; 250 mg x 2 doses a day = 500 mg a day", "duration": "7 days"}
+  5y 18kg: id=amoxicillin_leptospirosis status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "7 days", "capped_at_max_single_dose": false, "mg_per_kg": [25.0, 25.0], "mg_low": 450.0, "mg_high": 450.0, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 900.0, "arithmetic": "25-25 mg/kg x 18 kg = 450-450 mg per dose; 450 mg x 2 doses a day = 900 mg a day"}, "arithmetic": "25-25 mg/kg x 18 kg = 450-450 mg per dose; 450 mg x 2 doses a day = 900 mg a day", "duration": "7 days"}
+  10y 30kg: id=amoxicillin_leptospirosis status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "7 days", "capped_at_max_single_dose": false, "mg_per_kg": [25.0, 25.0], "mg_low": 750.0, "mg_high": 750.0, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 1500.0, "arithmetic": "25-25 mg/kg x 30 kg = 750-750 mg per dose; 750 mg x 2 doses a day = 1500 mg a day"}, "arithmetic": "25-25 mg/kg x 30 kg = 750-750 mg per dose; 750 mg x 2 doses a day = 1500 mg a day", "duration": "7 days"}
+  15y 50kg: id=amoxicillin_leptospirosis status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "7 days", "capped_at_max_single_dose": true, "mg_per_kg": [25.0, 25.0], "mg_low": 1000, "mg_high": 1000, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 2000.0, "arithmetic": "25-25 mg/kg x 50 kg = 1250-1250 mg per dose; capped at the maximum single dose of 1000 mg; 1000 mg x 2 doses a day = 2000 mg a day"}, "arithmetic": "25-25 mg/kg x 50 kg = 1250-1250 mg per dose; capped at the maximum single dose of 1000 mg; 1000 mg x 2 doses a day = 2000 mg a day", "duration": "7 days"}
+  adult 70kg: id=amoxicillin_leptospirosis status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  pregnant adult 70kg: id=amoxicillin_leptospirosis status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+
+=== amoxicillin_leptospirosis_adult (Amoxicillin; leptospirosis, mild, if doxycycline or azithromycin is not available (MSF 'If not availabl)
+  newborn 0.02y 3kg: id=amoxicillin_leptospirosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=amoxicillin_leptospirosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  5y 18kg: id=amoxicillin_leptospirosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  10y 30kg: id=amoxicillin_leptospirosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  15y 50kg: id=amoxicillin_leptospirosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  adult 70kg: id=amoxicillin_leptospirosis_adult status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "7 days", "fixed_dose": "Adults: 1 g 2 times daily for 7 days (MSF).", "adult_dose_mg": 1000, "arithmetic": "1000 mg x 2 doses a day = 2000 mg a day", "mg_low": 1000, "mg_high": 1000, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 2000.0}, "arithmetic": "1000 mg x 2 doses a day = 2000 mg a day", "duration": "7 days"}
+  pregnant adult 70kg: id=amoxicillin_leptospirosis_adult status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "7 days", "fixed_dose": "Adults: 1 g 2 times daily for 7 days (MSF).", "adult_dose_mg": 1000, "arithmetic": "1000 mg x 2 doses a day = 2000 mg a day", "mg_low": 1000, "mg_high": 1000, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 2000.0}, "arithmetic": "1000 mg x 2 doses a day = 2000 mg a day", "duration": "7 days"}
+
+=== ceftriaxone_leptospirosis (Ceftriaxone; leptospirosis, severe: child 1 month to 17 years)
+  newborn 0.02y 3kg: id=ceftriaxone_leptospirosis status=None
+    {"error": "Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=ceftriaxone_leptospirosis status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "7 days", "capped_at_max_single_dose": false, "mg_per_kg": [80.0, 100.0], "mg_low": 800.0, "mg_high": 1000.0, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 1000.0, "arithmetic": "80-100 mg/kg x 10 kg = 800-1000 mg per dose; 1000 mg x 1 doses a day = 1000 mg a day"}, "arithmetic": "80-100 mg/kg x 10 kg = 800-1000 mg per dose; 1000 mg x 1 doses a day = 1000 mg a day", "duration": "7 days"}
+  5y 18kg: id=ceftriaxone_leptospirosis status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "7 days", "capped_at_max_single_dose": false, "mg_per_kg": [80.0, 100.0], "mg_low": 1440.0, "mg_high": 1800.0, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 1800.0, "arithmetic": "80-100 mg/kg x 18 kg = 1440-1800 mg per dose; 1800 mg x 1 doses a day = 1800 mg a day"}, "arithmetic": "80-100 mg/kg x 18 kg = 1440-1800 mg per dose; 1800 mg x 1 doses a day = 1800 mg a day", "duration": "7 days"}
+  10y 30kg: id=ceftriaxone_leptospirosis status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "7 days", "capped_at_max_single_dose": true, "mg_per_kg": [80.0, 100.0], "mg_low": 2000, "mg_high": 2000, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 2000.0, "arithmetic": "80-100 mg/kg x 30 kg = 2400-3000 mg per dose; capped at the maximum single dose of 2000 mg; 2000 mg x 1 doses a day = 2000 mg a day"}, "arithmetic": "80-100 mg/kg x 30 kg = 2400-3000 mg per dose; capped at the maximum single dose of 2000 mg; 2000 mg x 1 doses a day = 2000 mg a day", "duration": "7 days"}
+  15y 50kg: id=ceftriaxone_leptospirosis status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "7 days", "capped_at_max_single_dose": true, "mg_per_kg": [80.0, 100.0], "mg_low": 2000, "mg_high": 2000, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 2000.0, "arithmetic": "80-100 mg/kg x 50 kg = 4000-5000 mg per dose; capped at the maximum single dose of 2000 mg; 2000 mg x 1 doses a day = 2000 mg a day"}, "arithmetic": "80-100 mg/kg x 50 kg = 4000-5000 mg per dose; capped at the maximum single dose of 2000 mg; 2000 mg x 1 doses a day = 2000 mg a day", "duration": "7 days"}
+  adult 70kg: id=ceftriaxone_leptospirosis status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  pregnant adult 70kg: id=ceftriaxone_leptospirosis status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+
+=== ceftriaxone_leptospirosis_adult (Ceftriaxone; leptospirosis, severe: adults)
+  newborn 0.02y 3kg: id=ceftriaxone_leptospirosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=ceftriaxone_leptospirosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  5y 18kg: id=ceftriaxone_leptospirosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  10y 30kg: id=ceftriaxone_leptospirosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  15y 50kg: id=ceftriaxone_leptospirosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  adult 70kg: id=ceftriaxone_leptospirosis_adult status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "7 days", "fixed_dose": "Adults: 2 g IV once daily for 7 days (MSF).", "adult_dose_mg": 2000, "arithmetic": "2000 mg x 1 doses a day = 2000 mg a day", "mg_low": 2000, "mg_high": 2000, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 2000.0}, "arithmetic": "2000 mg x 1 doses a day = 2000 mg a day", "duration": "7 days"}
+  pregnant adult 70kg: id=ceftriaxone_leptospirosis_adult status=Provisional
+    {"dose": {"frequency": "once daily", "duration": "7 days", "fixed_dose": "Adults: 2 g IV once daily for 7 days (MSF).", "adult_dose_mg": 2000, "arithmetic": "2000 mg x 1 doses a day = 2000 mg a day", "mg_low": 2000, "mg_high": 2000, "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 2000.0}, "arithmetic": "2000 mg x 1 doses a day = 2000 mg a day", "duration": "7 days"}
+
+=== benzylpenicillin_leptospirosis (Benzylpenicillin; leptospirosis, severe (alternative to ceftriaxone): child 1 month to 17 years)
+  newborn 0.02y 3kg: id=benzylpenicillin_leptospirosis status=None
+    {"error": "Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=benzylpenicillin_leptospirosis status=Provisional
+    {"dose": {"frequency": "every 6 hours", "duration": "7 days", "capped_at_max_single_dose": false, "mg_per_kg": [30.0, 30.0], "mg_low": 300.0, "mg_high": 300.0, "max_daily_mg_for_this_person": null, "doses_per_day": [4.0, 4.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 1200.0, "arithmetic": "30-30 mg/kg x 10 kg = 300-300 mg per dose; 300 mg x 4 doses a day = 1200 mg a day"}, "arithmetic": "30-30 mg/kg x 10 kg = 300-300 mg per dose; 300 mg x 4 doses a day = 1200 mg a day", "duration": "7 days"}
+  5y 18kg: id=benzylpenicillin_leptospirosis status=Provisional
+    {"dose": {"frequency": "every 6 hours", "duration": "7 days", "capped_at_max_single_dose": false, "mg_per_kg": [30.0, 30.0], "mg_low": 540.0, "mg_high": 540.0, "max_daily_mg_for_this_person": null, "doses_per_day": [4.0, 4.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 2160.0, "arithmetic": "30-30 mg/kg x 18 kg = 540-540 mg per dose; 540 mg x 4 doses a day = 2160 mg a day"}, "arithmetic": "30-30 mg/kg x 18 kg = 540-540 mg per dose; 540 mg x 4 doses a day = 2160 mg a day", "duration": "7 days"}
+  10y 30kg: id=benzylpenicillin_leptospirosis status=Provisional
+    {"dose": {"frequency": "every 6 hours", "duration": "7 days", "capped_at_max_single_dose": false, "mg_per_kg": [30.0, 30.0], "mg_low": 900.0, "mg_high": 900.0, "max_daily_mg_for_this_person": null, "doses_per_day": [4.0, 4.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 3600.0, "arithmetic": "30-30 mg/kg x 30 kg = 900-900 mg per dose; 900 mg x 4 doses a day = 3600 mg a day"}, "arithmetic": "30-30 mg/kg x 30 kg = 900-900 mg per dose; 900 mg x 4 doses a day = 3600 mg a day", "duration": "7 days"}
+  15y 50kg: id=benzylpenicillin_leptospirosis status=Provisional
+    {"dose": {"frequency": "every 6 hours", "duration": "7 days", "capped_at_max_single_dose": true, "mg_per_kg": [30.0, 30.0], "mg_low": 1200, "mg_high": 1200, "max_daily_mg_for_this_person": null, "doses_per_day": [4.0, 4.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 4800.0, "arithmetic": "30-30 mg/kg x 50 kg = 1500-1500 mg per dose; capped at the maximum single dose of 1200 mg; 1200 mg x 4 doses a day = 4800 mg a day"}, "arithmetic": "30-30 mg/kg x 50 kg = 1500-1500 mg per dose; capped at the maximum single dose of 1200 mg; 1200 mg x 4 doses a day = 4800 mg a day", "duration": "7 days"}
+  adult 70kg: id=benzylpenicillin_leptospirosis status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  pregnant adult 70kg: id=benzylpenicillin_leptospirosis status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+
+=== benzylpenicillin_leptospirosis_adult (Benzylpenicillin; leptospirosis, severe (alternative to ceftriaxone): adults)
+  newborn 0.02y 3kg: id=benzylpenicillin_leptospirosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=benzylpenicillin_leptospirosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  5y 18kg: id=benzylpenicillin_leptospirosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  10y 30kg: id=benzylpenicillin_leptospirosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  15y 50kg: id=benzylpenicillin_leptospirosis_adult status=None
+    {"error": "Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  adult 70kg: id=benzylpenicillin_leptospirosis_adult status=Provisional
+    {"dose": {"frequency": "every 6 hours", "duration": "7 days", "fixed_dose": "Adults: 1 to 2 MIU (600 to 1200 mg) IV every 6 hours for 7 days (MSF).", "adult_dose_mg": 1200, "arithmetic": "1200 mg x 4 doses a day = 4800 mg a day", "mg_low": 1200, "mg_high": 1200, "max_daily_mg_for_this_person": null, "doses_per_day": [4.0, 4.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 4800.0}, "arithmetic": "1200 mg x 4 doses a day = 4800 mg a day", "duration": "7 days"}
+  pregnant adult 70kg: id=benzylpenicillin_leptospirosis_adult status=Provisional
+    {"dose": {"frequency": "every 6 hours", "duration": "7 days", "fixed_dose": "Adults: 1 to 2 MIU (600 to 1200 mg) IV every 6 hours for 7 days (MSF).", "adult_dose_mg": 1200, "arithmetic": "1200 mg x 4 doses a day = 4800 mg a day", "mg_low": 1200, "mg_high": 1200, "max_daily_mg_for_this_person": null, "doses_per_day": [4.0, 4.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 4800.0}, "arithmetic": "1200 mg x 4 doses a day = 4800 mg a day", "duration": "7 days"}
+
+=== cefixime_typhoid (Cefixime; typhoid fever (enteric fever), uncomplicated: child 1 month to 17 years)
+  newborn 0.02y 3kg: id=cefixime_typhoid status=None
+    {"error": "Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=cefixime_typhoid status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "10 to 14 days", "capped_at_max_single_dose": false, "mg_per_kg": [10.0, 10.0], "mg_low": 100.0, "mg_high": 100.0, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 200.0, "arithmetic": "10-10 mg/kg x 10 kg = 100-100 mg per dose; 100 mg x 2 doses a day = 200 mg a day"}, "arithmetic": "10-10 mg/kg x 10 kg = 100-100 mg per dose; 100 mg x 2 doses a day = 200 mg a day", "duration": "10 to 14 days"}
+  5y 18kg: id=cefixime_typhoid status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "10 to 14 days", "capped_at_max_single_dose": false, "mg_per_kg": [10.0, 10.0], "mg_low": 180.0, "mg_high": 180.0, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 360.0, "arithmetic": "10-10 mg/kg x 18 kg = 180-180 mg per dose; 180 mg x 2 doses a day = 360 mg a day"}, "arithmetic": "10-10 mg/kg x 18 kg = 180-180 mg per dose; 180 mg x 2 doses a day = 360 mg a day", "duration": "10 to 14 days"}
+  10y 30kg: id=cefixime_typhoid status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "10 to 14 days", "capped_at_max_single_dose": true, "mg_per_kg": [10.0, 10.0], "mg_low": 200, "mg_high": 200, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 400.0, "arithmetic": "10-10 mg/kg x 30 kg = 300-300 mg per dose; capped at the maximum single dose of 200 mg; 200 mg x 2 doses a day = 400 mg a day"}, "arithmetic": "10-10 mg/kg x 30 kg = 300-300 mg per dose; capped at the maximum single dose of 200 mg; 200 mg x 2 doses a day = 400 mg a day", "duration": "10 to 14 days"}
+  15y 50kg: id=cefixime_typhoid status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "10 to 14 days", "capped_at_max_single_dose": true, "mg_per_kg": [10.0, 10.0], "mg_low": 200, "mg_high": 200, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 400.0, "arithmetic": "10-10 mg/kg x 50 kg = 500-500 mg per dose; capped at the maximum single dose of 200 mg; 200 mg x 2 doses a day = 400 mg a day"}, "arithmetic": "10-10 mg/kg x 50 kg = 500-500 mg per dose; capped at the maximum single dose of 200 mg; 200 mg x 2 doses a day = 400 mg a day", "duration": "10 to 14 days"}
+  adult 70kg: id=cefixime_typhoid status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  pregnant adult 70kg: id=cefixime_typhoid status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+
+=== cefixime_typhoid_adult (Cefixime; typhoid fever (enteric fever), uncomplicated: adults)
+  newborn 0.02y 3kg: id=cefixime_typhoid_adult status=None
+    {"error": "Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=cefixime_typhoid_adult status=None
+    {"error": "Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  5y 18kg: id=cefixime_typhoid_adult status=None
+    {"error": "Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  10y 30kg: id=cefixime_typhoid_adult status=None
+    {"error": "Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  15y 50kg: id=cefixime_typhoid_adult status=None
+    {"error": "Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  adult 70kg: id=cefixime_typhoid_adult status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "10 to 14 days", "fixed_dose": "Adults: 200 mg 2 times daily for 10 to 14 days (MSF).", "adult_dose_mg": 200, "arithmetic": "200 mg x 2 doses a day = 400 mg a day", "mg_low": 200, "mg_high": 200, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 400.0}, "arithmetic": "200 mg x 2 doses a day = 400 mg a day", "duration": "10 to 14 days"}
+  pregnant adult 70kg: id=cefixime_typhoid_adult status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "10 to 14 days", "fixed_dose": "Adults: 200 mg 2 times daily for 10 to 14 days (MSF).", "adult_dose_mg": 200, "arithmetic": "200 mg x 2 doses a day = 400 mg a day", "mg_low": 200, "mg_high": 200, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 400.0}, "arithmetic": "200 mg x 2 doses a day = 400 mg a day", "duration": "10 to 14 days"}
+
+=== amoxicillin_typhoid (Amoxicillin; typhoid fever (enteric fever), only if known susceptible: child 1 month to 17 years)
+  newborn 0.02y 3kg: id=amoxicillin_typhoid status=None
+    {"error": "Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=amoxicillin_typhoid status=Provisional
+    {"dose": {"frequency": "3 times daily", "duration": "14 days", "capped_at_max_single_dose": false, "mg_per_kg": [30.0, 30.0], "mg_low": 300.0, "mg_high": 300.0, "max_daily_mg_for_this_person": null, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 900.0, "arithmetic": "30-30 mg/kg x 10 kg = 300-300 mg per dose; 300 mg x 3 doses a day = 900 mg a day"}, "arithmetic": "30-30 mg/kg x 10 kg = 300-300 mg per dose; 300 mg x 3 doses a day = 900 mg a day", "duration": "14 days"}
+  5y 18kg: id=amoxicillin_typhoid status=Provisional
+    {"dose": {"frequency": "3 times daily", "duration": "14 days", "capped_at_max_single_dose": false, "mg_per_kg": [30.0, 30.0], "mg_low": 540.0, "mg_high": 540.0, "max_daily_mg_for_this_person": null, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 1620.0, "arithmetic": "30-30 mg/kg x 18 kg = 540-540 mg per dose; 540 mg x 3 doses a day = 1620 mg a day"}, "arithmetic": "30-30 mg/kg x 18 kg = 540-540 mg per dose; 540 mg x 3 doses a day = 1620 mg a day", "duration": "14 days"}
+  10y 30kg: id=amoxicillin_typhoid status=Provisional
+    {"dose": {"frequency": "3 times daily", "duration": "14 days", "capped_at_max_single_dose": false, "mg_per_kg": [30.0, 30.0], "mg_low": 900.0, "mg_high": 900.0, "max_daily_mg_for_this_person": null, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 2700.0, "arithmetic": "30-30 mg/kg x 30 kg = 900-900 mg per dose; 900 mg x 3 doses a day = 2700 mg a day"}, "arithmetic": "30-30 mg/kg x 30 kg = 900-900 mg per dose; 900 mg x 3 doses a day = 2700 mg a day", "duration": "14 days"}
+  15y 50kg: id=amoxicillin_typhoid status=Provisional
+    {"dose": {"frequency": "3 times daily", "duration": "14 days", "capped_at_max_single_dose": true, "mg_per_kg": [30.0, 30.0], "mg_low": 1000, "mg_high": 1000, "max_daily_mg_for_this_person": null, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 3000.0, "arithmetic": "30-30 mg/kg x 50 kg = 1500-1500 mg per dose; capped at the maximum single dose of 1000 mg; 1000 mg x 3 doses a day = 3000 mg a day"}, "arithmetic": "30-30 mg/kg x 50 kg = 1500-1500 mg per dose; capped at the maximum single dose of 1000 mg; 1000 mg x 3 doses a day = 3000 mg a day", "duration": "14 days"}
+  adult 70kg: id=amoxicillin_typhoid status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  pregnant adult 70kg: id=amoxicillin_typhoid status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+
+=== amoxicillin_typhoid_adult (Amoxicillin; typhoid fever (enteric fever), only if known susceptible: adults)
+  newborn 0.02y 3kg: id=amoxicillin_typhoid_adult status=None
+    {"error": "Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=amoxicillin_typhoid_adult status=None
+    {"error": "Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  5y 18kg: id=amoxicillin_typhoid_adult status=None
+    {"error": "Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  10y 30kg: id=amoxicillin_typhoid_adult status=None
+    {"error": "Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  15y 50kg: id=amoxicillin_typhoid_adult status=None
+    {"error": "Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  adult 70kg: id=amoxicillin_typhoid_adult status=Provisional
+    {"dose": {"frequency": "3 times daily", "duration": "14 days", "fixed_dose": "Adults: 1 g 3 times daily for 14 days (MSF).", "adult_dose_mg": 1000, "arithmetic": "1000 mg x 3 doses a day = 3000 mg a day", "mg_low": 1000, "mg_high": 1000, "max_daily_mg_for_this_person": null, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 3000.0}, "arithmetic": "1000 mg x 3 doses a day = 3000 mg a day", "duration": "14 days"}
+  pregnant adult 70kg: id=amoxicillin_typhoid_adult status=Provisional
+    {"dose": {"frequency": "3 times daily", "duration": "14 days", "fixed_dose": "Adults: 1 g 3 times daily for 14 days (MSF).", "adult_dose_mg": 1000, "arithmetic": "1000 mg x 3 doses a day = 3000 mg a day", "mg_low": 1000, "mg_high": 1000, "max_daily_mg_for_this_person": null, "doses_per_day": [3.0, 3.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 3000.0}, "arithmetic": "1000 mg x 3 doses a day = 3000 mg a day", "duration": "14 days"}
+
+=== cotrimoxazole_typhoid (Co-trimoxazole; typhoid fever (enteric fever), only if known susceptible: child 6 weeks to 17 years)
+  newborn 0.02y 3kg: id=cotrimoxazole_typhoid status=None
+    {"error": "Not covered under age 0.12 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=cotrimoxazole_typhoid status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "14 days", "capped_at_max_single_dose": false, "mg_per_kg": [20.0, 20.0], "mg_low": 200.0, "mg_high": 200.0, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 400.0, "arithmetic": "20-20 mg/kg x 10 kg = 200-200 mg per dose; 200 mg x 2 doses a day = 400 mg a day"}, "arithmetic": "20-20 mg/kg x 10 kg = 200-200 mg per dose; 200 mg x 2 doses a day = 400 mg a day", "duration": "14 days"}
+  5y 18kg: id=cotrimoxazole_typhoid status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "14 days", "capped_at_max_single_dose": false, "mg_per_kg": [20.0, 20.0], "mg_low": 360.0, "mg_high": 360.0, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 720.0, "arithmetic": "20-20 mg/kg x 18 kg = 360-360 mg per dose; 360 mg x 2 doses a day = 720 mg a day"}, "arithmetic": "20-20 mg/kg x 18 kg = 360-360 mg per dose; 360 mg x 2 doses a day = 720 mg a day", "duration": "14 days"}
+  10y 30kg: id=cotrimoxazole_typhoid status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "14 days", "capped_at_max_single_dose": false, "mg_per_kg": [20.0, 20.0], "mg_low": 600.0, "mg_high": 600.0, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 1200.0, "arithmetic": "20-20 mg/kg x 30 kg = 600-600 mg per dose; 600 mg x 2 doses a day = 1200 mg a day"}, "arithmetic": "20-20 mg/kg x 30 kg = 600-600 mg per dose; 600 mg x 2 doses a day = 1200 mg a day", "duration": "14 days"}
+  15y 50kg: id=cotrimoxazole_typhoid status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "14 days", "capped_at_max_single_dose": true, "mg_per_kg": [20.0, 20.0], "mg_low": 800, "mg_high": 800, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 1600.0, "arithmetic": "20-20 mg/kg x 50 kg = 1000-1000 mg per dose; capped at the maximum single dose of 800 mg; 800 mg x 2 doses a day = 1600 mg a day"}, "arithmetic": "20-20 mg/kg x 50 kg = 1000-1000 mg per dose; capped at the maximum single dose of 800 mg; 800 mg x 2 doses a day = 1600 mg a day", "duration": "14 days"}
+  adult 70kg: id=cotrimoxazole_typhoid status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  pregnant adult 70kg: id=cotrimoxazole_typhoid status=None
+    {"error": "Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id.", "pregnancy_warning": "PREGNANCY WARNING: at least one source says to avoid this medicine in pregnancy (exact wording, trimester and exceptions in pregnancy_cautions). The dose is shown because the owner's rule is to give all information; prefer another vetted medicine unless the sources' exceptions apply.", "pregnancy_cautions": ["Pregnancy (MSF EssDr co-trimoxazole, paraphrase): risk of congenital malformations in the 1st trimester and of newborn haemolysis/jaundice after 36 weeks; for indications other than pneumocystosis in HIV 'avoid if possible'; if used after 36 weeks watch the baby for anaemia or jaundice. MSF typhoid page itself gives azithromycin (first line) 'including for ... pregnant women'."]}
+
+=== cotrimoxazole_typhoid_adult (Co-trimoxazole; typhoid fever (enteric fever), only if known susceptible: adults)
+  newborn 0.02y 3kg: id=cotrimoxazole_typhoid_adult status=None
+    {"error": "Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=cotrimoxazole_typhoid_adult status=None
+    {"error": "Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  5y 18kg: id=cotrimoxazole_typhoid_adult status=None
+    {"error": "Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  10y 30kg: id=cotrimoxazole_typhoid_adult status=None
+    {"error": "Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  15y 50kg: id=cotrimoxazole_typhoid_adult status=None
+    {"error": "Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  adult 70kg: id=cotrimoxazole_typhoid_adult status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "14 days", "fixed_dose": "Adults: 800 mg sulfamethoxazole (SMX) + 160 mg trimethoprim (TMP) 2 times daily for 14 days (MSF typhoid: '800 mg SMX + 160 mg TMP 2 times daily'). That is ONE 800 mg SMX/160 mg TMP tablet 2 times daily, or two 400 mg SMX/80 mg TMP tablets 2 times daily (tablet strengths printed by MSF EssDr; tablet count is vetter arithmetic). adult_dose_mg 800 = the SMX part only (same convention as the child entry and live cotrimoxazole_brucellosis); 800 + 160 = 960 mg combined (vetter arithmetic).", "adult_dose_mg": 800, "arithmetic": "800 mg x 2 doses a day = 1600 mg a day", "mg_low": 800, "mg_high": 800, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 1600.0}, "arithmetic": "800 mg x 2 doses a day = 1600 mg a day", "duration": "14 days"}
+  pregnant adult 70kg: id=cotrimoxazole_typhoid_adult status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "14 days", "fixed_dose": "Adults: 800 mg sulfamethoxazole (SMX) + 160 mg trimethoprim (TMP) 2 times daily for 14 days (MSF typhoid: '800 mg SMX + 160 mg TMP 2 times daily'). That is ONE 800 mg SMX/160 mg TMP tablet 2 times daily, or two 400 mg SMX/80 mg TMP tablets 2 times daily (tablet strengths printed by MSF EssDr; tablet count is vetter arithmetic). adult_dose_mg 800 = the SMX part only (same convention as the child entry and live cotrimoxazole_brucellosis); 800 + 160 = 960 mg combined (vetter arithmetic).", "adult_dose_mg": 800, "arithmetic": "800 mg x 2 doses a day = 1600 mg a day", "mg_low": 800, "mg_high": 800, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 1600.0}, "arithmetic": "800 mg x 2 doses a day = 1600 mg a day", "duration": "14 days", "pregnancy_warning": "PREGNANCY WARNING: at least one source says to avoid this medicine in pregnancy (exact wording, trimester and exceptions in pregnancy_cautions). The dose is shown because the owner's rule is to give all information; prefer another vetted medicine unless the sources' exceptions apply.", "pregnancy_cautions": ["Pregnancy (MSF EssDr co-trimoxazole, paraphrase): risk of congenital malformations in the 1st trimester and of newborn haemolysis/jaundice after 36 weeks; for indications other than pneumocystosis in HIV 'avoid if possible'; if used after 36 weeks watch the baby for anaemi
+
+=== hepatitis_a_vaccine_pep (hepatitis A vaccine; hepatitis A post-exposure (after contact with a case): unvaccinated, 12 months and over)
+  newborn 0.02y 3kg: id=hepatitis_a_vaccine_pep status=None
+    {"error": "Not covered under age 1 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=hepatitis_a_vaccine_pep status=Provisional
+    {"dose": {"frequency": "once", "duration": "one dose (finish the 2-dose series later)", "fixed_dose": "ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).", "arithmetic": "Fixed dose (not weight-based): ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).", "duration": "one dose (finish the 2-dose series later)"}
+  5y 18kg: id=hepatitis_a_vaccine_pep status=Provisional
+    {"dose": {"frequency": "once", "duration": "one dose (finish the 2-dose series later)", "fixed_dose": "ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).", "arithmetic": "Fixed dose (not weight-based): ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).", "duration": "one dose (finish the 2-dose series later)"}
+  10y 30kg: id=hepatitis_a_vaccine_pep status=Provisional
+    {"dose": {"frequency": "once", "duration": "one dose (finish the 2-dose series later)", "fixed_dose": "ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).", "arithmetic": "Fixed dose (not weight-based): ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).", "duration": "one dose (finish the 2-dose series later)"}
+  15y 50kg: id=hepatitis_a_vaccine_pep status=Provisional
+    {"dose": {"frequency": "once", "duration": "one dose (finish the 2-dose series later)", "fixed_dose": "ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).", "arithmetic": "Fixed dose (not weight-based): ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).", "duration": "one dose (finish the 2-dose series later)"}
+  adult 70kg: id=hepatitis_a_vaccine_pep status=Provisional
+    {"dose": {"frequency": "once", "duration": "one dose (finish the 2-dose series later)", "fixed_dose": "ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).", "arithmetic": "Fixed dose (not weight-based): ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).", "duration": "one dose (finish the 2-dose series later)"}
+  pregnant adult 70kg: id=hepatitis_a_vaccine_pep status=Provisional
+    {"dose": {"frequency": "once", "duration": "one dose (finish the 2-dose series later)", "fixed_dose": "ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).", "arithmetic": "Fixed dose (not weight-based): ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): ONE dose of single-antigen hepatitis A vaccine as soon as possible, within 2 weeks of exposure (CDC). Dose volume: per the product label (not read on the opened page).", "duration": "one dose (finish the 2-dose series later)"}
+
+=== hepatitis_a_immune_globulin_pep (hepatitis A immune globulin; hepatitis A post-exposure (after contact with a case): IG)
+  newborn 0.02y 3kg: id=hepatitis_a_immune_globulin_pep status=None
+    {"error": "Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help."}
+  1y 10kg: id=hepatitis_a_immune_globulin_pep status=Provisional
+    {"dose": {"frequency": "once", "duration": "one dose", "fixed_dose": "GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).", "arithmetic": "Fixed dose (not weight-based): GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).", "duration": "one dose"}
+  5y 18kg: id=hepatitis_a_immune_globulin_pep status=Provisional
+    {"dose": {"frequency": "once", "duration": "one dose", "fixed_dose": "GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).", "arithmetic": "Fixed dose (not weight-based): GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).", "duration": "one dose"}
+  10y 30kg: id=hepatitis_a_immune_globulin_pep status=Provisional
+    {"dose": {"frequency": "once", "duration": "one dose", "fixed_dose": "GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).", "arithmetic": "Fixed dose (not weight-based): GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).", "duration": "one dose"}
+  15y 50kg: id=hepatitis_a_immune_globulin_pep status=Provisional
+    {"dose": {"frequency": "once", "duration": "one dose", "fixed_dose": "GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).", "arithmetic": "Fixed dose (not weight-based): GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).", "duration": "one dose"}
+  adult 70kg: id=hepatitis_a_immune_globulin_pep status=Provisional
+    {"dose": {"frequency": "once", "duration": "one dose", "fixed_dose": "GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).", "arithmetic": "Fixed dose (not weight-based): GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).", "duration": "one dose"}
+  pregnant adult 70kg: id=hepatitis_a_immune_globulin_pep status=Provisional
+    {"dose": {"frequency": "once", "duration": "one dose", "fixed_dose": "GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).", "arithmetic": "Fixed dose (not weight-based): GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).", "max_daily_mg_for_this_person": null, "doses_per_day": [1.0, 1.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): GamaSTAN S/D 0.1 mL/kg IM, once, within 2 weeks of exposure (CDC).", "duration": "one dose"}
+
+=== doxycycline_leptospirosis (Doxycycline; leptospirosis, mild (first choice, MSF and CDC): child under 45 kg)
+  newborn 0.02y 3kg: id=doxycycline_leptospirosis status=None
+    {"error": "Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help."}
+  1y 10kg: id=doxycycline_leptospirosis status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "7 days", "capped_at_max_single_dose": false, "mg_per_kg": [2.0, 2.2], "mg_low": 20.0, "mg_high": 22.0, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 44.0, "arithmetic": "2-2.2 mg/kg x 10 kg = 20-22 mg per dose; 22 mg x 2 doses a day = 44 mg a day"}, "arithmetic": "2-2.2 mg/kg x 10 kg = 20-22 mg per dose; 22 mg x 2 doses a day = 44 mg a day", "duration": "7 days"}
+  5y 18kg: id=doxycycline_leptospirosis status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "7 days", "capped_at_max_single_dose": false, "mg_per_kg": [2.0, 2.2], "mg_low": 36.0, "mg_high": 39.6, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 79.2, "arithmetic": "2-2.2 mg/kg x 18 kg = 36-39.6 mg per dose; 39.6 mg x 2 doses a day = 79.2 mg a day"}, "arithmetic": "2-2.2 mg/kg x 18 kg = 36-39.6 mg per dose; 39.6 mg x 2 doses a day = 79.2 mg a day", "duration": "7 days"}
+  10y 30kg: id=doxycycline_leptospirosis status=Provisional
+    {"dose": {"frequency": "2 times daily", "duration": "7 days", "capped_at_max_single_dose": false, "mg_per_kg": [2.0, 2.2], "mg_low": 60.0, "mg_high": 66.0, "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false, "daily_total_mg_at_top_dose": 132.0, "arithmetic": "2-2.2 mg/kg x 30 kg = 60-66 mg per dose; 66 mg x 2 doses a day = 132 mg a day"}, "arithmetic": "2-2.2 mg/kg x 30 kg = 60-66 mg per dose; 66 mg x 2 doses a day = 132 mg a day", "duration": "7 days"}
+  15y 50kg: id=doxycycline_leptospirosis status=None
+    {"error": "Only covers weight under 45 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  adult 70kg: id=doxycycline_leptospirosis status=None
+    {"error": "Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  pregnant adult 70kg: id=doxycycline_leptospirosis status=None
+    {"error": "Only covers weight under 45 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id.", "pregnancy_warning": "PREGNANCY WARNING: at least one source says to avoid this medicine in pregnancy (exact wording, trimester and exceptions in pregnancy_cautions). The dose is shown because the owner's rule is to give all information; prefer another vetted medicine unless the sources' exceptions apply.", "pregnancy_cautions": ["Pregnancy: MSF EssDr doxycycline - 'avoid during the 2nd and 3rd trimester (risk of discolouration and malformation of teeth)'; 'No contra-indication for single dose treatments' (this is a 7-day course). MSF leptospirosis page gives azithromycin 'particularly in pregnant women' (azithromycin_leptospirosis_adult). CDC leptospirosis page has no pregnancy text."]}
+
+=== doxycycline_leptospirosis_adult (Doxycycline; leptospirosis, mild (first choice, MSF and CDC): 45 kg and over and adults)
+  newborn 0.02y 3kg: id=doxycycline_leptospirosis_adult status=None
+    {"error": "Not covered under 45 kg (person is 3 kg). No vetted dose covers this person; get help."}
+  1y 10kg: id=doxycycline_leptospirosis_adult status=None
+    {"error": "Not covered under 45 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  5y 18kg: id=doxycycline_leptospirosis_adult status=None
+    {"error": "Not covered under 45 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  10y 30kg: id=doxycycline_leptospirosis_adult status=None
+    {"error": "Not covered under 45 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id."}
+  15y 50kg: id=doxycycline_leptospirosis_adult status=Verified
+    {"dose": {"frequency": "2 times daily", "duration": "7 days", "fixed_dose": "100 mg 2 times daily for 7 days (MSF: 'Children 45 kg and over and adults'; CDC: 'Adults should receive 100 mg orally twice daily for 7 days').", "adult_dose_mg": 100, "arithmetic": "Fixed dose (not weight-based): 100 mg 2 times daily for 7 days (MSF: 'Children 45 kg and over and adults'; CDC: 'Adults should receive 100 mg orally twice daily for 7 days').", "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 100 mg 2 times daily for 7 days (MSF: 'Children 45 kg and over and adults'; CDC: 'Adults should receive 100 mg orally twice daily for 7 days').", "duration": "7 days"}
+  adult 70kg: id=doxycycline_leptospirosis_adult status=Verified
+    {"dose": {"frequency": "2 times daily", "duration": "7 days", "fixed_dose": "100 mg 2 times daily for 7 days (MSF: 'Children 45 kg and over and adults'; CDC: 'Adults should receive 100 mg orally twice daily for 7 days').", "adult_dose_mg": 100, "arithmetic": "Fixed dose (not weight-based): 100 mg 2 times daily for 7 days (MSF: 'Children 45 kg and over and adults'; CDC: 'Adults should receive 100 mg orally twice daily for 7 days').", "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 100 mg 2 times daily for 7 days (MSF: 'Children 45 kg and over and adults'; CDC: 'Adults should receive 100 mg orally twice daily for 7 days').", "duration": "7 days"}
+  pregnant adult 70kg: id=doxycycline_leptospirosis_adult status=Verified
+    {"dose": {"frequency": "2 times daily", "duration": "7 days", "fixed_dose": "100 mg 2 times daily for 7 days (MSF: 'Children 45 kg and over and adults'; CDC: 'Adults should receive 100 mg orally twice daily for 7 days').", "adult_dose_mg": 100, "arithmetic": "Fixed dose (not weight-based): 100 mg 2 times daily for 7 days (MSF: 'Children 45 kg and over and adults'; CDC: 'Adults should receive 100 mg orally twice daily for 7 days').", "max_daily_mg_for_this_person": null, "doses_per_day": [2.0, 2.0], "daily_limit_reached": false}, "arithmetic": "Fixed dose (not weight-based): 100 mg 2 times daily for 7 days (MSF: 'Children 45 kg and over and adults'; CDC: 'Adults should receive 100 mg orally twice daily for 7 days').", "duration": "7 days", "pregnancy_warning": "PREGNANCY WARNING: at least one source says to avoid this medicine in pregnancy (exact wording, trimester and exceptions in pregnancy_cautions). The dose is shown because the owner's rule is to give all information; prefer another vetted medicine unless the sources' exceptions apply.", "pregnancy_cautions": ["Pregnancy: MSF EssDr doxycycline - 'avoid during the 2nd and 3rd trimester (risk of discolouration and malformation of teeth)'; 'No contra-indication for single dose treatments' (this is a 7-day course). MSF leptospirosis page gives azithromycin 'particularly in pregnant women' (azithromycin_leptospirosis_adult). CDC leptospirosis page has no pregnancy text."]}
