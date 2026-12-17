@@ -1,0 +1,40 @@
+validate errors: []
+===== 5y 18kg -> furosemide_oedema_child | Only one source, or sources disagree and both are shown. Use with care.
+  MAIN: 1-3 mg/kg x 18 kg = 18-54 mg per dose; capped at the maximum single dose of 40 mg; 40 mg x 1 doses a day = 40 mg a day | max/day 40.0
+  ALT DailyMed (US label) child scheme, with vetter A's adult-mapped caps : 2-2 mg/kg x 18 kg = 36-36 mg per dose; daily maximum 6 mg/kg x 18 kg = 108 mg; 36 mg x 1 doses a day = 36 mg a day | max/day 108.0
+  ALT UK SmPC tablets: child over 12 (adult dosing) :  | max/day None
+===== 10y 30kg -> furosemide_oedema_child | Only one source, or sources disagree and both are shown. Use with care.
+  MAIN: 1-3 mg/kg x 30 kg = 30-90 mg per dose; capped at the maximum single dose of 40 mg; 40 mg x 1 doses a day = 40 mg a day | max/day 40.0
+  ALT DailyMed (US label) child scheme, with vetter A's adult-mapped caps : 2-2 mg/kg x 30 kg = 60-60 mg per dose; daily maximum 6 mg/kg x 30 kg = 180 mg; 60 mg x 1 doses a day = 60 mg a day | max/day 160.0
+  ALT UK SmPC tablets: child over 12 (adult dosing) :  | max/day None
+===== 13y 45kg -> furosemide_oedema_child | Only one source, or sources disagree and both are shown. Use with care.
+  MAIN: 1-3 mg/kg x 45 kg = 45-135 mg per dose; capped at the maximum single dose of 40 mg; 40 mg x 1 doses a day = 40 mg a day | max/day 40.0
+  ALT DailyMed (US label) child scheme, with vetter A's adult-mapped caps : 2-2 mg/kg x 45 kg = 90-90 mg per dose; capped at the maximum single dose of 80 mg; daily maximum 6 mg/kg x 45 kg = 270 mg; 80 mg x 1 doses a day = 80 mg a day | max/day 160.0
+  ALT UK SmPC tablets: child over 12 (adult dosing) : Fixed dose (not weight-based): Initially 40 mg daily in the morning; maintenance 20 mg daily or 40 mg on alternate days; resistant oedema up to 80 mg daily | max/day 80.0
+===== 15y 50kg -> furosemide_oedema_child | Only one source, or sources disagree and both are shown. Use with care.
+  MAIN: 1-3 mg/kg x 50 kg = 50-150 mg per dose; capped at the maximum single dose of 40 mg; 40 mg x 1 doses a day = 40 mg a day | max/day 40.0
+  ALT DailyMed (US label) child scheme, with vetter A's adult-mapped caps : 2-2 mg/kg x 50 kg = 100-100 mg per dose; capped at the maximum single dose of 80 mg; daily maximum 6 mg/kg x 50 kg = 300 mg; 80 mg x 1 doses a day = 80 mg a day | max/day 160.0
+  ALT UK SmPC tablets: child over 12 (adult dosing) : Fixed dose (not weight-based): Initially 40 mg daily in the morning; maintenance 20 mg daily or 40 mg on alternate days; resistant oedema up to 80 mg daily | max/day 80.0
+===== adult 70kg -> furosemide_oedema_adult | Only one source, or sources disagree and both are shown. Use with care.
+  MAIN: 20 mg x 2 doses a day = 40 mg a day | max/day 160.0
+  ALT DailyMed label (US) : Fixed dose (not weight-based): 20 to 80 mg as a single dose; increase by 20 or 40 mg not sooner than 6 to 8 hours after the previous dose; once or twice daily; up to 600 mg/day in clinically severe oe | max/day 600.0
+  ALT DailyMed: high blood pressure : Fixed dose (not weight-based): 80 mg a day, usually divided into 40 mg twice a day (DailyMed: when added to other BP medicines, reduce those by at least 50%) | max/day None
+  ALT UK SmPC tablets (adults and children over 12) : Fixed dose (not weight-based): Initially 40 mg daily in the morning; maintenance 20 mg daily or 40 mg on alternate days; resistant oedema up to 80 mg daily | max/day 80.0
+  ALT UK SmPC oral solution (adults) : Fixed dose (not weight-based): Initial 40 mg daily; severe cases may be titrated up to 600 mg daily; recommended maximum daily dose 1500 mg | max/day 1500.0
+  ALT UK SmPC tablets: high blood pressure : Fixed dose (not weight-based): 20 to 40 mg twice daily | max/day None
+===== elder 80y 60kg -> furosemide_oedema_adult | Only one source, or sources disagree and both are shown. Use with care.
+  MAIN: 20 mg x 2 doses a day = 40 mg a day | max/day 160.0
+  ALT DailyMed label (US) : Fixed dose (not weight-based): 20 to 80 mg as a single dose; increase by 20 or 40 mg not sooner than 6 to 8 hours after the previous dose; once or twice daily; up to 600 mg/day in clinically severe oe | max/day 600.0
+  ALT DailyMed: high blood pressure : Fixed dose (not weight-based): 80 mg a day, usually divided into 40 mg twice a day (DailyMed: when added to other BP medicines, reduce those by at least 50%) | max/day None
+  ALT UK SmPC tablets (adults and children over 12) : Fixed dose (not weight-based): Initially 40 mg daily in the morning; maintenance 20 mg daily or 40 mg on alternate days; resistant oedema up to 80 mg daily | max/day 80.0
+  ALT UK SmPC oral solution (adults) : Fixed dose (not weight-based): Initial 40 mg daily; severe cases may be titrated up to 600 mg daily; recommended maximum daily dose 1500 mg | max/day 1500.0
+  ALT UK SmPC tablets: high blood pressure : Fixed dose (not weight-based): 20 to 40 mg twice daily | max/day None
+===== pregnant adult 65kg -> furosemide_oedema_adult | Only one source, or sources disagree and both are shown. Use with care.
+  MAIN: 20 mg x 2 doses a day = 40 mg a day | max/day 160.0
+  ALT DailyMed label (US) : Fixed dose (not weight-based): 20 to 80 mg as a single dose; increase by 20 or 40 mg not sooner than 6 to 8 hours after the previous dose; once or twice daily; up to 600 mg/day in clinically severe oe | max/day 600.0
+  ALT DailyMed: high blood pressure : Fixed dose (not weight-based): 80 mg a day, usually divided into 40 mg twice a day (DailyMed: when added to other BP medicines, reduce those by at least 50%) | max/day None
+  ALT UK SmPC tablets (adults and children over 12) : Fixed dose (not weight-based): Initially 40 mg daily in the morning; maintenance 20 mg daily or 40 mg on alternate days; resistant oedema up to 80 mg daily | max/day 80.0
+  ALT UK SmPC oral solution (adults) : Fixed dose (not weight-based): Initial 40 mg daily; severe cases may be titrated up to 600 mg daily; recommended maximum daily dose 1500 mg | max/day 1500.0
+  ALT UK SmPC tablets: high blood pressure : Fixed dose (not weight-based): 20 to 40 mg twice daily | max/day None
+  PREG: PREGNANCY WARNING: at least one source says to avoid this medicine in pregnancy (exact wording, trimester and exceptions
+  CAUTIONS: ["Pregnancy - sources differ, all shown: UK SmPCs 'It must not be given during pregnancy unless there are compelling medical reasons' (tablets 12129; Fr"]
