@@ -1,0 +1,183 @@
+dup ids: []
+VALIDATE errors: []
+## oxytocin | prevention of heavy bleeding after birth
+  newborn 3kg          REFUSED Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg              oxytocin_pph_prevention [V] FIXED 5 to 10 IU by IM injection or slow IV injection, once, before or after the placenta is del
+          alts: Caesarean section (different s[Y]
+  5y 18kg              oxytocin_pph_prevention [V] FIXED 5 to 10 IU by IM injection or slow IV injection, once, before or after the placenta is del
+          alts: Caesarean section (different s[Y]
+  30kg 9y              oxytocin_pph_prevention [V] FIXED 5 to 10 IU by IM injection or slow IV injection, once, before or after the placenta is del
+          alts: Caesarean section (different s[Y]
+  adult 70kg           oxytocin_pph_prevention [V] FIXED 5 to 10 IU by IM injection or slow IV injection, once, before or after the placenta is del
+          alts: Caesarean section (different s[Y]
+  pregnant adult 70kg  oxytocin_pph_prevention [V] FIXED 5 to 10 IU by IM injection or slow IV injection, once, before or after the placenta is del
+          alts: Caesarean section (different s[Y]
+## oxytocin | heavy bleeding after birth (postpartum haemorrhage from a soft uterus)
+  newborn 3kg          REFUSED Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg              oxytocin_pph_treatment [P] FIXED Treatment, both sources shown: WHO: 10 IU IV (diluted, slowly over 1-2 minutes) or IM, the
+  5y 18kg              oxytocin_pph_treatment [P] FIXED Treatment, both sources shown: WHO: 10 IU IV (diluted, slowly over 1-2 minutes) or IM, the
+  30kg 9y              oxytocin_pph_treatment [P] FIXED Treatment, both sources shown: WHO: 10 IU IV (diluted, slowly over 1-2 minutes) or IM, the
+  adult 70kg           oxytocin_pph_treatment [P] FIXED Treatment, both sources shown: WHO: 10 IU IV (diluted, slowly over 1-2 minutes) or IM, the
+  pregnant adult 70kg  oxytocin_pph_treatment [P] FIXED Treatment, both sources shown: WHO: 10 IU IV (diluted, slowly over 1-2 minutes) or IM, the
+## tranexamic acid | heavy bleeding after birth (postpartum haemorrhage)
+  newborn 3kg          REFUSED Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg              tranexamic_acid_pph [P] FIXED 1 g (1000 mg) IV. MSF: over 15 minutes, in the first litre of resuscitation fluid or in 10
+  5y 18kg              tranexamic_acid_pph [P] FIXED 1 g (1000 mg) IV. MSF: over 15 minutes, in the first litre of resuscitation fluid or in 10
+  30kg 9y              tranexamic_acid_pph [P] FIXED 1 g (1000 mg) IV. MSF: over 15 minutes, in the first litre of resuscitation fluid or in 10
+  adult 70kg           tranexamic_acid_pph [P] FIXED 1 g (1000 mg) IV. MSF: over 15 minutes, in the first litre of resuscitation fluid or in 10
+  pregnant adult 70kg  tranexamic_acid_pph [P] FIXED 1 g (1000 mg) IV. MSF: over 15 minutes, in the first litre of resuscitation fluid or in 10
+## tranexamic acid | major bleeding after injury (trauma)
+  newborn 3kg          REFUSED Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg              tranexamic_acid_trauma_child [V] MAIN 150.0-150.0 mg x[1.0, 1.0]/day cap=False daymax=None
+  5y 18kg              tranexamic_acid_trauma_child [V] MAIN 270.0-270.0 mg x[1.0, 1.0]/day cap=False daymax=None
+  30kg 9y              tranexamic_acid_trauma_child [V] MAIN 450.0-450.0 mg x[1.0, 1.0]/day cap=False daymax=None
+  adult 70kg           tranexamic_acid_trauma_adult [V] FIXED 12 years and over and adults: 1 g IV over 10 minutes (in 100 ml 0.9% sodium chloride, MSF)
+          alts: MSF child dose for a teenager [n]
+  pregnant adult 70kg  tranexamic_acid_trauma_adult [V] FIXED 12 years and over and adults: 1 g IV over 10 minutes (in 100 ml 0.9% sodium chloride, MSF)
+          alts: MSF child dose for a teenager [n]
+## vitamin K | prevention of newborn bleeding (vitamin K deficiency bleeding)
+  newborn 3kg          vitamin_k_newborn_term [V] FIXED 1 mg IM once, on the day of birth (MSF) / within the first 6 hours (CPS). Outer thigh (wri
+          alts: Parents decline the injection [Y] | Treatment of bleeding in a new[Y]
+  1y 10kg              REFUSED Not covered above age 0.08 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg              REFUSED Not covered above age 0.08 years (person is 5). No vetted dose covers this person; get help.
+  30kg 9y              REFUSED Not covered above age 0.08 years (person is 9). No vetted dose covers this person; get help.
+  adult 70kg           REFUSED Not covered above age 0.08 years (person is 35). No vetted dose covers this person; get help.
+  pregnant adult 70kg  REFUSED Not covered above age 0.08 years (person is 28). No vetted dose covers this person; get help.
+## glucose | low blood sugar (hypoglycaemia)
+  newborn 3kg          glucose_low_sugar_newborn [V] FIXED Glucose 10%: 2 ml per kg IV, slowly (MSF: over 2-3 minutes; Merck: over 10 minutes). No IV
+  1y 10kg              glucose_low_sugar_child [P] FIXED Awake and able to swallow: 1 teaspoon of sugar in a few ml of water, or 50 ml of fruit jui
+  5y 18kg              glucose_low_sugar_child [P] FIXED Awake and able to swallow: 1 teaspoon of sugar in a few ml of water, or 50 ml of fruit jui
+  30kg 9y              glucose_low_sugar_child [P] FIXED Awake and able to swallow: 1 teaspoon of sugar in a few ml of water, or 50 ml of fruit jui
+  adult 70kg           glucose_low_sugar_adult [P] FIXED Awake and able to swallow: 15 to 20 g of sugar (3 or 4 cubes) or sugar water, fruit juice,
+  pregnant adult 70kg  glucose_low_sugar_adult [P] FIXED Awake and able to swallow: 15 to 20 g of sugar (3 or 4 cubes) or sugar water, fruit juice,
+## magnesium sulfate | eclampsia (fits in pregnancy or after birth) and severe pre-eclampsia
+  newborn 3kg          REFUSED Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg              magnesium_sulfate_eclampsia [V] FIXED IV regimen (MSF and NICE): loading 4 g IV in 100 ml 0.9% sodium chloride over 15 to 20 min
+          alts: IV + IM regimen (no drip pump)[Y]
+  5y 18kg              magnesium_sulfate_eclampsia [V] FIXED IV regimen (MSF and NICE): loading 4 g IV in 100 ml 0.9% sodium chloride over 15 to 20 min
+          alts: IV + IM regimen (no drip pump)[Y]
+  30kg 9y              magnesium_sulfate_eclampsia [V] FIXED IV regimen (MSF and NICE): loading 4 g IV in 100 ml 0.9% sodium chloride over 15 to 20 min
+          alts: IV + IM regimen (no drip pump)[Y]
+  adult 70kg           magnesium_sulfate_eclampsia [V] FIXED IV regimen (MSF and NICE): loading 4 g IV in 100 ml 0.9% sodium chloride over 15 to 20 min
+          alts: IV + IM regimen (no drip pump)[Y]
+  pregnant adult 70kg  magnesium_sulfate_eclampsia [V] FIXED IV regimen (MSF and NICE): loading 4 g IV in 100 ml 0.9% sodium chloride over 15 to 20 min
+          alts: IV + IM regimen (no drip pump)[Y]
+## aspirin | prevention of pre-eclampsia
+  newborn 3kg          REFUSED Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg              aspirin_preeclampsia_prevention [V] FIXED 75 to 150 mg by mouth once a day, from 12 weeks of pregnancy. MSF: until 36 weeks, stoppin
+  5y 18kg              aspirin_preeclampsia_prevention [V] FIXED 75 to 150 mg by mouth once a day, from 12 weeks of pregnancy. MSF: until 36 weeks, stoppin
+  30kg 9y              aspirin_preeclampsia_prevention [V] FIXED 75 to 150 mg by mouth once a day, from 12 weeks of pregnancy. MSF: until 36 weeks, stoppin
+  adult 70kg           aspirin_preeclampsia_prevention [V] FIXED 75 to 150 mg by mouth once a day, from 12 weeks of pregnancy. MSF: until 36 weeks, stoppin
+  pregnant adult 70kg  aspirin_preeclampsia_prevention [V] FIXED 75 to 150 mg by mouth once a day, from 12 weeks of pregnancy. MSF: until 36 weeks, stoppin
+## calcium | prevention of pre-eclampsia
+  newborn 3kg          REFUSED Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg              calcium_preeclampsia_prevention [P] FIXED 1.5 g to 2.0 g of ELEMENTAL calcium by mouth per day (WHO). Trials behind it started from 
+  5y 18kg              calcium_preeclampsia_prevention [P] FIXED 1.5 g to 2.0 g of ELEMENTAL calcium by mouth per day (WHO). Trials behind it started from 
+  30kg 9y              calcium_preeclampsia_prevention [P] FIXED 1.5 g to 2.0 g of ELEMENTAL calcium by mouth per day (WHO). Trials behind it started from 
+  adult 70kg           calcium_preeclampsia_prevention [P] FIXED 1.5 g to 2.0 g of ELEMENTAL calcium by mouth per day (WHO). Trials behind it started from 
+  pregnant adult 70kg  calcium_preeclampsia_prevention [P] FIXED 1.5 g to 2.0 g of ELEMENTAL calcium by mouth per day (WHO). Trials behind it started from 
+## Iron (ferrous sulfate/elemental iron) | iron and folic acid supplement in pregnancy (prevention - not anaemia treatment)
+  newborn 3kg          REFUSED Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg              iron_folic_acid_pregnancy [P] FIXED 30 mg to 60 mg ELEMENTAL iron plus 400 micrograms (0.4 mg) folic acid, by mouth, once a da
+          alts: MSF prevention dose (same use)[Y]
+  5y 18kg              iron_folic_acid_pregnancy [P] FIXED 30 mg to 60 mg ELEMENTAL iron plus 400 micrograms (0.4 mg) folic acid, by mouth, once a da
+          alts: MSF prevention dose (same use)[Y]
+  30kg 9y              iron_folic_acid_pregnancy [P] FIXED 30 mg to 60 mg ELEMENTAL iron plus 400 micrograms (0.4 mg) folic acid, by mouth, once a da
+          alts: MSF prevention dose (same use)[Y]
+  adult 70kg           iron_folic_acid_pregnancy [P] FIXED 30 mg to 60 mg ELEMENTAL iron plus 400 micrograms (0.4 mg) folic acid, by mouth, once a da
+          alts: MSF prevention dose (same use)[Y]
+  pregnant adult 70kg  iron_folic_acid_pregnancy [P] FIXED 30 mg to 60 mg ELEMENTAL iron plus 400 micrograms (0.4 mg) folic acid, by mouth, once a da
+          alts: MSF prevention dose (same use)[Y]
+## tetanus immune globulin | tetanus prevention after a dirty or major wound
+  newborn 3kg          REFUSED Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg              tetanus_immune_globulin_wound [P] FIXED OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; M
+          alts: 500 IU - more than 24 hours af[Y]
+  5y 18kg              tetanus_immune_globulin_wound [P] FIXED OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; M
+          alts: 500 IU - more than 24 hours af[Y]
+  30kg 9y              tetanus_immune_globulin_wound [P] FIXED OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; M
+          alts: 500 IU - more than 24 hours af[Y]
+  adult 70kg           tetanus_immune_globulin_wound [P] FIXED OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; M
+          alts: 500 IU - more than 24 hours af[Y]
+  pregnant adult 70kg  tetanus_immune_globulin_wound [P] FIXED OWNER DECISION 2026-11-19 - both shown, neither ranked: (a) 250 IU IM, single dose (CDC; M
+          alts: 500 IU - more than 24 hours af[Y]
+## tetanus immune globulin | tetanus disease (jaw stiffness and spasms)
+  newborn 3kg          tetanus_immune_globulin_treatment [V] FIXED 500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same
+  1y 10kg              tetanus_immune_globulin_treatment [V] FIXED 500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same
+  5y 18kg              tetanus_immune_globulin_treatment [V] FIXED 500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same
+  30kg 9y              tetanus_immune_globulin_treatment [V] FIXED 500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same
+  adult 70kg           tetanus_immune_globulin_treatment [V] FIXED 500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same
+  pregnant adult 70kg  tetanus_immune_globulin_treatment [V] FIXED 500 IU IM, single dose, injected into 2 different sites (MSF; CDC: single 500 IU IM). Same
+## rabies vaccine | rabies post-exposure prophylaxis (after a bite or scratch or lick on broken skin from a possibly rabid animal)
+  newborn 3kg          rabies_vaccine_pep [V] FIXED Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the delto
+          alts: Previously fully vaccinated (C[Y] | Previously fully vaccinated (M[Y] | Weak immune system (CDC)[Y] | Weak immune system (MSF)[Y] | Zagreb IM schedule (MSF, WHO-e[Y] | Intradermal schedule (MSF)[Y]
+  1y 10kg              rabies_vaccine_pep [V] FIXED Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the delto
+          alts: Previously fully vaccinated (C[Y] | Previously fully vaccinated (M[Y] | Weak immune system (CDC)[Y] | Weak immune system (MSF)[Y] | Zagreb IM schedule (MSF, WHO-e[Y] | Intradermal schedule (MSF)[Y]
+  5y 18kg              rabies_vaccine_pep [V] FIXED Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the delto
+          alts: Previously fully vaccinated (C[Y] | Previously fully vaccinated (M[Y] | Weak immune system (CDC)[Y] | Weak immune system (MSF)[Y] | Zagreb IM schedule (MSF, WHO-e[Y] | Intradermal schedule (MSF)[Y]
+  30kg 9y              rabies_vaccine_pep [V] FIXED Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the delto
+          alts: Previously fully vaccinated (C[Y] | Previously fully vaccinated (M[Y] | Weak immune system (CDC)[Y] | Weak immune system (MSF)[Y] | Zagreb IM schedule (MSF, WHO-e[Y] | Intradermal schedule (MSF)[Y]
+  adult 70kg           rabies_vaccine_pep [V] FIXED Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the delto
+          alts: Previously fully vaccinated (C[Y] | Previously fully vaccinated (M[Y] | Weak immune system (CDC)[Y] | Weak immune system (MSF)[Y] | Zagreb IM schedule (MSF, WHO-e[Y] | Intradermal schedule (MSF)[Y]
+  pregnant adult 70kg  rabies_vaccine_pep [V] FIXED Never vaccinated: 1 dose IM on days 0, 3, 7 and 14 (CDC: 1.0 ml HDCV or PCECV in the delto
+          alts: Previously fully vaccinated (C[Y] | Previously fully vaccinated (M[Y] | Weak immune system (CDC)[Y] | Weak immune system (MSF)[Y] | Zagreb IM schedule (MSF, WHO-e[Y] | Intradermal schedule (MSF)[Y]
+## rabies immune globulin | rabies post-exposure prophylaxis
+  newborn 3kg          rabies_immune_globulin [V] FIXED Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the fir
+          alts: Equine F(ab')2 (MSF) - only if[Y]
+  1y 10kg              rabies_immune_globulin [V] FIXED Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the fir
+          alts: Equine F(ab')2 (MSF) - only if[Y]
+  5y 18kg              rabies_immune_globulin [V] FIXED Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the fir
+          alts: Equine F(ab')2 (MSF) - only if[Y]
+  30kg 9y              rabies_immune_globulin [V] FIXED Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the fir
+          alts: Equine F(ab')2 (MSF) - only if[Y]
+  adult 70kg           rabies_immune_globulin [V] FIXED Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the fir
+          alts: Equine F(ab')2 (MSF) - only if[Y]
+  pregnant adult 70kg  rabies_immune_globulin [V] FIXED Human rabies immune globulin (HRIG): 20 IU per kg body weight, once, on day 0 with the fir
+          alts: Equine F(ab')2 (MSF) - only if[Y]
+## chlorphenamine | allergy symptoms (itchy rash or hives or hay fever or mild allergic reaction)
+  newborn 3kg          REFUSED Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg              REFUSED Not covered under age 12 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg              REFUSED Not covered under age 12 years (person is 5). No vetted dose covers this person; get help.
+  30kg 9y              chlorphenamine_allergy_child [P] FIXED Child 6 to 11 years: 2 mg (half a 4 mg tablet) every 4 to 6 hours, no more than 12 mg in 2
+  adult 70kg           chlorphenamine_allergy_adult [V] FIXED 12 years and over and adults: 4 mg (1 tablet) every 4 to 6 hours; no more than 24 mg (6 ta
+  pregnant adult 70kg  chlorphenamine_allergy_adult [V] FIXED 12 years and over and adults: 4 mg (1 tablet) every 4 to 6 hours; no more than 24 mg (6 ta
+## loratadine | mild allergic reactions (hives or allergic eye irritation)
+  newborn 3kg          REFUSED Not covered under age 2 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg              REFUSED Not covered under age 2 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg              loratadine_allergy_child [P] FIXED Child over 2 years and under 30 kg: 5 mg (5 ml of 5 mg/5 ml syrup) once a day, for a few d
+  30kg 9y              loratadine_allergy_30kg [P] FIXED Child over 30 kg and adult: 10 mg (1 tablet) once a day, for a few days (MSF).
+  adult 70kg           loratadine_allergy_30kg [P] FIXED Child over 30 kg and adult: 10 mg (1 tablet) once a day, for a few days (MSF).
+  pregnant adult 70kg  loratadine_allergy_30kg [P] FIXED Child over 30 kg and adult: 10 mg (1 tablet) once a day, for a few days (MSF).
+## prednisolone | severe allergic and inflammatory reactions (e.g. after anaphylaxis or a severe asthma attack)
+  newborn 3kg          REFUSED Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y 10kg              prednisolone_allergic_inflammatory [P] MAIN 5.0-20.0 mg x[1.0, 1.0]/day cap=False daymax=80.0
+  5y 18kg              prednisolone_allergic_inflammatory [P] MAIN 9.0-36.0 mg x[1.0, 1.0]/day cap=False daymax=80.0
+  30kg 9y              prednisolone_allergic_inflammatory [P] MAIN 15.0-60.0 mg x[1.0, 1.0]/day cap=False daymax=80.0
+  adult 70kg           prednisolone_allergic_inflammatory [P] MAIN 35.0-80 mg x[1.0, 1.0]/day cap=True daymax=80.0
+  pregnant adult 70kg  prednisolone_allergic_inflammatory [P] MAIN 35.0-80 mg x[1.0, 1.0]/day cap=True daymax=80.0
+## hydrocortisone | severe allergic and inflammatory reactions when the person cannot swallow
+  newborn 3kg          REFUSED Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y 10kg              hydrocortisone_severe_allergic_child [P] MAIN 40.0-40.0 mg x[3.0, 4.0]/day cap=False daymax=None
+  5y 18kg              hydrocortisone_severe_allergic_child [P] MAIN 72.0-72.0 mg x[3.0, 4.0]/day cap=False daymax=None
+  30kg 9y              hydrocortisone_severe_allergic_child [P] MAIN 100-100 mg x[3.0, 4.0]/day cap=True daymax=None
+  adult 70kg           hydrocortisone_severe_allergic_adult [P] FIXED 12 years and over and adults: 100 to 200 mg IM or slow IV; may repeat every 6 or 8 hours, 
+  pregnant adult 70kg  hydrocortisone_severe_allergic_adult [P] FIXED 12 years and over and adults: 100 to 200 mg IM or slow IV; may repeat every 6 or 8 hours, 
+## Ringer lactate | severe dehydration (WHO Plan C)
+  newborn 3kg          ringer_lactate_severe_dehydration_infant [V] FIXED Under 12 months: 30 ml per kg over 1 hour, then 70 ml per kg over 5 hours (total 100 ml/kg
+  1y 10kg              ringer_lactate_severe_dehydration [V] FIXED 12 months and over and adults: 30 ml per kg over 30 minutes, then 70 ml per kg over 2 1/2 
+          alts: Blood loss (different use): ad[n]
+  5y 18kg              ringer_lactate_severe_dehydration [V] FIXED 12 months and over and adults: 30 ml per kg over 30 minutes, then 70 ml per kg over 2 1/2 
+          alts: Blood loss (different use): ad[n]
+  30kg 9y              ringer_lactate_severe_dehydration [V] FIXED 12 months and over and adults: 30 ml per kg over 30 minutes, then 70 ml per kg over 2 1/2 
+          alts: Blood loss (different use): ad[n]
+  adult 70kg           ringer_lactate_severe_dehydration [V] FIXED 12 months and over and adults: 30 ml per kg over 30 minutes, then 70 ml per kg over 2 1/2 
+          alts: Blood loss (different use): ad[Y]
+  pregnant adult 70kg  ringer_lactate_severe_dehydration [V] FIXED 12 months and over and adults: 30 ml per kg over 30 minutes, then 70 ml per kg over 2 1/2 
+          alts: Blood loss (different use): ad[Y]
+## lookups by alias
+  iron -> CHOOSE ['iron-deficiency anaemia', 'iron and folic acid supplement in pregnancy (prevention - not anaemia treatment)']
+  folic acid -> CHOOSE ['megaloblastic (folate-deficiency) anaemia', 'iron and folic acid supplement in pregnancy (prevention - not anaemia treatment)']
+  vitamin K -> REFUSED Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+  dextrose -> glucose_low_sugar_adult [P] FIXED Awake and able to swallow: 15 to 20 g of sugar (3 or 4 cubes) or sugar water, fruit juice,
+  TXA -> CHOOSE ['heavy bleeding after birth (postpartum haemorrhage)', 'major bleeding after injury (trauma)']
+  oxytocin -> CHOOSE ['prevention of heavy bleeding after birth', 'heavy bleeding after birth (postpartum haemorrhage from a soft uterus)']
+  tetanus immune globulin -> CHOOSE ['tetanus prevention after a dirty or major wound', 'tetanus disease (jaw stiffness and spasms)']
