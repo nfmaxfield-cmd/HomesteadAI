@@ -1,0 +1,36 @@
+ID|Domain|Subcategory|Covers|Priority|Best source|Notes
+H176|Women's health, pregnancy and birth|Breastfeeding and lactation|Latch, supply, mastitis, wet nursing, when breastfeeding fails|P1|A Book for Midwives (Hesperian); WHO infant feeding guidance|Regional No; evidence: reconstructed
+H177|Women's health, pregnancy and birth|Birth supplies and clean birth kit|What to stock, cord clamps, sterile gloves|P1|WHO clean delivery kit guidance|Regional No; evidence: reconstructed
+H178|Children and parenting|Child safety on the homestead|Water, fire, machinery, animals, poisons|P1|To identify|Regional No; evidence: add_year farm hazards; C
+H179|Soil and crops|Plant diseases|Blights, rots, mildews, sanitation, resistant varieties|P1|Extension plant disease guides|Regional No; evidence: recovered/7becf8be-saturation2.txt old K110 inferred (white rot)
+H180|Soil and crops|Grain harvest and threshing|Threshing, winnowing, drying, hulling|P1|Small-Scale Grain Raising (Logsdon)|Regional No; evidence: recovered/7becf8be-saturation2.txt old K113 inferred (hulled oats)
+H181|Soil and crops|Composting and soil fertility|Compost, manure, bone meal, wood ash, humanure use|P1|The Rodale Book of Composting; SARE Building Soils for Better Crops|Regional No; evidence: recovered/d08959fa-review.md keep K105 (merge K307)
+H182|Soil and crops|Frost dates and planting calendar (Regional)|Frost dates, last-frost risk, regional planting calendar|P1|Extension frost date tables (regions.psv sources)|Regional Yes; evidence: recovered/d08959fa-review.md K118 -> P1 (Regional)
+H183|Soil and crops|Mycotoxins in grain, hay and feed|Ergot in rye, aflatoxin in corn and peanuts, mouldy hay and silage, drying to safe moisture, sorting, corn cribs|P1|FAO mycotoxin guidance; extension grain storage|Regional No; evidence: recovered/d08959fa-review.md gap
+H184|Soil and crops|Beans and peas|Dry beans, field peas, yields, nitrogen|P1|Extension guides|Regional No; evidence: reconstructed
+H185|Soil and crops|Corn growing|Open-pollinated corn, flint and dent, yields, drying|P1|Extension guides|Regional Yes; evidence: reconstructed
+H186|Soil and crops|Squash and pumpkins|Winter squash for storage, pests, curing|P1|Extension guides|Regional No; evidence: reconstructed
+H187|Soil and crops|Leafy greens and brassicas|Kale, cabbage, collards, nutrient-dense greens|P1|Extension guides|Regional No; evidence: reconstructed
+H188|Soil and crops|Root crops|Carrots, beets, turnips, parsnips, rutabaga|P1|Extension guides|Regional No; evidence: reconstructed
+H189|Soil and crops|Seed stock for year one|Seed quantities per person, varieties, storage until planting|P1|To identify|Regional No; evidence: reconstructed
+H190|Food processing and cooking|Grain milling|Hand mills, grinding, sifting, flour storage|P1|To identify|Regional No; evidence: planning/GAP_AUDIT.md old K183 named (card)
+H191|Food processing and cooking|Wood-stove and open-fire cooking|Heat control, Dutch ovens, baking on wood stoves|P1|To identify|Regional No; evidence: recovered/d08959fa-review.md K185 wood-stove source
+H192|Food processing and cooking|Cooking dried beans and grains efficiently|Soaking, pressure cooking, fuel use|P1|To identify|Regional No; evidence: reconstructed
+H193|Livestock|Pasture and winter feeding|Grazing management, hay needs per animal, winter rations|P1|Management-intensive Grazing (Judy); extension forage guides|Regional Yes; evidence: recovered/d08959fa-review.md K136 -> P1
+H194|Livestock|Hay making|Cutting, curing, baling or stacking by hand, hay quality, storage|P1|Extension hay guides|Regional No; evidence: recovered/d08959fa-review.md K137 P1
+H195|Livestock|Slaughter|Humane slaughter and dressing of poultry, rabbits, pigs, goats, cattle|P1|Basic Butchering of Livestock and Game (Mettler)|Regional No; evidence: recovered/d08959fa-review.md K138 P1
+H196|Livestock|Predator protection|Fencing, guardians, night housing, losses to predators|P1|Prevention and Control of Wildlife Damage (ICWDM)|Regional Yes; evidence: reconstructed
+H197|Livestock|Feeding livestock without bought feed|Homegrown rations, scraps, foraging pigs and poultry|P1|To identify|Regional No; evidence: reconstructed
+H198|Livestock|Choosing livestock for year one|Which species, numbers per family, feed and labour implications, what to buy first|P1|To identify|Regional No; evidence: recovered/d08959fa-review.md K133/K135 (usual starting animals)
+H199|Veterinary care|Internal and external parasites|Worms, FAMACHA, mites, lice, rotation|P1|American Consortium for Small Ruminant Parasite Control|Regional No; evidence: reconstructed
+H200|Veterinary care|Wound care in animals|Cleaning and closing wounds, fly strike, abscesses|P1|Merck Veterinary Manual|Regional No; evidence: reconstructed
+H201|Veterinary care|Bloat, scours and digestive upset|Treating bloat, scours, grain overload|P1|Merck Veterinary Manual|Regional No; evidence: reconstructed
+H202|Veterinary care|Rabies in animals|Recognition, quarantine of bitten animals|P1|CDC; WOAH|Regional Yes; evidence: reconstructed
+H203|Homestead planning and design|Labour budgeting|Person-hours per acre, per cord, per animal; seasonal peaks; matching workload to household size and health|P1|To identify|Regional No; evidence: recovered/d08959fa-review.md gap
+H204|Homestead planning and design|Crop failure reserves and famine foods|Two-year carry-over reserve, fast-maturing backup crops, emergency culling, famine foods|P1|To identify|Regional No; evidence: recovered/d08959fa-review.md gap; planning/GAP_AUDIT.md K532 (card)
+H205|Homestead planning and design|Stockpile list|Master stockpile list of consumables|P1|To write ourselves|Regional No; evidence: recovered/d08959fa-review.md K503 -> 53
+H206|Homestead planning and design|Food self-sufficiency timeline|Years to full food production, bridging stocks|P1|To write ourselves|Regional No; evidence: planning/GAP_AUDIT.md realism pass
+H207|Homestead planning and design|Daily and weekly homestead checklist|Routine checks of water, stores, animals, fire, security, health|P1|To write ourselves|Regional No; evidence: reconstructed
+H208|Home and property security|Hardening the home|Doors, locks, windows, lighting, safe room against intruders|P1|To identify|Regional No; evidence: recovered/03a0f674-anchors_check.md 36 / Hardening the home (FEMA P-320 moved)
+H209|Home and property security|Ethics and law of using force|When force is justified, limits, aftermath|P1|To identify|Regional No; evidence: planning/GAP_AUDIT.md old K677 named (card)
+H210|Home and property security|Negotiation and de-escalation|Talking down threats, checkpoints, hostage-free resolution|P1|To identify|Regional No; evidence: recovered/7becf8be-saturation2.txt old K569 named
