@@ -30199,6 +30199,198 @@
    "route": "IV",
    "indication": "pelvic infection after abortion, miscarriage or birth (septic abortion; postpartum endometritis): first doses (IV/IM)",
    "pregnancy_only": true
+  },
+  {
+   "id": "doxycycline_leptospirosis",
+   "name": "Doxycycline",
+   "alternative_names": [
+    "Vibramycin"
+   ],
+   "route": "oral",
+   "indication": "leptospirosis, mild (first choice, MSF and CDC): child under 45 kg",
+   "dose_mg_per_kg": [
+    2,
+    2.2
+   ],
+   "frequency": "2 times daily",
+   "max_single_dose_mg": 100,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0.083,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": 45,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": null,
+   "duration": "7 days",
+   "strengths": [
+    "100 mg tablet (MSF EssDr)"
+   ],
+   "contraindications": [
+    "Allergy to cyclines (tetracyclines) (MSF EssDr).",
+    "Pregnancy: MSF EssDr doxycycline - 'avoid during the 2nd and 3rd trimester (risk of discolouration and malformation of teeth)'; 'No contra-indication for single dose treatments' (this is a 7-day course). MSF leptospirosis page gives azithromycin 'particularly in pregnant women' (azithromycin_leptospirosis_adult). CDC leptospirosis page has no pregnancy text.",
+    "Breast-feeding: 'avoid if possible (risk of infant teeth discolouration) or do not exceed 10 days of treatment if there is no alternative' (MSF EssDr) - the 7-day course is within 10 days."
+   ],
+   "warnings": [
+    "Children under 8: MSF EssDr - 'Do not administer treatments longer than 21 days in children under 8 years (risk of discolouration of teeth)'; this course is 7 days. Neither leptospirosis page sets an age limit.",
+    "CDC: doxycycline is the drug of choice for mild leptospirosis 'if not contraindicated'; start without waiting for lab results when suspicion is high (paraphrase).",
+    "'It is recommended to monitor the patient for 2 hours after the first dose of antibiotic' (MSF; Jarisch-Herxheimer reaction).",
+    "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain.",
+    "MSF EssDr doxycycline (paraphrase of fetch summary): in pregnancy use only for severe infections where doxycycline is the most effective option and benefit outweighs risk; caution in hepatic or renal impairment.",
+    "MSF EssDr (paraphrase): may cause gastrointestinal upset, allergic reactions, photosensitivity ('protect exposed skin from sun exposure'); oesophageal ulcers possible - take with a full glass of water, sitting/standing upright, during a meal, at least 1 hour before lying down for bed.",
+    "MSF EssDr interactions (paraphrase): do not give at the same time as iron (ferrous salts), zinc sulfate, calcium carbonate or antacids - 'administer 2 hours apart'; enzyme inducers (rifampicin, phenobarbital, phenytoin, carbamazepine) may reduce its effect."
+   ],
+   "seek_help": [
+    "Severe form - jaundice, 'widespread haemorrhages (purpura, ecchymoses, epistaxis, haemoptysis, etc.)', 'renal disorders (oliguria or polyuria)', 'pulmonary signs (chest pain)' - is treated as an inpatient with IV ceftriaxone or benzylpenicillin (MSF)."
+   ],
+   "sources": [
+    {
+     "source": "MSF Clinical guidelines, Leptospirosis",
+     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/leptospirosis-16689941.html",
+     "quote": "'doxycycline PO for 7 days' 'Children under 45 kg: 2 to 2.2 mg/kg (max. 100 mg) 2 times daily' 'Children 45 kg and over and adults: 100 mg 2 times daily'. Monitor 2 hours after first dose (Jarisch-Herxheimer); aspirin contra-indicated. [vetter B 2026-12-17; fetch-tool excerpt] [Second medicine vetter (lepto) 2026-12-17: re-opened; 'doxycycline PO for 7 days', '2 to 2.2 mg/kg (max. 100 mg) 2 times daily' (under 45 kg), '100 mg 2 times daily' (45 kg and over and adults) confirmed; page has no lower age and no incubation.]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "CDC, Clinical Overview of Leptospirosis (HCP)",
+     "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/index.html",
+     "quote": "Mild, doxycycline (drug of choice if not contraindicated): 'Adults should receive 100 mg orally twice daily for 7 days'; 'children should receive 2 mg/kg per day in two equally divided doses (not to exceed 200 mg daily) for 7 days.' Alternatives: azithromycin '500 mg orally, once daily for 3 days'; ampicillin '500-750 mg orally, every 6 hours for 7 days'; amoxicillin '500 mg orally, every 6 hours for 7 days'. Severe: IV penicillin '1.5 million units IV, every 6 hours'; ceftriaxone '1 g IV, every 24 hours'. No paediatric doses except doxycycline; no pregnancy text; no standard PEP recommendation (case by case; no PEP dose printed). [vetter B 2026-12-17; fetch-tool excerpt] [Second medicine vetter (lepto) 2026-12-17: re-opened (stored copy 2026-12-17 06:22 UTC); doxycycline adult and child sentences confirmed word for word; also 'Doxycycline is the drug of choice, if not contraindicated'; incubation '5-14 days with a range of 2-30 days'.]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Essential drugs, Doxycycline oral",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/doxycycline-oral-16683506.html",
+     "quote": "'Do not administer to patients with allergy to cyclines.' 'Do not administer treatments longer than 21 days in children under 8 years (risk of discolouration of teeth).' Pregnancy: 'avoid during the 2nd and 3rd trimester (risk of discolouration and malformation of teeth)'; 'No contra-indication for single dose treatments.' Breast-feeding: 'avoid if possible (risk of infant teeth discolouration) or do not exceed 10 days of treatment if there is no alternative.' '100 mg tablet'. 'Leptospirosis, cervicitis and urethritis due to C. trachomatis: 7 days.' [vetter B 2026-12-17; fetch-tool excerpt] [Second medicine vetter (lepto) 2026-12-17: re-opened; allergy, under-8/21-day, pregnancy 2nd-3rd trimester, breast-feeding 10 days, 100 mg tablet and leptospirosis 7 days confirmed.]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Vetter B 2026-12-17: Same use (mild leptospirosis, child), same quantity: MSF 2 to 2.2 mg/kg PER DOSE 2 times daily (max 100 mg per dose) vs CDC '2 mg/kg per day in two equally divided doses (not to exceed 200 mg daily)' = 1 mg/kg per dose (vetter arithmetic). CDC is LOWER (stricter on quantity); both kept. MSF is entered as main because its per-dose figure matches MSF/CDC doxycycline doses elsewhere in the live table (e.g. CDC Lyme 4.4 mg/kg/day) and CDC's own 200 mg daily cap is only reached at 100 kg under its 2 mg/kg/day figure - the CDC figure may be a page wording error (vetter note; not settled by any opened page).",
+    "Second medicine vetter (lepto) 2026-12-17: CDC child wording re-read word for word: '2 mg/kg per day in two equally divided doses (not to exceed 200 mg daily)'. It is printed that way; it may be a wording error (CDC's 200 mg daily cap is only reached at 100 kg, and MSF gives 2-2.2 mg/kg PER DOSE twice daily) but no opened page settles it. Both kept, same use: MSF main, CDC alternative labelled lower. Not ranked as safer: a lower antibiotic dose is not automatically the safer choice."
+   ],
+   "status": "Provisional",
+   "alternative_doses": [
+    {
+     "label": "CDC child dose (lower; CDC wording - possible page error, see disagreements)",
+     "when": "same use; CDC wording (lower)",
+     "dose_mg_per_kg": [
+      1,
+      1
+     ],
+     "frequency": "2 times daily (2 mg/kg per day in two equally divided doses)",
+     "max_single_dose_mg": null,
+     "max_daily_mg": 200,
+     "max_daily_mg_per_kg": null,
+     "duration": "7 days",
+     "fixed_dose": null,
+     "source_url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/index.html",
+     "quote": "'children should receive 2 mg/kg per day in two equally divided doses (not to exceed 200 mg daily) for 7 days.' 1 mg/kg per dose is vetter arithmetic.",
+     "min_age_years": 0.083,
+     "max_age_years": null,
+     "min_weight_kg": null,
+     "max_weight_kg": 45,
+     "covers_outside_main": false
+    }
+   ],
+   "field_notes": [
+    "Vetter B 2026-12-17: NEW entry (task: add only if an opened source prints it - MSF and CDC both print it). Child doses disagree -> Provisional.",
+    "min_age 0.083 is a writer choice (sibling convention; neither page gives a lower age). A source would settle it; a design of experiment would not help.",
+    "avoid_in_pregnancy set from MSF EssDr doxycycline 'avoid during the 2nd and 3rd trimester'.",
+    "alternative_names are writer knowledge.",
+    "Second medicine vetter (lepto) 2026-12-17: all MSF CG, CDC and MSF EssDr figures re-checked against re-opened pages (fetch tool: quoted fragments plus summary). No figure errors. Added EssDr pregnancy-severity, hepatic/renal, oesophagus, photosensitivity and interaction text (paraphrase)."
+   ],
+   "avoid_in_pregnancy": true,
+   "doses_per_day": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "doxycycline_leptospirosis_adult",
+   "name": "Doxycycline",
+   "alternative_names": [
+    "Vibramycin"
+   ],
+   "route": "oral",
+   "indication": "leptospirosis, mild (first choice, MSF and CDC): 45 kg and over and adults",
+   "dose_mg_per_kg": null,
+   "frequency": "2 times daily",
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": 45,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 100,
+   "adult_dose": null,
+   "fixed_dose": "100 mg 2 times daily for 7 days (MSF: 'Children 45 kg and over and adults'; CDC: 'Adults should receive 100 mg orally twice daily for 7 days').",
+   "duration": "7 days",
+   "strengths": [
+    "100 mg tablet (MSF EssDr)"
+   ],
+   "contraindications": [
+    "Allergy to cyclines (tetracyclines) (MSF EssDr).",
+    "Pregnancy: MSF EssDr doxycycline - 'avoid during the 2nd and 3rd trimester (risk of discolouration and malformation of teeth)'; 'No contra-indication for single dose treatments' (this is a 7-day course). MSF leptospirosis page gives azithromycin 'particularly in pregnant women' (azithromycin_leptospirosis_adult). CDC leptospirosis page has no pregnancy text.",
+    "Breast-feeding: 'avoid if possible (risk of infant teeth discolouration) or do not exceed 10 days of treatment if there is no alternative' (MSF EssDr) - the 7-day course is within 10 days."
+   ],
+   "warnings": [
+    "Children under 8: MSF EssDr - 'Do not administer treatments longer than 21 days in children under 8 years (risk of discolouration of teeth)'; this course is 7 days. Neither leptospirosis page sets an age limit.",
+    "CDC: doxycycline is the drug of choice for mild leptospirosis 'if not contraindicated'; start without waiting for lab results when suspicion is high (paraphrase).",
+    "'It is recommended to monitor the patient for 2 hours after the first dose of antibiotic' (MSF; Jarisch-Herxheimer reaction).",
+    "'Acetylsalicylic acid (aspirin) is contra-indicated (risk of haemorrhage)' (MSF) - do not give aspirin for the fever or pain.",
+    "MSF EssDr doxycycline (paraphrase of fetch summary): in pregnancy use only for severe infections where doxycycline is the most effective option and benefit outweighs risk; caution in hepatic or renal impairment.",
+    "MSF EssDr (paraphrase): may cause gastrointestinal upset, allergic reactions, photosensitivity ('protect exposed skin from sun exposure'); oesophageal ulcers possible - take with a full glass of water, sitting/standing upright, during a meal, at least 1 hour before lying down for bed.",
+    "MSF EssDr interactions (paraphrase): do not give at the same time as iron (ferrous salts), zinc sulfate, calcium carbonate or antacids - 'administer 2 hours apart'; enzyme inducers (rifampicin, phenobarbital, phenytoin, carbamazepine) may reduce its effect."
+   ],
+   "seek_help": [
+    "Severe form - jaundice, 'widespread haemorrhages (purpura, ecchymoses, epistaxis, haemoptysis, etc.)', 'renal disorders (oliguria or polyuria)', 'pulmonary signs (chest pain)' - is treated as an inpatient with IV ceftriaxone or benzylpenicillin (MSF)."
+   ],
+   "sources": [
+    {
+     "source": "MSF Clinical guidelines, Leptospirosis",
+     "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/leptospirosis-16689941.html",
+     "quote": "'Children 45 kg and over and adults: 100 mg 2 times daily' 'doxycycline PO for 7 days'. [vetter B 2026-12-17; fetch-tool excerpt] [Second medicine vetter (lepto) 2026-12-17: re-opened; 'doxycycline PO for 7 days', '2 to 2.2 mg/kg (max. 100 mg) 2 times daily' (under 45 kg), '100 mg 2 times daily' (45 kg and over and adults) confirmed; page has no lower age and no incubation.]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "CDC, Clinical Overview of Leptospirosis (HCP)",
+     "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/index.html",
+     "quote": "Mild, doxycycline (drug of choice if not contraindicated): 'Adults should receive 100 mg orally twice daily for 7 days'; 'children should receive 2 mg/kg per day in two equally divided doses (not to exceed 200 mg daily) for 7 days.' Alternatives: azithromycin '500 mg orally, once daily for 3 days'; ampicillin '500-750 mg orally, every 6 hours for 7 days'; amoxicillin '500 mg orally, every 6 hours for 7 days'. Severe: IV penicillin '1.5 million units IV, every 6 hours'; ceftriaxone '1 g IV, every 24 hours'. No paediatric doses except doxycycline; no pregnancy text; no standard PEP recommendation (case by case; no PEP dose printed). [vetter B 2026-12-17; fetch-tool excerpt] [Second medicine vetter (lepto) 2026-12-17: re-opened (stored copy 2026-12-17 06:22 UTC); doxycycline adult and child sentences confirmed word for word; also 'Doxycycline is the drug of choice, if not contraindicated'; incubation '5-14 days with a range of 2-30 days'.]",
+     "tier": 1,
+     "date": "2026-12-17"
+    },
+    {
+     "source": "MSF Essential drugs, Doxycycline oral",
+     "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/doxycycline-oral-16683506.html",
+     "quote": "'Do not administer to patients with allergy to cyclines.' 'Do not administer treatments longer than 21 days in children under 8 years (risk of discolouration of teeth).' Pregnancy: 'avoid during the 2nd and 3rd trimester (risk of discolouration and malformation of teeth)'; 'No contra-indication for single dose treatments.' Breast-feeding: 'avoid if possible (risk of infant teeth discolouration) or do not exceed 10 days of treatment if there is no alternative.' '100 mg tablet'. 'Leptospirosis, cervicitis and urethritis due to C. trachomatis: 7 days.' [vetter B 2026-12-17; fetch-tool excerpt] [Second medicine vetter (lepto) 2026-12-17: re-opened; allergy, under-8/21-day, pregnancy 2nd-3rd trimester, breast-feeding 10 days, 100 mg tablet and leptospirosis 7 days confirmed.]",
+     "tier": 1,
+     "date": "2026-12-17"
+    }
+   ],
+   "disagreements": [
+    "Vetter B 2026-12-17: MSF and CDC agree for adults (100 mg twice daily, 7 days). The 45 kg+ CHILD part of this band is MSF only (CDC gives children 2 mg/kg per day, max 200 mg daily - see doxycycline_leptospirosis).",
+    "Second medicine vetter (lepto) 2026-12-17: confirmed MSF and CDC adult figures agree (100 mg twice daily, 7 days). Verified kept for adults; 45 kg+ child band MSF-only."
+   ],
+   "status": "Verified",
+   "alternative_doses": [],
+   "field_notes": [
+    "Vetter B 2026-12-17: NEW entry. Verified: adult dose, frequency and duration read on two Tier 1 publishers (MSF CG + CDC), both opened by vetter B; the 45 kg+ child band is MSF-only (same convention as vetter A's Verified mebendazole_worms, whose lower age is MSF-only).",
+    "avoid_in_pregnancy set from MSF EssDr doxycycline 'avoid during the 2nd and 3rd trimester'.",
+    "alternative_names are writer knowledge.",
+    "Second medicine vetter (lepto) 2026-12-17: all MSF CG, CDC and MSF EssDr figures re-checked against re-opened pages (fetch tool: quoted fragments plus summary). No figure errors. Added EssDr pregnancy-severity, hepatic/renal, oesophagus, photosensitivity and interaction text (paraphrase)."
+   ],
+   "avoid_in_pregnancy": true,
+   "doses_per_day": [
+    2,
+    2
+   ]
   }
  ],
  "merge_log": [
@@ -30253,6 +30445,11 @@
    "date": "2026-12-17",
    "by": "lead",
    "change": "merged round6a1 (44) after vet A and vet B; co-trimoxazole convention: bites entry counts combined SMX+TMP (NICE), others SMX only - each entry states which"
+  },
+  {
+   "date": "2026-12-17",
+   "by": "lead",
+   "change": "merged doxycycline_leptospirosis(+_adult) after vet B and a second check (MED_VET_6a2_lepto.md)"
   }
  ]
 }
