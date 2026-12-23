@@ -238,3 +238,7 @@ R7 counts: 13 human medicine/use needs (5 drafting in round 5), 1 veterinary gro
 ## R12 writer needs (H497-H503, 2026-12-23)
 
 - antipsychotic for severe agitation, aggression or psychosis in dementia (BPSD): NHS says short-term only, consultant-psychiatrist prescribing only, after other strategies fail (no dose opened); table has haloperidol_agitation_psychosis_adult, a different use (not dementia-specific) — cards: H497
+
+## R12 second vetter A needs (2026-12-23)
+
+- anti-D (Rh) immunoglobulin after miscarriage: NHS offers it at 12 weeks or more if D-negative (no dose opened; MSF and Hesperian silent) — cards: H469
