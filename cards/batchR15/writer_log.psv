@@ -34,3 +34,11 @@ H626|45|CDC NIOSH RNLE page; NIOSH 94-110 Applications Manual (first 100k chars)
 H627|42|IHEA-USA hunter ed standards; TPWD hunter ed Ch3 Shooting Skills|zero distance and MOA; shotgun patterning; hearing protection; practice plan|shared
 H628|48|IHEA-USA; TPWD Ch3; SAAMI Item 202|maker manuals; cleaning interval; rust storage; separate squib/hangfire wait|shared
 H629|52|SAAMI Item 202; SAAMI Sporting Ammunition and the Firefighter; IHEA-USA|shelf life in years; primer/powder storage; humidity/desiccant; Canadian ammunition storage rules|shared
+H796|47|Penn State Ext automatic orchard irrigation (IoT trial); H120/H797/H804 via SEE; owner plan|pump dry-run damage/delay (pump manual); commercial timers and rain shut-offs (UF AE437/OSU found, not opened); motor starter sizing; freeze drain|shared 10 searches/10 fetches across H796-H806
+H798|47|UMass Ventilation for Greenhouses; H329 crop vent temps via SEE; owner plan|wax opener specs; sensor accuracy/shielding; Rutgers/UF ventilation sheets not opened|shared
+H800|41|Frigate camera setup docs; Criminal Code s.162 (Justice Laws); owner plan|US state camera/audio law (none opened); OPC Canada guidance (priv.gc.ca needs approval); storage/retention; PoE power; MotionEye docs|shared
+H801|40|Meshtastic LoRa configuration; mosquitto.conf man page; owner plan|Canada LoRa band/ISED; Pi access point setup; antenna/range figures; standard MQTT port not on page|shared
+H802|45|Home Assistant Backups; Node-RED Running on Raspberry Pi; mosquitto.conf; owner plan|HA restore lists internet as a requirement (offline restore untested); Node-RED securing and flow location; HA runtime cloud deps; offline updates|shared
+H803|36|HA Backups (10-day recorder default); mosquitto.conf persistence; Penn State trial; DOE Watt Does It Cost|RTC/Pi 5 clock; HA retention setting; SD write endurance|shared
+H805|36|Penn State trial (solar node); DOE Watt Does It Cost; H792/H793/H222/H595 via SEE; owner plan|buck converter datasheets (ti.com unapproved); ESP32 sleep currents; PoE power; cold|shared
+H806|35|DOE Watt Does It Cost; DOE Energy Saver Guide 2022 (standby 5-10%); H222/H599 via SEE; owner plan|shunt/clamp datasheets (victronenergy.com unapproved); SOC-by-voltage; off-grid energy audit guide|shared
