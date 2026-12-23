@@ -21,6 +21,7 @@ Lead with the realistic PRIMARY method and the BACKUP, and give planning numbers
 - Owner may decide "both and notate the difference": then show both, neither ranked, with a note explaining the difference.
 - (Owner, 2026-12-17) The reader is the offline AI, not a human: include ALL the information, even when sources conflict. Never drop a sourced figure, warning or method to resolve a conflict; keep every one with its source, the use it applies to and a note on how they differ (the stricter one may still be labelled as such). Do not ask the owner to pick between conflicting sources; ask only about things sources cannot settle (location, family facts, policy).
 - (Owner, 2026-12-23) Where sources only say "don't" and the owner sets a last-resort policy (e.g. an excursion vaccine when no one can be reached), the card may carry it as a DECIDE labelled "owner policy", with the sourced warning and any sourced follow-up (e.g. repeat the dose) beside it. Owner policy never adds a number that was not read on an opened page.
+- (Owner, 2026-12-23) Logic is allowed: where no source covers a point, a card may carry a conclusion inferred from sourced facts, labelled "inference" with the facts it rests on. Vetters check the logic and keep sound inferences. No new numbers and no medicine doses by inference.
 - Never write a number that was not read on an opened page. Writer or vetter adaptations are labelled as such.
 - Medicine doses on cards only via TOOL drug_dose records that match tools/data/drug_doses.json; anything else is a GAP.
 
