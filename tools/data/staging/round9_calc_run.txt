@@ -1,0 +1,359 @@
+round9 calc run, 2026-12-23 (writer). Merged temp copy /home/claude/scratch/r9w/data: drug_doses.json (432) + round9.json (18) = 450. Called with indication=<entry id>, route=<entry route>.
+duplicate ids vs live: []
+validate() errors: []
+
+=== loperamide_diarrhoea_12plus (Verified) | short-term watery diarrhoea (acute diarrhoea): 12 years and over and adults | avoid_in_pregnancy
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 12 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 12 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 12 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 12 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 12 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered under age 12 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 FIXED: 12 years and over and adults: 4 mg (two 2 mg capsules or tablets) straight away, then 2 mg (one) after each loose stool. Maximum 12 mg (6 capsules or tablets) in 24 hours | other: NHS prescription maximum=applies
+  14y 50kg                 FIXED: 12 years and over and adults: 4 mg (two 2 mg capsules or tablets) straight away, then 2 mg (one) after each loose stool. Maximum 12 mg (6 capsules or tablets) in 24 hours | other: NHS prescription maximum=applies
+  15y 55kg                 FIXED: 12 years and over and adults: 4 mg (two 2 mg capsules or tablets) straight away, then 2 mg (one) after each loose stool. Maximum 12 mg (6 capsules or tablets) in 24 hours | other: NHS prescription maximum=applies
+  adult 30y 70kg           FIXED: 12 years and over and adults: 4 mg (two 2 mg capsules or tablets) straight away, then 2 mg (one) after each loose stool. Maximum 12 mg (6 capsules or tablets) in 24 hours | other: NHS prescription maximum=applies
+  adult 40y 120kg          FIXED: 12 years and over and adults: 4 mg (two 2 mg capsules or tablets) straight away, then 2 mg (one) after each loose stool. Maximum 12 mg (6 capsules or tablets) in 24 hours | other: NHS prescription maximum=applies
+  adult 40y 130kg          FIXED: 12 years and over and adults: 4 mg (two 2 mg capsules or tablets) straight away, then 2 mg (one) after each loose stool. Maximum 12 mg (6 capsules or tablets) in 24 hours | other: NHS prescription maximum=applies
+  pregnant adult 30y 70kg  FIXED: 12 years and over and adults: 4 mg (two 2 mg capsules or tablets) straight away, then 2 mg (one) after each loose stool. Maximum 12 mg (6 capsules or tablets) in 24 hours | other: NHS prescription maximum=applies | PREGNANCY WARNING (1 cautions)
+  pregnant 16y 55kg        FIXED: 12 years and over and adults: 4 mg (two 2 mg capsules or tablets) straight away, then 2 mg (one) after each loose stool. Maximum 12 mg (6 capsules or tablets) in 24 hours | other: NHS prescription maximum=applies | PREGNANCY WARNING (1 cautions)
+
+=== loperamide_chronic_diarrhoea_adult (Provisional) | long-lasting or recurring diarrhoea (doctor-diagnosed cause): adult 18 and over, prescription use | avoid_in_pregnancy
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered under age 18 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Adult 18 and over: usual start 4 to 8 mg a day (2 to 4 capsules or tablets of 2 mg) spaced evenly through the day; maximum 16 mg (8) in 24 hours (NHS).
+  adult 40y 120kg          FIXED: Adult 18 and over: usual start 4 to 8 mg a day (2 to 4 capsules or tablets of 2 mg) spaced evenly through the day; maximum 16 mg (8) in 24 hours (NHS).
+  adult 40y 130kg          FIXED: Adult 18 and over: usual start 4 to 8 mg a day (2 to 4 capsules or tablets of 2 mg) spaced evenly through the day; maximum 16 mg (8) in 24 hours (NHS).
+  pregnant adult 30y 70kg  FIXED: Adult 18 and over: usual start 4 to 8 mg a day (2 to 4 capsules or tablets of 2 mg) spaced evenly through the day; maximum 16 mg (8) in 24 hours (NHS). | PREGNANCY WARNING (1 cautions)
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). No vetted dose covers this person; get help.
+
+=== calcium_carbonate_antacid_12plus (Provisional) | heartburn or indigestion (antacid): 12 years and over and adults
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 12 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 12 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 12 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 12 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 12 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered under age 12 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 FIXED: 12 years and over and adults: 2 chewable tablets (each 680 mg calcium carbonate + 80 mg magnesium carbonate) as one dose, preferably 1 hour after meals and at bedtime, an
+  14y 50kg                 FIXED: 12 years and over and adults: 2 chewable tablets (each 680 mg calcium carbonate + 80 mg magnesium carbonate) as one dose, preferably 1 hour after meals and at bedtime, an
+  15y 55kg                 FIXED: 12 years and over and adults: 2 chewable tablets (each 680 mg calcium carbonate + 80 mg magnesium carbonate) as one dose, preferably 1 hour after meals and at bedtime, an
+  adult 30y 70kg           FIXED: 12 years and over and adults: 2 chewable tablets (each 680 mg calcium carbonate + 80 mg magnesium carbonate) as one dose, preferably 1 hour after meals and at bedtime, an
+  adult 40y 120kg          FIXED: 12 years and over and adults: 2 chewable tablets (each 680 mg calcium carbonate + 80 mg magnesium carbonate) as one dose, preferably 1 hour after meals and at bedtime, an
+  adult 40y 130kg          FIXED: 12 years and over and adults: 2 chewable tablets (each 680 mg calcium carbonate + 80 mg magnesium carbonate) as one dose, preferably 1 hour after meals and at bedtime, an
+  pregnant adult 30y 70kg  FIXED: 12 years and over and adults: 2 chewable tablets (each 680 mg calcium carbonate + 80 mg magnesium carbonate) as one dose, preferably 1 hour after meals and at bedtime, an
+  pregnant 16y 55kg        FIXED: 12 years and over and adults: 2 chewable tablets (each 680 mg calcium carbonate + 80 mg magnesium carbonate) as one dose, preferably 1 hour after meals and at bedtime, an
+
+=== omeprazole_heartburn_reflux_adult (Verified) | heartburn or acid reflux (GORD) or indigestion (dyspepsia): adult
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  MAIN WITHHELD, alt shown: FIXED: None | alt: Child over 1 year, 10 to under 20 kg: 10 mg once a day, up to 20 mg if needed; h
+  5y 18kg                  MAIN WITHHELD, alt shown: FIXED: None | alt: Child over 1 year, 10 to under 20 kg: 10 mg once a day, up to 20 mg if needed; h
+  7y 22kg                  MAIN WITHHELD, alt shown: FIXED: None | alt: Child 2 years and over, over 20 kg: 20 mg once a day, up to 40 mg if needed; hea
+  10y 30kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Child 2 years and over, over 20 kg: 20 mg once a day, up to 40 mg if needed; hea
+  10y 44kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Child 2 years and over, over 20 kg: 20 mg once a day, up to 40 mg if needed; hea
+  12y 40kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Child 2 years and over, over 20 kg: 20 mg once a day, up to 40 mg if needed; hea
+  14y 50kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Child 2 years and over, over 20 kg: 20 mg once a day, up to 40 mg if needed; hea
+  15y 55kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Child 2 years and over, over 20 kg: 20 mg once a day, up to 40 mg if needed; hea
+  adult 30y 70kg           FIXED: Adult: 20 mg once a day (SmPC symptomatic GORD/heartburn; NICE full/standard dose). 10 mg once a day may be enough (SmPC; NICE low/on-demand dose). Bought without prescri | other: Severe oesophagitis (NICE 2014)=applies; Child over 1 year, 10 to under 20 kg (SmPC)=n/a; Child 2 years and over, 20 kg and over (SmPC)=n/a
+  adult 40y 120kg          FIXED: Adult: 20 mg once a day (SmPC symptomatic GORD/heartburn; NICE full/standard dose). 10 mg once a day may be enough (SmPC; NICE low/on-demand dose). Bought without prescri | other: Severe oesophagitis (NICE 2014)=applies; Child over 1 year, 10 to under 20 kg (SmPC)=n/a; Child 2 years and over, 20 kg and over (SmPC)=n/a
+  adult 40y 130kg          FIXED: Adult: 20 mg once a day (SmPC symptomatic GORD/heartburn; NICE full/standard dose). 10 mg once a day may be enough (SmPC; NICE low/on-demand dose). Bought without prescri | other: Severe oesophagitis (NICE 2014)=applies; Child over 1 year, 10 to under 20 kg (SmPC)=n/a; Child 2 years and over, 20 kg and over (SmPC)=n/a
+  pregnant adult 30y 70kg  FIXED: Adult: 20 mg once a day (SmPC symptomatic GORD/heartburn; NICE full/standard dose). 10 mg once a day may be enough (SmPC; NICE low/on-demand dose). Bought without prescri | other: Severe oesophagitis (NICE 2014)=applies; Child over 1 year, 10 to under 20 kg (SmPC)=n/a; Child 2 years and over, 20 kg and over (SmPC)=n/a
+  pregnant 16y 55kg        MAIN WITHHELD, alt shown: FIXED: None | alt: Child 2 years and over, over 20 kg: 20 mg once a day, up to 40 mg if needed; hea
+
+=== omeprazole_peptic_ulcer_adult (Verified) | stomach or duodenal ulcer (peptic ulcer), including ulcer from NSAID painkillers: adult
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered under age 18 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Adult: 20 mg once a day. Duodenal ulcer: 2 weeks, a further 2 weeks if needed; poor response 40 mg once a day for up to 4 weeks. Gastric (stomach) ulcer: 4 weeks, a furth
+  adult 40y 120kg          FIXED: Adult: 20 mg once a day. Duodenal ulcer: 2 weeks, a further 2 weeks if needed; poor response 40 mg once a day for up to 4 weeks. Gastric (stomach) ulcer: 4 weeks, a furth
+  adult 40y 130kg          FIXED: Adult: 20 mg once a day. Duodenal ulcer: 2 weeks, a further 2 weeks if needed; poor response 40 mg once a day for up to 4 weeks. Gastric (stomach) ulcer: 4 weeks, a furth
+  pregnant adult 30y 70kg  FIXED: Adult: 20 mg once a day. Duodenal ulcer: 2 weeks, a further 2 weeks if needed; poor response 40 mg once a day for up to 4 weeks. Gastric (stomach) ulcer: 4 weeks, a furth
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). No vetted dose covers this person; get help.
+
+=== omeprazole_h_pylori_adult (Verified) | H. pylori eradication (stomach-ulcer germ), with two antibiotics: adult
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered under age 18 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Adult: omeprazole 20 mg twice a day for 7 days, with the two antibiotics (SmPC regimens a and b; NICE PPI dose 20 to 40 mg, twice-daily 7-day course). SmPC regimen c: ome | other: NICE upper PPI dose=applies
+  adult 40y 120kg          FIXED: Adult: omeprazole 20 mg twice a day for 7 days, with the two antibiotics (SmPC regimens a and b; NICE PPI dose 20 to 40 mg, twice-daily 7-day course). SmPC regimen c: ome | other: NICE upper PPI dose=applies
+  adult 40y 130kg          FIXED: Adult: omeprazole 20 mg twice a day for 7 days, with the two antibiotics (SmPC regimens a and b; NICE PPI dose 20 to 40 mg, twice-daily 7-day course). SmPC regimen c: ome | other: NICE upper PPI dose=applies
+  pregnant adult 30y 70kg  FIXED: Adult: omeprazole 20 mg twice a day for 7 days, with the two antibiotics (SmPC regimens a and b; NICE PPI dose 20 to 40 mg, twice-daily 7-day course). SmPC regimen c: ome | other: NICE upper PPI dose=applies
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). No vetted dose covers this person; get help.
+
+=== amoxicillin_h_pylori_adult (Provisional) | H. pylori eradication (stomach-ulcer germ), with omeprazole and a second antibiotic: adult
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  MAIN WITHHELD, alt shown: FIXED: None | alt: Child over 4, 15 to 30 kg (SmPC, specialist)
+  7y 22kg                  MAIN WITHHELD, alt shown: FIXED: None | alt: Child over 4, 15 to 30 kg (SmPC, specialist)
+  10y 30kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Child over 4, 15 to 30 kg (SmPC, specialist)
+  10y 44kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Amoxicillin 1 g twice a day for 7 days (with omeprazole 20 mg and clarithromycin
+  12y 40kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Amoxicillin 750 mg twice a day for 7 days (with omeprazole 20 mg and clarithromy
+  14y 50kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Amoxicillin 1 g twice a day for 7 days (with omeprazole 20 mg and clarithromycin
+  15y 55kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Amoxicillin 1 g twice a day for 7 days (with omeprazole 20 mg and clarithromycin
+  adult 30y 70kg           FIXED: Adult: amoxicillin 1,000 mg twice a day for 7 days with omeprazole 20 mg + clarithromycin 500 mg twice a day (SmPC regimen a). Or amoxicillin 500 mg three times a day wit | other: SmPC regimen c=applies; Child over 4, 15 to 30 kg (SmPC, specialist)=n/a; Child over 4, 31 to 40 kg (SmPC, specialist)=n/a; Child over 4, over 40 kg (SmPC, specialist)=n/a
+  adult 40y 120kg          FIXED: Adult: amoxicillin 1,000 mg twice a day for 7 days with omeprazole 20 mg + clarithromycin 500 mg twice a day (SmPC regimen a). Or amoxicillin 500 mg three times a day wit | other: SmPC regimen c=applies; Child over 4, 15 to 30 kg (SmPC, specialist)=n/a; Child over 4, 31 to 40 kg (SmPC, specialist)=n/a; Child over 4, over 40 kg (SmPC, specialist)=n/a
+  adult 40y 130kg          FIXED: Adult: amoxicillin 1,000 mg twice a day for 7 days with omeprazole 20 mg + clarithromycin 500 mg twice a day (SmPC regimen a). Or amoxicillin 500 mg three times a day wit | other: SmPC regimen c=applies; Child over 4, 15 to 30 kg (SmPC, specialist)=n/a; Child over 4, 31 to 40 kg (SmPC, specialist)=n/a; Child over 4, over 40 kg (SmPC, specialist)=n/a
+  pregnant adult 30y 70kg  FIXED: Adult: amoxicillin 1,000 mg twice a day for 7 days with omeprazole 20 mg + clarithromycin 500 mg twice a day (SmPC regimen a). Or amoxicillin 500 mg three times a day wit | other: SmPC regimen c=applies; Child over 4, 15 to 30 kg (SmPC, specialist)=n/a; Child over 4, 31 to 40 kg (SmPC, specialist)=n/a; Child over 4, over 40 kg (SmPC, specialist)=n/a
+  pregnant 16y 55kg        MAIN WITHHELD, alt shown: FIXED: None | alt: Amoxicillin 1 g twice a day for 7 days (with omeprazole 20 mg and clarithromycin
+
+=== clarithromycin_h_pylori_adult (Provisional) | H. pylori eradication (stomach-ulcer germ), with omeprazole and a second antibiotic: adult
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  MAIN WITHHELD, alt shown: FIXED: None | alt: Child over 4, 15 to 40 kg (SmPC, specialist)
+  7y 22kg                  MAIN WITHHELD, alt shown: FIXED: None | alt: Child over 4, 15 to 40 kg (SmPC, specialist)
+  10y 30kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Child over 4, 15 to 40 kg (SmPC, specialist)
+  10y 44kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Clarithromycin 500 mg twice a day for 7 days (with omeprazole 20 mg and amoxicil
+  12y 40kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Child over 4, 15 to 40 kg (SmPC, specialist)
+  14y 50kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Clarithromycin 500 mg twice a day for 7 days (with omeprazole 20 mg and amoxicil
+  15y 55kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Clarithromycin 500 mg twice a day for 7 days (with omeprazole 20 mg and amoxicil
+  adult 30y 70kg           FIXED: Adult: clarithromycin 500 mg twice a day for 7 days with omeprazole 20 mg + amoxicillin 1,000 mg twice a day (SmPC regimen a). With metronidazole instead of amoxicillin:  | other: SmPC regimen b, lower dose=applies; Child over 4, 15 to 40 kg (SmPC, specialist)=n/a; Child over 4, over 40 kg (SmPC, specialist)=n/a
+  adult 40y 120kg          FIXED: Adult: clarithromycin 500 mg twice a day for 7 days with omeprazole 20 mg + amoxicillin 1,000 mg twice a day (SmPC regimen a). With metronidazole instead of amoxicillin:  | other: SmPC regimen b, lower dose=applies; Child over 4, 15 to 40 kg (SmPC, specialist)=n/a; Child over 4, over 40 kg (SmPC, specialist)=n/a
+  adult 40y 130kg          FIXED: Adult: clarithromycin 500 mg twice a day for 7 days with omeprazole 20 mg + amoxicillin 1,000 mg twice a day (SmPC regimen a). With metronidazole instead of amoxicillin:  | other: SmPC regimen b, lower dose=applies; Child over 4, 15 to 40 kg (SmPC, specialist)=n/a; Child over 4, over 40 kg (SmPC, specialist)=n/a
+  pregnant adult 30y 70kg  FIXED: Adult: clarithromycin 500 mg twice a day for 7 days with omeprazole 20 mg + amoxicillin 1,000 mg twice a day (SmPC regimen a). With metronidazole instead of amoxicillin:  | other: SmPC regimen b, lower dose=applies; Child over 4, 15 to 40 kg (SmPC, specialist)=n/a; Child over 4, over 40 kg (SmPC, specialist)=n/a
+  pregnant 16y 55kg        MAIN WITHHELD, alt shown: FIXED: None | alt: Clarithromycin 500 mg twice a day for 7 days (with omeprazole 20 mg and amoxicil
+
+=== metronidazole_h_pylori_adult (Provisional) | H. pylori eradication (stomach-ulcer germ), with omeprazole and a second antibiotic: adult
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered under age 18 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Adult: metronidazole 400 mg (or 500 mg) twice a day for 7 days with omeprazole 20 mg + clarithromycin 250 mg (or 500 mg) twice a day (SmPC regimen b). Or 400 mg (or 500 m | other: SmPC regimen c=applies
+  adult 40y 120kg          FIXED: Adult: metronidazole 400 mg (or 500 mg) twice a day for 7 days with omeprazole 20 mg + clarithromycin 250 mg (or 500 mg) twice a day (SmPC regimen b). Or 400 mg (or 500 m | other: SmPC regimen c=applies
+  adult 40y 130kg          FIXED: Adult: metronidazole 400 mg (or 500 mg) twice a day for 7 days with omeprazole 20 mg + clarithromycin 250 mg (or 500 mg) twice a day (SmPC regimen b). Or 400 mg (or 500 m | other: SmPC regimen c=applies
+  pregnant adult 30y 70kg  FIXED: Adult: metronidazole 400 mg (or 500 mg) twice a day for 7 days with omeprazole 20 mg + clarithromycin 250 mg (or 500 mg) twice a day (SmPC regimen b). Or 400 mg (or 500 m | other: SmPC regimen c=applies
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). No vetted dose covers this person; get help.
+
+=== erythromycin_chlamydia_newborn_infant (Provisional) | chlamydia eye infection in a newborn (ophthalmia neonatorum) or chlamydia pneumonia in an infant: newborn and infant under 1 year
+  newborn 0.02y 3.5kg      43.8-43.8 mg per dose (4 times a day), daily top 175.0 mg, max for person None
+  2m 4.5kg                 56.2-56.2 mg per dose (4 times a day), daily top 225.0 mg, max for person None
+  1y 10kg                  REFUSED: Not covered above age 0.99 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered above age 0.99 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered above age 0.99 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered above age 0.99 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered above age 0.99 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered above age 0.99 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered above age 0.99 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered above age 0.99 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Not covered above age 0.99 years (person is 30). No vetted dose covers this person; get help.
+  adult 40y 120kg          REFUSED: Not covered above age 0.99 years (person is 40). No vetted dose covers this person; get help.
+  adult 40y 130kg          REFUSED: Not covered above age 0.99 years (person is 40). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 0.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        REFUSED: Not covered above age 0.99 years (person is 16). No vetted dose covers this person; get help.
+
+=== azithromycin_chlamydia_newborn_infant (Provisional) | chlamydia eye infection in a newborn (with ceftriaxone from 8 to 28 days) or chlamydia pneumonia in an infant: newborn and infant under 1 year
+  newborn 0.02y 3.5kg      70.0-70.0 mg per dose (once daily), daily top 70.0 mg, max for person None
+  2m 4.5kg                 90.0-90.0 mg per dose (once daily), daily top 90.0 mg, max for person None
+  1y 10kg                  REFUSED: Not covered above age 0.99 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered above age 0.99 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered above age 0.99 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered above age 0.99 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered above age 0.99 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered above age 0.99 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered above age 0.99 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered above age 0.99 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Not covered above age 0.99 years (person is 30). No vetted dose covers this person; get help.
+  adult 40y 120kg          REFUSED: Not covered above age 0.99 years (person is 40). No vetted dose covers this person; get help.
+  adult 40y 130kg          REFUSED: Not covered above age 0.99 years (person is 40). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 0.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        REFUSED: Not covered above age 0.99 years (person is 16). No vetted dose covers this person; get help.
+
+=== ceftriaxone_neonatal_conjunctivitis (Provisional) | newborn eye infection (neonatal conjunctivitis; gonorrhoea and/or chlamydia): newborn 0 to 28 days
+  newborn 0.02y 3.5kg      125-125 mg per dose (once), daily top 125.0 mg, max for person None [capped]
+  2m 4.5kg                 REFUSED: Not covered above age 0.08 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered above age 0.08 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered above age 0.08 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered above age 0.08 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered above age 0.08 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered above age 0.08 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered above age 0.08 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered above age 0.08 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered above age 0.08 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+  adult 40y 120kg          REFUSED: Not covered above age 0.08 years (person is 40). No vetted dose covers this person; get help.
+  adult 40y 130kg          REFUSED: Not covered above age 0.08 years (person is 40). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        REFUSED: Not covered above age 0.08 years (person is 16). No vetted dose covers this person; get help.
+
+=== azithromycin_trachoma (Verified) | trachoma (active; stages 1-2): child and adult
+  newborn 0.02y 3.5kg      REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  2m 4.5kg                 90.0-90.0 mg per dose (once), daily top 90.0 mg, max for person None
+  1y 10kg                  200.0-200.0 mg per dose (once), daily top 200.0 mg, max for person None
+  5y 18kg                  360.0-360.0 mg per dose (once), daily top 360.0 mg, max for person None
+  7y 22kg                  440.0-440.0 mg per dose (once), daily top 440.0 mg, max for person None
+  10y 30kg                 600.0-600.0 mg per dose (once), daily top 600.0 mg, max for person None
+  10y 44kg                 880.0-880.0 mg per dose (once), daily top 880.0 mg, max for person None
+  12y 40kg                 800.0-800.0 mg per dose (once), daily top 800.0 mg, max for person None
+  14y 50kg                 1000.0-1000.0 mg per dose (once), daily top 1000.0 mg, max for person None
+  15y 55kg                 1000-1000 mg per dose (once), daily top 1000.0 mg, max for person None [capped]
+  adult 30y 70kg           1000-1000 mg per dose (once), daily top 1000.0 mg, max for person None [capped]
+  adult 40y 120kg          1000-1000 mg per dose (once), daily top 1000.0 mg, max for person None [capped]
+  adult 40y 130kg          1000-1000 mg per dose (once), daily top 1000.0 mg, max for person None [capped]
+  pregnant adult 30y 70kg  1000-1000 mg per dose (once), daily top 1000.0 mg, max for person None [capped]
+  pregnant 16y 55kg        1000-1000 mg per dose (once), daily top 1000.0 mg, max for person None [capped]
+
+=== tetracycline_eye_trachoma (Verified) | trachoma (active; stages 1-2): eye ointment
+  newborn 0.02y 3.5kg      REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  2m 4.5kg                 FIXED: 1% tetracycline eye ointment into both eyes twice a day for 6 weeks (WHO; MSF).
+  1y 10kg                  FIXED: 1% tetracycline eye ointment into both eyes twice a day for 6 weeks (WHO; MSF).
+  5y 18kg                  FIXED: 1% tetracycline eye ointment into both eyes twice a day for 6 weeks (WHO; MSF).
+  7y 22kg                  FIXED: 1% tetracycline eye ointment into both eyes twice a day for 6 weeks (WHO; MSF).
+  10y 30kg                 FIXED: 1% tetracycline eye ointment into both eyes twice a day for 6 weeks (WHO; MSF).
+  10y 44kg                 FIXED: 1% tetracycline eye ointment into both eyes twice a day for 6 weeks (WHO; MSF).
+  12y 40kg                 FIXED: 1% tetracycline eye ointment into both eyes twice a day for 6 weeks (WHO; MSF).
+  14y 50kg                 FIXED: 1% tetracycline eye ointment into both eyes twice a day for 6 weeks (WHO; MSF).
+  15y 55kg                 FIXED: 1% tetracycline eye ointment into both eyes twice a day for 6 weeks (WHO; MSF).
+  adult 30y 70kg           FIXED: 1% tetracycline eye ointment into both eyes twice a day for 6 weeks (WHO; MSF).
+  adult 40y 120kg          FIXED: 1% tetracycline eye ointment into both eyes twice a day for 6 weeks (WHO; MSF).
+  adult 40y 130kg          FIXED: 1% tetracycline eye ointment into both eyes twice a day for 6 weeks (WHO; MSF).
+  pregnant adult 30y 70kg  FIXED: 1% tetracycline eye ointment into both eyes twice a day for 6 weeks (WHO; MSF).
+  pregnant 16y 55kg        FIXED: 1% tetracycline eye ointment into both eyes twice a day for 6 weeks (WHO; MSF).
+
+=== erythromycin_trachoma (Provisional) | trachoma (active; stages 1-2): last resort when azithromycin and tetracycline ointment are not available
+  newborn 0.02y 3.5kg      REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  2m 4.5kg                 90.0-90.0 mg per dose (twice a day), daily top 180.0 mg, max for person None
+  1y 10kg                  200.0-200.0 mg per dose (twice a day), daily top 400.0 mg, max for person None
+  5y 18kg                  360.0-360.0 mg per dose (twice a day), daily top 720.0 mg, max for person None
+  7y 22kg                  440.0-440.0 mg per dose (twice a day), daily top 880.0 mg, max for person None
+  10y 30kg                 600.0-600.0 mg per dose (twice a day), daily top 1200.0 mg, max for person None
+  10y 44kg                 880.0-880.0 mg per dose (twice a day), daily top 1760.0 mg, max for person None
+  12y 40kg                 800.0-800.0 mg per dose (twice a day), daily top 1600.0 mg, max for person None
+  14y 50kg                 1000.0-1000.0 mg per dose (twice a day), daily top 2000.0 mg, max for person None
+  15y 55kg                 1000-1000 mg per dose (twice a day), daily top 2000.0 mg, max for person None [capped]
+  adult 30y 70kg           1000-1000 mg per dose (twice a day), daily top 2000.0 mg, max for person None [capped]
+  adult 40y 120kg          1000-1000 mg per dose (twice a day), daily top 2000.0 mg, max for person None [capped]
+  adult 40y 130kg          1000-1000 mg per dose (twice a day), daily top 2000.0 mg, max for person None [capped]
+  pregnant adult 30y 70kg  1000-1000 mg per dose (twice a day), daily top 2000.0 mg, max for person None [capped]
+  pregnant 16y 55kg        1000-1000 mg per dose (twice a day), daily top 2000.0 mg, max for person None [capped]
+
+=== ceftriaxone_epididymitis_adult (Provisional) | epididymitis (painful swollen testicle from infection): adult, with doxycycline or levofloxacin
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered under age 18 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Adult under 150 kg: ceftriaxone 500 mg IM, single dose, together with doxycycline (or levofloxacin) (CDC 2021). | other: 150 kg and over (CDC)=n/a
+  adult 40y 120kg          FIXED: Adult under 150 kg: ceftriaxone 500 mg IM, single dose, together with doxycycline (or levofloxacin) (CDC 2021). | other: 150 kg and over (CDC)=n/a
+  adult 40y 130kg          FIXED: Adult under 150 kg: ceftriaxone 500 mg IM, single dose, together with doxycycline (or levofloxacin) (CDC 2021). | other: 150 kg and over (CDC)=n/a
+  pregnant adult 30y 70kg  FIXED: Adult under 150 kg: ceftriaxone 500 mg IM, single dose, together with doxycycline (or levofloxacin) (CDC 2021). | other: 150 kg and over (CDC)=n/a
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). No vetted dose covers this person; get help.
+
+=== doxycycline_epididymitis_adult (Provisional) | epididymitis likely from chlamydia or gonorrhoea: adult, with ceftriaxone
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered under age 18 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Adult: doxycycline 100 mg by mouth twice a day for 10 days, with ceftriaxone 500 mg IM once (CDC 2021).
+  adult 40y 120kg          FIXED: Adult: doxycycline 100 mg by mouth twice a day for 10 days, with ceftriaxone 500 mg IM once (CDC 2021).
+  adult 40y 130kg          FIXED: Adult: doxycycline 100 mg by mouth twice a day for 10 days, with ceftriaxone 500 mg IM once (CDC 2021).
+  pregnant adult 30y 70kg  FIXED: Adult: doxycycline 100 mg by mouth twice a day for 10 days, with ceftriaxone 500 mg IM once (CDC 2021).
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). No vetted dose covers this person; get help.
+
+=== levofloxacin_epididymitis_adult (Provisional) | epididymitis from enteric (gut) germs, or in men who have insertive anal sex (with ceftriaxone): adult
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered under age 18 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Adult: levofloxacin 500 mg by mouth once a day for 10 days - with ceftriaxone 500 mg IM once for men who have insertive anal sex; alone when enteric germs only are likely
+  adult 40y 120kg          FIXED: Adult: levofloxacin 500 mg by mouth once a day for 10 days - with ceftriaxone 500 mg IM once for men who have insertive anal sex; alone when enteric germs only are likely
+  adult 40y 130kg          FIXED: Adult: levofloxacin 500 mg by mouth once a day for 10 days - with ceftriaxone 500 mg IM once for men who have insertive anal sex; alone when enteric germs only are likely
+  pregnant adult 30y 70kg  FIXED: Adult: levofloxacin 500 mg by mouth once a day for 10 days - with ceftriaxone 500 mg IM once for men who have insertive anal sex; alone when enteric germs only are likely
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). No vetted dose covers this person; get help.
+
+=== Routing checks (realistic requests, no id)
+  Loperamide ind='diarrhoea' 30y 70kg preg=None -> CHOOSE: [{'use': 'short-term watery diarrhoea (acute diarrhoea)', 'route': 'oral', 'ids': ['loperamide_diarrhoea_12plus']}, {'use': 'long-lasting or recurring diarrhoea (doctor-diagnosed cause)', 'route': 'oral', 'ids': ['loperamide_chronic_diarrhoea_adult']}]
+  Imodium ind='short-term watery diarrhoea' 30y 70kg preg=None -> CONFIRM: [{'id': 'loperamide_diarrhoea_12plus', 'question': 'Loperamide is only for short-term WATERY diarrhoea in someone 12 or over, after ORS is started. Is there NO blood in the stool, NO high fever, NO severe diarrhoea after antibiotics, NO ulcerative colitis flar
+  Loperamide ind='loperamide_diarrhoea_12plus' 8y 25kg preg=None -> REFUSED: Not covered under age 12 years (person is 8). No vetted dose covers this person; get help.
+  Loperamide ind='loperamide_diarrhoea_12plus' 30y 70kg preg=True -> FIXED: 12 years and over and adults: 4 mg (two 2 mg capsules or tablets) straight away, then 2 mg (one) after each loose stool. Maximum 12 mg (6 capsules or tablets) in 24 hours | other: NHS prescription maximum=applies | PREGNANCY WARNING (1 cautions)
+  Loperamide ind='long-lasting diarrhoea' 40y 70kg preg=None -> FIXED: Adult 18 and over: usual start 4 to 8 mg a day (2 to 4 capsules or tablets of 2 mg) spaced evenly through the day; maximum 16 mg (8) in 24 hours (NHS).
+  antacid ind='heartburn' 30y 70kg preg=None -> FIXED: 12 years and over and adults: 2 chewable tablets (each 680 mg calcium carbonate + 80 mg magnesium carbonate) as one dose, preferably 1 hour after meals and at bedtime, an
+  Rennie ind='indigestion' 8y 25kg preg=None -> REFUSED: Not covered under age 12 years (person is 8). No vetted dose covers this person; get help.
+  Calcium carbonate (antacid) ind='heartburn' 30y 70kg preg=True -> FIXED: 12 years and over and adults: 2 chewable tablets (each 680 mg calcium carbonate + 80 mg magnesium carbonate) as one dose, preferably 1 hour after meals and at bedtime, an
+  Omeprazole ind='heartburn' 40y 70kg preg=None -> FIXED: Adult: 20 mg once a day (SmPC symptomatic GORD/heartburn; NICE full/standard dose). 10 mg once a day may be enough (SmPC; NICE low/on-demand dose). Bought without prescri | other: Severe oesophagitis (NICE 2014)=applies; Child over 1 year, 10 to under 20 kg (SmPC)=n/a; Child 2 years and over, 20 kg and over (SmPC)=n/a
+  Omeprazole ind='heartburn' 8y 25kg preg=None -> MAIN WITHHELD, alt shown: FIXED: None | alt: Child 2 years and over, over 20 kg: 20 mg once a day, up to 40 mg if needed; hea
+  Omeprazole ind='heartburn' 3y 15kg preg=None -> MAIN WITHHELD, alt shown: FIXED: None | alt: Child over 1 year, 10 to under 20 kg: 10 mg once a day, up to 20 mg if needed; h
+  Omeprazole ind='stomach ulcer' 40y 70kg preg=None -> CHOOSE: [{'use': 'stomach or duodenal ulcer (peptic ulcer)', 'route': 'oral', 'ids': ['omeprazole_peptic_ulcer_adult']}, {'use': 'H. pylori eradication (stomach-ulcer germ)', 'route': 'oral', 'ids': ['omeprazole_h_pylori_adult']}]
+  Omeprazole ind='H. pylori' 40y 70kg preg=None -> CONFIRM: [{'id': 'omeprazole_h_pylori_adult', 'question': 'NICE offers this 7-day course to people who TEST POSITIVE for H. pylori (breath, stool or biopsy test). Has a test been positive? If no test is possible, starting it is a clinician decision (writer note). If po
+  Omeprazole ind='H. pylori tested positive' 40y 70kg preg=None -> REFUSED: No vetted Omeprazole entry for 'H. pylori tested positive'. Listed uses: heartburn or acid reflux (GORD) or indigestion (dyspepsia) (omeprazole_heartburn_reflux_adult); stomach or duodenal ulcer (peptic ulcer) (omeprazole_peptic_ulcer_adult); H. pylor
+  Omeprazole ind=None 40y 70kg preg=None -> CHOOSE: [{'use': 'heartburn or acid reflux (GORD) or indigestion (dyspepsia)', 'route': 'oral', 'ids': ['omeprazole_heartburn_reflux_adult']}, {'use': 'stomach or duodenal ulcer (peptic ulcer)', 'route': 'oral', 'ids': ['omeprazole_peptic_ulcer_adult']}, {'use': 'H. p
+  Amoxicillin ind='H. pylori tested positive' 40y 70kg preg=None -> REFUSED: No vetted Amoxicillin entry for 'H. pylori tested positive'. Listed uses: mild infections (amoxicillin_mild, amoxicillin_mild_adult); pneumonia and severe infections (amoxicillin_severe, amoxicillin_severe_adult); ear infection (acute otitis media) in
+  Amoxicillin ind='amoxicillin_h_pylori_adult' 10y 35kg preg=None -> MAIN WITHHELD, alt shown: FIXED: None | alt: Amoxicillin 750 mg twice a day for 7 days (with omeprazole 20 mg and clarithromy
+  Clarithromycin ind='H. pylori tested positive' 40y 70kg preg=None -> REFUSED: No vetted Clarithromycin entry for 'H. pylori tested positive'. Listed uses: mastitis (breast infection while breastfeeding) (clarithromycin_mastitis); H. pylori eradication (stomach-ulcer germ) (clarithromycin_h_pylori_adult)
+  Clarithromycin ind='clarithromycin_h_pylori_adult' 8y 25kg preg=None -> MAIN WITHHELD, alt shown: FIXED: None | alt: Child over 4, 15 to 40 kg (SmPC, specialist)
+  Metronidazole ind='H. pylori tested positive' 40y 70kg preg=None -> REFUSED: No vetted Metronidazole entry for 'H. pylori tested positive'. Listed uses: anaerobic infections (established) (metronidazole_anaerobic); giardia (giardiasis) (metronidazole_giardia); pelvic infection (pelvic inflammatory disease; salpingitis) (metron
+  Erythromycin ind='chlamydia eye infection in a newborn' 0.03y 3.5kg preg=None -> 43.8-43.8 mg per dose (4 times a day), daily top 175.0 mg, max for person None
+  Erythromycin ind='chlamydia pneumonia' 0.2y 5kg preg=None -> 62.5-62.5 mg per dose (4 times a day), daily top 250.0 mg, max for person None
+  Erythromycin ind='chlamydia' 0.03y 3.5kg preg=None -> CHOOSE: [{'use': 'chlamydia (cervicitis; urethritis)', 'route': 'oral', 'ids': ['erythromycin_chlamydia_child_under45kg']}, {'use': 'chlamydia eye infection in a newborn (ophthalmia neonatorum) or chlamydia pneumonia in an infant', 'route': 'oral', 'ids': ['erythromyc
+  Azithromycin ind='chlamydia eye infection in a newborn' 0.05y 4kg preg=None -> 80.0-80.0 mg per dose (once daily), daily top 80.0 mg, max for person None
+  Azithromycin ind='chlamydia' 0.05y 4kg preg=None -> CHOOSE: [{'use': 'chlamydia (cervicitis; urethritis)', 'route': 'oral', 'ids': ['azithromycin_chlamydia_adult']}, {'use': 'chlamydia eye infection in a newborn (with ceftriaxone from 8 to 28 days) or chlamydia pneumonia in an infant', 'route': 'oral', 'ids': ['azithro
+  Ceftriaxone ind='newborn eye infection' 0.02y 3.5kg preg=None -> 125-125 mg per dose (once), daily top 125.0 mg, max for person None [capped]
+  Ceftriaxone ind='newborn eye infection' 0.02y 2.8kg preg=None -> 125-125 mg per dose (once), daily top 125.0 mg, max for person None [capped]
+  Azithromycin ind='trachoma' 5y 18kg preg=None -> 360.0-360.0 mg per dose (once), daily top 360.0 mg, max for person None
+  Azithromycin ind='trachoma' 30y 70kg preg=None -> 1000-1000 mg per dose (once), daily top 1000.0 mg, max for person None [capped]
+  Zithromax ind='trachoma' 0.02y 3.5kg preg=None -> REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  Tetracycline eye ointment ind='trachoma' 5y 18kg preg=None -> FIXED: 1% tetracycline eye ointment into both eyes twice a day for 6 weeks (WHO; MSF).
+  Erythromycin ind='trachoma' 5y 18kg preg=None -> 360.0-360.0 mg per dose (twice a day), daily top 720.0 mg, max for person None
+  Erythromycin ind='trachoma' 30y 70kg preg=None -> 1000-1000 mg per dose (twice a day), daily top 2000.0 mg, max for person None [capped]
+  Ceftriaxone ind='epididymitis' 30y 80kg preg=None -> CONFIRM: [{'id': 'ceftriaxone_epididymitis_adult', 'question': 'Sudden severe testicle pain, especially in a teenager or young man without signs of infection, may be testicular TORSION - a surgical emergency needing help within hours (CDC). Is this epididymitis (pain a
+  Ceftriaxone ind='ceftriaxone_epididymitis_adult' 30y 160kg preg=None -> MAIN WITHHELD, alt shown: FIXED: None | alt: Adult 150 kg and over: ceftriaxone 1 g IM, single dose (CDC).
+  Ceftriaxone ind='ceftriaxone_epididymitis_adult' 30y 149.9kg preg=None -> FIXED: Adult under 150 kg: ceftriaxone 500 mg IM, single dose, together with doxycycline (or levofloxacin) (CDC 2021). | other: 150 kg and over (CDC)=n/a
+  Doxycycline ind='epididymitis torsion ruled out' 30y 80kg preg=None -> REFUSED: No vetted Doxycycline entry for 'epididymitis torsion ruled out'. Listed uses: general doxycycline dosing (doxycycline_general, doxycycline_general_adult); tick-borne rickettsial illness incl. Rocky Mountain spotted fever (doxycycline_tickborne, doxyc
+  Levofloxacin ind='epididymitis' 60y 80kg preg=None -> CONFIRM: [{'id': 'levofloxacin_epididymitis_adult', 'question': 'Sudden severe testicle pain, especially in a teenager or young man without signs of infection, may be testicular TORSION - a surgical emergency needing help within hours (CDC). Is this epididymitis (pain 
+  Levofloxacin ind='levofloxacin_epididymitis_adult' 60y 80kg preg=None -> FIXED: Adult: levofloxacin 500 mg by mouth once a day for 10 days - with ceftriaxone 500 mg IM once for men who have insertive anal sex; alone when enteric germs only are likely
+  Omeprazole ind='H. pylori eradication, tested positive' 40y 70kg preg=None -> REFUSED: No vetted Omeprazole entry for 'H. pylori eradication, tested positive'. Listed uses: heartburn or acid reflux (GORD) or indigestion (dyspepsia) (omeprazole_heartburn_reflux_adult); stomach or duodenal ulcer (peptic ulcer) (omeprazole_peptic_ulcer_adu
+  Amoxicillin ind='H. pylori eradication, tested positive' 40y 70kg preg=None -> REFUSED: No vetted Amoxicillin entry for 'H. pylori eradication, tested positive'. Listed uses: mild infections (amoxicillin_mild, amoxicillin_mild_adult); pneumonia and severe infections (amoxicillin_severe, amoxicillin_severe_adult); ear infection (acute oti
+  Clarithromycin ind='H. pylori eradication, tested positive' 40y 70kg preg=None -> REFUSED: No vetted Clarithromycin entry for 'H. pylori eradication, tested positive'. Listed uses: mastitis (breast infection while breastfeeding) (clarithromycin_mastitis); H. pylori eradication (stomach-ulcer germ) (clarithromycin_h_pylori_adult)
+  Metronidazole ind='H. pylori eradication, tested positive' 40y 70kg preg=None -> REFUSED: No vetted Metronidazole entry for 'H. pylori eradication, tested positive'. Listed uses: anaerobic infections (established) (metronidazole_anaerobic); giardia (giardiasis) (metronidazole_giardia); pelvic infection (pelvic inflammatory disease; salping
+  Doxycycline ind='epididymitis, torsion ruled out' 30y 80kg preg=None -> REFUSED: No vetted Doxycycline entry for 'epididymitis, torsion ruled out'. Listed uses: general doxycycline dosing (doxycycline_general, doxycycline_general_adult); tick-borne rickettsial illness incl. Rocky Mountain spotted fever (doxycycline_tickborne, doxy
+  Ceftriaxone ind='epididymitis, torsion ruled out' 30y 80kg preg=None -> REFUSED: No vetted Ceftriaxone entry for 'epididymitis, torsion ruled out'. Listed uses: severe bacterial infection (sepsis; meningitis; pneumonia; typhoid; shigellosis) (ceftriaxone_severe_newborn, ceftriaxone_severe_child, ceftriaxone_severe_adult); gonorrho
+  Omeprazole ind='acid reflux' 40y 70kg preg=None -> FIXED: Adult: 20 mg once a day (SmPC symptomatic GORD/heartburn; NICE full/standard dose). 10 mg once a day may be enough (SmPC; NICE low/on-demand dose). Bought without prescri | other: Severe oesophagitis (NICE 2014)=applies; Child over 1 year, 10 to under 20 kg (SmPC)=n/a; Child 2 years and over, 20 kg and over (SmPC)=n/a
+  Ceftriaxone ind='neonatal conjunctivitis' 0.02y 3.5kg preg=None -> 125-125 mg per dose (once), daily top 125.0 mg, max for person None [capped]
+  Loperamide ind='loperamide_chronic_diarrhoea_adult' 30y 70kg preg=True -> FIXED: Adult 18 and over: usual start 4 to 8 mg a day (2 to 4 capsules or tablets of 2 mg) spaced evenly through the day; maximum 16 mg (8) in 24 hours (NHS). | PREGNANCY WARNING (1 cautions)
