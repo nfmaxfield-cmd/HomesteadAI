@@ -202,3 +202,11 @@ R7 counts: 13 human medicine/use needs (5 drafting in round 5), 1 veterinary gro
 - tinidazole or metronidazole single dose (and longer course for failure) for bacterial vaginosis and trichomoniasis (MSF CG) — cards: H468
 - clindamycin IV with gentamicin, infection after birth/abortion with penicillin allergy (MSF CG UGTI) — cards: H468
 - chickenpox and rubella exposure in pregnancy (immune globulin, antivirals) — cards: H467 — needs a source first
+
+## R11 first vetter group e needs (H462-H468, 2026-12-23)
+
+- bone and joint infection in children: IV cefazolin or IV flucloxacillin (uncomplicated), vancomycin if MRSA suspected (RCH Bone and joint infection, Nov 2026) — cards: H463 — table cefazolin entries are burn infection only: different use
+- osteomyelitis: nafcillin/oxacillin, vancomycin, ceftazidime, cefepime (acute); ampicillin-sulbactam or piperacillin-tazobactam (chronic); by-mouth step-down options fluoroquinolones, linezolid, clindamycin, co-trimoxazole, doxycycline, metronidazole; rifampicin only in combination (Merck Manual Professional) — cards: H463
+- septic arthritis: vancomycin, nafcillin or cefazolin, ceftazidime/cefepime/piperacillin-tazobactam; gonococcal arthritis ceftriaxone then cefixime; doxycycline if chlamydia not excluded (Merck Manual Professional) — cards: H463 — course length is on the card (2 to 4 weeks oral after IV; osteomyelitis 4 to 6 weeks)
+- cefixime by mouth for pelvic infection (outpatient UGTI, in place of ceftriaxone) (MSF CG UGTI) — cards: H468
+- FPH prints ibuprofen and paracetamol amounts for pain after vasectomy and female sterilisation (FPH ch. 11 p. 177, ch. 12 p. 192): compare with ibuprofen_oral_adult / paracetamol_oral_adult and add as a source if they agree — cards: H466
