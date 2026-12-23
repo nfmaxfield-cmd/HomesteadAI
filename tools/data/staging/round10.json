@@ -175,7 +175,8 @@
    "CDC prints no azithromycin eye dose: 'available data demonstrate that a short therapy course might be effective' (data limited). CDC's recommended eye regimen is erythromycin (erythromycin_chlamydia_eye_newborn)."
   ],
   "seek_help": [
-   "Eye pus in the first days of life may be gonorrhoea: ceftriaxone is needed at once (MSF). Swollen eyelids with heavy pus: urgent (writer adaptation)."
+   "Eye pus in the first days of life may be gonorrhoea: ceftriaxone is needed at once (MSF). Swollen eyelids with heavy pus: urgent (writer adaptation).",
+   "29 to 30 days old: the MSF azithromycin eye dose stops at 28 days; CDC's erythromycin eye regimen covers infants aged ≤30 days - use erythromycin_chlamydia_eye_newborn (vetter B round 10, 2026-12-23)."
   ],
   "sources": [
    {
@@ -287,7 +288,8 @@
   "fixed_dose": "Child over 4 years, 15 to 30 kg: omeprazole 10 mg twice a day for one week, with amoxicillin 25 mg/kg and clarithromycin 7.5 mg/kg twice a day; specialist-supervised (omeprazole SmPC).",
   "duration": "One week (SmPC 'most commonly 7 days but sometimes up to 14 days'); NHS GGC 14 days.",
   "strengths": [
-   "10 mg, 20 mg gastro-resistant capsules (writer note; 20 mg capsule read on the SmPC)"
+   "10 mg, 20 mg gastro-resistant capsules (writer note; 20 mg capsule read on the SmPC)",
+   "Losec MUPS 10 mg gastro-resistant tablets (SmPC read)"
   ],
   "contraindications": [
    "Allergy to omeprazole or similar medicines; taking nelfinavir (omeprazole SmPC, live omeprazole entries)."
@@ -316,6 +318,13 @@
     "quote": "First line when sensitivities unknown: 'triple therapy for 14 days with: Omeprazole, HIGH DOSE amoxicillin and metronidazole'. 'Higher dose PPI improves treatment success.' 'A twice-daily dosing regimen is given to maximise compliance.' Strongly suspected peptic ulcer: '3 months of acid suppression should also be used to promote healing.' Second line: discuss with the local gastroenterology team. Previous clarithromycin and/or metronidazole: high risk for resistance. Diagnosis by stool antigen; off acid suppression at least two weeks and antibiotics four weeks before testing; eradication confirmed '4-8 weeks after treatment using stool antigen testing' ('MANDATORY'). Dose bands are in Table 2, an image not read by the fetch tool (no doses read). [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-23"
+   },
+   {
+    "source": "Losec MUPS 10 mg gastro-resistant tablets, SmPC (Neon Healthcare Ltd), via emc medicines.org.uk, 4.2 children over 4 years H. pylori; fetch tool served a stored copy dated 2026-10-07",
+    "url": "https://www.medicines.org.uk/emc/product/1493/smpc",
+    "quote": "children over 4 years, H. pylori duodenal ulcer, 'should be supervised by a specialist'; 'most commonly 7 days but sometimes up to 14 days'; 15 to 30 kg 'Losec 10 mg, amoxicillin 25 mg/kg body weight and clarithromycin 7.5 mg/kg body weight'; 31 to 40 kg 'Losec 20 mg, amoxicillin 750 mg and clarithromycin 7.5 mg/kg body weight'; > 40 kg 'Losec 20 mg, amoxicillin 1 g and clarithromycin 500 mg', twice daily for one week; 4.3 hypersensitivity to substituted benzimidazoles; nelfinavir [fetch-tool excerpt]",
+    "tier": 2,
+    "date": "2026-12-23"
    }
   ],
   "disagreements": [
@@ -326,7 +335,9 @@
   "field_notes": [
    "Single source for the dose (omeprazole SmPC; NHS GGC names omeprazole but its dose table is an image not read) -> Provisional.",
    "Bands: SmPC prints 15-30 kg and 31-40 kg; the writer gives 30.x kg to this band (max_weight 31 exclusive), as round 9 did for the amoxicillin and clarithromycin child alternatives. 'Over 4 years' entered as min_age 4 (writer).",
-   "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page."
+   "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+   "30 to under 31 kg is in neither SmPC band; given the lower 10 mg (writer/round 9 boundary) (vetter B round 10, 2026-12-23).",
+   "Merger round 10: the 15-30 kg dose now has two agreeing Tier 2 SmPCs (Zentiva, Losec MUPS), but the 30 to under 31 kg edge is a writer boundary, not read on a page; per the coordinator this entry stays Provisional (only omeprazole_h_pylori_child_31kg lifted to Verified)."
   ],
   "id": "omeprazole_h_pylori_child_15to30kg",
   "name": "Omeprazole",
@@ -386,16 +397,24 @@
     "quote": "First line when sensitivities unknown: 'triple therapy for 14 days with: Omeprazole, HIGH DOSE amoxicillin and metronidazole'. 'Higher dose PPI improves treatment success.' 'A twice-daily dosing regimen is given to maximise compliance.' Strongly suspected peptic ulcer: '3 months of acid suppression should also be used to promote healing.' Second line: discuss with the local gastroenterology team. Previous clarithromycin and/or metronidazole: high risk for resistance. Diagnosis by stool antigen; off acid suppression at least two weeks and antibiotics four weeks before testing; eradication confirmed '4-8 weeks after treatment using stool antigen testing' ('MANDATORY'). Dose bands are in Table 2, an image not read by the fetch tool (no doses read). [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-23"
+   },
+   {
+    "source": "Losec MUPS 10 mg gastro-resistant tablets, SmPC (Neon Healthcare Ltd), via emc medicines.org.uk, 4.2 children over 4 years H. pylori; fetch tool served a stored copy dated 2026-10-07",
+    "url": "https://www.medicines.org.uk/emc/product/1493/smpc",
+    "quote": "children over 4 years, H. pylori duodenal ulcer, 'should be supervised by a specialist'; 'most commonly 7 days but sometimes up to 14 days'; 15 to 30 kg 'Losec 10 mg, amoxicillin 25 mg/kg body weight and clarithromycin 7.5 mg/kg body weight'; 31 to 40 kg 'Losec 20 mg, amoxicillin 750 mg and clarithromycin 7.5 mg/kg body weight'; > 40 kg 'Losec 20 mg, amoxicillin 1 g and clarithromycin 500 mg', twice daily for one week; 4.3 hypersensitivity to substituted benzimidazoles; nelfinavir [fetch-tool excerpt]",
+    "tier": 2,
+    "date": "2026-12-23"
    }
   ],
   "disagreements": [
    "Duration: SmPC one week (most commonly 7 days, sometimes up to 14); NHS GGC 14 days first line. Same use; both kept."
   ],
-  "status": "Provisional",
+  "status": "Verified",
   "alternative_doses": [],
   "field_notes": [
    "Single source for the dose (omeprazole SmPC) -> Provisional. The 31-40 kg and over-40 kg bands both print omeprazole 20 mg, so they are one entry; the companion antibiotic doses differ by band (in fixed_dose). 18 and over: omeprazole_h_pylori_adult.",
-   "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page."
+   "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+   "Vetter B round 10: second omeprazole SmPC opened (Losec MUPS, Neon Healthcare; a different company from the Zentiva SmPC). Dose, bands, age and duration agree -> Verified. The NHS GGC 14-day course stays as a disagreement. Caveat (vetter B): generic SmPCs copy the originator and Losec is the originator, so the two are independent only by company. (vetter B round 10, 2026-12-23)"
   ],
   "id": "omeprazole_h_pylori_child_31kg",
   "name": "Omeprazole",
@@ -420,7 +439,7 @@
   "max_daily_mg_per_kg": null,
   "min_age_years": 4,
   "max_age_years": 17.99,
-  "min_weight_kg": null,
+  "min_weight_kg": 15,
   "max_weight_kg": null,
   "newborn_ok": false,
   "adult_dose_mg": null,
@@ -432,7 +451,8 @@
   ],
   "contraindications": [
    "Allergy to nitroimidazoles or metronidazole (metronidazole SmPC 4.3).",
-   "Pregnancy and breastfeeding (teenagers): 'should not be given during pregnancy or during lactation' 'unless the physician considers it essential;' 'the short, high-dosage regimens are not recommended' (metronidazole SmPC 4.6). Live metronidazole entries carry MSF 'no contra-indication' in pregnancy; both kept."
+   "Pregnancy and breastfeeding (teenagers): 'should not be given during pregnancy or during lactation' 'unless the physician considers it essential;' 'the short, high-dosage regimens are not recommended' (metronidazole SmPC 4.6). Live metronidazole entries carry MSF 'no contra-indication' in pregnancy; both kept.",
+   "Zentiva SmPC 4.6 (fetch-tool paraphrase): contraindicated in the first trimester; short high-dose regimens not recommended in pregnancy or lactation; breastfeeding stop until 12-24 hours after therapy ends. (vetter B round 10, 2026-12-23)"
   ],
   "warnings": [
    "Which regimen (child): omeprazole SmPC (over 4 years) - omeprazole + amoxicillin + clarithromycin, all twice a day for one week (amoxicillin_h_pylori_adult and clarithromycin_h_pylori_adult carry the child bands as alternatives). NHS GGC first line when sensitivities are unknown: omeprazole + 'HIGH DOSE amoxicillin' + metronidazole for 14 days, twice a day (doses in an image not read - GAP).",
@@ -442,7 +462,8 @@
    "Metronidazole SmPC: 'Official guidelines should be consulted before initiating therapy.' No age limit is printed for this use. inference from the omeprazole SmPC (its child H. pylori combination bands start over 4 years and 15 kg): below that there is no sourced partner dose for the combination, so this entry starts at 4 years (writer choice, see field_notes) - under 4, get help.",
    "No opened source prints a complete child H. pylori regimen WITH metronidazole and all its doses: the omeprazole SmPC child regimen uses amoxicillin + clarithromycin (no metronidazole); NHS GGC uses omeprazole + high-dose amoxicillin + metronidazole (doses not read). Using this metronidazole dose with the omeprazole SmPC dose and an amoxicillin dose is an assembled regimen; amoxicillin 'HIGH DOSE' amount is a GAP. (vetter A round 10, 2026-12-23)",
    "No alcohol (teenagers) during treatment and for at least 48 hours afterwards (metronidazole SmPC 4.5; see metronidazole_h_pylori_adult).",
-   "Severe liver injury, some fatal, in Cockayne syndrome: do not use unless benefit outweighs risk; liver tests before, during and after (metronidazole SmPC 4.4)."
+   "Severe liver injury, some fatal, in Cockayne syndrome: do not use unless benefit outweighs risk; liver tests before, during and after (metronidazole SmPC 4.4).",
+   "Zentiva metronidazole SmPC (fetch-tool paraphrase): children under 10 years - 'a more suitable dosage form should be used' (liquid, not 500 mg tablets). (vetter B round 10, 2026-12-23)"
   ],
   "seek_help": [
    "Yellow skin or eyes, dark urine, severe tiredness or vomiting: stop and get help - liver (writer adaptation from SmPC 4.4)."
@@ -461,6 +482,13 @@
     "quote": "First line when sensitivities unknown: 'triple therapy for 14 days with: Omeprazole, HIGH DOSE amoxicillin and metronidazole'. 'Higher dose PPI improves treatment success.' 'A twice-daily dosing regimen is given to maximise compliance.' Strongly suspected peptic ulcer: '3 months of acid suppression should also be used to promote healing.' Second line: discuss with the local gastroenterology team. Previous clarithromycin and/or metronidazole: high risk for resistance. Diagnosis by stool antigen; off acid suppression at least two weeks and antibiotics four weeks before testing; eradication confirmed '4-8 weeks after treatment using stool antigen testing' ('MANDATORY'). Dose bands are in Table 2, an image not read by the fetch tool (no doses read). [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-23"
+   },
+   {
+    "source": "Metronidazole 500 mg Film-Coated Tablets, SmPC (Zentiva Pharma UK Limited), via emc medicines.org.uk; fetch tool served a stored copy, date unknown",
+    "url": "https://www.medicines.org.uk/emc/product/14660/smpc",
+    "quote": "H. pylori eradication, paediatric, as part of combination therapy: 20 mg/kg/day not to exceed 500 mg twice daily for 7-14 days; 'Official guidelines should be consulted before initiating therapy'; no age printed for this use [fetch-tool paraphrase]",
+    "tier": 2,
+    "date": "2026-12-23"
    }
   ],
   "disagreements": [
@@ -472,7 +500,9 @@
    "Single source for the dose (metronidazole SmPC '20 mg/kg/day not to exceed 500 mg twice daily for 7 – 14 days') -> Provisional. 10 mg/kg twice a day is writer arithmetic from 20 mg/kg/day given twice daily; max 500 mg per dose and 1000 mg a day are as printed / writer arithmetic (500 x 2).",
    "min_age 4 is a WRITER CHOICE: the metronidazole SmPC prints no age for this use; 4 matches the omeprazole SmPC child H. pylori combination (over 4 years). Vetter A correction: that SmPC combination is omeprazole + amoxicillin + clarithromycin and does NOT contain metronidazole; NHS GGC's regimen contains metronidazole but its doses were not read. The age-4 floor stands on the PPI dose: every regimen needs omeprazole, and the only sourced child H. pylori omeprazole dose starts over 4 years and 15 kg (inference; sound). The metronidazole SmPC general paediatric line for babies under 8 weeks (15 mg/kg a day) is a different use. Vetters decide whether to lower it. 18 and over: metronidazole_h_pylori_adult.",
    "avoid_in_pregnancy set from SmPC 4.6, as on metronidazole_h_pylori_adult.",
-   "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page."
+   "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+   "Vetter B round 10: second metronidazole SmPC (Zentiva 500 mg) agrees on 20 mg/kg/day, max 500 mg twice daily, 7-14 days. Status stays Provisional: the dose now has two sources, but the age floor (4) and weight floor (15 kg) are inferences. (vetter B round 10, 2026-12-23)",
+   "min_weight_kg 15: inference, same basis as min_age 4: the only sourced child H. pylori omeprazole dose starts at 15 kg (two omeprazole SmPCs); under 15 kg no complete regimen exists (vetter B round 10, 2026-12-23)."
   ],
   "id": "metronidazole_h_pylori_child",
   "name": "Metronidazole",
@@ -524,7 +554,8 @@
    "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
    "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
    "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
-   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken."
+   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken.",
+   "MSF/PIH Appendix 13 (Oct 2022) uses a 23-29 kg band (intensive) and a 22-29 kg band (continuation) rather than 25-29 kg; the tablet counts in those rows could not be read reliably (garbled fetch, vetter B round 10) - GAP, re-read next round; if they differ from WHO Table 5.7, add them as a disagreement (include-all)."
   ],
   "seek_help": [
    "UNDER 25 kg: use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg). 30 kg and over: the hrze/hr 30-34 kg and heavier entries. Single-drug alternative at 25 to under 30 kg: isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg, ethambutol_tb. (vetter A round 10, 2026-12-23)",
@@ -590,7 +621,8 @@
    "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
    "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
    "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
-   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken."
+   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken.",
+   "MSF/PIH Appendix 13 (Oct 2022) uses a 23-29 kg band (intensive) and a 22-29 kg band (continuation) rather than 25-29 kg; the tablet counts in those rows could not be read reliably (garbled fetch, vetter B round 10) - GAP, re-read next round; if they differ from WHO Table 5.7, add them as a disagreement (include-all)."
   ],
   "seek_help": [
    "UNDER 25 kg: use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg). 30 kg and over: the hrze/hr 30-34 kg and heavier entries. Single-drug alternative at 25 to under 30 kg: isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg, ethambutol_tb. (vetter A round 10, 2026-12-23)",
@@ -758,7 +790,9 @@
    "macrogol 3350",
    "polyethylene glycol 3350",
    "PEG 3350",
-   "macrogol paediatric"
+   "macrogol paediatric",
+   "macrogol",
+   "Movicol"
   ],
   "dose_mg_per_kg": null,
   "frequency": "once a day",
@@ -833,7 +867,8 @@
   ],
   "field_notes": [
    "Single source for the dose (NHS; the SmPC advises against) -> Provisional. min_age 0.083 from NHS '1 to 11 months' (writer: 1 month); max_age 0.99 = under 1 year.",
-   "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page."
+   "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+   "Vetter B round 10: 'macrogol' and 'Movicol' added to alternative_names (writer/vetter knowledge, not read on a page) so the common names find these entries; no adult macrogol entry exists, so no clash. If an adult macrogol entry is added later it must use the same name or these child bands will not be found. (vetter B round 10, 2026-12-23)"
   ],
   "id": "macrogol_constipation_infant_1to11m",
   "name": "Macrogol (paediatric sachet)",
@@ -846,7 +881,9 @@
    "macrogol 3350",
    "polyethylene glycol 3350",
    "PEG 3350",
-   "macrogol paediatric"
+   "macrogol paediatric",
+   "macrogol",
+   "Movicol"
   ],
   "dose_mg_per_kg": null,
   "frequency": "once a day (more if adjusted)",
@@ -904,7 +941,8 @@
    "Start dose 1 sachet a day agrees (SmPC 1-6 years, NHS 12 months-5 years) -> Verified for the start dose. Daily maxima in sachets are in fixed_dose (calculator mg fields left null: doses are counted in sachets).",
    "Age 6 is a separate entry (macrogol_constipation_child_6) because the two sources put 6-year-olds in different bands.",
    "Vetter A round 10: status Verified -> Provisional. The maximum daily dose is a critical fact and the two sources disagree for 1-year-olds (SmPC 2 sachets a day under 2 years; NHS up to 4 a day if a doctor recommends, 12 months to 5 years). Start dose (agrees) and the 2-5 year maximum (SmPC normally 4; NHS up to 4) are two-source.",
-   "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page."
+   "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+   "Vetter B round 10: 'macrogol' and 'Movicol' added to alternative_names (writer/vetter knowledge, not read on a page) so the common names find these entries; no adult macrogol entry exists, so no clash. If an adult macrogol entry is added later it must use the same name or these child bands will not be found. (vetter B round 10, 2026-12-23)"
   ],
   "id": "macrogol_constipation_child_1to5",
   "name": "Macrogol (paediatric sachet)",
@@ -917,7 +955,9 @@
    "macrogol 3350",
    "polyethylene glycol 3350",
    "PEG 3350",
-   "macrogol paediatric"
+   "macrogol paediatric",
+   "macrogol",
+   "Movicol"
   ],
   "dose_mg_per_kg": null,
   "frequency": "once a day (more if adjusted)",
@@ -992,7 +1032,8 @@
   ],
   "field_notes": [
    "Each source prints one start dose for age 6 and they differ -> Provisional.",
-   "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page."
+   "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+   "Vetter B round 10: 'macrogol' and 'Movicol' added to alternative_names (writer/vetter knowledge, not read on a page) so the common names find these entries; no adult macrogol entry exists, so no clash. If an adult macrogol entry is added later it must use the same name or these child bands will not be found. (vetter B round 10, 2026-12-23)"
   ],
   "id": "macrogol_constipation_child_6",
   "name": "Macrogol (paediatric sachet)",
@@ -1005,7 +1046,9 @@
    "macrogol 3350",
    "polyethylene glycol 3350",
    "PEG 3350",
-   "macrogol paediatric"
+   "macrogol paediatric",
+   "macrogol",
+   "Movicol"
   ],
   "dose_mg_per_kg": null,
   "frequency": "twice a day (NHS); SmPC '2 sachets daily'",
@@ -1060,7 +1103,8 @@
   "alternative_doses": [],
   "field_notes": [
    "2 sachets a day, maximum 4, agrees (SmPC 7-11, NHS 6-11) -> Verified.",
-   "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page."
+   "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+   "Vetter B round 10: 'macrogol' and 'Movicol' added to alternative_names (writer/vetter knowledge, not read on a page) so the common names find these entries; no adult macrogol entry exists, so no clash. If an adult macrogol entry is added later it must use the same name or these child bands will not be found. (vetter B round 10, 2026-12-23)"
   ],
   "id": "macrogol_constipation_child_7to11",
   "name": "Macrogol (paediatric sachet)",
@@ -1073,7 +1117,9 @@
    "macrogol 3350",
    "polyethylene glycol 3350",
    "PEG 3350",
-   "macrogol paediatric"
+   "macrogol paediatric",
+   "macrogol",
+   "Movicol"
   ],
   "dose_mg_per_kg": null,
   "frequency": "daily sachets in divided doses within 12 hours",
@@ -1132,7 +1178,8 @@
   "alternative_doses": [],
   "field_notes": [
    "Day-by-day schedule and 12-sachet maximum agree (SmPC table; NHS 4 then +2 a day, max 12) -> Verified.",
-   "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page."
+   "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+   "Vetter B round 10: 'macrogol' and 'Movicol' added to alternative_names (writer/vetter knowledge, not read on a page) so the common names find these entries; no adult macrogol entry exists, so no clash. If an adult macrogol entry is added later it must use the same name or these child bands will not be found. (vetter B round 10, 2026-12-23)"
   ],
   "id": "macrogol_faecal_impaction_child_5to11",
   "name": "Macrogol (paediatric sachet)",
@@ -1149,7 +1196,9 @@
    "macrogol 3350",
    "polyethylene glycol 3350",
    "PEG 3350",
-   "macrogol paediatric"
+   "macrogol paediatric",
+   "macrogol",
+   "Movicol"
   ],
   "dose_mg_per_kg": null,
   "frequency": "daily sachets in divided doses",
@@ -1207,7 +1256,8 @@
   "alternative_doses": [],
   "field_notes": [
    "Single source for the dose (NHS; the SmPC advises against) -> Provisional. NHS '12 months to 4 years' entered as min_age 1, max_age 4.99 (writer).",
-   "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page."
+   "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+   "Vetter B round 10: 'macrogol' and 'Movicol' added to alternative_names (writer/vetter knowledge, not read on a page) so the common names find these entries; no adult macrogol entry exists, so no clash. If an adult macrogol entry is added later it must use the same name or these child bands will not be found. (vetter B round 10, 2026-12-23)"
   ],
   "id": "macrogol_faecal_impaction_child_1to4",
   "name": "Macrogol (paediatric sachet)",

@@ -266,6 +266,46 @@ E("macrogol_faecal_impaction_child_1to4", "Macrogol (paediatric sachet)", "oral"
   disagreements=["Under 5 years: NHS prints the schedule above; the Movicol Paediatric SmPC says impaction treatment is not recommended under 5 years. Same use; SmPC stricter; both kept."],
   field_notes=["Single source for the dose (NHS; the SmPC advises against) -> Provisional. NHS '12 months to 4 years' entered as min_age 1, max_age 4.99 (writer)."])
 
+
+# ---------------- Vetter B round 10 changes (MED_VET_10_B.md, applied by the merger 2026-12-23; only sources, quotes and numbers B records as read)
+VB = " (vetter B round 10, 2026-12-23)"
+BY = {e["id"]: e for e in OUT}
+# change 1: azithromycin eye 29-30 days pointer
+BY["azithromycin_chlamydia_eye_newborn"]["seek_help"].append("29 to 30 days old: the MSF azithromycin eye dose stops at 28 days; CDC's erythromycin eye regimen covers infants aged ≤30 days - use erythromycin_chlamydia_eye_newborn" + VB + ".")
+# change 2: second omeprazole SmPC (Losec MUPS, Neon Healthcare)
+LOSEC = {"source": "Losec MUPS 10 mg gastro-resistant tablets, SmPC (Neon Healthcare Ltd), via emc medicines.org.uk, 4.2 children over 4 years H. pylori; fetch tool served a stored copy dated 2026-10-07",
+         "url": "https://www.medicines.org.uk/emc/product/1493/smpc",
+         "quote": "children over 4 years, H. pylori duodenal ulcer, 'should be supervised by a specialist'; 'most commonly 7 days but sometimes up to 14 days'; 15 to 30 kg 'Losec 10 mg, amoxicillin 25 mg/kg body weight and clarithromycin 7.5 mg/kg body weight'; 31 to 40 kg 'Losec 20 mg, amoxicillin 750 mg and clarithromycin 7.5 mg/kg body weight'; > 40 kg 'Losec 20 mg, amoxicillin 1 g and clarithromycin 500 mg', twice daily for one week; 4.3 hypersensitivity to substituted benzimidazoles; nelfinavir [fetch-tool excerpt]",
+         "tier": 2, "date": D}
+for i in ("omeprazole_h_pylori_child_15to30kg", "omeprazole_h_pylori_child_31kg"):
+    BY[i]["sources"].append(copy.deepcopy(LOSEC))
+BY["omeprazole_h_pylori_child_31kg"]["status"] = "Verified"
+BY["omeprazole_h_pylori_child_31kg"]["field_notes"].append("Vetter B round 10: second omeprazole SmPC opened (Losec MUPS, Neon Healthcare; a different company from the Zentiva SmPC). Dose, bands, age and duration agree -> Verified. The NHS GGC 14-day course stays as a disagreement. Caveat (vetter B): generic SmPCs copy the originator and Losec is the originator, so the two are independent only by company." + VB)
+BY["omeprazole_h_pylori_child_15to30kg"]["strengths"].append("Losec MUPS 10 mg gastro-resistant tablets (SmPC read)")
+BY["omeprazole_h_pylori_child_15to30kg"]["field_notes"] += [
+    "30 to under 31 kg is in neither SmPC band; given the lower 10 mg (writer/round 9 boundary)" + VB + ".",
+    "Merger round 10: the 15-30 kg dose now has two agreeing Tier 2 SmPCs (Zentiva, Losec MUPS), but the 30 to under 31 kg edge is a writer boundary, not read on a page; per the coordinator this entry stays Provisional (only omeprazole_h_pylori_child_31kg lifted to Verified)."]
+# changes 3 and 4: metronidazole child
+M = BY["metronidazole_h_pylori_child"]
+M["sources"].append({"source": "Metronidazole 500 mg Film-Coated Tablets, SmPC (Zentiva Pharma UK Limited), via emc medicines.org.uk; fetch tool served a stored copy, date unknown",
+    "url": "https://www.medicines.org.uk/emc/product/14660/smpc",
+    "quote": "H. pylori eradication, paediatric, as part of combination therapy: 20 mg/kg/day not to exceed 500 mg twice daily for 7-14 days; 'Official guidelines should be consulted before initiating therapy'; no age printed for this use [fetch-tool paraphrase]",
+    "tier": 2, "date": D})
+M["warnings"].append("Zentiva metronidazole SmPC (fetch-tool paraphrase): children under 10 years - 'a more suitable dosage form should be used' (liquid, not 500 mg tablets)." + VB)
+M["contraindications"].append("Zentiva SmPC 4.6 (fetch-tool paraphrase): contraindicated in the first trimester; short high-dose regimens not recommended in pregnancy or lactation; breastfeeding stop until 12-24 hours after therapy ends." + VB)
+M["min_weight_kg"] = 15
+M["field_notes"] += [
+    "Vetter B round 10: second metronidazole SmPC (Zentiva 500 mg) agrees on 20 mg/kg/day, max 500 mg twice daily, 7-14 days. Status stays Provisional: the dose now has two sources, but the age floor (4) and weight floor (15 kg) are inferences." + VB,
+    "min_weight_kg 15: inference, same basis as min_age 4: the only sourced child H. pylori omeprazole dose starts at 15 kg (two omeprazole SmPCs); under 15 kg no complete regimen exists" + VB + "."]
+# change 5: TB 25-29 kg MSF/PIH Appendix 13 GAP line
+for i in ("hrze_fdc_tb_intensive_25to29kg", "hr_fdc_tb_continuation_25to29kg"):
+    BY[i]["warnings"].append("MSF/PIH Appendix 13 (Oct 2022) uses a 23-29 kg band (intensive) and a 22-29 kg band (continuation) rather than 25-29 kg; the tablet counts in those rows could not be read reliably (garbled fetch, vetter B round 10) - GAP, re-read next round; if they differ from WHO Table 5.7, add them as a disagreement (include-all).")
+# change 6: macrogol common names
+for e in OUT:
+    if e["name"] == "Macrogol (paediatric sachet)":
+        for n in ("macrogol", "Movicol"):
+            if n not in e["alternative_names"]: e["alternative_names"].append(n)
+        e["field_notes"].append("Vetter B round 10: 'macrogol' and 'Movicol' added to alternative_names (writer/vetter knowledge, not read on a page) so the common names find these entries; no adult macrogol entry exists, so no clash. If an adult macrogol entry is added later it must use the same name or these child bands will not be found." + VB)
 assert len(OUT) == 17, len(OUT)
 json.dump(OUT, open(os.path.join(HERE, "round10.json"), "w"), indent=1, ensure_ascii=False)
 
@@ -311,7 +351,7 @@ PATCH = {
      LEVO_ALT("Kidney function reduced: creatinine clearance 19-10 ml/min (SmPC)", "adult with creatinine clearance 19 to 10 ml/min (needs a blood test)", "Creatinine clearance 19-10 ml/min: then 125 mg once every 24 hours (levofloxacin SmPC, 500 mg/24 h regimen). First dose: the SmPC text as read prints 'first dose: 500 mg' only in the 50-20 row; the table may use one first-dose cell for all rows (round 9 vetter B read 500 mg first for every row). Both readings kept (vetter A round 10)."),
      LEVO_ALT("Kidney function reduced: creatinine clearance under 10 ml/min, haemodialysis or CAPD (SmPC)", "adult with creatinine clearance under 10 ml/min, including haemodialysis and CAPD", "Creatinine clearance under 10 ml/min (including haemodialysis and CAPD): then 125 mg once every 24 hours; no extra doses after dialysis (levofloxacin SmPC, 500 mg/24 h regimen). First dose: the SmPC text as read prints 'first dose: 500 mg' only in the 50-20 row; the table may use one first-dose cell for all rows (round 9 vetter B read 500 mg first for every row). Both readings kept (vetter A round 10).")],
     "warnings": [
-     "Kidney disease (levofloxacin SmPC 4.2): the dose is lowered when creatinine clearance is 50 ml/min or less - see the three kidney alternatives. Liver disease: no change. Older adults: no change other than for kidney function.",
+     "Kidney disease (levofloxacin SmPC 4.2): the dose is lowered when creatinine clearance is 50 ml/min or less - see the three kidney alternatives. Liver disease: no change. Older adults: no change other than for kidney function. The earlier line '...no reduced dose in this entry - GAP' is superseded by the three kidney alternatives (kept for history)" + VB + ".",
      "inference from the SmPC (bands are set by creatinine clearance, a blood-test value): without a lab the band cannot be chosen from symptoms; with known kidney failure, use the band matching the last known result or get help (writer)."],
     "sources": [S["spclevo"]],
     "field_notes": ["Writer round 10 2026-12-23: renal table re-read cleanly (vetter B round 9 had found it garbled). First dose: the fetch tool says the table prints 'First dose: 500 mg' only in the 50-20 row; vetter B's round 9 read gave 500 mg first for the 19-10 and <10 rows too (in many SmPC layouts the first-dose cell spans all rows). Both readings kept; vetters re-open the table. Single source (SmPC) -> stays Provisional. Vetter A round 10 re-read: flattened page text shows 'first dose' only in row 1 (50-20) of all three regimen columns; no merge markup, so a spanning cell cannot be ruled out - both readings stay. Not applied to levofloxacin_tularemia_adult: that is 750 mg/24 h (CDC) and this SmPC has no 750 mg column (GAP)."]}},

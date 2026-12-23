@@ -316,3 +316,46 @@ def test_confirm_condition_gate():
         assert "confirm" not in r2, r2
     finally:
         cs.load_table = real
+
+
+def test_refusal_names_all_matched_entries():
+    """When several entries share a use and none covers the person, the refusal names every
+    entry's limits, nearest first (fixed 2026-12-23, round 10 vets A and B: newborn lactulose
+    said 'not covered under age 15'; macrogol at 12 named the infant entry). Fake data only."""
+    import copy
+    real = cs.load_table
+    t = copy.deepcopy(real())
+    base = next(x for x in t["entries"] if x["id"] == "TEST-testacillin-wound")
+    def mk(id_, **lim):
+        e = copy.deepcopy(base)
+        e.update(id=id_, indication="TEST bowel use: band", alternative_doses=[],
+                 min_age_years=None, max_age_years=None, min_weight_kg=None, max_weight_kg=None,
+                 newborn_ok=False, adult_dose_mg=None, adult_dose=None, fixed_dose=None)
+        e.update(lim)
+        return e
+    t["entries"] = [mk("TEST-bowel-adult", min_age_years=15),
+                    mk("TEST-bowel-infant", min_age_years=0.083, max_age_years=0.99),
+                    mk("TEST-bowel-child", min_age_years=1, max_age_years=11.99),
+                    mk("TEST-bowel-under1", max_age_years=0.99)]
+    cs.load_table = lambda path=None: t
+    try:
+        r = drug_dose("testacillin", 0.02, 3.5, indication="TEST bowel use")
+        assert "error" in r and "No vetted dose covers this person" in r["error"], r
+        assert r["id"] != "TEST-bowel-adult", r
+        assert r["id"] in ("TEST-bowel-infant", "TEST-bowel-under1"), r
+        assert "under age 15" not in r["error"].split("Others:")[0], r
+        assert {c["id"] for c in r["checked_entries"]} == {e["id"] for e in t["entries"]}
+        assert r["checked_entries"][-1]["id"] == "TEST-bowel-adult"
+        assert "age 15 years and over" in r["error"]
+        r = drug_dose("testacillin", 12, 40, indication="TEST bowel use")
+        assert r["id"] == "TEST-bowel-child", r
+        assert "above age 11.99" in r["error"].split("Others:")[0], r
+        # one entry covers -> dose as before
+        r = drug_dose("testacillin", 5, 18, indication="TEST bowel use")
+        assert r["id"] == "TEST-bowel-child" and "dose" in r, r
+        # a single matched entry keeps the old message
+        r = drug_dose("testacillin", 0.5, 7, indication="TEST-bowel-child")
+        assert r["error"].startswith("Not covered under age 1 years"), r
+        assert "checked_entries" not in r
+    finally:
+        cs.load_table = real

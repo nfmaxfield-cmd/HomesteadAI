@@ -1,0 +1,152 @@
+Round 10 merge spot-checks on the live table (merger, 2026-12-23)
+
+== erythromycin eye newborn 3 kg
+{
+ "id": "erythromycin_chlamydia_eye_newborn",
+ "arithmetic": "12.5-12.5 mg/kg x 3 kg = 37.5-37.5 mg per dose; 37.5 mg x 4 doses a day = 150 mg a day",
+ "other_doses": []
+}
+
+== azithromycin eye 29 days
+{
+ "id": "azithromycin_chlamydia_eye_newborn",
+ "error": "Not covered above age 0.08 years (person is 0.08). No vetted dose covers this person; get help.",
+ "seek_help": [
+  "Eye pus in the first days of life may be gonorrhoea: ceftriaxone is needed at once (MSF). Swollen eyelids with heavy pus: urgent (writer adaptation).",
+  "29 to 30 days old: the MSF azithromycin eye dose stops at 28 days; CDC's erythromycin eye regimen covers infants aged ≤30 days - use erythromycin_chlamydia_eye_newborn (vetter B round 10, 2026-12-23)."
+ ]
+}
+
+== macrogol age 3 (no indication)
+{
+ "choose": [
+  [
+   "macrogol_constipation_infant_1to11m",
+   "macrogol_constipation_child_1to5",
+   "macrogol_constipation_child_6",
+   "macrogol_constipation_child_7to11"
+  ],
+  [
+   "macrogol_faecal_impaction_child_5to11",
+   "macrogol_faecal_impaction_child_1to4"
+  ]
+ ]
+}
+
+== macrogol age 3 constipation
+{
+ "id": "macrogol_constipation_child_1to5",
+ "fixed_dose": "Child 1 to 5 years: start 1 paediatric sachet a day (SmPC 1-6 years; NHS 12 months to 5 years). Adjust to regular soft stools, increasing every second day (SmPC). Maximum: under 2 years 2 sachets a day; 2 years and over normally 4 a day (SmPC); NHS up to 4 a day if a doctor recommends.",
+ "arithmetic": "Fixed dose (not weight-based): Child 1 to 5 years: start 1 paediatric sachet a day (SmPC 1-6 years; NHS 12 months to 5 years). Adjust to regular soft stools, increasing every second day (SmPC). Maximum: under 2 years 2 sachets a day; 2 years and over normally 4 a day (SmPC); NHS up to 4 a day if a doctor recommends.",
+ "other_doses": []
+}
+
+== Movicol age 3 constipation
+{
+ "id": "macrogol_constipation_child_1to5",
+ "fixed_dose": "Child 1 to 5 years: start 1 paediatric sachet a day (SmPC 1-6 years; NHS 12 months to 5 years). Adjust to regular soft stools, increasing every second day (SmPC). Maximum: under 2 years 2 sachets a day; 2 years and over normally 4 a day (SmPC); NHS up to 4 a day if a doctor recommends.",
+ "arithmetic": "Fixed dose (not weight-based): Child 1 to 5 years: start 1 paediatric sachet a day (SmPC 1-6 years; NHS 12 months to 5 years). Adjust to regular soft stools, increasing every second day (SmPC). Maximum: under 2 years 2 sachets a day; 2 years and over normally 4 a day (SmPC); NHS up to 4 a day if a doctor recommends.",
+ "other_doses": []
+}
+
+== macrogol age 12 constipation
+{
+ "id": "macrogol_constipation_child_7to11",
+ "error": "None of the 4 vetted Macrogol (paediatric sachet) entries for this use covers this person. Nearest: macrogol_constipation_child_7to11 (age 7 to 11.99 years): Not covered above age 11.99 years (person is 12). Others: macrogol_constipation_child_6 (age 6 to 6.99 years); macrogol_constipation_child_1to5 (age 1 to 5.99 years); macrogol_constipation_infant_1to11m (age 0.08 to 0.99 years). No vetted dose covers this person; get help.",
+ "checked_entries": [
+  {
+   "id": "macrogol_constipation_child_7to11",
+   "indication": "constipation: child 7 to 11 years (paediatric sachets)",
+   "covers": "age 7 to 11.99 years",
+   "reason": "Not covered above age 11.99 years (person is 12)."
+  },
+  {
+   "id": "macrogol_constipation_child_6",
+   "indication": "constipation: child aged 6 years (paediatric sachets)",
+   "covers": "age 6 to 6.99 years",
+   "reason": "Not covered above age 6.99 years (person is 12)."
+  },
+  {
+   "id": "macrogol_constipation_child_1to5",
+   "indication": "constipation: child 1 to 5 years (paediatric sachets)",
+   "covers": "age 1 to 5.99 years",
+   "reason": "Not covered above age 5.99 years (person is 12)."
+  },
+  {
+   "id": "macrogol_constipation_infant_1to11m",
+   "indication": "constipation: infant 1 to 11 months (paediatric sachets)",
+   "covers": "age 0.08 to 0.99 years",
+   "reason": "Not covered above age 0.99 years (person is 12)."
+  }
+ ]
+}
+
+== lactulose newborn
+{
+ "id": "lactulose_constipation_infant_under1",
+ "error": "None of the 4 vetted Lactulose entries for this use covers this person. Nearest: lactulose_constipation_infant_under1 (age up to 0.99 years, not newborns under 1 month): Newborns (under 1 month) are not covered by this source. Others: lactulose_constipation_child_1to6 (age 1 to 6.99 years); lactulose_constipation_child_7to14 (age 7 to 14.99 years); lactulose_constipation_adult (age 15 years and over). No vetted dose covers this person; get help.",
+ "checked_entries": [
+  {
+   "id": "lactulose_constipation_infant_under1",
+   "indication": "constipation: infant under 1 year",
+   "covers": "age up to 0.99 years, not newborns under 1 month",
+   "reason": "Newborns (under 1 month) are not covered by this source."
+  },
+  {
+   "id": "lactulose_constipation_child_1to6",
+   "indication": "constipation: child 1 to 6 years",
+   "covers": "age 1 to 6.99 years",
+   "reason": "Not covered under age 1 years (person is 0.02)."
+  },
+  {
+   "id": "lactulose_constipation_child_7to14",
+   "indication": "constipation: child 7 to 14 years",
+   "covers": "age 7 to 14.99 years",
+   "reason": "Not covered under age 7 years (person is 0.02)."
+  },
+  {
+   "id": "lactulose_constipation_adult",
+   "indication": "constipation: adult and adolescent 15 and over",
+   "covers": "age 15 years and over",
+   "reason": "Not covered under age 15 years (person is 0.02)."
+  }
+ ]
+}
+
+== metronidazole child 13 kg age 5
+{
+ "id": "metronidazole_h_pylori_child",
+ "error": "Not covered under 15 kg (person is 13 kg). No vetted dose covers this person; get help."
+}
+
+== HRZE 27 kg
+{
+ "id": "hrze_fdc_tb_intensive_25to29kg",
+ "fixed_dose": "25 to under 30 kg: 2 adult HRZE tablets (isoniazid 75 mg / rifampicin 150 mg / pyrazinamide 400 mg / ethambutol 275 mg) once daily (WHO handbook 2022 Table 5.7, 'Dosages based on expert opinion').",
+ "arithmetic": "Fixed dose (not weight-based): 25 to under 30 kg: 2 adult HRZE tablets (isoniazid 75 mg / rifampicin 150 mg / pyrazinamide 400 mg / ethambutol 275 mg) once daily (WHO handbook 2022 Table 5.7, 'Dosages based on expert opinion').",
+ "other_doses": []
+}
+
+== HR 27 kg
+{
+ "id": "hr_fdc_tb_continuation_25to29kg",
+ "fixed_dose": "25 to under 30 kg: 2 adult HR tablets (isoniazid 75 mg / rifampicin 150 mg) once daily (WHO handbook 2022 Table 5.7, 'Dosages based on expert opinion').",
+ "arithmetic": "Fixed dose (not weight-based): 25 to under 30 kg: 2 adult HR tablets (isoniazid 75 mg / rifampicin 150 mg) once daily (WHO handbook 2022 Table 5.7, 'Dosages based on expert opinion').",
+ "other_doses": []
+}
+
+== levofloxacin epididymitis adult
+{
+ "id": "levofloxacin_epididymitis_adult",
+ "fixed_dose": "Adult: levofloxacin 500 mg by mouth once a day for 10 days - with ceftriaxone 500 mg IM once for men who have insertive anal sex; alone when enteric germs only are likely (CDC 2021).",
+ "arithmetic": "500 mg x 1 doses a day = 500 mg a day",
+ "other_doses": [
+  "Creatinine clearance 50-20 ml/min: first dose 500 mg, then 250 mg once every 24 hours (levofloxacin SmPC, 500 mg/24 h regimen).",
+  "Creatinine clearance 19-10 ml/min: then 125 mg once every 24 hours (levofloxacin SmPC, 500 mg/24 h regimen). First dose: the SmPC text as read prints 'first dose: 500 mg' only in the 50-20 row; the table may use one first-dose cell for all rows (round 9 vetter B read 500 mg first for every row). Both readings kept (vetter A round 10).",
+  "Creatinine clearance under 10 ml/min (including haemodialysis and CAPD): then 125 mg once every 24 hours; no extra doses after dialysis (levofloxacin SmPC, 500 mg/24 h regimen). First dose: the SmPC text as read prints 'first dose: 500 mg' only in the 50-20 row; the table may use one first-dose cell for all rows (round 9 vetter B read 500 mg first for every row). Both readings kept (vetter A round 10)."
+ ],
+ "kidney_warnings": [
+  "Iron, zinc or magnesium/aluminium antacids 'should not be taken 2 hours before or after Levofloxacin tablet administration'; sucralfate 2 hours after the levofloxacin (levofloxacin SmPC 4.5). Kidney impairment (creatinine clearance 50 ml/min or less): dose is reduced (SmPC bands; no reduced dose in this entry - GAP).",
+  "Kidney disease (levofloxacin SmPC 4.2): the dose is lowered when creatinine clearance is 50 ml/min or less - see the three kidney alternatives. Liver disease: no change. Older adults: no change other than for kidney function. The earlier line '...no reduced dose in this entry - GAP' is superseded by the three kidney alternatives (kept for history) (vetter B round 10, 2026-12-23)."
+ ]
+}

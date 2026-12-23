@@ -122,6 +122,53 @@ def _refusal(spec, age, weight, newborn_ok=False):
     return None
 
 
+
+def _range_text(e):
+    """Plain text of an entry's age/weight limits, e.g. 'age 1 to 6.99 years, 15 kg and over'."""
+    parts = []
+    mn, mx = e.get("min_age_years"), e.get("max_age_years")
+    if mn is not None and mx is not None:
+        parts.append("age %s to %s years" % (_fmt(mn), _fmt(mx)))
+    elif mn is not None:
+        parts.append("age %s years and over" % _fmt(mn))
+    elif mx is not None:
+        parts.append("age up to %s years" % _fmt(mx))
+    mw, xw = e.get("min_weight_kg"), e.get("max_weight_kg")
+    if mw is not None and xw is not None:
+        parts.append("%s to under %s kg" % (_fmt(mw), _fmt(xw)))
+    elif mw is not None:
+        parts.append("%s kg and over" % _fmt(mw))
+    elif xw is not None:
+        parts.append("under %s kg" % _fmt(xw))
+    if _adult_only_fixed(e):
+        parts.append("adult-only fixed dose (18 and over)")
+    if mn is None and not e.get("newborn_ok"):
+        parts.append("not newborns under 1 month")
+    return ", ".join(parts) or "no age or weight limit"
+
+
+def _distance(e, age, weight):
+    """How far the person is outside an entry's limits, relative to the person's own age and
+    weight (0 = inside). Used only to name the nearest entry in a refusal (added 2026-12-23,
+    merger round 10). Mechanics choice, not a dose rule."""
+    d = 0.0
+    mn, mx = e.get("min_age_years"), e.get("max_age_years")
+    if mn is not None and age < mn:
+        d = max(d, (mn - age) / max(mn, 1e-3))
+    if mx is not None and _over_max(age, mx):
+        d = max(d, (age - mx) / max(age, 1e-3))
+    mw, xw = e.get("min_weight_kg"), e.get("max_weight_kg")
+    if mw is not None and weight < mw:
+        d = max(d, (mw - weight) / mw)
+    if xw is not None and weight >= xw:
+        d = max(d, (weight - xw) / weight + 1e-6)
+    if _adult_only_fixed(e) and age < ADULT_YEARS:
+        d = max(d, (ADULT_YEARS - age) / ADULT_YEARS)
+    if age < NEWBORN_YEARS and not e.get("newborn_ok") and mn is None:
+        d = max(d, (NEWBORN_YEARS - age) / NEWBORN_YEARS)
+    return d
+
+
 _PREG_ONLY_MSG = ("This dose is only for pregnancy, labour or just after giving birth. "
                   "Confirm the person is pregnant or has just given birth (pregnant=True); "
                   "otherwise there is no vetted dose here - get help.")
@@ -423,6 +470,19 @@ def _drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
             break
     e = chosen or matched[0]
     reason = _entry_refusal(e, age, weight, pregnant)
+    # several entries for this use and none covers the person: the refusal names every entry's
+    # limits, nearest first, not only the first entry's (fixed 2026-12-23: newborn lactulose
+    # said "not covered under age 15", from the adult entry)
+    nearest, checked, multi_reason = None, None, None
+    if chosen is None and len(matched) > 1 and reason != _PREG_ONLY_MSG:
+        ranked = sorted(matched, key=lambda x: _distance(x, age, weight))  # stable: table order on ties
+        nearest = ranked[0]
+        checked = [{"id": x.get("id"), "indication": x.get("indication"), "covers": _range_text(x),
+                    "reason": _entry_refusal(x, age, weight, pregnant)} for x in ranked]
+        multi_reason = ("None of the %d vetted %s entries for this use covers this person. Nearest: %s (%s): %s "
+                        "Others: %s." % (len(matched), name, nearest.get("id"), _range_text(nearest),
+                                        checked[0]["reason"],
+                                        "; ".join("%s (%s)" % (c["id"], c["covers"]) for c in checked[1:])))
     res = _common(e)
     res.update({"medicine": medicine, "age_years": age, "weight_kg": weight})
     if e.get("status") != "Verified":
@@ -456,9 +516,17 @@ def _drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
                          or _alt_covers(s, age, weight, pregnant))):
                 sibs.append({"id": s.get("id"), "indication": s.get("indication")})
         if sibs:
-            return {"error": reason + " Another vetted entry covers this age and weight; "
-                                      "call again with indication set to its id.",
-                    "use_instead": sibs, "id": e.get("id")}
+            out = {"error": (multi_reason or reason) + " Another vetted entry covers this age and weight; "
+                                                       "call again with indication set to its id.",
+                   "use_instead": sibs, "id": e.get("id")}
+            if checked:
+                out["checked_entries"] = checked
+            return out
+        if nearest is not None:
+            n = _common(nearest)
+            return {"error": multi_reason + " No vetted dose covers this person; get help.",
+                    "id": nearest.get("id"), "checked_entries": checked, "seek_help": n["seek_help"],
+                    "warnings": n["warnings"], "sources": n["sources"]}
         return {"error": reason + " No vetted dose covers this person; get help.",
                 "id": e.get("id"), "seek_help": res["seek_help"],
                 "warnings": res["warnings"], "sources": res["sources"]}
