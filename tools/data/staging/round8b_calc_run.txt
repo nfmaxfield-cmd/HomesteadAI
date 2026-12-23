@@ -1,0 +1,377 @@
+round8b calc run, 2026-12-23 (drafter). Merged temp copy /home/claude/scratch/r8b/data: drug_doses.json (417) + round8b.json (20) = 437. Called with indication=<entry id>, route=<entry route>.
+duplicate ids vs live: []
+validate() errors: []
+
+=== cefazolin_open_fracture_adult_over120kg (Provisional) | open fracture antibiotic prophylaxis, type I or II: adult over 120 kg
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  7y 22kg                  REFUSED: Not covered under age 18 years (person is 7). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  10y 44kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  14y 50kg                 REFUSED: Not covered under age 18 years (person is 14). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  15y 55kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  adult 30y 70kg           REFUSED: Not covered under 120 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_adult
+  adult 40y 120kg          FIXED: Adult over 120 kg: 3 g IV every 8 hours for 24 hours (UNMC: Cefazolin 2 g (3 g if > 120 kg) IV q8h).
+  adult 40y 130kg          FIXED: Adult over 120 kg: 3 g IV every 8 hours for 24 hours (UNMC: Cefazolin 2 g (3 g if > 120 kg) IV q8h).
+  pregnant adult 30y 70kg  REFUSED: Not covered under 120 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_adult
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+
+=== clindamycin_open_fracture_adult (Verified) | open fracture antibiotic prophylaxis with severe penicillin or cephalosporin allergy: adult
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead clindamycin_open_fracture_child
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead clindamycin_open_fracture_child
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead clindamycin_open_fracture_child
+  7y 22kg                  REFUSED: Not covered under age 18 years (person is 7). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead clindamycin_open_fracture_child
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead clindamycin_open_fracture_child
+  10y 44kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead clindamycin_open_fracture_child
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead clindamycin_open_fracture_child
+  14y 50kg                 REFUSED: Not covered under age 18 years (person is 14). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead clindamycin_open_fracture_child
+  15y 55kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead clindamycin_open_fracture_child
+  adult 30y 70kg           FIXED: Adult: 900 mg IV every 8 hours for 24 hours (UNMC 'Clindamycin 900 mg IV q8h', 'Duration of prophylaxis: 24 hours'; UTH orthopaedics '900mg IV immediately and q8 hours x 
+  adult 40y 120kg          FIXED: Adult: 900 mg IV every 8 hours for 24 hours (UNMC 'Clindamycin 900 mg IV q8h', 'Duration of prophylaxis: 24 hours'; UTH orthopaedics '900mg IV immediately and q8 hours x 
+  adult 40y 130kg          FIXED: Adult: 900 mg IV every 8 hours for 24 hours (UNMC 'Clindamycin 900 mg IV q8h', 'Duration of prophylaxis: 24 hours'; UTH orthopaedics '900mg IV immediately and q8 hours x 
+  pregnant adult 30y 70kg  FIXED: Adult: 900 mg IV every 8 hours for 24 hours (UNMC 'Clindamycin 900 mg IV q8h', 'Duration of prophylaxis: 24 hours'; UTH orthopaedics '900mg IV immediately and q8 hours x 
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead clindamycin_open_fracture_child
+
+=== erythromycin_chlamydia_child_under45kg (Provisional) | chlamydia (cervicitis; urethritis): infant or child under 45 kg
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 56.2-56.2 mg per dose (4 times a day), daily top 225.0 mg, max for person 225.0
+  1y 10kg                  125.0-125.0 mg per dose (4 times a day), daily top 500.0 mg, max for person 500.0
+  5y 18kg                  225.0-225.0 mg per dose (4 times a day), daily top 900.0 mg, max for person 900.0
+  7y 22kg                  275.0-275.0 mg per dose (4 times a day), daily top 1100.0 mg, max for person 1100.0
+  10y 30kg                 375.0-375.0 mg per dose (4 times a day), daily top 1500.0 mg, max for person 1500.0
+  10y 44kg                 550.0-550.0 mg per dose (4 times a day), daily top 2200.0 mg, max for person 2200.0
+  12y 40kg                 500.0-500.0 mg per dose (4 times a day), daily top 2000.0 mg, max for person 2000.0
+  14y 50kg                 REFUSED: Only covers weight under 45 kg (person is 50 kg). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Only covers weight under 45 kg (person is 55 kg). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+  adult 40y 120kg          REFUSED: Not covered above age 17.99 years (person is 40). No vetted dose covers this person; get help.
+  adult 40y 130kg          REFUSED: Not covered above age 17.99 years (person is 40). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        REFUSED: Only covers weight under 45 kg (person is 55 kg). No vetted dose covers this person; get help.
+
+=== amoxicillin_chlamydia_pregnancy (Provisional) | chlamydia in pregnancy (alternative when azithromycin cannot be used) | pregnancy_only
+  newborn 0.02y 3.5kg      REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  2m 4.5kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y 10kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y 18kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  7y 22kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 30kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 44kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  12y 40kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  14y 50kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y 55kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 30y 70kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 40y 120kg          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 40y 130kg          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult 30y 70kg  FIXED: Pregnant: 500 mg by mouth 3 times a day for 7 days (CDC 2021 alternative regimen in pregnancy).
+  pregnant 16y 55kg        FIXED: Pregnant: 500 mg by mouth 3 times a day for 7 days (CDC 2021 alternative regimen in pregnancy).
+
+=== lactulose_constipation_adult (Provisional) | constipation: adult and adolescent 15 and over
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 15 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 15 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 15 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 15 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 15 years (person is 7). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_7to14
+  10y 30kg                 REFUSED: Not covered under age 15 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_7to14
+  10y 44kg                 REFUSED: Not covered under age 15 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_7to14
+  12y 40kg                 REFUSED: Not covered under age 15 years (person is 12). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_7to14
+  14y 50kg                 REFUSED: Not covered under age 15 years (person is 14). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_7to14
+  15y 55kg                 FIXED: Start 15-45 ml daily, then 15-30 ml daily to keep going (lactulose 10 g/15 ml; SmPC: adults and adolescents over 14).
+  adult 30y 70kg           FIXED: Start 15-45 ml daily, then 15-30 ml daily to keep going (lactulose 10 g/15 ml; SmPC: adults and adolescents over 14).
+  adult 40y 120kg          FIXED: Start 15-45 ml daily, then 15-30 ml daily to keep going (lactulose 10 g/15 ml; SmPC: adults and adolescents over 14).
+  adult 40y 130kg          FIXED: Start 15-45 ml daily, then 15-30 ml daily to keep going (lactulose 10 g/15 ml; SmPC: adults and adolescents over 14).
+  pregnant adult 30y 70kg  FIXED: Start 15-45 ml daily, then 15-30 ml daily to keep going (lactulose 10 g/15 ml; SmPC: adults and adolescents over 14).
+  pregnant 16y 55kg        FIXED: Start 15-45 ml daily, then 15-30 ml daily to keep going (lactulose 10 g/15 ml; SmPC: adults and adolescents over 14).
+
+=== lactulose_constipation_child_7to14 (Provisional) | constipation: child 7 to 14 years
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 7 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 7 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 7 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 7 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  FIXED: Child 7-14 years: 15 ml daily, start and maintenance (lactulose 10 g/15 ml; SmPC).
+  10y 30kg                 FIXED: Child 7-14 years: 15 ml daily, start and maintenance (lactulose 10 g/15 ml; SmPC).
+  10y 44kg                 FIXED: Child 7-14 years: 15 ml daily, start and maintenance (lactulose 10 g/15 ml; SmPC).
+  12y 40kg                 FIXED: Child 7-14 years: 15 ml daily, start and maintenance (lactulose 10 g/15 ml; SmPC).
+  14y 50kg                 FIXED: Child 7-14 years: 15 ml daily, start and maintenance (lactulose 10 g/15 ml; SmPC).
+  15y 55kg                 REFUSED: Not covered above age 14.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+  adult 30y 70kg           REFUSED: Not covered above age 14.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+  adult 40y 120kg          REFUSED: Not covered above age 14.99 years (person is 40). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+  adult 40y 130kg          REFUSED: Not covered above age 14.99 years (person is 40). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 14.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+  pregnant 16y 55kg        REFUSED: Not covered above age 14.99 years (person is 16). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+
+=== senna_constipation_adult (Provisional) | constipation: adult | avoid_in_pregnancy
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead senna_constipation_child_12to17
+  14y 50kg                 REFUSED: Not covered under age 18 years (person is 14). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead senna_constipation_child_12to17
+  15y 55kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead senna_constipation_child_12to17
+  adult 30y 70kg           FIXED: Adult: two 7.5 mg tablets at bedtime when required (Boots PIL).
+  adult 40y 120kg          FIXED: Adult: two 7.5 mg tablets at bedtime when required (Boots PIL).
+  adult 40y 130kg          FIXED: Adult: two 7.5 mg tablets at bedtime when required (Boots PIL).
+  pregnant adult 30y 70kg  FIXED: Adult: two 7.5 mg tablets at bedtime when required (Boots PIL). | PREGNANCY WARNING (1 cautions)
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead senna_constipation_child_12to17
+
+=== senna_constipation_child_12to17 (Provisional) | constipation: child 12 to 17 years | avoid_in_pregnancy
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 12 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 12 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 12 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 12 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 12 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 12 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered under age 12 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 FIXED: Child 12 years and over: one 7.5 mg tablet at bedtime when required (Boots PIL 'Children over 12 years').
+  14y 50kg                 FIXED: Child 12 years and over: one 7.5 mg tablet at bedtime when required (Boots PIL 'Children over 12 years').
+  15y 55kg                 FIXED: Child 12 years and over: one 7.5 mg tablet at bedtime when required (Boots PIL 'Children over 12 years').
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead senna_constipation_adult
+  adult 40y 120kg          REFUSED: Not covered above age 17.99 years (person is 40). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead senna_constipation_adult
+  adult 40y 130kg          REFUSED: Not covered above age 17.99 years (person is 40). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead senna_constipation_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead senna_constipation_adult
+  pregnant 16y 55kg        FIXED: Child 12 years and over: one 7.5 mg tablet at bedtime when required (Boots PIL 'Children over 12 years'). | PREGNANCY WARNING (1 cautions)
+
+=== misoprostol_incomplete_abortion_before13wk (Verified) | incomplete abortion before 13 weeks (tissue left in the womb) | pregnancy_only
+  newborn 0.02y 3.5kg      REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  2m 4.5kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y 10kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y 18kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  7y 22kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 30kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 44kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  12y 40kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  14y 50kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y 55kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 30y 70kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 40y 120kg          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 40y 130kg          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult 30y 70kg  FIXED: Single dose: 400 micrograms under the tongue (sublingual) OR 600 micrograms by mouth (MSF ONC: before 13 weeks LMP; WHO Rec. 36a: uterine size under 14 weeks, '600 μg ...
+  pregnant 16y 55kg        FIXED: Single dose: 400 micrograms under the tongue (sublingual) OR 600 micrograms by mouth (MSF ONC: before 13 weeks LMP; WHO Rec. 36a: uterine size under 14 weeks, '600 μg ...
+
+=== misoprostol_incomplete_abortion_13to22wk (Verified) | incomplete abortion at 13 to 22 weeks | pregnancy_only
+  newborn 0.02y 3.5kg      REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  2m 4.5kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y 10kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y 18kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  7y 22kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 30kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 44kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  12y 40kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  14y 50kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y 55kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 30y 70kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 40y 120kg          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 40y 130kg          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult 30y 70kg  FIXED: 400 micrograms under the tongue every 3 hours until expulsion (MSF ONC 13-22 weeks; WHO Rec. 36b at 14 weeks or more: 400 μg sublingually, vaginally or buccally every 3 h
+  pregnant 16y 55kg        FIXED: 400 micrograms under the tongue every 3 hours until expulsion (MSF ONC 13-22 weeks; WHO Rec. 36b at 14 weeks or more: 400 μg sublingually, vaginally or buccally every 3 h
+
+=== misoprostol_missed_abortion_before13wk (Provisional) | missed abortion before 13 weeks (pregnancy stopped but not expelled) | pregnancy_only
+  newborn 0.02y 3.5kg      REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  2m 4.5kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y 10kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y 18kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  7y 22kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 30kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 44kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  12y 40kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  14y 50kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y 55kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 30y 70kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 40y 120kg          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 40y 130kg          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult 30y 70kg  FIXED: MSF (before 13 weeks LMP): 600 micrograms under the tongue OR 800 micrograms in the vagina (posterior fornix); if expulsion has not started by 3 hours, repeat every 3 hou | other: WHO Rec. 31 (under 14 weeks)=applies
+  pregnant 16y 55kg        FIXED: MSF (before 13 weeks LMP): 600 micrograms under the tongue OR 800 micrograms in the vagina (posterior fornix); if expulsion has not started by 3 hours, repeat every 3 hou | other: WHO Rec. 31 (under 14 weeks)=applies
+
+=== misoprostol_missed_abortion_13to22wk (Verified) | missed abortion or fetal death at 13 to 22 weeks | pregnancy_only
+  newborn 0.02y 3.5kg      REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  2m 4.5kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y 10kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y 18kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  7y 22kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 30kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 44kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  12y 40kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  14y 50kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y 55kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 30y 70kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 40y 120kg          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 40y 130kg          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult 30y 70kg  FIXED: 400 micrograms under the tongue or in the vagina every 4 to 6 hours until labour starts (repeat the next day if needed), starting 1 to 2 days after mifepristone 200 mg by | other: MSF: 2 or more uterine scars, grand multiparity or overdistended uterus=applies
+  pregnant 16y 55kg        FIXED: 400 micrograms under the tongue or in the vagina every 4 to 6 hours until labour starts (repeat the next day if needed), starting 1 to 2 days after mifepristone 200 mg by | other: MSF: 2 or more uterine scars, grand multiparity or overdistended uterus=applies
+
+=== mifepristone_missed_abortion (Verified) | missed abortion or fetal death in the womb: before misoprostol | pregnancy_only
+  newborn 0.02y 3.5kg      REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  2m 4.5kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y 10kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y 18kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  7y 22kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 30kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 44kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  12y 40kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  14y 50kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y 55kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 30y 70kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 40y 120kg          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 40y 130kg          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult 30y 70kg  FIXED: 200 mg by mouth, single dose, then misoprostol: under 14 weeks at least 24 hours later (WHO Rec. 31); 13/14 weeks and over 1 to 2 days later (MSF 13-22 weeks; WHO Rec. 32
+  pregnant 16y 55kg        FIXED: 200 mg by mouth, single dose, then misoprostol: under 14 weeks at least 24 hours later (WHO Rec. 31); 13/14 weeks and over 1 to 2 days later (MSF 13-22 weeks; WHO Rec. 32
+
+=== tranexamic_acid_heavy_periods (Provisional) | heavy periods (heavy menstrual bleeding): women 18 and over | avoid_in_pregnancy
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered under age 18 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Adult women: 1 g (two 500 mg tablets) 3 times a day for up to 4 days, starting with the period; if bleeding is not reduced an extra 1 g (2 tablets) at night; no more than
+  adult 40y 120kg          FIXED: Adult women: 1 g (two 500 mg tablets) 3 times a day for up to 4 days, starting with the period; if bleeding is not reduced an extra 1 g (2 tablets) at night; no more than
+  adult 40y 130kg          FIXED: Adult women: 1 g (two 500 mg tablets) 3 times a day for up to 4 days, starting with the period; if bleeding is not reduced an extra 1 g (2 tablets) at night; no more than
+  pregnant adult 30y 70kg  FIXED: Adult women: 1 g (two 500 mg tablets) 3 times a day for up to 4 days, starting with the period; if bleeding is not reduced an extra 1 g (2 tablets) at night; no more than | PREGNANCY WARNING (1 cautions)
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). No vetted dose covers this person; get help.
+
+=== fluoxetine_depression_adult (Provisional) | depression (moderate to severe): adult | avoid_in_pregnancy
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead fluoxetine_depression_adolescent
+  10y 44kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead fluoxetine_depression_adolescent
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead fluoxetine_depression_adolescent
+  14y 50kg                 REFUSED: Not covered under age 18 years (person is 14). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead fluoxetine_depression_adolescent
+  15y 55kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead fluoxetine_depression_adolescent
+  adult 30y 70kg           FIXED: Adult: 20 mg once a day. SmPC: start 20 mg daily, review at 3-4 weeks, increase gradually if needed to a maximum of 60 mg a day. mhGAP: start 10 mg daily for one week the | other: WHO mhGAP schedule=applies
+  adult 40y 120kg          FIXED: Adult: 20 mg once a day. SmPC: start 20 mg daily, review at 3-4 weeks, increase gradually if needed to a maximum of 60 mg a day. mhGAP: start 10 mg daily for one week the | other: WHO mhGAP schedule=applies
+  adult 40y 130kg          FIXED: Adult: 20 mg once a day. SmPC: start 20 mg daily, review at 3-4 weeks, increase gradually if needed to a maximum of 60 mg a day. mhGAP: start 10 mg daily for one week the | other: WHO mhGAP schedule=applies
+  pregnant adult 30y 70kg  FIXED: Adult: 20 mg once a day. SmPC: start 20 mg daily, review at 3-4 weeks, increase gradually if needed to a maximum of 60 mg a day. mhGAP: start 10 mg daily for one week the | other: WHO mhGAP schedule=applies | PREGNANCY WARNING (1 cautions)
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead fluoxetine_depression_adolescent
+
+=== fluoxetine_depression_adolescent (Provisional) | depression (moderate to severe): child 8 to 17 years, specialist-led | avoid_in_pregnancy
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 8 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 8 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 8 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 8 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 8 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 FIXED: Child or adolescent: start 10 mg once a day. SmPC (8 years and over, under specialist supervision): after 1 to 2 weeks may increase to 20 mg a day; experience above 20 mg | other: WHO mhGAP adolescent schedule=n/a
+  10y 44kg                 FIXED: Child or adolescent: start 10 mg once a day. SmPC (8 years and over, under specialist supervision): after 1 to 2 weeks may increase to 20 mg a day; experience above 20 mg | other: WHO mhGAP adolescent schedule=n/a
+  12y 40kg                 FIXED: Child or adolescent: start 10 mg once a day. SmPC (8 years and over, under specialist supervision): after 1 to 2 weeks may increase to 20 mg a day; experience above 20 mg | other: WHO mhGAP adolescent schedule=applies
+  14y 50kg                 FIXED: Child or adolescent: start 10 mg once a day. SmPC (8 years and over, under specialist supervision): after 1 to 2 weeks may increase to 20 mg a day; experience above 20 mg | other: WHO mhGAP adolescent schedule=applies
+  15y 55kg                 FIXED: Child or adolescent: start 10 mg once a day. SmPC (8 years and over, under specialist supervision): after 1 to 2 weeks may increase to 20 mg a day; experience above 20 mg | other: WHO mhGAP adolescent schedule=applies
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead fluoxetine_depression_adult
+  adult 40y 120kg          REFUSED: Not covered above age 17.99 years (person is 40). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead fluoxetine_depression_adult
+  adult 40y 130kg          REFUSED: Not covered above age 17.99 years (person is 40). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead fluoxetine_depression_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead fluoxetine_depression_adult
+  pregnant 16y 55kg        FIXED: Child or adolescent: start 10 mg once a day. SmPC (8 years and over, under specialist supervision): after 1 to 2 weeks may increase to 20 mg a day; experience above 20 mg | other: WHO mhGAP adolescent schedule=applies | PREGNANCY WARNING (1 cautions)
+
+=== nicotine_patch_24h_adult (Provisional) | stopping smoking (24-hour patch): adult
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered under age 18 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Adult: more than 10 cigarettes a day - 21 mg/24 h patch for 6-8 weeks, then 14 mg/24 h for 2 weeks, then 7 mg/24 h for 2 weeks. Fewer than 10 a day - 14 mg/24 h for 6-8 w
+  adult 40y 120kg          FIXED: Adult: more than 10 cigarettes a day - 21 mg/24 h patch for 6-8 weeks, then 14 mg/24 h for 2 weeks, then 7 mg/24 h for 2 weeks. Fewer than 10 a day - 14 mg/24 h for 6-8 w
+  adult 40y 130kg          FIXED: Adult: more than 10 cigarettes a day - 21 mg/24 h patch for 6-8 weeks, then 14 mg/24 h for 2 weeks, then 7 mg/24 h for 2 weeks. Fewer than 10 a day - 14 mg/24 h for 6-8 w
+  pregnant adult 30y 70kg  FIXED: Adult: more than 10 cigarettes a day - 21 mg/24 h patch for 6-8 weeks, then 14 mg/24 h for 2 weeks, then 7 mg/24 h for 2 weeks. Fewer than 10 a day - 14 mg/24 h for 6-8 w
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). No vetted dose covers this person; get help.
+
+=== nicotine_patch_16h_pregnancy (Provisional) | stopping smoking in pregnancy, after birth or while breastfeeding (16-hour patch)
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered under age 18 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Pregnant, postnatal or breastfeeding: more than 10 cigarettes a day - 25 mg/16 h patch for 8 weeks, then 15 mg/16 h for 2 weeks, then 10 mg/16 h for 2 weeks. Fewer than 1
+  adult 40y 120kg          FIXED: Pregnant, postnatal or breastfeeding: more than 10 cigarettes a day - 25 mg/16 h patch for 8 weeks, then 15 mg/16 h for 2 weeks, then 10 mg/16 h for 2 weeks. Fewer than 1
+  adult 40y 130kg          FIXED: Pregnant, postnatal or breastfeeding: more than 10 cigarettes a day - 25 mg/16 h patch for 8 weeks, then 15 mg/16 h for 2 weeks, then 10 mg/16 h for 2 weeks. Fewer than 1
+  pregnant adult 30y 70kg  FIXED: Pregnant, postnatal or breastfeeding: more than 10 cigarettes a day - 25 mg/16 h patch for 8 weeks, then 15 mg/16 h for 2 weeks, then 10 mg/16 h for 2 weeks. Fewer than 1
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). No vetted dose covers this person; get help.
+
+=== nicotine_lozenge_adult (Provisional) | stopping smoking (lozenge, for urges): adult
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered under age 18 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Adult: 2 mg lozenge (fewer than 20 cigarettes a day) or 4 mg (more than 20 a day, or the low strength failed): one every 1-2 hours when urges come, maximum 15 a day (DBTH
+  adult 40y 120kg          FIXED: Adult: 2 mg lozenge (fewer than 20 cigarettes a day) or 4 mg (more than 20 a day, or the low strength failed): one every 1-2 hours when urges come, maximum 15 a day (DBTH
+  adult 40y 130kg          FIXED: Adult: 2 mg lozenge (fewer than 20 cigarettes a day) or 4 mg (more than 20 a day, or the low strength failed): one every 1-2 hours when urges come, maximum 15 a day (DBTH
+  pregnant adult 30y 70kg  FIXED: Adult: 2 mg lozenge (fewer than 20 cigarettes a day) or 4 mg (more than 20 a day, or the low strength failed): one every 1-2 hours when urges come, maximum 15 a day (DBTH
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). No vetted dose covers this person; get help.
+
+=== nicotine_mouth_spray_adult (Provisional) | stopping smoking (mouth spray, for urges): adult
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered under age 18 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Adult: 1 mg per spray; 1-2 sprays when an urge comes (maximum 2 per episode), up to 4 sprays an hour, maximum 64 sprays a day (DBTH).
+  adult 40y 120kg          FIXED: Adult: 1 mg per spray; 1-2 sprays when an urge comes (maximum 2 per episode), up to 4 sprays an hour, maximum 64 sprays a day (DBTH).
+  adult 40y 130kg          FIXED: Adult: 1 mg per spray; 1-2 sprays when an urge comes (maximum 2 per episode), up to 4 sprays an hour, maximum 64 sprays a day (DBTH).
+  pregnant adult 30y 70kg  FIXED: Adult: 1 mg per spray; 1-2 sprays when an urge comes (maximum 2 per episode), up to 4 sprays an hour, maximum 64 sprays a day (DBTH).
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). No vetted dose covers this person; get help.
+
+=== Routing checks (realistic requests, no id)
+  Clindamycin ind='open fracture' 40y 80kg preg=None -> CONFIRM: [{'id': 'clindamycin_open_fracture_child', 'question': 'Does the person have a SEVERE penicillin or cephalosporin allergy (anaphylaxis, or a severe reaction such as hives with breathing trouble)? This entry is the allergy option only; first line is cefazolin (
+  Clindamycin ind='open fracture severe allergy' 40y 80kg preg=None -> FIXED: Adult: 900 mg IV every 8 hours for 24 hours (UNMC 'Clindamycin 900 mg IV q8h', 'Duration of prophylaxis: 24 hours'; UTH orthopaedics '900mg IV immediately and q8 hours x 
+  Clindamycin ind='open fracture severe allergy' 8y 25kg preg=None -> 250.0-250.0 mg per dose (every 8 hours), daily top 750.0 mg, max for person None
+  Cefazolin ind='open fracture antibiotic prophylaxis, type I or II' 40y 119.9kg preg=None -> FIXED: Adult under 120 kg: 2 g IV every 8 hours for 24 hours (UNMC; UTH orthopaedics: 2 g immediately then every 8 hours, 3 doses in total). Over 120 kg: UNMC prints 3 g every 8
+  Cefazolin ind='open fracture antibiotic prophylaxis, type I or II' 40y 130kg preg=None -> FIXED: Adult over 120 kg: 3 g IV every 8 hours for 24 hours (UNMC: Cefazolin 2 g (3 g if > 120 kg) IV q8h).
+  Erythromycin ind='chlamydia' 6y 20kg preg=None -> 250.0-250.0 mg per dose (4 times a day), daily top 1000.0 mg, max for person 1000.0
+  Erythromycin ind='chlamydia' 30y 60kg preg=None -> REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+  Amoxicillin ind='chlamydia' 25y 60kg preg=True -> FIXED: Pregnant: 500 mg by mouth 3 times a day for 7 days (CDC 2021 alternative regimen in pregnancy).
+  Amoxicillin ind='chlamydia' 25y 60kg preg=None -> REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  Lactulose ind='constipation' 14y 50kg preg=None -> FIXED: Child 7-14 years: 15 ml daily, start and maintenance (lactulose 10 g/15 ml; SmPC).
+  Lactulose ind='constipation' 30y 70kg preg=None -> FIXED: Start 15-45 ml daily, then 15-30 ml daily to keep going (lactulose 10 g/15 ml; SmPC: adults and adolescents over 14).
+  Lactulose ind='constipation' 4y 16kg preg=None -> REFUSED: Not covered under age 15 years (person is 4). No vetted dose covers this person; get help.
+  Senna ind='constipation' 30y 70kg preg=True -> FIXED: Adult: two 7.5 mg tablets at bedtime when required (Boots PIL). | PREGNANCY WARNING (1 cautions)
+  Senna ind='constipation' 10y 30kg preg=None -> REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  Misoprostol ind='incomplete abortion' 25y 60kg preg=True -> CHOOSE: [{'use': 'incomplete abortion before 13 weeks (tissue left in the womb)', 'route': 'sublingual or oral', 'ids': ['misoprostol_incomplete_abortion_before13wk']}, {'use': 'incomplete abortion at 13 to 22 weeks', 'route': 'sublingual', 'ids': ['misoprostol_incomp
+  Misoprostol ind='incomplete abortion before 13 weeks' 25y 60kg preg=True -> FIXED: Single dose: 400 micrograms under the tongue (sublingual) OR 600 micrograms by mouth (MSF ONC: before 13 weeks LMP; WHO Rec. 36a: uterine size under 14 weeks, '600 μg ...
+  Misoprostol ind='missed abortion' 25y 60kg preg=True -> CHOOSE: [{'use': 'missed abortion before 13 weeks (pregnancy stopped but not expelled)', 'route': 'sublingual or vaginal', 'ids': ['misoprostol_missed_abortion_before13wk']}, {'use': 'missed abortion or fetal death at 13 to 22 weeks', 'route': 'sublingual or vaginal',
+  Misoprostol ind='incomplete abortion before 13 weeks' 25y 60kg preg=None -> REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  Misoprostol ind=None 25y 60kg preg=True -> CHOOSE: [{'use': 'heavy bleeding after birth (postpartum haemorrhage from a soft uterus) when oxytocin injection is unavailable or not working', 'route': 'sublingual (treatment) / oral (prevention)', 'ids': ['misoprostol_pph']}, {'use': 'incomplete abortion before 13 
+  Mifepristone ind='missed abortion' 25y 60kg preg=True -> FIXED: 200 mg by mouth, single dose, then misoprostol: under 14 weeks at least 24 hours later (WHO Rec. 31); 13/14 weeks and over 1 to 2 days later (MSF 13-22 weeks; WHO Rec. 32
+  Tranexamic acid ind='heavy periods' 30y 60kg preg=None -> FIXED: Adult women: 1 g (two 500 mg tablets) 3 times a day for up to 4 days, starting with the period; if bleeding is not reduced an extra 1 g (2 tablets) at night; no more than
+  Tranexamic acid ind='heavy periods' 30y 60kg preg=True -> FIXED: Adult women: 1 g (two 500 mg tablets) 3 times a day for up to 4 days, starting with the period; if bleeding is not reduced an extra 1 g (2 tablets) at night; no more than | PREGNANCY WARNING (1 cautions)
+  Tranexamic acid ind='heavy periods' 16y 50kg preg=None -> REFUSED: Not covered under age 18 years (person is 16). No vetted dose covers this person; get help.
+  Tranexamic acid ind=None 30y 60kg preg=None -> CHOOSE: [{'use': 'heavy bleeding after birth (postpartum haemorrhage)', 'route': 'IV', 'ids': ['tranexamic_acid_pph']}, {'use': 'major bleeding after injury (trauma)', 'route': 'IV', 'ids': ['tranexamic_acid_trauma_child', 'tranexamic_acid_trauma_adult']}, {'use': 'he
+  Fluoxetine ind='depression' 30y 70kg preg=None -> FIXED: Adult: 20 mg once a day. SmPC: start 20 mg daily, review at 3-4 weeks, increase gradually if needed to a maximum of 60 mg a day. mhGAP: start 10 mg daily for one week the | other: WHO mhGAP schedule=applies
+  Fluoxetine ind='depression' 15y 50kg preg=None -> FIXED: Child or adolescent: start 10 mg once a day. SmPC (8 years and over, under specialist supervision): after 1 to 2 weeks may increase to 20 mg a day; experience above 20 mg | other: WHO mhGAP adolescent schedule=applies
+  Fluoxetine ind='depression' 30y 70kg preg=True -> FIXED: Adult: 20 mg once a day. SmPC: start 20 mg daily, review at 3-4 weeks, increase gradually if needed to a maximum of 60 mg a day. mhGAP: start 10 mg daily for one week the | other: WHO mhGAP schedule=applies | PREGNANCY WARNING (1 cautions)
+  Prozac ind='depression' 6y 20kg preg=None -> REFUSED: Not covered under age 18 years (person is 6). No vetted dose covers this person; get help.
+  Nicotine ind='stopping smoking' 40y 80kg preg=None -> CHOOSE: [{'use': 'stopping smoking (24-hour patch)', 'route': 'transdermal patch', 'ids': ['nicotine_patch_24h_adult']}, {'use': 'stopping smoking in pregnancy', 'route': 'transdermal patch', 'ids': ['nicotine_patch_16h_pregnancy']}, {'use': 'stopping smoking (lozenge
+  NRT ind='stopping smoking in pregnancy' 28y 70kg preg=True -> FIXED: Pregnant, postnatal or breastfeeding: more than 10 cigarettes a day - 25 mg/16 h patch for 8 weeks, then 15 mg/16 h for 2 weeks, then 10 mg/16 h for 2 weeks. Fewer than 1
+  nicotine patch ind=None 40y 80kg preg=None -> CHOOSE: [{'use': 'stopping smoking (24-hour patch)', 'route': 'transdermal patch', 'ids': ['nicotine_patch_24h_adult']}, {'use': 'stopping smoking in pregnancy', 'route': 'transdermal patch', 'ids': ['nicotine_patch_16h_pregnancy']}, {'use': 'stopping smoking (lozenge
+  Nicotine ind='stopping smoking' 16y 60kg preg=None -> CHOOSE: [{'use': 'stopping smoking (24-hour patch)', 'route': 'transdermal patch', 'ids': ['nicotine_patch_24h_adult']}, {'use': 'stopping smoking in pregnancy', 'route': 'transdermal patch', 'ids': ['nicotine_patch_16h_pregnancy']}, {'use': 'stopping smoking (lozenge
