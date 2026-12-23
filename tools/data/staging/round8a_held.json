@@ -1,0 +1,61 @@
+[
+  {
+    "alternative_names": [
+      "cefazoline",
+      "Ancef"
+    ],
+    "dose_mg_per_kg": null,
+    "frequency": "every 8 hours",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "min_age_years": 18,
+    "max_age_years": null,
+    "min_weight_kg": 120,
+    "max_weight_kg": null,
+    "newborn_ok": false,
+    "adult_dose_mg": 3000,
+    "adult_dose": null,
+    "fixed_dose": "Adult over 120 kg: 3 g IV every 8 hours for 24 hours (UNMC: Cefazolin 2 g (3 g if > 120 kg) IV q8h).",
+    "duration": "24 hours (UNMC)",
+    "strengths": [],
+    "contraindications": [
+      "Severe cephalosporin allergy: clindamycin 900 mg IV every 8 hours instead (UNMC)."
+    ],
+    "warnings": [
+      "Open fracture = broken bone with a wound over it. These are PROPHYLAXIS courses given alongside surgical washing-out (debridement) and wound care; antibiotics do not replace cleaning the wound (writer adaptation). Without surgery the infection risk is much higher - get skilled help.",
+      "Type by wound (Children's Minnesota): Type I skin opening under 1 cm, Type II over 1 cm, Type III over 10 cm or high-energy/comminuted. Soil, faecal, farm or standing-water contamination changes the drug (UNMC, UTH, Children's MN).",
+      "Check tetanus: 'Tetanus prophylaxis should be assessed' (Children's MN) - live entries tetanus_vaccine_wound_*, tetanus_immune_globulin_wound.",
+      "Bite-caused open fracture: Children's MN uses ampicillin-sulbactam / amoxicillin-clavulanate and assesses rabies (live amoxicillin_clavulanate_bites, rabies entries).",
+      "Severe cephalosporin allergy: clindamycin 900 mg IV every 8 hours (UNMC; not drafted as an adult entry). Known MRSA: add vancomycin 15 mg/kg IV every 12 hours (UNMC; not drafted).",
+      "Type III wounds: ceftriaxone (ceftriaxone_open_fracture_type3_adult).",
+      "Severe cephalosporin/penicillin allergy, adult: clindamycin 900 mg IV every 8 hours (UNMC; UTH orthopaedics '900mg IV immediately and q8 hours x 3 total doses') - two publishers agree, not drafted as an entry yet."
+    ],
+    "seek_help": [
+      "Open fracture: splint, cover the wound, give the first antibiotic dose as soon as possible and get surgical help (writer adaptation).",
+      "Spreading redness, pus, fever or foul smell from the wound: infection, not prophylaxis - get help (writer adaptation)."
+    ],
+    "sources": [
+      {
+        "source": "UNMC / Nebraska Medicine, Antibiotic Prophylaxis in Open Fractures (no date on page)",
+        "url": "https://www.unmc.edu/intmed/_documents/id/asp/surgical-antibiotic-prophylaxis-in-open-fractures-guideline.pdf",
+        "quote": "Type I and II: 'Cefazolin 2 g (3 g if > 120 kg) IV q8h'; severe cephalosporin allergy 'Clindamycin 900 mg IV q8h'; MRSA: add 'vancomycin 15 mg/kg IV q12h'; 'Duration of prophylaxis: 24 hours'. Type III, no gross contamination: 'Ceftriaxone 2g IV q24h'; allergy 'levofloxacin 500 mg IV q24h'; '48 hours or 24 hours after wound closure, whichever is shorter'. Type III soil or fecal contamination: 'Ceftriaxone 2 g IV q24h + metronidazole 500 mg IV q8h'; 'Duration: 48 hours after wound closure'. Standing water: 'Piperacillin/tazobactam 4.5 g IV q8h over 4 hours'. (Text vs Table 1 duration wording differs for standing water.) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+        "tier": 2,
+        "date": "2026-12-23"
+      }
+    ],
+    "disagreements": [
+      "UTH orthopaedics (adult open fracture) prints 2 g with no weight step; UTH paediatric consensus (closed fractures, different use) prints 3 g over 100 kg. UNMC prints 3 g over 120 kg for open fractures. All kept; different thresholds/uses."
+    ],
+    "status": "Provisional",
+    "alternative_doses": [],
+    "field_notes": [
+      "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
+      "Vetter B 8a 2026-12-23: split from cefazolin_open_fracture_adult so the 2 g band could be Verified. Dose 3 g IV every 8 hours for 24 hours read on UNMC ('Cefazolin 2 g (3 g if > 120 kg) IV q8h'). Single source -> Provisional. min_weight_kg 120 with the calculator's inclusive minimum: exactly 120.0 kg gets 3 g here (UNMC '> 120 kg'; vetter boundary choice). Lead: new entry id, not in the 20 reviewed by Vetter A."
+    ],
+    "id": "cefazolin_open_fracture_adult_over120kg",
+    "name": "Cefazolin",
+    "route": "IV",
+    "indication": "open fracture antibiotic prophylaxis, type I or II: adult over 120 kg"
+  }
+]
