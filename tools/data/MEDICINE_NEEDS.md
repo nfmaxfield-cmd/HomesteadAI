@@ -210,3 +210,16 @@ R7 counts: 13 human medicine/use needs (5 drafting in round 5), 1 veterinary gro
 - septic arthritis: vancomycin, nafcillin or cefazolin, ceftazidime/cefepime/piperacillin-tazobactam; gonococcal arthritis ceftriaxone then cefixime; doxycycline if chlamydia not excluded (Merck Manual Professional) — cards: H463 — course length is on the card (2 to 4 weeks oral after IV; osteomyelitis 4 to 6 weeks)
 - cefixime by mouth for pelvic infection (outpatient UGTI, in place of ceftriaxone) (MSF CG UGTI) — cards: H468
 - FPH prints ibuprofen and paracetamol amounts for pain after vasectomy and female sterilisation (FPH ch. 11 p. 177, ch. 12 p. 192): compare with ibuprofen_oral_adult / paracetamol_oral_adult and add as a source if they agree — cards: H466
+
+## R12 writer needs (H469-H475, 2026-12-23)
+
+- misoprostol for incomplete abortion and missed abortion (before 13 weeks and 13-22 weeks), and mifepristone + misoprostol for missed abortion 13-22 weeks (MSF ONC 2.1 prints doses; table misoprostol_pph is a different use) — cards: H469
+- ergometrine for incomplete abortion (Hesperian A Book for Midwives, post-abortion emergency page; table ergometrine_pph is a different use) — cards: H469
+- tranexamic acid for heavy periods; mefenamic acid; naproxen; progestogen tablets (NHS heavy periods) — cards: H470 — table tranexamic acid entries are PPH/trauma only
+- aspirin for period pain, 16 and over only (NHS period problems) — cards: H470
+- vaginal oestrogen cream after menopause for prolapse prevention (Better Health) — cards: H473 — needs a source with doses
+- emergency contraception for girls under 16 from menarche (WHO/UNFPA/UNHCR 2020 CMR protocol; table levonorgestrel starts at 16), ulipristal acetate, combined-pill (Yuzpe) EC, double-dose levonorgestrel with enzyme inducers (rifampicin, efavirenz) — cards: H472
+- HIV post-exposure prophylaxis after sexual assault: 28-day regimen, adult and child by weight (WHO CMR 2020 Annex 9, not opened) — cards: H472
+- presumptive chlamydia and syphilis treatment after sexual assault (WHO CMR 2020; same medicines as R11 chlamydia/syphilis needs, new use) — cards: H472
+- escalating oxytocin infusion to restart contractions before the second twin (MSF ONC 7.4, not opened) — cards: H474
+- single-dose IV cefazolin or ampicillin after internal manoeuvres at twin birth; clindamycin + gentamicin with penicillin allergy (MSF ONC 6.2) — cards: H474
