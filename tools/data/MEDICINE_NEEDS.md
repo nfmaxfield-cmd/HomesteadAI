@@ -248,3 +248,9 @@ R7 counts: 13 human medicine/use needs (5 drafting in round 5), 1 veterinary gro
 - cyanide antidote for acute cyanide poisoning (e.g. from badly processed cassava): CDC says cyanide is treated with specific antidotes, given as soon as possible, but names none on the opened page (no dose opened) — cards: H510
 - antibiotics for toxic shock syndrome: NHS says urgent hospital treatment with antibiotics, IV fluids, blood-pressure medicine and oxygen (no drug or dose opened) — cards: H470
 - mastitis antibiotics outside breastfeeding: table entries are labelled "while breastfeeding"; NHS says mastitis can happen at other times (no dose opened) — cards: H471
+
+## R13 writer needs (H525-H531, 2026-12-23)
+
+- routine childhood and adult vaccine schedules (tetanus/diphtheria boosters without a wound, MMR, polio, hepatitis B, pertussis): no table entries and no opened source; table has only wound tetanus, rabies PEP and hepatitis A PEP — cards: H531
+- lidocaine toxicity: signs and treatment of local-anaesthetic overdose (no opened source; table gives maximum per procedure only) — cards: H528
+- home-made ORS recipe amounts were not re-opened in R13 (H089 holds the sourced recipe); no new entry needed unless H089 lacks it — cards: H529
