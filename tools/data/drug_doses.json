@@ -34044,7 +34044,7 @@
       "newborn_ok": false,
       "adult_dose_mg": 2000,
       "adult_dose": null,
-      "fixed_dose": "Adult under 120 kg: 2 g IV every 8 hours for 24 hours (UNMC; UTH orthopaedics: 2 g immediately then every 8 hours, 3 doses in total). Over 120 kg: UNMC prints 3 g every 8 hours, but that entry (cefazolin_open_fracture_adult_over120kg) is HELD for a second check and not in the table yet - get help.",
+      "fixed_dose": "Adult under 120 kg: 2 g IV every 8 hours for 24 hours (UNMC; UTH orthopaedics: 2 g immediately then every 8 hours, 3 doses in total). Over 120 kg: UNMC prints 3 g every 8 hours, see cefazolin_open_fracture_adult_over120kg.",
       "duration": "24 hours (UNMC)",
       "strengths": [],
       "contraindications": [
@@ -34058,7 +34058,7 @@
         "Severe cephalosporin allergy: clindamycin 900 mg IV every 8 hours (UNMC; not drafted as an adult entry). Known MRSA: add vancomycin 15 mg/kg IV every 12 hours (UNMC; not drafted).",
         "Type III wounds: ceftriaxone (ceftriaxone_open_fracture_type3_adult).",
         "Severe cephalosporin/penicillin allergy, adult: clindamycin 900 mg IV every 8 hours (UNMC; UTH orthopaedics '900mg IV immediately and q8 hours x 3 total doses') - two publishers agree, not drafted as an entry yet.",
-        "Over 120 kg: UNMC gives 3 g IV every 8 hours - entry cefazolin_open_fracture_adult_over120kg (single source; HELD for a second check, not in the table yet). UTH orthopaedics prints no weight step ('adjusted based on patient weight ... when indicated', no thresholds)."
+        "Over 120 kg: UNMC gives 3 g IV every 8 hours - entry cefazolin_open_fracture_adult_over120kg (single source). UTH orthopaedics prints no weight step ('adjusted based on patient weight ... when indicated', no thresholds)."
       ],
       "seek_help": [
         "Open fracture: splint, cover the wound, give the first antibiotic dose as soon as possible and get surgical help (writer adaptation).",
@@ -34449,6 +34449,1191 @@
         ],
         "question": "Does the person have a SEVERE penicillin or cephalosporin allergy (anaphylaxis, or a severe reaction such as hives with breathing trouble)? This entry is the allergy option only; first line is cefazolin (types I-II) or ceftriaxone (type III)."
       }
+    },
+    {
+      "alternative_names": [
+        "cefazoline",
+        "Ancef"
+      ],
+      "dose_mg_per_kg": null,
+      "frequency": "every 8 hours",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "min_age_years": 18,
+      "max_age_years": null,
+      "min_weight_kg": 120,
+      "max_weight_kg": null,
+      "newborn_ok": false,
+      "adult_dose_mg": 3000,
+      "adult_dose": null,
+      "fixed_dose": "Adult over 120 kg: 3 g IV every 8 hours for 24 hours (UNMC: Cefazolin 2 g (3 g if > 120 kg) IV q8h).",
+      "duration": "24 hours (UNMC)",
+      "strengths": [],
+      "contraindications": [
+        "Severe cephalosporin allergy: clindamycin 900 mg IV every 8 hours instead (UNMC; UTH orthopaedics uses it for 'penicillin allergic') - see clindamycin_open_fracture_adult."
+      ],
+      "warnings": [
+        "Open fracture = broken bone with a wound over it. These are PROPHYLAXIS courses given alongside surgical washing-out (debridement) and wound care; antibiotics do not replace cleaning the wound (writer adaptation). Without surgery the infection risk is much higher - get skilled help.",
+        "Type by wound (Children's Minnesota): Type I skin opening under 1 cm, Type II over 1 cm, Type III over 10 cm or high-energy/comminuted. Soil, faecal, farm or standing-water contamination changes the drug (UNMC, UTH, Children's MN).",
+        "Check tetanus: 'Tetanus prophylaxis should be assessed' (Children's MN) - live entries tetanus_vaccine_wound_*, tetanus_immune_globulin_wound.",
+        "Bite-caused open fracture: Children's MN uses ampicillin-sulbactam / amoxicillin-clavulanate and assesses rabies (live amoxicillin_clavulanate_bites, rabies entries).",
+        "Type III wounds: ceftriaxone (ceftriaxone_open_fracture_type3_adult).",
+        "Severe allergy: clindamycin 900 mg IV every 8 hours (UNMC 'Severe cephalosporin allergy'; UTH orthopaedics 'If penicillin allergic'), entry clindamycin_open_fracture_adult. Known MRSA colonisation: add vancomycin 15 mg/kg IV every 12 hours (UNMC; not drafted).",
+        "UTH orthopaedics: 'Doses and regimens are adjusted based on patient weight and allergies when indicated' - it prints no weight step itself.",
+        "UNMC on penicillin allergy: 'Cefazolin is a safe option in patients with documented penicillin allergies due to its unique structural characteristics' (exact, vetter B); paraphrase of the rest: cefazolin is a safe option with documented penicillin allergy; cross-reactivity with advanced-generation cephalosporins is very rare; rash-only or prior tolerated cephalosporin may receive the guideline agents (vetter A addition)"
+      ],
+      "seek_help": [
+        "Open fracture: splint, cover the wound, give the first antibiotic dose as soon as possible and get surgical help (writer adaptation).",
+        "Spreading redness, pus, fever or foul smell from the wound: infection, not prophylaxis - get help (writer adaptation)."
+      ],
+      "sources": [
+        {
+          "source": "UNMC / Nebraska Medicine, Antibiotic Prophylaxis in Open Fractures (no date on page)",
+          "url": "https://www.unmc.edu/intmed/_documents/id/asp/surgical-antibiotic-prophylaxis-in-open-fractures-guideline.pdf",
+          "quote": "Types I and II: 'Preferred: Cefazolin 2 g (3 g if > 120 kg) IV q8h'; 'Severe cephalosporin allergy: Clindamycin 900 mg IV q8h'; 'Known MRSA colonization: Add vancomycin 15 mg/kg IV q12h'; 'Duration of prophylaxis: 24 hours'. Type III no gross contamination: 'Preferred: Ceftriaxone 2g IV q24h'; 'Severe cephalosporin allergy: levofloxacin 500 mg IV q24h'. Soil/fecal: 'Ceftriaxone 2 g IV q24h + metronidazole 500 mg IV q8h'. Standing water: 'Piperacillin/tazobactam 4.5 g IV q8h over 4 hours'; 'Penicillin allergy: Levofloxacin 500 mg IV q24h + metronidazole 500 mg IV q8h'. Clindamycin trigger is only severe cephalosporin allergy. No re-dosing, timing or pregnancy statements on the page. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 2,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "UTHealth Houston McGovern Medical School, Department of Orthopedic Surgery, Orthopedic Trauma Open Fracture Antibiotic Guidelines (no date on page; footer 2026)",
+          "url": "https://med.uth.edu/ortho/education-training/orthopedic-trauma-guideline-repository/orthopedic-trauma-open-fracture-antibiotic-guidelines",
+          "quote": "Gustilo I and II: 'Cefazolin 2g IV immediately and q8 hours x 3 total doses.' 'If penicillin allergic: clindamycin 900mg IV immediately and q8 hours x 3 total doses.' 'Doses and regimens are adjusted based on patient weight and allergies when indicated.' Gustilo III: 'Ceftriaxone 2g IV immediately x 1 total dose.' 'Vancomycin 1g IV immediately and q12 hours x 2 total doses.' Fecal/barnyard: 'high dose penicillin' (no dose); freshwater: fluoroquinolone; saltwater: doxycycline (no doses). No weight step for cefazolin. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 2,
+          "date": "2026-12-23"
+        }
+      ],
+      "disagreements": [
+        "UNMC (open fracture types I-II) prints 3 g every 8 hours over 120 kg; UTH orthopaedics (open fracture Gustilo I-II) prints 2 g 'immediately and q8 hours x 3 total doses' with no weight step, only 'adjusted based on patient weight ... when indicated'. Same use; both kept. UTH paediatric consensus (closed fractures, different use) prints 3 g over 100 kg (live cefazolin entries)."
+      ],
+      "status": "Provisional",
+      "alternative_doses": [],
+      "field_notes": [
+        "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
+        "Vetter B 8a 2026-12-23: split from cefazolin_open_fracture_adult so the 2 g band could be Verified. Dose 3 g IV every 8 hours for 24 hours read on UNMC ('Cefazolin 2 g (3 g if > 120 kg) IV q8h'). Single source -> Provisional. min_weight_kg 120 with the calculator's inclusive minimum: exactly 120.0 kg gets 3 g here (UNMC '> 120 kg'; vetter boundary choice). Lead: new entry id, not in the 20 reviewed by Vetter A.",
+        "Drafter round 8b 2026-12-23: re-checked from scratch. UNMC re-opened today: 'Preferred: Cefazolin 2 g (3 g if > 120 kg) IV q8h', 'Duration of prophylaxis: 24 hours' - match. UTH orthopaedics re-opened: no weight step; added as a source for the regimen and as a disagreement. 3 g figure still single-source (UNMC) -> Provisional. Needs both round 8b vets.",
+        "Vetter A 8b 2026-12-23: UNMC re-opened: 'Cefazolin 2 g (3 g if > 120 kg) IV q8h', duration 24 hours - match. UTH ortho re-opened: 'Cefazolin 2g IV immediately and q8 hours x 3 total doses', no weight threshold - match. Pass; Provisional (3 g single source).",
+        "Vetter B 8b 2026-12-23: UNMC re-opened: 'Preferred: Cefazolin 2 g (3 g if > 120 kg) IV q8h', 'Duration of prophylaxis: 24 hours', 'Known MRSA colonization: Add vancomycin 15 mg/kg IV q12h', no pregnancy statement - match. UTH ortho re-opened: 'Cefazolin 2g IV immediately and q8 hours x 3 total doses', weight sentence - match. Pass; Provisional (3 g single source)."
+      ],
+      "id": "cefazolin_open_fracture_adult_over120kg",
+      "name": "Cefazolin",
+      "route": "IV",
+      "indication": "open fracture antibiotic prophylaxis, type I or II: adult over 120 kg"
+    },
+    {
+      "alternative_names": [
+        "Cleocin",
+        "Dalacin"
+      ],
+      "dose_mg_per_kg": null,
+      "frequency": "every 8 hours",
+      "max_single_dose_mg": 900,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "min_age_years": 18,
+      "max_age_years": null,
+      "min_weight_kg": null,
+      "max_weight_kg": null,
+      "newborn_ok": false,
+      "adult_dose_mg": 900,
+      "adult_dose": null,
+      "fixed_dose": "Adult: 900 mg IV every 8 hours for 24 hours (UNMC 'Clindamycin 900 mg IV q8h', 'Duration of prophylaxis: 24 hours'; UTH orthopaedics '900mg IV immediately and q8 hours x 3 total doses').",
+      "duration": "24 hours (UNMC); first dose immediately then every 8 hours, 3 doses in total (UTH orthopaedics)",
+      "strengths": [],
+      "contraindications": [],
+      "warnings": [
+        "Open fracture = broken bone with a wound over it. These are PROPHYLAXIS courses given alongside surgical washing-out (debridement) and wound care; antibiotics do not replace cleaning the wound (writer adaptation). Without surgery the infection risk is much higher - get skilled help.",
+        "Check tetanus (live entries tetanus_vaccine_wound_*, tetanus_immune_globulin_wound).",
+        "Which allergy: UNMC gives clindamycin for 'Severe cephalosporin allergy'; UTH orthopaedics for 'penicillin allergic'. Both kept (see disagreements).",
+        "This is for types I-II (UNMC; UTH Gustilo I and II). Type III with severe cephalosporin allergy: UNMC uses levofloxacin 500 mg IV every 24 hours (+ metronidazole 500 mg IV every 8 hours if soil/faecal contamination) - not drafted.",
+        "Known MRSA colonisation: add vancomycin 15 mg/kg IV every 12 hours (UNMC; not drafted).",
+        "No pregnancy statement on either opened page (GAP)."
+      ],
+      "seek_help": [
+        "Open fracture: splint, cover the wound, give the first antibiotic dose as soon as possible and get surgical help (writer adaptation).",
+        "Spreading redness, pus, fever or foul smell from the wound: infection, not prophylaxis - get help (writer adaptation).",
+        "First line without severe allergy: cefazolin (cefazolin_open_fracture_adult, cefazolin_open_fracture_adult_over120kg); type III: ceftriaxone_open_fracture_type3_adult."
+      ],
+      "sources": [
+        {
+          "source": "UNMC / Nebraska Medicine, Antibiotic Prophylaxis in Open Fractures (no date on page)",
+          "url": "https://www.unmc.edu/intmed/_documents/id/asp/surgical-antibiotic-prophylaxis-in-open-fractures-guideline.pdf",
+          "quote": "Types I and II: 'Preferred: Cefazolin 2 g (3 g if > 120 kg) IV q8h'; 'Severe cephalosporin allergy: Clindamycin 900 mg IV q8h'; 'Known MRSA colonization: Add vancomycin 15 mg/kg IV q12h'; 'Duration of prophylaxis: 24 hours'. Type III no gross contamination: 'Preferred: Ceftriaxone 2g IV q24h'; 'Severe cephalosporin allergy: levofloxacin 500 mg IV q24h'. Soil/fecal: 'Ceftriaxone 2 g IV q24h + metronidazole 500 mg IV q8h'. Standing water: 'Piperacillin/tazobactam 4.5 g IV q8h over 4 hours'; 'Penicillin allergy: Levofloxacin 500 mg IV q24h + metronidazole 500 mg IV q8h'. Clindamycin trigger is only severe cephalosporin allergy. No re-dosing, timing or pregnancy statements on the page. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 2,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "UTHealth Houston McGovern Medical School, Department of Orthopedic Surgery, Orthopedic Trauma Open Fracture Antibiotic Guidelines (no date on page; footer 2026)",
+          "url": "https://med.uth.edu/ortho/education-training/orthopedic-trauma-guideline-repository/orthopedic-trauma-open-fracture-antibiotic-guidelines",
+          "quote": "Gustilo I and II: 'Cefazolin 2g IV immediately and q8 hours x 3 total doses.' 'If penicillin allergic: clindamycin 900mg IV immediately and q8 hours x 3 total doses.' 'Doses and regimens are adjusted based on patient weight and allergies when indicated.' Gustilo III: 'Ceftriaxone 2g IV immediately x 1 total dose.' 'Vancomycin 1g IV immediately and q12 hours x 2 total doses.' Fecal/barnyard: 'high dose penicillin' (no dose); freshwater: fluoroquinolone; saltwater: doxycycline (no doses). No weight step for cefazolin. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 2,
+          "date": "2026-12-23"
+        }
+      ],
+      "disagreements": [
+        "Trigger differs: UNMC 'Severe cephalosporin allergy'; UTH orthopaedics 'If penicillin allergic'. Same dose (900 mg IV every 8 hours); duration UNMC 24 hours, UTH 3 total doses (first immediately). Both shown, not ranked.",
+        "Penicillin allergy (vetter A): UTH ortho gives clindamycin 'If penicillin allergic'; UNMC says cefazolin is a safe option with documented penicillin allergy (cross-reactivity very rare; rash-only or prior tolerated cephalosporin may get the guideline agents) and keeps clindamycin for 'Severe cephalosporin allergy'. Both kept, not ranked."
+      ],
+      "status": "Verified",
+      "alternative_doses": [],
+      "field_notes": [
+        "Dose 900 mg every 8 hours read on two Tier 2 pages from different publishers (UNMC, UTH orthopaedics) -> Verified for the dose; the allergy trigger and duration wording differ and both are kept.",
+        "confirm_condition copied from clindamycin_open_fracture_child (same gate).",
+        "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+        "Vetter A 8b 2026-12-23: UNMC and UTH ortho re-opened: 900 mg IV q8h on both (UNMC 24 h; UTH 'x 3 total doses') - match. Two Tier 2 publishers -> Verified stands. confirm_condition present (allerg). No pregnancy data on either page.",
+        "Vetter B 8b 2026-12-23: UNMC 'Severe cephalosporin allergy: Clindamycin 900 mg IV q8h', 24 hours; UTH 'clindamycin 900mg IV immediately and q8 hours x 3 total doses', 'If penicillin allergic' - match on both (two Tier 2 publishers). Verified stands. confirm_condition present and correct; no pregnancy data on either page (GAP kept)."
+      ],
+      "id": "clindamycin_open_fracture_adult",
+      "name": "Clindamycin",
+      "route": "IV",
+      "indication": "open fracture antibiotic prophylaxis with severe penicillin or cephalosporin allergy: adult",
+      "confirm_condition": {
+        "keywords": [
+          "allerg"
+        ],
+        "question": "Does the person have a SEVERE penicillin or cephalosporin allergy (anaphylaxis, or a severe reaction such as hives with breathing trouble)? This entry is the allergy option only; first line is cefazolin (types I-II) or ceftriaxone (type III)."
+      }
+    },
+    {
+      "alternative_names": [
+        "Erythrocin",
+        "Ery-Tab"
+      ],
+      "dose_mg_per_kg": [
+        12.5,
+        12.5
+      ],
+      "frequency": "4 times a day",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": 50,
+      "min_age_years": 0.083,
+      "max_age_years": 17.99,
+      "min_weight_kg": null,
+      "max_weight_kg": 45,
+      "newborn_ok": false,
+      "adult_dose_mg": null,
+      "adult_dose": null,
+      "fixed_dose": null,
+      "duration": "14 days (CDC)",
+      "strengths": [
+        "erythromycin base or ethylsuccinate (CDC names both; strengths not printed)"
+      ],
+      "contraindications": [],
+      "warnings": [
+        "CDC 2021: '50 mg/kg body weight/day orally divided into 4 doses daily for 14 days' (erythromycin base or ethylsuccinate). 12.5 mg/kg per dose is writer arithmetic (50 / 4).",
+        "No maximum single or daily dose in mg is printed for this use on CDC 2021 or MSF Essential drugs (both opened by vetter A; GAP confirmed). MSF prints 'max. 500 mg' per dose only for diphtheria under 40 kg (different use). Over about 40 kg the arithmetic dose (e.g. 44 kg x 12.5 = 550 mg 4 times a day, 2.2 g a day) is above the MSF adult figure of 500 mg 4 times daily but below MSF adult '1 g 2 to 3 times daily' (both MSF figures are for other uses, not chlamydia). No cap is set because no cap is printed for this use (owner rule); check with a clinician (writer note, corrected by vetter B: the old wording 'above common adult tablet doses' was not on any page).",
+        "Infants (CDC footnote, infants under 6 weeks): 'An association between oral erythromycin and azithromycin and infantile hypertrophic pyloric stenosis (IHPS)' (CDC); 'Infants treated with either of these antimicrobials should be followed for IHPS signs and symptoms' (forceful vomiting after feeds).",
+        "Test of cure: 'approximately 4 weeks after treatment is completed' (CDC).",
+        "CDC child rows also print azithromycin 1 g single dose for '>=45 kg and <8 years' and for '>=8 years' (see azithromycin_chlamydia_adult alternatives; 8 years and over also doxycycline). 'Data are limited regarding the effectiveness and optimal dose of azithromycin' for children under 45 kg (CDC).",
+        "Chlamydia in a child may mean sexual abuse - protect the child (writer adaptation; see card guidance on abuse).",
+        "Newborns (under 1 month) are not covered by this entry. Vetter A read the CDC neonatal rows on the same page: ophthalmia neonatorum and infant pneumonia - erythromycin base or ethylsuccinate 50 mg/kg/day orally in 4 divided doses for 14 days; pneumonia alternative azithromycin 20 mg/kg/day orally once daily for 3 days (different use; not drafted - candidate entry).",
+        "Printed caps for OTHER uses, not chlamydia (MSF Essential drugs, erythromycin oral): general child dose '30 to 50 mg/kg daily in divided doses'; adult '500 mg 4 times daily or 1 g 2 to 3 times daily'; diphtheria 'Child under 40 kg: 10 to 15 mg/kg (max. 500 mg) 4 times daily', '40 kg and over and adult: 500 mg 4 times daily' (vetter A addition)",
+        "MSF Essential drugs: neonatal conjunctivitis due to C. trachomatis 'Neonate: 12.5 mg/kg 4 times daily' for 14 days; cervicitis/urethritis 7 days (adult). Caution in children under 6 months, especially neonates under 2 weeks (pyloric stenosis); avoid with QT-prolonging drugs (amiodarone, chloroquine, fluconazole, haloperidol, quinine); adult severe renal impairment max 1.5 g daily (vetter A addition)",
+        "CDC IHPS wording read by vetter B: the association was reported 'among infants aged <6 weeks'. MSF: avoid or use with caution under 6 months, especially neonates under 2 weeks (pyloric stenosis). MSF general child dose for other uses '30 to 50 mg/kg daily in divided doses' - CDC 50 mg/kg/day for chlamydia is at the top of that range (vetter B 8b)"
+      ],
+      "seek_help": [
+        "Newborn with sticky eyes or cough and fast breathing in the first weeks: different (neonatal) section - get help (writer adaptation).",
+        "Vomiting after every feed in a baby on erythromycin: pyloric stenosis risk - get help (CDC IHPS warning)."
+      ],
+      "sources": [
+        {
+          "source": "CDC Sexually Transmitted Infections Treatment Guidelines 2021, Chlamydial Infections (last reviewed 22 Jul 2021, updated 25 Jan 2022)",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm",
+          "quote": "Pregnancy: recommended 'Azithromycin 1 g orally in a single dose'; alternative 'Amoxicillin 500 mg orally 3 times/day for 7 days'. Test of cure 'at approximately 4 weeks after therapy completion during pregnancy'. Infants and children <45 kg: erythromycin base or ethylsuccinate '50 mg/kg body weight/day orally divided into 4 doses daily for 14 days'; 'Data are limited regarding the effectiveness and optimal dose of azithromycin for treating chlamydial infection'; test of cure 'approximately 4 weeks after treatment is completed'. 'An association between oral erythromycin and azithromycin and infantile hypertrophic pyloric stenosis (IHPS)' reported; 'Infants treated with either of these antimicrobials should be followed for IHPS signs and symptoms.' Adults: 'Erythromycin is no longer recommended because of the frequency of gastrointestinal side effects.' Adult alternatives: azithromycin 1 g single dose or 'Levofloxacin 500 mg orally once daily for 7 days'. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "MSF Essential drugs, Erythromycin oral (no date on page)",
+          "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/erythromycin-oral-16683551.html",
+          "quote": "'Child: 30 to 50 mg/kg daily in divided doses'; 'Adult: 500 mg 4 times daily or 1 g 2 to 3 times daily'; diphtheria 'Child under 40 kg: 10 to 15 mg/kg (max. 500 mg) 4 times daily'; neonatal C. trachomatis conjunctivitis 'Neonate: 12.5 mg/kg 4 times daily' (14 days); 'max. 1.5 g daily for adult with severe renal impairment'; 'Pregnancy and breast-feeding: no contra-indication'. No chlamydia-specific child dose and no cap for this use. Opened by vetter A. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        }
+      ],
+      "disagreements": [
+        "CDC prints two child rows that overlap: under 45 kg = erythromycin; 8 years and over = azithromycin (no weight) or doxycycline. A child 8+ under 45 kg fits both; both kept (Vetter B 8a noted the same)."
+      ],
+      "status": "Provisional",
+      "alternative_doses": [],
+      "field_notes": [
+        "Single source (CDC; AAFP restates CDC and its opened quote did not include this row) -> Provisional.",
+        "min_age 1 month is a writer choice (neonatal section not opened); max_weight 45 from CDC '<45 kg'; max_age 17.99 writer choice.",
+        "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+        "Vetter A 8b 2026-12-23: CDC re-opened: '50 mg/kg body weight/day orally divided into 4 doses daily for 14 days' for <45 kg - match; 'The page gives no maximum dose'. Cap search: MSF EssDr opened - no cap for this use (only diphtheria <40 kg 'max. 500 mg' per dose). At 44 kg the calculator gives 550 mg 4 times a day; no printed cap -> GAP stays, no cap invented. Vetter B / lead: decide whether a cap from another use should be shown as max (not done: owner rule 'never a number not read for this use'). Still single source for the dose -> Provisional.",
+        "Vetter B 8b 2026-12-23: CDC re-opened: '50 mg/kg body weight/day orally divided into 4 doses daily for 14 days' for <45 kg; no mg maximum; neonatal ophthalmia and infant pneumonia rows (same mg/kg; azithromycin 20 mg/kg/day x3 days pneumonia) - match. MSF EssDr re-opened: no chlamydia child dose and no cap; diphtheria <40 kg 'max. 500 mg' per dose; renal 1.5 g/day - match. Cap decision: explicit GAP, no cap (no cap printed for this use on CDC or MSF; owner rule). MSF caps for other uses stay as labelled notes. Single source for the dose -> Provisional."
+      ],
+      "id": "erythromycin_chlamydia_child_under45kg",
+      "name": "Erythromycin",
+      "route": "oral",
+      "indication": "chlamydia (cervicitis; urethritis): infant or child under 45 kg",
+      "doses_per_day": [
+        4,
+        4
+      ]
+    },
+    {
+      "alternative_names": [
+        "Amoxil",
+        "amoxycillin"
+      ],
+      "dose_mg_per_kg": null,
+      "frequency": "3 times a day",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "min_age_years": null,
+      "max_age_years": null,
+      "min_weight_kg": null,
+      "max_weight_kg": null,
+      "newborn_ok": false,
+      "adult_dose_mg": 500,
+      "adult_dose": null,
+      "fixed_dose": "Pregnant: 500 mg by mouth 3 times a day for 7 days (CDC 2021 alternative regimen in pregnancy).",
+      "duration": "7 days (CDC)",
+      "strengths": [
+        "500 mg capsule (strength as in the regimen)"
+      ],
+      "contraindications": [
+        "Penicillin allergy (writer adaptation: standard class rule)."
+      ],
+      "warnings": [
+        "CDC recommended regimen in pregnancy is azithromycin 1 g by mouth single dose (azithromycin_chlamydia_adult); amoxicillin is the CDC alternative.",
+        "CDC lists amoxicillin as an alternative 'Because of concerns regarding chlamydia persistence after exposure to penicillin-class antibiotics' - seen in animal and in vitro studies (CDC; re-read by vetter A, fetch excerpt).",
+        "Test of cure 'at approximately 4 weeks after therapy completion during pregnancy' (CDC).",
+        "MSF CG pregnancy options (live azithromycin/doxycycline entries): azithromycin 1 g single dose, or erythromycin 1 g 2 times daily or 500 mg 4 times daily for 7 days. Doxycycline is not used in pregnancy.",
+        "Partner: treat the partner too (MSF CG wording in live chlamydia entries).",
+        "CDC: 'Doxycycline is contraindicated during the second and third trimesters of pregnancy because of risk for tooth discoloration'; erythromycin is no longer recommended (CDC 2021, pregnancy section) (vetter A addition)"
+      ],
+      "seek_help": [
+        "Lower belly pain with fever, or bleeding in pregnancy: get help (writer adaptation)."
+      ],
+      "sources": [
+        {
+          "source": "CDC Sexually Transmitted Infections Treatment Guidelines 2021, Chlamydial Infections (last reviewed 22 Jul 2021, updated 25 Jan 2022)",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm",
+          "quote": "Pregnancy: recommended 'Azithromycin 1 g orally in a single dose'; alternative 'Amoxicillin 500 mg orally 3 times/day for 7 days'. Test of cure 'at approximately 4 weeks after therapy completion during pregnancy'. Infants and children <45 kg: erythromycin base or ethylsuccinate '50 mg/kg body weight/day orally divided into 4 doses daily for 14 days'; 'Data are limited regarding the effectiveness and optimal dose of azithromycin for treating chlamydial infection'; test of cure 'approximately 4 weeks after treatment is completed'. 'An association between oral erythromycin and azithromycin and infantile hypertrophic pyloric stenosis (IHPS)' reported; 'Infants treated with either of these antimicrobials should be followed for IHPS signs and symptoms.' Adults: 'Erythromycin is no longer recommended because of the frequency of gastrointestinal side effects.' Adult alternatives: azithromycin 1 g single dose or 'Levofloxacin 500 mg orally once daily for 7 days'. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        }
+      ],
+      "disagreements": [],
+      "status": "Provisional",
+      "alternative_doses": [],
+      "field_notes": [
+        "Single source (CDC) -> Provisional.",
+        "CDC prints no age band for the pregnancy row; min_age null and pregnancy_only gate the entry (writer choice).",
+        "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+        "Vetter A 8b 2026-12-23: CDC re-opened: pregnancy alternative 'Amoxicillin 500 mg orally 3 times/day for 7 days' - match; reason sentence 'concerns regarding chlamydia persistence after exposure to penicillin-class antibiotics' (animal and in vitro studies). pregnancy_only true - checked. Single source -> Provisional.",
+        "Vetter B 8b 2026-12-23: CDC re-opened: 'Amoxicillin 500 mg orally 3 times/day for 7 days' (alternative), recommended azithromycin 1 g single dose, reason sentence 'Because of concerns regarding chlamydia persistence after exposure to penicillin-class antibiotics', test of cure ~4 weeks, doxycycline and erythromycin sentences - match. pregnancy_only true - correct. Single source -> Provisional."
+      ],
+      "id": "amoxicillin_chlamydia_pregnancy",
+      "name": "Amoxicillin",
+      "route": "oral",
+      "indication": "chlamydia in pregnancy (alternative when azithromycin cannot be used)",
+      "pregnancy_only": true
+    },
+    {
+      "alternative_names": [
+        "Duphalac",
+        "Lactugal"
+      ],
+      "dose_mg_per_kg": null,
+      "frequency": "daily",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "min_age_years": 15,
+      "max_age_years": null,
+      "min_weight_kg": null,
+      "max_weight_kg": null,
+      "newborn_ok": false,
+      "adult_dose_mg": null,
+      "adult_dose": null,
+      "fixed_dose": "Start 15-45 ml daily, then 15-30 ml daily to keep going (lactulose 10 g/15 ml; SmPC: adults and adolescents over 14).",
+      "duration": "As needed; see a doctor after more than 3 days without improvement (NHS).",
+      "strengths": [
+        "10 g/15 ml oral solution (sachet 15 ml)"
+      ],
+      "contraindications": [
+        "Galactosaemia (SmPC).",
+        "Gut blockage (obstruction or subocclusive syndrome), perforation or risk of it, acute inflammatory bowel disease, or belly pain of unknown cause (SmPC)."
+      ],
+      "warnings": [
+        "NHS: 'It can take 2 to 3 days to start working.' 'It's important to drink plenty of fluid when taking lactulose to avoid dehydration.'",
+        "Pregnancy: 'may be considered during pregnancy if necessary' (SmPC); 'You can take lactulose if you're pregnant, but it's best to speak to a pharmacist or doctor first' (NHS). Breastfeeding: can be used (SmPC, NHS).",
+        "Doses are in ml of lactulose solution with 10 g per 15 ml (SmPC sachet strength). Other bottle strengths: check the label (writer note).",
+        "NHS fluid wording (both sentences seen on the page by vetter B): 'drink plenty of fluid to stay hydrated – being hydrated also helps with constipation' and 'It's important to drink plenty of fluid when taking lactulose to avoid dehydration.' Vetter A's doubt resolved (vetter A addition)"
+      ],
+      "seek_help": [
+        "See a doctor if taken for more than 3 days with no improvement or getting worse (NHS).",
+        "Severe belly pain, swollen hard belly, vomiting, or no wind passed: possible blockage - do not give a laxative, get help (writer adaptation from SmPC contraindications)."
+      ],
+      "sources": [
+        {
+          "source": "Lactulose 10 g/15 ml oral solution sachets, Summary of Product Characteristics (marketing authorisation holder, section 7: Fresenius Kabi Austria GmbH, Graz; emc company listing: Esteve Pharmaceuticals; product text names 'Laevolac'; revision of text 05/2022), via emc medicines.org.uk - header re-checked by vetter B",
+          "url": "https://www.medicines.org.uk/emc/medicine/25597/spc",
+          "quote": "'One sachet (15 ml) contains 10 g lactulose'. Constipation: adults and adolescents over 14 starting dose '15-45 ml daily', maintenance '15-30 ml daily'; children aged 7-14 starting and maintenance '15 ml daily'; up to 6 years: 'For a precise dosing for infants, toddlers and children up to 6 years, lactulose is available in bottles' (no ml dose on this SmPC). Contraindications: hypersensitivity; 'Use in patients with galactosaemia'; acute inflammatory bowel disease, gastrointestinal obstruction or subocclusive syndromes, digestive perforation or risk of it, painful abdominal syndromes of undetermined cause. Pregnancy: 'may be considered during pregnancy if necessary'; breastfeeding: 'can be used during breastfeeding'. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 2,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "NHS, How and when to take lactulose (last reviewed 8 Sep 2026)",
+          "url": "https://www.nhs.uk/medicines/lactulose/how-and-when-to-take-lactulose/",
+          "quote": "No doses printed (follow doctor/pharmacist and leaflet). 'It can take 2 to 3 days to start working.' 'See a doctor for advice if you've taken lactulose for more than 3 days and your symptoms have not improved or have got worse.' 'It's important to drink plenty of fluid when taking lactulose to avoid dehydration.' 'You can take lactulose if you're pregnant, but it's best to speak to a pharmacist or doctor first.' 'You can take lactulose while breastfeeding.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        }
+      ],
+      "disagreements": [],
+      "status": "Provisional",
+      "alternative_doses": [],
+      "field_notes": [
+        "Dose read only on the SmPC (NHS prints no dose) -> Provisional.",
+        "SmPC says 'over 14' for the adult dose and '7-14' for the child dose; a 14-year-old fits both, so this entry starts at 15 and 14-year-olds get the lower child dose (writer boundary choice, stricter).",
+        "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+        "Vetter A 8b 2026-12-23: SmPC re-opened: sachet '15 ml contains 10 g lactulose'; adults and 'Adolescents over 14 years' start 15-45 ml, maintenance 15-30 ml; children 7-14 15 ml start and maintenance; up to 6 years no ml dose - match. MA holder label corrected. NHS re-opened: no dose; 2-3 days; see doctor after more than 3 days; pregnancy/breastfeeding - match. No pregnancy flag needed (SmPC 'may be considered during pregnancy if necessary'). Provisional.",
+        "Vetter B 8b 2026-12-23: SmPC re-opened: '15 ml contains 10 g lactulose'; adults and adolescents over 14 15-45 ml start, 15-30 ml maintenance; children 7-14 15 ml; under 7 'other dosage forms are available'; 4.3 and 4.6 - match. Header: product 'Lactulose 10 g / 15 ml oral solution sachets', MA holder Fresenius Kabi Austria GmbH (section 7), emc lists Esteve Pharmaceuticals as company - both labels explained. NHS re-opened - match. Provisional (dose single source)."
+      ],
+      "id": "lactulose_constipation_adult",
+      "name": "Lactulose",
+      "route": "oral",
+      "indication": "constipation: adult and adolescent 15 and over"
+    },
+    {
+      "alternative_names": [
+        "Duphalac",
+        "Lactugal"
+      ],
+      "dose_mg_per_kg": null,
+      "frequency": "daily",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "min_age_years": 7,
+      "max_age_years": 14.99,
+      "min_weight_kg": null,
+      "max_weight_kg": null,
+      "newborn_ok": false,
+      "adult_dose_mg": null,
+      "adult_dose": null,
+      "fixed_dose": "Child 7-14 years: 15 ml daily, start and maintenance (lactulose 10 g/15 ml; SmPC).",
+      "duration": "As needed; see a doctor after more than 3 days without improvement (NHS).",
+      "strengths": [
+        "10 g/15 ml oral solution (sachet 15 ml)"
+      ],
+      "contraindications": [
+        "Galactosaemia (SmPC).",
+        "Gut blockage (obstruction or subocclusive syndrome), perforation or risk of it, acute inflammatory bowel disease, or belly pain of unknown cause (SmPC)."
+      ],
+      "warnings": [
+        "NHS: 'It can take 2 to 3 days to start working.' 'It's important to drink plenty of fluid when taking lactulose to avoid dehydration.'",
+        "Pregnancy: 'may be considered during pregnancy if necessary' (SmPC); 'You can take lactulose if you're pregnant, but it's best to speak to a pharmacist or doctor first' (NHS). Breastfeeding: can be used (SmPC, NHS).",
+        "Doses are in ml of lactulose solution with 10 g per 15 ml (SmPC sachet strength). Other bottle strengths: check the label (writer note).",
+        "Under 7 years: the opened SmPC prints no ml dose ('lactulose is available in bottles' for precise dosing up to 6 years) - GAP.",
+        "NHS fluid wording (both sentences seen on the page by vetter B): 'drink plenty of fluid to stay hydrated – being hydrated also helps with constipation' and 'It's important to drink plenty of fluid when taking lactulose to avoid dehydration.' Vetter A's doubt resolved (vetter A addition)",
+        "SmPC indication: 'For children below 7 years, other dosage forms are available.' (vetter B 8b)"
+      ],
+      "seek_help": [
+        "See a doctor if taken for more than 3 days with no improvement or getting worse (NHS).",
+        "Severe belly pain, swollen hard belly, vomiting, or no wind passed: possible blockage - do not give a laxative, get help (writer adaptation from SmPC contraindications)."
+      ],
+      "sources": [
+        {
+          "source": "Lactulose 10 g/15 ml oral solution sachets, Summary of Product Characteristics (marketing authorisation holder, section 7: Fresenius Kabi Austria GmbH, Graz; emc company listing: Esteve Pharmaceuticals; product text names 'Laevolac'; revision of text 05/2022), via emc medicines.org.uk - header re-checked by vetter B",
+          "url": "https://www.medicines.org.uk/emc/medicine/25597/spc",
+          "quote": "'One sachet (15 ml) contains 10 g lactulose'. Constipation: adults and adolescents over 14 starting dose '15-45 ml daily', maintenance '15-30 ml daily'; children aged 7-14 starting and maintenance '15 ml daily'; up to 6 years: 'For a precise dosing for infants, toddlers and children up to 6 years, lactulose is available in bottles' (no ml dose on this SmPC). Contraindications: hypersensitivity; 'Use in patients with galactosaemia'; acute inflammatory bowel disease, gastrointestinal obstruction or subocclusive syndromes, digestive perforation or risk of it, painful abdominal syndromes of undetermined cause. Pregnancy: 'may be considered during pregnancy if necessary'; breastfeeding: 'can be used during breastfeeding'. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 2,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "NHS, How and when to take lactulose (last reviewed 8 Sep 2026)",
+          "url": "https://www.nhs.uk/medicines/lactulose/how-and-when-to-take-lactulose/",
+          "quote": "No doses printed (follow doctor/pharmacist and leaflet). 'It can take 2 to 3 days to start working.' 'See a doctor for advice if you've taken lactulose for more than 3 days and your symptoms have not improved or have got worse.' 'It's important to drink plenty of fluid when taking lactulose to avoid dehydration.' 'You can take lactulose if you're pregnant, but it's best to speak to a pharmacist or doctor first.' 'You can take lactulose while breastfeeding.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        }
+      ],
+      "disagreements": [],
+      "status": "Provisional",
+      "alternative_doses": [],
+      "field_notes": [
+        "Single source for the dose -> Provisional.",
+        "max_age 14.99 so 14-year-olds stay on the child dose (writer boundary choice).",
+        "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+        "Vetter A 8b 2026-12-23: SmPC re-opened: sachet '15 ml contains 10 g lactulose'; adults and 'Adolescents over 14 years' start 15-45 ml, maintenance 15-30 ml; children 7-14 15 ml start and maintenance; up to 6 years no ml dose - match. MA holder label corrected. NHS re-opened: no dose; 2-3 days; see doctor after more than 3 days; pregnancy/breastfeeding - match. No pregnancy flag needed (SmPC 'may be considered during pregnancy if necessary'). Provisional.",
+        "Vetter B 8b 2026-12-23: SmPC re-opened: '15 ml contains 10 g lactulose'; adults and adolescents over 14 15-45 ml start, 15-30 ml maintenance; children 7-14 15 ml; under 7 'other dosage forms are available'; 4.3 and 4.6 - match. Header: product 'Lactulose 10 g / 15 ml oral solution sachets', MA holder Fresenius Kabi Austria GmbH (section 7), emc lists Esteve Pharmaceuticals as company - both labels explained. NHS re-opened - match. Provisional (dose single source)."
+      ],
+      "id": "lactulose_constipation_child_7to14",
+      "name": "Lactulose",
+      "route": "oral",
+      "indication": "constipation: child 7 to 14 years"
+    },
+    {
+      "alternative_names": [
+        "sennosides",
+        "Senokot"
+      ],
+      "dose_mg_per_kg": null,
+      "frequency": "once a day at bedtime when required",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "min_age_years": 18,
+      "max_age_years": null,
+      "min_weight_kg": null,
+      "max_weight_kg": null,
+      "newborn_ok": false,
+      "adult_dose_mg": null,
+      "adult_dose": null,
+      "fixed_dose": "Adult: two 7.5 mg tablets at bedtime when required (Boots PIL).",
+      "duration": "Not more than 7 days (NHS) / one week (PIL) unless advised.",
+      "strengths": [
+        "7.5 mg tablet (sennoside B equivalent)"
+      ],
+      "contraindications": [
+        "Under 12: Boots PIL 'should not be used in children under 12 years old'; NHS 'only ... if it's prescribed by a doctor'.",
+        "Appendicitis (PIL); a blockage in the bowel that is not from constipation; bowel conditions such as IBS, diverticular disease or Crohn's disease; kidney or heart problems (NHS: senna 'may not be suitable if' these apply; also a previous allergic reaction or serious side effect from senna or another laxative).",
+        "Pregnancy: 'Do not take Boots Senna 7.5mg Tablets 12 Years Plus if you are pregnant or breast-feeding' (PIL). NHS: 'You can usually take senna if you're pregnant, but it's best to speak to a pharmacist or doctor.' Sources disagree - both shown.",
+        "Boots PIL 'do not take' list also includes (vetter A read): 'blockage or narrowing of the gastro-intestinal tract or bowel'; 'paralysis or lack of muscle tone in the bowel (atony)'; inflammatory bowel disease (Crohn's, ulcerative colitis); 'persistent or undiagnosed abdominal complaints e.g. pain, nausea or vomiting'",
+        "Boots PIL also: 'faecal impaction or rectal bleeding for which you don't know the cause, or blood in stools'; 'already taken a laxative and are still constipated'; 'sudden change in bowel habit that lasted for more than 2 weeks'; 'severe dehydration'"
+      ],
+      "warnings": [
+        "Not for more than 7 days unless advised (NHS); 'Not to be used for more than one week' (PIL). 'Usually it is sufficient to take this medicine up to two to three times a week' (PIL).",
+        "Works in around 8 to 12 hours; take in the evening before bed; start with the lowest dose (NHS).",
+        "Breastfeeding: NHS 'You can take senna while breastfeeding, if your baby is aged 1 month or older'; PIL says do not take while breast-feeding. Both shown.",
+        "Tablet strength: 7.5 mg hydroxyanthracene glycosides calculated as sennoside B (Boots PIL). Other products: check the label (writer note).",
+        "PIL on pregnancy and breast-feeding: 'there is no evidence that it is safe to do so'. PIL: 'talk to a doctor if you do not feel better or if you feel worse after 3 days', or 'if there is no bowel movement within 3 days of use' (vetter A addition) [the 'no bowel movement' clause was not in vetter B's read of the PIL; the 'after 3 days' sentence was: 'You must talk to a doctor if you do not feel better or if you feel worse after 3 days.']",
+        "NHS on pregnancy: pharmacist or doctor 'may suggest making changes to your diet or lifestyle, or trying a different type of laxative first.' NHS: see a doctor 'if you've taken senna for 3 days and your symptoms have not improved or have got worse' (vetter B 8b)"
+      ],
+      "seek_help": [
+        "See a doctor after 3 days without improvement (NHS).",
+        "Severe belly pain, vomiting, or a swollen hard belly: possible blockage or appendicitis - no laxative, get help (writer adaptation)."
+      ],
+      "sources": [
+        {
+          "source": "Boots Senna 7.5mg Tablets 12 Years Plus, patient information leaflet (revised Feb 2024), via emc medicines.org.uk",
+          "url": "https://www.medicines.org.uk/emc/product/15907/pil",
+          "quote": "Each tablet 'corresponding to 7.5 mg hydroxyanthracene glycosides, calculated as Sennoside B'. Adults: 'Take two tablets at bedtime when required.' 'Children over 12 years: One tablet at bedtime when required.' 'This medicine should not be used in children under 12 years old.' 'Not to be used for more than one week.' 'Usually it is sufficient to take this medicine up to two to three times a week.' Do not take if allergic, under 12, or 'If you have appendicitis'. 'Do not take Boots Senna 7.5mg Tablets 12 Years Plus if you are pregnant or breast-feeding'. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 2,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "NHS, How and when to take senna + Who can and cannot take senna (both last reviewed 24 Sep 2026)",
+          "url": "https://www.nhs.uk/medicines/senna/how-and-when-to-take-senna/",
+          "quote": "No doses printed (leaflet/emc/pharmacist). Once a day, usually in the evening before bed; works in around 8 to 12 hours; start with the lowest dose. 'Do not take senna for more than 7 days unless a doctor or pharmacist has advised you to.' See a doctor after 3 days without improvement. 'Most adults and children aged 12 years and over can take senna.' 'Children younger than 12 years can only have senna if it's prescribed by a doctor.' Not suitable: past allergic reaction or serious side effect from senna or another laxative; 'a bowel condition such as irritable bowel syndrome, diverticular disease or Crohn's disease'; 'a blockage in your bowel that is not from constipation'; 'kidney or heart problems'. 'You can usually take senna if you're pregnant, but it's best to speak to a pharmacist or doctor.' 'You can take senna while breastfeeding, if your baby is aged 1 month or older.' (Second page: https://www.nhs.uk/medicines/senna/who-can-and-cannot-take-senna/) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "NHS, Who can and cannot take senna (last reviewed 24 Sep 2026)",
+          "url": "https://www.nhs.uk/medicines/senna/who-can-and-cannot-take-senna/",
+          "quote": "'Most adults and children aged 12 years and over can take senna.' 'Children younger than 12 years can only have senna if it's prescribed by a doctor.' May not be suitable if: previous allergic reaction or serious side effect from senna or another laxative; IBS, diverticular disease, Crohn's disease, or a bowel blockage that isn't from constipation; kidney or heart problems. Opened by vetter A. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        }
+      ],
+      "disagreements": [
+        "Pregnancy and breastfeeding: Boots PIL says do not take; NHS says usually can (pregnancy, speak to a pharmacist/doctor first) and can while breastfeeding a baby 1 month or older. Different publishers, same use; both kept, PIL is the stricter."
+      ],
+      "status": "Provisional",
+      "alternative_doses": [],
+      "field_notes": [
+        "Dose read only on the Boots PIL (NHS prints no dose) -> Provisional.",
+        "avoid_in_pregnancy set because the PIL says do not take in pregnancy; NHS disagrees (both kept).",
+        "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+        "Vetter A 8b 2026-12-23: Boots PIL re-opened: 'Adults and the elderly: Take two tablets at bedtime when required.' 'Children over 12 years: One tablet at bedtime when required.' 'Not to be used for more than one week.' - match; missing 'do not take' items added. NHS how-and-when and who-can pages opened (who-can URL from a search today). avoid_in_pregnancy true - checked. Dose single source (PIL) -> Provisional.",
+        "Vetter B 8b 2026-12-23: Boots PIL re-opened: 7.5 mg sennoside B; adults two tablets at bedtime; children over 12 one tablet; not under 12; not more than one week; 2-3 times a week; do-not-take list (incl. pregnancy/breastfeeding, severe dehydration) - match. NHS how-and-when and who-can re-opened - match (7 days, 8-12 hours, 12 and over). avoid_in_pregnancy true - correct (PIL stricter, NHS kept). Provisional."
+      ],
+      "id": "senna_constipation_adult",
+      "name": "Senna",
+      "route": "oral",
+      "indication": "constipation: adult",
+      "avoid_in_pregnancy": true
+    },
+    {
+      "alternative_names": [
+        "sennosides",
+        "Senokot"
+      ],
+      "dose_mg_per_kg": null,
+      "frequency": "once a day at bedtime when required",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "min_age_years": 12,
+      "max_age_years": 17.99,
+      "min_weight_kg": null,
+      "max_weight_kg": null,
+      "newborn_ok": false,
+      "adult_dose_mg": null,
+      "adult_dose": null,
+      "fixed_dose": "Child 12 years and over: one 7.5 mg tablet at bedtime when required (Boots PIL 'Children over 12 years').",
+      "duration": "Not more than 7 days (NHS) / one week (PIL) unless advised.",
+      "strengths": [
+        "7.5 mg tablet (sennoside B equivalent)"
+      ],
+      "contraindications": [
+        "Under 12: Boots PIL 'should not be used in children under 12 years old'; NHS 'only ... if it's prescribed by a doctor'.",
+        "Appendicitis (PIL); a blockage in the bowel that is not from constipation; bowel conditions such as IBS, diverticular disease or Crohn's disease; kidney or heart problems (NHS: senna 'may not be suitable if' these apply; also a previous allergic reaction or serious side effect from senna or another laxative).",
+        "Pregnancy: 'Do not take Boots Senna 7.5mg Tablets 12 Years Plus if you are pregnant or breast-feeding' (PIL). NHS: 'You can usually take senna if you're pregnant, but it's best to speak to a pharmacist or doctor.' Sources disagree - both shown.",
+        "Boots PIL 'do not take' list also includes (vetter A read): 'blockage or narrowing of the gastro-intestinal tract or bowel'; 'paralysis or lack of muscle tone in the bowel (atony)'; inflammatory bowel disease (Crohn's, ulcerative colitis); 'persistent or undiagnosed abdominal complaints e.g. pain, nausea or vomiting'",
+        "Boots PIL also: 'faecal impaction or rectal bleeding for which you don't know the cause, or blood in stools'; 'already taken a laxative and are still constipated'; 'sudden change in bowel habit that lasted for more than 2 weeks'; 'severe dehydration'"
+      ],
+      "warnings": [
+        "Not for more than 7 days unless advised (NHS); 'Not to be used for more than one week' (PIL). 'Usually it is sufficient to take this medicine up to two to three times a week' (PIL).",
+        "Works in around 8 to 12 hours; take in the evening before bed; start with the lowest dose (NHS).",
+        "Breastfeeding: NHS 'You can take senna while breastfeeding, if your baby is aged 1 month or older'; PIL says do not take while breast-feeding. Both shown.",
+        "Tablet strength: 7.5 mg hydroxyanthracene glycosides calculated as sennoside B (Boots PIL). Other products: check the label (writer note).",
+        "Under 12: no dose; NHS says only if prescribed by a doctor (GAP).",
+        "PIL on pregnancy and breast-feeding: 'there is no evidence that it is safe to do so'. PIL: 'talk to a doctor if you do not feel better or if you feel worse after 3 days', or 'if there is no bowel movement within 3 days of use' (vetter A addition) [the 'no bowel movement' clause was not in vetter B's read of the PIL; the 'after 3 days' sentence was: 'You must talk to a doctor if you do not feel better or if you feel worse after 3 days.']",
+        "NHS on pregnancy: pharmacist or doctor 'may suggest making changes to your diet or lifestyle, or trying a different type of laxative first.' NHS: see a doctor 'if you've taken senna for 3 days and your symptoms have not improved or have got worse' (vetter B 8b)"
+      ],
+      "seek_help": [
+        "See a doctor after 3 days without improvement (NHS).",
+        "Severe belly pain, vomiting, or a swollen hard belly: possible blockage or appendicitis - no laxative, get help (writer adaptation)."
+      ],
+      "sources": [
+        {
+          "source": "Boots Senna 7.5mg Tablets 12 Years Plus, patient information leaflet (revised Feb 2024), via emc medicines.org.uk",
+          "url": "https://www.medicines.org.uk/emc/product/15907/pil",
+          "quote": "Each tablet 'corresponding to 7.5 mg hydroxyanthracene glycosides, calculated as Sennoside B'. Adults: 'Take two tablets at bedtime when required.' 'Children over 12 years: One tablet at bedtime when required.' 'This medicine should not be used in children under 12 years old.' 'Not to be used for more than one week.' 'Usually it is sufficient to take this medicine up to two to three times a week.' Do not take if allergic, under 12, or 'If you have appendicitis'. 'Do not take Boots Senna 7.5mg Tablets 12 Years Plus if you are pregnant or breast-feeding'. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 2,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "NHS, How and when to take senna + Who can and cannot take senna (both last reviewed 24 Sep 2026)",
+          "url": "https://www.nhs.uk/medicines/senna/how-and-when-to-take-senna/",
+          "quote": "No doses printed (leaflet/emc/pharmacist). Once a day, usually in the evening before bed; works in around 8 to 12 hours; start with the lowest dose. 'Do not take senna for more than 7 days unless a doctor or pharmacist has advised you to.' See a doctor after 3 days without improvement. 'Most adults and children aged 12 years and over can take senna.' 'Children younger than 12 years can only have senna if it's prescribed by a doctor.' Not suitable: past allergic reaction or serious side effect from senna or another laxative; 'a bowel condition such as irritable bowel syndrome, diverticular disease or Crohn's disease'; 'a blockage in your bowel that is not from constipation'; 'kidney or heart problems'. 'You can usually take senna if you're pregnant, but it's best to speak to a pharmacist or doctor.' 'You can take senna while breastfeeding, if your baby is aged 1 month or older.' (Second page: https://www.nhs.uk/medicines/senna/who-can-and-cannot-take-senna/) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "NHS, Who can and cannot take senna (last reviewed 24 Sep 2026)",
+          "url": "https://www.nhs.uk/medicines/senna/who-can-and-cannot-take-senna/",
+          "quote": "'Most adults and children aged 12 years and over can take senna.' 'Children younger than 12 years can only have senna if it's prescribed by a doctor.' May not be suitable if: previous allergic reaction or serious side effect from senna or another laxative; IBS, diverticular disease, Crohn's disease, or a bowel blockage that isn't from constipation; kidney or heart problems. Opened by vetter A. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        }
+      ],
+      "disagreements": [
+        "Pregnancy and breastfeeding: Boots PIL says do not take; NHS says usually can (pregnancy, speak to a pharmacist/doctor first) and can while breastfeeding a baby 1 month or older. Different publishers, same use; both kept, PIL is the stricter."
+      ],
+      "status": "Provisional",
+      "alternative_doses": [],
+      "field_notes": [
+        "Single source for the dose -> Provisional.",
+        "PIL says 'over 12' for the dose and 'under 12' must not; 12-year-olds are included (writer boundary choice; NHS '12 years and over').",
+        "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+        "Vetter A 8b 2026-12-23: Boots PIL re-opened: 'Adults and the elderly: Take two tablets at bedtime when required.' 'Children over 12 years: One tablet at bedtime when required.' 'Not to be used for more than one week.' - match; missing 'do not take' items added. NHS how-and-when and who-can pages opened (who-can URL from a search today). avoid_in_pregnancy true - checked. Dose single source (PIL) -> Provisional.",
+        "Vetter A 8b 2026-12-23: min_age 12: NHS 'children aged 12 years and over can take senna'; PIL 'Children over 12 years' (a 12-year-old: NHS yes, PIL wording 'over 12'; both kept, vetter A note).",
+        "Vetter B 8b 2026-12-23: Boots PIL re-opened: 7.5 mg sennoside B; adults two tablets at bedtime; children over 12 one tablet; not under 12; not more than one week; 2-3 times a week; do-not-take list (incl. pregnancy/breastfeeding, severe dehydration) - match. NHS how-and-when and who-can re-opened - match (7 days, 8-12 hours, 12 and over). avoid_in_pregnancy true - correct (PIL stricter, NHS kept). Provisional."
+      ],
+      "id": "senna_constipation_child_12to17",
+      "name": "Senna",
+      "route": "oral",
+      "indication": "constipation: child 12 to 17 years",
+      "avoid_in_pregnancy": true
+    },
+    {
+      "alternative_names": [
+        "Cyklokapron",
+        "Evana",
+        "TXA"
+      ],
+      "dose_mg_per_kg": null,
+      "frequency": "3 times a day",
+      "max_single_dose_mg": null,
+      "max_daily_mg": 4000,
+      "max_daily_mg_per_kg": null,
+      "min_age_years": 18,
+      "max_age_years": null,
+      "min_weight_kg": null,
+      "max_weight_kg": null,
+      "newborn_ok": false,
+      "adult_dose_mg": 1000,
+      "adult_dose": null,
+      "fixed_dose": "Adult women: 1 g (two 500 mg tablets) 3 times a day for up to 4 days, starting with the period; if bleeding is not reduced an extra 1 g (2 tablets) at night; no more than 8 tablets (4 g) a day (Evana PIL). NHS general adult dose (printed for all uses, not only heavy periods): 'For adults the usual dose is 2 or 3 tablets, taken 3 times a day'; 'Most people ... take 2 tablets (1,000mg), 3 times a day'; if not controlling bleeding the doctor may advise 2 tablets 4 times a day; heavy periods 'for 4 days'. PIL: when bleeding eases reduce to 2 tablets twice a day.",
+      "duration": "Up to 4 days per period (PIL; NHS 'usually ... for 4 days')",
+      "strengths": [
+        "500 mg tablet"
+      ],
+      "contraindications": [
+        "Pregnancy: 'Do not take Evana Heavy Period Relief if you are pregnant as it may cause problems for your unborn baby' (PIL).",
+        "Past or family history of blood clots (leg or lungs); kidney problems; fits or seizures; taking the contraceptive pill; irregular periods (PIL).",
+        "PIL also: allergy to tranexamic acid; taking warfarin or other medicines to prevent clots; DIC; blood in the urine; periods that are not heavy (vetter A read)"
+      ],
+      "warnings": [
+        "Not for children and adolescents under 18 (PIL, over-the-counter product); NHS: for children 'the doctor will use your child's weight or age to work out the right dose' (no dose printed - GAP for heavy periods in girls under 18).",
+        "PIL: 'not for use in the elderly'; over 45 talk to a pharmacist or doctor first. Breastfeeding: ask a pharmacist or doctor (PIL).",
+        "Live tranexamic acid entries (IV, bleeding after birth and trauma) are different uses.",
+        "'start with the period' is a writer adaptation (not on the opened pages).",
+        "NHS: 'Doses are usually lower for people with kidney problems' (the PIL says do not take with kidney problems). PIL: 'Do not take Evana Heavy Period Relief for more than 4 days during each of your periods.' NHS page 'Next review due: 9 March 2026' (overdue when read) (vetter B 8b)"
+      ],
+      "seek_help": [
+        "Bleeding not reduced after 3 periods in a row, or no better or worse after 4 days (PIL).",
+        "Bleeding between periods, after sex or after the menopause, or soaking a pad every hour: get checked (writer adaptation)."
+      ],
+      "sources": [
+        {
+          "source": "Evana Heavy Period Relief 500 mg tablets (tranexamic acid), patient information leaflet (revised Apr 2026), via emc medicines.org.uk",
+          "url": "https://medicines.org.uk/emc/product/15636/pil",
+          "quote": "'The recommended dose is two tablets taken 3 times a day' for 'up to 4 days'; if bleeding is not reduced 'an extra 2 tablets at night'; 'Do not take more than 8 tablets per day.' 'Do not give to children and adolescents under 18 years of age.' 'not for use in the elderly'; over 45 talk to a pharmacist or doctor first. See a doctor if 'your bleeding has not been reduced ... after using it for 3 periods in a row' or 'if you do not feel better or if you feel worse after 4 days'. Do not take if: 'you have or have ever had a blood clot, for example in your leg or lungs'; family history of blood clots; 'you have kidney problems'; 'you have fits or seizures'; 'you are taking oral contraceptives (\"the pill\")'; 'your periods are irregular'; pregnant. 'Do not take Evana Heavy Period Relief if you are pregnant as it may cause problems for your unborn baby.' Breastfeeding: ask a pharmacist or doctor. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 2,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "NHS, How and when to take tranexamic acid (last reviewed 9 Mar 2023; next review was due 9 Mar 2026)",
+          "url": "https://www.nhs.uk/medicines/tranexamic-acid/how-and-when-to-take-tranexamic-acid",
+          "quote": "'Tranexamic acid comes as 500mg tablets.' '2 or 3 tablets, taken 3 times a day'; 'You'll usually take this medicine for 4 days for heavy periods.' 'If this is not working well enough to control your bleeding, your doctor may tell you to take 2 tablets 4 times day.' Children: 'the doctor will use your child's weight or age to work out the right dose.' (Fetch summary says the page does not tie the 2-3 tablet dose to heavy periods in the same sentence.) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        }
+      ],
+      "disagreements": [
+        "Dose: Evana PIL (heavy-period product, over the counter) 1 g 3 times a day, + 1 g at night if not reduced, 'Do not take more than 8 tablets per day' (4 g). NHS prints a general adult dose for all uses, not tied to heavy periods: 2 or 3 tablets (1 g to 1.5 g) 3 times a day - up to 4.5 g a day (writer/vetter arithmetic), above the PIL 4 g cap - or 1 g 4 times a day on doctor's advice; only the 4-day duration is tied to heavy periods. Different scope (vetter A: the drafter's 'same use' was wrong); max_daily_mg 4000 follows the PIL. Both kept."
+      ],
+      "status": "Provisional",
+      "alternative_doses": [],
+      "field_notes": [
+        "1 g 3 times a day appears in both, but the NHS fetch summary says its dose sentence is not tied to heavy periods; NHS page review date has passed (due 9 Mar 2026) -> Provisional.",
+        "max_daily_mg 4000 and 1 g / 1.5 g are writer arithmetic from '8 tablets', '2 or 3 tablets' x 500 mg.",
+        "min_age 18 from the PIL (over-the-counter limit).",
+        "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+        "Vetter A 8b 2026-12-23: PIL re-opened: 'two tablets taken 3 times a day', extra 2 tablets at night, 'Do not take more than 8 tablets per day', not more than 4 days per period, under 18 and pregnancy 'Do not', 'not for use in the elderly', over 45 talk first, 3 periods in a row - match; reduce to 2 twice a day and missing contraindications added. NHS re-opened: dose sentence sits under 'Dosage' for adults generally; heavy periods tied only to duration - disagreement relabelled. avoid_in_pregnancy checked. Dose single source for heavy periods (PIL) -> Provisional.",
+        "Vetter B 8b 2026-12-23: Evana PIL re-opened: 'two tablets taken 3 times a day ... for up to 4 days', 'extra 2 tablets at night', 'Do not take more than 8 tablets per day', reduce e.g. to 2 tablets twice a day, under 18, elderly, over 45, do-not-take list, pregnancy - match. NHS re-opened: dose sentences under 'Dosage' and 'Changes to your dose' are not tied to periods; only 'for 4 days for heavy periods' is - vetter A's relabel confirmed. Heavy-period dose single source (PIL) -> Provisional (open item resolved: stays Provisional). avoid_in_pregnancy true - correct."
+      ],
+      "id": "tranexamic_acid_heavy_periods",
+      "name": "Tranexamic acid",
+      "route": "oral",
+      "indication": "heavy periods (heavy menstrual bleeding): women 18 and over",
+      "avoid_in_pregnancy": true
+    },
+    {
+      "alternative_names": [
+        "Prozac"
+      ],
+      "dose_mg_per_kg": null,
+      "frequency": "once a day",
+      "max_single_dose_mg": null,
+      "max_daily_mg": 60,
+      "max_daily_mg_per_kg": null,
+      "min_age_years": 18,
+      "max_age_years": null,
+      "min_weight_kg": null,
+      "max_weight_kg": null,
+      "newborn_ok": false,
+      "adult_dose_mg": 20,
+      "adult_dose": null,
+      "fixed_dose": "Adult: 20 mg once a day. SmPC: start 20 mg daily, review at 3-4 weeks, increase gradually if needed to a maximum of 60 mg a day. mhGAP: start 10 mg daily for one week then 20 mg daily; if no response in 6 weeks increase to 40 mg (maximum 80 mg). Older or medically ill adults: mhGAP start 10 mg then 20 mg (maximum 40 mg); SmPC generally not over 40 mg (maximum 60 mg).",
+      "duration": "At least 6 months (SmPC); at least 9-12 months after symptoms resolve (mhGAP); 'several months, or longer' (NHS).",
+      "strengths": [
+        "20 mg capsule",
+        "20 mg dispersible tablet"
+      ],
+      "contraindications": [
+        "Taking an irreversible MAOI antidepressant (e.g. iproniazid) (SmPC).",
+        "Metoprolol used for heart failure (SmPC).",
+        "Pregnancy: mhGAP 'Avoid antidepressants, if possible' (read by vetter B); 'if no response to psychosocial help, consider the lowest effective dose' was read by the drafter/vetter A only. SmPC 4.6: 'Fluoxetine should not be used during pregnancy unless the clinical condition of the woman requires treatment'. SmPC: first-trimester heart defects about 2 in 100 vs 1 in 100; late pregnancy lung problem in the newborn (PPHN) about 5 per 1,000 vs 1 to 2 per 1,000; use only if needed.",
+        "Hypersensitivity to fluoxetine or an excipient (SmPC 4.3)."
+      ],
+      "warnings": [
+        "Suicidal thoughts can increase early in treatment, especially under 25 (SmPC); check often in the first weeks and after dose changes. mhGAP: adolescents return weekly for the first 4 weeks.",
+        "Do not stop suddenly (NHS; SmPC 'Abrupt discontinuation should be avoided'). Taper: over at least 1 to 2 weeks (SmPC); over a minimum of 4 weeks (mhGAP); 'gradually over several weeks or months' (NHS) - all shown; the longer taper is the cautious one.",
+        "Bleeding risk with aspirin, NSAIDs (ibuprofen) or warfarin (mhGAP 'Avoid combination with warfarin'; SmPC). Low sodium (confusion, fits) can occur, more with diuretics (SmPC, mhGAP).",
+        "Seizures (SmPC 4.4, read by vetter B): 'Fluoxetine should be avoided in patients with unstable seizure disorders/epilepsy'; 'patients with controlled epilepsy should be carefully monitored'; 'Treatment should be discontinued in any patient who develops seizures or where there is an increase in seizure frequency.' mhGAP: 'Caution in persons with history of seizure.' Serotonin syndrome or NMS-like events: 'treatment with fluoxetine should be discontinued' and 'supportive symptomatic treatment should be initiated' (SmPC); the symptom list (agitation, fever, stiffness, shaking) is writer adaptation.",
+        "Breastfeeding: mhGAP 'avoid long acting antidepressant medication such as fluoxetine'; SmPC: consider stopping breastfeeding or use the lowest effective dose.",
+        "Tamoxifen (SmPC, read by vetter B): 'fluoxetine should whenever possible be avoided during tamoxifen treatment' (4.4); 4.5 same. mhGAP: use with caution with tamoxifen, codeine and tramadol (fluoxetine reduces their effect); may raise levels of tricyclics, antipsychotics and beta-blockers.",
+        "Takes a few weeks to work (NHS). Live amitriptyline_depression is another medicine for the same illness.",
+        "Liver disease: lower or less frequent dose, e.g. 20 mg every second day (SmPC).",
+        "SmPC 4.5 'combinations requiring caution' (closer monitoring): lithium, tramadol, triptans, tryptophan, buprenorphine, selegiline, St John's Wort; linezolid and methylene blue carry serotonin syndrome risk. Oral anticoagulants: monitoring and more frequent INR checks. Diabetes: 'Hypoglycaemia has occurred during therapy with fluoxetine' and hyperglycaemia after stopping - insulin or tablet doses may need adjusting. Low sodium risk higher with diuretics, desmopressin, carbamazepine, oxcarbazepine (vetter B 8b)"
+      ],
+      "seek_help": [
+        "Thoughts of suicide or self-harm, or a plan: urgent help; do not leave the person alone (writer adaptation; see mental health cards).",
+        "Agitation, fever, rigidity or shaking after starting or raising the dose: possible serotonin syndrome - stop and get help (SmPC)."
+      ],
+      "sources": [
+        {
+          "source": "Fluoxetine 20mg Capsules, hard, Summary of Product Characteristics (Morningside Healthcare; revision 23/07/2024), via emc medicines.org.uk",
+          "url": "https://www.medicines.org.uk/emc/product/100982/smpc",
+          "quote": "Adults, major depressive episodes: start 20 mg daily; review within 3 to 4 weeks; if insufficient, increase gradually to a maximum of 60 mg; treat at least 6 months. Children and adolescents 8 years and over (moderate to severe depression): start 10 mg under specialist supervision; after 1 to 2 weeks may go to 20 mg/day; experience above 20 mg/day minimal. Elderly: daily dose should generally not exceed 40 mg; maximum 60 mg/day. Hepatic impairment: lower or less frequent dose, e.g. 20 mg every second day. Stopping: avoid abrupt stopping; taper over at least 1 to 2 weeks. Contraindications: irreversible non-selective MAOIs (e.g. iproniazid); metoprolol used in cardiac failure. Tamoxifen: co-administration should whenever possible be avoided. Suicidality risk under 25; serotonin syndrome; seizures; bleeding with anticoagulants, aspirin, NSAIDs; hyponatraemia (4.5/4.8). Pregnancy: first-trimester cardiovascular defects about 2 in 100 vs 1 in 100; late pregnancy PPHN about 5 per 1,000 vs 1 to 2 per 1,000; use only if needed. Breastfeeding: passes into milk; consider stopping breastfeeding or lowest effective dose. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+          "tier": 2,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "WHO mhGAP Intervention Guide version 2.0 (2016), Depression module, Table 1 p. 29 and pp. 28, 31 (WHO Regional Office for Africa copy on afro.who.int)",
+          "url": "https://www.afro.who.int/sites/default/files/2017-06/9789241549790-eng.pdf",
+          "quote": "Fluoxetine: 'Start 10 mg daily for one week then 20 mg daily. If no response in 6 weeks, increase to 40 mg (maximum 80 mg).' Elderly/medically ill: 'Start 10 mg daily, then increase to 20 mg (maximum 40 mg).' 'preferred choice'. Adolescents: 'Start 10 mg daily. Increase to 20 mg daily if no response in 6 weeks (maximum 40 mg).' Side effects: 'Sedation, insomnia, headache, dizziness, gastrointestinal disturbances, changes in appetite, and sexual dysfunction'; serious: 'bleeding abnormalities in those who use aspirin or other non-steroidal anti-inflammatory drugs, low sodium levels'. Caution 'persons with history of seizure'; 'Avoid combination with warfarin (may increase bleeding risk)'. p. 28: 'If the woman is breastfeeding, avoid long acting antidepressant medication such as fluoxetine'; pregnancy: avoid antidepressants if possible, if no response to psychosocial interventions consider the lowest effective dose; adolescents return weekly for the first 4 weeks to monitor suicidal thoughts. Continue 'at least 9-12 months after the resolution of symptoms'. p. 31: 'Taper the dose of medication gradually, over a minimum of 4 weeks.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "NHS, How and when to take fluoxetine (last reviewed 1 Jun 2026)",
+          "url": "https://www.nhs.uk/medicines/fluoxetine-prozac/how-and-when-to-take-fluoxetine",
+          "quote": "No doses printed. 'You usually take fluoxetine once a day.' Doctor 'may prescribe a lower dose to start with and then increase it after 3 or 4 weeks.' 'It can take a few weeks before your symptoms start to improve.' Depression: 'you'll probably need to keep taking it for several months, or longer.' 'But do not suddenly stop taking it because it may cause withdrawal symptoms.' Doctor 'will gradually reduce your dose over several weeks or months.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        }
+      ],
+      "disagreements": [
+        "Start: SmPC 20 mg; mhGAP 10 mg for one week then 20 mg. Maximum: SmPC 60 mg/day; mhGAP 80 mg. Same use; the SmPC 60 mg is the stricter maximum and is used as max_daily_mg; mhGAP 80 mg kept as an alternative.",
+        "Older adults: mhGAP maximum 40 mg; SmPC generally not over 40 mg but maximum 60 mg. Both shown (the calculator has no older-adult band)."
+      ],
+      "status": "Provisional",
+      "alternative_doses": [
+        {
+          "label": "WHO mhGAP schedule",
+          "when": "adult depression (mhGAP, non-specialist care)",
+          "dose_mg_per_kg": null,
+          "frequency": "once a day",
+          "max_single_dose_mg": null,
+          "max_daily_mg": 80,
+          "max_daily_mg_per_kg": null,
+          "duration": null,
+          "fixed_dose": "10 mg daily for one week, then 20 mg daily; 40 mg if no response in 6 weeks; maximum 80 mg (mhGAP).",
+          "source_url": "https://www.afro.who.int/sites/default/files/2017-06/9789241549790-eng.pdf",
+          "quote": "'Start 10 mg daily for one week then 20 mg daily. If no response in 6 weeks, increase to 40 mg (maximum 80 mg).'",
+          "min_age_years": 18,
+          "max_age_years": null,
+          "min_weight_kg": null,
+          "max_weight_kg": null,
+          "covers_outside_main": false
+        }
+      ],
+      "field_notes": [
+        "20 mg daily is in both SmPC and mhGAP, but start and maximum differ -> Provisional.",
+        "SmPC read was a fetch-tool paraphrase; vetters re-open.",
+        "avoid_in_pregnancy set because mhGAP says avoid antidepressants in pregnancy if possible.",
+        "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+        "Vetter A 8b 2026-12-23: SmPC re-opened twice (exact fragments): 'The recommended dose is 20 mg daily'; 'Dosage should be reviewed and adjusted if necessary within 3 to 4 weeks of initiation of therapy'; maximum 60 mg; 'at least 6 months'; elderly 'the daily dose should generally not exceed 40mg', max 60; liver 20 mg every second day; under 25 suicidality; 4.3 and 4.6 figures - match. The fetch tool refused full verbatim text (125-character limit); fragments only. mhGAP Table 1 re-read (paraphrase): adult 10 mg one week, 20 mg, 40 mg at 6 weeks, max 80; elderly max 40 - match. NHS: no mg doses; raise after 3 or 4 weeks; 'several months, or longer' - match. avoid_in_pregnancy checked. Provisional.",
+        "Vetter B 8b 2026-12-23: SmPC re-opened twice: 4.2 doses (adult 20 mg, max 60; 8+ start 10 mg, 'After one to two weeks, the dose may be increased to 20 mg/day', 'greater than 20 mg is minimal', 9 weeks; elderly 'generally not exceed 40mg', max 60; hepatic 20 mg every second day; taper at least 1-2 weeks), 4.3, 4.4 seizures/tamoxifen/suicidality 'less than 25 years old', 4.5, 4.6 ('2/100' vs '1/100'; PPHN '5 cases per 1000' vs '1 to 2') - match; vetter A's [unverified] marks resolved. mhGAP re-opened: adult, elderly, adolescent lines, 'ADOLESCENTS 12 YEARS OF AGE OR OLDER', cautions, interactions, breastfeeding, 9-12 months, 4-week taper, weekly review - match. NHS fluoxetine page NOT re-opened by vetter B (fetch budget); its claims carry no numbers except '3 or 4 weeks' and rest on drafter + vetter A reads. avoid_in_pregnancy true - correct. Provisional (SmPC vs mhGAP disagree on start/maximum)."
+      ],
+      "id": "fluoxetine_depression_adult",
+      "name": "Fluoxetine",
+      "route": "oral",
+      "indication": "depression (moderate to severe): adult",
+      "avoid_in_pregnancy": true
+    },
+    {
+      "alternative_names": [
+        "Prozac"
+      ],
+      "dose_mg_per_kg": null,
+      "frequency": "once a day",
+      "max_single_dose_mg": null,
+      "max_daily_mg": 20,
+      "max_daily_mg_per_kg": null,
+      "min_age_years": 8,
+      "max_age_years": 17.99,
+      "min_weight_kg": null,
+      "max_weight_kg": null,
+      "newborn_ok": false,
+      "adult_dose_mg": null,
+      "adult_dose": null,
+      "fixed_dose": "Child or adolescent: start 10 mg once a day. SmPC (8 years and over, under specialist supervision): after 1 to 2 weeks may increase to 20 mg a day; experience above 20 mg a day is minimal. mhGAP (adolescents): start 10 mg daily, increase to 20 mg daily if no response in 6 weeks (maximum 40 mg).",
+      "duration": "At least 6 months (SmPC, adult wording); at least 9-12 months after symptoms resolve (mhGAP).",
+      "strengths": [
+        "20 mg capsule",
+        "20 mg dispersible tablet (can give 10 mg as half a dispersible tablet - writer note, not read)"
+      ],
+      "contraindications": [
+        "Taking an irreversible MAOI antidepressant (e.g. iproniazid) (SmPC).",
+        "Metoprolol used for heart failure (SmPC).",
+        "Pregnancy: mhGAP 'Avoid antidepressants, if possible' (read by vetter B); 'if no response to psychosocial help, consider the lowest effective dose' was read by the drafter/vetter A only. SmPC 4.6: 'Fluoxetine should not be used during pregnancy unless the clinical condition of the woman requires treatment'. SmPC: first-trimester heart defects about 2 in 100 vs 1 in 100; late pregnancy lung problem in the newborn (PPHN) about 5 per 1,000 vs 1 to 2 per 1,000; use only if needed.",
+        "Hypersensitivity to fluoxetine or an excipient (SmPC 4.3)."
+      ],
+      "warnings": [
+        "Suicidal thoughts can increase early in treatment, especially under 25 (SmPC); check often in the first weeks and after dose changes. mhGAP: adolescents return weekly for the first 4 weeks.",
+        "Do not stop suddenly (NHS; SmPC 'Abrupt discontinuation should be avoided'). Taper: over at least 1 to 2 weeks (SmPC); over a minimum of 4 weeks (mhGAP); 'gradually over several weeks or months' (NHS) - all shown; the longer taper is the cautious one.",
+        "Bleeding risk with aspirin, NSAIDs (ibuprofen) or warfarin (mhGAP 'Avoid combination with warfarin'; SmPC). Low sodium (confusion, fits) can occur, more with diuretics (SmPC, mhGAP).",
+        "Seizures (SmPC 4.4, read by vetter B): 'Fluoxetine should be avoided in patients with unstable seizure disorders/epilepsy'; 'patients with controlled epilepsy should be carefully monitored'; 'Treatment should be discontinued in any patient who develops seizures or where there is an increase in seizure frequency.' mhGAP: 'Caution in persons with history of seizure.' Serotonin syndrome or NMS-like events: 'treatment with fluoxetine should be discontinued' and 'supportive symptomatic treatment should be initiated' (SmPC); the symptom list (agitation, fever, stiffness, shaking) is writer adaptation.",
+        "Breastfeeding: mhGAP 'avoid long acting antidepressant medication such as fluoxetine'; SmPC: consider stopping breastfeeding or use the lowest effective dose.",
+        "Tamoxifen (SmPC, read by vetter B): 'fluoxetine should whenever possible be avoided during tamoxifen treatment' (4.4); 4.5 same. mhGAP: use with caution with tamoxifen, codeine and tramadol (fluoxetine reduces their effect); may raise levels of tricyclics, antipsychotics and beta-blockers.",
+        "Takes a few weeks to work (NHS). Live amitriptyline_depression is another medicine for the same illness.",
+        "SmPC: children and adolescents only for moderate to severe depression and under specialist supervision; mhGAP: consider fluoxetine in adolescents if symptoms persist or worsen after psychosocial help.",
+        "SmPC: 'If no clinical benefit is achieved within 9 weeks, treatment should be reconsidered.' mhGAP: no fluoxetine dose for children under 12 on the pages read; depression in children is in the CMH module (not opened) - GAP for 8-11 beyond the SmPC (vetter A addition)",
+        "SmPC 4.5 'combinations requiring caution' (closer monitoring): lithium, tramadol, triptans, tryptophan, buprenorphine, selegiline, St John's Wort; linezolid and methylene blue carry serotonin syndrome risk. Oral anticoagulants: monitoring and more frequent INR checks. Diabetes: 'Hypoglycaemia has occurred during therapy with fluoxetine' and hyperglycaemia after stopping - insulin or tablet doses may need adjusting. Low sodium risk higher with diuretics, desmopressin, carbamazepine, oxcarbazepine (vetter B 8b)"
+      ],
+      "seek_help": [
+        "Thoughts of suicide or self-harm, or a plan: urgent help; do not leave the person alone (writer adaptation; see mental health cards).",
+        "Agitation, fever, rigidity or shaking after starting or raising the dose: possible serotonin syndrome - stop and get help (SmPC)."
+      ],
+      "sources": [
+        {
+          "source": "Fluoxetine 20mg Capsules, hard, Summary of Product Characteristics (Morningside Healthcare; revision 23/07/2024), via emc medicines.org.uk",
+          "url": "https://www.medicines.org.uk/emc/product/100982/smpc",
+          "quote": "Adults, major depressive episodes: start 20 mg daily; review within 3 to 4 weeks; if insufficient, increase gradually to a maximum of 60 mg; treat at least 6 months. Children and adolescents 8 years and over (moderate to severe depression): start 10 mg under specialist supervision; after 1 to 2 weeks may go to 20 mg/day; experience above 20 mg/day minimal. Elderly: daily dose should generally not exceed 40 mg; maximum 60 mg/day. Hepatic impairment: lower or less frequent dose, e.g. 20 mg every second day. Stopping: avoid abrupt stopping; taper over at least 1 to 2 weeks. Contraindications: irreversible non-selective MAOIs (e.g. iproniazid); metoprolol used in cardiac failure. Tamoxifen: co-administration should whenever possible be avoided. Suicidality risk under 25; serotonin syndrome; seizures; bleeding with anticoagulants, aspirin, NSAIDs; hyponatraemia (4.5/4.8). Pregnancy: first-trimester cardiovascular defects about 2 in 100 vs 1 in 100; late pregnancy PPHN about 5 per 1,000 vs 1 to 2 per 1,000; use only if needed. Breastfeeding: passes into milk; consider stopping breastfeeding or lowest effective dose. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+          "tier": 2,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "WHO mhGAP Intervention Guide version 2.0 (2016), Depression module, Table 1 p. 29 and pp. 28, 31 (WHO Regional Office for Africa copy on afro.who.int)",
+          "url": "https://www.afro.who.int/sites/default/files/2017-06/9789241549790-eng.pdf",
+          "quote": "Fluoxetine: 'Start 10 mg daily for one week then 20 mg daily. If no response in 6 weeks, increase to 40 mg (maximum 80 mg).' Elderly/medically ill: 'Start 10 mg daily, then increase to 20 mg (maximum 40 mg).' 'preferred choice'. Adolescents: 'Start 10 mg daily. Increase to 20 mg daily if no response in 6 weeks (maximum 40 mg).' Side effects: 'Sedation, insomnia, headache, dizziness, gastrointestinal disturbances, changes in appetite, and sexual dysfunction'; serious: 'bleeding abnormalities in those who use aspirin or other non-steroidal anti-inflammatory drugs, low sodium levels'. Caution 'persons with history of seizure'; 'Avoid combination with warfarin (may increase bleeding risk)'. p. 28: 'If the woman is breastfeeding, avoid long acting antidepressant medication such as fluoxetine'; pregnancy: avoid antidepressants if possible, if no response to psychosocial interventions consider the lowest effective dose; adolescents return weekly for the first 4 weeks to monitor suicidal thoughts. Continue 'at least 9-12 months after the resolution of symptoms'. p. 31: 'Taper the dose of medication gradually, over a minimum of 4 weeks.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "NHS, How and when to take fluoxetine (last reviewed 1 Jun 2026)",
+          "url": "https://www.nhs.uk/medicines/fluoxetine-prozac/how-and-when-to-take-fluoxetine",
+          "quote": "No doses printed. 'You usually take fluoxetine once a day.' Doctor 'may prescribe a lower dose to start with and then increase it after 3 or 4 weeks.' 'It can take a few weeks before your symptoms start to improve.' Depression: 'you'll probably need to keep taking it for several months, or longer.' 'But do not suddenly stop taking it because it may cause withdrawal symptoms.' Doctor 'will gradually reduce your dose over several weeks or months.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        }
+      ],
+      "disagreements": [
+        "Step-up: SmPC after 1-2 weeks to 20 mg (no printed child maximum; experience above 20 mg minimal); mhGAP after 6 weeks without response, maximum 40 mg. Same use; SmPC 20 mg used as max_daily_mg (stricter), mhGAP 40 mg kept as an alternative."
+      ],
+      "status": "Provisional",
+      "alternative_doses": [
+        {
+          "label": "WHO mhGAP adolescent schedule",
+          "when": "adolescent depression (mhGAP 'adolescents 12 years of age or older')",
+          "dose_mg_per_kg": null,
+          "frequency": "once a day",
+          "max_single_dose_mg": null,
+          "max_daily_mg": 40,
+          "max_daily_mg_per_kg": null,
+          "duration": null,
+          "fixed_dose": "10 mg daily; 20 mg daily if no response in 6 weeks; maximum 40 mg (mhGAP).",
+          "source_url": "https://www.afro.who.int/sites/default/files/2017-06/9789241549790-eng.pdf",
+          "quote": "Adolescents: 'Start 10 mg daily. Increase to 20 mg daily if no response in 6 weeks (maximum 40 mg).'",
+          "min_age_years": 12,
+          "max_age_years": 17.99,
+          "min_weight_kg": null,
+          "max_weight_kg": null,
+          "covers_outside_main": false
+        }
+      ],
+      "field_notes": [
+        "Start 10 mg agreed; step-up and maximum differ -> Provisional.",
+        "min_age 8 from SmPC; mhGAP alternative 12-17: lower edge from mhGAP 'adolescents 12 years of age or older' (vetter A read); upper edge 17.99 writer choice.",
+        "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+        "Vetter A 8b 2026-12-23: SmPC: 'The starting dose is 10 mg.' 'After one to two weeks, the dose may be increased to 20 mg/day.' 'Clinical trial experience with daily doses greater than 20 mg is minimal' - match. mhGAP heading 'adolescents 12 years of age or older' - the 12-17 alternative band is now sourced, not a writer choice. max_daily_mg 20 is a writer choice from 'experience ... minimal' (no SmPC maximum printed for children). avoid_in_pregnancy checked. Provisional.",
+        "Vetter B 8b 2026-12-23: SmPC re-opened twice: 4.2 doses (adult 20 mg, max 60; 8+ start 10 mg, 'After one to two weeks, the dose may be increased to 20 mg/day', 'greater than 20 mg is minimal', 9 weeks; elderly 'generally not exceed 40mg', max 60; hepatic 20 mg every second day; taper at least 1-2 weeks), 4.3, 4.4 seizures/tamoxifen/suicidality 'less than 25 years old', 4.5, 4.6 ('2/100' vs '1/100'; PPHN '5 cases per 1000' vs '1 to 2') - match; vetter A's [unverified] marks resolved. mhGAP re-opened: adult, elderly, adolescent lines, 'ADOLESCENTS 12 YEARS OF AGE OR OLDER', cautions, interactions, breastfeeding, 9-12 months, 4-week taper, weekly review - match. NHS fluoxetine page NOT re-opened by vetter B (fetch budget); its claims carry no numbers except '3 or 4 weeks' and rest on drafter + vetter A reads. avoid_in_pregnancy true - correct. Provisional (SmPC vs mhGAP disagree on start/maximum)."
+      ],
+      "id": "fluoxetine_depression_adolescent",
+      "name": "Fluoxetine",
+      "route": "oral",
+      "indication": "depression (moderate to severe): child 8 to 17 years, specialist-led",
+      "avoid_in_pregnancy": true
+    },
+    {
+      "alternative_names": [
+        "nicotine replacement therapy",
+        "NRT",
+        "nicotine patch",
+        "nicotine lozenge",
+        "nicotine mouth spray",
+        "Nicotinell",
+        "NiQuitin",
+        "Nicorette"
+      ],
+      "dose_mg_per_kg": null,
+      "frequency": "once a day (one patch per 24 hours)",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "min_age_years": 18,
+      "max_age_years": null,
+      "min_weight_kg": null,
+      "max_weight_kg": null,
+      "newborn_ok": false,
+      "adult_dose_mg": null,
+      "adult_dose": null,
+      "fixed_dose": "Adult: more than 10 cigarettes a day - 21 mg/24 h patch for 6-8 weeks, then 14 mg/24 h for 2 weeks, then 7 mg/24 h for 2 weeks. Fewer than 10 a day - 14 mg/24 h for 6-8 weeks, then 7 mg/24 h for 2-4 weeks (DBTH). One patch a day.",
+      "duration": "10-12 weeks (more than 10/day) or 8-12 weeks (fewer than 10/day), by the DBTH step-down (writer arithmetic)",
+      "strengths": [
+        "7 mg/24 h, 14 mg/24 h, 21 mg/24 h patch (NHS Highland)"
+      ],
+      "contraindications": [],
+      "warnings": [
+        "Patches '+/- lozenges first-line' (DBTH): a patch plus a short-acting product when urges come is the usual plan.",
+        "Under 18s, heart disease and gum/nasal spray are not addressed on the opened DBTH guideline (GAP).",
+        "NHS Highland: 'Nicorette Invisipatch is recommended for pregnant women and those who suffer sleep disturbance with the 24-hour patch.'",
+        "Varenicline and bupropion 'should not be offered to pregnant or breastfeeding women' (DBTH); not in this table.",
+        "Exactly 10 cigarettes a day falls between the DBTH rows ('>10' and '<10') - GAP.",
+        "Pregnant, after birth or breastfeeding: DBTH uses the 16-hour patch instead - see nicotine_patch_16h_pregnancy. DBTH: apply '1 daily in the morning' (vetter A addition)",
+        "CHILDREN: keep all nicotine products (patches, used patches, lozenges, spray, gum) away from children - nicotine is a poison for children, worse for small children; if a child is exposed even briefly, call a provider or poison control right away (MedlinePlus, paraphrase). Folding used patches sticky sides together before disposal and poisoning signs: not on any opened page (GAP) (vetter B 8b)"
+      ],
+      "seek_help": [
+        "Chest pain, fast or irregular heartbeat, or severe nausea and dizziness on NRT: stop and get help (writer adaptation)."
+      ],
+      "sources": [
+        {
+          "source": "Doncaster and Bassetlaw Teaching Hospitals NHS FT (DBTH), Prescribing Guidelines for Tobacco Dependency, NRT prescribing algorithm (no version number printed; 'v1' is from the file name) (approved D&TC Nov 2025, review Nov 2028)",
+          "url": "https://www.dbth.nhs.uk/wp-content/uploads/2025/12/Prescribing_Guidelines_for_Tobacco_Dependency_v1.pdf",
+          "quote": "Adult patches (>=18 years): moderate/heavy (>10 cigarettes/day) 'TTS 30 21mg/24h for 6-8 weeks', then '14mg/24h for 2 weeks', then '7mg/24h for 2 weeks'; light (<10/day) '14mg/24h for 6-8 weeks', then '7mg/24h for 2-4 weeks'. Pregnancy, postnatal, breastfeeding (16-hour patches): moderate/heavy 'Nicorette Invisi 25mg/16h for 8 weeks', then '15mg/16h for 2 weeks', then '10mg/16h for 2 weeks'; light '15mg/16h for 8 weeks', then '10mg/16h for 4 weeks'; 'no more than 16 hours in any 24-hour period', removed at bedtime; varenicline and bupropion 'should not be offered to pregnant or breastfeeding women'. Patches '+/- lozenges first-line'. Lozenge 2mg (<20 cigarettes/day) or 4mg (>20/day or failed low strength): one every 1-2 hours when urged, max 15/day. Inhalator 15mg cartridge: max 6 per day. Mouth spray 1mg/spray: 1-2 sprays per episode, max 2 per episode, up to 4/hour, max 64/day. Gum, nasal spray, under 18s, cardiovascular disease not addressed. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "NHS Highland formulary F105, Nicotine dependence (Right Decisions, NHS Scotland; latest update 09/12/24)",
+          "url": "https://rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/formularies/highland-formulary/central-nervous-system/drugs-used-in-substance-dependence/nicotine-dependence-formulary",
+          "quote": "Patch 24-hour '7mg/24 hours, 14mg/24 hours, 21mg/24 hours'; 16-hour (Nicorette Invisipatch) '10mg/16 hours, 15mg/16 hours, 25mg/16 hours'; lozenge 1mg, 2mg; mini lozenge 2mg, 4mg; gum 2mg, 4mg; inhalator '15mg/cartridge'; mouth spray '1mg/metered dose'; nasal spray '500 micrograms/metered spray'. 'Nicorette Invisipatch® is recommended for pregnant women and those who suffer sleep disturbance with the 24-hour patch.' 'Sprays are fast-acting and may be particularly targeted for heavy smokers.' No doses or durations printed (points to BNF). [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "MedlinePlus (US National Library of Medicine), medical encyclopedia article 007438 on nicotine replacement therapy",
+          "url": "https://medlineplus.gov/ency/article/007438.htm",
+          "quote": "Lists gum, inhalers, lozenges, nasal spray and skin patch. Keep all nicotine products away from children: nicotine is a poison for children, a greater concern for small children; if a child is exposed to a nicotine replacement product, even briefly, call the provider or a poison control center right away. No poisoning symptoms and nothing on used-patch disposal on this page. [fetch-tool paraphrase, vetter B; stored copy 2026-12-01]",
+          "tier": 1,
+          "date": "2026-12-23"
+        }
+      ],
+      "disagreements": [],
+      "status": "Provisional",
+      "alternative_doses": [],
+      "field_notes": [
+        "Doses from DBTH only (NHS Highland prints strengths, no doses) -> Provisional.",
+        "Total-duration ranges are writer arithmetic from the DBTH step-down weeks.",
+        "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+        "Vetter A 8b 2026-12-23: DBTH re-opened: scope 'For adults (≥ 18 years old)'; doses match the draft. NHS Highland re-opened: strengths match. Single dose source -> Provisional. No pregnancy flag needed (DBTH/Highland use NRT in pregnancy; 16-hour patch preferred).",
+        "Vetter B 8b 2026-12-23: DBTH re-opened: patch, 16-h patch, lozenge and spray rows and thresholds - match ('1 daily in the morning'; no version number; approved D&TC Nov 2025, review due Nov 2028). NHS Highland re-opened: strengths - match. MedlinePlus NRT article opened for the child-poisoning warning (Tier 1, approved domain). Provisional (DBTH single source for doses)."
+      ],
+      "id": "nicotine_patch_24h_adult",
+      "name": "Nicotine",
+      "route": "transdermal patch",
+      "indication": "stopping smoking (24-hour patch): adult"
+    },
+    {
+      "alternative_names": [
+        "nicotine replacement therapy",
+        "NRT",
+        "nicotine patch",
+        "nicotine lozenge",
+        "nicotine mouth spray",
+        "Nicotinell",
+        "NiQuitin",
+        "Nicorette"
+      ],
+      "dose_mg_per_kg": null,
+      "frequency": "once a day (16 hours on, off at bedtime)",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "min_age_years": 18,
+      "max_age_years": null,
+      "min_weight_kg": null,
+      "max_weight_kg": null,
+      "newborn_ok": false,
+      "adult_dose_mg": null,
+      "adult_dose": null,
+      "fixed_dose": "Pregnant, postnatal or breastfeeding: more than 10 cigarettes a day - 25 mg/16 h patch for 8 weeks, then 15 mg/16 h for 2 weeks, then 10 mg/16 h for 2 weeks. Fewer than 10 a day - 15 mg/16 h for 8 weeks, then 10 mg/16 h for 4 weeks. Wear 'no more than 16 hours in any 24-hour period'; take it off at bedtime (DBTH).",
+      "duration": "12 weeks (DBTH step-down; writer arithmetic)",
+      "strengths": [
+        "10 mg/16 h, 15 mg/16 h, 25 mg/16 h patch (Nicorette Invisipatch; NHS Highland)"
+      ],
+      "contraindications": [],
+      "warnings": [
+        "Patches '+/- lozenges first-line' (DBTH): a patch plus a short-acting product when urges come is the usual plan.",
+        "Under 18s, heart disease and gum/nasal spray are not addressed on the opened DBTH guideline (GAP).",
+        "NHS Highland: 'Nicorette Invisipatch is recommended for pregnant women and those who suffer sleep disturbance with the 24-hour patch.'",
+        "Varenicline and bupropion 'should not be offered to pregnant or breastfeeding women' (DBTH); not in this table.",
+        "CHILDREN: keep all nicotine products (patches, used patches, lozenges, spray, gum) away from children - nicotine is a poison for children, worse for small children; if a child is exposed even briefly, call a provider or poison control right away (MedlinePlus, paraphrase). Folding used patches sticky sides together before disposal and poisoning signs: not on any opened page (GAP) (vetter B 8b)"
+      ],
+      "seek_help": [
+        "Chest pain, fast or irregular heartbeat, or severe nausea and dizziness on NRT: stop and get help (writer adaptation)."
+      ],
+      "sources": [
+        {
+          "source": "Doncaster and Bassetlaw Teaching Hospitals NHS FT (DBTH), Prescribing Guidelines for Tobacco Dependency, NRT prescribing algorithm (no version number printed; 'v1' is from the file name) (approved D&TC Nov 2025, review Nov 2028)",
+          "url": "https://www.dbth.nhs.uk/wp-content/uploads/2025/12/Prescribing_Guidelines_for_Tobacco_Dependency_v1.pdf",
+          "quote": "Adult patches (>=18 years): moderate/heavy (>10 cigarettes/day) 'TTS 30 21mg/24h for 6-8 weeks', then '14mg/24h for 2 weeks', then '7mg/24h for 2 weeks'; light (<10/day) '14mg/24h for 6-8 weeks', then '7mg/24h for 2-4 weeks'. Pregnancy, postnatal, breastfeeding (16-hour patches): moderate/heavy 'Nicorette Invisi 25mg/16h for 8 weeks', then '15mg/16h for 2 weeks', then '10mg/16h for 2 weeks'; light '15mg/16h for 8 weeks', then '10mg/16h for 4 weeks'; 'no more than 16 hours in any 24-hour period', removed at bedtime; varenicline and bupropion 'should not be offered to pregnant or breastfeeding women'. Patches '+/- lozenges first-line'. Lozenge 2mg (<20 cigarettes/day) or 4mg (>20/day or failed low strength): one every 1-2 hours when urged, max 15/day. Inhalator 15mg cartridge: max 6 per day. Mouth spray 1mg/spray: 1-2 sprays per episode, max 2 per episode, up to 4/hour, max 64/day. Gum, nasal spray, under 18s, cardiovascular disease not addressed. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "NHS Highland formulary F105, Nicotine dependence (Right Decisions, NHS Scotland; latest update 09/12/24)",
+          "url": "https://rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/formularies/highland-formulary/central-nervous-system/drugs-used-in-substance-dependence/nicotine-dependence-formulary",
+          "quote": "Patch 24-hour '7mg/24 hours, 14mg/24 hours, 21mg/24 hours'; 16-hour (Nicorette Invisipatch) '10mg/16 hours, 15mg/16 hours, 25mg/16 hours'; lozenge 1mg, 2mg; mini lozenge 2mg, 4mg; gum 2mg, 4mg; inhalator '15mg/cartridge'; mouth spray '1mg/metered dose'; nasal spray '500 micrograms/metered spray'. 'Nicorette Invisipatch® is recommended for pregnant women and those who suffer sleep disturbance with the 24-hour patch.' 'Sprays are fast-acting and may be particularly targeted for heavy smokers.' No doses or durations printed (points to BNF). [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "MedlinePlus (US National Library of Medicine), medical encyclopedia article 007438 on nicotine replacement therapy",
+          "url": "https://medlineplus.gov/ency/article/007438.htm",
+          "quote": "Lists gum, inhalers, lozenges, nasal spray and skin patch. Keep all nicotine products away from children: nicotine is a poison for children, a greater concern for small children; if a child is exposed to a nicotine replacement product, even briefly, call the provider or a poison control center right away. No poisoning symptoms and nothing on used-patch disposal on this page. [fetch-tool paraphrase, vetter B; stored copy 2026-12-01]",
+          "tier": 1,
+          "date": "2026-12-23"
+        }
+      ],
+      "disagreements": [],
+      "status": "Provisional",
+      "alternative_doses": [],
+      "field_notes": [
+        "Doses from DBTH only -> Provisional. NHS Highland agrees the 16-hour patch is the one for pregnancy (no dose).",
+        "Not pregnancy_only: DBTH also uses it after birth and while breastfeeding (writer choice). min_age 18 because DBTH is adult-scoped (writer choice).",
+        "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+        "Vetter A 8b 2026-12-23: DBTH re-opened: scope 'For adults (≥ 18 years old)'; doses match the draft. NHS Highland re-opened: strengths match. Single dose source -> Provisional. No pregnancy flag needed (DBTH/Highland use NRT in pregnancy; 16-hour patch preferred).",
+        "Vetter B 8b 2026-12-23: DBTH re-opened: patch, 16-h patch, lozenge and spray rows and thresholds - match ('1 daily in the morning'; no version number; approved D&TC Nov 2025, review due Nov 2028). NHS Highland re-opened: strengths - match. MedlinePlus NRT article opened for the child-poisoning warning (Tier 1, approved domain). Provisional (DBTH single source for doses)."
+      ],
+      "id": "nicotine_patch_16h_pregnancy",
+      "name": "Nicotine",
+      "route": "transdermal patch",
+      "indication": "stopping smoking in pregnancy, after birth or while breastfeeding (16-hour patch)"
+    },
+    {
+      "alternative_names": [
+        "nicotine replacement therapy",
+        "NRT",
+        "nicotine patch",
+        "nicotine lozenge",
+        "nicotine mouth spray",
+        "Nicotinell",
+        "NiQuitin",
+        "Nicorette"
+      ],
+      "dose_mg_per_kg": null,
+      "frequency": "one every 1-2 hours when needed",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "min_age_years": 18,
+      "max_age_years": null,
+      "min_weight_kg": null,
+      "max_weight_kg": null,
+      "newborn_ok": false,
+      "adult_dose_mg": null,
+      "adult_dose": null,
+      "fixed_dose": "Adult: 2 mg lozenge (fewer than 20 cigarettes a day) or 4 mg (more than 20 a day, or the low strength failed): one every 1-2 hours when urges come, maximum 15 a day (DBTH). Usually with a patch.",
+      "duration": "Alongside the patch course (DBTH; total length not printed - GAP)",
+      "strengths": [
+        "1 mg, 2 mg lozenge; 2 mg, 4 mg mini lozenge (NHS Highland)"
+      ],
+      "contraindications": [
+        "Mouth ulcers: 'Lozenges should not be used by people with mouth ulcers' (DBTH; vetter A read)."
+      ],
+      "warnings": [
+        "Patches '+/- lozenges first-line' (DBTH): a patch plus a short-acting product when urges come is the usual plan.",
+        "Under 18s, heart disease and gum/nasal spray are not addressed on the opened DBTH guideline (GAP).",
+        "NHS Highland: 'Nicorette Invisipatch is recommended for pregnant women and those who suffer sleep disturbance with the 24-hour patch.'",
+        "Varenicline and bupropion 'should not be offered to pregnant or breastfeeding women' (DBTH); not in this table.",
+        "Pregnancy: DBTH pregnancy section read only for patches (GAP for lozenges in pregnancy).",
+        "Exactly 20 cigarettes a day falls between the DBTH lozenge rows ('fewer than 20' -> 2 mg; 'more than 20' -> 4 mg) - GAP. DBTH product named 'Nicotine Mint 2mg/4mg' (vetter A addition)",
+        "CHILDREN: keep all nicotine products (patches, used patches, lozenges, spray, gum) away from children - nicotine is a poison for children, worse for small children; if a child is exposed even briefly, call a provider or poison control right away (MedlinePlus, paraphrase). Folding used patches sticky sides together before disposal and poisoning signs: not on any opened page (GAP) (vetter B 8b)"
+      ],
+      "seek_help": [
+        "Chest pain, fast or irregular heartbeat, or severe nausea and dizziness on NRT: stop and get help (writer adaptation)."
+      ],
+      "sources": [
+        {
+          "source": "Doncaster and Bassetlaw Teaching Hospitals NHS FT (DBTH), Prescribing Guidelines for Tobacco Dependency, NRT prescribing algorithm (no version number printed; 'v1' is from the file name) (approved D&TC Nov 2025, review Nov 2028)",
+          "url": "https://www.dbth.nhs.uk/wp-content/uploads/2025/12/Prescribing_Guidelines_for_Tobacco_Dependency_v1.pdf",
+          "quote": "Adult patches (>=18 years): moderate/heavy (>10 cigarettes/day) 'TTS 30 21mg/24h for 6-8 weeks', then '14mg/24h for 2 weeks', then '7mg/24h for 2 weeks'; light (<10/day) '14mg/24h for 6-8 weeks', then '7mg/24h for 2-4 weeks'. Pregnancy, postnatal, breastfeeding (16-hour patches): moderate/heavy 'Nicorette Invisi 25mg/16h for 8 weeks', then '15mg/16h for 2 weeks', then '10mg/16h for 2 weeks'; light '15mg/16h for 8 weeks', then '10mg/16h for 4 weeks'; 'no more than 16 hours in any 24-hour period', removed at bedtime; varenicline and bupropion 'should not be offered to pregnant or breastfeeding women'. Patches '+/- lozenges first-line'. Lozenge 2mg (<20 cigarettes/day) or 4mg (>20/day or failed low strength): one every 1-2 hours when urged, max 15/day. Inhalator 15mg cartridge: max 6 per day. Mouth spray 1mg/spray: 1-2 sprays per episode, max 2 per episode, up to 4/hour, max 64/day. Gum, nasal spray, under 18s, cardiovascular disease not addressed. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "NHS Highland formulary F105, Nicotine dependence (Right Decisions, NHS Scotland; latest update 09/12/24)",
+          "url": "https://rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/formularies/highland-formulary/central-nervous-system/drugs-used-in-substance-dependence/nicotine-dependence-formulary",
+          "quote": "Patch 24-hour '7mg/24 hours, 14mg/24 hours, 21mg/24 hours'; 16-hour (Nicorette Invisipatch) '10mg/16 hours, 15mg/16 hours, 25mg/16 hours'; lozenge 1mg, 2mg; mini lozenge 2mg, 4mg; gum 2mg, 4mg; inhalator '15mg/cartridge'; mouth spray '1mg/metered dose'; nasal spray '500 micrograms/metered spray'. 'Nicorette Invisipatch® is recommended for pregnant women and those who suffer sleep disturbance with the 24-hour patch.' 'Sprays are fast-acting and may be particularly targeted for heavy smokers.' No doses or durations printed (points to BNF). [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "MedlinePlus (US National Library of Medicine), medical encyclopedia article 007438 on nicotine replacement therapy",
+          "url": "https://medlineplus.gov/ency/article/007438.htm",
+          "quote": "Lists gum, inhalers, lozenges, nasal spray and skin patch. Keep all nicotine products away from children: nicotine is a poison for children, a greater concern for small children; if a child is exposed to a nicotine replacement product, even briefly, call the provider or a poison control center right away. No poisoning symptoms and nothing on used-patch disposal on this page. [fetch-tool paraphrase, vetter B; stored copy 2026-12-01]",
+          "tier": 1,
+          "date": "2026-12-23"
+        }
+      ],
+      "disagreements": [],
+      "status": "Provisional",
+      "alternative_doses": [],
+      "field_notes": [
+        "Single source for the dose (DBTH) -> Provisional.",
+        "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+        "Vetter A 8b 2026-12-23: DBTH re-opened: scope 'For adults (≥ 18 years old)'; doses match the draft. NHS Highland re-opened: strengths match. Single dose source -> Provisional. No pregnancy flag needed (DBTH/Highland use NRT in pregnancy; 16-hour patch preferred).",
+        "Vetter B 8b 2026-12-23: DBTH re-opened: patch, 16-h patch, lozenge and spray rows and thresholds - match ('1 daily in the morning'; no version number; approved D&TC Nov 2025, review due Nov 2028). NHS Highland re-opened: strengths - match. MedlinePlus NRT article opened for the child-poisoning warning (Tier 1, approved domain). Provisional (DBTH single source for doses)."
+      ],
+      "id": "nicotine_lozenge_adult",
+      "name": "Nicotine",
+      "route": "oral lozenge",
+      "indication": "stopping smoking (lozenge, for urges): adult"
+    },
+    {
+      "alternative_names": [
+        "nicotine replacement therapy",
+        "NRT",
+        "nicotine patch",
+        "nicotine lozenge",
+        "nicotine mouth spray",
+        "Nicotinell",
+        "NiQuitin",
+        "Nicorette"
+      ],
+      "dose_mg_per_kg": null,
+      "frequency": "when needed, up to 4 sprays an hour",
+      "max_single_dose_mg": null,
+      "max_daily_mg": 64,
+      "max_daily_mg_per_kg": null,
+      "min_age_years": 18,
+      "max_age_years": null,
+      "min_weight_kg": null,
+      "max_weight_kg": null,
+      "newborn_ok": false,
+      "adult_dose_mg": null,
+      "adult_dose": null,
+      "fixed_dose": "Adult: 1 mg per spray; 1-2 sprays when an urge comes (maximum 2 per episode), up to 4 sprays an hour, maximum 64 sprays a day (DBTH).",
+      "duration": "Alongside the patch course (total length not printed - GAP)",
+      "strengths": [
+        "1 mg/metered dose (NHS Highland)"
+      ],
+      "contraindications": [],
+      "warnings": [
+        "Patches '+/- lozenges first-line' (DBTH): a patch plus a short-acting product when urges come is the usual plan.",
+        "Under 18s, heart disease and gum/nasal spray are not addressed on the opened DBTH guideline (GAP).",
+        "NHS Highland: 'Nicorette Invisipatch is recommended for pregnant women and those who suffer sleep disturbance with the 24-hour patch.'",
+        "Varenicline and bupropion 'should not be offered to pregnant or breastfeeding women' (DBTH); not in this table.",
+        "DBTH: short-acting products other than lozenges need specialist (TobTA) advice or patient preference.",
+        "NHS Highland's sentence 'Sprays are fast-acting and may be particularly targeted for heavy smokers' sits under the NASAL spray heading ('Dosage:'), not under the oromucosal (mouth) spray, which has no dosage note - it does not describe this product (resolved by vetter B).",
+        "NHS Highland also lists (strengths only, no doses): nasal spray 500 micrograms per spray, gum 2 mg and 4 mg, inhalator 15 mg cartridge, sublingual tablet 2 mg - not drafted (vetter A addition)",
+        "CHILDREN: keep all nicotine products (patches, used patches, lozenges, spray, gum) away from children - nicotine is a poison for children, worse for small children; if a child is exposed even briefly, call a provider or poison control right away (MedlinePlus, paraphrase). Folding used patches sticky sides together before disposal and poisoning signs: not on any opened page (GAP) (vetter B 8b)"
+      ],
+      "seek_help": [
+        "Chest pain, fast or irregular heartbeat, or severe nausea and dizziness on NRT: stop and get help (writer adaptation)."
+      ],
+      "sources": [
+        {
+          "source": "Doncaster and Bassetlaw Teaching Hospitals NHS FT (DBTH), Prescribing Guidelines for Tobacco Dependency, NRT prescribing algorithm (no version number printed; 'v1' is from the file name) (approved D&TC Nov 2025, review Nov 2028)",
+          "url": "https://www.dbth.nhs.uk/wp-content/uploads/2025/12/Prescribing_Guidelines_for_Tobacco_Dependency_v1.pdf",
+          "quote": "Adult patches (>=18 years): moderate/heavy (>10 cigarettes/day) 'TTS 30 21mg/24h for 6-8 weeks', then '14mg/24h for 2 weeks', then '7mg/24h for 2 weeks'; light (<10/day) '14mg/24h for 6-8 weeks', then '7mg/24h for 2-4 weeks'. Pregnancy, postnatal, breastfeeding (16-hour patches): moderate/heavy 'Nicorette Invisi 25mg/16h for 8 weeks', then '15mg/16h for 2 weeks', then '10mg/16h for 2 weeks'; light '15mg/16h for 8 weeks', then '10mg/16h for 4 weeks'; 'no more than 16 hours in any 24-hour period', removed at bedtime; varenicline and bupropion 'should not be offered to pregnant or breastfeeding women'. Patches '+/- lozenges first-line'. Lozenge 2mg (<20 cigarettes/day) or 4mg (>20/day or failed low strength): one every 1-2 hours when urged, max 15/day. Inhalator 15mg cartridge: max 6 per day. Mouth spray 1mg/spray: 1-2 sprays per episode, max 2 per episode, up to 4/hour, max 64/day. Gum, nasal spray, under 18s, cardiovascular disease not addressed. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "NHS Highland formulary F105, Nicotine dependence (Right Decisions, NHS Scotland; latest update 09/12/24)",
+          "url": "https://rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/formularies/highland-formulary/central-nervous-system/drugs-used-in-substance-dependence/nicotine-dependence-formulary",
+          "quote": "Patch 24-hour '7mg/24 hours, 14mg/24 hours, 21mg/24 hours'; 16-hour (Nicorette Invisipatch) '10mg/16 hours, 15mg/16 hours, 25mg/16 hours'; lozenge 1mg, 2mg; mini lozenge 2mg, 4mg; gum 2mg, 4mg; inhalator '15mg/cartridge'; mouth spray '1mg/metered dose'; nasal spray '500 micrograms/metered spray'. 'Nicorette Invisipatch® is recommended for pregnant women and those who suffer sleep disturbance with the 24-hour patch.' 'Sprays are fast-acting and may be particularly targeted for heavy smokers.' No doses or durations printed (points to BNF). [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-23"
+        },
+        {
+          "source": "MedlinePlus (US National Library of Medicine), medical encyclopedia article 007438 on nicotine replacement therapy",
+          "url": "https://medlineplus.gov/ency/article/007438.htm",
+          "quote": "Lists gum, inhalers, lozenges, nasal spray and skin patch. Keep all nicotine products away from children: nicotine is a poison for children, a greater concern for small children; if a child is exposed to a nicotine replacement product, even briefly, call the provider or a poison control center right away. No poisoning symptoms and nothing on used-patch disposal on this page. [fetch-tool paraphrase, vetter B; stored copy 2026-12-01]",
+          "tier": 1,
+          "date": "2026-12-23"
+        }
+      ],
+      "disagreements": [],
+      "status": "Provisional",
+      "alternative_doses": [],
+      "field_notes": [
+        "Single source for the dose (DBTH) -> Provisional.",
+        "max_daily_mg 64 is writer arithmetic (64 sprays x 1 mg).",
+        "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+        "Vetter A 8b 2026-12-23: DBTH re-opened: scope 'For adults (≥ 18 years old)'; doses match the draft. NHS Highland re-opened: strengths match. Single dose source -> Provisional. No pregnancy flag needed (DBTH/Highland use NRT in pregnancy; 16-hour patch preferred).",
+        "Vetter B 8b 2026-12-23: DBTH re-opened: patch, 16-h patch, lozenge and spray rows and thresholds - match ('1 daily in the morning'; no version number; approved D&TC Nov 2025, review due Nov 2028). NHS Highland re-opened: strengths - match. MedlinePlus NRT article opened for the child-poisoning warning (Tier 1, approved domain). Provisional (DBTH single source for doses)."
+      ],
+      "id": "nicotine_mouth_spray_adult",
+      "name": "Nicotine",
+      "route": "mouth spray",
+      "indication": "stopping smoking (mouth spray, for urges): adult"
     }
   ],
   "merge_log": [
@@ -34523,6 +35708,11 @@
       "date": "2026-12-23",
       "by": "lead",
       "change": "confirm_condition added to gentamicin_open_fracture_contaminated_child and clindamycin_open_fracture_child (allergy-only options); calculator asks before dosing."
+    },
+    {
+      "date": "2026-12-23",
+      "by": "lead",
+      "change": "merged round 8b (15 entries: cefazolin open fracture >120 kg, clindamycin open fracture adult (confirm_condition), erythromycin chlamydia child <45 kg, amoxicillin chlamydia pregnancy, lactulose x2, senna x2, tranexamic acid heavy periods, fluoxetine x2, nicotine replacement x4) after med vet A and B (MED_VET_8b_A.md, MED_VET_8b_B.md). HELD the 5 misoprostol/mifepristone miscarriage entries pending owner decision (staging/round8b_held.json)."
     }
   ]
 }

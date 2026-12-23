@@ -1,0 +1,432 @@
+[
+  {
+    "alternative_names": [
+      "Cytotec"
+    ],
+    "dose_mg_per_kg": null,
+    "frequency": "once",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "newborn_ok": false,
+    "adult_dose_mg": null,
+    "adult_dose": null,
+    "fixed_dose": "Single dose: 400 micrograms under the tongue (sublingual) OR 600 micrograms by mouth (MSF ONC: before 13 weeks LMP; WHO Rec. 36a: uterine size under 14 weeks, '600 μg ... orally or 400 μg ... sublingually').",
+    "duration": "Single dose (MSF; WHO prints no repeat for this regimen)",
+    "strengths": [
+      "200 microgram tablet (writer note: common strength, as in misoprostol_pph)"
+    ],
+    "contraindications": [],
+    "warnings": [
+      "Incomplete abortion = miscarriage (or abortion) with tissue still in the womb; missed abortion = the pregnancy has stopped but has not come out (writer definitions).",
+      "Before giving: check for heavy bleeding and infection. Septic abortion (fever, foul discharge): MSF gives antibiotics and evacuation 'as soon as possible, irrespective of gestational age' - amoxicillin/clavulanic acid IV 1 g every 8 hours + gentamicin IM 5 mg/kg once daily, or ampicillin IV 2 g every 8 hours + metronidazole IV 500 mg every 8 hours + gentamicin (MSF ONC 2.1; live amoxicillin_clavulanate_iv_obstetric_infection).",
+      "Anti-D (Rh-negative women): WHO 'Recommend against' under 12 weeks; 'Standard of care applies' at 12 weeks or more (no dose on the page read).",
+      "Ectopic pregnancy (pregnancy outside the womb) is a different diagnosis - pain on one side, fainting, shoulder-tip pain: misoprostol does not treat it; get help (writer adaptation; MSF lists ectopic in the differential diagnosis).",
+      "MSF ONC 2.1 lists no misoprostol contraindications. Prior uterine incision (caesarean): WHO says providers 'decide the maximum number of doses of misoprostol'.",
+      "Live misoprostol_pph (bleeding after birth) is a different use with different doses.",
+      "MSF: aspiration under local anaesthesia is preferred for incomplete abortion before 13 weeks; misoprostol is the medicine option.",
+      "ONLY after the pregnancy is known to have failed (missed abortion or fetal death) or after an incomplete abortion. These medicines end a living pregnancy (writer adaptation). MSF: 'Ultrasound is useful for confirming failed pregnancy or the presence of retained products of conception after incomplete abortion'; a pregnancy test helps when history and examination are inconclusive. Threatened abortion (pregnancy may continue): MSF advises reduced activity and looking for and treating infection (e.g. malaria, an STI) - not misoprostol. WHO Rec 10: 'there may be clinical reasons for using ultrasound scanning' case by case. Neither page requires a scan (vetter B 8b)"
+    ],
+    "seek_help": [
+      "Very heavy bleeding (soaking pads), fever, foul discharge, severe pain, or fainting: get skilled help - evacuation (aspiration) may be needed (MSF ONC 2.1; writer adaptation).",
+      "No expulsion after the doses listed: MSF says consider instrumental evacuation."
+    ],
+    "sources": [
+      {
+        "source": "MSF Essential obstetric and newborn care, 2.1 Abortion (2.1.3 Management; no update date on page)",
+        "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/2-1-abortion-51416075.html",
+        "quote": "Missed abortion before 13 weeks LMP: misoprostol '600 micrograms sublingually or 800 micrograms vaginally (in the posterior fornix)'; if expulsion has not started by 3 hours repeat every 3 hours, maximum '3 doses in total'; or manual vacuum aspiration. Missed abortion 13 to 22 weeks: mifepristone '200 mg single dose', then 1 to 2 days later misoprostol '400 micrograms sublingually or intravaginally' every 4 to 6 hours until labour starts, repeated the next day if needed; or misoprostol alone on the same schedule; 2 or more previous uterine scars, grand multiparity or uterine overdistention: prefer the combined regimen, misoprostol '200 micrograms every 6 hours', monitor for impending rupture. Incomplete abortion before 13 weeks: misoprostol '400 micrograms sublingually or 600 micrograms PO single dose' (aspiration under local anaesthesia preferred). 13 to 22 weeks: misoprostol '400 micrograms sublingually every 3 hours until expulsion'; no expulsion after 3 additional doses: consider instrumental evacuation. Septic abortion: amoxicillin/clavulanic acid IV '1 g every 8 hours' + gentamicin IM '5 mg/kg once daily', or ampicillin IV '2 g every 8 hours' + metronidazole IV '500 mg every 8 hours' + gentamicin; evacuate 'as soon as possible, irrespective of gestational age'. No misoprostol contraindications listed on the page. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+        "tier": 1,
+        "date": "2026-12-23"
+      },
+      {
+        "source": "WHO, Abortion care guideline, second edition: executive summary (year not printed on the page read)",
+        "url": "https://cdn.who.int/media/docs/default-source/reproductive-health/abortion/abortion-care-guideline-executive-summary.pdf?sfvrsn=bad3adac_3",
+        "quote": "Rec. 36a incomplete abortion (<14 weeks uterine size): '600 μg misoprostol administered orally or 400 μg misoprostol administered sublingually'. Rec. 36b (>=14 weeks): 'repeat doses of 400 μg misoprostol administered sublingually, vaginally or buccally every 3 hours'; providers 'should use caution and clinical judgement' on maximum doses. Rec. 31 missed abortion <14 weeks: '200 mg mifepristone administered orally, followed by 800 μg misoprostol'; alternative '800 μg misoprostol administered by any route (buccal, vaginal or sublingual)'; 'The minimum recommended interval between use of mifepristone and misoprostol is 24 hours.' Rec. 32 intrauterine fetal demise >=14 to <=28 weeks: '200 mg mifepristone administered orally, followed 1–2 days later by repeat doses of 400 μg misoprostol' 'administered sublingually or vaginally every 4–6 hours'; alternative misoprostol alone same. Prior uterine incision: providers 'decide the maximum number of doses of misoprostol'. Rec. 8: '<12 weeks: Recommend against anti-D immunoglobulin administration'; 'Standard of care applies for anti-D administration at gestational ages >= 12 weeks.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+        "tier": 1,
+        "date": "2026-12-23"
+      }
+    ],
+    "disagreements": [
+      "Gestation cut-off: MSF 'before 13 weeks LMP'; WHO 'uterine size' under 14 weeks. Same dose. Both kept."
+    ],
+    "status": "Verified",
+    "alternative_doses": [],
+    "field_notes": [
+      "Same dose and routes read on MSF ONC 2.1 and WHO Abortion care guideline executive summary (different publishers, both Tier 1) -> Verified.",
+      "Doses are micrograms; adult_dose_mg left null on purpose so no mg figure is shown.",
+      "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+      "Vetter A 8b 2026-12-23: MSF re-opened: '600 micrograms PO single dose' or '400 micrograms sublingually' before 13 weeks LMP - match. WHO Rec 36a '< 14 weeks uterine size': '600 μg misoprostol administered orally or 400 μg misoprostol administered sublingually' - match. Two Tier 1 publishers -> Verified stands. pregnancy_only true - checked.",
+      "Vetter B 8b 2026-12-23: added confirm_condition (vetter B design choice, lead may overturn): asks that failed pregnancy / incomplete abortion is confirmed before a dose is shown; keyword 'confirmed' or the entry id. pregnancy_only true - correct.",
+      "Vetter B 8b 2026-12-23: MSF re-opened: incomplete <13 weeks 'misoprostol 400 mcg sublingually or 600 mcg PO as a single dose' (aspiration preferred); WHO Rec 36a (<14 weeks uterine size) 600 ug oral or 400 ug sublingual - match. Two Tier 1 publishers -> Verified stands."
+    ],
+    "id": "misoprostol_incomplete_abortion_before13wk",
+    "name": "Misoprostol",
+    "route": "sublingual or oral",
+    "indication": "incomplete abortion before 13 weeks (tissue left in the womb)",
+    "pregnancy_only": true,
+    "confirm_condition": {
+      "keywords": [],
+      "question": "Has it been confirmed that this pregnancy has already failed (no living pregnancy: missed abortion or fetal death), or is this an incomplete abortion with tissue left after the pregnancy has passed? This medicine ends a living pregnancy. If the pregnancy may still be alive (bleeding but possibly continuing, threatened abortion), do NOT give it; get skilled help. If confirmed, call again with indication set to this entry id."
+    }
+  },
+  {
+    "alternative_names": [
+      "Cytotec"
+    ],
+    "dose_mg_per_kg": null,
+    "frequency": "every 3 hours",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "newborn_ok": false,
+    "adult_dose_mg": null,
+    "adult_dose": null,
+    "fixed_dose": "400 micrograms under the tongue every 3 hours until expulsion (MSF ONC 13-22 weeks; WHO Rec. 36b at 14 weeks or more: 400 μg sublingually, vaginally or buccally every 3 hours).",
+    "duration": "Until expulsion. MSF: no expulsion after 3 additional doses - consider instrumental evacuation. WHO Rec 36b: repeat 'as needed'; at 14 weeks or more with prior uterine incision, providers 'should use caution and clinical judgement to decide the maximum number of doses' (corrected by vetter B: the caution sentence is tied to prior uterine incision).",
+    "strengths": [
+      "200 microgram tablet (writer note)"
+    ],
+    "contraindications": [],
+    "warnings": [
+      "Incomplete abortion = miscarriage (or abortion) with tissue still in the womb; missed abortion = the pregnancy has stopped but has not come out (writer definitions).",
+      "Before giving: check for heavy bleeding and infection. Septic abortion (fever, foul discharge): MSF gives antibiotics and evacuation 'as soon as possible, irrespective of gestational age' - amoxicillin/clavulanic acid IV 1 g every 8 hours + gentamicin IM 5 mg/kg once daily, or ampicillin IV 2 g every 8 hours + metronidazole IV 500 mg every 8 hours + gentamicin (MSF ONC 2.1; live amoxicillin_clavulanate_iv_obstetric_infection).",
+      "Anti-D (Rh-negative women): WHO 'Recommend against' under 12 weeks; 'Standard of care applies' at 12 weeks or more (no dose on the page read).",
+      "Ectopic pregnancy (pregnancy outside the womb) is a different diagnosis - pain on one side, fainting, shoulder-tip pain: misoprostol does not treat it; get help (writer adaptation; MSF lists ectopic in the differential diagnosis).",
+      "MSF ONC 2.1 lists no misoprostol contraindications. Prior uterine incision (caesarean): WHO says providers 'decide the maximum number of doses of misoprostol'.",
+      "Live misoprostol_pph (bleeding after birth) is a different use with different doses.",
+      "WHO also allows vaginal or buccal (inside the cheek) routes at the same dose and interval.",
+      "WHO Rec 36 footnote: 'Misoprostol can be repeated at the noted interval as needed to achieve success of the abortion process' (vetter A addition; vetter B corrected: the sentence 'In this guideline we do not provide a maximum number of doses of misoprostol' is in the Rec 31 (missed abortion under 14 weeks) footnote, not Rec 36, so it was removed from this entry)",
+      "ONLY after the pregnancy is known to have failed (missed abortion or fetal death) or after an incomplete abortion. These medicines end a living pregnancy (writer adaptation). MSF: 'Ultrasound is useful for confirming failed pregnancy or the presence of retained products of conception after incomplete abortion'; a pregnancy test helps when history and examination are inconclusive. Threatened abortion (pregnancy may continue): MSF advises reduced activity and looking for and treating infection (e.g. malaria, an STI) - not misoprostol. WHO Rec 10: 'there may be clinical reasons for using ultrasound scanning' case by case. Neither page requires a scan (vetter B 8b)"
+    ],
+    "seek_help": [
+      "Very heavy bleeding (soaking pads), fever, foul discharge, severe pain, or fainting: get skilled help - evacuation (aspiration) may be needed (MSF ONC 2.1; writer adaptation).",
+      "No expulsion after the doses listed: MSF says consider instrumental evacuation."
+    ],
+    "sources": [
+      {
+        "source": "MSF Essential obstetric and newborn care, 2.1 Abortion (2.1.3 Management; no update date on page)",
+        "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/2-1-abortion-51416075.html",
+        "quote": "Missed abortion before 13 weeks LMP: misoprostol '600 micrograms sublingually or 800 micrograms vaginally (in the posterior fornix)'; if expulsion has not started by 3 hours repeat every 3 hours, maximum '3 doses in total'; or manual vacuum aspiration. Missed abortion 13 to 22 weeks: mifepristone '200 mg single dose', then 1 to 2 days later misoprostol '400 micrograms sublingually or intravaginally' every 4 to 6 hours until labour starts, repeated the next day if needed; or misoprostol alone on the same schedule; 2 or more previous uterine scars, grand multiparity or uterine overdistention: prefer the combined regimen, misoprostol '200 micrograms every 6 hours', monitor for impending rupture. Incomplete abortion before 13 weeks: misoprostol '400 micrograms sublingually or 600 micrograms PO single dose' (aspiration under local anaesthesia preferred). 13 to 22 weeks: misoprostol '400 micrograms sublingually every 3 hours until expulsion'; no expulsion after 3 additional doses: consider instrumental evacuation. Septic abortion: amoxicillin/clavulanic acid IV '1 g every 8 hours' + gentamicin IM '5 mg/kg once daily', or ampicillin IV '2 g every 8 hours' + metronidazole IV '500 mg every 8 hours' + gentamicin; evacuate 'as soon as possible, irrespective of gestational age'. No misoprostol contraindications listed on the page. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+        "tier": 1,
+        "date": "2026-12-23"
+      },
+      {
+        "source": "WHO, Abortion care guideline, second edition: executive summary (year not printed on the page read)",
+        "url": "https://cdn.who.int/media/docs/default-source/reproductive-health/abortion/abortion-care-guideline-executive-summary.pdf?sfvrsn=bad3adac_3",
+        "quote": "Rec. 36a incomplete abortion (<14 weeks uterine size): '600 μg misoprostol administered orally or 400 μg misoprostol administered sublingually'. Rec. 36b (>=14 weeks): 'repeat doses of 400 μg misoprostol administered sublingually, vaginally or buccally every 3 hours'; providers 'should use caution and clinical judgement' on maximum doses. Rec. 31 missed abortion <14 weeks: '200 mg mifepristone administered orally, followed by 800 μg misoprostol'; alternative '800 μg misoprostol administered by any route (buccal, vaginal or sublingual)'; 'The minimum recommended interval between use of mifepristone and misoprostol is 24 hours.' Rec. 32 intrauterine fetal demise >=14 to <=28 weeks: '200 mg mifepristone administered orally, followed 1–2 days later by repeat doses of 400 μg misoprostol' 'administered sublingually or vaginally every 4–6 hours'; alternative misoprostol alone same. Prior uterine incision: providers 'decide the maximum number of doses of misoprostol'. Rec. 8: '<12 weeks: Recommend against anti-D immunoglobulin administration'; 'Standard of care applies for anti-D administration at gestational ages >= 12 weeks.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+        "tier": 1,
+        "date": "2026-12-23"
+      }
+    ],
+    "disagreements": [
+      "Gestation: MSF 13 to 22 weeks; WHO 14 weeks or more (uterine size), no upper limit on the page read. Dose limit: MSF 'consider instrumental evacuation' after 3 additional doses; WHO leaves the maximum to clinical judgement. Same dose and interval; both kept."
+    ],
+    "status": "Verified",
+    "alternative_doses": [
+      {
+        "label": "MSF: 2 or more uterine scars, grand multiparity or overdistended uterus",
+        "when": "incomplete abortion 13-22 weeks with 2+ uterine scars (MSF: 'same precautions as for missed abortion')",
+        "dose_mg_per_kg": null,
+        "frequency": "every 6 hours",
+        "max_single_dose_mg": null,
+        "max_daily_mg": null,
+        "max_daily_mg_per_kg": null,
+        "duration": null,
+        "fixed_dose": "200 micrograms every 6 hours; MSF prefers the combined regimen (after mifepristone 200 mg); monitor closely for impending uterine rupture (heart rate, blood pressure, contractions, pain) (MSF; vetter A addition, wording checked by vetter B).",
+        "source_url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/2-1-abortion-51416075.html",
+        "quote": "MSF, incomplete abortion 'Between 13 and 22 weeks LMP' (uterine evacuation part): 'same precautions as for missed abortion (see above)' - confirmed by vetter B to sit in this section and to refer to 2 or more previous uterine scars, grand multiparity or overdistention. MSF missed-abortion precaution: 'Preferably use the combined regimen mifepristone + misoprostol'; 'Reduce the dose of misoprostol to 200 micrograms every 6 hours.'",
+        "min_age_years": null,
+        "max_age_years": null,
+        "min_weight_kg": null,
+        "max_weight_kg": null,
+        "covers_outside_main": false
+      }
+    ],
+    "field_notes": [
+      "400 micrograms every 3 hours read on MSF and WHO -> Verified (dose). Limits differ and are shown.",
+      "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+      "Vetter A 8b 2026-12-23: MSF re-opened: '400 micrograms sublingually every 3 hours until expulsion', 3 additional doses then consider evacuation - match. WHO 36b '≥ 14 weeks uterine size': '400 μg ... sublingually, vaginally or buccally every 3 hours' - match. Missing MSF uterine-scar reduction ('same precautions as for missed abortion') added as an alternative - vetter B confirm the sentence sits in the 13-22 week incomplete section. Verified stands. pregnancy_only checked.",
+      "Vetter B 8b 2026-12-23: added confirm_condition (vetter B design choice, lead may overturn): asks that failed pregnancy / incomplete abortion is confirmed before a dose is shown; keyword 'confirmed' or the entry id. pregnancy_only true - correct.",
+      "Vetter B 8b 2026-12-23: MSF re-opened: 13-22 weeks '400 micrograms sublingually every 3 hours until expulsion', consider instrumental evacuation after 3 additional doses; 'same precautions as for missed abortion (see above)' confirmed in this section (vetter A open item resolved). WHO Rec 36b 400 ug every 3 hours - match. Fixed: WHO 'no maximum' sentence was mis-attributed (Rec 31). Verified stands for the main dose; the scar alternative is MSF only and labelled."
+    ],
+    "id": "misoprostol_incomplete_abortion_13to22wk",
+    "name": "Misoprostol",
+    "route": "sublingual",
+    "indication": "incomplete abortion at 13 to 22 weeks",
+    "pregnancy_only": true,
+    "confirm_condition": {
+      "keywords": [],
+      "question": "Has it been confirmed that this pregnancy has already failed (no living pregnancy: missed abortion or fetal death), or is this an incomplete abortion with tissue left after the pregnancy has passed? This medicine ends a living pregnancy. If the pregnancy may still be alive (bleeding but possibly continuing, threatened abortion), do NOT give it; get skilled help. If confirmed, call again with indication set to this entry id."
+    }
+  },
+  {
+    "alternative_names": [
+      "Cytotec"
+    ],
+    "dose_mg_per_kg": null,
+    "frequency": "every 3 hours (MSF, up to 3 doses)",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "newborn_ok": false,
+    "adult_dose_mg": null,
+    "adult_dose": null,
+    "fixed_dose": "MSF (before 13 weeks LMP): 600 micrograms under the tongue OR 800 micrograms in the vagina (posterior fornix); if expulsion has not started by 3 hours, repeat every 3 hours, maximum 3 doses in total. WHO (under 14 weeks): mifepristone 200 mg by mouth, then at least 24 hours later misoprostol 800 micrograms; or misoprostol 800 micrograms alone by any route (buccal, vaginal or sublingual).",
+    "duration": "MSF: up to 3 doses in total. WHO executive summary: at 9 weeks or more 'repeat dosing of misoprostol is more efficacious'; no repeat interval and no maximum printed ('we do not provide a maximum number of doses') - GAP for the interval.",
+    "strengths": [
+      "200 microgram tablet (writer note)"
+    ],
+    "contraindications": [],
+    "warnings": [
+      "Incomplete abortion = miscarriage (or abortion) with tissue still in the womb; missed abortion = the pregnancy has stopped but has not come out (writer definitions).",
+      "Before giving: check for heavy bleeding and infection. Septic abortion (fever, foul discharge): MSF gives antibiotics and evacuation 'as soon as possible, irrespective of gestational age' - amoxicillin/clavulanic acid IV 1 g every 8 hours + gentamicin IM 5 mg/kg once daily, or ampicillin IV 2 g every 8 hours + metronidazole IV 500 mg every 8 hours + gentamicin (MSF ONC 2.1; live amoxicillin_clavulanate_iv_obstetric_infection).",
+      "Anti-D (Rh-negative women): WHO 'Recommend against' under 12 weeks; 'Standard of care applies' at 12 weeks or more (no dose on the page read).",
+      "Ectopic pregnancy (pregnancy outside the womb) is a different diagnosis - pain on one side, fainting, shoulder-tip pain: misoprostol does not treat it; get help (writer adaptation; MSF lists ectopic in the differential diagnosis).",
+      "MSF ONC 2.1 lists no misoprostol contraindications. Prior uterine incision (caesarean): WHO says providers 'decide the maximum number of doses of misoprostol'.",
+      "Live misoprostol_pph (bleeding after birth) is a different use with different doses.",
+      "MSF: 'no urgency' for evacuation without signs of infection or heavy bleeding; manual vacuum aspiration is the alternative. Bleeding and cramping expected within 3 hours (MSF).",
+      "ONLY after the pregnancy is known to have failed (missed abortion or fetal death) or after an incomplete abortion. These medicines end a living pregnancy (writer adaptation). MSF: 'Ultrasound is useful for confirming failed pregnancy or the presence of retained products of conception after incomplete abortion'; a pregnancy test helps when history and examination are inconclusive. Threatened abortion (pregnancy may continue): MSF advises reduced activity and looking for and treating infection (e.g. malaria, an STI) - not misoprostol. WHO Rec 10: 'there may be clinical reasons for using ultrasound scanning' case by case. Neither page requires a scan (vetter B 8b)"
+    ],
+    "seek_help": [
+      "Very heavy bleeding (soaking pads), fever, foul discharge, severe pain, or fainting: get skilled help - evacuation (aspiration) may be needed (MSF ONC 2.1; writer adaptation).",
+      "No expulsion after the doses listed: MSF says consider instrumental evacuation."
+    ],
+    "sources": [
+      {
+        "source": "MSF Essential obstetric and newborn care, 2.1 Abortion (2.1.3 Management; no update date on page)",
+        "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/2-1-abortion-51416075.html",
+        "quote": "Missed abortion before 13 weeks LMP: misoprostol '600 micrograms sublingually or 800 micrograms vaginally (in the posterior fornix)'; if expulsion has not started by 3 hours repeat every 3 hours, maximum '3 doses in total'; or manual vacuum aspiration. Missed abortion 13 to 22 weeks: mifepristone '200 mg single dose', then 1 to 2 days later misoprostol '400 micrograms sublingually or intravaginally' every 4 to 6 hours until labour starts, repeated the next day if needed; or misoprostol alone on the same schedule; 2 or more previous uterine scars, grand multiparity or uterine overdistention: prefer the combined regimen, misoprostol '200 micrograms every 6 hours', monitor for impending rupture. Incomplete abortion before 13 weeks: misoprostol '400 micrograms sublingually or 600 micrograms PO single dose' (aspiration under local anaesthesia preferred). 13 to 22 weeks: misoprostol '400 micrograms sublingually every 3 hours until expulsion'; no expulsion after 3 additional doses: consider instrumental evacuation. Septic abortion: amoxicillin/clavulanic acid IV '1 g every 8 hours' + gentamicin IM '5 mg/kg once daily', or ampicillin IV '2 g every 8 hours' + metronidazole IV '500 mg every 8 hours' + gentamicin; evacuate 'as soon as possible, irrespective of gestational age'. No misoprostol contraindications listed on the page. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+        "tier": 1,
+        "date": "2026-12-23"
+      },
+      {
+        "source": "WHO, Abortion care guideline, second edition: executive summary (year not printed on the page read)",
+        "url": "https://cdn.who.int/media/docs/default-source/reproductive-health/abortion/abortion-care-guideline-executive-summary.pdf?sfvrsn=bad3adac_3",
+        "quote": "Rec. 36a incomplete abortion (<14 weeks uterine size): '600 μg misoprostol administered orally or 400 μg misoprostol administered sublingually'. Rec. 36b (>=14 weeks): 'repeat doses of 400 μg misoprostol administered sublingually, vaginally or buccally every 3 hours'; providers 'should use caution and clinical judgement' on maximum doses. Rec. 31 missed abortion <14 weeks: '200 mg mifepristone administered orally, followed by 800 μg misoprostol'; alternative '800 μg misoprostol administered by any route (buccal, vaginal or sublingual)'; 'The minimum recommended interval between use of mifepristone and misoprostol is 24 hours.' Rec. 32 intrauterine fetal demise >=14 to <=28 weeks: '200 mg mifepristone administered orally, followed 1–2 days later by repeat doses of 400 μg misoprostol' 'administered sublingually or vaginally every 4–6 hours'; alternative misoprostol alone same. Prior uterine incision: providers 'decide the maximum number of doses of misoprostol'. Rec. 8: '<12 weeks: Recommend against anti-D immunoglobulin administration'; 'Standard of care applies for anti-D administration at gestational ages >= 12 weeks.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+        "tier": 1,
+        "date": "2026-12-23"
+      }
+    ],
+    "disagreements": [
+      "Sublingual dose differs for the same use: MSF 600 micrograms; WHO 800 micrograms (any route). Vaginal 800 micrograms agrees. WHO prefers mifepristone first (mifepristone_missed_abortion); MSF before 13 weeks uses misoprostol alone. All kept; MSF 600 micrograms is the lower sublingual figure. Gestation: MSF before 13 weeks LMP, WHO under 14 weeks."
+    ],
+    "status": "Provisional",
+    "alternative_doses": [
+      {
+        "label": "WHO Rec. 31 (under 14 weeks)",
+        "when": "missed abortion under 14 weeks gestational age (WHO Rec 31 wording '< 14 weeks'; not uterine size)",
+        "dose_mg_per_kg": null,
+        "frequency": "once; WHO: at 9 weeks or more 'repeat dosing of misoprostol is more efficacious' (no interval or maximum printed in the executive summary)",
+        "max_single_dose_mg": null,
+        "max_daily_mg": null,
+        "max_daily_mg_per_kg": null,
+        "duration": null,
+        "fixed_dose": "800 micrograms misoprostol (buccal, vaginal or sublingual), alone or at least 24 hours after mifepristone 200 mg by mouth (WHO).",
+        "source_url": "https://cdn.who.int/media/docs/default-source/reproductive-health/abortion/abortion-care-guideline-executive-summary.pdf?sfvrsn=bad3adac_3",
+        "quote": "'200 mg mifepristone administered orally, followed by 800 μg misoprostol'; alternative '800 μg misoprostol administered by any route (buccal, vaginal or sublingual)'; 'minimum recommended interval ... is 24 hours'.",
+        "min_age_years": null,
+        "max_age_years": null,
+        "min_weight_kg": null,
+        "max_weight_kg": null,
+        "covers_outside_main": false
+      }
+    ],
+    "field_notes": [
+      "Sources disagree on the sublingual dose (600 vs 800) -> Provisional; 800 vaginal agreed by both.",
+      "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+      "Vetter A 8b 2026-12-23: MSF re-opened: '600 micrograms sublingually or 800 micrograms vaginally (in the posterior fornix)', every 3 hours, 'max. 3 doses in total' - match. WHO Rec 31 re-opened: mifepristone 200 mg then 800 μg misoprostol by any route, interval at least 24 hours; or 800 μg misoprostol alone - match. WHO cut-off is '< 14 weeks' gestational age (Rec 36 alone says uterine size) - alternative label fixed. 600 vs 800 sublingual same use -> Provisional stands. pregnancy_only checked.",
+      "Vetter B 8b 2026-12-23: added confirm_condition (vetter B design choice, lead may overturn): asks that failed pregnancy / incomplete abortion is confirmed before a dose is shown; keyword 'confirmed' or the entry id. pregnancy_only true - correct.",
+      "Vetter B 8b 2026-12-23: MSF re-opened: 600 ug sublingual or 800 ug vaginal, repeat every 3 hours if not started, up to 3 doses total - match. WHO Rec 31 (gestational age <14 weeks) 800 ug any route alone or 24 h after mifepristone 200 mg; footnote '>= 9 weeks repeat dosing ... more efficacious' and 'we do not provide a maximum number of doses' - both in Rec 31, match. 600 vs 800 sublingual disagreement kept -> Provisional."
+    ],
+    "id": "misoprostol_missed_abortion_before13wk",
+    "name": "Misoprostol",
+    "route": "sublingual or vaginal",
+    "indication": "missed abortion before 13 weeks (pregnancy stopped but not expelled)",
+    "pregnancy_only": true,
+    "confirm_condition": {
+      "keywords": [],
+      "question": "Has it been confirmed that this pregnancy has already failed (no living pregnancy: missed abortion or fetal death), or is this an incomplete abortion with tissue left after the pregnancy has passed? This medicine ends a living pregnancy. If the pregnancy may still be alive (bleeding but possibly continuing, threatened abortion), do NOT give it; get skilled help. If confirmed, call again with indication set to this entry id."
+    }
+  },
+  {
+    "alternative_names": [
+      "Cytotec"
+    ],
+    "dose_mg_per_kg": null,
+    "frequency": "every 4 to 6 hours",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "newborn_ok": false,
+    "adult_dose_mg": null,
+    "adult_dose": null,
+    "fixed_dose": "400 micrograms under the tongue or in the vagina every 4 to 6 hours until labour starts (repeat the next day if needed), starting 1 to 2 days after mifepristone 200 mg by mouth if available, or misoprostol alone on the same schedule (MSF ONC 13-22 weeks; WHO Rec. 32, 14 to 28 weeks). MSF: 2 or more previous uterine scars, grand multiparity or overdistended uterus - prefer the combined regimen and reduce misoprostol to 200 micrograms every 6 hours.",
+    "duration": "Until labour starts; repeat the next day if needed (MSF).",
+    "strengths": [
+      "200 microgram tablet (writer note)"
+    ],
+    "contraindications": [],
+    "warnings": [
+      "Incomplete abortion = miscarriage (or abortion) with tissue still in the womb; missed abortion = the pregnancy has stopped but has not come out (writer definitions).",
+      "Before giving: check for heavy bleeding and infection. Septic abortion (fever, foul discharge): MSF gives antibiotics and evacuation 'as soon as possible, irrespective of gestational age' - amoxicillin/clavulanic acid IV 1 g every 8 hours + gentamicin IM 5 mg/kg once daily, or ampicillin IV 2 g every 8 hours + metronidazole IV 500 mg every 8 hours + gentamicin (MSF ONC 2.1; live amoxicillin_clavulanate_iv_obstetric_infection).",
+      "Anti-D (Rh-negative women): WHO 'Recommend against' under 12 weeks; 'Standard of care applies' at 12 weeks or more (no dose on the page read).",
+      "Ectopic pregnancy (pregnancy outside the womb) is a different diagnosis - pain on one side, fainting, shoulder-tip pain: misoprostol does not treat it; get help (writer adaptation; MSF lists ectopic in the differential diagnosis).",
+      "MSF ONC 2.1 lists no misoprostol contraindications. Prior uterine incision (caesarean): WHO says providers 'decide the maximum number of doses of misoprostol'.",
+      "Live misoprostol_pph (bleeding after birth) is a different use with different doses.",
+      "Uterine scars (MSF): watch closely for impending uterine rupture - MSF lists heart rate, blood pressure, contractions and pain (vetter B read); constant severe pain, bleeding, baby parts felt under the skin are writer adaptation.",
+      "WHO Rec 32 footnote: the misoprostol dose 'should be reduced for IUFD beyond 28 weeks' (fetal death after 28 weeks is outside this entry) (vetter A addition)",
+      "ONLY after the pregnancy is known to have failed (missed abortion or fetal death) or after an incomplete abortion. These medicines end a living pregnancy (writer adaptation). MSF: 'Ultrasound is useful for confirming failed pregnancy or the presence of retained products of conception after incomplete abortion'; a pregnancy test helps when history and examination are inconclusive. Threatened abortion (pregnancy may continue): MSF advises reduced activity and looking for and treating infection (e.g. malaria, an STI) - not misoprostol. WHO Rec 10: 'there may be clinical reasons for using ultrasound scanning' case by case. Neither page requires a scan (vetter B 8b)"
+    ],
+    "seek_help": [
+      "Very heavy bleeding (soaking pads), fever, foul discharge, severe pain, or fainting: get skilled help - evacuation (aspiration) may be needed (MSF ONC 2.1; writer adaptation).",
+      "No expulsion after the doses listed: MSF says consider instrumental evacuation."
+    ],
+    "sources": [
+      {
+        "source": "MSF Essential obstetric and newborn care, 2.1 Abortion (2.1.3 Management; no update date on page)",
+        "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/2-1-abortion-51416075.html",
+        "quote": "Missed abortion before 13 weeks LMP: misoprostol '600 micrograms sublingually or 800 micrograms vaginally (in the posterior fornix)'; if expulsion has not started by 3 hours repeat every 3 hours, maximum '3 doses in total'; or manual vacuum aspiration. Missed abortion 13 to 22 weeks: mifepristone '200 mg single dose', then 1 to 2 days later misoprostol '400 micrograms sublingually or intravaginally' every 4 to 6 hours until labour starts, repeated the next day if needed; or misoprostol alone on the same schedule; 2 or more previous uterine scars, grand multiparity or uterine overdistention: prefer the combined regimen, misoprostol '200 micrograms every 6 hours', monitor for impending rupture. Incomplete abortion before 13 weeks: misoprostol '400 micrograms sublingually or 600 micrograms PO single dose' (aspiration under local anaesthesia preferred). 13 to 22 weeks: misoprostol '400 micrograms sublingually every 3 hours until expulsion'; no expulsion after 3 additional doses: consider instrumental evacuation. Septic abortion: amoxicillin/clavulanic acid IV '1 g every 8 hours' + gentamicin IM '5 mg/kg once daily', or ampicillin IV '2 g every 8 hours' + metronidazole IV '500 mg every 8 hours' + gentamicin; evacuate 'as soon as possible, irrespective of gestational age'. No misoprostol contraindications listed on the page. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+        "tier": 1,
+        "date": "2026-12-23"
+      },
+      {
+        "source": "WHO, Abortion care guideline, second edition: executive summary (year not printed on the page read)",
+        "url": "https://cdn.who.int/media/docs/default-source/reproductive-health/abortion/abortion-care-guideline-executive-summary.pdf?sfvrsn=bad3adac_3",
+        "quote": "Rec. 36a incomplete abortion (<14 weeks uterine size): '600 μg misoprostol administered orally or 400 μg misoprostol administered sublingually'. Rec. 36b (>=14 weeks): 'repeat doses of 400 μg misoprostol administered sublingually, vaginally or buccally every 3 hours'; providers 'should use caution and clinical judgement' on maximum doses. Rec. 31 missed abortion <14 weeks: '200 mg mifepristone administered orally, followed by 800 μg misoprostol'; alternative '800 μg misoprostol administered by any route (buccal, vaginal or sublingual)'; 'The minimum recommended interval between use of mifepristone and misoprostol is 24 hours.' Rec. 32 intrauterine fetal demise >=14 to <=28 weeks: '200 mg mifepristone administered orally, followed 1–2 days later by repeat doses of 400 μg misoprostol' 'administered sublingually or vaginally every 4–6 hours'; alternative misoprostol alone same. Prior uterine incision: providers 'decide the maximum number of doses of misoprostol'. Rec. 8: '<12 weeks: Recommend against anti-D immunoglobulin administration'; 'Standard of care applies for anti-D administration at gestational ages >= 12 weeks.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+        "tier": 1,
+        "date": "2026-12-23"
+      }
+    ],
+    "disagreements": [
+      "Gestation: MSF 13 to 22 weeks; WHO intrauterine fetal demise 14 to 28 weeks. Same dose and interval. Reduced 200 micrograms every 6 hours with uterine scars is MSF only; WHO leaves the number of doses with prior uterine incision to the provider. All kept."
+    ],
+    "status": "Verified",
+    "alternative_doses": [
+      {
+        "label": "MSF: 2 or more uterine scars, grand multiparity or overdistended uterus",
+        "when": "missed abortion 13-22 weeks with 2+ uterine scars",
+        "dose_mg_per_kg": null,
+        "frequency": "every 6 hours",
+        "max_single_dose_mg": null,
+        "max_daily_mg": null,
+        "max_daily_mg_per_kg": null,
+        "duration": null,
+        "fixed_dose": "200 micrograms every 6 hours; MSF prefers the combined regimen after mifepristone 200 mg ('Preferably use the combined regimen mifepristone + misoprostol, as fewer numbers of misoprostol doses are required'); the reduced-dose bullet sits under the scar heading after both regimens and is not tied to one (MSF; corrected by vetter B from 'after mifepristone').",
+        "source_url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/2-1-abortion-51416075.html",
+        "quote": "Under 'In case of 2 or more previous uterine scars or grand multiparity or overdistention of the uterus': 'Preferably use the combined regimen mifepristone + misoprostol, as fewer numbers of misoprostol doses are required.' 'Reduce the dose of misoprostol to 200 micrograms every 6 hours.' (exact, vetter B)",
+        "min_age_years": null,
+        "max_age_years": null,
+        "min_weight_kg": null,
+        "max_weight_kg": null,
+        "covers_outside_main": false
+      }
+    ],
+    "field_notes": [
+      "400 micrograms every 4-6 hours read on MSF and WHO -> Verified (dose). Scar reduction single-source (MSF), shown as an alternative.",
+      "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+      "Vetter A 8b 2026-12-23: MSF re-opened: mifepristone '200 mg single dose', 1 to 2 days later misoprostol '400 micrograms sublingually or intravaginally ... every 4 to 6 hours until labour starts', repeat next day if needed; misoprostol alone same; scars '200 micrograms every 6 hours' - match. WHO Rec 32 '≥ 14 to ≤ 28 weeks': 200 mg mifepristone, 1-2 days later 400 μg sublingually or vaginally every 4-6 hours - match. Verified stands. pregnancy_only checked.",
+      "Vetter B 8b 2026-12-23: added confirm_condition (vetter B design choice, lead may overturn): asks that failed pregnancy / incomplete abortion is confirmed before a dose is shown; keyword 'confirmed' or the entry id. pregnancy_only true - correct.",
+      "Vetter B 8b 2026-12-23: MSF re-opened: mifepristone 200 mg then 1-2 days later 400 ug sublingual/vaginal every 4-6 h until labour, repeat next day; misoprostol alone same; scar precaution exact wording read - alternative wording corrected (not tied to the combined regimen). WHO Rec 32 (>=14 to <=28 weeks) 400 ug every 4-6 h, 1-2 days after mifepristone; 'reduced for IUFD beyond 28 weeks' - match. Verified stands (main dose two Tier 1)."
+    ],
+    "id": "misoprostol_missed_abortion_13to22wk",
+    "name": "Misoprostol",
+    "route": "sublingual or vaginal",
+    "indication": "missed abortion or fetal death at 13 to 22 weeks",
+    "pregnancy_only": true,
+    "confirm_condition": {
+      "keywords": [],
+      "question": "Has it been confirmed that this pregnancy has already failed (no living pregnancy: missed abortion or fetal death), or is this an incomplete abortion with tissue left after the pregnancy has passed? This medicine ends a living pregnancy. If the pregnancy may still be alive (bleeding but possibly continuing, threatened abortion), do NOT give it; get skilled help. If confirmed, call again with indication set to this entry id."
+    }
+  },
+  {
+    "alternative_names": [
+      "Mifeprex",
+      "RU-486"
+    ],
+    "dose_mg_per_kg": null,
+    "frequency": "once",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "newborn_ok": false,
+    "adult_dose_mg": 200,
+    "adult_dose": null,
+    "fixed_dose": "200 mg by mouth, single dose, then misoprostol: under 14 weeks at least 24 hours later (WHO Rec. 31); 13/14 weeks and over 1 to 2 days later (MSF 13-22 weeks; WHO Rec. 32, 14-28 weeks).",
+    "duration": "Single dose",
+    "strengths": [],
+    "contraindications": [],
+    "warnings": [
+      "Incomplete abortion = miscarriage (or abortion) with tissue still in the womb; missed abortion = the pregnancy has stopped but has not come out (writer definitions).",
+      "Before giving: check for heavy bleeding and infection. Septic abortion (fever, foul discharge): MSF gives antibiotics and evacuation 'as soon as possible, irrespective of gestational age' - amoxicillin/clavulanic acid IV 1 g every 8 hours + gentamicin IM 5 mg/kg once daily, or ampicillin IV 2 g every 8 hours + metronidazole IV 500 mg every 8 hours + gentamicin (MSF ONC 2.1; live amoxicillin_clavulanate_iv_obstetric_infection).",
+      "Anti-D (Rh-negative women): WHO 'Recommend against' under 12 weeks; 'Standard of care applies' at 12 weeks or more (no dose on the page read).",
+      "Ectopic pregnancy (pregnancy outside the womb) is a different diagnosis - pain on one side, fainting, shoulder-tip pain: misoprostol does not treat it; get help (writer adaptation; MSF lists ectopic in the differential diagnosis).",
+      "MSF ONC 2.1 lists no misoprostol contraindications. Prior uterine incision (caesarean): WHO says providers 'decide the maximum number of doses of misoprostol'.",
+      "Live misoprostol_pph (bleeding after birth) is a different use with different doses.",
+      "Misoprostol after mifepristone: misoprostol_missed_abortion_before13wk (WHO alternative 800 micrograms) or misoprostol_missed_abortion_13to22wk (400 micrograms every 4-6 hours).",
+      "ONLY after the pregnancy is known to have failed (missed abortion or fetal death) or after an incomplete abortion. These medicines end a living pregnancy (writer adaptation). MSF: 'Ultrasound is useful for confirming failed pregnancy or the presence of retained products of conception after incomplete abortion'; a pregnancy test helps when history and examination are inconclusive. Threatened abortion (pregnancy may continue): MSF advises reduced activity and looking for and treating infection (e.g. malaria, an STI) - not misoprostol. WHO Rec 10: 'there may be clinical reasons for using ultrasound scanning' case by case. Neither page requires a scan (vetter B 8b)"
+    ],
+    "seek_help": [
+      "Very heavy bleeding (soaking pads), fever, foul discharge, severe pain, or fainting: get skilled help - evacuation (aspiration) may be needed (MSF ONC 2.1; writer adaptation).",
+      "No expulsion after the doses listed: MSF says consider instrumental evacuation."
+    ],
+    "sources": [
+      {
+        "source": "MSF Essential obstetric and newborn care, 2.1 Abortion (2.1.3 Management; no update date on page)",
+        "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/2-1-abortion-51416075.html",
+        "quote": "Missed abortion before 13 weeks LMP: misoprostol '600 micrograms sublingually or 800 micrograms vaginally (in the posterior fornix)'; if expulsion has not started by 3 hours repeat every 3 hours, maximum '3 doses in total'; or manual vacuum aspiration. Missed abortion 13 to 22 weeks: mifepristone '200 mg single dose', then 1 to 2 days later misoprostol '400 micrograms sublingually or intravaginally' every 4 to 6 hours until labour starts, repeated the next day if needed; or misoprostol alone on the same schedule; 2 or more previous uterine scars, grand multiparity or uterine overdistention: prefer the combined regimen, misoprostol '200 micrograms every 6 hours', monitor for impending rupture. Incomplete abortion before 13 weeks: misoprostol '400 micrograms sublingually or 600 micrograms PO single dose' (aspiration under local anaesthesia preferred). 13 to 22 weeks: misoprostol '400 micrograms sublingually every 3 hours until expulsion'; no expulsion after 3 additional doses: consider instrumental evacuation. Septic abortion: amoxicillin/clavulanic acid IV '1 g every 8 hours' + gentamicin IM '5 mg/kg once daily', or ampicillin IV '2 g every 8 hours' + metronidazole IV '500 mg every 8 hours' + gentamicin; evacuate 'as soon as possible, irrespective of gestational age'. No misoprostol contraindications listed on the page. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+        "tier": 1,
+        "date": "2026-12-23"
+      },
+      {
+        "source": "WHO, Abortion care guideline, second edition: executive summary (year not printed on the page read)",
+        "url": "https://cdn.who.int/media/docs/default-source/reproductive-health/abortion/abortion-care-guideline-executive-summary.pdf?sfvrsn=bad3adac_3",
+        "quote": "Rec. 36a incomplete abortion (<14 weeks uterine size): '600 μg misoprostol administered orally or 400 μg misoprostol administered sublingually'. Rec. 36b (>=14 weeks): 'repeat doses of 400 μg misoprostol administered sublingually, vaginally or buccally every 3 hours'; providers 'should use caution and clinical judgement' on maximum doses. Rec. 31 missed abortion <14 weeks: '200 mg mifepristone administered orally, followed by 800 μg misoprostol'; alternative '800 μg misoprostol administered by any route (buccal, vaginal or sublingual)'; 'The minimum recommended interval between use of mifepristone and misoprostol is 24 hours.' Rec. 32 intrauterine fetal demise >=14 to <=28 weeks: '200 mg mifepristone administered orally, followed 1–2 days later by repeat doses of 400 μg misoprostol' 'administered sublingually or vaginally every 4–6 hours'; alternative misoprostol alone same. Prior uterine incision: providers 'decide the maximum number of doses of misoprostol'. Rec. 8: '<12 weeks: Recommend against anti-D immunoglobulin administration'; 'Standard of care applies for anti-D administration at gestational ages >= 12 weeks.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+        "tier": 1,
+        "date": "2026-12-23"
+      }
+    ],
+    "disagreements": [
+      "MSF uses mifepristone only from 13 weeks (before 13 weeks MSF gives misoprostol alone); WHO recommends it before 14 weeks as well. Both kept."
+    ],
+    "status": "Verified",
+    "alternative_doses": [],
+    "field_notes": [
+      "200 mg single dose read on MSF and WHO -> Verified.",
+      "Mifepristone is not a controlled substance (writer knowledge; check EXCLUDED_TOPICS policy with owner if in doubt).",
+      "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+      "Vetter A 8b 2026-12-23: MSF (13-22 weeks) 'mifepristone 200 mg single dose' and WHO Rec 31/32 '200 mg mifepristone administered orally' - match. Intervals: WHO minimum 24 hours (Rec 31), 1-2 days (Rec 32, MSF) - match. Verified stands. pregnancy_only checked. Not a controlled substance.",
+      "Vetter B 8b 2026-12-23: added confirm_condition (vetter B design choice, lead may overturn): asks that failed pregnancy / incomplete abortion is confirmed before a dose is shown; keyword 'confirmed' or the entry id. pregnancy_only true - correct.",
+      "Vetter B 8b 2026-12-23: MSF '200 mg' single dose PO (13-22 weeks) and WHO Rec 31/32 '200 mg mifepristone administered orally' - match; intervals 24 h minimum (Rec 31) and 1-2 days (MSF, Rec 32) - match. Not a controlled substance. Verified stands."
+    ],
+    "id": "mifepristone_missed_abortion",
+    "name": "Mifepristone",
+    "route": "oral",
+    "indication": "missed abortion or fetal death in the womb: before misoprostol",
+    "pregnancy_only": true,
+    "confirm_condition": {
+      "keywords": [],
+      "question": "Has it been confirmed that this pregnancy has already failed (no living pregnancy: missed abortion or fetal death), or is this an incomplete abortion with tissue left after the pregnancy has passed? This medicine ends a living pregnancy. If the pregnancy may still be alive (bleeding but possibly continuing, threatened abortion), do NOT give it; get skilled help. If confirmed, call again with indication set to this entry id."
+    }
+  }
+]
