@@ -161,3 +161,26 @@ R7 counts: 13 human medicine/use needs (5 drafting in round 5), 1 veterinary gro
 - anti-sickness medicine (e.g. metoclopramide), nausea in palliative care — cards: H456 — live haloperidol entries are psychosis/delirium: different use
 - lidocaine, hip nerve block (fascia iliaca block) for hip fracture pain — cards: H457 — live lidocaine entry is local infiltration: different use
 - omeprazole (or other acid reducer) and antacids, indigestion / reflux / stomach ulcer; H. pylori eradication regimen — cards: H460
+
+## R11 writer needs (H448-H454, 2026-12-23)
+
+- laxatives (bulk-forming ispaghula/psyllium, osmotic lactulose or macrogol, stimulant senna), constipation and piles — cards: H448
+- haemorrhoid creams/ointments (local anaesthetic, soothing, steroid) and glyceryl trinitrate ointment for anal fissure — cards: H448
+- lidocaine, opening a clotted (thrombosed) pile — cards: H448 — lidocaine_local_infiltration is for wound cleaning/suturing: different use
+- antibiotic for perianal or pilonidal abscess — cards: H448
+- salbutamol, COPD breathlessness — cards: H450 — live salbutamol entries are asthma attacks: different use
+- prednisolone, COPD flare-up (5-day course, NHS) — cards: H450 — live prednisolone entries are asthma/croup/allergic: different use
+- antibiotics, COPD flare-up with chest infection — cards: H450
+- phosphate binders (calcium acetate, calcium carbonate) and vitamin D in chronic kidney disease; kidney dose reductions — cards: H450
+- vitamin D and calcium for older adults / osteoporosis; osteoporosis medicines — cards: H450 (also H272)
+- aspirin, arthritis and severe arthritis (Hesperian schedules) — cards: H451 — aspirin_oral_pain_adult is pain and fever: different use
+- antibiotic for an infected (septic) joint (Hesperian names penicillin) — cards: H451
+- nerve-pain medicine for sciatica — cards: H451 — amitriptyline_nerve_pain / carbamazepine_nerve_pain exist but no opened source links them to sciatica
+- antibiotics for epididymitis/orchitis — cards: H452
+- antibiotic for prostate infection with fever (Hesperian names ampicillin, tetracycline) — cards: H452 — ampicillin entries are IV severe infection: different use
+- alpha-blocker (e.g. tamsulosin) for enlarged prostate — cards: H452
+- phenytoin, epilepsy (long-term) — cards: H453
+- ergotamine with caffeine (Cafergot) and other migraine medicines — cards: H453 — not in pregnancy (Hesperian)
+- aspirin after stroke (only once bleeding excluded) — cards: H453 — needs a source first
+- levodopa (Parkinson's disease) — cards: H453
+- Not added (controlled, excluded on purpose): buccal/intranasal midazolam and phenobarbital for seizures; codeine combinations for migraine or pain — cards: H448, H453
