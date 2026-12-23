@@ -1,0 +1,495 @@
+round10 calc run, 2026-12-23 (vetter A). Merged temp copy /home/claude/scratch/r10vA/data: drug_doses.json (450) + round10.json (17) = 467 before the patch removals. Called with indication=<entry id>, route=<entry route>.
+duplicate ids vs live: []
+patch applied in temp copy; archived+removed: ['erythromycin_chlamydia_newborn_infant', 'azithromycin_chlamydia_newborn_infant'] ; total entries now 465
+validate() errors: []
+
+=== erythromycin_chlamydia_eye_newborn (Verified) | chlamydia eye infection in a newborn (ophthalmia neonatorum or neonatal conjunctivitis): newborn up to 30 days
+  newborn 0.02y 3.5kg      43.8-43.8 mg per dose (4 times a day), daily top 175.0 mg, max for person None
+  2m 4.5kg                 REFUSED: Not covered above age 0.08 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered above age 0.08 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered above age 0.08 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered above age 0.08 years (person is 7). No vetted dose covers this person; get help.
+  6y 20kg                  REFUSED: Not covered above age 0.08 years (person is 6). No vetted dose covers this person; get help.
+  10y 27kg                 REFUSED: Not covered above age 0.08 years (person is 10). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered above age 0.08 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered above age 0.08 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered above age 0.08 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered above age 0.08 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered above age 0.08 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+  adult 40y 120kg          REFUSED: Not covered above age 0.08 years (person is 40). No vetted dose covers this person; get help.
+  adult 40y 130kg          REFUSED: Not covered above age 0.08 years (person is 40). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        REFUSED: Not covered above age 0.08 years (person is 16). No vetted dose covers this person; get help.
+
+=== erythromycin_chlamydia_pneumonia_infant (Provisional) | chlamydia pneumonia in an infant (staccato cough, fast breathing): infant 1 to 3 months
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 56.2-56.2 mg per dose (4 times a day), daily top 225.0 mg, max for person None
+  1y 10kg                  REFUSED: Not covered above age 0.25 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered above age 0.25 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered above age 0.25 years (person is 7). No vetted dose covers this person; get help.
+  6y 20kg                  REFUSED: Not covered above age 0.25 years (person is 6). No vetted dose covers this person; get help.
+  10y 27kg                 REFUSED: Not covered above age 0.25 years (person is 10). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered above age 0.25 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered above age 0.25 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered above age 0.25 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered above age 0.25 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered above age 0.25 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Not covered above age 0.25 years (person is 30). No vetted dose covers this person; get help.
+  adult 40y 120kg          REFUSED: Not covered above age 0.25 years (person is 40). No vetted dose covers this person; get help.
+  adult 40y 130kg          REFUSED: Not covered above age 0.25 years (person is 40). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 0.25 years (person is 30). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        REFUSED: Not covered above age 0.25 years (person is 16). No vetted dose covers this person; get help.
+
+=== azithromycin_chlamydia_eye_newborn (Provisional) | chlamydia eye infection in a newborn (ophthalmia neonatorum or neonatal conjunctivitis): newborn up to 28 days, with ceftriaxone
+  newborn 0.02y 3.5kg      70.0-70.0 mg per dose (once daily), daily top 70.0 mg, max for person None
+  2m 4.5kg                 REFUSED: Not covered above age 0.08 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered above age 0.08 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered above age 0.08 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered above age 0.08 years (person is 7). No vetted dose covers this person; get help.
+  6y 20kg                  REFUSED: Not covered above age 0.08 years (person is 6). No vetted dose covers this person; get help.
+  10y 27kg                 REFUSED: Not covered above age 0.08 years (person is 10). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered above age 0.08 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered above age 0.08 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered above age 0.08 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered above age 0.08 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered above age 0.08 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+  adult 40y 120kg          REFUSED: Not covered above age 0.08 years (person is 40). No vetted dose covers this person; get help.
+  adult 40y 130kg          REFUSED: Not covered above age 0.08 years (person is 40). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 0.08 years (person is 30). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        REFUSED: Not covered above age 0.08 years (person is 16). No vetted dose covers this person; get help.
+
+=== azithromycin_chlamydia_pneumonia_infant (Provisional) | chlamydia pneumonia in an infant (staccato cough, fast breathing), alternative to erythromycin: infant 1 to 3 months
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 90.0-90.0 mg per dose (once daily), daily top 90.0 mg, max for person None
+  1y 10kg                  REFUSED: Not covered above age 0.25 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered above age 0.25 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered above age 0.25 years (person is 7). No vetted dose covers this person; get help.
+  6y 20kg                  REFUSED: Not covered above age 0.25 years (person is 6). No vetted dose covers this person; get help.
+  10y 27kg                 REFUSED: Not covered above age 0.25 years (person is 10). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered above age 0.25 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered above age 0.25 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered above age 0.25 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered above age 0.25 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered above age 0.25 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Not covered above age 0.25 years (person is 30). No vetted dose covers this person; get help.
+  adult 40y 120kg          REFUSED: Not covered above age 0.25 years (person is 40). No vetted dose covers this person; get help.
+  adult 40y 130kg          REFUSED: Not covered above age 0.25 years (person is 40). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 0.25 years (person is 30). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        REFUSED: Not covered above age 0.25 years (person is 16). No vetted dose covers this person; get help.
+
+=== omeprazole_h_pylori_child_15to30kg (Provisional) | H. pylori eradication (stomach-ulcer germ), with two antibiotics: child over 4 years, 15 to 30 kg
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 4 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 4 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 4 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  FIXED: Child over 4 years, 15 to 30 kg: omeprazole 10 mg twice a day for one week, with amoxicillin 25 mg/kg and clarithromycin 7.5 mg/kg twice a day; specialist-supervised (ome
+  7y 22kg                  FIXED: Child over 4 years, 15 to 30 kg: omeprazole 10 mg twice a day for one week, with amoxicillin 25 mg/kg and clarithromycin 7.5 mg/kg twice a day; specialist-supervised (ome
+  6y 20kg                  FIXED: Child over 4 years, 15 to 30 kg: omeprazole 10 mg twice a day for one week, with amoxicillin 25 mg/kg and clarithromycin 7.5 mg/kg twice a day; specialist-supervised (ome
+  10y 27kg                 FIXED: Child over 4 years, 15 to 30 kg: omeprazole 10 mg twice a day for one week, with amoxicillin 25 mg/kg and clarithromycin 7.5 mg/kg twice a day; specialist-supervised (ome
+  10y 30kg                 FIXED: Child over 4 years, 15 to 30 kg: omeprazole 10 mg twice a day for one week, with amoxicillin 25 mg/kg and clarithromycin 7.5 mg/kg twice a day; specialist-supervised (ome
+  10y 44kg                 REFUSED: Only covers weight under 31 kg (person is 44 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead omeprazole_h_pylori_child_31kg
+  12y 40kg                 REFUSED: Only covers weight under 31 kg (person is 40 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead omeprazole_h_pylori_child_31kg
+  14y 50kg                 REFUSED: Only covers weight under 31 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead omeprazole_h_pylori_child_31kg
+  15y 55kg                 REFUSED: Only covers weight under 31 kg (person is 55 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead omeprazole_h_pylori_child_31kg
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead omeprazole_h_pylori_adult
+  adult 40y 120kg          REFUSED: Not covered above age 17.99 years (person is 40). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead omeprazole_h_pylori_adult
+  adult 40y 130kg          REFUSED: Not covered above age 17.99 years (person is 40). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead omeprazole_h_pylori_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead omeprazole_h_pylori_adult
+  pregnant 16y 55kg        REFUSED: Only covers weight under 31 kg (person is 55 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead omeprazole_h_pylori_child_31kg
+
+=== omeprazole_h_pylori_child_31kg (Provisional) | H. pylori eradication (stomach-ulcer germ), with two antibiotics: child over 4 years, 31 kg and over
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 4 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 4 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 4 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under 31 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead omeprazole_h_pylori_child_15to30kg
+  7y 22kg                  REFUSED: Not covered under 31 kg (person is 22 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead omeprazole_h_pylori_child_15to30kg
+  6y 20kg                  REFUSED: Not covered under 31 kg (person is 20 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead omeprazole_h_pylori_child_15to30kg
+  10y 27kg                 REFUSED: Not covered under 31 kg (person is 27 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead omeprazole_h_pylori_child_15to30kg
+  10y 30kg                 REFUSED: Not covered under 31 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead omeprazole_h_pylori_child_15to30kg
+  10y 44kg                 FIXED: Child over 4 years, 31 kg and over (SmPC bands 31-40 kg and over 40 kg): omeprazole 20 mg twice a day for one week; 31-40 kg with amoxicillin 750 mg + clarithromycin 7.5 
+  12y 40kg                 FIXED: Child over 4 years, 31 kg and over (SmPC bands 31-40 kg and over 40 kg): omeprazole 20 mg twice a day for one week; 31-40 kg with amoxicillin 750 mg + clarithromycin 7.5 
+  14y 50kg                 FIXED: Child over 4 years, 31 kg and over (SmPC bands 31-40 kg and over 40 kg): omeprazole 20 mg twice a day for one week; 31-40 kg with amoxicillin 750 mg + clarithromycin 7.5 
+  15y 55kg                 FIXED: Child over 4 years, 31 kg and over (SmPC bands 31-40 kg and over 40 kg): omeprazole 20 mg twice a day for one week; 31-40 kg with amoxicillin 750 mg + clarithromycin 7.5 
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead omeprazole_h_pylori_adult
+  adult 40y 120kg          REFUSED: Not covered above age 17.99 years (person is 40). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead omeprazole_h_pylori_adult
+  adult 40y 130kg          REFUSED: Not covered above age 17.99 years (person is 40). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead omeprazole_h_pylori_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead omeprazole_h_pylori_adult
+  pregnant 16y 55kg        FIXED: Child over 4 years, 31 kg and over (SmPC bands 31-40 kg and over 40 kg): omeprazole 20 mg twice a day for one week; 31-40 kg with amoxicillin 750 mg + clarithromycin 7.5 
+
+=== metronidazole_h_pylori_child (Provisional) | H. pylori eradication (stomach-ulcer germ), with omeprazole and a second antibiotic: child | avoid_in_pregnancy
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 4 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 4 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 4 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  180.0-180.0 mg per dose (twice a day), daily top 360.0 mg, max for person 1000.0
+  7y 22kg                  220.0-220.0 mg per dose (twice a day), daily top 440.0 mg, max for person 1000.0
+  6y 20kg                  200.0-200.0 mg per dose (twice a day), daily top 400.0 mg, max for person 1000.0
+  10y 27kg                 270.0-270.0 mg per dose (twice a day), daily top 540.0 mg, max for person 1000.0
+  10y 30kg                 300.0-300.0 mg per dose (twice a day), daily top 600.0 mg, max for person 1000.0
+  10y 44kg                 440.0-440.0 mg per dose (twice a day), daily top 880.0 mg, max for person 1000.0
+  12y 40kg                 400.0-400.0 mg per dose (twice a day), daily top 800.0 mg, max for person 1000.0
+  14y 50kg                 500.0-500.0 mg per dose (twice a day), daily top 1000.0 mg, max for person 1000.0
+  15y 55kg                 500-500 mg per dose (twice a day), daily top 1000.0 mg, max for person 1000.0 [capped]
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_h_pylori_adult
+  adult 40y 120kg          REFUSED: Not covered above age 17.99 years (person is 40). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_h_pylori_adult
+  adult 40y 130kg          REFUSED: Not covered above age 17.99 years (person is 40). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_h_pylori_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead metronidazole_h_pylori_adult
+  pregnant 16y 55kg        500-500 mg per dose (twice a day), daily top 1000.0 mg, max for person 1000.0 [capped] | PREGNANCY WARNING (1 cautions)
+
+=== hrze_fdc_tb_intensive_25to29kg (Provisional) | tuberculosis intensive phase fixed-dose combination: 25 to under 30 kg
+  newborn 0.02y 3.5kg      REFUSED: Not covered under 25 kg (person is 3.5 kg). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under 25 kg (person is 4.5 kg). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under 25 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under 25 kg (person is 18 kg). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under 25 kg (person is 22 kg). No vetted dose covers this person; get help.
+  6y 20kg                  REFUSED: Not covered under 25 kg (person is 20 kg). No vetted dose covers this person; get help.
+  10y 27kg                 FIXED: 25 to under 30 kg: 2 adult HRZE tablets (isoniazid 75 mg / rifampicin 150 mg / pyrazinamide 400 mg / ethambutol 275 mg) once daily (WHO handbook 2022 Table 5.7, 'Dosages 
+  10y 30kg                 REFUSED: Only covers weight under 30 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_30to34kg
+  10y 44kg                 REFUSED: Only covers weight under 30 kg (person is 44 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_40to54kg
+  12y 40kg                 REFUSED: Only covers weight under 30 kg (person is 40 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_40to54kg
+  14y 50kg                 REFUSED: Only covers weight under 30 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_40to54kg
+  15y 55kg                 REFUSED: Only covers weight under 30 kg (person is 55 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_55kg
+  adult 30y 70kg           REFUSED: Only covers weight under 30 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_55kg
+  adult 40y 120kg          REFUSED: Only covers weight under 30 kg (person is 120 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_55kg
+  adult 40y 130kg          REFUSED: Only covers weight under 30 kg (person is 130 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_55kg
+  pregnant adult 30y 70kg  REFUSED: Only covers weight under 30 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_55kg
+  pregnant 16y 55kg        REFUSED: Only covers weight under 30 kg (person is 55 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_55kg
+
+=== hr_fdc_tb_continuation_25to29kg (Provisional) | tuberculosis continuation phase fixed-dose combination: 25 to under 30 kg
+  newborn 0.02y 3.5kg      REFUSED: Not covered under 25 kg (person is 3.5 kg). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under 25 kg (person is 4.5 kg). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under 25 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under 25 kg (person is 18 kg). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under 25 kg (person is 22 kg). No vetted dose covers this person; get help.
+  6y 20kg                  REFUSED: Not covered under 25 kg (person is 20 kg). No vetted dose covers this person; get help.
+  10y 27kg                 FIXED: 25 to under 30 kg: 2 adult HR tablets (isoniazid 75 mg / rifampicin 150 mg) once daily (WHO handbook 2022 Table 5.7, 'Dosages based on expert opinion').
+  10y 30kg                 REFUSED: Only covers weight under 30 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hr_fdc_tb_continuation_30to34kg
+  10y 44kg                 REFUSED: Only covers weight under 30 kg (person is 44 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hr_fdc_tb_continuation_35to54kg
+  12y 40kg                 REFUSED: Only covers weight under 30 kg (person is 40 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hr_fdc_tb_continuation_35to54kg
+  14y 50kg                 REFUSED: Only covers weight under 30 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hr_fdc_tb_continuation_35to54kg
+  15y 55kg                 REFUSED: Only covers weight under 30 kg (person is 55 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hr_fdc_tb_continuation_55kg
+  adult 30y 70kg           REFUSED: Only covers weight under 30 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hr_fdc_tb_continuation_55kg
+  adult 40y 120kg          REFUSED: Only covers weight under 30 kg (person is 120 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hr_fdc_tb_continuation_55kg
+  adult 40y 130kg          REFUSED: Only covers weight under 30 kg (person is 130 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hr_fdc_tb_continuation_55kg
+  pregnant adult 30y 70kg  REFUSED: Only covers weight under 30 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hr_fdc_tb_continuation_55kg
+  pregnant 16y 55kg        REFUSED: Only covers weight under 30 kg (person is 55 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hr_fdc_tb_continuation_55kg
+
+=== lactulose_constipation_child_1to6 (Provisional) | constipation: child 1 to 6 years
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 1 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 1 years (person is 0.17). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_infant_under1
+  1y 10kg                  FIXED: Child 1 to 6 years: 5 to 10 ml of lactulose solution (3.335 g/5 ml) daily, start and maintenance (= 3 to 7 g lactulose; lactulose SmPC).
+  5y 18kg                  FIXED: Child 1 to 6 years: 5 to 10 ml of lactulose solution (3.335 g/5 ml) daily, start and maintenance (= 3 to 7 g lactulose; lactulose SmPC).
+  7y 22kg                  REFUSED: Not covered above age 6.99 years (person is 7). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_7to14
+  6y 20kg                  FIXED: Child 1 to 6 years: 5 to 10 ml of lactulose solution (3.335 g/5 ml) daily, start and maintenance (= 3 to 7 g lactulose; lactulose SmPC).
+  10y 27kg                 REFUSED: Not covered above age 6.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_7to14
+  10y 30kg                 REFUSED: Not covered above age 6.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_7to14
+  10y 44kg                 REFUSED: Not covered above age 6.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_7to14
+  12y 40kg                 REFUSED: Not covered above age 6.99 years (person is 12). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_7to14
+  14y 50kg                 REFUSED: Not covered above age 6.99 years (person is 14). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_7to14
+  15y 55kg                 REFUSED: Not covered above age 6.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+  adult 30y 70kg           REFUSED: Not covered above age 6.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+  adult 40y 120kg          REFUSED: Not covered above age 6.99 years (person is 40). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+  adult 40y 130kg          REFUSED: Not covered above age 6.99 years (person is 40). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 6.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+  pregnant 16y 55kg        REFUSED: Not covered above age 6.99 years (person is 16). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+
+=== lactulose_constipation_infant_under1 (Provisional) | constipation: infant under 1 year
+  newborn 0.02y 3.5kg      REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  2m 4.5kg                 FIXED: Infant under 1 year: up to 5 ml of lactulose solution (3.335 g/5 ml) daily, start and maintenance (= up to 3 g lactulose; lactulose SmPC).
+  1y 10kg                  REFUSED: Not covered above age 0.99 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_1to6
+  5y 18kg                  REFUSED: Not covered above age 0.99 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_1to6
+  7y 22kg                  REFUSED: Not covered above age 0.99 years (person is 7). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_7to14
+  6y 20kg                  REFUSED: Not covered above age 0.99 years (person is 6). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_1to6
+  10y 27kg                 REFUSED: Not covered above age 0.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_7to14
+  10y 30kg                 REFUSED: Not covered above age 0.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_7to14
+  10y 44kg                 REFUSED: Not covered above age 0.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_7to14
+  12y 40kg                 REFUSED: Not covered above age 0.99 years (person is 12). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_7to14
+  14y 50kg                 REFUSED: Not covered above age 0.99 years (person is 14). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_7to14
+  15y 55kg                 REFUSED: Not covered above age 0.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+  adult 30y 70kg           REFUSED: Not covered above age 0.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+  adult 40y 120kg          REFUSED: Not covered above age 0.99 years (person is 40). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+  adult 40y 130kg          REFUSED: Not covered above age 0.99 years (person is 40). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 0.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+  pregnant 16y 55kg        REFUSED: Not covered above age 0.99 years (person is 16). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+
+=== macrogol_constipation_infant_1to11m (Provisional) | constipation: infant 1 to 11 months (paediatric sachets)
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 FIXED: Infant 1 to 11 months: half to 1 paediatric sachet a day (NHS). The SmPC does NOT recommend it under 1 year. | other: NHS faecal impaction, 1 to 11 months=applies
+  1y 10kg                  REFUSED: Not covered above age 0.99 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_1to5
+  5y 18kg                  REFUSED: Not covered above age 0.99 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_1to5
+  7y 22kg                  REFUSED: Not covered above age 0.99 years (person is 7). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_7to11
+  6y 20kg                  REFUSED: Not covered above age 0.99 years (person is 6). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_6
+  10y 27kg                 REFUSED: Not covered above age 0.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_7to11
+  10y 30kg                 REFUSED: Not covered above age 0.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_7to11
+  10y 44kg                 REFUSED: Not covered above age 0.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_7to11
+  12y 40kg                 REFUSED: Not covered above age 0.99 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered above age 0.99 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered above age 0.99 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Not covered above age 0.99 years (person is 30). No vetted dose covers this person; get help.
+  adult 40y 120kg          REFUSED: Not covered above age 0.99 years (person is 40). No vetted dose covers this person; get help.
+  adult 40y 130kg          REFUSED: Not covered above age 0.99 years (person is 40). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 0.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        REFUSED: Not covered above age 0.99 years (person is 16). No vetted dose covers this person; get help.
+
+=== macrogol_constipation_child_1to5 (Provisional) | constipation: child 1 to 5 years (paediatric sachets)
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 1 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 1 years (person is 0.17). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_infant_1to11m
+  1y 10kg                  FIXED: Child 1 to 5 years: start 1 paediatric sachet a day (SmPC 1-6 years; NHS 12 months to 5 years). Adjust to regular soft stools, increasing every second day (SmPC). Maximum
+  5y 18kg                  FIXED: Child 1 to 5 years: start 1 paediatric sachet a day (SmPC 1-6 years; NHS 12 months to 5 years). Adjust to regular soft stools, increasing every second day (SmPC). Maximum
+  7y 22kg                  REFUSED: Not covered above age 5.99 years (person is 7). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_7to11
+  6y 20kg                  REFUSED: Not covered above age 5.99 years (person is 6). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_6
+  10y 27kg                 REFUSED: Not covered above age 5.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_7to11
+  10y 30kg                 REFUSED: Not covered above age 5.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_7to11
+  10y 44kg                 REFUSED: Not covered above age 5.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_7to11
+  12y 40kg                 REFUSED: Not covered above age 5.99 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered above age 5.99 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered above age 5.99 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Not covered above age 5.99 years (person is 30). No vetted dose covers this person; get help.
+  adult 40y 120kg          REFUSED: Not covered above age 5.99 years (person is 40). No vetted dose covers this person; get help.
+  adult 40y 130kg          REFUSED: Not covered above age 5.99 years (person is 40). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 5.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        REFUSED: Not covered above age 5.99 years (person is 16). No vetted dose covers this person; get help.
+
+=== macrogol_constipation_child_6 (Provisional) | constipation: child aged 6 years (paediatric sachets)
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 6 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 6 years (person is 0.17). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_infant_1to11m
+  1y 10kg                  REFUSED: Not covered under age 6 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_1to5
+  5y 18kg                  REFUSED: Not covered under age 6 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_1to5
+  7y 22kg                  REFUSED: Not covered above age 6.99 years (person is 7). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_7to11
+  6y 20kg                  FIXED: Child aged 6: start 1 paediatric sachet a day (SmPC 1-6 years band; the stricter). NHS (6 to 11 years) gives 1 sachet twice a day. Adjust to regular soft stools, increasi | other: NHS 6 to 11 years band=applies
+  10y 27kg                 REFUSED: Not covered above age 6.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_7to11
+  10y 30kg                 REFUSED: Not covered above age 6.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_7to11
+  10y 44kg                 REFUSED: Not covered above age 6.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_7to11
+  12y 40kg                 REFUSED: Not covered above age 6.99 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered above age 6.99 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered above age 6.99 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Not covered above age 6.99 years (person is 30). No vetted dose covers this person; get help.
+  adult 40y 120kg          REFUSED: Not covered above age 6.99 years (person is 40). No vetted dose covers this person; get help.
+  adult 40y 130kg          REFUSED: Not covered above age 6.99 years (person is 40). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 6.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        REFUSED: Not covered above age 6.99 years (person is 16). No vetted dose covers this person; get help.
+
+=== macrogol_constipation_child_7to11 (Verified) | constipation: child 7 to 11 years (paediatric sachets)
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 7 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 7 years (person is 0.17). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_infant_1to11m
+  1y 10kg                  REFUSED: Not covered under age 7 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_1to5
+  5y 18kg                  REFUSED: Not covered under age 7 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_1to5
+  7y 22kg                  FIXED: Child 7 to 11 years: start 2 paediatric sachets a day (SmPC 2 daily; NHS 1 sachet twice a day). Adjust to regular soft stools, increasing every second day; maximum normal
+  6y 20kg                  REFUSED: Not covered under age 7 years (person is 6). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_constipation_child_6
+  10y 27kg                 FIXED: Child 7 to 11 years: start 2 paediatric sachets a day (SmPC 2 daily; NHS 1 sachet twice a day). Adjust to regular soft stools, increasing every second day; maximum normal
+  10y 30kg                 FIXED: Child 7 to 11 years: start 2 paediatric sachets a day (SmPC 2 daily; NHS 1 sachet twice a day). Adjust to regular soft stools, increasing every second day; maximum normal
+  10y 44kg                 FIXED: Child 7 to 11 years: start 2 paediatric sachets a day (SmPC 2 daily; NHS 1 sachet twice a day). Adjust to regular soft stools, increasing every second day; maximum normal
+  12y 40kg                 REFUSED: Not covered above age 11.99 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered above age 11.99 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered above age 11.99 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Not covered above age 11.99 years (person is 30). No vetted dose covers this person; get help.
+  adult 40y 120kg          REFUSED: Not covered above age 11.99 years (person is 40). No vetted dose covers this person; get help.
+  adult 40y 130kg          REFUSED: Not covered above age 11.99 years (person is 40). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 11.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        REFUSED: Not covered above age 11.99 years (person is 16). No vetted dose covers this person; get help.
+
+=== macrogol_faecal_impaction_child_5to11 (Verified) | faecal impaction (stool blockage clear-out): child 5 to 11 years (paediatric sachets)
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 5 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 5 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 5 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_faecal_impaction_child_1to4
+  5y 18kg                  FIXED: Child 5 to 11 years: day 1 4 paediatric sachets, then 2 more each day (day 2 6, day 3 8, day 4 10), to a maximum of 12 a day (days 5-7 12); all of a day's sachets within 
+  7y 22kg                  FIXED: Child 5 to 11 years: day 1 4 paediatric sachets, then 2 more each day (day 2 6, day 3 8, day 4 10), to a maximum of 12 a day (days 5-7 12); all of a day's sachets within 
+  6y 20kg                  FIXED: Child 5 to 11 years: day 1 4 paediatric sachets, then 2 more each day (day 2 6, day 3 8, day 4 10), to a maximum of 12 a day (days 5-7 12); all of a day's sachets within 
+  10y 27kg                 FIXED: Child 5 to 11 years: day 1 4 paediatric sachets, then 2 more each day (day 2 6, day 3 8, day 4 10), to a maximum of 12 a day (days 5-7 12); all of a day's sachets within 
+  10y 30kg                 FIXED: Child 5 to 11 years: day 1 4 paediatric sachets, then 2 more each day (day 2 6, day 3 8, day 4 10), to a maximum of 12 a day (days 5-7 12); all of a day's sachets within 
+  10y 44kg                 FIXED: Child 5 to 11 years: day 1 4 paediatric sachets, then 2 more each day (day 2 6, day 3 8, day 4 10), to a maximum of 12 a day (days 5-7 12); all of a day's sachets within 
+  12y 40kg                 REFUSED: Not covered above age 11.99 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered above age 11.99 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered above age 11.99 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Not covered above age 11.99 years (person is 30). No vetted dose covers this person; get help.
+  adult 40y 120kg          REFUSED: Not covered above age 11.99 years (person is 40). No vetted dose covers this person; get help.
+  adult 40y 130kg          REFUSED: Not covered above age 11.99 years (person is 40). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 11.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        REFUSED: Not covered above age 11.99 years (person is 16). No vetted dose covers this person; get help.
+
+=== macrogol_faecal_impaction_child_1to4 (Provisional) | faecal impaction (stool blockage clear-out): child 1 to 4 years (paediatric sachets)
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 1 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 1 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  FIXED: Child 12 months to 4 years (NHS): day 1 2 paediatric sachets, then 4 a day for 2 days, then 6 a day for 2 days, then 8 a day, in divided doses. The SmPC does NOT recommen
+  5y 18kg                  REFUSED: Not covered above age 4.99 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_faecal_impaction_child_5to11
+  7y 22kg                  REFUSED: Not covered above age 4.99 years (person is 7). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_faecal_impaction_child_5to11
+  6y 20kg                  REFUSED: Not covered above age 4.99 years (person is 6). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_faecal_impaction_child_5to11
+  10y 27kg                 REFUSED: Not covered above age 4.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_faecal_impaction_child_5to11
+  10y 30kg                 REFUSED: Not covered above age 4.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_faecal_impaction_child_5to11
+  10y 44kg                 REFUSED: Not covered above age 4.99 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead macrogol_faecal_impaction_child_5to11
+  12y 40kg                 REFUSED: Not covered above age 4.99 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered above age 4.99 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered above age 4.99 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Not covered above age 4.99 years (person is 30). No vetted dose covers this person; get help.
+  adult 40y 120kg          REFUSED: Not covered above age 4.99 years (person is 40). No vetted dose covers this person; get help.
+  adult 40y 130kg          REFUSED: Not covered above age 4.99 years (person is 40). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 4.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        REFUSED: Not covered above age 4.99 years (person is 16). No vetted dose covers this person; get help.
+
+=== doxycycline_epididymitis_adult (Provisional) | epididymitis likely from chlamydia or gonorrhoea: adult, with ceftriaxone | avoid_in_pregnancy
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  6y 20kg                  REFUSED: Not covered under age 18 years (person is 6). No vetted dose covers this person; get help.
+  10y 27kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered under age 18 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Adult: doxycycline 100 mg by mouth twice a day for 10 days, with ceftriaxone 500 mg IM once (CDC 2021).
+  adult 40y 120kg          FIXED: Adult: doxycycline 100 mg by mouth twice a day for 10 days, with ceftriaxone 500 mg IM once (CDC 2021).
+  adult 40y 130kg          FIXED: Adult: doxycycline 100 mg by mouth twice a day for 10 days, with ceftriaxone 500 mg IM once (CDC 2021).
+  pregnant adult 30y 70kg  FIXED: Adult: doxycycline 100 mg by mouth twice a day for 10 days, with ceftriaxone 500 mg IM once (CDC 2021). | PREGNANCY WARNING (1 cautions)
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). No vetted dose covers this person; get help.
+
+=== levofloxacin_epididymitis_adult (Provisional) | epididymitis from enteric (gut) germs, or in men who have insertive anal sex (with ceftriaxone): adult | avoid_in_pregnancy
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  6y 20kg                  REFUSED: Not covered under age 18 years (person is 6). No vetted dose covers this person; get help.
+  10y 27kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  10y 44kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). No vetted dose covers this person; get help.
+  14y 50kg                 REFUSED: Not covered under age 18 years (person is 14). No vetted dose covers this person; get help.
+  15y 55kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: Adult: levofloxacin 500 mg by mouth once a day for 10 days - with ceftriaxone 500 mg IM once for men who have insertive anal sex; alone when enteric germs only are likely | other: Kidney function reduced: creatinine clearance 50-20 ml/min (SmPC)=applies; Kidney function reduced: creatinine clearance 19-10 ml/min (SmPC)=applies; Kidney function reduced: creatinine clearance under 10 ml/min, haemodialysis or CAPD (SmPC)=applies
+  adult 40y 120kg          FIXED: Adult: levofloxacin 500 mg by mouth once a day for 10 days - with ceftriaxone 500 mg IM once for men who have insertive anal sex; alone when enteric germs only are likely | other: Kidney function reduced: creatinine clearance 50-20 ml/min (SmPC)=applies; Kidney function reduced: creatinine clearance 19-10 ml/min (SmPC)=applies; Kidney function reduced: creatinine clearance under 10 ml/min, haemodialysis or CAPD (SmPC)=applies
+  adult 40y 130kg          FIXED: Adult: levofloxacin 500 mg by mouth once a day for 10 days - with ceftriaxone 500 mg IM once for men who have insertive anal sex; alone when enteric germs only are likely | other: Kidney function reduced: creatinine clearance 50-20 ml/min (SmPC)=applies; Kidney function reduced: creatinine clearance 19-10 ml/min (SmPC)=applies; Kidney function reduced: creatinine clearance under 10 ml/min, haemodialysis or CAPD (SmPC)=applies
+  pregnant adult 30y 70kg  FIXED: Adult: levofloxacin 500 mg by mouth once a day for 10 days - with ceftriaxone 500 mg IM once for men who have insertive anal sex; alone when enteric germs only are likely | other: Kidney function reduced: creatinine clearance 50-20 ml/min (SmPC)=applies; Kidney function reduced: creatinine clearance 19-10 ml/min (SmPC)=applies; Kidney function reduced: creatinine clearance under 10 ml/min, haemodialysis or CAPD (SmPC)=applies | PREGNANCY WARNING (1 cautions)
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). No vetted dose covers this person; get help.
+
+=== lactulose_constipation_child_7to14 (Provisional) | constipation: child 7 to 14 years
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 7 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under age 7 years (person is 0.17). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_infant_under1
+  1y 10kg                  REFUSED: Not covered under age 7 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_1to6
+  5y 18kg                  REFUSED: Not covered under age 7 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_1to6
+  7y 22kg                  FIXED: Child 7-14 years: 15 ml daily, start and maintenance (lactulose 10 g/15 ml; SmPC).
+  6y 20kg                  REFUSED: Not covered under age 7 years (person is 6). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_child_1to6
+  10y 27kg                 FIXED: Child 7-14 years: 15 ml daily, start and maintenance (lactulose 10 g/15 ml; SmPC).
+  10y 30kg                 FIXED: Child 7-14 years: 15 ml daily, start and maintenance (lactulose 10 g/15 ml; SmPC).
+  10y 44kg                 FIXED: Child 7-14 years: 15 ml daily, start and maintenance (lactulose 10 g/15 ml; SmPC).
+  12y 40kg                 FIXED: Child 7-14 years: 15 ml daily, start and maintenance (lactulose 10 g/15 ml; SmPC).
+  14y 50kg                 FIXED: Child 7-14 years: 15 ml daily, start and maintenance (lactulose 10 g/15 ml; SmPC).
+  15y 55kg                 REFUSED: Not covered above age 14.99 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+  adult 30y 70kg           REFUSED: Not covered above age 14.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+  adult 40y 120kg          REFUSED: Not covered above age 14.99 years (person is 40). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+  adult 40y 130kg          REFUSED: Not covered above age 14.99 years (person is 40). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 14.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+  pregnant 16y 55kg        REFUSED: Not covered above age 14.99 years (person is 16). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead lactulose_constipation_adult
+
+=== hrze_fdc_tb_intensive_30to34kg (Provisional) | tuberculosis intensive phase fixed-dose combination: 30 to under 35 kg
+  newborn 0.02y 3.5kg      REFUSED: Not covered under 30 kg (person is 3.5 kg). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under 30 kg (person is 4.5 kg). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under 30 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under 30 kg (person is 18 kg). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under 30 kg (person is 22 kg). No vetted dose covers this person; get help.
+  6y 20kg                  REFUSED: Not covered under 30 kg (person is 20 kg). No vetted dose covers this person; get help.
+  10y 27kg                 REFUSED: Not covered under 30 kg (person is 27 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_25to29kg
+  10y 30kg                 FIXED: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | other: WHO 2022 Table 5.7 (children and adolescents): 3 tablets=applies
+  10y 44kg                 REFUSED: Only covers weight under 35 kg (person is 44 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_40to54kg
+  12y 40kg                 REFUSED: Only covers weight under 35 kg (person is 40 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_40to54kg
+  14y 50kg                 REFUSED: Only covers weight under 35 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_40to54kg
+  15y 55kg                 REFUSED: Only covers weight under 35 kg (person is 55 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_55kg
+  adult 30y 70kg           REFUSED: Only covers weight under 35 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_55kg
+  adult 40y 120kg          REFUSED: Only covers weight under 35 kg (person is 120 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_55kg
+  adult 40y 130kg          REFUSED: Only covers weight under 35 kg (person is 130 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_55kg
+  pregnant adult 30y 70kg  REFUSED: Only covers weight under 35 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_55kg
+  pregnant 16y 55kg        REFUSED: Only covers weight under 35 kg (person is 55 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_55kg
+
+=== hr_fdc_tb_continuation_30to34kg (Provisional) | tuberculosis continuation phase fixed-dose combination: 30 to under 35 kg
+  newborn 0.02y 3.5kg      REFUSED: Not covered under 30 kg (person is 3.5 kg). No vetted dose covers this person; get help.
+  2m 4.5kg                 REFUSED: Not covered under 30 kg (person is 4.5 kg). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under 30 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under 30 kg (person is 18 kg). No vetted dose covers this person; get help.
+  7y 22kg                  REFUSED: Not covered under 30 kg (person is 22 kg). No vetted dose covers this person; get help.
+  6y 20kg                  REFUSED: Not covered under 30 kg (person is 20 kg). No vetted dose covers this person; get help.
+  10y 27kg                 REFUSED: Not covered under 30 kg (person is 27 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hr_fdc_tb_continuation_25to29kg
+  10y 30kg                 FIXED: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | other: WHO 2022 Table 5.7 (children and adolescents): 3 tablets=applies
+  10y 44kg                 REFUSED: Only covers weight under 35 kg (person is 44 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hr_fdc_tb_continuation_35to54kg
+  12y 40kg                 REFUSED: Only covers weight under 35 kg (person is 40 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hr_fdc_tb_continuation_35to54kg
+  14y 50kg                 REFUSED: Only covers weight under 35 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hr_fdc_tb_continuation_35to54kg
+  15y 55kg                 REFUSED: Only covers weight under 35 kg (person is 55 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hr_fdc_tb_continuation_55kg
+  adult 30y 70kg           REFUSED: Only covers weight under 35 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hr_fdc_tb_continuation_55kg
+  adult 40y 120kg          REFUSED: Only covers weight under 35 kg (person is 120 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hr_fdc_tb_continuation_55kg
+  adult 40y 130kg          REFUSED: Only covers weight under 35 kg (person is 130 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hr_fdc_tb_continuation_55kg
+  pregnant adult 30y 70kg  REFUSED: Only covers weight under 35 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hr_fdc_tb_continuation_55kg
+  pregnant 16y 55kg        REFUSED: Only covers weight under 35 kg (person is 55 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hr_fdc_tb_continuation_55kg
+
+=== Routing checks (realistic requests, no id)
+  Erythromycin ind='chlamydia eye infection in a newborn' 0.02y 3.5kg preg=None -> 43.8-43.8 mg per dose (4 times a day), daily top 175.0 mg, max for person None
+  Erythromycin ind='newborn conjunctivitis' 0.07y 4kg preg=None -> 50.0-50.0 mg per dose (4 times a day), daily top 200.0 mg, max for person None
+  Erythromycin ind='ophthalmia neonatorum' 0.08y 4kg preg=None -> 50.0-50.0 mg per dose (4 times a day), daily top 200.0 mg, max for person None
+  Erythromycin ind='chlamydia pneumonia' 0.15y 5kg preg=None -> 62.5-62.5 mg per dose (4 times a day), daily top 250.0 mg, max for person None
+  Erythromycin ind='chlamydia pneumonia' 0.05y 4kg preg=None -> REFUSED: Not covered under age 0.08 years (person is 0.05). No vetted dose covers this person; get help.
+  Erythromycin ind='chlamydia' 0.02y 3.5kg preg=None -> CHOOSE: [{'use': 'chlamydia (cervicitis; urethritis)', 'route': 'oral', 'ids': ['erythromycin_chlamydia_child_under45kg']}, {'use': 'chlamydia eye infection in a newborn (ophthalmia neonatorum or neonatal conjunctivitis)', 'route': 'oral', 'ids': ['erythromycin_chlamy
+  Erythromycin ind='chlamydia' 0.15y 5kg preg=None -> CHOOSE: [{'use': 'chlamydia (cervicitis; urethritis)', 'route': 'oral', 'ids': ['erythromycin_chlamydia_child_under45kg']}, {'use': 'chlamydia eye infection in a newborn (ophthalmia neonatorum or neonatal conjunctivitis)', 'route': 'oral', 'ids': ['erythromycin_chlamy
+  Azithromycin ind='chlamydia eye infection in a newborn' 0.05y 4kg preg=None -> 80.0-80.0 mg per dose (once daily), daily top 80.0 mg, max for person None
+  Azithromycin ind='chlamydia pneumonia' 0.15y 5kg preg=None -> 100.0-100.0 mg per dose (once daily), daily top 100.0 mg, max for person None
+  Azithromycin ind='chlamydia' 0.05y 4kg preg=None -> CHOOSE: [{'use': 'chlamydia (cervicitis; urethritis)', 'route': 'oral', 'ids': ['azithromycin_chlamydia_adult']}, {'use': 'chlamydia eye infection in a newborn (ophthalmia neonatorum or neonatal conjunctivitis)', 'route': 'oral', 'ids': ['azithromycin_chlamydia_eye_ne
+  Ceftriaxone ind='neonatal conjunctivitis' 0.02y 3.5kg preg=None -> 125-125 mg per dose (once), daily top 125.0 mg, max for person None [capped]
+  Doxycycline ind='epididymitis' 30y 80kg preg=None -> CONFIRM: [{'id': 'doxycycline_epididymitis_adult', 'question': "Sudden severe testicle pain, especially in a teenager or young man without signs of infection, may be testicular TORSION - 'a surgical emergency' needing immediate help (CDC: 'immediate referral to a urolo
+  Doxycycline ind='doxycycline_epididymitis_adult' 30y 70kg preg=True -> FIXED: Adult: doxycycline 100 mg by mouth twice a day for 10 days, with ceftriaxone 500 mg IM once (CDC 2021). | PREGNANCY WARNING (1 cautions)
+  Levofloxacin ind='levofloxacin_epididymitis_adult' 70y 80kg preg=None -> FIXED: Adult: levofloxacin 500 mg by mouth once a day for 10 days - with ceftriaxone 500 mg IM once for men who have insertive anal sex; alone when enteric germs only are likely | other: Kidney function reduced: creatinine clearance 50-20 ml/min (SmPC)=applies; Kidney function reduced: creatinine clearance 19-10 ml/min (SmPC)=applies; Kidney function reduced: creatinine clearance under 10 ml/min, haemodialysis or CAPD (SmPC)=applies
+  Omeprazole ind='H. pylori' 8y 25kg preg=None -> CONFIRM: [{'id': 'omeprazole_h_pylori_adult', 'question': 'NICE offers this 7-day course to people who TEST POSITIVE for H. pylori (breath, stool or biopsy test). Has a test been positive? If no test is possible, starting it is a clinician decision (writer note). If po
+  Omeprazole ind='H. pylori' 40y 70kg preg=None -> CONFIRM: [{'id': 'omeprazole_h_pylori_adult', 'question': 'NICE offers this 7-day course to people who TEST POSITIVE for H. pylori (breath, stool or biopsy test). Has a test been positive? If no test is possible, starting it is a clinician decision (writer note). If po
+  Omeprazole ind='H. pylori eradication' 12y 45kg preg=None -> CONFIRM: [{'id': 'omeprazole_h_pylori_adult', 'question': 'NICE offers this 7-day course to people who TEST POSITIVE for H. pylori (breath, stool or biopsy test). Has a test been positive? If no test is possible, starting it is a clinician decision (writer note). If po
+  Erythromycin ind='neonatal conjunctivitis' 0.02y 3.5kg preg=None -> 43.8-43.8 mg per dose (4 times a day), daily top 175.0 mg, max for person None
+  Azithromycin ind='newborn conjunctivitis' 0.05y 4kg preg=None -> 80.0-80.0 mg per dose (once daily), daily top 80.0 mg, max for person None
+  Omeprazole ind='omeprazole_h_pylori_child_15to30kg' 8y 25kg preg=None -> FIXED: Child over 4 years, 15 to 30 kg: omeprazole 10 mg twice a day for one week, with amoxicillin 25 mg/kg and clarithromycin 7.5 mg/kg twice a day; specialist-supervised (ome
+  Omeprazole ind='omeprazole_h_pylori_child_15to30kg' 3y 14kg preg=None -> REFUSED: Not covered under age 4 years (person is 3). No vetted dose covers this person; get help.
+  Omeprazole ind='omeprazole_h_pylori_child_31kg' 12y 45kg preg=None -> FIXED: Child over 4 years, 31 kg and over (SmPC bands 31-40 kg and over 40 kg): omeprazole 20 mg twice a day for one week; 31-40 kg with amoxicillin 750 mg + clarithromycin 7.5 
+  Omeprazole ind='omeprazole_h_pylori_child_31kg' 17y 60kg preg=True -> FIXED: Child over 4 years, 31 kg and over (SmPC bands 31-40 kg and over 40 kg): omeprazole 20 mg twice a day for one week; 31-40 kg with amoxicillin 750 mg + clarithromycin 7.5 
+  Metronidazole ind='H. pylori' 8y 25kg preg=None -> CONFIRM: [{'id': 'metronidazole_h_pylori_adult', 'question': 'NICE offers this 7-day course to people who TEST POSITIVE for H. pylori (breath, stool or biopsy test). Has a test been positive? If no test is possible, starting it is a clinician decision (writer note). If
+  Metronidazole ind='metronidazole_h_pylori_child' 12y 60kg preg=None -> 500-500 mg per dose (twice a day), daily top 1000.0 mg, max for person 1000.0 [capped]
+  Metronidazole ind='metronidazole_h_pylori_child' 16y 55kg preg=True -> 500-500 mg per dose (twice a day), daily top 1000.0 mg, max for person 1000.0 [capped] | PREGNANCY WARNING (1 cautions)
+  HRZE fixed-dose combination ind='tuberculosis' 10y 27kg preg=None -> CHOOSE: [{'use': 'tuberculosis intensive phase fixed-dose combination', 'route': 'oral', 'ids': ['hrze_fdc_tb_intensive_30to34kg', 'hrze_fdc_tb_intensive_35to39kg', 'hrze_fdc_tb_intensive_40to54kg', 'hrze_fdc_tb_intensive_55kg', 'hrze_fdc_tb_intensive_25to29kg']}, {'u
+  HRZE fixed-dose combination ind='tuberculosis intensive phase' 10y 27kg preg=None -> FIXED: 25 to under 30 kg: 2 adult HRZE tablets (isoniazid 75 mg / rifampicin 150 mg / pyrazinamide 400 mg / ethambutol 275 mg) once daily (WHO handbook 2022 Table 5.7, 'Dosages 
+  HR fixed-dose combination ind='tuberculosis continuation phase' 10y 27kg preg=None -> FIXED: 25 to under 30 kg: 2 adult HR tablets (isoniazid 75 mg / rifampicin 150 mg) once daily (WHO handbook 2022 Table 5.7, 'Dosages based on expert opinion').
+  HRZE ind='tuberculosis intensive phase' 10y 30kg preg=None -> REFUSED: No vetted entry for medicine 'HRZE'. It is not in the dose table; do not guess a dose.
+  HRZE ind='tuberculosis intensive phase' 10y 24.9kg preg=None -> REFUSED: No vetted entry for medicine 'HRZE'. It is not in the dose table; do not guess a dose.
+  Lactulose ind='constipation' 3y 14kg preg=None -> FIXED: Child 1 to 6 years: 5 to 10 ml of lactulose solution (3.335 g/5 ml) daily, start and maintenance (= 3 to 7 g lactulose; lactulose SmPC).
+  Lactulose ind='constipation' 0.5y 7kg preg=None -> FIXED: Infant under 1 year: up to 5 ml of lactulose solution (3.335 g/5 ml) daily, start and maintenance (= up to 3 g lactulose; lactulose SmPC).
+  Lactulose ind='constipation' 0.02y 3.5kg preg=None -> REFUSED: Not covered under age 15 years (person is 0.02). No vetted dose covers this person; get help.
+  Lactulose ind='constipation' 9y 28kg preg=None -> FIXED: Child 7-14 years: 15 ml daily, start and maintenance (lactulose 10 g/15 ml; SmPC).
+  Macrogol (paediatric sachet) ind='constipation' 3y 14kg preg=None -> FIXED: Child 1 to 5 years: start 1 paediatric sachet a day (SmPC 1-6 years; NHS 12 months to 5 years). Adjust to regular soft stools, increasing every second day (SmPC). Maximum
+  Movicol Paediatric Plain ind='constipation' 6y 20kg preg=None -> FIXED: Child aged 6: start 1 paediatric sachet a day (SmPC 1-6 years band; the stricter). NHS (6 to 11 years) gives 1 sachet twice a day. Adjust to regular soft stools, increasi | other: NHS 6 to 11 years band=applies
+  macrogol 3350 ind='constipation' 9y 28kg preg=None -> FIXED: Child 7 to 11 years: start 2 paediatric sachets a day (SmPC 2 daily; NHS 1 sachet twice a day). Adjust to regular soft stools, increasing every second day; maximum normal
+  Macrogol (paediatric sachet) ind='constipation' 0.5y 7kg preg=None -> FIXED: Infant 1 to 11 months: half to 1 paediatric sachet a day (NHS). The SmPC does NOT recommend it under 1 year. | other: NHS faecal impaction, 1 to 11 months=applies
+  Macrogol (paediatric sachet) ind='faecal impaction' 7y 22kg preg=None -> CONFIRM: [{'id': 'macrogol_faecal_impaction_child_5to11', 'question': "Faecal impaction treatment is a big-dose clear-out. NHS: 'A doctor will tell you if you have faecal impaction'. Has impaction been diagnosed (hard stool mass, overflow soiling) and a blockage ruled 
+  Macrogol (paediatric sachet) ind='faecal impaction' 3y 14kg preg=None -> CONFIRM: [{'id': 'macrogol_faecal_impaction_child_5to11', 'question': "Faecal impaction treatment is a big-dose clear-out. NHS: 'A doctor will tell you if you have faecal impaction'. Has impaction been diagnosed (hard stool mass, overflow soiling) and a blockage ruled 
+  Macrogol (paediatric sachet) ind='macrogol_faecal_impaction_child_5to11' 7y 22kg preg=None -> FIXED: Child 5 to 11 years: day 1 4 paediatric sachets, then 2 more each day (day 2 6, day 3 8, day 4 10), to a maximum of 12 a day (days 5-7 12); all of a day's sachets within 
+  Macrogol (paediatric sachet) ind='constipation' 14y 50kg preg=None -> REFUSED: Not covered above age 0.99 years (person is 14). No vetted dose covers this person; get help.
+  Macrogol (paediatric sachet) ind='constipation' 30y 70kg preg=None -> REFUSED: Not covered above age 0.99 years (person is 30). No vetted dose covers this person; get help.
+
+=== Vetter A edge checks (band edges)
+  Erythromycin ind=erythromycin_chlamydia_eye_newborn 0.083y 4kg -> 50.0-50.0 mg per dose (4 times a day), daily top 200.0 mg, max for person None
+  Erythromycin ind=erythromycin_chlamydia_eye_newborn 0.084y 4kg -> REFUSED: Not covered above age 0.08 years (person is 0.08). No vetted dose covers this person; get help.
+  Erythromycin ind=erythromycin_chlamydia_pneumonia_infant 0.082y 4kg -> REFUSED: Not covered under age 0.08 years (person is 0.08). No vetted dose covers this person; get help.
+  Erythromycin ind=erythromycin_chlamydia_pneumonia_infant 0.083y 4kg -> 50.0-50.0 mg per dose (4 times a day), daily top 200.0 mg, max for person None
+  Erythromycin ind=erythromycin_chlamydia_pneumonia_infant 0.25y 5kg -> 62.5-62.5 mg per dose (4 times a day), daily top 250.0 mg, max for person None
+  Erythromycin ind=erythromycin_chlamydia_pneumonia_infant 0.26y 5kg -> REFUSED: Not covered above age 0.25 years (person is 0.26). No vetted dose covers this person; get help.
+  Azithromycin ind=azithromycin_chlamydia_eye_newborn 0.077y 4kg -> 80.0-80.0 mg per dose (once daily), daily top 80.0 mg, max for person None
+  Azithromycin ind=azithromycin_chlamydia_eye_newborn 0.078y 4kg -> REFUSED: Not covered above age 0.08 years (person is 0.08). No vetted dose covers this person; get help.
+  Azithromycin ind=azithromycin_chlamydia_pneumonia_infant 0.25y 5kg -> 100.0-100.0 mg per dose (once daily), daily top 100.0 mg, max for person None
+  Omeprazole ind=omeprazole_h_pylori_child_15to30kg 8y 30.9kg -> FIXED: Child over 4 years, 15 to 30 kg: omeprazole 10 mg twice a day for one week, with amoxicillin 25 mg/kg and clarithromycin 7.5 mg/kg twice a day; specialist-supervised (ome
+  Omeprazole ind=omeprazole_h_pylori_child_15to30kg 8y 31kg -> REFUSED: Only covers weight under 31 kg (person is 31 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead omeprazole_h_pylori_child_31kg
+  Omeprazole ind=omeprazole_h_pylori_child_31kg 8y 31kg -> FIXED: Child over 4 years, 31 kg and over (SmPC bands 31-40 kg and over 40 kg): omeprazole 20 mg twice a day for one week; 31-40 kg with amoxicillin 750 mg + clarithromycin 7.5 
+  Omeprazole ind=omeprazole_h_pylori_child_31kg 8y 30.9kg -> REFUSED: Not covered under 31 kg (person is 30.9 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead omeprazole_h_pylori_child_15to30kg
+  Omeprazole ind=omeprazole_h_pylori_child_15to30kg 3.9y 16kg -> REFUSED: Not covered under age 4 years (person is 3.9). No vetted dose covers this person; get help.
+  Omeprazole ind=omeprazole_h_pylori_child_15to30kg 4y 15kg -> FIXED: Child over 4 years, 15 to 30 kg: omeprazole 10 mg twice a day for one week, with amoxicillin 25 mg/kg and clarithromycin 7.5 mg/kg twice a day; specialist-supervised (ome
+  Metronidazole ind=metronidazole_h_pylori_child 3.9y 15kg -> REFUSED: Not covered under age 4 years (person is 3.9). No vetted dose covers this person; get help.
+  Metronidazole ind=metronidazole_h_pylori_child 4y 16kg -> 160.0-160.0 mg per dose (twice a day), daily top 320.0 mg, max for person 1000.0
+  Metronidazole ind=metronidazole_h_pylori_child 12y 50kg -> 500.0-500.0 mg per dose (twice a day), daily top 1000.0 mg, max for person 1000.0
+  Metronidazole ind=metronidazole_h_pylori_child 12y 60kg -> 500-500 mg per dose (twice a day), daily top 1000.0 mg, max for person 1000.0 [capped]
+  HRZE fixed-dose combination ind=hrze_fdc_tb_intensive_25to29kg 10y 29.9kg -> FIXED: 25 to under 30 kg: 2 adult HRZE tablets (isoniazid 75 mg / rifampicin 150 mg / pyrazinamide 400 mg / ethambutol 275 mg) once daily (WHO handbook 2022 Table 5.7, 'Dosages 
+  HRZE fixed-dose combination ind=hrze_fdc_tb_intensive_25to29kg 10y 30kg -> REFUSED: Only covers weight under 30 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrze_fdc_tb_intensive_30to34kg
+  HRZE fixed-dose combination ind=hrze_fdc_tb_intensive_30to34kg 10y 30kg -> FIXED: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | other: WHO 2022 Table 5.7 (children and adolescents): 3 tablets=applies
+  HR fixed-dose combination ind=hr_fdc_tb_continuation_30to34kg 10y 32kg -> FIXED: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | other: WHO 2022 Table 5.7 (children and adolescents): 3 tablets=applies
+  Macrogol (paediatric sachet) ind=macrogol_constipation_child_6 6.5y 21kg -> FIXED: Child aged 6: start 1 paediatric sachet a day (SmPC 1-6 years band; the stricter). NHS (6 to 11 years) gives 1 sachet twice a day. Adjust to regular soft stools, increasi | other: NHS 6 to 11 years band=applies
+  Macrogol (paediatric sachet) ind=macrogol_constipation_child_1to5 5.99y 19kg -> FIXED: Child 1 to 5 years: start 1 paediatric sachet a day (SmPC 1-6 years; NHS 12 months to 5 years). Adjust to regular soft stools, increasing every second day (SmPC). Maximum

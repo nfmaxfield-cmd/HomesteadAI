@@ -1,0 +1,184 @@
+{
+ "title": "Proposed patch to live tools/data/drug_doses.json from round 10 writer (2026-12-23). NOT applied. Apply only after both round 10 vets.",
+ "how_to_apply": "Find each live entry by id. 'append': add each list item to the named list field. 'set': replace the field value. 'archive_and_remove': the entry is already copied to tools/data/staging/round10_archived_entries.json; remove it from the live table only when the round 10 replacement entries are merged in the same step (owner/coordinator decision - see round10_NOTES.md). Do not remove anything else.",
+ "patches": [
+  {
+   "id": "erythromycin_chlamydia_newborn_infant",
+   "archive_and_remove": true,
+   "replaced_by": [
+    "erythromycin_chlamydia_eye_newborn",
+    "erythromycin_chlamydia_pneumonia_infant"
+   ],
+   "reason": "Round 9 vetters A and B: split eye (CDC + MSF agree, Verified) from pneumonia (CDC only, Provisional). Keeping both the merged entry and the split entries would give duplicate answers and a choose list."
+  },
+  {
+   "id": "azithromycin_chlamydia_newborn_infant",
+   "archive_and_remove": true,
+   "replaced_by": [
+    "azithromycin_chlamydia_eye_newborn",
+    "azithromycin_chlamydia_pneumonia_infant"
+   ],
+   "reason": "Same split as erythromycin (eye: MSF 0-28 days; pneumonia: CDC alternative, 1-3 months)."
+  },
+  {
+   "id": "doxycycline_epididymitis_adult",
+   "set": {
+    "avoid_in_pregnancy": true
+   },
+   "append": {
+    "contraindications": [
+     "Pregnancy: 'Doxycycline is contraindicated during the second and third trimesters of pregnancy because of risk for tooth discoloration' (CDC 2021 chlamydia page). MSF: 'avoid during the 2nd and 3rd trimester (risk of discolouration and malformation of teeth)'; 'Use only for severe infections when doxycycline is the most effective option, and the benefits outweigh the risks'; 'No contra-indication for single dose treatments.'",
+     "Breastfeeding: 'avoid if possible (risk of infant teeth discolouration)' 'or do not exceed 10 days of treatment if there is no alternative' (MSF). This course is 10 days (CDC).",
+     "Allergy to cyclines (tetracyclines) (MSF)."
+    ],
+    "warnings": [
+     "Iron (ferrous salts), zinc, calcium carbonate and antacids: 'Do not give simultaneously' - 'administer 2 hours apart' (MSF).",
+     "Take during meals with a glass of water, upright, at least 1 hour before going to bed (MSF). Caution with liver or kidney problems (MSF). Rifampicin, phenobarbital, phenytoin, carbamazepine reduce doxycycline effect (MSF)."
+    ],
+    "sources": [
+     {
+      "source": "CDC Sexually Transmitted Infections Treatment Guidelines 2021, Chlamydial Infections (neonates and infants; pregnancy); fetch tool served a stored copy dated 2026-12-22",
+      "url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm",
+      "quote": "Eye: 'A chlamydial etiology should be considered for all infants aged ≤30 days who experience conjunctivitis.' Recommended: 'Erythromycin base or ethylsuccinate 50 mg/kg body weight/day orally, divided into 4 doses daily for 14 days.' No alternative regimen listed for the eye. Azithromycin: 'available data demonstrate that a short therapy course might be effective' (data limited; no eye dose printed). 'Topical antibiotic therapy alone is inadequate for treating ophthalmia neonatorum caused by chlamydia.' 'the efficacy of erythromycin treatment for ophthalmia neonatorum is approximately 80%'; 'follow-up of infants is recommended to determine whether the initial treatment was effective.' IHPS association with oral erythromycin and azithromycin in infants under 6 weeks: 'Infants treated with either of these antimicrobials should be followed for IHPS signs and symptoms.' Ocular prophylaxis with erythromycin 'is ineffective against chlamydial ophthalmia neonatorum'. Pneumonia: 'Chlamydial pneumonia among infants typically occurs at age 1–3 months and is a subacute pneumonia'; 'a repetitive staccato cough with tachypnea and hyperinflation'; bilateral diffuse infiltrates, peripheral eosinophilia (≥400 cells/mm³). Recommended 'Erythromycin base or ethylsuccinate 50 mg/kg body weight/day orally divided into 4 doses daily for 14 days.' Alternative 'Azithromycin suspension 20 mg/kg body weight/day orally, 1 dose daily for 3 days.' 'a second course of therapy might be required'; follow 'to determine if the pneumonia has resolved.' Pregnancy: 'Doxycycline is contraindicated during the second and third trimesters of pregnancy because of risk for tooth discoloration.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-23"
+     },
+     {
+      "source": "MSF Essential drugs, Doxycycline oral (no update date read)",
+      "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/doxycycline-oral-16683506.html",
+      "quote": "'Pregnancy: avoid during the 2nd and 3rd trimester (risk of discolouration and malformation of teeth).' 'Use only for severe infections when doxycycline is the most effective option, and the benefits outweigh the risks.' 'No contra-indication for single dose treatments.' 'Breast-feeding: avoid if possible (risk of infant teeth discolouration)' 'or do not exceed 10 days of treatment if there is no alternative.' 'Do not administer to patients with allergy to cyclines.' 'Administer with caution to patients with hepatic or renal impairment.' 'Do not give simultaneously with ferrous salts, zinc sulfate, calcium carbonate, antiacids' 'administer 2 hours apart.' 'Monitor combination with hepatic enzyme inducers: rifampicin, phenobarbital, phenytoin, carbamazepine, etc.' '(reduction of the doxycycline efficacy).' 'take tablets during meals with a glass of water in an upright position and at least 1 hour before going to bed.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-23"
+     }
+    ],
+    "field_notes": [
+     "Writer round 10 2026-12-23: avoid_in_pregnancy set and doxycycline cautions added from CDC 2021 chlamydia (pregnancy) and MSF doxycycline oral, both opened today; same wording class as the other live doxycycline entries that carry the flag. Note: the patient in this use is male (epididymitis), so the flag matters only if pregnant=True is passed (writer note)."
+    ]
+   }
+  },
+  {
+   "id": "levofloxacin_epididymitis_adult",
+   "append": {
+    "alternative_doses": [
+     {
+      "label": "Kidney function reduced: creatinine clearance 50-20 ml/min (SmPC)",
+      "when": "adult with creatinine clearance 50 to 20 ml/min (needs a blood test)",
+      "dose_mg_per_kg": null,
+      "frequency": "once daily",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "duration": "10 days (CDC)",
+      "fixed_dose": "Creatinine clearance 50-20 ml/min: first dose 500 mg, then 250 mg once every 24 hours (levofloxacin SmPC, 500 mg/24 h regimen).",
+      "source_url": "https://www.medicines.org.uk/emc/product/12153/smpc",
+      "quote": "SmPC 4.2 renal table, 500 mg/24 h regimen: 50-20 ml/min 'First dose: 500 mg, then 250 mg / 24 h'; 19-10 ml/min 'then 125 mg / 24 h'; <10 ml/min (including haemodialysis and CAPD) 'then 125 mg / 24 h'",
+      "min_age_years": 18,
+      "max_age_years": null,
+      "min_weight_kg": null,
+      "max_weight_kg": null,
+      "covers_outside_main": false
+     },
+     {
+      "label": "Kidney function reduced: creatinine clearance 19-10 ml/min (SmPC)",
+      "when": "adult with creatinine clearance 19 to 10 ml/min (needs a blood test)",
+      "dose_mg_per_kg": null,
+      "frequency": "once daily",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "duration": "10 days (CDC)",
+      "fixed_dose": "Creatinine clearance 19-10 ml/min: then 125 mg once every 24 hours (levofloxacin SmPC, 500 mg/24 h regimen; first dose see note).",
+      "source_url": "https://www.medicines.org.uk/emc/product/12153/smpc",
+      "quote": "SmPC 4.2 renal table, 500 mg/24 h regimen: 50-20 ml/min 'First dose: 500 mg, then 250 mg / 24 h'; 19-10 ml/min 'then 125 mg / 24 h'; <10 ml/min (including haemodialysis and CAPD) 'then 125 mg / 24 h'",
+      "min_age_years": 18,
+      "max_age_years": null,
+      "min_weight_kg": null,
+      "max_weight_kg": null,
+      "covers_outside_main": false
+     },
+     {
+      "label": "Kidney function reduced: creatinine clearance under 10 ml/min, haemodialysis or CAPD (SmPC)",
+      "when": "adult with creatinine clearance under 10 ml/min, including haemodialysis and CAPD",
+      "dose_mg_per_kg": null,
+      "frequency": "once daily",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "duration": "10 days (CDC)",
+      "fixed_dose": "Creatinine clearance under 10 ml/min (including haemodialysis and CAPD): then 125 mg once every 24 hours; no extra doses after dialysis (levofloxacin SmPC, 500 mg/24 h regimen; first dose see note).",
+      "source_url": "https://www.medicines.org.uk/emc/product/12153/smpc",
+      "quote": "SmPC 4.2 renal table, 500 mg/24 h regimen: 50-20 ml/min 'First dose: 500 mg, then 250 mg / 24 h'; 19-10 ml/min 'then 125 mg / 24 h'; <10 ml/min (including haemodialysis and CAPD) 'then 125 mg / 24 h'",
+      "min_age_years": 18,
+      "max_age_years": null,
+      "min_weight_kg": null,
+      "max_weight_kg": null,
+      "covers_outside_main": false
+     }
+    ],
+    "warnings": [
+     "Kidney disease (levofloxacin SmPC 4.2): the dose is lowered when creatinine clearance is 50 ml/min or less - see the three kidney alternatives. Liver disease: no change. Older adults: no change other than for kidney function.",
+     "inference from the SmPC (bands are set by creatinine clearance, a blood-test value): without a lab the band cannot be chosen from symptoms; with known kidney failure, use the band matching the last known result or get help (writer)."
+    ],
+    "sources": [
+     {
+      "source": "Levofloxacin 500mg film-coated tablet, SmPC (Ipca Laboratories UK limited; revision May/2026), via emc medicines.org.uk, section 4.2 renal impairment; fetch tool served a stored copy dated 2026-11-26",
+      "url": "https://www.medicines.org.uk/emc/product/12153/smpc",
+      "quote": "Creatinine clearance <=50 ml/min table. 500 mg/24 h regimen: 50-20 ml/min 'First dose: 500 mg, then 250 mg / 24 h'; 19-10 ml/min 'then 125 mg / 24 h'; <10 ml/min (including haemodialysis and CAPD) 'then 125 mg / 24 h'. 250 mg/24 h regimen: 50-20 first 250 mg then 125 mg/24 h; 19-10 then 125 mg/48 h; <10 then 125 mg/48 h. 500 mg/12 h regimen: 50-20 first 500 mg then 250 mg/12 h; 19-10 then 125 mg/12 h; <10 then 125 mg/24 h. Fetch tool: the first dose is printed only in the 50-20 row. No additional doses after haemodialysis or CAPD. Hepatic impairment: no adjustment (mainly excreted by the kidneys). Elderly: no adjustment other than for renal function; see 4.4 QT prolongation. No 750 mg regimen on this SmPC. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+      "tier": 2,
+      "date": "2026-12-23"
+     }
+    ],
+    "field_notes": [
+     "Writer round 10 2026-12-23: renal table re-read cleanly (vetter B round 9 had found it garbled). First dose: the fetch tool says the table prints 'First dose: 500 mg' only in the 50-20 row; vetter B's round 9 read gave 500 mg first for the 19-10 and <10 rows too (in many SmPC layouts the first-dose cell spans all rows). Both readings kept; vetters re-open the table. Single source (SmPC) -> stays Provisional. Not applied to levofloxacin_tularemia_adult: that is 750 mg/24 h (CDC) and this SmPC has no 750 mg column (GAP)."
+    ]
+   }
+  },
+  {
+   "id": "lactulose_constipation_child_7to14",
+   "append": {
+    "disagreements": [
+     "Maintenance dose 7-14 years: sachet SmPC (live source) '15 ml daily' start and maintenance; Bristol 3.335 g/5 ml bottle SmPC start '15 ml, corresponding to 10 g lactulose', maintenance '10-15 ml, corresponding to 7-10 g lactulose'. Same use; the start dose agrees; both maintenance figures kept."
+    ],
+    "warnings": [
+     "Under 7 years: now covered by round 10 entries lactulose_constipation_child_1to6 and lactulose_constipation_infant_under1 (Bristol bottle SmPC). The earlier GAP line above is kept for history (writer round 10)."
+    ],
+    "sources": [
+     {
+      "source": "Lactulose 3.335 g/5 ml oral solution, Summary of Product Characteristics (Bristol Laboratories Ltd; revision 21/01/2025), via emc medicines.org.uk; fetch tool served a stored copy dated unknown date",
+      "url": "https://www.medicines.org.uk/emc/product/14902/smpc",
+      "quote": "4.2 constipation, daily: adults and adolescents start '15-45 ml, corresponding to 10-30 g lactulose', maintenance '15-30 ml, corresponding to 10-20 g lactulose'; children (7-14 years) start '15 ml, corresponding to 10 g lactulose', maintenance '10-15 ml, corresponding to 7-10 g lactulose'; children (1-6 years) start and maintenance '5-10 ml, corresponding to 3‑7 g lactulose'; infants under 1 year start and maintenance 'up to 5 ml, corresponding to up to 3 g lactulose'. 'For a precise dosing for infants and children up to 7 years lactulose in bottles should be used.' 'Use of laxatives in children should be exceptional and under medical supervision.' 'It should be taken into account that the defecation reflex could be disturbed during the treatment.' 'After a few days the starting dosage may be adjusted to the maintenance dose based upon treatment response.' 'Several days (2-3 days) of treatment may be needed before treatment effect occurs.' 4.3: hypersensitivity; 'Galactosaemia.'; 'Gastro-intestinal obstruction, digestive perforation or risk of digestive perforation.' 4.6: 'Lactulose can be used during pregnancy when considered necessary by the physician.' 'This medicine can be used during breast-feeding.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+      "tier": 2,
+      "date": "2026-12-23"
+     }
+    ],
+    "field_notes": [
+     "Writer round 10 2026-12-23: second lactulose SmPC (Bristol Laboratories, bottle) opened; start dose 15 ml agrees with the live sachet SmPC; maintenance differs (10-15 ml vs 15 ml), kept as a disagreement. Two SmPCs of one medicine from two companies; status left to vetters (both Tier 2)."
+    ]
+   }
+  },
+  {
+   "id": "hrz_fdc_tb_child_16to24_9kg",
+   "append": {
+    "warnings": [
+     "25 to under 30 kg: round 10 entries hrze_fdc_tb_intensive_25to29kg and hr_fdc_tb_continuation_25to29kg (WHO handbook 2022 Table 5.7: 2 adult tablets in both phases, 'Dosages based on expert opinion'). The earlier 'no tablet entry' line is kept for history (writer round 10)."
+    ]
+   }
+  },
+  {
+   "id": "hrze_fdc_tb_intensive_30to34kg",
+   "append": {
+    "warnings": [
+     "25 to under 30 kg: round 10 entry hrze_fdc_tb_intensive_25to29kg (WHO 2022 Table 5.7, 2 adult HRZE tablets) (writer round 10)."
+    ]
+   }
+  },
+  {
+   "id": "hr_fdc_tb_continuation_30to34kg",
+   "append": {
+    "warnings": [
+     "25 to under 30 kg: round 10 entry hr_fdc_tb_continuation_25to29kg (WHO 2022 Table 5.7, 2 adult HR tablets) (writer round 10)."
+    ]
+   }
+  }
+ ]
+}
