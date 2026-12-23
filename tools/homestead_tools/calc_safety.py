@@ -167,6 +167,10 @@ def _doses_per_day(spec):
         a = float(m.group(1))
         b = float(m.group(2)) if m.group(2) else a
         return [24.0 / max(a, b), 24.0 / min(a, b)]
+    # weekly or monthly schedules ("once a week", "weekly x 3") have no per-day count:
+    # return None so no daily total is computed (fixed 2026-12-23: "once a week" was read as once a day)
+    if re.search(r"\b(week|weekly|weeks|month|monthly)\b", f) and not re.search(r"(?:a|per|each)\s*day|daily|every\s+\d", f):
+        return None
     W = r"(\d+|once|one|twice|two|three|four|five|six)"
     # "2 or 3 times daily", "3-4 times a day", "twice daily", "3 times per day" (fixed 2026-12-17: "daily" forms were read as once a day)
     m = re.search(W + r"(?:\s*(?:or|to|-)\s*" + W + r")?\s*(?:times?\s*)?(?:(?:a|per|each)\s*day|daily)\b", f)

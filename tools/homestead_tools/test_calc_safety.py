@@ -287,3 +287,13 @@ def test_small_daily_totals_not_rounded_away():
 def test_sibling_pointer_counts_alternatives():
     r = drug_dose("testpreg", 0.008, 1.5, indication="TEST-nb-late")
     assert "use_instead" in r and any(x["id"] == "TEST-nb-early" for x in r["use_instead"]), r
+
+
+def test_frequency_weekly_forms():
+    """'once a week' was read as once a day (found by round 8a writer 2026-12-23)."""
+    from homestead_tools.calc_safety import _doses_per_day as d
+    assert d({"frequency": "once a week"}) is None
+    assert d({"frequency": "once weekly for 3 weeks"}) is None
+    assert d({"frequency": "twice daily for 2 weeks"}) == [2.0, 2.0]
+    assert d({"frequency": "once daily for 6 months"}) == [1.0, 1.0]
+    assert d({"frequency": "every 8 hours for 1 week"}) == [3.0, 3.0]
