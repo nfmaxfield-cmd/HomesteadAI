@@ -242,3 +242,9 @@ R7 counts: 13 human medicine/use needs (5 drafting in round 5), 1 veterinary gro
 ## R12 second vetter A needs (2026-12-23)
 
 - anti-D (Rh) immunoglobulin after miscarriage: NHS offers it at 12 weeks or more if D-negative (no dose opened; MSF and Hesperian silent) — cards: H469
+
+## R12 second vetter B needs (2026-12-23)
+
+- cyanide antidote for acute cyanide poisoning (e.g. from badly processed cassava): CDC says cyanide is treated with specific antidotes, given as soon as possible, but names none on the opened page (no dose opened) — cards: H510
+- antibiotics for toxic shock syndrome: NHS says urgent hospital treatment with antibiotics, IV fluids, blood-pressure medicine and oxygen (no drug or dose opened) — cards: H470
+- mastitis antibiotics outside breastfeeding: table entries are labelled "while breastfeeding"; NHS says mastitis can happen at other times (no dose opened) — cards: H471
