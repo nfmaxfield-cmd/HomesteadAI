@@ -234,3 +234,7 @@ R7 counts: 13 human medicine/use needs (5 drafting in round 5), 1 veterinary gro
 - antidepressant (SSRI such as fluoxetine, or TCA) for adult PTSD when therapy fails or is unavailable (mhGAP-HIG 2015; NHS PTSD); table amitriptyline_depression is a different use — cards: H490
 - nicotine replacement for stopping smoking (no source opened) — cards: H493
 - alcohol withdrawal medicine: mhGAP uses diazepam (3-4 days, max 7) — controlled substance, kept out of the library by EXCLUDED_TOPICS; listed so the owner can see the gap, NOT a request to add — cards: H493
+
+## R12 writer needs (H497-H503, 2026-12-23)
+
+- antipsychotic for severe agitation, aggression or psychosis in dementia (BPSD): NHS says short-term only, consultant-psychiatrist prescribing only, after other strategies fail (no dose opened); table has haloperidol_agitation_psychosis_adult, a different use (not dementia-specific) — cards: H497
