@@ -1,0 +1,570 @@
+round8a calc run, 2026-12-23 (Vetter B, with round8a_live_patch.json applied to the temp copy). Merged temp copy /home/claude/scratch/vet8aB/data: drug_doses.json (397) + round8a.json (21) = 418. Called with indication=<entry id>, route=<entry route>.
+duplicate ids vs live: []
+validate() errors: []
+
+=== hrz_fdc_tb_child_3to3_9kg (Provisional) | tuberculosis child dispersible fixed-dose combination (intensive and continuation phase): child 3 to under 4 kg
+  newborn 0.02y 3.5kg      REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  2m 3.5kg                 FIXED: Child 3 to under 4 kg: 0.75 tablet(s) once daily. Intensive phase (first 2 months): 0.75 dispersible H50/R75/Z150 tablet(s) + 0.75 ethambutol 100 mg tablet(s) where etham
+  6m 7kg                   REFUSED: Only covers weight under 4 kg (person is 7 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_4to7_9kg
+  1y 10kg                  REFUSED: Only covers weight under 4 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_8to11_9kg
+  3y 14kg                  REFUSED: Only covers weight under 4 kg (person is 14 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_12to15_9kg
+  5y 18kg                  REFUSED: Only covers weight under 4 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_16to24_9kg
+  8y 25kg                  REFUSED: Only covers weight under 4 kg (person is 25 kg). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Only covers weight under 4 kg (person is 30 kg). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Only covers weight under 4 kg (person is 50 kg). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Only covers weight under 4 kg (person is 70 kg). No vetted dose covers this person; get help.
+  adult 30y 130kg          REFUSED: Only covers weight under 4 kg (person is 130 kg). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Only covers weight under 4 kg (person is 70 kg). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        REFUSED: Only covers weight under 4 kg (person is 55 kg). No vetted dose covers this person; get help.
+  edge 3.99kg 4m           FIXED: Child 3 to under 4 kg: 0.75 tablet(s) once daily. Intensive phase (first 2 months): 0.75 dispersible H50/R75/Z150 tablet(s) + 0.75 ethambutol 100 mg tablet(s) where etham
+  edge 4.0kg 4m            REFUSED: Only covers weight under 4 kg (person is 4 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_4to7_9kg
+  edge 7.99kg              REFUSED: Only covers weight under 4 kg (person is 7.99 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_4to7_9kg
+  edge 8.0kg               REFUSED: Only covers weight under 4 kg (person is 8 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_8to11_9kg
+  edge 24.99kg 7y          REFUSED: Only covers weight under 4 kg (person is 24.99 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_16to24_9kg
+  edge 25.0kg 7y           REFUSED: Only covers weight under 4 kg (person is 25 kg). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Only covers weight under 4 kg (person is 40 kg). No vetted dose covers this person; get help.
+  9y 30kg                  REFUSED: Only covers weight under 4 kg (person is 30 kg). No vetted dose covers this person; get help.
+  adult 160kg              REFUSED: Only covers weight under 4 kg (person is 160 kg). No vetted dose covers this person; get help.
+  pregnant 30y 100kg       REFUSED: Only covers weight under 4 kg (person is 100 kg). No vetted dose covers this person; get help.
+
+=== hrz_fdc_tb_child_4to7_9kg (Provisional) | tuberculosis child dispersible fixed-dose combination (intensive and continuation phase): child 4 to under 8 kg
+  newborn 0.02y 3.5kg      REFUSED: Not covered under 4 kg (person is 3.5 kg). No vetted dose covers this person; get help.
+  2m 3.5kg                 REFUSED: Not covered under 4 kg (person is 3.5 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_3to3_9kg
+  6m 7kg                   FIXED: Child 4 to under 8 kg: 1 tablet(s) once daily. Intensive phase (first 2 months): 1 dispersible H50/R75/Z150 tablet(s) + 1 ethambutol 100 mg tablet(s) where ethambutol is 
+  1y 10kg                  REFUSED: Only covers weight under 8 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_8to11_9kg
+  3y 14kg                  REFUSED: Only covers weight under 8 kg (person is 14 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_12to15_9kg
+  5y 18kg                  REFUSED: Only covers weight under 8 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_16to24_9kg
+  8y 25kg                  REFUSED: Only covers weight under 8 kg (person is 25 kg). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Only covers weight under 8 kg (person is 30 kg). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Only covers weight under 8 kg (person is 50 kg). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Only covers weight under 8 kg (person is 70 kg). No vetted dose covers this person; get help.
+  adult 30y 130kg          REFUSED: Only covers weight under 8 kg (person is 130 kg). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Only covers weight under 8 kg (person is 70 kg). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        REFUSED: Only covers weight under 8 kg (person is 55 kg). No vetted dose covers this person; get help.
+  edge 3.99kg 4m           REFUSED: Not covered under 4 kg (person is 3.99 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_3to3_9kg
+  edge 4.0kg 4m            FIXED: Child 4 to under 8 kg: 1 tablet(s) once daily. Intensive phase (first 2 months): 1 dispersible H50/R75/Z150 tablet(s) + 1 ethambutol 100 mg tablet(s) where ethambutol is 
+  edge 7.99kg              FIXED: Child 4 to under 8 kg: 1 tablet(s) once daily. Intensive phase (first 2 months): 1 dispersible H50/R75/Z150 tablet(s) + 1 ethambutol 100 mg tablet(s) where ethambutol is 
+  edge 8.0kg               REFUSED: Only covers weight under 8 kg (person is 8 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_8to11_9kg
+  edge 24.99kg 7y          REFUSED: Only covers weight under 8 kg (person is 24.99 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_16to24_9kg
+  edge 25.0kg 7y           REFUSED: Only covers weight under 8 kg (person is 25 kg). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Only covers weight under 8 kg (person is 40 kg). No vetted dose covers this person; get help.
+  9y 30kg                  REFUSED: Only covers weight under 8 kg (person is 30 kg). No vetted dose covers this person; get help.
+  adult 160kg              REFUSED: Only covers weight under 8 kg (person is 160 kg). No vetted dose covers this person; get help.
+  pregnant 30y 100kg       REFUSED: Only covers weight under 8 kg (person is 100 kg). No vetted dose covers this person; get help.
+
+=== hrz_fdc_tb_child_8to11_9kg (Provisional) | tuberculosis child dispersible fixed-dose combination (intensive and continuation phase): child 8 to under 12 kg
+  newborn 0.02y 3.5kg      REFUSED: Not covered under 8 kg (person is 3.5 kg). No vetted dose covers this person; get help.
+  2m 3.5kg                 REFUSED: Not covered under 8 kg (person is 3.5 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_3to3_9kg
+  6m 7kg                   REFUSED: Not covered under 8 kg (person is 7 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_4to7_9kg
+  1y 10kg                  FIXED: Child 8 to under 12 kg: 2 tablet(s) once daily. Intensive phase (first 2 months): 2 dispersible H50/R75/Z150 tablet(s) + 2 ethambutol 100 mg tablet(s) where ethambutol is
+  3y 14kg                  REFUSED: Only covers weight under 12 kg (person is 14 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_12to15_9kg
+  5y 18kg                  REFUSED: Only covers weight under 12 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_16to24_9kg
+  8y 25kg                  REFUSED: Only covers weight under 12 kg (person is 25 kg). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Only covers weight under 12 kg (person is 30 kg). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Only covers weight under 12 kg (person is 50 kg). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Only covers weight under 12 kg (person is 70 kg). No vetted dose covers this person; get help.
+  adult 30y 130kg          REFUSED: Only covers weight under 12 kg (person is 130 kg). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Only covers weight under 12 kg (person is 70 kg). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        REFUSED: Only covers weight under 12 kg (person is 55 kg). No vetted dose covers this person; get help.
+  edge 3.99kg 4m           REFUSED: Not covered under 8 kg (person is 3.99 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_3to3_9kg
+  edge 4.0kg 4m            REFUSED: Not covered under 8 kg (person is 4 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_4to7_9kg
+  edge 7.99kg              REFUSED: Not covered under 8 kg (person is 7.99 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_4to7_9kg
+  edge 8.0kg               FIXED: Child 8 to under 12 kg: 2 tablet(s) once daily. Intensive phase (first 2 months): 2 dispersible H50/R75/Z150 tablet(s) + 2 ethambutol 100 mg tablet(s) where ethambutol is
+  edge 24.99kg 7y          REFUSED: Only covers weight under 12 kg (person is 24.99 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_16to24_9kg
+  edge 25.0kg 7y           REFUSED: Only covers weight under 12 kg (person is 25 kg). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Only covers weight under 12 kg (person is 40 kg). No vetted dose covers this person; get help.
+  9y 30kg                  REFUSED: Only covers weight under 12 kg (person is 30 kg). No vetted dose covers this person; get help.
+  adult 160kg              REFUSED: Only covers weight under 12 kg (person is 160 kg). No vetted dose covers this person; get help.
+  pregnant 30y 100kg       REFUSED: Only covers weight under 12 kg (person is 100 kg). No vetted dose covers this person; get help.
+
+=== hrz_fdc_tb_child_12to15_9kg (Provisional) | tuberculosis child dispersible fixed-dose combination (intensive and continuation phase): child 12 to under 16 kg
+  newborn 0.02y 3.5kg      REFUSED: Not covered under 12 kg (person is 3.5 kg). No vetted dose covers this person; get help.
+  2m 3.5kg                 REFUSED: Not covered under 12 kg (person is 3.5 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_3to3_9kg
+  6m 7kg                   REFUSED: Not covered under 12 kg (person is 7 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_4to7_9kg
+  1y 10kg                  REFUSED: Not covered under 12 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_8to11_9kg
+  3y 14kg                  FIXED: Child 12 to under 16 kg: 3 tablet(s) once daily. Intensive phase (first 2 months): 3 dispersible H50/R75/Z150 tablet(s) + 3 ethambutol 100 mg tablet(s) where ethambutol i
+  5y 18kg                  REFUSED: Only covers weight under 16 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_16to24_9kg
+  8y 25kg                  REFUSED: Only covers weight under 16 kg (person is 25 kg). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Only covers weight under 16 kg (person is 30 kg). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Only covers weight under 16 kg (person is 50 kg). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Only covers weight under 16 kg (person is 70 kg). No vetted dose covers this person; get help.
+  adult 30y 130kg          REFUSED: Only covers weight under 16 kg (person is 130 kg). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Only covers weight under 16 kg (person is 70 kg). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        REFUSED: Only covers weight under 16 kg (person is 55 kg). No vetted dose covers this person; get help.
+  edge 3.99kg 4m           REFUSED: Not covered under 12 kg (person is 3.99 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_3to3_9kg
+  edge 4.0kg 4m            REFUSED: Not covered under 12 kg (person is 4 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_4to7_9kg
+  edge 7.99kg              REFUSED: Not covered under 12 kg (person is 7.99 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_4to7_9kg
+  edge 8.0kg               REFUSED: Not covered under 12 kg (person is 8 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_8to11_9kg
+  edge 24.99kg 7y          REFUSED: Only covers weight under 16 kg (person is 24.99 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_16to24_9kg
+  edge 25.0kg 7y           REFUSED: Only covers weight under 16 kg (person is 25 kg). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Only covers weight under 16 kg (person is 40 kg). No vetted dose covers this person; get help.
+  9y 30kg                  REFUSED: Only covers weight under 16 kg (person is 30 kg). No vetted dose covers this person; get help.
+  adult 160kg              REFUSED: Only covers weight under 16 kg (person is 160 kg). No vetted dose covers this person; get help.
+  pregnant 30y 100kg       REFUSED: Only covers weight under 16 kg (person is 100 kg). No vetted dose covers this person; get help.
+
+=== hrz_fdc_tb_child_16to24_9kg (Provisional) | tuberculosis child dispersible fixed-dose combination (intensive and continuation phase): child 16 to under 25 kg
+  newborn 0.02y 3.5kg      REFUSED: Not covered under 16 kg (person is 3.5 kg). No vetted dose covers this person; get help.
+  2m 3.5kg                 REFUSED: Not covered under 16 kg (person is 3.5 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_3to3_9kg
+  6m 7kg                   REFUSED: Not covered under 16 kg (person is 7 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_4to7_9kg
+  1y 10kg                  REFUSED: Not covered under 16 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_8to11_9kg
+  3y 14kg                  REFUSED: Not covered under 16 kg (person is 14 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_12to15_9kg
+  5y 18kg                  FIXED: Child 16 to under 25 kg: 4 tablet(s) once daily. Intensive phase (first 2 months): 4 dispersible H50/R75/Z150 tablet(s) + 4 ethambutol 100 mg tablet(s) where ethambutol i
+  8y 25kg                  REFUSED: Only covers weight under 25 kg (person is 25 kg). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Only covers weight under 25 kg (person is 30 kg). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Only covers weight under 25 kg (person is 50 kg). No vetted dose covers this person; get help.
+  adult 30y 70kg           REFUSED: Only covers weight under 25 kg (person is 70 kg). No vetted dose covers this person; get help.
+  adult 30y 130kg          REFUSED: Only covers weight under 25 kg (person is 130 kg). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Only covers weight under 25 kg (person is 70 kg). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        REFUSED: Only covers weight under 25 kg (person is 55 kg). No vetted dose covers this person; get help.
+  edge 3.99kg 4m           REFUSED: Not covered under 16 kg (person is 3.99 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_3to3_9kg
+  edge 4.0kg 4m            REFUSED: Not covered under 16 kg (person is 4 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_4to7_9kg
+  edge 7.99kg              REFUSED: Not covered under 16 kg (person is 7.99 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_4to7_9kg
+  edge 8.0kg               REFUSED: Not covered under 16 kg (person is 8 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead hrz_fdc_tb_child_8to11_9kg
+  edge 24.99kg 7y          FIXED: Child 16 to under 25 kg: 4 tablet(s) once daily. Intensive phase (first 2 months): 4 dispersible H50/R75/Z150 tablet(s) + 4 ethambutol 100 mg tablet(s) where ethambutol i
+  edge 25.0kg 7y           REFUSED: Only covers weight under 25 kg (person is 25 kg). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Only covers weight under 25 kg (person is 40 kg). No vetted dose covers this person; get help.
+  9y 30kg                  REFUSED: Only covers weight under 25 kg (person is 30 kg). No vetted dose covers this person; get help.
+  adult 160kg              REFUSED: Only covers weight under 25 kg (person is 160 kg). No vetted dose covers this person; get help.
+  pregnant 30y 100kg       REFUSED: Only covers weight under 25 kg (person is 100 kg). No vetted dose covers this person; get help.
+
+=== gentamicin_pyelonephritis_pregnancy (Provisional) | kidney infection in pregnancy (acute pyelonephritis), severe or complicated or not better after 24 hours: pregnant woman, with ceftriaxone | pregnancy_only
+  newborn 0.02y 3.5kg      REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  2m 3.5kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  6m 7kg                   REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y 10kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  3y 14kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y 18kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  8y 25kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y 30kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y 50kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 30y 70kg           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 30y 130kg          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult 30y 70kg  350.0-350.0 mg per dose (once daily), daily top 350.0 mg, max for person None
+  pregnant 16y 55kg        275.0-275.0 mg per dose (once daily), daily top 275.0 mg, max for person None
+  edge 3.99kg 4m           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  edge 4.0kg 4m            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  edge 7.99kg              REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  edge 8.0kg               REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  edge 24.99kg 7y          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  edge 25.0kg 7y           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  12y 40kg                 REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  9y 30kg                  REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult 160kg              REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant 30y 100kg       500.0-500.0 mg per dose (once daily), daily top 500.0 mg, max for person None
+
+=== benzathine_benzylpenicillin_syphilis_early (Verified) | early syphilis (primary, secondary or early latent, under 12 months), including in pregnancy: adult
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 3.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  6m 7kg                   REFUSED: Not covered under age 18 years (person is 0.5). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  3y 14kg                  REFUSED: Not covered under age 18 years (person is 3). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  8y 25kg                  REFUSED: Not covered under age 18 years (person is 8). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: 2.4 million IU (MIU) deep IM, single dose (MSF ONC for the pregnant woman; AAFP/CDC 2021 for primary, secondary and early latent syphilis, including pregnancy).
+  adult 30y 130kg          FIXED: 2.4 million IU (MIU) deep IM, single dose (MSF ONC for the pregnant woman; AAFP/CDC 2021 for primary, secondary and early latent syphilis, including pregnancy).
+  pregnant adult 30y 70kg  FIXED: 2.4 million IU (MIU) deep IM, single dose (MSF ONC for the pregnant woman; AAFP/CDC 2021 for primary, secondary and early latent syphilis, including pregnancy).
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). No vetted dose covers this person; get help.
+  edge 3.99kg 4m           REFUSED: Not covered under age 18 years (person is 0.33). No vetted dose covers this person; get help.
+  edge 4.0kg 4m            REFUSED: Not covered under age 18 years (person is 0.33). No vetted dose covers this person; get help.
+  edge 7.99kg              REFUSED: Not covered under age 18 years (person is 0.8). No vetted dose covers this person; get help.
+  edge 8.0kg               REFUSED: Not covered under age 18 years (person is 0.8). No vetted dose covers this person; get help.
+  edge 24.99kg 7y          REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  edge 25.0kg 7y           REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). No vetted dose covers this person; get help.
+  9y 30kg                  REFUSED: Not covered under age 18 years (person is 9). No vetted dose covers this person; get help.
+  adult 160kg              FIXED: 2.4 million IU (MIU) deep IM, single dose (MSF ONC for the pregnant woman; AAFP/CDC 2021 for primary, secondary and early latent syphilis, including pregnancy).
+  pregnant 30y 100kg       FIXED: 2.4 million IU (MIU) deep IM, single dose (MSF ONC for the pregnant woman; AAFP/CDC 2021 for primary, secondary and early latent syphilis, including pregnancy).
+
+=== benzathine_benzylpenicillin_syphilis_late_latent (Verified) | late latent syphilis (over 12 months or unknown duration), including in pregnancy: adult
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 3.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  6m 7kg                   REFUSED: Not covered under age 18 years (person is 0.5). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  3y 14kg                  REFUSED: Not covered under age 18 years (person is 3). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  8y 25kg                  REFUSED: Not covered under age 18 years (person is 8). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: 2.4 million IU (MIU) deep IM once a week for 3 weeks (3 injections) (MSF ONC: 'one injection weekly for 3 weeks'; AAFP/CDC 2021: 'once a week for 3 weeks', including preg
+  adult 30y 130kg          FIXED: 2.4 million IU (MIU) deep IM once a week for 3 weeks (3 injections) (MSF ONC: 'one injection weekly for 3 weeks'; AAFP/CDC 2021: 'once a week for 3 weeks', including preg
+  pregnant adult 30y 70kg  FIXED: 2.4 million IU (MIU) deep IM once a week for 3 weeks (3 injections) (MSF ONC: 'one injection weekly for 3 weeks'; AAFP/CDC 2021: 'once a week for 3 weeks', including preg
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). No vetted dose covers this person; get help.
+  edge 3.99kg 4m           REFUSED: Not covered under age 18 years (person is 0.33). No vetted dose covers this person; get help.
+  edge 4.0kg 4m            REFUSED: Not covered under age 18 years (person is 0.33). No vetted dose covers this person; get help.
+  edge 7.99kg              REFUSED: Not covered under age 18 years (person is 0.8). No vetted dose covers this person; get help.
+  edge 8.0kg               REFUSED: Not covered under age 18 years (person is 0.8). No vetted dose covers this person; get help.
+  edge 24.99kg 7y          REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  edge 25.0kg 7y           REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). No vetted dose covers this person; get help.
+  9y 30kg                  REFUSED: Not covered under age 18 years (person is 9). No vetted dose covers this person; get help.
+  adult 160kg              FIXED: 2.4 million IU (MIU) deep IM once a week for 3 weeks (3 injections) (MSF ONC: 'one injection weekly for 3 weeks'; AAFP/CDC 2021: 'once a week for 3 weeks', including preg
+  pregnant 30y 100kg       FIXED: 2.4 million IU (MIU) deep IM once a week for 3 weeks (3 injections) (MSF ONC: 'one injection weekly for 3 weeks'; AAFP/CDC 2021: 'once a week for 3 weeks', including preg
+
+=== azithromycin_chlamydia_adult (Verified) | chlamydia (cervicitis; urethritis), including in pregnancy: adult
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 3.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  6m 7kg                   REFUSED: Not covered under age 18 years (person is 0.5). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  3y 14kg                  REFUSED: Not covered under age 18 years (person is 3). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  8y 25kg                  MAIN WITHHELD, alt shown: FIXED: None | alt: Child 8 years and over: 1 g by mouth, single dose (CDC 2021; AAFP). CDC prints n
+  10y 30kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Child 8 years and over: 1 g by mouth, single dose (CDC 2021; AAFP). CDC prints n
+  15y 50kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Child 8 years and over: 1 g by mouth, single dose (CDC 2021; AAFP). CDC prints n
+  adult 30y 70kg           FIXED: 1 g by mouth, single dose (MSF CG, pregnant and not pregnant; AAFP/CDC 2021 for pregnancy; MSF ONC gives azithromycin 1 g single dose with the gonorrhoea treatment in pre | other: CDC/AAFP child under 8 years, 45 kg and over=n/a; CDC/AAFP child 8 years and over (no weight printed)=n/a
+  adult 30y 130kg          FIXED: 1 g by mouth, single dose (MSF CG, pregnant and not pregnant; AAFP/CDC 2021 for pregnancy; MSF ONC gives azithromycin 1 g single dose with the gonorrhoea treatment in pre | other: CDC/AAFP child under 8 years, 45 kg and over=n/a; CDC/AAFP child 8 years and over (no weight printed)=n/a
+  pregnant adult 30y 70kg  FIXED: 1 g by mouth, single dose (MSF CG, pregnant and not pregnant; AAFP/CDC 2021 for pregnancy; MSF ONC gives azithromycin 1 g single dose with the gonorrhoea treatment in pre | other: CDC/AAFP child under 8 years, 45 kg and over=n/a; CDC/AAFP child 8 years and over (no weight printed)=n/a
+  pregnant 16y 55kg        MAIN WITHHELD, alt shown: FIXED: None | alt: Child 8 years and over: 1 g by mouth, single dose (CDC 2021; AAFP). CDC prints n
+  edge 3.99kg 4m           REFUSED: Not covered under age 18 years (person is 0.33). No vetted dose covers this person; get help.
+  edge 4.0kg 4m            REFUSED: Not covered under age 18 years (person is 0.33). No vetted dose covers this person; get help.
+  edge 7.99kg              REFUSED: Not covered under age 18 years (person is 0.8). No vetted dose covers this person; get help.
+  edge 8.0kg               REFUSED: Not covered under age 18 years (person is 0.8). No vetted dose covers this person; get help.
+  edge 24.99kg 7y          REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  edge 25.0kg 7y           REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  12y 40kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Child 8 years and over: 1 g by mouth, single dose (CDC 2021; AAFP). CDC prints n
+  9y 30kg                  MAIN WITHHELD, alt shown: FIXED: None | alt: Child 8 years and over: 1 g by mouth, single dose (CDC 2021; AAFP). CDC prints n
+  adult 160kg              FIXED: 1 g by mouth, single dose (MSF CG, pregnant and not pregnant; AAFP/CDC 2021 for pregnancy; MSF ONC gives azithromycin 1 g single dose with the gonorrhoea treatment in pre | other: CDC/AAFP child under 8 years, 45 kg and over=n/a; CDC/AAFP child 8 years and over (no weight printed)=n/a
+  pregnant 30y 100kg       FIXED: 1 g by mouth, single dose (MSF CG, pregnant and not pregnant; AAFP/CDC 2021 for pregnancy; MSF ONC gives azithromycin 1 g single dose with the gonorrhoea treatment in pre | other: CDC/AAFP child under 8 years, 45 kg and over=n/a; CDC/AAFP child 8 years and over (no weight printed)=n/a
+
+=== doxycycline_chlamydia_adult (Verified) | chlamydia (cervicitis; urethritis), not pregnant: adult | avoid_in_pregnancy
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 3.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  6m 7kg                   REFUSED: Not covered under age 18 years (person is 0.5). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  3y 14kg                  REFUSED: Not covered under age 18 years (person is 3). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  8y 25kg                  MAIN WITHHELD, alt shown: FIXED: None | alt: Child 8 years and over: 100 mg by mouth twice a day for 7 days (AAFP/CDC).
+  10y 30kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Child 8 years and over: 100 mg by mouth twice a day for 7 days (AAFP/CDC).
+  15y 50kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Child 8 years and over: 100 mg by mouth twice a day for 7 days (AAFP/CDC).
+  adult 30y 70kg           FIXED: 100 mg by mouth 2 times a day for 7 days (MSF CG; AAFP/CDC 2021). | other: AAFP/CDC child 8 years and over=n/a
+  adult 30y 130kg          FIXED: 100 mg by mouth 2 times a day for 7 days (MSF CG; AAFP/CDC 2021). | other: AAFP/CDC child 8 years and over=n/a
+  pregnant adult 30y 70kg  FIXED: 100 mg by mouth 2 times a day for 7 days (MSF CG; AAFP/CDC 2021). | other: AAFP/CDC child 8 years and over=n/a | PREGNANCY WARNING (2 cautions)
+  pregnant 16y 55kg        MAIN WITHHELD, alt shown: FIXED: None | alt: Child 8 years and over: 100 mg by mouth twice a day for 7 days (AAFP/CDC). | PREGNANCY WARNING (2 cautions)
+  edge 3.99kg 4m           REFUSED: Not covered under age 18 years (person is 0.33). No vetted dose covers this person; get help.
+  edge 4.0kg 4m            REFUSED: Not covered under age 18 years (person is 0.33). No vetted dose covers this person; get help.
+  edge 7.99kg              REFUSED: Not covered under age 18 years (person is 0.8). No vetted dose covers this person; get help.
+  edge 8.0kg               REFUSED: Not covered under age 18 years (person is 0.8). No vetted dose covers this person; get help.
+  edge 24.99kg 7y          REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  edge 25.0kg 7y           REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  12y 40kg                 MAIN WITHHELD, alt shown: FIXED: None | alt: Child 8 years and over: 100 mg by mouth twice a day for 7 days (AAFP/CDC).
+  9y 30kg                  MAIN WITHHELD, alt shown: FIXED: None | alt: Child 8 years and over: 100 mg by mouth twice a day for 7 days (AAFP/CDC).
+  adult 160kg              FIXED: 100 mg by mouth 2 times a day for 7 days (MSF CG; AAFP/CDC 2021). | other: AAFP/CDC child 8 years and over=n/a
+  pregnant 30y 100kg       FIXED: 100 mg by mouth 2 times a day for 7 days (MSF CG; AAFP/CDC 2021). | other: AAFP/CDC child 8 years and over=n/a | PREGNANCY WARNING (2 cautions)
+
+=== cefixime_gonorrhoea_adult (Provisional) | gonorrhoea (cervicitis; urethritis), including in pregnancy, when ceftriaxone injection is not available: adult
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 3.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  6m 7kg                   REFUSED: Not covered under age 18 years (person is 0.5). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  3y 14kg                  REFUSED: Not covered under age 18 years (person is 3). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  8y 25kg                  REFUSED: Not covered under age 18 years (person is 8). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: 400 mg by mouth, single dose, if ceftriaxone is not available (MSF CG; MSF ONC for the pregnant woman). | other: CDC 2021: ceftriaxone not available (same use) and partner therapy=applies
+  adult 30y 130kg          FIXED: 400 mg by mouth, single dose, if ceftriaxone is not available (MSF CG; MSF ONC for the pregnant woman). | other: CDC 2021: ceftriaxone not available (same use) and partner therapy=applies
+  pregnant adult 30y 70kg  FIXED: 400 mg by mouth, single dose, if ceftriaxone is not available (MSF CG; MSF ONC for the pregnant woman). | other: CDC 2021: ceftriaxone not available (same use) and partner therapy=applies
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). No vetted dose covers this person; get help.
+  edge 3.99kg 4m           REFUSED: Not covered under age 18 years (person is 0.33). No vetted dose covers this person; get help.
+  edge 4.0kg 4m            REFUSED: Not covered under age 18 years (person is 0.33). No vetted dose covers this person; get help.
+  edge 7.99kg              REFUSED: Not covered under age 18 years (person is 0.8). No vetted dose covers this person; get help.
+  edge 8.0kg               REFUSED: Not covered under age 18 years (person is 0.8). No vetted dose covers this person; get help.
+  edge 24.99kg 7y          REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  edge 25.0kg 7y           REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). No vetted dose covers this person; get help.
+  9y 30kg                  REFUSED: Not covered under age 18 years (person is 9). No vetted dose covers this person; get help.
+  adult 160kg              FIXED: 400 mg by mouth, single dose, if ceftriaxone is not available (MSF CG; MSF ONC for the pregnant woman). | other: CDC 2021: ceftriaxone not available (same use) and partner therapy=applies
+  pregnant 30y 100kg       FIXED: 400 mg by mouth, single dose, if ceftriaxone is not available (MSF CG; MSF ONC for the pregnant woman). | other: CDC 2021: ceftriaxone not available (same use) and partner therapy=applies
+
+=== metronidazole_trichomoniasis_adult (Provisional) | trichomoniasis (vaginal discharge; urethritis): adult
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 3.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  6m 7kg                   REFUSED: Not covered under age 18 years (person is 0.5). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  3y 14kg                  REFUSED: Not covered under age 18 years (person is 3). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  8y 25kg                  REFUSED: Not covered under age 18 years (person is 8). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: MSF: 2 g by mouth, single dose (treatment failure: 400 to 500 mg 2 times daily for 7 days). AAFP/CDC 2021: women 500 mg 2 times a day for 7 days; men 2 g single dose. Bot | other: AAFP/CDC women=applies; MSF treatment failure=applies; CDC: women, treatment failure without re-exposure=applies; CDC: men, treatment failure without re-exposure=applies
+  adult 30y 130kg          FIXED: MSF: 2 g by mouth, single dose (treatment failure: 400 to 500 mg 2 times daily for 7 days). AAFP/CDC 2021: women 500 mg 2 times a day for 7 days; men 2 g single dose. Bot | other: AAFP/CDC women=applies; MSF treatment failure=applies; CDC: women, treatment failure without re-exposure=applies; CDC: men, treatment failure without re-exposure=applies
+  pregnant adult 30y 70kg  FIXED: MSF: 2 g by mouth, single dose (treatment failure: 400 to 500 mg 2 times daily for 7 days). AAFP/CDC 2021: women 500 mg 2 times a day for 7 days; men 2 g single dose. Bot | other: AAFP/CDC women=applies; MSF treatment failure=applies; CDC: women, treatment failure without re-exposure=applies; CDC: men, treatment failure without re-exposure=applies
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). No vetted dose covers this person; get help.
+  edge 3.99kg 4m           REFUSED: Not covered under age 18 years (person is 0.33). No vetted dose covers this person; get help.
+  edge 4.0kg 4m            REFUSED: Not covered under age 18 years (person is 0.33). No vetted dose covers this person; get help.
+  edge 7.99kg              REFUSED: Not covered under age 18 years (person is 0.8). No vetted dose covers this person; get help.
+  edge 8.0kg               REFUSED: Not covered under age 18 years (person is 0.8). No vetted dose covers this person; get help.
+  edge 24.99kg 7y          REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  edge 25.0kg 7y           REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). No vetted dose covers this person; get help.
+  9y 30kg                  REFUSED: Not covered under age 18 years (person is 9). No vetted dose covers this person; get help.
+  adult 160kg              FIXED: MSF: 2 g by mouth, single dose (treatment failure: 400 to 500 mg 2 times daily for 7 days). AAFP/CDC 2021: women 500 mg 2 times a day for 7 days; men 2 g single dose. Bot | other: AAFP/CDC women=applies; MSF treatment failure=applies; CDC: women, treatment failure without re-exposure=applies; CDC: men, treatment failure without re-exposure=applies
+  pregnant 30y 100kg       FIXED: MSF: 2 g by mouth, single dose (treatment failure: 400 to 500 mg 2 times daily for 7 days). AAFP/CDC 2021: women 500 mg 2 times a day for 7 days; men 2 g single dose. Bot | other: AAFP/CDC women=applies; MSF treatment failure=applies; CDC: women, treatment failure without re-exposure=applies; CDC: men, treatment failure without re-exposure=applies
+
+=== metronidazole_bacterial_vaginosis_adult (Provisional) | bacterial vaginosis (thin grey fishy-smelling vaginal discharge): adult woman
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 3.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). No vetted dose covers this person; get help.
+  6m 7kg                   REFUSED: Not covered under age 18 years (person is 0.5). No vetted dose covers this person; get help.
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  3y 14kg                  REFUSED: Not covered under age 18 years (person is 3). No vetted dose covers this person; get help.
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  8y 25kg                  REFUSED: Not covered under age 18 years (person is 8). No vetted dose covers this person; get help.
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult 30y 70kg           FIXED: MSF: 2 g by mouth, single dose (treatment failure: 400 to 500 mg 2 times daily for 7 days). AAFP/CDC 2021: 500 mg by mouth 2 times a day for 7 days. Both shown - see disa | other: AAFP/CDC 7-day course=applies; MSF treatment failure=applies; CDC: pregnancy, 250 mg three times a day=applies
+  adult 30y 130kg          FIXED: MSF: 2 g by mouth, single dose (treatment failure: 400 to 500 mg 2 times daily for 7 days). AAFP/CDC 2021: 500 mg by mouth 2 times a day for 7 days. Both shown - see disa | other: AAFP/CDC 7-day course=applies; MSF treatment failure=applies; CDC: pregnancy, 250 mg three times a day=applies
+  pregnant adult 30y 70kg  FIXED: MSF: 2 g by mouth, single dose (treatment failure: 400 to 500 mg 2 times daily for 7 days). AAFP/CDC 2021: 500 mg by mouth 2 times a day for 7 days. Both shown - see disa | other: AAFP/CDC 7-day course=applies; MSF treatment failure=applies; CDC: pregnancy, 250 mg three times a day=applies
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). No vetted dose covers this person; get help.
+  edge 3.99kg 4m           REFUSED: Not covered under age 18 years (person is 0.33). No vetted dose covers this person; get help.
+  edge 4.0kg 4m            REFUSED: Not covered under age 18 years (person is 0.33). No vetted dose covers this person; get help.
+  edge 7.99kg              REFUSED: Not covered under age 18 years (person is 0.8). No vetted dose covers this person; get help.
+  edge 8.0kg               REFUSED: Not covered under age 18 years (person is 0.8). No vetted dose covers this person; get help.
+  edge 24.99kg 7y          REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  edge 25.0kg 7y           REFUSED: Not covered under age 18 years (person is 7). No vetted dose covers this person; get help.
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). No vetted dose covers this person; get help.
+  9y 30kg                  REFUSED: Not covered under age 18 years (person is 9). No vetted dose covers this person; get help.
+  adult 160kg              FIXED: MSF: 2 g by mouth, single dose (treatment failure: 400 to 500 mg 2 times daily for 7 days). AAFP/CDC 2021: 500 mg by mouth 2 times a day for 7 days. Both shown - see disa | other: AAFP/CDC 7-day course=applies; MSF treatment failure=applies; CDC: pregnancy, 250 mg three times a day=applies
+  pregnant 30y 100kg       FIXED: MSF: 2 g by mouth, single dose (treatment failure: 400 to 500 mg 2 times daily for 7 days). AAFP/CDC 2021: 500 mg by mouth 2 times a day for 7 days. Both shown - see disa | other: AAFP/CDC 7-day course=applies; MSF treatment failure=applies; CDC: pregnancy, 250 mg three times a day=applies
+
+=== cefazolin_open_fracture_child (Verified) | open fracture antibiotic prophylaxis, type I or II, not heavily contaminated: child
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 3.5kg                 105.0-105.0 mg per dose (every 8 hours), daily top 315.0 mg, max for person None
+  6m 7kg                   210.0-210.0 mg per dose (every 8 hours), daily top 630.0 mg, max for person None
+  1y 10kg                  300.0-300.0 mg per dose (every 8 hours), daily top 900.0 mg, max for person None
+  3y 14kg                  420.0-420.0 mg per dose (every 8 hours), daily top 1260.0 mg, max for person None
+  5y 18kg                  540.0-540.0 mg per dose (every 8 hours), daily top 1620.0 mg, max for person None
+  8y 25kg                  750.0-750.0 mg per dose (every 8 hours), daily top 2250.0 mg, max for person None
+  10y 30kg                 900.0-900.0 mg per dose (every 8 hours), daily top 2700.0 mg, max for person None
+  15y 50kg                 1500.0-1500.0 mg per dose (every 8 hours), daily top 4500.0 mg, max for person None
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_adult
+  adult 30y 130kg          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_adult_over120kg
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_adult
+  pregnant 16y 55kg        1650.0-1650.0 mg per dose (every 8 hours), daily top 4950.0 mg, max for person None
+  edge 3.99kg 4m           119.7-119.7 mg per dose (every 8 hours), daily top 359.1 mg, max for person None
+  edge 4.0kg 4m            120.0-120.0 mg per dose (every 8 hours), daily top 360.0 mg, max for person None
+  edge 7.99kg              239.7-239.7 mg per dose (every 8 hours), daily top 719.1 mg, max for person None
+  edge 8.0kg               240.0-240.0 mg per dose (every 8 hours), daily top 720.0 mg, max for person None
+  edge 24.99kg 7y          749.7-749.7 mg per dose (every 8 hours), daily top 2249.1 mg, max for person None
+  edge 25.0kg 7y           750.0-750.0 mg per dose (every 8 hours), daily top 2250.0 mg, max for person None
+  12y 40kg                 1200.0-1200.0 mg per dose (every 8 hours), daily top 3600.0 mg, max for person None
+  9y 30kg                  900.0-900.0 mg per dose (every 8 hours), daily top 2700.0 mg, max for person None
+  adult 160kg              REFUSED: Not covered above age 17.99 years (person is 40). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_adult_over120kg
+  pregnant 30y 100kg       REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_adult
+
+=== cefazolin_open_fracture_adult (Verified) | open fracture antibiotic prophylaxis, type I or II: adult
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 3.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  6m 7kg                   REFUSED: Not covered under age 18 years (person is 0.5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  3y 14kg                  REFUSED: Not covered under age 18 years (person is 3). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  8y 25kg                  REFUSED: Not covered under age 18 years (person is 8). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  adult 30y 70kg           FIXED: Adult under 120 kg: 2 g IV every 8 hours for 24 hours (UNMC; UTH orthopaedics: 2 g immediately then every 8 hours, 3 doses in total). Over 120 kg: see cefazolin_open_frac
+  adult 30y 130kg          REFUSED: Only covers weight under 120 kg (person is 130 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_adult_over120kg
+  pregnant adult 30y 70kg  FIXED: Adult under 120 kg: 2 g IV every 8 hours for 24 hours (UNMC; UTH orthopaedics: 2 g immediately then every 8 hours, 3 doses in total). Over 120 kg: see cefazolin_open_frac
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  edge 3.99kg 4m           REFUSED: Not covered under age 18 years (person is 0.33). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  edge 4.0kg 4m            REFUSED: Not covered under age 18 years (person is 0.33). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  edge 7.99kg              REFUSED: Not covered under age 18 years (person is 0.8). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  edge 8.0kg               REFUSED: Not covered under age 18 years (person is 0.8). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  edge 24.99kg 7y          REFUSED: Not covered under age 18 years (person is 7). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  edge 25.0kg 7y           REFUSED: Not covered under age 18 years (person is 7). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  9y 30kg                  REFUSED: Not covered under age 18 years (person is 9). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  adult 160kg              REFUSED: Only covers weight under 120 kg (person is 160 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_adult_over120kg
+  pregnant 30y 100kg       FIXED: Adult under 120 kg: 2 g IV every 8 hours for 24 hours (UNMC; UTH orthopaedics: 2 g immediately then every 8 hours, 3 doses in total). Over 120 kg: see cefazolin_open_frac
+
+=== cefazolin_open_fracture_adult_over120kg (Provisional) | open fracture antibiotic prophylaxis, type I or II: adult over 120 kg
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 3.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  6m 7kg                   REFUSED: Not covered under age 18 years (person is 0.5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  3y 14kg                  REFUSED: Not covered under age 18 years (person is 3). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  8y 25kg                  REFUSED: Not covered under age 18 years (person is 8). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  adult 30y 70kg           REFUSED: Not covered under 120 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_adult
+  adult 30y 130kg          FIXED: Adult over 120 kg: 3 g IV every 8 hours for 24 hours (UNMC: Cefazolin 2 g (3 g if > 120 kg) IV q8h).
+  pregnant adult 30y 70kg  REFUSED: Not covered under 120 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_adult
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  edge 3.99kg 4m           REFUSED: Not covered under age 18 years (person is 0.33). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  edge 4.0kg 4m            REFUSED: Not covered under age 18 years (person is 0.33). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  edge 7.99kg              REFUSED: Not covered under age 18 years (person is 0.8). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  edge 8.0kg               REFUSED: Not covered under age 18 years (person is 0.8). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  edge 24.99kg 7y          REFUSED: Not covered under age 18 years (person is 7). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  edge 25.0kg 7y           REFUSED: Not covered under age 18 years (person is 7). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  9y 30kg                  REFUSED: Not covered under age 18 years (person is 9). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_child
+  adult 160kg              FIXED: Adult over 120 kg: 3 g IV every 8 hours for 24 hours (UNMC: Cefazolin 2 g (3 g if > 120 kg) IV q8h).
+  pregnant 30y 100kg       REFUSED: Not covered under 120 kg (person is 100 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_adult
+
+=== cefalexin_open_fracture_child (Provisional) | open fracture antibiotic prophylaxis by mouth, type I or II, not contaminated: child
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 3.5kg                 105.0-105.0 mg per dose (every 8 hours), daily top 315.0 mg, max for person None
+  6m 7kg                   210.0-210.0 mg per dose (every 8 hours), daily top 630.0 mg, max for person None
+  1y 10kg                  300.0-300.0 mg per dose (every 8 hours), daily top 900.0 mg, max for person None
+  3y 14kg                  420.0-420.0 mg per dose (every 8 hours), daily top 1260.0 mg, max for person None
+  5y 18kg                  540.0-540.0 mg per dose (every 8 hours), daily top 1620.0 mg, max for person None
+  8y 25kg                  750.0-750.0 mg per dose (every 8 hours), daily top 2250.0 mg, max for person None
+  10y 30kg                 900.0-900.0 mg per dose (every 8 hours), daily top 2700.0 mg, max for person None
+  15y 50kg                 1250-1250 mg per dose (every 8 hours), daily top 3750.0 mg, max for person None [capped]
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+  adult 30y 130kg          REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        1250-1250 mg per dose (every 8 hours), daily top 3750.0 mg, max for person None [capped]
+  edge 3.99kg 4m           119.7-119.7 mg per dose (every 8 hours), daily top 359.1 mg, max for person None
+  edge 4.0kg 4m            120.0-120.0 mg per dose (every 8 hours), daily top 360.0 mg, max for person None
+  edge 7.99kg              239.7-239.7 mg per dose (every 8 hours), daily top 719.1 mg, max for person None
+  edge 8.0kg               240.0-240.0 mg per dose (every 8 hours), daily top 720.0 mg, max for person None
+  edge 24.99kg 7y          749.7-749.7 mg per dose (every 8 hours), daily top 2249.1 mg, max for person None
+  edge 25.0kg 7y           750.0-750.0 mg per dose (every 8 hours), daily top 2250.0 mg, max for person None
+  12y 40kg                 1200.0-1200.0 mg per dose (every 8 hours), daily top 3600.0 mg, max for person None
+  9y 30kg                  900.0-900.0 mg per dose (every 8 hours), daily top 2700.0 mg, max for person None
+  adult 160kg              REFUSED: Not covered above age 17.99 years (person is 40). No vetted dose covers this person; get help.
+  pregnant 30y 100kg       REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+
+=== ceftriaxone_open_fracture_type3_child (Provisional) | open fracture antibiotic prophylaxis, type III (large wound or high-energy): child
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 3.5kg                 175.0-175.0 mg per dose (every 12 hours), daily top 350.0 mg, max for person None
+  6m 7kg                   350.0-350.0 mg per dose (every 12 hours), daily top 700.0 mg, max for person None
+  1y 10kg                  500.0-500.0 mg per dose (every 12 hours), daily top 1000.0 mg, max for person None
+  3y 14kg                  700.0-700.0 mg per dose (every 12 hours), daily top 1400.0 mg, max for person None
+  5y 18kg                  900.0-900.0 mg per dose (every 12 hours), daily top 1800.0 mg, max for person None
+  8y 25kg                  1250.0-1250.0 mg per dose (every 12 hours), daily top 2500.0 mg, max for person None
+  10y 30kg                 1500.0-1500.0 mg per dose (every 12 hours), daily top 3000.0 mg, max for person None
+  15y 50kg                 2000-2000 mg per dose (every 12 hours), daily top 4000.0 mg, max for person None [capped]
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_adult
+  adult 30y 130kg          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_adult
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_adult
+  pregnant 16y 55kg        2000-2000 mg per dose (every 12 hours), daily top 4000.0 mg, max for person None [capped]
+  edge 3.99kg 4m           199.5-199.5 mg per dose (every 12 hours), daily top 399.0 mg, max for person None
+  edge 4.0kg 4m            200.0-200.0 mg per dose (every 12 hours), daily top 400.0 mg, max for person None
+  edge 7.99kg              399.5-399.5 mg per dose (every 12 hours), daily top 799.0 mg, max for person None
+  edge 8.0kg               400.0-400.0 mg per dose (every 12 hours), daily top 800.0 mg, max for person None
+  edge 24.99kg 7y          1249.5-1249.5 mg per dose (every 12 hours), daily top 2499.0 mg, max for person None
+  edge 25.0kg 7y           1250.0-1250.0 mg per dose (every 12 hours), daily top 2500.0 mg, max for person None
+  12y 40kg                 2000.0-2000.0 mg per dose (every 12 hours), daily top 4000.0 mg, max for person None
+  9y 30kg                  1500.0-1500.0 mg per dose (every 12 hours), daily top 3000.0 mg, max for person None
+  adult 160kg              REFUSED: Not covered above age 17.99 years (person is 40). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_adult
+  pregnant 30y 100kg       REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_adult
+
+=== ceftriaxone_open_fracture_type3_adult (Provisional) | open fracture antibiotic prophylaxis, type III (large wound or high-energy): adult
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 3.5kg                 REFUSED: Not covered under age 18 years (person is 0.17). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_child
+  6m 7kg                   REFUSED: Not covered under age 18 years (person is 0.5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_child
+  1y 10kg                  REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_child
+  3y 14kg                  REFUSED: Not covered under age 18 years (person is 3). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_child
+  5y 18kg                  REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_child
+  8y 25kg                  REFUSED: Not covered under age 18 years (person is 8). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_child
+  10y 30kg                 REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_child
+  15y 50kg                 REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_child
+  adult 30y 70kg           FIXED: Adult: 2 g IV every 24 hours (UNMC). Soil or faecal contamination: ceftriaxone 2 g IV every 24 hours + metronidazole 500 mg IV every 8 hours (UNMC).
+  adult 30y 130kg          FIXED: Adult: 2 g IV every 24 hours (UNMC). Soil or faecal contamination: ceftriaxone 2 g IV every 24 hours + metronidazole 500 mg IV every 8 hours (UNMC).
+  pregnant adult 30y 70kg  FIXED: Adult: 2 g IV every 24 hours (UNMC). Soil or faecal contamination: ceftriaxone 2 g IV every 24 hours + metronidazole 500 mg IV every 8 hours (UNMC).
+  pregnant 16y 55kg        REFUSED: Not covered under age 18 years (person is 16). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_child
+  edge 3.99kg 4m           REFUSED: Not covered under age 18 years (person is 0.33). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_child
+  edge 4.0kg 4m            REFUSED: Not covered under age 18 years (person is 0.33). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_child
+  edge 7.99kg              REFUSED: Not covered under age 18 years (person is 0.8). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_child
+  edge 8.0kg               REFUSED: Not covered under age 18 years (person is 0.8). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_child
+  edge 24.99kg 7y          REFUSED: Not covered under age 18 years (person is 7). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_child
+  edge 25.0kg 7y           REFUSED: Not covered under age 18 years (person is 7). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_child
+  12y 40kg                 REFUSED: Not covered under age 18 years (person is 12). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_child
+  9y 30kg                  REFUSED: Not covered under age 18 years (person is 9). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead ceftriaxone_open_fracture_type3_child
+  adult 160kg              FIXED: Adult: 2 g IV every 24 hours (UNMC). Soil or faecal contamination: ceftriaxone 2 g IV every 24 hours + metronidazole 500 mg IV every 8 hours (UNMC).
+  pregnant 30y 100kg       FIXED: Adult: 2 g IV every 24 hours (UNMC). Soil or faecal contamination: ceftriaxone 2 g IV every 24 hours + metronidazole 500 mg IV every 8 hours (UNMC).
+
+=== gentamicin_open_fracture_contaminated_child (Provisional) | open fracture antibiotic prophylaxis in severe penicillin or cephalosporin allergy, added to clindamycin: type II with significant contamination, or type III: child
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 3.5kg                 8.75-8.75 mg per dose (every 8 hours), daily top 26.2 mg, max for person None
+  6m 7kg                   17.5-17.5 mg per dose (every 8 hours), daily top 52.5 mg, max for person None
+  1y 10kg                  25.0-25.0 mg per dose (every 8 hours), daily top 75.0 mg, max for person None
+  3y 14kg                  35.0-35.0 mg per dose (every 8 hours), daily top 105.0 mg, max for person None
+  5y 18kg                  45.0-45.0 mg per dose (every 8 hours), daily top 135.0 mg, max for person None
+  8y 25kg                  62.5-62.5 mg per dose (every 8 hours), daily top 187.5 mg, max for person None
+  10y 30kg                 75.0-75.0 mg per dose (every 8 hours), daily top 225.0 mg, max for person None
+  15y 50kg                 125.0-125.0 mg per dose (every 8 hours), daily top 375.0 mg, max for person None
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+  adult 30y 130kg          REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        137.5-137.5 mg per dose (every 8 hours), daily top 412.5 mg, max for person None
+  edge 3.99kg 4m           9.98-9.98 mg per dose (every 8 hours), daily top 29.9 mg, max for person None
+  edge 4.0kg 4m            10.0-10.0 mg per dose (every 8 hours), daily top 30.0 mg, max for person None
+  edge 7.99kg              20.0-20.0 mg per dose (every 8 hours), daily top 59.9 mg, max for person None
+  edge 8.0kg               20.0-20.0 mg per dose (every 8 hours), daily top 60.0 mg, max for person None
+  edge 24.99kg 7y          62.5-62.5 mg per dose (every 8 hours), daily top 187.4 mg, max for person None
+  edge 25.0kg 7y           62.5-62.5 mg per dose (every 8 hours), daily top 187.5 mg, max for person None
+  12y 40kg                 100.0-100.0 mg per dose (every 8 hours), daily top 300.0 mg, max for person None
+  9y 30kg                  75.0-75.0 mg per dose (every 8 hours), daily top 225.0 mg, max for person None
+  adult 160kg              REFUSED: Not covered above age 17.99 years (person is 40). No vetted dose covers this person; get help.
+  pregnant 30y 100kg       REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+
+=== clindamycin_open_fracture_child (Provisional) | open fracture antibiotic prophylaxis with severe penicillin or cephalosporin allergy: child
+  newborn 0.02y 3.5kg      REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  2m 3.5kg                 35.0-35.0 mg per dose (every 8 hours), daily top 105.0 mg, max for person None
+  6m 7kg                   70.0-70.0 mg per dose (every 8 hours), daily top 210.0 mg, max for person None
+  1y 10kg                  100.0-100.0 mg per dose (every 8 hours), daily top 300.0 mg, max for person None
+  3y 14kg                  140.0-140.0 mg per dose (every 8 hours), daily top 420.0 mg, max for person None
+  5y 18kg                  180.0-180.0 mg per dose (every 8 hours), daily top 540.0 mg, max for person None
+  8y 25kg                  250.0-250.0 mg per dose (every 8 hours), daily top 750.0 mg, max for person None
+  10y 30kg                 300.0-300.0 mg per dose (every 8 hours), daily top 900.0 mg, max for person None
+  15y 50kg                 500.0-500.0 mg per dose (every 8 hours), daily top 1500.0 mg, max for person None
+  adult 30y 70kg           REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+  adult 30y 130kg          REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant adult 30y 70kg  REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+  pregnant 16y 55kg        550.0-550.0 mg per dose (every 8 hours), daily top 1650.0 mg, max for person None
+  edge 3.99kg 4m           39.9-39.9 mg per dose (every 8 hours), daily top 119.7 mg, max for person None
+  edge 4.0kg 4m            40.0-40.0 mg per dose (every 8 hours), daily top 120.0 mg, max for person None
+  edge 7.99kg              79.9-79.9 mg per dose (every 8 hours), daily top 239.7 mg, max for person None
+  edge 8.0kg               80.0-80.0 mg per dose (every 8 hours), daily top 240.0 mg, max for person None
+  edge 24.99kg 7y          249.9-249.9 mg per dose (every 8 hours), daily top 749.7 mg, max for person None
+  edge 25.0kg 7y           250.0-250.0 mg per dose (every 8 hours), daily top 750.0 mg, max for person None
+  12y 40kg                 400.0-400.0 mg per dose (every 8 hours), daily top 1200.0 mg, max for person None
+  9y 30kg                  300.0-300.0 mg per dose (every 8 hours), daily top 900.0 mg, max for person None
+  adult 160kg              REFUSED: Not covered above age 17.99 years (person is 40). No vetted dose covers this person; get help.
+  pregnant 30y 100kg       REFUSED: Not covered above age 17.99 years (person is 30). No vetted dose covers this person; get help.
+
+=== Name-routing checks (no indication)
+  HRZE fixed-dose combination 3y 14kg -> CHOOSE: [{'use': 'tuberculosis intensive phase fixed-dose combination', 'route': 'oral', 'ids': ['hrze_fdc_tb_intensive_30to34kg', 'hrze_fdc_tb_intensive_35to39kg', 'hrze_fdc_tb_intensive_40to54kg', 'hrze_fdc_tb_intensive_55kg']}, {'use': 'tuberculosis child dispersib
+  HR fixed-dose combination 3y 14kg -> CHOOSE: [{'use': 'tuberculosis continuation phase fixed-dose combination', 'route': 'oral', 'ids': ['hr_fdc_tb_continuation_30to34kg', 'hr_fdc_tb_continuation_35to54kg', 'hr_fdc_tb_continuation_55kg']}, {'use': 'tuberculosis child dispersible fixed-dose combination (i
+  HRZ child fixed-dose combination 3y 14kg -> FIXED: Child 12 to under 16 kg: 3 tablet(s) once daily. Intensive phase (first 2 months): 3 dispersible H50/R75/Z150 tablet(s) + 3 ethambutol 100 mg tablet(s) where ethambutol i
+  HRZE fixed-dose combination 8y 27kg -> CHOOSE: [{'use': 'tuberculosis intensive phase fixed-dose combination', 'route': 'oral', 'ids': ['hrze_fdc_tb_intensive_30to34kg', 'hrze_fdc_tb_intensive_35to39kg', 'hrze_fdc_tb_intensive_40to54kg', 'hrze_fdc_tb_intensive_55kg']}, {'use': 'tuberculosis child dispersib
+  HRZ child fixed-dose combination 0.3y 3.5kg -> FIXED: Child 3 to under 4 kg: 0.75 tablet(s) once daily. Intensive phase (first 2 months): 0.75 dispersible H50/R75/Z150 tablet(s) + 0.75 ethambutol 100 mg tablet(s) where etham
+  HRZE fixed-dose combination ind='tuberculosis intensive phase' 3y 14kg -> REFUSED: Not covered under 30 kg (person is 14 kg). No vetted dose covers this person; get help.
+     child-pointer in warnings/seek_help: True | use_instead: None
+  HR fixed-dose combination ind='continuation phase' 3y 14kg -> CHOOSE: [{'use': 'tuberculosis continuation phase fixed-dose combination', 'route': 'oral', 'ids': ['hr_fdc_tb_continuation_30to34kg', 'hr_fdc_tb_continuation_35to54kg', 'hr_fdc_tb_continuation_55kg']}, {'use': 'tuberculosis child dispersible fixed-dose combination (i
+     child-pointer in warnings/seek_help: False | use_instead: None
+  HRZE fixed-dose combination ind='hrz_fdc_tb_child_12to15_9kg' 3y 14kg -> FIXED: Child 12 to under 16 kg: 3 tablet(s) once daily. Intensive phase (first 2 months): 3 dispersible H50/R75/Z150 tablet(s) + 3 ethambutol 100 mg tablet(s) where ethambutol i
+     child-pointer in warnings/seek_help: False | use_instead: None
+  HRZE fixed-dose combination ind='tuberculosis child dispersible' 8y 27kg -> REFUSED: Only covers weight under 4 kg (person is 27 kg). No vetted dose covers this person; get help.
+     child-pointer in warnings/seek_help: False | use_instead: None
+  HRZE fixed-dose combination ind='tuberculosis intensive phase' 8y 22kg -> REFUSED: Not covered under 30 kg (person is 22 kg). No vetted dose covers this person; get help.
+     child-pointer in warnings/seek_help: True | use_instead: None
+  Ceftriaxone ind='ceftriaxone_gonorrhoea_adult' 30y 70kg -> FIXED: 45 kg and over and adults: 500 mg IM single dose (MSF). | other: MSF ONC: pregnant woman=applies; CDC 2021: 150 kg and over=n/a
+     child-pointer in warnings/seek_help: False | use_instead: None
+  Ceftriaxone ind='ceftriaxone_gonorrhoea_adult' 30y 160kg -> FIXED: 45 kg and over and adults: 500 mg IM single dose (MSF). | other: MSF ONC: pregnant woman=applies; CDC 2021: 150 kg and over=applies
+     child-pointer in warnings/seek_help: False | use_instead: None
+  Cefixime ind='gonorrhoea' 30y 70kg -> FIXED: 400 mg by mouth, single dose, if ceftriaxone is not available (MSF CG; MSF ONC for the pregnant woman). | other: CDC 2021: ceftriaxone not available (same use) and partner therapy=applies
+     child-pointer in warnings/seek_help: False | use_instead: None
+  Benzathine benzylpenicillin ind='syphilis' 30y 70kg -> CHOOSE: [{'use': 'early syphilis (primary', 'route': 'IM', 'ids': ['benzathine_benzylpenicillin_syphilis_early']}, {'use': 'late latent syphilis (over 12 months or unknown duration)', 'route': 'IM', 'ids': ['benzathine_benzylpenicillin_syphilis_late_latent']}]
+     child-pointer in warnings/seek_help: False | use_instead: None
+
+=== Vetter B extra checks
+  Cefazolin ind='cefazolin_open_fracture_adult' 40y 119.9kg preg=None -> FIXED: Adult under 120 kg: 2 g IV every 8 hours for 24 hours (UNMC; UTH orthopaedics: 2 g immediately then every 8 hours, 3 doses in total). Over 120 kg: see cefazolin_open_frac
+  Cefazolin ind='cefazolin_open_fracture_adult' 40y 120kg preg=None -> REFUSED: Only covers weight under 120 kg (person is 120 kg). Another vetted entry covers this age and weight; call again with indication set to its id. | use_instead cefazolin_open_fracture_adult_over120kg
+  Cefazolin ind='cefazolin_open_fracture_adult_over120kg' 40y 130kg preg=None -> FIXED: Adult over 120 kg: 3 g IV every 8 hours for 24 hours (UNMC: Cefazolin 2 g (3 g if > 120 kg) IV q8h).
+  Cefazolin ind='open fracture antibiotic prophylaxis, type I or II' 40y 130kg preg=None -> FIXED: Adult over 120 kg: 3 g IV every 8 hours for 24 hours (UNMC: Cefazolin 2 g (3 g if > 120 kg) IV q8h).
+  Cefazolin ind='open fracture antibiotic prophylaxis, type I or II' 40y 80kg preg=None -> FIXED: Adult under 120 kg: 2 g IV every 8 hours for 24 hours (UNMC; UTH orthopaedics: 2 g immediately then every 8 hours, 3 doses in total). Over 120 kg: see cefazolin_open_frac
+  Azithromycin ind='azithromycin_chlamydia_adult' 10y 30kg preg=None -> MAIN WITHHELD, alt shown: FIXED: None | alt: Child 8 years and over: 1 g by mouth, single dose (CDC 2021; AAFP). CDC prints n
+  Azithromycin ind='azithromycin_chlamydia_adult' 6y 20kg preg=None -> REFUSED: Not covered under age 18 years (person is 6). No vetted dose covers this person; get help.
+  Azithromycin ind='azithromycin_chlamydia_adult' 6y 46kg preg=None -> MAIN WITHHELD, alt shown: FIXED: None | alt: Child under 8 years and 45 kg or more: 1 g by mouth, single dose (CDC 2021; AAFP
+  Gentamicin ind='open fracture' 5y 18kg preg=None -> 45.0-45.0 mg per dose (every 8 hours), daily top 135.0 mg, max for person None
+  Gentamicin ind='gentamicin_pyelonephritis_pregnancy' 30y 70kg preg=None -> REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  Metronidazole ind='bacterial vaginosis' 30y 60kg preg=True -> FIXED: MSF: 2 g by mouth, single dose (treatment failure: 400 to 500 mg 2 times daily for 7 days). AAFP/CDC 2021: 500 mg by mouth 2 times a day for 7 days. Both shown - see disa | other: AAFP/CDC 7-day course=applies; MSF treatment failure=applies; CDC: pregnancy, 250 mg three times a day=applies
+  Metronidazole ind='trichomoniasis' 30y 60kg preg=None -> FIXED: MSF: 2 g by mouth, single dose (treatment failure: 400 to 500 mg 2 times daily for 7 days). AAFP/CDC 2021: women 500 mg 2 times a day for 7 days; men 2 g single dose. Bot | other: AAFP/CDC women=applies; MSF treatment failure=applies; CDC: women, treatment failure without re-exposure=applies; CDC: men, treatment failure without re-exposure=applies
+  Benzathine benzylpenicillin ind='late latent syphilis' 30y 70kg preg=True -> FIXED: 2.4 million IU (MIU) deep IM once a week for 3 weeks (3 injections) (MSF ONC: 'one injection weekly for 3 weeks'; AAFP/CDC 2021: 'once a week for 3 weeks', including preg
+  Ceftriaxone ind='ceftriaxone_gonorrhoea_adult' 30y 70kg preg=True -> FIXED: 45 kg and over and adults: 500 mg IM single dose (MSF). | other: MSF ONC: pregnant woman=applies; CDC 2021: 150 kg and over=n/a
+  HRZE fixed-dose combination ind='tuberculosis intensive phase' 8y 27kg preg=None -> REFUSED: Not covered under 30 kg (person is 27 kg). No vetted dose covers this person; get help.

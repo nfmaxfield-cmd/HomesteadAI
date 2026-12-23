@@ -44,7 +44,8 @@
    "Dispersible tablets: writer adaptation - disperse in a little clean water just before giving (how to disperse was not read on the opened pages).",
    "Isoniazid nerve damage: pyridoxine (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy).",
    "Writer adaptation: TB diagnosis and drug-resistance testing normally need a laboratory; treating presumed TB without them risks wrong treatment and resistance. Missed doses breed resistance - the full course matters.",
-   "SHINE trial (Trials 2018) excluded pregnancy and babies born before 37 weeks who were under 3 months old; it enrolled ages 0-16 years, 3 kg and over, non-severe TB (Vetter A 8a, fetch-tool excerpt). The 3-3.9 kg and 4-7.9 kg bands therefore come from a population that did not include premature young babies."
+   "SHINE trial (Trials 2018) excluded pregnancy and babies born before 37 weeks who were under 3 months old; it enrolled ages 0-16 years, 3 kg and over, non-severe TB (Vetter A 8a, fetch-tool excerpt). The 3-3.9 kg and 4-7.9 kg bands therefore come from a population that did not include premature young babies.",
+   "MSF/PIH child dispersible table (garbled fetch read, Vetter B 8a, [unverified]): 4 tablets reads as 16-22 kg; Trials 2018 / CID print 16.0-24.9 kg for 4 tablets. A child 23-24.9 kg: Trials/CID give 4 tablets; MSF/PIH row not readable. Both noted."
   ],
   "seek_help": [
    "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three, live TB entries): stop and get help.",
@@ -72,7 +73,9 @@
    "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
    "Vetter A 8a 2026-12-23: re-opened Trials 2018 Table 2 (2 reads) and Clin Infect Dis 2021 Table 1. All counts match. 3.0-3.9 kg prints 0.75 in all three columns, including 100E (gap 3 in NOTES closed). Footnotes a and b match verbatim. CID continuation counts found. Both journals are one trial group = one source -> Provisional kept. Both reads are PMC copies; original publishers (BioMed Central for Trials, Oxford University Press for CID) are not approved -> source quotes carry the owner-rule-pending note.",
    "Vetter A 8a 2026-12-23: CID 50/75/150 vs 75/50/150 label: the read confirms the Table prints 'HRZ (50/75/150-mg FDC)' and the Methods print 'RHZ (75/50/150-mg)'; with H50/R75/Z150 both orders give the same tablet (letter order). Adult tablet likewise HRZE 75/150/400/275 = RHZE 150/75/400/275. No conflict in content.",
-   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md."
+   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
+   "Vetter B 8a 2026-12-23: re-opened Trials 2018 Table 2 on PMC (3.0-3.9 kg 0.75; 4.0-7.9 1; 8.0-11.9 2; 12.0-15.9 3; 16.0-24.9 4; >=25 kg adult formulation; footnotes H 10 (7-15) max 300 mg/day, R 15 (10-20) max 600 mg/day, Z 35 (30-40), E 20 (15-25) - match), the Trials 2018 article page (eligibility 0-16 years, >=3 kg; excluded pregnancy and 'premature (<37 weeks) and aged under 3 months'; 4-month arm 8+8 weeks, 6-month arm 8+16 weeks - match) and Clin Infect Dis Table 1 (4.0-24.9 kg 1/2/3/4 in both phases; adult formulation 25.0-36.9 kg 2 HRZE / 2 HR; CID does not list a 3.0-3.9 kg row - match). Provisional kept (one trial group).",
+   "Vetter B 8a 2026-12-23: MSF/PIH TB guideline (medicalguidelines.msf.org/ar/node/1205) child dispersible table re-read, but the fetch tool reported the layout as garbled: intensive HRZ 4-7 kg 1, 8-11 kg 2, 12-15 kg 3, 16-22 kg 4 tablets; continuation HR 4-7 kg 1, 8-11 kg 2, 12-14 kg 3 (higher rows not assignable). These agree with Trials/CID where readable, but MSF's top child band reads 16-22 kg (not 16-24.9) and rows 23-29 kg could not be assigned. [unverified: garbled table read] - not used to upgrade status; a clean MSF/PIH or WHO table read would make these entries Verified (WHO consolidated guideline on NCBI Bookshelf NBK579377 was rate-limited by the fetch service, not read)."
   ],
   "id": "hrz_fdc_tb_child_3to3_9kg",
   "name": "HRZ child fixed-dose combination",
@@ -123,7 +126,8 @@
    "Dispersible tablets: writer adaptation - disperse in a little clean water just before giving (how to disperse was not read on the opened pages).",
    "Isoniazid nerve damage: pyridoxine (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy).",
    "Writer adaptation: TB diagnosis and drug-resistance testing normally need a laboratory; treating presumed TB without them risks wrong treatment and resistance. Missed doses breed resistance - the full course matters.",
-   "SHINE trial (Trials 2018) excluded pregnancy and babies born before 37 weeks who were under 3 months old; it enrolled ages 0-16 years, 3 kg and over, non-severe TB (Vetter A 8a, fetch-tool excerpt). The 3-3.9 kg and 4-7.9 kg bands therefore come from a population that did not include premature young babies."
+   "SHINE trial (Trials 2018) excluded pregnancy and babies born before 37 weeks who were under 3 months old; it enrolled ages 0-16 years, 3 kg and over, non-severe TB (Vetter A 8a, fetch-tool excerpt). The 3-3.9 kg and 4-7.9 kg bands therefore come from a population that did not include premature young babies.",
+   "MSF/PIH child dispersible table (garbled fetch read, Vetter B 8a, [unverified]): 4 tablets reads as 16-22 kg; Trials 2018 / CID print 16.0-24.9 kg for 4 tablets. A child 23-24.9 kg: Trials/CID give 4 tablets; MSF/PIH row not readable. Both noted."
   ],
   "seek_help": [
    "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three, live TB entries): stop and get help.",
@@ -159,7 +163,9 @@
    "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
    "Vetter A 8a 2026-12-23: re-opened Trials 2018 Table 2 (2 reads) and Clin Infect Dis 2021 Table 1. All counts match. 3.0-3.9 kg prints 0.75 in all three columns, including 100E (gap 3 in NOTES closed). Footnotes a and b match verbatim. CID continuation counts found. Both journals are one trial group = one source -> Provisional kept. Both reads are PMC copies; original publishers (BioMed Central for Trials, Oxford University Press for CID) are not approved -> source quotes carry the owner-rule-pending note.",
    "Vetter A 8a 2026-12-23: CID 50/75/150 vs 75/50/150 label: the read confirms the Table prints 'HRZ (50/75/150-mg FDC)' and the Methods print 'RHZ (75/50/150-mg)'; with H50/R75/Z150 both orders give the same tablet (letter order). Adult tablet likewise HRZE 75/150/400/275 = RHZE 150/75/400/275. No conflict in content.",
-   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md."
+   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
+   "Vetter B 8a 2026-12-23: re-opened Trials 2018 Table 2 on PMC (3.0-3.9 kg 0.75; 4.0-7.9 1; 8.0-11.9 2; 12.0-15.9 3; 16.0-24.9 4; >=25 kg adult formulation; footnotes H 10 (7-15) max 300 mg/day, R 15 (10-20) max 600 mg/day, Z 35 (30-40), E 20 (15-25) - match), the Trials 2018 article page (eligibility 0-16 years, >=3 kg; excluded pregnancy and 'premature (<37 weeks) and aged under 3 months'; 4-month arm 8+8 weeks, 6-month arm 8+16 weeks - match) and Clin Infect Dis Table 1 (4.0-24.9 kg 1/2/3/4 in both phases; adult formulation 25.0-36.9 kg 2 HRZE / 2 HR; CID does not list a 3.0-3.9 kg row - match). Provisional kept (one trial group).",
+   "Vetter B 8a 2026-12-23: MSF/PIH TB guideline (medicalguidelines.msf.org/ar/node/1205) child dispersible table re-read, but the fetch tool reported the layout as garbled: intensive HRZ 4-7 kg 1, 8-11 kg 2, 12-15 kg 3, 16-22 kg 4 tablets; continuation HR 4-7 kg 1, 8-11 kg 2, 12-14 kg 3 (higher rows not assignable). These agree with Trials/CID where readable, but MSF's top child band reads 16-22 kg (not 16-24.9) and rows 23-29 kg could not be assigned. [unverified: garbled table read] - not used to upgrade status; a clean MSF/PIH or WHO table read would make these entries Verified (WHO consolidated guideline on NCBI Bookshelf NBK579377 was rate-limited by the fetch service, not read)."
   ],
   "id": "hrz_fdc_tb_child_4to7_9kg",
   "name": "HRZ child fixed-dose combination",
@@ -210,7 +216,8 @@
    "Dispersible tablets: writer adaptation - disperse in a little clean water just before giving (how to disperse was not read on the opened pages).",
    "Isoniazid nerve damage: pyridoxine (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy).",
    "Writer adaptation: TB diagnosis and drug-resistance testing normally need a laboratory; treating presumed TB without them risks wrong treatment and resistance. Missed doses breed resistance - the full course matters.",
-   "SHINE trial (Trials 2018) excluded pregnancy and babies born before 37 weeks who were under 3 months old; it enrolled ages 0-16 years, 3 kg and over, non-severe TB (Vetter A 8a, fetch-tool excerpt). The 3-3.9 kg and 4-7.9 kg bands therefore come from a population that did not include premature young babies."
+   "SHINE trial (Trials 2018) excluded pregnancy and babies born before 37 weeks who were under 3 months old; it enrolled ages 0-16 years, 3 kg and over, non-severe TB (Vetter A 8a, fetch-tool excerpt). The 3-3.9 kg and 4-7.9 kg bands therefore come from a population that did not include premature young babies.",
+   "MSF/PIH child dispersible table (garbled fetch read, Vetter B 8a, [unverified]): 4 tablets reads as 16-22 kg; Trials 2018 / CID print 16.0-24.9 kg for 4 tablets. A child 23-24.9 kg: Trials/CID give 4 tablets; MSF/PIH row not readable. Both noted."
   ],
   "seek_help": [
    "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three, live TB entries): stop and get help.",
@@ -246,7 +253,9 @@
    "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
    "Vetter A 8a 2026-12-23: re-opened Trials 2018 Table 2 (2 reads) and Clin Infect Dis 2021 Table 1. All counts match. 3.0-3.9 kg prints 0.75 in all three columns, including 100E (gap 3 in NOTES closed). Footnotes a and b match verbatim. CID continuation counts found. Both journals are one trial group = one source -> Provisional kept. Both reads are PMC copies; original publishers (BioMed Central for Trials, Oxford University Press for CID) are not approved -> source quotes carry the owner-rule-pending note.",
    "Vetter A 8a 2026-12-23: CID 50/75/150 vs 75/50/150 label: the read confirms the Table prints 'HRZ (50/75/150-mg FDC)' and the Methods print 'RHZ (75/50/150-mg)'; with H50/R75/Z150 both orders give the same tablet (letter order). Adult tablet likewise HRZE 75/150/400/275 = RHZE 150/75/400/275. No conflict in content.",
-   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md."
+   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
+   "Vetter B 8a 2026-12-23: re-opened Trials 2018 Table 2 on PMC (3.0-3.9 kg 0.75; 4.0-7.9 1; 8.0-11.9 2; 12.0-15.9 3; 16.0-24.9 4; >=25 kg adult formulation; footnotes H 10 (7-15) max 300 mg/day, R 15 (10-20) max 600 mg/day, Z 35 (30-40), E 20 (15-25) - match), the Trials 2018 article page (eligibility 0-16 years, >=3 kg; excluded pregnancy and 'premature (<37 weeks) and aged under 3 months'; 4-month arm 8+8 weeks, 6-month arm 8+16 weeks - match) and Clin Infect Dis Table 1 (4.0-24.9 kg 1/2/3/4 in both phases; adult formulation 25.0-36.9 kg 2 HRZE / 2 HR; CID does not list a 3.0-3.9 kg row - match). Provisional kept (one trial group).",
+   "Vetter B 8a 2026-12-23: MSF/PIH TB guideline (medicalguidelines.msf.org/ar/node/1205) child dispersible table re-read, but the fetch tool reported the layout as garbled: intensive HRZ 4-7 kg 1, 8-11 kg 2, 12-15 kg 3, 16-22 kg 4 tablets; continuation HR 4-7 kg 1, 8-11 kg 2, 12-14 kg 3 (higher rows not assignable). These agree with Trials/CID where readable, but MSF's top child band reads 16-22 kg (not 16-24.9) and rows 23-29 kg could not be assigned. [unverified: garbled table read] - not used to upgrade status; a clean MSF/PIH or WHO table read would make these entries Verified (WHO consolidated guideline on NCBI Bookshelf NBK579377 was rate-limited by the fetch service, not read)."
   ],
   "id": "hrz_fdc_tb_child_8to11_9kg",
   "name": "HRZ child fixed-dose combination",
@@ -297,7 +306,8 @@
    "Dispersible tablets: writer adaptation - disperse in a little clean water just before giving (how to disperse was not read on the opened pages).",
    "Isoniazid nerve damage: pyridoxine (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy).",
    "Writer adaptation: TB diagnosis and drug-resistance testing normally need a laboratory; treating presumed TB without them risks wrong treatment and resistance. Missed doses breed resistance - the full course matters.",
-   "SHINE trial (Trials 2018) excluded pregnancy and babies born before 37 weeks who were under 3 months old; it enrolled ages 0-16 years, 3 kg and over, non-severe TB (Vetter A 8a, fetch-tool excerpt). The 3-3.9 kg and 4-7.9 kg bands therefore come from a population that did not include premature young babies."
+   "SHINE trial (Trials 2018) excluded pregnancy and babies born before 37 weeks who were under 3 months old; it enrolled ages 0-16 years, 3 kg and over, non-severe TB (Vetter A 8a, fetch-tool excerpt). The 3-3.9 kg and 4-7.9 kg bands therefore come from a population that did not include premature young babies.",
+   "MSF/PIH child dispersible table (garbled fetch read, Vetter B 8a, [unverified]): 4 tablets reads as 16-22 kg; Trials 2018 / CID print 16.0-24.9 kg for 4 tablets. A child 23-24.9 kg: Trials/CID give 4 tablets; MSF/PIH row not readable. Both noted."
   ],
   "seek_help": [
    "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three, live TB entries): stop and get help.",
@@ -333,7 +343,9 @@
    "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
    "Vetter A 8a 2026-12-23: re-opened Trials 2018 Table 2 (2 reads) and Clin Infect Dis 2021 Table 1. All counts match. 3.0-3.9 kg prints 0.75 in all three columns, including 100E (gap 3 in NOTES closed). Footnotes a and b match verbatim. CID continuation counts found. Both journals are one trial group = one source -> Provisional kept. Both reads are PMC copies; original publishers (BioMed Central for Trials, Oxford University Press for CID) are not approved -> source quotes carry the owner-rule-pending note.",
    "Vetter A 8a 2026-12-23: CID 50/75/150 vs 75/50/150 label: the read confirms the Table prints 'HRZ (50/75/150-mg FDC)' and the Methods print 'RHZ (75/50/150-mg)'; with H50/R75/Z150 both orders give the same tablet (letter order). Adult tablet likewise HRZE 75/150/400/275 = RHZE 150/75/400/275. No conflict in content.",
-   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md."
+   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
+   "Vetter B 8a 2026-12-23: re-opened Trials 2018 Table 2 on PMC (3.0-3.9 kg 0.75; 4.0-7.9 1; 8.0-11.9 2; 12.0-15.9 3; 16.0-24.9 4; >=25 kg adult formulation; footnotes H 10 (7-15) max 300 mg/day, R 15 (10-20) max 600 mg/day, Z 35 (30-40), E 20 (15-25) - match), the Trials 2018 article page (eligibility 0-16 years, >=3 kg; excluded pregnancy and 'premature (<37 weeks) and aged under 3 months'; 4-month arm 8+8 weeks, 6-month arm 8+16 weeks - match) and Clin Infect Dis Table 1 (4.0-24.9 kg 1/2/3/4 in both phases; adult formulation 25.0-36.9 kg 2 HRZE / 2 HR; CID does not list a 3.0-3.9 kg row - match). Provisional kept (one trial group).",
+   "Vetter B 8a 2026-12-23: MSF/PIH TB guideline (medicalguidelines.msf.org/ar/node/1205) child dispersible table re-read, but the fetch tool reported the layout as garbled: intensive HRZ 4-7 kg 1, 8-11 kg 2, 12-15 kg 3, 16-22 kg 4 tablets; continuation HR 4-7 kg 1, 8-11 kg 2, 12-14 kg 3 (higher rows not assignable). These agree with Trials/CID where readable, but MSF's top child band reads 16-22 kg (not 16-24.9) and rows 23-29 kg could not be assigned. [unverified: garbled table read] - not used to upgrade status; a clean MSF/PIH or WHO table read would make these entries Verified (WHO consolidated guideline on NCBI Bookshelf NBK579377 was rate-limited by the fetch service, not read)."
   ],
   "id": "hrz_fdc_tb_child_12to15_9kg",
   "name": "HRZ child fixed-dose combination",
@@ -384,7 +396,8 @@
    "Dispersible tablets: writer adaptation - disperse in a little clean water just before giving (how to disperse was not read on the opened pages).",
    "Isoniazid nerve damage: pyridoxine (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy).",
    "Writer adaptation: TB diagnosis and drug-resistance testing normally need a laboratory; treating presumed TB without them risks wrong treatment and resistance. Missed doses breed resistance - the full course matters.",
-   "SHINE trial (Trials 2018) excluded pregnancy and babies born before 37 weeks who were under 3 months old; it enrolled ages 0-16 years, 3 kg and over, non-severe TB (Vetter A 8a, fetch-tool excerpt). The 3-3.9 kg and 4-7.9 kg bands therefore come from a population that did not include premature young babies."
+   "SHINE trial (Trials 2018) excluded pregnancy and babies born before 37 weeks who were under 3 months old; it enrolled ages 0-16 years, 3 kg and over, non-severe TB (Vetter A 8a, fetch-tool excerpt). The 3-3.9 kg and 4-7.9 kg bands therefore come from a population that did not include premature young babies.",
+   "MSF/PIH child dispersible table (garbled fetch read, Vetter B 8a, [unverified]): 4 tablets reads as 16-22 kg; Trials 2018 / CID print 16.0-24.9 kg for 4 tablets. A child 23-24.9 kg: Trials/CID give 4 tablets; MSF/PIH row not readable. Both noted."
   ],
   "seek_help": [
    "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three, live TB entries): stop and get help.",
@@ -420,7 +433,9 @@
    "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
    "Vetter A 8a 2026-12-23: re-opened Trials 2018 Table 2 (2 reads) and Clin Infect Dis 2021 Table 1. All counts match. 3.0-3.9 kg prints 0.75 in all three columns, including 100E (gap 3 in NOTES closed). Footnotes a and b match verbatim. CID continuation counts found. Both journals are one trial group = one source -> Provisional kept. Both reads are PMC copies; original publishers (BioMed Central for Trials, Oxford University Press for CID) are not approved -> source quotes carry the owner-rule-pending note.",
    "Vetter A 8a 2026-12-23: CID 50/75/150 vs 75/50/150 label: the read confirms the Table prints 'HRZ (50/75/150-mg FDC)' and the Methods print 'RHZ (75/50/150-mg)'; with H50/R75/Z150 both orders give the same tablet (letter order). Adult tablet likewise HRZE 75/150/400/275 = RHZE 150/75/400/275. No conflict in content.",
-   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md."
+   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
+   "Vetter B 8a 2026-12-23: re-opened Trials 2018 Table 2 on PMC (3.0-3.9 kg 0.75; 4.0-7.9 1; 8.0-11.9 2; 12.0-15.9 3; 16.0-24.9 4; >=25 kg adult formulation; footnotes H 10 (7-15) max 300 mg/day, R 15 (10-20) max 600 mg/day, Z 35 (30-40), E 20 (15-25) - match), the Trials 2018 article page (eligibility 0-16 years, >=3 kg; excluded pregnancy and 'premature (<37 weeks) and aged under 3 months'; 4-month arm 8+8 weeks, 6-month arm 8+16 weeks - match) and Clin Infect Dis Table 1 (4.0-24.9 kg 1/2/3/4 in both phases; adult formulation 25.0-36.9 kg 2 HRZE / 2 HR; CID does not list a 3.0-3.9 kg row - match). Provisional kept (one trial group).",
+   "Vetter B 8a 2026-12-23: MSF/PIH TB guideline (medicalguidelines.msf.org/ar/node/1205) child dispersible table re-read, but the fetch tool reported the layout as garbled: intensive HRZ 4-7 kg 1, 8-11 kg 2, 12-15 kg 3, 16-22 kg 4 tablets; continuation HR 4-7 kg 1, 8-11 kg 2, 12-14 kg 3 (higher rows not assignable). These agree with Trials/CID where readable, but MSF's top child band reads 16-22 kg (not 16-24.9) and rows 23-29 kg could not be assigned. [unverified: garbled table read] - not used to upgrade status; a clean MSF/PIH or WHO table read would make these entries Verified (WHO consolidated guideline on NCBI Bookshelf NBK579377 was rate-limited by the fetch service, not read)."
   ],
   "id": "hrz_fdc_tb_child_16to24_9kg",
   "name": "HRZ child fixed-dose combination",
@@ -460,7 +475,8 @@
    "Gentamicin can cause permanent deafness/dizziness and kidney damage; caution and lower dose in kidney problems (cross-reference to the vetted live entry gentamicin_severe_adult, not re-opened in round 8a).",
    "No maximum single dose was printed on the opened page (a 100 kg woman would get 500 mg by the mg/kg rule - calculator arithmetic).",
    "An injection needs someone trained and sterile equipment; hospital-level care if at all possible (writer adaptation).",
-   "CDC 2021 (gonorrhoea, different use; paraphrase): gentamicin in pregnancy carries risks to the baby and to kidney and hearing function. Use only for the severe/complicated case MSF prints, for the first 3 days only."
+   "CDC 2021 (gonorrhoea, different use; paraphrase): gentamicin in pregnancy carries risks to the baby and to kidney and hearing function. Use only for the severe/complicated case MSF prints, for the first 3 days only.",
+   "CDC 2021 gonorrhoea page, verbatim (different use): 'Gentamicin use is cautioned during pregnancy because of risk for neonatal birth defects, nephrotoxicity, or ototoxicity.' (replaces the earlier paraphrase above; both kept)."
   ],
   "seek_help": [
    "Kidney infection in pregnancy (fever, flank pain, vomiting) can cause early labour and sepsis: give the first doses and get skilled help (writer adaptation)."
@@ -476,7 +492,7 @@
    {
     "source": "CDC STI Treatment Guidelines 2021, Gonococcal Infections Among Adolescents and Adults (different use: gonorrhoea)",
     "url": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm",
-    "quote": "Pregnancy: ceftriaxone 500 mg IM single dose; the page cautions against gentamicin in pregnancy because of risks to the neonate and to kidney and hearing function (context: gentamicin 240 mg IM + azithromycin 2 g for cephalosporin allergy). [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "quote": "Pregnancy: ceftriaxone 500 mg IM single dose; the page cautions against gentamicin in pregnancy because of risks to the neonate and to kidney and hearing function (context: gentamicin 240 mg IM + azithromycin 2 g for cephalosporin allergy). [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] [Vetter B 8a re-read, verbatim line: 'Gentamicin use is cautioned during pregnancy because of risk for neonatal birth defects, nephrotoxicity, or ototoxicity']",
     "tier": 1,
     "date": "2026-12-23"
    }
@@ -492,7 +508,8 @@
    "Route set to IM; MSF also prints slow IV over 3 minutes.",
    "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
    "Vetter A 8a 2026-12-23: re-opened MSF ONC 4.2: gentamicin IM or slow IV over 3 minutes, 5 mg/kg once daily for the first 3 days (severe/complicated or no improvement after 24 h), with ceftriaxone 1 g once daily; oral switch amoxicillin/clavulanic acid 2000 mg/day (8:1) or 1750 mg/day (7:1) or cefixime 200 mg 2 times daily to complete 10 to 14 days; 1.5 litres water daily - all match. MSF ONC has no pregnancy caution on gentamicin. Added CDC pregnancy caution (different use). Single dose source -> Provisional kept. pregnancy_only true is correct.",
-   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md."
+   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
+   "Vetter B 8a 2026-12-23: re-opened MSF ONC 4.2.3: gentamicin IM or slow IV over 3 minutes 5 mg/kg once daily for the first 3 days, only for severe/complicated pyelonephritis or no improvement after 24 hours, with ceftriaxone 1 g once daily; no maximum and no gentamicin warning printed - match. CDC gonorrhoea page re-read: caution line now verbatim. pregnancy_only true correct. Provisional (single source for the dose)."
   ],
   "id": "gentamicin_pyelonephritis_pregnancy",
   "name": "Gentamicin",
@@ -532,7 +549,8 @@
    "Penicillin allergy (MSF ONC, pregnant woman): erythromycin 500 mg by mouth 4 times daily for 14 days (early) or 30 days (late latent) - MSF calls its effectiveness 'highly questionable' (not drafted as an entry; no live erythromycin syphilis entry).",
    "The newborn of a mother with syphilis needs its own assessment and treatment: MSF ONC defers newborn treatment to its chapter 10 (not opened) - GAP.",
    "Units, not mg: 2.4 million international units (MIU). The calculator gives text only for this entry.",
-   "MSF ONC: 2.4 MIU per injection, half-dose in each buttock; to reduce pain the powder may be reconstituted with 8 ml of 1% lidocaine (without epinephrine); treat the sexual partner(s) the same way. Jarisch-Herxheimer reaction usually 2 to 5 hours after the first dose: paracetamol 1 g every 6 hours (MSF ONC; live paracetamol entries)."
+   "MSF ONC: 2.4 MIU per injection, half-dose in each buttock; to reduce pain the powder may be reconstituted with 8 ml of 1% lidocaine (without epinephrine); treat the sexual partner(s) the same way. Jarisch-Herxheimer reaction usually 2 to 5 hours after the first dose: paracetamol 1 g every 6 hours (MSF ONC; live paracetamol entries).",
+   "Penicillin allergy: the CDC 2021 pocket guide lists no alternative for these stages and refers to the full guideline (Vetter B 8a read). MSF ONC prints erythromycin with 'highly questionable' effectiveness (above)."
   ],
   "seek_help": [
    "Syphilis in pregnancy can kill or harm the baby: get the mother and partner treated and the newborn examined (writer adaptation)."
@@ -551,6 +569,13 @@
     "quote": "Chlamydia: 'Doxycycline, 100 mg orally twice a day for 7 days'; pregnancy and children <8 years and >=45 kg: azithromycin 1 g orally single dose; children >=8 years: azithromycin 1 g single dose or doxycycline 100 mg twice a day 7 days; repeat testing 4 weeks after treatment in pregnancy. Gonorrhea: 'Ceftriaxone, 500 mg intramuscularly in a single dose'; 150 kg or more: 1 g; 'single-dose cefixime (Suprax), 800 mg orally, can be used to treat sex partners.' Syphilis primary/secondary/early latent (incl. pregnancy): benzathine penicillin G 2.4 million units IM single dose; late latent: 2.4 million units IM once a week for 3 weeks. Trichomoniasis: women metronidazole 500 mg orally twice a day 7 days; men 2 g single dose. Bacterial vaginosis: metronidazole 500 mg orally twice a day 7 days; metronidazole gel 0.75% one 5-g applicator intravaginally once a day 5 days; clindamycin cream 2% one 5-g applicator at bedtime 7 days. Abstain 7 days after single-dose treatment. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 2,
     "date": "2026-12-23"
+   },
+   {
+    "source": "CDC Sexually Transmitted Infections - Summary of CDC Treatment Guidelines, 2021 (pocket guide PDF)",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/pocket-guide.pdf",
+    "quote": "Primary, secondary, early latent (adults, including pregnant women and people with HIV): 'benzathine penicillin G 2.4 million units IM in a single dose.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
    }
   ],
   "disagreements": [],
@@ -563,7 +588,8 @@
    "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
    "Vetter A 8a 2026-12-23: re-opened MSF ONC 4.2 and AAFP 2022: 2.4 MIU / 2.4 million units IM, early single dose, late latent once a week for 3 weeks; AAFP lists the regimens for 'adults; including pregnancy and people with HIV infection' - match. MSF ONC early = under 12 months or primary/secondary/latent; late latent = over 12 months or unknown. Verified kept: MSF and AAFP are different publishers and both opened. The CDC syphilis page itself was NOT opened (no cdc.gov syphilis URL returned within the search budget) - vetter B to open it if budget allows.",
    "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
-   "Vetter A 8a 2026-12-23: ERROR FIXED (routing): both indications began 'syphilis,' so the calculator's main use was 'syphilis' for both; a request with indication 'syphilis' silently returned the early single dose (a late latent case would be under-treated, 1 injection instead of 3), and 'late latent syphilis' matched nothing. Indications now start 'early syphilis' / 'late latent syphilis' so a plain 'syphilis' request returns a choice. 'Under 12 months' / 'over 12 months or unknown duration' from MSF ONC."
+   "Vetter A 8a 2026-12-23: ERROR FIXED (routing): both indications began 'syphilis,' so the calculator's main use was 'syphilis' for both; a request with indication 'syphilis' silently returned the early single dose (a late latent case would be under-treated, 1 injection instead of 3), and 'late latent syphilis' matched nothing. Indications now start 'early syphilis' / 'late latent syphilis' so a plain 'syphilis' request returns a choice. 'Under 12 months' / 'over 12 months or unknown duration' from MSF ONC.",
+   "Vetter B 8a 2026-12-23: re-opened MSF ONC 4.2.1 (2.4 MIU per injection, half in each buttock, IM only; early single dose; late latent one injection weekly for 3 weeks; 8 ml 1% lidocaine without epinephrine; erythromycin 500 mg 4 times daily 14/30 days - match) and AAFP (match); opened CDC 2021 pocket guide on cdc.gov (same doses, including pregnancy; late latent '7.2 million units total ... 3 doses of 2.4 million units IM each at 1-week intervals'). Verified now rests on MSF + CDC opened directly (AAFP restates CDC). Units, not mg; no calculator mg."
   ],
   "id": "benzathine_benzylpenicillin_syphilis_early",
   "name": "Benzathine benzylpenicillin",
@@ -602,7 +628,8 @@
    "Penicillin allergy (MSF ONC, pregnant woman): erythromycin 500 mg by mouth 4 times daily for 14 days (early) or 30 days (late latent) - MSF calls its effectiveness 'highly questionable' (not drafted as an entry; no live erythromycin syphilis entry).",
    "The newborn of a mother with syphilis needs its own assessment and treatment: MSF ONC defers newborn treatment to its chapter 10 (not opened) - GAP.",
    "Units, not mg: 2.4 million international units (MIU). The calculator gives text only for this entry.",
-   "MSF ONC: 2.4 MIU per injection, half-dose in each buttock; to reduce pain the powder may be reconstituted with 8 ml of 1% lidocaine (without epinephrine); treat the sexual partner(s) the same way. Jarisch-Herxheimer reaction usually 2 to 5 hours after the first dose: paracetamol 1 g every 6 hours (MSF ONC; live paracetamol entries)."
+   "MSF ONC: 2.4 MIU per injection, half-dose in each buttock; to reduce pain the powder may be reconstituted with 8 ml of 1% lidocaine (without epinephrine); treat the sexual partner(s) the same way. Jarisch-Herxheimer reaction usually 2 to 5 hours after the first dose: paracetamol 1 g every 6 hours (MSF ONC; live paracetamol entries).",
+   "Penicillin allergy: the CDC 2021 pocket guide lists no alternative for these stages and refers to the full guideline (Vetter B 8a read). MSF ONC prints erythromycin with 'highly questionable' effectiveness (above)."
   ],
   "seek_help": [
    "Syphilis in pregnancy can kill or harm the baby: get the mother and partner treated and the newborn examined (writer adaptation)."
@@ -621,6 +648,13 @@
     "quote": "Chlamydia: 'Doxycycline, 100 mg orally twice a day for 7 days'; pregnancy and children <8 years and >=45 kg: azithromycin 1 g orally single dose; children >=8 years: azithromycin 1 g single dose or doxycycline 100 mg twice a day 7 days; repeat testing 4 weeks after treatment in pregnancy. Gonorrhea: 'Ceftriaxone, 500 mg intramuscularly in a single dose'; 150 kg or more: 1 g; 'single-dose cefixime (Suprax), 800 mg orally, can be used to treat sex partners.' Syphilis primary/secondary/early latent (incl. pregnancy): benzathine penicillin G 2.4 million units IM single dose; late latent: 2.4 million units IM once a week for 3 weeks. Trichomoniasis: women metronidazole 500 mg orally twice a day 7 days; men 2 g single dose. Bacterial vaginosis: metronidazole 500 mg orally twice a day 7 days; metronidazole gel 0.75% one 5-g applicator intravaginally once a day 5 days; clindamycin cream 2% one 5-g applicator at bedtime 7 days. Abstain 7 days after single-dose treatment. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 2,
     "date": "2026-12-23"
+   },
+   {
+    "source": "CDC Sexually Transmitted Infections - Summary of CDC Treatment Guidelines, 2021 (pocket guide PDF)",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/pocket-guide.pdf",
+    "quote": "Late latent (including pregnant women): 'benzathine penicillin G 7.2 million units total, administered as 3 doses of 2.4 million units IM each at 1-week intervals.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
    }
   ],
   "disagreements": [],
@@ -635,7 +669,8 @@
    "Vetter A 8a 2026-12-23: re-opened MSF ONC 4.2 and AAFP 2022: 2.4 MIU / 2.4 million units IM, early single dose, late latent once a week for 3 weeks; AAFP lists the regimens for 'adults; including pregnancy and people with HIV infection' - match. MSF ONC early = under 12 months or primary/secondary/latent; late latent = over 12 months or unknown. Verified kept: MSF and AAFP are different publishers and both opened. The CDC syphilis page itself was NOT opened (no cdc.gov syphilis URL returned within the search budget) - vetter B to open it if budget allows.",
    "Vetter A 8a 2026-12-23: frequency 'once a week': calculator commit ce8f3b7 now reads weekly; checked in MED_VET_8a_A_calc_run.txt.",
    "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
-   "Vetter A 8a 2026-12-23: ERROR FIXED (routing): both indications began 'syphilis,' so the calculator's main use was 'syphilis' for both; a request with indication 'syphilis' silently returned the early single dose (a late latent case would be under-treated, 1 injection instead of 3), and 'late latent syphilis' matched nothing. Indications now start 'early syphilis' / 'late latent syphilis' so a plain 'syphilis' request returns a choice. 'Under 12 months' / 'over 12 months or unknown duration' from MSF ONC."
+   "Vetter A 8a 2026-12-23: ERROR FIXED (routing): both indications began 'syphilis,' so the calculator's main use was 'syphilis' for both; a request with indication 'syphilis' silently returned the early single dose (a late latent case would be under-treated, 1 injection instead of 3), and 'late latent syphilis' matched nothing. Indications now start 'early syphilis' / 'late latent syphilis' so a plain 'syphilis' request returns a choice. 'Under 12 months' / 'over 12 months or unknown duration' from MSF ONC.",
+   "Vetter B 8a 2026-12-23: re-opened MSF ONC 4.2.1 (2.4 MIU per injection, half in each buttock, IM only; early single dose; late latent one injection weekly for 3 weeks; 8 ml 1% lidocaine without epinephrine; erythromycin 500 mg 4 times daily 14/30 days - match) and AAFP (match); opened CDC 2021 pocket guide on cdc.gov (same doses, including pregnancy; late latent '7.2 million units total ... 3 doses of 2.4 million units IM each at 1-week intervals'). Verified now rests on MSF + CDC opened directly (AAFP restates CDC). Units, not mg; no calculator mg."
   ],
   "id": "benzathine_benzylpenicillin_syphilis_late_latent",
   "name": "Benzathine benzylpenicillin",
@@ -699,29 +734,55 @@
     "quote": "Adolescents and adults recommended: 'Doxycycline 100 mg orally 2 times/day for 7 days'; alternatives: 'Azithromycin 1 g orally in a single dose' OR 'Levofloxacin 500 mg orally once daily for 7 days'. Pregnancy recommended: 'Azithromycin 1 g orally in a single dose'; alternative: 'Amoxicillin 500 mg orally 3 times/day for 7 days'. 'For Infants and Children Who Weigh <45 kg': 'Erythromycin base or ethylsuccinate 50 mg/kg body weight/day orally divided into 4 doses daily for 14 days'. 'For children weighing >=45 kg but aged <8 years: Azithromycin 1 g orally in a single dose'. 'For children aged >=8 years: Azithromycin 1 g orally in a single dose' or 'Doxycycline 100 mg orally 2 times/day for 7 days'. 'Doxycycline is contraindicated during the second and third trimesters of pregnancy because of risk for tooth discoloration.' Test of cure about 4 weeks after therapy in pregnancy; retest 3 months after treatment. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-23"
+   },
+   {
+    "source": "CDC Sexually Transmitted Infections - Summary of CDC Treatment Guidelines, 2021 (pocket guide PDF)",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/pocket-guide.pdf",
+    "quote": "Chlamydia: adults/adolescents doxycycline 100 mg twice daily 7 days; alternatives azithromycin 1 gm single dose or levofloxacin 500 mg once daily 7 days. Pregnancy: azithromycin 1 gm single dose; alternative amoxicillin 500 mg three times daily 7 days. Children <45 kg erythromycin base or ethylsuccinate 50 mg/kg/day in 4 doses 14 days; >=45 kg and <8 years azithromycin 1 gm single dose; >=8 years azithromycin 1 gm single dose, alternative doxycycline 100 mg twice daily 7 days. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
    }
   ],
   "disagreements": [
    "Children 8 years and over: AAFP read prints azithromycin 1 g with no weight limit; children under 8 need 45 kg or more. The alternative uses min 45 kg for all ages (writer choice, stricter); an 8-17 year old under 45 kg is not covered - vetters check the CDC page.",
-   "Ranking (same dose): CDC 2021 lists azithromycin 1 g as an ALTERNATIVE for non-pregnant adolescents and adults (doxycycline recommended) and as the RECOMMENDED regimen in pregnancy; MSF CG lists azithromycin and doxycycline as equal choices. Dose the same in all three sources."
+   "Ranking (same dose): CDC 2021 lists azithromycin 1 g as an ALTERNATIVE for non-pregnant adolescents and adults (doxycycline recommended) and as the RECOMMENDED regimen in pregnancy; MSF CG lists azithromycin and doxycycline as equal choices. Dose the same in all three sources.",
+   "Vetter B 8a, children 8-17 years under 45 kg: CDC prints two rows that overlap - 'weight <45 kg: erythromycin 50 mg/kg/day in 4 doses for 14 days' and 'age >=8 years: azithromycin 1 g single dose (or doxycycline)'. Both shown: the 8-years-and-over alternative now gives the printed 1 g for any weight (the earlier 45 kg floor for all ages was a writer choice that dropped a printed row). Which row CDC intends for a light 8-17 year old is not stated on the pages read."
   ],
   "status": "Verified",
   "alternative_doses": [
    {
-    "label": "AAFP/CDC child 45 kg and over",
-    "when": "child under 8 years weighing 45 kg or more, and child 8 years and over",
+    "label": "CDC/AAFP child under 8 years, 45 kg and over",
+    "when": "child under 8 years weighing 45 kg or more (CDC 2021 row; AAFP same)",
     "dose_mg_per_kg": null,
     "frequency": "once (single dose)",
     "max_single_dose_mg": null,
     "max_daily_mg": null,
     "max_daily_mg_per_kg": null,
     "duration": null,
-    "fixed_dose": "Child 45 kg and over (any age), or 8 years and over: 1 g by mouth, single dose (AAFP/CDC).",
+    "fixed_dose": "Child under 8 years and 45 kg or more: 1 g by mouth, single dose (CDC 2021; AAFP).",
     "source_url": "https://www.aafp.org/afp/2022/0500/p553.html",
-    "quote": "pregnancy and children <8 years and >=45 kg: azithromycin 1 g orally single dose; children >=8 years: azithromycin 1 g single dose (AAFP) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "quote": "pregnancy and children <8 years and >=45 kg: azithromycin 1 g orally single dose; children >=8 years: azithromycin 1 g single dose (AAFP) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [Vetter B 8a: CDC chlamydia page and pocket guide print 'Weight >=45 kg and age <8 years: azithromycin 1 g orally, single dose' - match]",
     "min_age_years": null,
-    "max_age_years": 17.99,
+    "max_age_years": 7.99,
     "min_weight_kg": 45,
+    "max_weight_kg": null,
+    "covers_outside_main": true
+   },
+   {
+    "label": "CDC/AAFP child 8 years and over (no weight printed)",
+    "when": "child 8 to 17 years, any weight (CDC 2021 row prints age only)",
+    "dose_mg_per_kg": null,
+    "frequency": "once (single dose)",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "single dose",
+    "fixed_dose": "Child 8 years and over: 1 g by mouth, single dose (CDC 2021; AAFP). CDC prints no weight limit on this row; at 25 kg 1 g is 40 mg/kg (vetter arithmetic) - weigh the child and read the under-45 kg row (erythromycin 50 mg/kg/day in 4 doses for 14 days, not drafted).",
+    "source_url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm",
+    "quote": "Age >=8 years: azithromycin 1 g orally, single dose, or doxycycline 100 mg orally twice daily for 7 days (CDC chlamydia page; same in CDC pocket guide and AAFP) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "min_age_years": 8,
+    "max_age_years": 17.99,
+    "min_weight_kg": null,
     "max_weight_kg": null,
     "covers_outside_main": true
    }
@@ -731,7 +792,8 @@
    "No avoid flag: both sources give it in pregnancy.",
    "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
    "Vetter A 8a 2026-12-23: re-opened MSF CG, AAFP, CDC chlamydia page: 1 g single dose matches in all three (pregnant and not pregnant). Verified kept (MSF + CDC/AAFP). AAFP prints the cut-off as '>= 99 lb (45 kg)'.",
-   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md."
+   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
+   "Vetter B 8a 2026-12-23: re-opened MSF CG (azithromycin 1 g single dose or doxycycline 100 mg 2 times daily 7 days; pregnant: azithromycin 1 g or erythromycin 1 g 2 times daily or 500 mg 4 times daily for 7 days), MSF ONC (azithromycin 1 g with gonorrhoea treatment), AAFP, CDC chlamydia page and CDC pocket guide: 1 g single dose matches everywhere. FIXED: child alternative split into (a) under 8 years and 45 kg+ and (b) 8 years+ any weight, as CDC prints. Verified kept for adults (MSF + CDC); the child rows are CDC-only (AAFP restates CDC)."
   ],
   "id": "azithromycin_chlamydia_adult",
   "name": "Azithromycin",
@@ -766,7 +828,8 @@
    "Treat the partner with the same treatment, whether or not they have symptoms (MSF CG). No sex for 7 days after single-dose treatment and until partners are treated (AAFP/CDC).",
    "Cervicitis (discharge from the cervix): MSF treats gonorrhoea and chlamydia together (MSF CG, MSF ONC). Gonorrhoea part: live ceftriaxone_gonorrhoea_adult, or cefixime_gonorrhoea_adult (round 8a).",
    "Pregnancy: repeat the chlamydia test 4 weeks after treatment (AAFP/CDC) - needs a laboratory.",
-   "CDC 2021 other alternative for non-pregnant adolescents and adults: levofloxacin 500 mg by mouth once daily for 7 days (not drafted)."
+   "CDC 2021 other alternative for non-pregnant adolescents and adults: levofloxacin 500 mg by mouth once daily for 7 days (not drafted).",
+   "CDC 2021 verbatim (Vetter B 8a read): 'Doxycycline is contraindicated during the second and third trimesters of pregnancy because of risk for tooth discoloration.' CDC other non-pregnant alternative: levofloxacin 500 mg by mouth once daily for 7 days (not drafted)."
   ],
   "seek_help": [],
   "sources": [
@@ -788,6 +851,13 @@
     "source": "CDC Sexually Transmitted Infections Treatment Guidelines 2021, Chlamydial Infections",
     "url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm",
     "quote": "Adolescents and adults recommended: 'Doxycycline 100 mg orally 2 times/day for 7 days'; alternatives: 'Azithromycin 1 g orally in a single dose' OR 'Levofloxacin 500 mg orally once daily for 7 days'. Pregnancy recommended: 'Azithromycin 1 g orally in a single dose'; alternative: 'Amoxicillin 500 mg orally 3 times/day for 7 days'. 'For Infants and Children Who Weigh <45 kg': 'Erythromycin base or ethylsuccinate 50 mg/kg body weight/day orally divided into 4 doses daily for 14 days'. 'For children weighing >=45 kg but aged <8 years: Azithromycin 1 g orally in a single dose'. 'For children aged >=8 years: Azithromycin 1 g orally in a single dose' or 'Doxycycline 100 mg orally 2 times/day for 7 days'. 'Doxycycline is contraindicated during the second and third trimesters of pregnancy because of risk for tooth discoloration.' Test of cure about 4 weeks after therapy in pregnancy; retest 3 months after treatment. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "CDC Sexually Transmitted Infections - Summary of CDC Treatment Guidelines, 2021 (pocket guide PDF)",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/pocket-guide.pdf",
+    "quote": "Chlamydia, adults and adolescents: doxycycline 100 mg orally twice daily for 7 days (recommended); children >=8 years: alternative doxycycline 100 mg orally twice daily for 7 days. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-23"
    }
@@ -821,7 +891,8 @@
    "Child 8+ alternative: no weight limit in the AAFP read (vetters check the CDC page).",
    "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
    "Vetter A 8a 2026-12-23: re-opened MSF CG, AAFP, CDC: 100 mg 2 times daily for 7 days matches all three; child 8 years and over matches CDC. Verified kept. avoid_in_pregnancy true is correct (CDC CI 2nd/3rd trimester).",
-   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md."
+   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
+   "Vetter B 8a 2026-12-23: re-opened MSF CG, AAFP, CDC chlamydia page and CDC pocket guide: 100 mg twice daily for 7 days, recommended (CDC) / equal choice (MSF) - match. avoid_in_pregnancy true correct (CDC contraindication 2nd/3rd trimester; MSF CG replaces doxycycline in pregnancy). Child 8 years and over alternative matches CDC. Verified kept (MSF + CDC)."
   ],
   "id": "doxycycline_chlamydia_adult",
   "name": "Doxycycline",
@@ -890,6 +961,13 @@
     "quote": "'Ceftriaxone 500 mg* IM in a single dose for persons weighing <150kg'; 'For persons weighing >=150 kg, 1 g ceftriaxone should be administered.' Alternative: 'Gentamicin 240 mg IM in a single dose' 'PLUS' 'Azithromycin 2 g orally in a single dose' 'OR' 'Cefixime* 800 mg orally in a single dose'. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-23"
+   },
+   {
+    "source": "CDC Sexually Transmitted Infections - Summary of CDC Treatment Guidelines, 2021 (pocket guide PDF)",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/pocket-guide.pdf",
+    "quote": "Gonorrhea, ceftriaxone unavailable: cefixime 800 mg orally as a single dose; cephalosporin allergy: gentamicin 240 mg IM single dose plus azithromycin 2 gm orally single dose. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
    }
   ],
   "disagreements": [
@@ -922,7 +1000,8 @@
    "min_age_years 18 is a writer choice (no age printed). No avoid flag: MSF ONC prints it for pregnant women.",
    "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
    "Vetter A 8a 2026-12-23: re-opened MSF CG (400 mg if ceftriaxone unavailable; 'same in pregnancy' was NOT in this read - MSF ONC prints 400 mg for the pregnant woman), MSF ONC (400 mg), AAFP (800 mg partners), CDC guideline page and CDC STI app (800 mg as the alternative when ceftriaxone unavailable). ERROR FIXED: the 800 mg alternative is the same use per CDC, not partner-only. Provisional kept (MSF 400 vs CDC 800 conflict).",
-   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md."
+   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
+   "Vetter B 8a 2026-12-23: re-opened MSF CG ('cefixime 400 mg' single dose if ceftriaxone unavailable, same in pregnancy), MSF ONC (cefixime 400 mg if ceftriaxone unavailable, plus azithromycin 1 g), CDC gonorrhoea page verbatim ('Cefixime 800 mg* orally in a single dose' when ceftriaxone is not available or feasible), CDC pocket guide (800 mg) and AAFP (800 mg for partner therapy). Vetter A's same-use correction confirmed. Two doses for the same use, each from one publisher -> Provisional kept. Pregnancy: MSF prints 400 mg in pregnancy; no avoid flag needed."
   ],
   "id": "cefixime_gonorrhoea_adult",
   "name": "Cefixime",
@@ -953,7 +1032,10 @@
    "No alcohol during treatment and for 48 hours after (live metronidazole entries, HSE/MSF; not re-opened in round 8a).",
    "Pregnancy: neither opened page gives a pregnancy-specific schedule for this use (MSF CG 'not addressed'; AAFP read none). Live metronidazole entries: MSF 'no contra-indication' in pregnancy (cross-reference).",
    "Treat the partner with the same treatment, whether or not they have symptoms (MSF CG).",
-   "Tinidazole is an alternative (MSF CG): 2 g single dose; failure 500 mg 2 times daily for 5 days (not drafted as an entry)."
+   "Tinidazole is an alternative (MSF CG): 2 g single dose; failure 500 mg 2 times daily for 5 days (not drafted as an entry).",
+   "Pregnancy (CDC 2021, Vetter B 8a read; replaces 'no opened page' above): metronidazole crosses the placenta, but CDC says it poses low risk; no teratogenic or mutagenic effects in multiple studies. CDC: symptomatic pregnant women should be tested and treated (trichomoniasis). Tinidazole should be AVOIDED in pregnancy (CDC). MSF CG gives no pregnancy note.",
+   "Breastfeeding (CDC 2021): metronidazole passes into breast milk; some clinicians advise deferring breastfeeding for 12-24 hours after a 2 g metronidazole dose; after tinidazole 2 g defer 72 hours.",
+   "Alcohol - sources differ (include-all): the live metronidazole entries say no alcohol during treatment and for 48 hours after (HSE/MSF, not re-opened); CDC BV page 2021 says there is no convincing evidence of a disulfiram-like interaction and that refraining from alcohol while taking metronidazole or tinidazole is unnecessary. Both kept; avoiding alcohol is the more cautious reading (vetter note)."
   ],
   "seek_help": [],
   "sources": [
@@ -970,11 +1052,27 @@
     "quote": "Chlamydia: 'Doxycycline, 100 mg orally twice a day for 7 days'; pregnancy and children <8 years and >=45 kg: azithromycin 1 g orally single dose; children >=8 years: azithromycin 1 g single dose or doxycycline 100 mg twice a day 7 days; repeat testing 4 weeks after treatment in pregnancy. Gonorrhea: 'Ceftriaxone, 500 mg intramuscularly in a single dose'; 150 kg or more: 1 g; 'single-dose cefixime (Suprax), 800 mg orally, can be used to treat sex partners.' Syphilis primary/secondary/early latent (incl. pregnancy): benzathine penicillin G 2.4 million units IM single dose; late latent: 2.4 million units IM once a week for 3 weeks. Trichomoniasis: women metronidazole 500 mg orally twice a day 7 days; men 2 g single dose. Bacterial vaginosis: metronidazole 500 mg orally twice a day 7 days; metronidazole gel 0.75% one 5-g applicator intravaginally once a day 5 days; clindamycin cream 2% one 5-g applicator at bedtime 7 days. Abstain 7 days after single-dose treatment. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 2,
     "date": "2026-12-23"
+   },
+   {
+    "source": "CDC STI Treatment Guidelines 2021, Trichomoniasis",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/trichomoniasis.htm",
+    "quote": "Women: metronidazole 500 mg orally 2 times/day for 7 days. Men: metronidazole 2 g orally in a single dose. Alternative (women and men): tinidazole 2 g single dose. Failure, women re-exposed: repeat 500 mg 2 times/day 7 days; women not re-exposed: metronidazole or tinidazole 2 g once daily for 7 days; men re-exposed: 2 g single dose again; men not re-exposed: 500 mg 2 times/day for 7 days. Pregnancy: symptomatic pregnant women at any stage should be tested and treated; metronidazole low risk; tinidazole should be avoided. Breastfeeding: deferring 12-24 hours after metronidazole is sometimes advised. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "CDC Sexually Transmitted Infections - Summary of CDC Treatment Guidelines, 2021 (pocket guide PDF)",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/pocket-guide.pdf",
+    "quote": "Trichomoniasis: women metronidazole 500 mg orally twice daily for 7 days, alternative tinidazole 2 gm single dose; men metronidazole 2 gm single dose, alternative tinidazole 2 gm single dose. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
    }
   ],
   "disagreements": [
    "Women: MSF prints 2 g once; AAFP/CDC prints 500 mg twice a day for 7 days. Same use, different schedules - both kept, neither ranked (a 7-day course totals 7 g vs 2 g; which is stricter is not a single number - writer note).",
-   "Men: both print 2 g once (AAFP; MSF does not split by sex)."
+   "Men: both print 2 g once (AAFP; MSF does not split by sex).",
+   "Vetter B 8a, treatment failure (same use, different schedules): MSF CG 400 to 500 mg 2 times a day for 7 days; CDC women not re-exposed 2 g once a day for 7 days (14 g in total, the higher exposure), men not re-exposed 500 mg 2 times a day for 7 days. All kept, neither ranked.",
+   "Vetter B 8a, women first treatment: now confirmed directly on cdc.gov (CDC 500 mg 2 times a day 7 days; MSF 2 g once). Men 2 g once: MSF and CDC agree."
   ],
   "status": "Provisional",
   "alternative_doses": [
@@ -989,7 +1087,7 @@
     "duration": "7 days",
     "fixed_dose": "Women: 500 mg by mouth twice a day for 7 days (AAFP/CDC).",
     "source_url": "https://www.aafp.org/afp/2022/0500/p553.html",
-    "quote": "Trichomoniasis: women metronidazole 500 mg orally twice a day 7 days; men 2 g single dose (AAFP) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "quote": "Trichomoniasis: women metronidazole 500 mg orally twice a day 7 days; men 2 g single dose (AAFP) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [Vetter B 8a: CDC trichomoniasis page opened - 'Metronidazole 500 mg orally 2 times/day for 7 days' for women - match]",
     "min_age_years": 18,
     "max_age_years": null,
     "min_weight_kg": null,
@@ -1013,6 +1111,42 @@
     "min_weight_kg": null,
     "max_weight_kg": null,
     "covers_outside_main": false
+   },
+   {
+    "label": "CDC: women, treatment failure without re-exposure",
+    "when": "woman still infected after the 7-day course and NOT re-exposed to an untreated partner (CDC 2021)",
+    "dose_mg_per_kg": null,
+    "frequency": "once daily",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "7 days",
+    "fixed_dose": "2 g by mouth once a day for 7 days (CDC 2021; metronidazole or tinidazole). Re-exposed: repeat 500 mg 2 times a day for 7 days.",
+    "source_url": "https://www.cdc.gov/std/treatment-guidelines/trichomoniasis.htm",
+    "quote": "Women without reexposure: metronidazole or tinidazole 2 g once daily for 7 days; with reexposure to an untreated partner: repeat the same regimen (CDC trichomoniasis page) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "min_age_years": 18,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   },
+   {
+    "label": "CDC: men, treatment failure without re-exposure",
+    "when": "man still infected after a 2 g dose and NOT re-exposed (CDC 2021); re-exposed: 2 g single dose again",
+    "dose_mg_per_kg": null,
+    "frequency": "twice a day",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": "7 days",
+    "fixed_dose": "500 mg by mouth 2 times a day for 7 days (CDC 2021). Re-exposed: 2 g single dose again.",
+    "source_url": "https://www.cdc.gov/std/treatment-guidelines/trichomoniasis.htm",
+    "quote": "Men, persistent infection after 2 g metronidazole: with reexposure retreat with a single 2 g dose; without reexposure metronidazole 500 mg 2 times/day for 7 days (CDC trichomoniasis page) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "min_age_years": 18,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
    }
   ],
   "field_notes": [
@@ -1020,7 +1154,8 @@
    "min_age_years 18 is a writer choice (no age printed).",
    "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
    "Vetter A 8a 2026-12-23: re-opened MSF CG (2 g single dose; failure 400 to 500 mg 2 times daily for 7 days; tinidazole 2 g / 500 mg 2 times daily 5 days; no pregnancy, breastfeeding or alcohol statement) and AAFP (women 500 mg twice a day 7 days; men 2 g single dose; BV 500 mg twice a day 7 days, gel 0.75% 5 g once a day 5 days, clindamycin cream 2% 5 g at bedtime 7 days; no pregnancy-specific BV regimen). All match. CDC trichomoniasis/BV pages NOT opened (no URL within budget). Provisional kept. No pregnancy flag: no opened page restricts it; the pregnancy warning already says neither page gives a pregnancy schedule.",
-   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md."
+   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
+   "Vetter B 8a 2026-12-23: re-opened MSF CG (2 g single dose; failure 400 to 500 mg 2 times daily 7 days; tinidazole 2 g / 500 mg 2 times daily 5 days; no pregnancy or alcohol note) and AAFP; opened CDC trichomoniasis and BV guideline pages and the CDC pocket guide on cdc.gov (closes Vetter A's open item). Added CDC failure regimens, pregnancy, breastfeeding and the alcohol disagreement. No avoid_in_pregnancy flag: CDC says low risk and treats in pregnancy. Provisional kept (MSF and CDC give different schedules for the same use)."
   ],
   "id": "metronidazole_trichomoniasis_adult",
   "name": "Metronidazole",
@@ -1054,7 +1189,11 @@
    "Vaginal options (AAFP/CDC, not drafted): metronidazole gel 0.75% one 5-g applicator in the vagina once a day for 5 days; clindamycin cream 2% one 5-g applicator at bedtime for 7 days.",
    "Tinidazole alternative (MSF CG): 2 g single dose (not drafted).",
    "'Thin grey fishy-smelling' in the indication is writer knowledge (not on the opened pages).",
-   "AAFP 2022 vaginal options (text only, not calculator doses): metronidazole gel 0.75% one 5-g applicator in the vagina once a day for 5 days; clindamycin cream 2% one 5-g applicator in the vagina once a day at bedtime for 7 days."
+   "AAFP 2022 vaginal options (text only, not calculator doses): metronidazole gel 0.75% one 5-g applicator in the vagina once a day for 5 days; clindamycin cream 2% one 5-g applicator in the vagina once a day at bedtime for 7 days.",
+   "Pregnancy (CDC 2021, Vetter B 8a read; replaces 'no opened page' above): metronidazole crosses the placenta, but CDC says it poses low risk; no teratogenic or mutagenic effects in multiple studies. CDC: symptomatic pregnant women should be tested and treated (trichomoniasis). Tinidazole should be AVOIDED in pregnancy (CDC). MSF CG gives no pregnancy note.",
+   "Breastfeeding (CDC 2021): metronidazole passes into breast milk; some clinicians advise deferring breastfeeding for 12-24 hours after a 2 g metronidazole dose; after tinidazole 2 g defer 72 hours.",
+   "Alcohol - sources differ (include-all): the live metronidazole entries say no alcohol during treatment and for 48 hours after (HSE/MSF, not re-opened); CDC BV page 2021 says there is no convincing evidence of a disulfiram-like interaction and that refraining from alcohol while taking metronidazole or tinidazole is unnecessary. Both kept; avoiding alcohol is the more cautious reading (vetter note).",
+   "Other CDC 2021 BV options (not drafted): clindamycin 300 mg by mouth 2 times a day for 7 days; clindamycin ovules 100 mg in the vagina at bedtime for 3 days; secnidazole 2 g granules single dose; tinidazole 2 g once a day for 2 days or 1 g once a day for 5 days (avoid tinidazole in pregnancy). Recurrence: retreat with the same recommended regimen after a first recurrence (CDC)."
   ],
   "seek_help": [],
   "sources": [
@@ -1071,10 +1210,18 @@
     "quote": "Chlamydia: 'Doxycycline, 100 mg orally twice a day for 7 days'; pregnancy and children <8 years and >=45 kg: azithromycin 1 g orally single dose; children >=8 years: azithromycin 1 g single dose or doxycycline 100 mg twice a day 7 days; repeat testing 4 weeks after treatment in pregnancy. Gonorrhea: 'Ceftriaxone, 500 mg intramuscularly in a single dose'; 150 kg or more: 1 g; 'single-dose cefixime (Suprax), 800 mg orally, can be used to treat sex partners.' Syphilis primary/secondary/early latent (incl. pregnancy): benzathine penicillin G 2.4 million units IM single dose; late latent: 2.4 million units IM once a week for 3 weeks. Trichomoniasis: women metronidazole 500 mg orally twice a day 7 days; men 2 g single dose. Bacterial vaginosis: metronidazole 500 mg orally twice a day 7 days; metronidazole gel 0.75% one 5-g applicator intravaginally once a day 5 days; clindamycin cream 2% one 5-g applicator at bedtime 7 days. Abstain 7 days after single-dose treatment. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 2,
     "date": "2026-12-23"
+   },
+   {
+    "source": "CDC STI Treatment Guidelines 2021, Bacterial Vaginosis",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/bv.htm",
+    "quote": "Recommended: metronidazole 500 mg orally 2 times/day for 7 days; metronidazole gel 0.75% one full applicator (5 g) intravaginally once a day for 5 days; clindamycin cream 2% one full applicator (5 g) intravaginally at bedtime for 7 days. Alternatives: clindamycin 300 mg orally 2 times/day 7 days; clindamycin ovules 100 mg intravaginally at bedtime 3 days; secnidazole 2 g oral granules single dose; tinidazole 2 g once daily 2 days; tinidazole 1 g once daily 5 days. Pregnancy: oral metronidazole 250 mg three times daily worked in two trials; 500 mg twice daily can also be used; low risk; avoid tinidazole. CDC lists no 2 g single-dose regimen for BV treatment. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
    }
   ],
   "disagreements": [
-   "MSF prints 2 g once; AAFP/CDC prints 500 mg twice a day for 7 days. Same use, different schedules - both kept, neither ranked."
+   "MSF prints 2 g once; AAFP/CDC prints 500 mg twice a day for 7 days. Same use, different schedules - both kept, neither ranked.",
+   "Vetter B 8a: CDC 2021 prints NO 2 g single-dose metronidazole regimen for BV treatment (2 g appears only as monthly suppressive therapy with fluconazole and in breastfeeding advice). MSF CG prints 2 g single dose as first line for BV. Same use, different regimens; both kept, neither ranked."
   ],
   "status": "Provisional",
   "alternative_doses": [
@@ -1089,7 +1236,7 @@
     "duration": "7 days",
     "fixed_dose": "500 mg by mouth twice a day for 7 days (AAFP/CDC).",
     "source_url": "https://www.aafp.org/afp/2022/0500/p553.html",
-    "quote": "Bacterial vaginosis: metronidazole 500 mg orally twice a day 7 days (AAFP) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "quote": "Bacterial vaginosis: metronidazole 500 mg orally twice a day 7 days (AAFP) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [Vetter B 8a: CDC BV page opened - 'Metronidazole 500 mg orally, 2 times/day for 7 days' - match]",
     "min_age_years": 18,
     "max_age_years": null,
     "min_weight_kg": null,
@@ -1113,6 +1260,24 @@
     "min_weight_kg": null,
     "max_weight_kg": null,
     "covers_outside_main": false
+   },
+   {
+    "label": "CDC: pregnancy, 250 mg three times a day",
+    "when": "pregnant woman with bacterial vaginosis (CDC 2021: worked in two trials; 500 mg 2 times a day can also be used)",
+    "dose_mg_per_kg": null,
+    "frequency": "three times a day",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "Pregnancy: 250 mg by mouth 3 times a day (CDC 2021, from two trials); CDC says 500 mg 2 times a day can also be used. Course length for the 250 mg schedule was not read on the opened page - GAP (7 days is the length of the 500 mg course).",
+    "source_url": "https://www.cdc.gov/std/treatment-guidelines/bv.htm",
+    "quote": "In two trials, oral metronidazole worked in pregnancy at 250 mg three times daily; 500 mg twice daily can also be used (CDC BV page) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "min_age_years": 18,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
    }
   ],
   "field_notes": [
@@ -1120,7 +1285,8 @@
    "Partner treatment for BV: MSF's general vaginitis rule says treat the partner; AAFP read says nothing - vetters check.",
    "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
    "Vetter A 8a 2026-12-23: re-opened MSF CG (2 g single dose; failure 400 to 500 mg 2 times daily for 7 days; tinidazole 2 g / 500 mg 2 times daily 5 days; no pregnancy, breastfeeding or alcohol statement) and AAFP (women 500 mg twice a day 7 days; men 2 g single dose; BV 500 mg twice a day 7 days, gel 0.75% 5 g once a day 5 days, clindamycin cream 2% 5 g at bedtime 7 days; no pregnancy-specific BV regimen). All match. CDC trichomoniasis/BV pages NOT opened (no URL within budget). Provisional kept. No pregnancy flag: no opened page restricts it; the pregnancy warning already says neither page gives a pregnancy schedule.",
-   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md."
+   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
+   "Vetter B 8a 2026-12-23: re-opened MSF CG (2 g single dose; failure 400 to 500 mg 2 times daily 7 days; tinidazole 2 g / 500 mg 2 times daily 5 days; no pregnancy or alcohol note) and AAFP; opened CDC trichomoniasis and BV guideline pages and the CDC pocket guide on cdc.gov (closes Vetter A's open item). Added CDC failure regimens, pregnancy, breastfeeding and the alcohol disagreement. No avoid_in_pregnancy flag: CDC says low risk and treats in pregnancy. Provisional kept (MSF and CDC give different schedules for the same use)."
   ],
   "id": "metronidazole_bacterial_vaginosis_adult",
   "name": "Metronidazole",
@@ -1192,7 +1358,8 @@
    "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
    "Vetter A 8a 2026-12-23: re-opened Children's Minnesota PDF and UTH paediatric consensus page; doses, intervals, maxima and durations in this entry match. Children's MN revision label corrected to 'Rev 8/24 | Exp 3/27' (revised 09/03/24) - the drafter's 'rev 9/24' was close but not as printed.",
    "Vetter A 8a 2026-12-23: Verified kept: 30 mg/kg IV q8h, max 2000 mg per dose, 24 hours - printed by both Children's MN and UTH (different publishers, Tier 2).",
-   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md."
+   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
+   "Vetter B 8a 2026-12-23: re-opened Children's MN PDF (cefazolin 30 mg/kg IV q8h max 2000 mg/dose, 24 hours; 'Rev 8/24 | Exp 3/27') and UTH paediatric consensus (30 mg/kg/dose every 8 hours, max 2,000 mg/dose, 24 hours) - match. Verified kept (two publishers)."
   ],
   "id": "cefazolin_open_fracture_child",
   "name": "Cefazolin",
@@ -1212,11 +1379,84 @@
   "min_age_years": 18,
   "max_age_years": null,
   "min_weight_kg": null,
-  "max_weight_kg": null,
+  "max_weight_kg": 120,
   "newborn_ok": false,
   "adult_dose_mg": 2000,
   "adult_dose": null,
-  "fixed_dose": "Adult: 2 g IV every 8 hours; 3 g if over 120 kg (UNMC).",
+  "fixed_dose": "Adult under 120 kg: 2 g IV every 8 hours for 24 hours (UNMC; UTH orthopaedics: 2 g immediately then every 8 hours, 3 doses in total). Over 120 kg: see cefazolin_open_fracture_adult_over120kg.",
+  "duration": "24 hours (UNMC)",
+  "strengths": [],
+  "contraindications": [
+   "Severe cephalosporin allergy: clindamycin 900 mg IV every 8 hours instead (UNMC)."
+  ],
+  "warnings": [
+   "Open fracture = broken bone with a wound over it. These are PROPHYLAXIS courses given alongside surgical washing-out (debridement) and wound care; antibiotics do not replace cleaning the wound (writer adaptation). Without surgery the infection risk is much higher - get skilled help.",
+   "Type by wound (Children's Minnesota): Type I skin opening under 1 cm, Type II over 1 cm, Type III over 10 cm or high-energy/comminuted. Soil, faecal, farm or standing-water contamination changes the drug (UNMC, UTH, Children's MN).",
+   "Check tetanus: 'Tetanus prophylaxis should be assessed' (Children's MN) - live entries tetanus_vaccine_wound_*, tetanus_immune_globulin_wound.",
+   "Bite-caused open fracture: Children's MN uses ampicillin-sulbactam / amoxicillin-clavulanate and assesses rabies (live amoxicillin_clavulanate_bites, rabies entries).",
+   "Severe cephalosporin allergy: clindamycin 900 mg IV every 8 hours (UNMC; not drafted as an adult entry). Known MRSA: add vancomycin 15 mg/kg IV every 12 hours (UNMC; not drafted).",
+   "Type III wounds: ceftriaxone (ceftriaxone_open_fracture_type3_adult).",
+   "Severe cephalosporin/penicillin allergy, adult: clindamycin 900 mg IV every 8 hours (UNMC; UTH orthopaedics '900mg IV immediately and q8 hours x 3 total doses') - two publishers agree, not drafted as an entry yet.",
+   "Over 120 kg: UNMC gives 3 g IV every 8 hours - entry cefazolin_open_fracture_adult_over120kg (single source). UTH orthopaedics prints no weight step ('adjusted based on patient weight ... when indicated', no thresholds)."
+  ],
+  "seek_help": [
+   "Open fracture: splint, cover the wound, give the first antibiotic dose as soon as possible and get surgical help (writer adaptation).",
+   "Spreading redness, pus, fever or foul smell from the wound: infection, not prophylaxis - get help (writer adaptation)."
+  ],
+  "sources": [
+   {
+    "source": "UNMC / Nebraska Medicine, Antibiotic Prophylaxis in Open Fractures (no date on page)",
+    "url": "https://www.unmc.edu/intmed/_documents/id/asp/surgical-antibiotic-prophylaxis-in-open-fractures-guideline.pdf",
+    "quote": "Type I and II: 'Cefazolin 2 g (3 g if > 120 kg) IV q8h'; severe cephalosporin allergy 'Clindamycin 900 mg IV q8h'; MRSA: add 'vancomycin 15 mg/kg IV q12h'; 'Duration of prophylaxis: 24 hours'. Type III, no gross contamination: 'Ceftriaxone 2g IV q24h'; allergy 'levofloxacin 500 mg IV q24h'; '48 hours or 24 hours after wound closure, whichever is shorter'. Type III soil or fecal contamination: 'Ceftriaxone 2 g IV q24h + metronidazole 500 mg IV q8h'; 'Duration: 48 hours after wound closure'. Standing water: 'Piperacillin/tazobactam 4.5 g IV q8h over 4 hours'. (Text vs Table 1 duration wording differs for standing water.) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 2,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "UTHealth Houston McGovern Medical School, Department of Orthopedic Surgery, Orthopedic Trauma Open Fracture Antibiotic Guidelines (undated)",
+    "url": "https://med.uth.edu/ortho/education-training/orthopedic-trauma-guideline-repository/orthopedic-trauma-open-fracture-antibiotic-guidelines",
+    "quote": "Type I and II: 'Cefazolin 2g IV immediately and q8 hours x 3 total doses'; penicillin allergic: 'clindamycin 900mg IV immediately and q8 hours x 3 total doses'. Type III: 'Ceftriaxone 2g IV immediately x 1 total dose'; 'Vancomycin 1g IV immediately and q12 hours x 2 total doses'. Contamination: 'Freshwater - fluoroquinolone'; 'Saltwater - doxycycline'; 'Fecal/Barnyard contamination - high dose penicillin'. 'Doses and regimens are adjusted based on patient weight and allergies when indicated.' No date (cites Garner et al., JAAOS 2020). [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 2,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [
+   "Weight step for 3 g: UNMC 'over 120 kg' (adult open fracture); UTH 'over 100 kg' (paediatric closed fracture, different use). Labelled as different uses.",
+   "Duration wording: UNMC 'Duration of prophylaxis: 24 hours'; UTH orthopaedics '2g IV immediately and q8 hours x 3 total doses' (= 24 hours of 8-hourly doses, vetter arithmetic). Same dose. UTH orthopaedics prints no weight step; the 3 g over 120 kg step is UNMC only.",
+   "Vetter B 8a split: the UNMC 3 g step for over 120 kg is now its own entry cefazolin_open_fracture_adult_over120kg (Provisional, UNMC only). Boundary: UNMC prints '> 120 kg'; the calculator treats max_weight_kg as 'under', so a person of exactly 120.0 kg is routed to the 3 g entry (vetter boundary choice; 2 g would be the literal reading at exactly 120 kg)."
+  ],
+  "status": "Verified",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source (UNMC) -> Provisional.",
+   "No adult oral option was printed on the opened pages - GAP.",
+   "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
+   "Vetter A 8a 2026-12-23: re-opened UNMC (2 g, 3 g if > 120 kg, IV q8h, 24 hours - match) and found a second publisher, UTH orthopaedics (2 g IV q8h x 3 doses). 2 g every 8 hours is now two-source; the 3 g over 120 kg step is single-source -> Provisional kept (weakest critical fact). If the 3 g step were split out, the 2 g band could be Verified.",
+   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
+   "Vetter B 8a 2026-12-23: re-opened UNMC (Cefazolin 2 g IV q8h, 3 g if >120 kg, 'Duration of prophylaxis: 24 hours') and UTH orthopaedics (2 g IV immediately then every 8 hours, 3 total doses; no weight step) - match. RESOLVED Vetter A open item: the 3 g >120 kg step is split into cefazolin_open_fracture_adult_over120kg; this entry now covers under 120 kg with 2 g every 8 hours, printed by two publishers (UNMC/Nebraska Medicine and UTHealth Houston, both opened) -> Verified. Duration: UNMC 24 hours = UTH 3 doses 8-hourly (vetter arithmetic, same). No pregnancy data on either page (GAP)."
+  ],
+  "id": "cefazolin_open_fracture_adult",
+  "name": "Cefazolin",
+  "route": "IV",
+  "indication": "open fracture antibiotic prophylaxis, type I or II: adult"
+ },
+ {
+  "alternative_names": [
+   "cefazoline",
+   "Ancef"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "every 8 hours",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": 120,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 3000,
+  "adult_dose": null,
+  "fixed_dose": "Adult over 120 kg: 3 g IV every 8 hours for 24 hours (UNMC: Cefazolin 2 g (3 g if > 120 kg) IV q8h).",
   "duration": "24 hours (UNMC)",
   "strengths": [],
   "contraindications": [
@@ -1242,32 +1482,21 @@
     "quote": "Type I and II: 'Cefazolin 2 g (3 g if > 120 kg) IV q8h'; severe cephalosporin allergy 'Clindamycin 900 mg IV q8h'; MRSA: add 'vancomycin 15 mg/kg IV q12h'; 'Duration of prophylaxis: 24 hours'. Type III, no gross contamination: 'Ceftriaxone 2g IV q24h'; allergy 'levofloxacin 500 mg IV q24h'; '48 hours or 24 hours after wound closure, whichever is shorter'. Type III soil or fecal contamination: 'Ceftriaxone 2 g IV q24h + metronidazole 500 mg IV q8h'; 'Duration: 48 hours after wound closure'. Standing water: 'Piperacillin/tazobactam 4.5 g IV q8h over 4 hours'. (Text vs Table 1 duration wording differs for standing water.) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 2,
     "date": "2026-12-23"
-   },
-   {
-    "source": "UTHealth Houston McGovern Medical School, Department of Orthopedic Surgery, Orthopedic Trauma Open Fracture Antibiotic Guidelines (undated)",
-    "url": "https://med.uth.edu/ortho/education-training/orthopedic-trauma-guideline-repository/orthopedic-trauma-open-fracture-antibiotic-guidelines",
-    "quote": "Type I and II: 'Cefazolin 2g IV immediately and q8 hours x 3 total doses'; penicillin allergic: 'clindamycin 900mg IV immediately and q8 hours x 3 total doses'. Type III: 'Ceftriaxone 2g IV immediately x 1 total dose'; 'Vancomycin 1g IV immediately and q12 hours x 2 total doses'. Contamination: 'Freshwater - fluoroquinolone'; 'Saltwater - doxycycline'; 'Fecal/Barnyard contamination - high dose penicillin'. 'Doses and regimens are adjusted based on patient weight and allergies when indicated.' No date (cites Garner et al., JAAOS 2020). [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
-    "tier": 2,
-    "date": "2026-12-23"
    }
   ],
   "disagreements": [
-   "Weight step for 3 g: UNMC 'over 120 kg' (adult open fracture); UTH 'over 100 kg' (paediatric closed fracture, different use). Labelled as different uses.",
-   "Duration wording: UNMC 'Duration of prophylaxis: 24 hours'; UTH orthopaedics '2g IV immediately and q8 hours x 3 total doses' (= 24 hours of 8-hourly doses, vetter arithmetic). Same dose. UTH orthopaedics prints no weight step; the 3 g over 120 kg step is UNMC only."
+   "UTH orthopaedics (adult open fracture) prints 2 g with no weight step; UTH paediatric consensus (closed fractures, different use) prints 3 g over 100 kg. UNMC prints 3 g over 120 kg for open fractures. All kept; different thresholds/uses."
   ],
   "status": "Provisional",
   "alternative_doses": [],
   "field_notes": [
-   "Single source (UNMC) -> Provisional.",
-   "No adult oral option was printed on the opened pages - GAP.",
    "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
-   "Vetter A 8a 2026-12-23: re-opened UNMC (2 g, 3 g if > 120 kg, IV q8h, 24 hours - match) and found a second publisher, UTH orthopaedics (2 g IV q8h x 3 doses). 2 g every 8 hours is now two-source; the 3 g over 120 kg step is single-source -> Provisional kept (weakest critical fact). If the 3 g step were split out, the 2 g band could be Verified.",
-   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md."
+   "Vetter B 8a 2026-12-23: split from cefazolin_open_fracture_adult so the 2 g band could be Verified. Dose 3 g IV every 8 hours for 24 hours read on UNMC ('Cefazolin 2 g (3 g if > 120 kg) IV q8h'). Single source -> Provisional. min_weight_kg 120 with the calculator's inclusive minimum: exactly 120.0 kg gets 3 g here (UNMC '> 120 kg'; vetter boundary choice). Lead: new entry id, not in the 20 reviewed by Vetter A."
   ],
-  "id": "cefazolin_open_fracture_adult",
+  "id": "cefazolin_open_fracture_adult_over120kg",
   "name": "Cefazolin",
   "route": "IV",
-  "indication": "open fracture antibiotic prophylaxis, type I or II: adult"
+  "indication": "open fracture antibiotic prophylaxis, type I or II: adult over 120 kg"
  },
  {
   "alternative_names": [
@@ -1324,7 +1553,8 @@
    "Age edges 0.083 / 17.99 writer choices.",
    "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
    "Vetter A 8a 2026-12-23: re-opened Children's Minnesota PDF and UTH paediatric consensus page; doses, intervals, maxima and durations in this entry match. Children's MN revision label corrected to 'Rev 8/24 | Exp 3/27' (revised 09/03/24) - the drafter's 'rev 9/24' was close but not as printed.",
-   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md."
+   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
+   "Vetter B 8a 2026-12-23: re-opened Children's MN: cephalexin 30 mg/kg PO q8h (max 1250 mg/dose), 24 hours - match. Provisional (single source)."
   ],
   "id": "cefalexin_open_fracture_child",
   "name": "Cefalexin",
@@ -1387,7 +1617,8 @@
    "The MSF ONC lidocaine line is from a different use (a general handling rule) - vetters may move it.",
    "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
    "Vetter A 8a 2026-12-23: re-opened Children's Minnesota PDF and UTH paediatric consensus page; doses, intervals, maxima and durations in this entry match. Children's MN revision label corrected to 'Rev 8/24 | Exp 3/27' (revised 09/03/24) - the drafter's 'rev 9/24' was close but not as printed.",
-   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md."
+   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
+   "Vetter B 8a 2026-12-23: re-opened UTH paediatric consensus: Type III A/B/C ceftriaxone IV 50 mg/kg/dose every 12 hours (max 2,000 mg/dose) plus vancomycin; significant contamination add penicillin; 24 hours, up to 72 hours if repair delayed or debridement incomplete, ID consult beyond 72 hours - match. Children's MN uses piperacillin-tazobactam for Type III (in warnings). Provisional (single source)."
   ],
   "id": "ceftriaxone_open_fracture_type3_child",
   "name": "Ceftriaxone",
@@ -1455,7 +1686,8 @@
    "Metronidazole 500 mg IV every 8 hours is printed with this regimen; no separate entry drafted.",
    "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
    "Vetter A 8a 2026-12-23: re-opened UNMC: 2 g IV q24h; durations as in the entry (text and Table 1 agree for no gross contamination; for soil/faecal and standing water the text says 48 h after closure, Table 1 says 48 h or 24 h after closure whichever is shorter) - match. Added UTH orthopaedics (same 2 g, single dose). Provisional kept: dose two-source, interval/duration conflict.",
-   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md."
+   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
+   "Vetter B 8a 2026-12-23: re-opened UNMC (2 g IV q24h; durations as quoted, including the text/Table 1 inconsistency) and UTH orthopaedics (2 g IV once, plus vancomycin 1 g q12h x 2) - match. Dose agrees; number of doses differs -> Provisional kept."
   ],
   "id": "ceftriaxone_open_fracture_type3_adult",
   "name": "Ceftriaxone",
@@ -1493,7 +1725,10 @@
    "UTH lists ceftriaxone 50 mg/kg every 12 hours (max 2000 mg/dose) as the alternative to gentamicin.",
    "Gentamicin can cause permanent deafness/dizziness and kidney damage (cross-reference to the vetted live entry gentamicin_severe_child; not re-opened).",
    "No maximum dose printed on the opened page.",
-   "UTH as re-read by Vetter A 8a: Type II with significant contamination - add gentamicin 2.5 mg/kg/dose every 8 hours OR ceftriaxone 50 mg/kg/dose every 12 hours (max 2000 mg/dose); Types IIIA/B/C with significant contamination - add penicillin 100,000 units/kg/dose every 6 hours (max 4 million units/dose); Type III severe allergy - clindamycin 10 mg/kg every 8 hours (max 900 mg) PLUS gentamicin 2.5 mg/kg every 8 hours or ceftriaxone. Duration 24 hours, up to 72 hours for Type III if repair is delayed."
+   "UTH as re-read by Vetter A 8a: Type II with significant contamination - add gentamicin 2.5 mg/kg/dose every 8 hours OR ceftriaxone 50 mg/kg/dose every 12 hours (max 2000 mg/dose); Types IIIA/B/C with significant contamination - add penicillin 100,000 units/kg/dose every 6 hours (max 4 million units/dose); Type III severe allergy - clindamycin 10 mg/kg every 8 hours (max 900 mg) PLUS gentamicin 2.5 mg/kg every 8 hours or ceftriaxone. Duration 24 hours, up to 72 hours for Type III if repair is delayed.",
+   "UTH layout, Vetter B 8a re-read (CORRECTS the Vetter A line above, which put gentamicin for Type II contamination outside the allergy regimen): the table has columns First-line | Second-line | Duration | Comments. Gentamicin 2.5 mg/kg/dose every 8 hours ('or ceftriaxone') is printed ONLY in the SECOND-LINE column (severe penicillin or cephalosporin allergy), after clindamycin: Type I/II row 'for Type II fractures with significant contamination'; Type III row 'ADD' gentamicin, not tied to contamination. First-line for contamination is penicillin, not gentamicin.",
+   "UTH prints 'or ceftriaxone' as the alternative to gentamicin inside the severe penicillin/cephalosporin allergy column; ceftriaxone is a cephalosporin - in a cephalosporin allergy use gentamicin (vetter note on the printed layout).",
+   "Pregnant adolescent (Vetter B 8a): CDC 2021 (gonorrhoea, different use) 'Gentamicin use is cautioned during pregnancy because of risk for neonatal birth defects, nephrotoxicity, or ototoxicity'; the vetted live gentamicin entries carry MSF EssDr 'administer only if clearly needed (risk of fetal ototoxicity)' (cross-reference). The UTH page has no pregnancy line. No avoid flag (a caution, not an avoid statement)."
   ],
   "seek_help": [
    "Open fracture: splint, cover the wound, give the first antibiotic dose as soon as possible and get surgical help (writer adaptation).",
@@ -1503,7 +1738,7 @@
    {
     "source": "McGovern Medical School (UTHealth Houston) Dept of Surgery, Consensus Regarding the Use of Antibiotics in Pediatric Orthopedic Trauma Patients (orig. 12/2010, last review 10/2026)",
     "url": "https://med.uth.edu/surgery/consensus-regarding-the-use-of-antibiotics-in-pediatric-orthopedic-trauma-patients",
-    "quote": "Open Types I or II: cefazolin IV '30 mg/kg/dose every 8 hours; Maximum: 2,000 mg/dose'; significant contamination add penicillin IV '100,000 units/kg/dose every 6 hours; Maximum: 4 million units/dose'. Types III A, B or C: ceftriaxone IV '50mg/kg/dose every 12 hours; maximum: 2000mg/dose' plus vancomycin. Severe penicillin or cephalosporin allergy: clindamycin IV '10 mg/kg/dose q 8 hours, Maximum 900 mg/dose'. Gentamicin IV (Type II or III with significant contamination): '2.5 mg/kg/dose q 8 hours'. Duration '24 hours'; Type III may extend 'up to 72 hours' if repair delayed. Closed fractures: cefazolin 30 mg/kg, 'maximum 2 grams for patients less than 100 kg', 3 g over 100 kg. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "quote": "Open Types I or II: cefazolin IV '30 mg/kg/dose every 8 hours; Maximum: 2,000 mg/dose'; significant contamination add penicillin IV '100,000 units/kg/dose every 6 hours; Maximum: 4 million units/dose'. Types III A, B or C: ceftriaxone IV '50mg/kg/dose every 12 hours; maximum: 2000mg/dose' plus vancomycin. Severe penicillin or cephalosporin allergy: clindamycin IV '10 mg/kg/dose q 8 hours, Maximum 900 mg/dose'. Gentamicin IV (Type II or III with significant contamination): '2.5 mg/kg/dose q 8 hours'. Duration '24 hours'; Type III may extend 'up to 72 hours' if repair delayed. Closed fractures: cefazolin 30 mg/kg, 'maximum 2 grams for patients less than 100 kg', 3 g over 100 kg. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [Vetter B 8a correction: the 'Gentamicin IV (Type II or III with significant contamination)' wording above is the drafter's summary and is wrong for Type III. Re-read: gentamicin is in the Second-line (severe allergy) column only - Type I/II row: clindamycin, and for Type II with significant contamination add gentamicin IV 2.5 mg/kg every 8 hours, or ceftriaxone; Type III row: clindamycin, then 'ADD' gentamicin IV 2.5 mg/kg every 8 hours, or ceftriaxone (no contamination condition).]",
     "tier": 2,
     "date": "2026-12-23"
    }
@@ -1519,12 +1754,13 @@
    "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
    "Vetter A 8a 2026-12-23: re-opened Children's Minnesota PDF and UTH paediatric consensus page; doses, intervals, maxima and durations in this entry match. Children's MN revision label corrected to 'Rev 8/24 | Exp 3/27' (revised 09/03/24) - the drafter's 'rev 9/24' was close but not as printed.",
    "Vetter A 8a 2026-12-23: ERROR FIXED (indication): drafter wrote 'type II or III with significant contamination (added to cefazolin)'. The re-read shows gentamicin for Type II with significant contamination and for Type III with severe allergy (with clindamycin); for Type III with contamination UTH adds penicillin. Vetter B please re-check this layout (fetch-tool reading of a table-like page). 2.5 mg/kg q8h, no maximum printed - match.",
-   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md."
+   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
+   "Vetter B 8a 2026-12-23: ERROR FIXED (indication, second time): Vetter A's indication 'added for type II with significant contamination, or with clindamycin for type III with severe allergy' implied gentamicin is a first-line add-on for contaminated Type II. Two targeted re-reads of UTH (one asking for the column layout) show gentamicin only in the severe-allergy column, with clindamycin, for Type II with significant contamination and for Type III. Indication changed from 'open fracture antibiotic prophylaxis: added for type II with significant contamination, or with clindamycin for type III with severe penicillin/cephalosporin allergy: child'. Dose 2.5 mg/kg every 8 hours, no maximum printed, 24 hours (Type III up to 72 hours) - match. Provisional (single source)."
   ],
   "id": "gentamicin_open_fracture_contaminated_child",
   "name": "Gentamicin",
   "route": "IV",
-  "indication": "open fracture antibiotic prophylaxis: added for type II with significant contamination, or with clindamycin for type III with severe penicillin/cephalosporin allergy: child"
+  "indication": "open fracture antibiotic prophylaxis in severe penicillin or cephalosporin allergy, added to clindamycin: type II with significant contamination, or type III: child"
  },
  {
   "alternative_names": [
@@ -1556,7 +1792,8 @@
    "Check tetanus: 'Tetanus prophylaxis should be assessed' (Children's MN) - live entries tetanus_vaccine_wound_*, tetanus_immune_globulin_wound.",
    "Bite-caused open fracture: Children's MN uses ampicillin-sulbactam / amoxicillin-clavulanate and assesses rabies (live amoxicillin_clavulanate_bites, rabies entries).",
    "Children's MN prints the same 10 mg/kg (max 900 mg) dose for a different use: re-dosing before incision (and for bite-related fractures with allergy); its first choice for severe allergy is vancomycin 20 mg/kg every 8 hours.",
-   "Children's MN prints the same clindamycin 10 mg/kg IV every 8 hours (max 900 mg per dose) for a DIFFERENT use (with TMP-SMX for bite-caused open fractures in allergy; oral 10 mg/kg every 8 hours max 600 mg per dose) and 10 mg/kg (max 900 mg) IV within 1 hour of incision as a pre-operative dose. Severe allergy at Children's MN for non-bite fractures = vancomycin 20 mg/kg IV every 8 hours (max 1250 mg/dose initially)."
+   "Children's MN prints the same clindamycin 10 mg/kg IV every 8 hours (max 900 mg per dose) for a DIFFERENT use (with TMP-SMX for bite-caused open fractures in allergy; oral 10 mg/kg every 8 hours max 600 mg per dose) and 10 mg/kg (max 900 mg) IV within 1 hour of incision as a pre-operative dose. Severe allergy at Children's MN for non-bite fractures = vancomycin 20 mg/kg IV every 8 hours (max 1250 mg/dose initially).",
+   "UTH paediatric consensus layout (Vetter B 8a re-read, second-line column): with clindamycin, ADD gentamicin 2.5 mg/kg/dose IV every 8 hours (or ceftriaxone 50 mg/kg/dose every 12 hours) for Type II with significant contamination and for all Type III - see gentamicin_open_fracture_contaminated_child."
   ],
   "seek_help": [
    "Open fracture: splint, cover the wound, give the first antibiotic dose as soon as possible and get surgical help (writer adaptation).",
@@ -1589,7 +1826,8 @@
    "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
    "Vetter A 8a 2026-12-23: re-opened Children's Minnesota PDF and UTH paediatric consensus page; doses, intervals, maxima and durations in this entry match. Children's MN revision label corrected to 'Rev 8/24 | Exp 3/27' (revised 09/03/24) - the drafter's 'rev 9/24' was close but not as printed.",
    "Vetter A 8a 2026-12-23: Provisional kept: only UTH prints clindamycin for this use; Children's MN prints the same dose for different uses (bites, pre-op).",
-   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md."
+   "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
+   "Vetter B 8a 2026-12-23: re-opened UTH (clindamycin IV 10 mg/kg/dose every 8 hours, max 900 mg/dose, second-line column for severe penicillin or cephalosporin allergy, Types I/II and III) and Children's MN (same dose for bites with allergy, and 10 mg/kg max 900 mg pre-incision; vancomycin for severe allergy) - match. Provisional (single source for this use)."
   ],
   "id": "clindamycin_open_fracture_child",
   "name": "Clindamycin",

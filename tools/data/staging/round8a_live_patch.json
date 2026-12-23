@@ -6,13 +6,14 @@
    "id": "hrze_fdc_tb_intensive_30to34kg",
    "append": {
     "warnings": [
-     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries listed above."
+     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)"
     ],
     "seek_help": [
-     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries listed above."
+     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)"
     ],
     "field_notes": [
-     "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer)."
+     "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer).",
+     "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back."
     ]
    },
    "reason": "Child requests made under the adult combination name must reach the new child band ids."
@@ -21,13 +22,14 @@
    "id": "hrze_fdc_tb_intensive_35to39kg",
    "append": {
     "warnings": [
-     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries listed above."
+     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)"
     ],
     "seek_help": [
-     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries listed above."
+     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)"
     ],
     "field_notes": [
-     "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer)."
+     "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer).",
+     "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back."
     ]
    },
    "reason": "Child requests made under the adult combination name must reach the new child band ids."
@@ -36,13 +38,14 @@
    "id": "hrze_fdc_tb_intensive_40to54kg",
    "append": {
     "warnings": [
-     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries listed above."
+     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)"
     ],
     "seek_help": [
-     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries listed above."
+     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)"
     ],
     "field_notes": [
-     "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer)."
+     "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer).",
+     "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back."
     ]
    },
    "reason": "Child requests made under the adult combination name must reach the new child band ids."
@@ -51,13 +54,14 @@
    "id": "hrze_fdc_tb_intensive_55kg",
    "append": {
     "warnings": [
-     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries listed above."
+     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)"
     ],
     "seek_help": [
-     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries listed above."
+     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)"
     ],
     "field_notes": [
-     "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer)."
+     "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer).",
+     "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back."
     ]
    },
    "reason": "Child requests made under the adult combination name must reach the new child band ids."
@@ -66,13 +70,14 @@
    "id": "hr_fdc_tb_continuation_30to34kg",
    "append": {
     "warnings": [
-     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries listed above."
+     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)"
     ],
     "seek_help": [
-     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries listed above."
+     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)"
     ],
     "field_notes": [
-     "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer)."
+     "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer).",
+     "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back."
     ]
    },
    "reason": "Child requests made under the adult combination name must reach the new child band ids."
@@ -81,13 +86,14 @@
    "id": "hr_fdc_tb_continuation_35to54kg",
    "append": {
     "warnings": [
-     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries listed above."
+     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)"
     ],
     "seek_help": [
-     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries listed above."
+     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)"
     ],
     "field_notes": [
-     "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer)."
+     "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer).",
+     "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back."
     ]
    },
    "reason": "Child requests made under the adult combination name must reach the new child band ids."
@@ -96,13 +102,14 @@
    "id": "hr_fdc_tb_continuation_55kg",
    "append": {
     "warnings": [
-     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries listed above."
+     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)"
     ],
     "seek_help": [
-     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries listed above."
+     "CHILD UNDER 25 kg (proposed with round 8a, not yet live): use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)"
     ],
     "field_notes": [
-     "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer)."
+     "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer).",
+     "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back."
     ]
    },
    "reason": "Child requests made under the adult combination name must reach the new child band ids."
@@ -111,7 +118,7 @@
    "id": "hrze_fdc_tb_intensive_30to34kg",
    "append": {
     "disagreements": [
-     "Band layout differs (include-all): Clin Infect Dis 2021 Table 1 (SHINE trial, children; PMC copy) prints an adult-formulation row '25.0-36.9 kg': intensive HRZE 75/150/400/275 2 tablets, continuation HR 75/150 2 tablets. MSF/PIH Appendix 13 prints 30-34 kg 2 tablets (both phases) and 35-39 kg 2 1/2 tablets intensive, 3 tablets continuation. They agree at 30-34.9 kg; at 35-36.9 kg CID gives 2 tablets and MSF/PIH 2 1/2 (intensive) / 3 (continuation). Different band layouts; both kept, neither ranked."
+     "Band layout differs (include-all): Clin Infect Dis 2021 Table 1 (SHINE trial, children; PMC copy) prints an adult-formulation row '25.0-36.9 kg': intensive HRZE 75/150/400/275 2 tablets, continuation HR 75/150 2 tablets. MSF/PIH Appendix 13 prints 30-34 kg 2 tablets (both phases) and 35-39 kg 2 1/2 tablets intensive, 3 tablets continuation. They agree at 30-34.9 kg; at 35-36.9 kg CID gives 2 tablets and MSF/PIH 2 1/2 (intensive) / 3 (continuation). Different band layouts; both kept, neither ranked. Vetter B 8a: CID row re-read (25.0-36.9 kg, 2 and 2 tablets) - match. MSF/PIH re-read (node/1205): intensive 30-34 kg 2, 35-39 kg 2 1/2 - match; continuation 30-34 kg 2, 35-39 kg 3, but the fetch tool reported those two continuation rows as not clearly aligned (garbled layout) - the live values stand as earlier vetted."
     ],
     "sources": [
      {
@@ -121,6 +128,9 @@
       "tier": 1,
       "date": "2026-12-23"
      }
+    ],
+    "field_notes": [
+     "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back."
     ]
    },
    "reason": "Owner rule: keep all sourced figures; this row overlaps the live 30-39 kg bands."
@@ -129,7 +139,7 @@
    "id": "hrze_fdc_tb_intensive_35to39kg",
    "append": {
     "disagreements": [
-     "Band layout differs (include-all): Clin Infect Dis 2021 Table 1 (SHINE trial, children; PMC copy) prints an adult-formulation row '25.0-36.9 kg': intensive HRZE 75/150/400/275 2 tablets, continuation HR 75/150 2 tablets. MSF/PIH Appendix 13 prints 30-34 kg 2 tablets (both phases) and 35-39 kg 2 1/2 tablets intensive, 3 tablets continuation. They agree at 30-34.9 kg; at 35-36.9 kg CID gives 2 tablets and MSF/PIH 2 1/2 (intensive) / 3 (continuation). Different band layouts; both kept, neither ranked."
+     "Band layout differs (include-all): Clin Infect Dis 2021 Table 1 (SHINE trial, children; PMC copy) prints an adult-formulation row '25.0-36.9 kg': intensive HRZE 75/150/400/275 2 tablets, continuation HR 75/150 2 tablets. MSF/PIH Appendix 13 prints 30-34 kg 2 tablets (both phases) and 35-39 kg 2 1/2 tablets intensive, 3 tablets continuation. They agree at 30-34.9 kg; at 35-36.9 kg CID gives 2 tablets and MSF/PIH 2 1/2 (intensive) / 3 (continuation). Different band layouts; both kept, neither ranked. Vetter B 8a: CID row re-read (25.0-36.9 kg, 2 and 2 tablets) - match. MSF/PIH re-read (node/1205): intensive 30-34 kg 2, 35-39 kg 2 1/2 - match; continuation 30-34 kg 2, 35-39 kg 3, but the fetch tool reported those two continuation rows as not clearly aligned (garbled layout) - the live values stand as earlier vetted."
     ],
     "sources": [
      {
@@ -139,6 +149,9 @@
       "tier": 1,
       "date": "2026-12-23"
      }
+    ],
+    "field_notes": [
+     "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back."
     ]
    },
    "reason": "Owner rule: keep all sourced figures; this row overlaps the live 30-39 kg bands."
@@ -147,7 +160,7 @@
    "id": "hr_fdc_tb_continuation_30to34kg",
    "append": {
     "disagreements": [
-     "Band layout differs (include-all): Clin Infect Dis 2021 Table 1 (SHINE trial, children; PMC copy) prints an adult-formulation row '25.0-36.9 kg': intensive HRZE 75/150/400/275 2 tablets, continuation HR 75/150 2 tablets. MSF/PIH Appendix 13 prints 30-34 kg 2 tablets (both phases) and 35-39 kg 2 1/2 tablets intensive, 3 tablets continuation. They agree at 30-34.9 kg; at 35-36.9 kg CID gives 2 tablets and MSF/PIH 2 1/2 (intensive) / 3 (continuation). Different band layouts; both kept, neither ranked."
+     "Band layout differs (include-all): Clin Infect Dis 2021 Table 1 (SHINE trial, children; PMC copy) prints an adult-formulation row '25.0-36.9 kg': intensive HRZE 75/150/400/275 2 tablets, continuation HR 75/150 2 tablets. MSF/PIH Appendix 13 prints 30-34 kg 2 tablets (both phases) and 35-39 kg 2 1/2 tablets intensive, 3 tablets continuation. They agree at 30-34.9 kg; at 35-36.9 kg CID gives 2 tablets and MSF/PIH 2 1/2 (intensive) / 3 (continuation). Different band layouts; both kept, neither ranked. Vetter B 8a: CID row re-read (25.0-36.9 kg, 2 and 2 tablets) - match. MSF/PIH re-read (node/1205): intensive 30-34 kg 2, 35-39 kg 2 1/2 - match; continuation 30-34 kg 2, 35-39 kg 3, but the fetch tool reported those two continuation rows as not clearly aligned (garbled layout) - the live values stand as earlier vetted."
     ],
     "sources": [
      {
@@ -157,6 +170,9 @@
       "tier": 1,
       "date": "2026-12-23"
      }
+    ],
+    "field_notes": [
+     "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back."
     ]
    },
    "reason": "Owner rule: keep all sourced figures; this row overlaps the live 30-39 kg bands."
@@ -165,7 +181,7 @@
    "id": "hr_fdc_tb_continuation_35to54kg",
    "append": {
     "disagreements": [
-     "Band layout differs (include-all): Clin Infect Dis 2021 Table 1 (SHINE trial, children; PMC copy) prints an adult-formulation row '25.0-36.9 kg': intensive HRZE 75/150/400/275 2 tablets, continuation HR 75/150 2 tablets. MSF/PIH Appendix 13 prints 30-34 kg 2 tablets (both phases) and 35-39 kg 2 1/2 tablets intensive, 3 tablets continuation. They agree at 30-34.9 kg; at 35-36.9 kg CID gives 2 tablets and MSF/PIH 2 1/2 (intensive) / 3 (continuation). Different band layouts; both kept, neither ranked."
+     "Band layout differs (include-all): Clin Infect Dis 2021 Table 1 (SHINE trial, children; PMC copy) prints an adult-formulation row '25.0-36.9 kg': intensive HRZE 75/150/400/275 2 tablets, continuation HR 75/150 2 tablets. MSF/PIH Appendix 13 prints 30-34 kg 2 tablets (both phases) and 35-39 kg 2 1/2 tablets intensive, 3 tablets continuation. They agree at 30-34.9 kg; at 35-36.9 kg CID gives 2 tablets and MSF/PIH 2 1/2 (intensive) / 3 (continuation). Different band layouts; both kept, neither ranked. Vetter B 8a: CID row re-read (25.0-36.9 kg, 2 and 2 tablets) - match. MSF/PIH re-read (node/1205): intensive 30-34 kg 2, 35-39 kg 2 1/2 - match; continuation 30-34 kg 2, 35-39 kg 3, but the fetch tool reported those two continuation rows as not clearly aligned (garbled layout) - the live values stand as earlier vetted."
     ],
     "sources": [
      {
@@ -175,6 +191,9 @@
       "tier": 1,
       "date": "2026-12-23"
      }
+    ],
+    "field_notes": [
+     "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back."
     ]
    },
    "reason": "Owner rule: keep all sourced figures; this row overlaps the live 30-39 kg bands."
@@ -194,7 +213,7 @@
       "duration": "single dose",
       "fixed_dose": "Pregnant woman: 250 mg IM single dose, plus azithromycin 1 g by mouth single dose; if ceftriaxone unavailable, cefixime 400 mg single dose (MSF ONC).",
       "source_url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/4-2-bacterial-infections-51416683.html",
-      "quote": "Gonorrhoea: 'Ceftriaxone IM: 250 mg single dose. If unavailable, cefixime PO: 400 mg single dose. Plus azithromycin PO: 1 g single dose.' Treat the sexual partner(s) the same way. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+      "quote": "Gonorrhoea: 'Ceftriaxone IM: 250 mg single dose. If unavailable, cefixime PO: 400 mg single dose. Plus azithromycin PO: 1 g single dose.' Treat the sexual partner(s) the same way. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [Vetter B 8a: MSF ONC 4.2.2 re-read - 'Ceftriaxone IM, 250 mg single dose. If unavailable, cefixime PO, 400 mg single dose. Plus azithromycin PO, 1 g single dose' - match. min_weight_kg 45 is carried from the live entry's 45 kg band (writer choice); MSF ONC prints no weight.]",
       "min_age_years": null,
       "max_age_years": null,
       "min_weight_kg": 45,
@@ -212,7 +231,7 @@
       "duration": "single dose",
       "fixed_dose": "150 kg and over: 1 g IM single dose (CDC 2021; AAFP '>= 331 lb').",
       "source_url": "https://www.cdc.gov/stiapp/gonorrhea_ado_adult.html",
-      "quote": "'Ceftriaxone 500 mg* IM in a single dose for persons weighing <150kg.' 'For persons weighing >=150 kg, 1 g ceftriaxone should be administered.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+      "quote": "'Ceftriaxone 500 mg* IM in a single dose for persons weighing <150kg.' 'For persons weighing >=150 kg, 1 g ceftriaxone should be administered.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [Vetter B 8a: CDC guideline page re-read verbatim - match; AAFP read gives 'at or above 331 lb (150 kg)']",
       "min_age_years": null,
       "max_age_years": null,
       "min_weight_kg": 150,
@@ -242,7 +261,7 @@
      {
       "source": "CDC STI Treatment Guidelines 2021, Gonococcal Infections Among Adolescents and Adults",
       "url": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm",
-      "quote": "Ceftriaxone 500 mg IM single dose for people under 150 kg; 1 g for 150 kg or more; pregnancy: ceftriaxone 500 mg IM single dose plus chlamydia treatment if not excluded; gentamicin cautioned in pregnancy. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+      "quote": "'Ceftriaxone 500 mg* IM in a single dose for persons weighing <150 kg'; '* For persons weighing >=150 kg, 1 g ceftriaxone should be administered.' Ceftriaxone not available: 'Cefixime 800 mg* orally in a single dose'. Cephalosporin allergy: 'Gentamicin 240 mg IM in a single dose' plus 'Azithromycin 2 g orally in a single dose'. 'Pregnant women infected with N. gonorrhoeae should be treated with ceftriaxone 500 mg in a single IM dose'. 'Gentamicin use is cautioned during pregnancy because of risk for neonatal birth defects, nephrotoxicity, or ototoxicity'. Page last reviewed September 21, 2022. [Vetter B 8a re-read, replaces the earlier paraphrase] [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
       "tier": 1,
       "date": "2026-12-23"
      },
@@ -262,10 +281,12 @@
      }
     ],
     "warnings": [
-     "Treat chlamydia at the same time unless it is excluded: MSF azithromycin 1 g single dose (azithromycin_chlamydia_adult); CDC doxycycline 100 mg 2 times a day for 7 days if not pregnant (doxycycline_chlamydia_adult). Cephalosporin allergy (CDC): gentamicin 240 mg IM + azithromycin 2 g by mouth, but CDC cautions against gentamicin in pregnancy. If no injection: cefixime_gonorrhoea_adult."
+     "Treat chlamydia at the same time unless it is excluded: MSF azithromycin 1 g single dose (azithromycin_chlamydia_adult); CDC doxycycline 100 mg 2 times a day for 7 days if not pregnant (doxycycline_chlamydia_adult). Cephalosporin allergy (CDC): gentamicin 240 mg IM + azithromycin 2 g by mouth, but CDC cautions against gentamicin in pregnancy. If no injection: cefixime_gonorrhoea_adult.",
+     "MSF Essential Drugs (Vetter B 8a re-read): cervicitis/urethritis child under 45 kg 125 mg IM single dose; child 45 kg and over and adult 500 mg IM single dose; 'Pregnancy: no contra-indication.'"
     ],
     "field_notes": [
-     "Vetter A 8a 2026-12-23: re-opened MSF ONC 4.2 (250 mg in pregnancy - confirmed), MSF CG (500 mg), CDC guideline page and STI app (500 mg <150 kg, 1 g >=150 kg, 500 mg in pregnancy) and AAFP. 500 mg now has two publishers (MSF, CDC/AAFP) -> main dose could be Verified after vetter B; the 250 mg and 1 g alternatives are single-publisher."
+     "Vetter A 8a 2026-12-23: re-opened MSF ONC 4.2 (250 mg in pregnancy - confirmed), MSF CG (500 mg), CDC guideline page and STI app (500 mg <150 kg, 1 g >=150 kg, 500 mg in pregnancy) and AAFP. 500 mg now has two publishers (MSF, CDC/AAFP) -> main dose could be Verified after vetter B; the 250 mg and 1 g alternatives are single-publisher.",
+     "Vetter B 8a 2026-12-23: re-opened MSF ONC 4.2 (250 mg for the mother), MSF CG (500 mg, same in pregnancy), MSF EssDr (500 mg at 45 kg+; pregnancy no contra-indication), CDC gonorrhoea guideline page (verbatim: 500 mg <150 kg; 1 g >=150 kg; 500 mg in pregnancy), CDC pocket guide and AAFP (500 mg; 1 g at 331 lb / 150 kg) - all match the patch. Status NOT raised: the 500 mg main dose has two publishers (MSF, CDC), but the same-use pregnancy dose conflicts (MSF ONC 250 mg vs 500 mg) and the 250 mg and 1 g alternatives are single-publisher -> Provisional stays (weakest critical fact). Splitting the 1 g step and the pregnancy row out would be needed for Verified; lead decision."
     ]
    },
    "reason": "Coordinator item 2: MSF ONC 250 mg in pregnancy vs MSF CG/CDC/AAFP 500 mg - include all (owner rule 12-17). Status: leave Provisional until vetter B; the main 500 mg now has two publishers (MSF + CDC/AAFP) and is a candidate for Verified."
