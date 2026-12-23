@@ -150,3 +150,14 @@ Scanned cards/batchR7 (not R8). Same rules as above; staged ids checked in tools
 - Veterinary: pentobarbital (controlled), xylazine, acepromazine, ketamine, intrathecal lidocaine, potassium chloride / magnesium sulfate for animal euthanasia — cards: H265 — owner decision (veterinary; pentobarbital and ketamine are controlled)
 
 R7 counts: 13 human medicine/use needs (5 drafting in round 5), 1 veterinary group.
+
+## Added by R11 writer (H455-H461, 2026-12-23)
+
+- timolol (and other pressure-lowering eye drops), long-term glaucoma — cards: H455
+- acetazolamide / pilocarpine, sudden (acute angle-closure) glaucoma attack when no clinic is reachable — cards: H455
+- chloramphenicol or tetracycline eye drops/ointment, bacterial conjunctivitis (child and adult) — cards: H455 — live chloramphenicol entry is corneal abrasion, tetracycline eye is newborn prophylaxis: different use
+- azithromycin or tetracycline eye ointment, trachoma — cards: H455
+- laxatives (senna, bisacodyl, lactulose, macrogol), constipation (palliative and general) — cards: H456, H460
+- anti-sickness medicine (e.g. metoclopramide), nausea in palliative care — cards: H456 — live haloperidol entries are psychosis/delirium: different use
+- lidocaine, hip nerve block (fascia iliaca block) for hip fracture pain — cards: H457 — live lidocaine entry is local infiltration: different use
+- omeprazole (or other acid reducer) and antacids, indigestion / reflux / stomach ulcer; H. pylori eradication regimen — cards: H460
