@@ -30,7 +30,7 @@
    "Type III wounds: ceftriaxone (ceftriaxone_open_fracture_type3_adult).",
    "Severe allergy: clindamycin 900 mg IV every 8 hours (UNMC 'Severe cephalosporin allergy'; UTH orthopaedics 'If penicillin allergic'), entry clindamycin_open_fracture_adult. Known MRSA colonisation: add vancomycin 15 mg/kg IV every 12 hours (UNMC; not drafted).",
    "UTH orthopaedics: 'Doses and regimens are adjusted based on patient weight and allergies when indicated' - it prints no weight step itself.",
-   "UNMC on penicillin allergy (paraphrase): cefazolin is a safe option with documented penicillin allergy; cross-reactivity with advanced-generation cephalosporins is very rare; rash-only or prior tolerated cephalosporin may receive the guideline agents (vetter A addition)"
+   "UNMC on penicillin allergy: 'Cefazolin is a safe option in patients with documented penicillin allergies due to its unique structural characteristics' (exact, vetter B); paraphrase of the rest: cefazolin is a safe option with documented penicillin allergy; cross-reactivity with advanced-generation cephalosporins is very rare; rash-only or prior tolerated cephalosporin may receive the guideline agents (vetter A addition)"
   ],
   "seek_help": [
    "Open fracture: splint, cover the wound, give the first antibiotic dose as soon as possible and get surgical help (writer adaptation).",
@@ -61,7 +61,8 @@
    "Drafter round 8a 2026-12-23: alternative_names are writer knowledge (names already used in the live table where they exist), not read on a page.",
    "Vetter B 8a 2026-12-23: split from cefazolin_open_fracture_adult so the 2 g band could be Verified. Dose 3 g IV every 8 hours for 24 hours read on UNMC ('Cefazolin 2 g (3 g if > 120 kg) IV q8h'). Single source -> Provisional. min_weight_kg 120 with the calculator's inclusive minimum: exactly 120.0 kg gets 3 g here (UNMC '> 120 kg'; vetter boundary choice). Lead: new entry id, not in the 20 reviewed by Vetter A.",
    "Drafter round 8b 2026-12-23: re-checked from scratch. UNMC re-opened today: 'Preferred: Cefazolin 2 g (3 g if > 120 kg) IV q8h', 'Duration of prophylaxis: 24 hours' - match. UTH orthopaedics re-opened: no weight step; added as a source for the regimen and as a disagreement. 3 g figure still single-source (UNMC) -> Provisional. Needs both round 8b vets.",
-   "Vetter A 8b 2026-12-23: UNMC re-opened: 'Cefazolin 2 g (3 g if > 120 kg) IV q8h', duration 24 hours - match. UTH ortho re-opened: 'Cefazolin 2g IV immediately and q8 hours x 3 total doses', no weight threshold - match. Pass; Provisional (3 g single source)."
+   "Vetter A 8b 2026-12-23: UNMC re-opened: 'Cefazolin 2 g (3 g if > 120 kg) IV q8h', duration 24 hours - match. UTH ortho re-opened: 'Cefazolin 2g IV immediately and q8 hours x 3 total doses', no weight threshold - match. Pass; Provisional (3 g single source).",
+   "Vetter B 8b 2026-12-23: UNMC re-opened: 'Preferred: Cefazolin 2 g (3 g if > 120 kg) IV q8h', 'Duration of prophylaxis: 24 hours', 'Known MRSA colonization: Add vancomycin 15 mg/kg IV q12h', no pregnancy statement - match. UTH ortho re-opened: 'Cefazolin 2g IV immediately and q8 hours x 3 total doses', weight sentence - match. Pass; Provisional (3 g single source)."
   ],
   "id": "cefazolin_open_fracture_adult_over120kg",
   "name": "Cefazolin",
@@ -128,7 +129,8 @@
    "Dose 900 mg every 8 hours read on two Tier 2 pages from different publishers (UNMC, UTH orthopaedics) -> Verified for the dose; the allergy trigger and duration wording differ and both are kept.",
    "confirm_condition copied from clindamycin_open_fracture_child (same gate).",
    "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
-   "Vetter A 8b 2026-12-23: UNMC and UTH ortho re-opened: 900 mg IV q8h on both (UNMC 24 h; UTH 'x 3 total doses') - match. Two Tier 2 publishers -> Verified stands. confirm_condition present (allerg). No pregnancy data on either page."
+   "Vetter A 8b 2026-12-23: UNMC and UTH ortho re-opened: 900 mg IV q8h on both (UNMC 24 h; UTH 'x 3 total doses') - match. Two Tier 2 publishers -> Verified stands. confirm_condition present (allerg). No pregnancy data on either page.",
+   "Vetter B 8b 2026-12-23: UNMC 'Severe cephalosporin allergy: Clindamycin 900 mg IV q8h', 24 hours; UTH 'clindamycin 900mg IV immediately and q8 hours x 3 total doses', 'If penicillin allergic' - match on both (two Tier 2 publishers). Verified stands. confirm_condition present and correct; no pregnancy data on either page (GAP kept)."
   ],
   "id": "clindamycin_open_fracture_adult",
   "name": "Clindamycin",
@@ -169,14 +171,15 @@
   "contraindications": [],
   "warnings": [
    "CDC 2021: '50 mg/kg body weight/day orally divided into 4 doses daily for 14 days' (erythromycin base or ethylsuccinate). 12.5 mg/kg per dose is writer arithmetic (50 / 4).",
-   "No maximum single or daily dose in mg is printed for this use on CDC 2021 or MSF Essential drugs (both opened by vetter A; GAP confirmed). MSF prints 'max. 500 mg' per dose only for diphtheria under 40 kg (different use). Over about 40 kg the arithmetic dose (e.g. 44 kg x 12.5 = 550 mg 4 times a day) is above common adult tablet doses - check with a clinician (writer note).",
+   "No maximum single or daily dose in mg is printed for this use on CDC 2021 or MSF Essential drugs (both opened by vetter A; GAP confirmed). MSF prints 'max. 500 mg' per dose only for diphtheria under 40 kg (different use). Over about 40 kg the arithmetic dose (e.g. 44 kg x 12.5 = 550 mg 4 times a day, 2.2 g a day) is above the MSF adult figure of 500 mg 4 times daily but below MSF adult '1 g 2 to 3 times daily' (both MSF figures are for other uses, not chlamydia). No cap is set because no cap is printed for this use (owner rule); check with a clinician (writer note, corrected by vetter B: the old wording 'above common adult tablet doses' was not on any page).",
    "Infants (CDC footnote, infants under 6 weeks): 'An association between oral erythromycin and azithromycin and infantile hypertrophic pyloric stenosis (IHPS)' (CDC); 'Infants treated with either of these antimicrobials should be followed for IHPS signs and symptoms' (forceful vomiting after feeds).",
    "Test of cure: 'approximately 4 weeks after treatment is completed' (CDC).",
    "CDC child rows also print azithromycin 1 g single dose for '>=45 kg and <8 years' and for '>=8 years' (see azithromycin_chlamydia_adult alternatives; 8 years and over also doxycycline). 'Data are limited regarding the effectiveness and optimal dose of azithromycin' for children under 45 kg (CDC).",
    "Chlamydia in a child may mean sexual abuse - protect the child (writer adaptation; see card guidance on abuse).",
    "Newborns (under 1 month) are not covered by this entry. Vetter A read the CDC neonatal rows on the same page: ophthalmia neonatorum and infant pneumonia - erythromycin base or ethylsuccinate 50 mg/kg/day orally in 4 divided doses for 14 days; pneumonia alternative azithromycin 20 mg/kg/day orally once daily for 3 days (different use; not drafted - candidate entry).",
    "Printed caps for OTHER uses, not chlamydia (MSF Essential drugs, erythromycin oral): general child dose '30 to 50 mg/kg daily in divided doses'; adult '500 mg 4 times daily or 1 g 2 to 3 times daily'; diphtheria 'Child under 40 kg: 10 to 15 mg/kg (max. 500 mg) 4 times daily', '40 kg and over and adult: 500 mg 4 times daily' (vetter A addition)",
-   "MSF Essential drugs: neonatal conjunctivitis due to C. trachomatis 'Neonate: 12.5 mg/kg 4 times daily' for 14 days; cervicitis/urethritis 7 days (adult). Caution in children under 6 months, especially neonates under 2 weeks (pyloric stenosis); avoid with QT-prolonging drugs (amiodarone, chloroquine, fluconazole, haloperidol, quinine); adult severe renal impairment max 1.5 g daily (vetter A addition)"
+   "MSF Essential drugs: neonatal conjunctivitis due to C. trachomatis 'Neonate: 12.5 mg/kg 4 times daily' for 14 days; cervicitis/urethritis 7 days (adult). Caution in children under 6 months, especially neonates under 2 weeks (pyloric stenosis); avoid with QT-prolonging drugs (amiodarone, chloroquine, fluconazole, haloperidol, quinine); adult severe renal impairment max 1.5 g daily (vetter A addition)",
+   "CDC IHPS wording read by vetter B: the association was reported 'among infants aged <6 weeks'. MSF: avoid or use with caution under 6 months, especially neonates under 2 weeks (pyloric stenosis). MSF general child dose for other uses '30 to 50 mg/kg daily in divided doses' - CDC 50 mg/kg/day for chlamydia is at the top of that range (vetter B 8b)"
   ],
   "seek_help": [
    "Newborn with sticky eyes or cough and fast breathing in the first weeks: different (neonatal) section - get help (writer adaptation).",
@@ -207,7 +210,8 @@
    "Single source (CDC; AAFP restates CDC and its opened quote did not include this row) -> Provisional.",
    "min_age 1 month is a writer choice (neonatal section not opened); max_weight 45 from CDC '<45 kg'; max_age 17.99 writer choice.",
    "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
-   "Vetter A 8b 2026-12-23: CDC re-opened: '50 mg/kg body weight/day orally divided into 4 doses daily for 14 days' for <45 kg - match; 'The page gives no maximum dose'. Cap search: MSF EssDr opened - no cap for this use (only diphtheria <40 kg 'max. 500 mg' per dose). At 44 kg the calculator gives 550 mg 4 times a day; no printed cap -> GAP stays, no cap invented. Vetter B / lead: decide whether a cap from another use should be shown as max (not done: owner rule 'never a number not read for this use'). Still single source for the dose -> Provisional."
+   "Vetter A 8b 2026-12-23: CDC re-opened: '50 mg/kg body weight/day orally divided into 4 doses daily for 14 days' for <45 kg - match; 'The page gives no maximum dose'. Cap search: MSF EssDr opened - no cap for this use (only diphtheria <40 kg 'max. 500 mg' per dose). At 44 kg the calculator gives 550 mg 4 times a day; no printed cap -> GAP stays, no cap invented. Vetter B / lead: decide whether a cap from another use should be shown as max (not done: owner rule 'never a number not read for this use'). Still single source for the dose -> Provisional.",
+   "Vetter B 8b 2026-12-23: CDC re-opened: '50 mg/kg body weight/day orally divided into 4 doses daily for 14 days' for <45 kg; no mg maximum; neonatal ophthalmia and infant pneumonia rows (same mg/kg; azithromycin 20 mg/kg/day x3 days pneumonia) - match. MSF EssDr re-opened: no chlamydia child dose and no cap; diphtheria <40 kg 'max. 500 mg' per dose; renal 1.5 g/day - match. Cap decision: explicit GAP, no cap (no cap printed for this use on CDC or MSF; owner rule). MSF caps for other uses stay as labelled notes. Single source for the dose -> Provisional."
   ],
   "id": "erythromycin_chlamydia_child_under45kg",
   "name": "Erythromycin",
@@ -249,7 +253,7 @@
    "Test of cure 'at approximately 4 weeks after therapy completion during pregnancy' (CDC).",
    "MSF CG pregnancy options (live azithromycin/doxycycline entries): azithromycin 1 g single dose, or erythromycin 1 g 2 times daily or 500 mg 4 times daily for 7 days. Doxycycline is not used in pregnancy.",
    "Partner: treat the partner too (MSF CG wording in live chlamydia entries).",
-   "CDC: doxycycline is contraindicated in the second and third trimesters; erythromycin is no longer recommended (CDC 2021, pregnancy section) (vetter A addition)"
+   "CDC: 'Doxycycline is contraindicated during the second and third trimesters of pregnancy because of risk for tooth discoloration'; erythromycin is no longer recommended (CDC 2021, pregnancy section) (vetter A addition)"
   ],
   "seek_help": [
    "Lower belly pain with fever, or bleeding in pregnancy: get help (writer adaptation)."
@@ -270,7 +274,8 @@
    "Single source (CDC) -> Provisional.",
    "CDC prints no age band for the pregnancy row; min_age null and pregnancy_only gate the entry (writer choice).",
    "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
-   "Vetter A 8b 2026-12-23: CDC re-opened: pregnancy alternative 'Amoxicillin 500 mg orally 3 times/day for 7 days' - match; reason sentence 'concerns regarding chlamydia persistence after exposure to penicillin-class antibiotics' (animal and in vitro studies). pregnancy_only true - checked. Single source -> Provisional."
+   "Vetter A 8b 2026-12-23: CDC re-opened: pregnancy alternative 'Amoxicillin 500 mg orally 3 times/day for 7 days' - match; reason sentence 'concerns regarding chlamydia persistence after exposure to penicillin-class antibiotics' (animal and in vitro studies). pregnancy_only true - checked. Single source -> Provisional.",
+   "Vetter B 8b 2026-12-23: CDC re-opened: 'Amoxicillin 500 mg orally 3 times/day for 7 days' (alternative), recommended azithromycin 1 g single dose, reason sentence 'Because of concerns regarding chlamydia persistence after exposure to penicillin-class antibiotics', test of cure ~4 weeks, doxycycline and erythromycin sentences - match. pregnancy_only true - correct. Single source -> Provisional."
   ],
   "id": "amoxicillin_chlamydia_pregnancy",
   "name": "Amoxicillin",
@@ -308,7 +313,7 @@
    "NHS: 'It can take 2 to 3 days to start working.' 'It's important to drink plenty of fluid when taking lactulose to avoid dehydration.'",
    "Pregnancy: 'may be considered during pregnancy if necessary' (SmPC); 'You can take lactulose if you're pregnant, but it's best to speak to a pharmacist or doctor first' (NHS). Breastfeeding: can be used (SmPC, NHS).",
    "Doses are in ml of lactulose solution with 10 g per 15 ml (SmPC sachet strength). Other bottle strengths: check the label (writer note).",
-   "NHS fluid wording read by vetter A: 'drink plenty of fluid to stay hydrated – being hydrated also helps with constipation' (the drafter's quote 'to avoid dehydration' was not seen in vetter A's read) (vetter A addition)"
+   "NHS fluid wording (both sentences seen on the page by vetter B): 'drink plenty of fluid to stay hydrated – being hydrated also helps with constipation' and 'It's important to drink plenty of fluid when taking lactulose to avoid dehydration.' Vetter A's doubt resolved (vetter A addition)"
   ],
   "seek_help": [
    "See a doctor if taken for more than 3 days with no improvement or getting worse (NHS).",
@@ -316,7 +321,7 @@
   ],
   "sources": [
    {
-    "source": "Lactulose 10 g/15 ml oral solution sachets, Summary of Product Characteristics (marketing authorisation holder as read by vetter A: Fresenius Kabi Austria GmbH, product text 'Laevolac'; revision of text 05/2022; drafter had 'Esteve Pharmaceuticals'), via emc medicines.org.uk",
+    "source": "Lactulose 10 g/15 ml oral solution sachets, Summary of Product Characteristics (marketing authorisation holder, section 7: Fresenius Kabi Austria GmbH, Graz; emc company listing: Esteve Pharmaceuticals; product text names 'Laevolac'; revision of text 05/2022), via emc medicines.org.uk - header re-checked by vetter B",
     "url": "https://www.medicines.org.uk/emc/medicine/25597/spc",
     "quote": "'One sachet (15 ml) contains 10 g lactulose'. Constipation: adults and adolescents over 14 starting dose '15-45 ml daily', maintenance '15-30 ml daily'; children aged 7-14 starting and maintenance '15 ml daily'; up to 6 years: 'For a precise dosing for infants, toddlers and children up to 6 years, lactulose is available in bottles' (no ml dose on this SmPC). Contraindications: hypersensitivity; 'Use in patients with galactosaemia'; acute inflammatory bowel disease, gastrointestinal obstruction or subocclusive syndromes, digestive perforation or risk of it, painful abdominal syndromes of undetermined cause. Pregnancy: 'may be considered during pregnancy if necessary'; breastfeeding: 'can be used during breastfeeding'. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 2,
@@ -337,7 +342,8 @@
    "Dose read only on the SmPC (NHS prints no dose) -> Provisional.",
    "SmPC says 'over 14' for the adult dose and '7-14' for the child dose; a 14-year-old fits both, so this entry starts at 15 and 14-year-olds get the lower child dose (writer boundary choice, stricter).",
    "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
-   "Vetter A 8b 2026-12-23: SmPC re-opened: sachet '15 ml contains 10 g lactulose'; adults and 'Adolescents over 14 years' start 15-45 ml, maintenance 15-30 ml; children 7-14 15 ml start and maintenance; up to 6 years no ml dose - match. MA holder label corrected. NHS re-opened: no dose; 2-3 days; see doctor after more than 3 days; pregnancy/breastfeeding - match. No pregnancy flag needed (SmPC 'may be considered during pregnancy if necessary'). Provisional."
+   "Vetter A 8b 2026-12-23: SmPC re-opened: sachet '15 ml contains 10 g lactulose'; adults and 'Adolescents over 14 years' start 15-45 ml, maintenance 15-30 ml; children 7-14 15 ml start and maintenance; up to 6 years no ml dose - match. MA holder label corrected. NHS re-opened: no dose; 2-3 days; see doctor after more than 3 days; pregnancy/breastfeeding - match. No pregnancy flag needed (SmPC 'may be considered during pregnancy if necessary'). Provisional.",
+   "Vetter B 8b 2026-12-23: SmPC re-opened: '15 ml contains 10 g lactulose'; adults and adolescents over 14 15-45 ml start, 15-30 ml maintenance; children 7-14 15 ml; under 7 'other dosage forms are available'; 4.3 and 4.6 - match. Header: product 'Lactulose 10 g / 15 ml oral solution sachets', MA holder Fresenius Kabi Austria GmbH (section 7), emc lists Esteve Pharmaceuticals as company - both labels explained. NHS re-opened - match. Provisional (dose single source)."
   ],
   "id": "lactulose_constipation_adult",
   "name": "Lactulose",
@@ -375,7 +381,8 @@
    "Pregnancy: 'may be considered during pregnancy if necessary' (SmPC); 'You can take lactulose if you're pregnant, but it's best to speak to a pharmacist or doctor first' (NHS). Breastfeeding: can be used (SmPC, NHS).",
    "Doses are in ml of lactulose solution with 10 g per 15 ml (SmPC sachet strength). Other bottle strengths: check the label (writer note).",
    "Under 7 years: the opened SmPC prints no ml dose ('lactulose is available in bottles' for precise dosing up to 6 years) - GAP.",
-   "NHS fluid wording read by vetter A: 'drink plenty of fluid to stay hydrated – being hydrated also helps with constipation' (the drafter's quote 'to avoid dehydration' was not seen in vetter A's read) (vetter A addition)"
+   "NHS fluid wording (both sentences seen on the page by vetter B): 'drink plenty of fluid to stay hydrated – being hydrated also helps with constipation' and 'It's important to drink plenty of fluid when taking lactulose to avoid dehydration.' Vetter A's doubt resolved (vetter A addition)",
+   "SmPC indication: 'For children below 7 years, other dosage forms are available.' (vetter B 8b)"
   ],
   "seek_help": [
    "See a doctor if taken for more than 3 days with no improvement or getting worse (NHS).",
@@ -383,7 +390,7 @@
   ],
   "sources": [
    {
-    "source": "Lactulose 10 g/15 ml oral solution sachets, Summary of Product Characteristics (marketing authorisation holder as read by vetter A: Fresenius Kabi Austria GmbH, product text 'Laevolac'; revision of text 05/2022; drafter had 'Esteve Pharmaceuticals'), via emc medicines.org.uk",
+    "source": "Lactulose 10 g/15 ml oral solution sachets, Summary of Product Characteristics (marketing authorisation holder, section 7: Fresenius Kabi Austria GmbH, Graz; emc company listing: Esteve Pharmaceuticals; product text names 'Laevolac'; revision of text 05/2022), via emc medicines.org.uk - header re-checked by vetter B",
     "url": "https://www.medicines.org.uk/emc/medicine/25597/spc",
     "quote": "'One sachet (15 ml) contains 10 g lactulose'. Constipation: adults and adolescents over 14 starting dose '15-45 ml daily', maintenance '15-30 ml daily'; children aged 7-14 starting and maintenance '15 ml daily'; up to 6 years: 'For a precise dosing for infants, toddlers and children up to 6 years, lactulose is available in bottles' (no ml dose on this SmPC). Contraindications: hypersensitivity; 'Use in patients with galactosaemia'; acute inflammatory bowel disease, gastrointestinal obstruction or subocclusive syndromes, digestive perforation or risk of it, painful abdominal syndromes of undetermined cause. Pregnancy: 'may be considered during pregnancy if necessary'; breastfeeding: 'can be used during breastfeeding'. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 2,
@@ -404,7 +411,8 @@
    "Single source for the dose -> Provisional.",
    "max_age 14.99 so 14-year-olds stay on the child dose (writer boundary choice).",
    "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
-   "Vetter A 8b 2026-12-23: SmPC re-opened: sachet '15 ml contains 10 g lactulose'; adults and 'Adolescents over 14 years' start 15-45 ml, maintenance 15-30 ml; children 7-14 15 ml start and maintenance; up to 6 years no ml dose - match. MA holder label corrected. NHS re-opened: no dose; 2-3 days; see doctor after more than 3 days; pregnancy/breastfeeding - match. No pregnancy flag needed (SmPC 'may be considered during pregnancy if necessary'). Provisional."
+   "Vetter A 8b 2026-12-23: SmPC re-opened: sachet '15 ml contains 10 g lactulose'; adults and 'Adolescents over 14 years' start 15-45 ml, maintenance 15-30 ml; children 7-14 15 ml start and maintenance; up to 6 years no ml dose - match. MA holder label corrected. NHS re-opened: no dose; 2-3 days; see doctor after more than 3 days; pregnancy/breastfeeding - match. No pregnancy flag needed (SmPC 'may be considered during pregnancy if necessary'). Provisional.",
+   "Vetter B 8b 2026-12-23: SmPC re-opened: '15 ml contains 10 g lactulose'; adults and adolescents over 14 15-45 ml start, 15-30 ml maintenance; children 7-14 15 ml; under 7 'other dosage forms are available'; 4.3 and 4.6 - match. Header: product 'Lactulose 10 g / 15 ml oral solution sachets', MA holder Fresenius Kabi Austria GmbH (section 7), emc lists Esteve Pharmaceuticals as company - both labels explained. NHS re-opened - match. Provisional (dose single source)."
   ],
   "id": "lactulose_constipation_child_7to14",
   "name": "Lactulose",
@@ -445,7 +453,8 @@
    "Works in around 8 to 12 hours; take in the evening before bed; start with the lowest dose (NHS).",
    "Breastfeeding: NHS 'You can take senna while breastfeeding, if your baby is aged 1 month or older'; PIL says do not take while breast-feeding. Both shown.",
    "Tablet strength: 7.5 mg hydroxyanthracene glycosides calculated as sennoside B (Boots PIL). Other products: check the label (writer note).",
-   "PIL on pregnancy and breast-feeding: 'there is no evidence that it is safe to do so'. PIL: 'talk to a doctor if you do not feel better or if you feel worse after 3 days', or 'if there is no bowel movement within 3 days of use' (vetter A addition)"
+   "PIL on pregnancy and breast-feeding: 'there is no evidence that it is safe to do so'. PIL: 'talk to a doctor if you do not feel better or if you feel worse after 3 days', or 'if there is no bowel movement within 3 days of use' (vetter A addition) [the 'no bowel movement' clause was not in vetter B's read of the PIL; the 'after 3 days' sentence was: 'You must talk to a doctor if you do not feel better or if you feel worse after 3 days.']",
+   "NHS on pregnancy: pharmacist or doctor 'may suggest making changes to your diet or lifestyle, or trying a different type of laxative first.' NHS: see a doctor 'if you've taken senna for 3 days and your symptoms have not improved or have got worse' (vetter B 8b)"
   ],
   "seek_help": [
    "See a doctor after 3 days without improvement (NHS).",
@@ -483,7 +492,8 @@
    "Dose read only on the Boots PIL (NHS prints no dose) -> Provisional.",
    "avoid_in_pregnancy set because the PIL says do not take in pregnancy; NHS disagrees (both kept).",
    "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
-   "Vetter A 8b 2026-12-23: Boots PIL re-opened: 'Adults and the elderly: Take two tablets at bedtime when required.' 'Children over 12 years: One tablet at bedtime when required.' 'Not to be used for more than one week.' - match; missing 'do not take' items added. NHS how-and-when and who-can pages opened (who-can URL from a search today). avoid_in_pregnancy true - checked. Dose single source (PIL) -> Provisional."
+   "Vetter A 8b 2026-12-23: Boots PIL re-opened: 'Adults and the elderly: Take two tablets at bedtime when required.' 'Children over 12 years: One tablet at bedtime when required.' 'Not to be used for more than one week.' - match; missing 'do not take' items added. NHS how-and-when and who-can pages opened (who-can URL from a search today). avoid_in_pregnancy true - checked. Dose single source (PIL) -> Provisional.",
+   "Vetter B 8b 2026-12-23: Boots PIL re-opened: 7.5 mg sennoside B; adults two tablets at bedtime; children over 12 one tablet; not under 12; not more than one week; 2-3 times a week; do-not-take list (incl. pregnancy/breastfeeding, severe dehydration) - match. NHS how-and-when and who-can re-opened - match (7 days, 8-12 hours, 12 and over). avoid_in_pregnancy true - correct (PIL stricter, NHS kept). Provisional."
   ],
   "id": "senna_constipation_adult",
   "name": "Senna",
@@ -526,7 +536,8 @@
    "Breastfeeding: NHS 'You can take senna while breastfeeding, if your baby is aged 1 month or older'; PIL says do not take while breast-feeding. Both shown.",
    "Tablet strength: 7.5 mg hydroxyanthracene glycosides calculated as sennoside B (Boots PIL). Other products: check the label (writer note).",
    "Under 12: no dose; NHS says only if prescribed by a doctor (GAP).",
-   "PIL on pregnancy and breast-feeding: 'there is no evidence that it is safe to do so'. PIL: 'talk to a doctor if you do not feel better or if you feel worse after 3 days', or 'if there is no bowel movement within 3 days of use' (vetter A addition)"
+   "PIL on pregnancy and breast-feeding: 'there is no evidence that it is safe to do so'. PIL: 'talk to a doctor if you do not feel better or if you feel worse after 3 days', or 'if there is no bowel movement within 3 days of use' (vetter A addition) [the 'no bowel movement' clause was not in vetter B's read of the PIL; the 'after 3 days' sentence was: 'You must talk to a doctor if you do not feel better or if you feel worse after 3 days.']",
+   "NHS on pregnancy: pharmacist or doctor 'may suggest making changes to your diet or lifestyle, or trying a different type of laxative first.' NHS: see a doctor 'if you've taken senna for 3 days and your symptoms have not improved or have got worse' (vetter B 8b)"
   ],
   "seek_help": [
    "See a doctor after 3 days without improvement (NHS).",
@@ -565,7 +576,8 @@
    "PIL says 'over 12' for the dose and 'under 12' must not; 12-year-olds are included (writer boundary choice; NHS '12 years and over').",
    "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
    "Vetter A 8b 2026-12-23: Boots PIL re-opened: 'Adults and the elderly: Take two tablets at bedtime when required.' 'Children over 12 years: One tablet at bedtime when required.' 'Not to be used for more than one week.' - match; missing 'do not take' items added. NHS how-and-when and who-can pages opened (who-can URL from a search today). avoid_in_pregnancy true - checked. Dose single source (PIL) -> Provisional.",
-   "Vetter A 8b 2026-12-23: min_age 12: NHS 'children aged 12 years and over can take senna'; PIL 'Children over 12 years' (a 12-year-old: NHS yes, PIL wording 'over 12'; both kept, vetter A note)."
+   "Vetter A 8b 2026-12-23: min_age 12: NHS 'children aged 12 years and over can take senna'; PIL 'Children over 12 years' (a 12-year-old: NHS yes, PIL wording 'over 12'; both kept, vetter A note).",
+   "Vetter B 8b 2026-12-23: Boots PIL re-opened: 7.5 mg sennoside B; adults two tablets at bedtime; children over 12 one tablet; not under 12; not more than one week; 2-3 times a week; do-not-take list (incl. pregnancy/breastfeeding, severe dehydration) - match. NHS how-and-when and who-can re-opened - match (7 days, 8-12 hours, 12 and over). avoid_in_pregnancy true - correct (PIL stricter, NHS kept). Provisional."
   ],
   "id": "senna_constipation_child_12to17",
   "name": "Senna",
@@ -602,7 +614,8 @@
    "Ectopic pregnancy (pregnancy outside the womb) is a different diagnosis - pain on one side, fainting, shoulder-tip pain: misoprostol does not treat it; get help (writer adaptation; MSF lists ectopic in the differential diagnosis).",
    "MSF ONC 2.1 lists no misoprostol contraindications. Prior uterine incision (caesarean): WHO says providers 'decide the maximum number of doses of misoprostol'.",
    "Live misoprostol_pph (bleeding after birth) is a different use with different doses.",
-   "MSF: aspiration under local anaesthesia is preferred for incomplete abortion before 13 weeks; misoprostol is the medicine option."
+   "MSF: aspiration under local anaesthesia is preferred for incomplete abortion before 13 weeks; misoprostol is the medicine option.",
+   "ONLY after the pregnancy is known to have failed (missed abortion or fetal death) or after an incomplete abortion. These medicines end a living pregnancy (writer adaptation). MSF: 'Ultrasound is useful for confirming failed pregnancy or the presence of retained products of conception after incomplete abortion'; a pregnancy test helps when history and examination are inconclusive. Threatened abortion (pregnancy may continue): MSF advises reduced activity and looking for and treating infection (e.g. malaria, an STI) - not misoprostol. WHO Rec 10: 'there may be clinical reasons for using ultrasound scanning' case by case. Neither page requires a scan (vetter B 8b)"
   ],
   "seek_help": [
    "Very heavy bleeding (soaking pads), fever, foul discharge, severe pain, or fainting: get skilled help - evacuation (aspiration) may be needed (MSF ONC 2.1; writer adaptation).",
@@ -633,13 +646,19 @@
    "Same dose and routes read on MSF ONC 2.1 and WHO Abortion care guideline executive summary (different publishers, both Tier 1) -> Verified.",
    "Doses are micrograms; adult_dose_mg left null on purpose so no mg figure is shown.",
    "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
-   "Vetter A 8b 2026-12-23: MSF re-opened: '600 micrograms PO single dose' or '400 micrograms sublingually' before 13 weeks LMP - match. WHO Rec 36a '< 14 weeks uterine size': '600 μg misoprostol administered orally or 400 μg misoprostol administered sublingually' - match. Two Tier 1 publishers -> Verified stands. pregnancy_only true - checked."
+   "Vetter A 8b 2026-12-23: MSF re-opened: '600 micrograms PO single dose' or '400 micrograms sublingually' before 13 weeks LMP - match. WHO Rec 36a '< 14 weeks uterine size': '600 μg misoprostol administered orally or 400 μg misoprostol administered sublingually' - match. Two Tier 1 publishers -> Verified stands. pregnancy_only true - checked.",
+   "Vetter B 8b 2026-12-23: added confirm_condition (vetter B design choice, lead may overturn): asks that failed pregnancy / incomplete abortion is confirmed before a dose is shown; keyword 'confirmed' or the entry id. pregnancy_only true - correct.",
+   "Vetter B 8b 2026-12-23: MSF re-opened: incomplete <13 weeks 'misoprostol 400 mcg sublingually or 600 mcg PO as a single dose' (aspiration preferred); WHO Rec 36a (<14 weeks uterine size) 600 ug oral or 400 ug sublingual - match. Two Tier 1 publishers -> Verified stands."
   ],
   "id": "misoprostol_incomplete_abortion_before13wk",
   "name": "Misoprostol",
   "route": "sublingual or oral",
   "indication": "incomplete abortion before 13 weeks (tissue left in the womb)",
-  "pregnancy_only": true
+  "pregnancy_only": true,
+  "confirm_condition": {
+   "keywords": [],
+   "question": "Has it been confirmed that this pregnancy has already failed (no living pregnancy: missed abortion or fetal death), or is this an incomplete abortion with tissue left after the pregnancy has passed? This medicine ends a living pregnancy. If the pregnancy may still be alive (bleeding but possibly continuing, threatened abortion), do NOT give it; get skilled help. If confirmed, call again with indication set to this entry id."
+  }
  },
  {
   "alternative_names": [
@@ -658,7 +677,7 @@
   "adult_dose_mg": null,
   "adult_dose": null,
   "fixed_dose": "400 micrograms under the tongue every 3 hours until expulsion (MSF ONC 13-22 weeks; WHO Rec. 36b at 14 weeks or more: 400 μg sublingually, vaginally or buccally every 3 hours).",
-  "duration": "Until expulsion. MSF: no expulsion after 3 additional doses - consider instrumental evacuation. WHO: use 'caution and clinical judgement' on maximum doses.",
+  "duration": "Until expulsion. MSF: no expulsion after 3 additional doses - consider instrumental evacuation. WHO Rec 36b: repeat 'as needed'; at 14 weeks or more with prior uterine incision, providers 'should use caution and clinical judgement to decide the maximum number of doses' (corrected by vetter B: the caution sentence is tied to prior uterine incision).",
   "strengths": [
    "200 microgram tablet (writer note)"
   ],
@@ -671,7 +690,8 @@
    "MSF ONC 2.1 lists no misoprostol contraindications. Prior uterine incision (caesarean): WHO says providers 'decide the maximum number of doses of misoprostol'.",
    "Live misoprostol_pph (bleeding after birth) is a different use with different doses.",
    "WHO also allows vaginal or buccal (inside the cheek) routes at the same dose and interval.",
-   "WHO: misoprostol 'can be repeated at the noted interval as needed'; 'In this guideline we do not provide a maximum number of doses of misoprostol' (vetter A addition)"
+   "WHO Rec 36 footnote: 'Misoprostol can be repeated at the noted interval as needed to achieve success of the abortion process' (vetter A addition; vetter B corrected: the sentence 'In this guideline we do not provide a maximum number of doses of misoprostol' is in the Rec 31 (missed abortion under 14 weeks) footnote, not Rec 36, so it was removed from this entry)",
+   "ONLY after the pregnancy is known to have failed (missed abortion or fetal death) or after an incomplete abortion. These medicines end a living pregnancy (writer adaptation). MSF: 'Ultrasound is useful for confirming failed pregnancy or the presence of retained products of conception after incomplete abortion'; a pregnancy test helps when history and examination are inconclusive. Threatened abortion (pregnancy may continue): MSF advises reduced activity and looking for and treating infection (e.g. malaria, an STI) - not misoprostol. WHO Rec 10: 'there may be clinical reasons for using ultrasound scanning' case by case. Neither page requires a scan (vetter B 8b)"
   ],
   "seek_help": [
    "Very heavy bleeding (soaking pads), fever, foul discharge, severe pain, or fainting: get skilled help - evacuation (aspiration) may be needed (MSF ONC 2.1; writer adaptation).",
@@ -707,9 +727,9 @@
     "max_daily_mg": null,
     "max_daily_mg_per_kg": null,
     "duration": null,
-    "fixed_dose": "200 micrograms every 6 hours, preferably after mifepristone 200 mg; monitor closely for impending uterine rupture (MSF; vetter A addition).",
+    "fixed_dose": "200 micrograms every 6 hours; MSF prefers the combined regimen (after mifepristone 200 mg); monitor closely for impending uterine rupture (heart rate, blood pressure, contractions, pain) (MSF; vetter A addition, wording checked by vetter B).",
     "source_url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/2-1-abortion-51416075.html",
-    "quote": "Uterine scars: 'Reduce the dose of misoprostol to 200 micrograms every 6 hours.' 'Closely monitor the mother for possible signs of impending rupture.' For incomplete abortion: 'same precautions as for missed abortion.'",
+    "quote": "MSF, incomplete abortion 'Between 13 and 22 weeks LMP' (uterine evacuation part): 'same precautions as for missed abortion (see above)' - confirmed by vetter B to sit in this section and to refer to 2 or more previous uterine scars, grand multiparity or overdistention. MSF missed-abortion precaution: 'Preferably use the combined regimen mifepristone + misoprostol'; 'Reduce the dose of misoprostol to 200 micrograms every 6 hours.'",
     "min_age_years": null,
     "max_age_years": null,
     "min_weight_kg": null,
@@ -720,13 +740,19 @@
   "field_notes": [
    "400 micrograms every 3 hours read on MSF and WHO -> Verified (dose). Limits differ and are shown.",
    "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
-   "Vetter A 8b 2026-12-23: MSF re-opened: '400 micrograms sublingually every 3 hours until expulsion', 3 additional doses then consider evacuation - match. WHO 36b '≥ 14 weeks uterine size': '400 μg ... sublingually, vaginally or buccally every 3 hours' - match. Missing MSF uterine-scar reduction ('same precautions as for missed abortion') added as an alternative - vetter B confirm the sentence sits in the 13-22 week incomplete section. Verified stands. pregnancy_only checked."
+   "Vetter A 8b 2026-12-23: MSF re-opened: '400 micrograms sublingually every 3 hours until expulsion', 3 additional doses then consider evacuation - match. WHO 36b '≥ 14 weeks uterine size': '400 μg ... sublingually, vaginally or buccally every 3 hours' - match. Missing MSF uterine-scar reduction ('same precautions as for missed abortion') added as an alternative - vetter B confirm the sentence sits in the 13-22 week incomplete section. Verified stands. pregnancy_only checked.",
+   "Vetter B 8b 2026-12-23: added confirm_condition (vetter B design choice, lead may overturn): asks that failed pregnancy / incomplete abortion is confirmed before a dose is shown; keyword 'confirmed' or the entry id. pregnancy_only true - correct.",
+   "Vetter B 8b 2026-12-23: MSF re-opened: 13-22 weeks '400 micrograms sublingually every 3 hours until expulsion', consider instrumental evacuation after 3 additional doses; 'same precautions as for missed abortion (see above)' confirmed in this section (vetter A open item resolved). WHO Rec 36b 400 ug every 3 hours - match. Fixed: WHO 'no maximum' sentence was mis-attributed (Rec 31). Verified stands for the main dose; the scar alternative is MSF only and labelled."
   ],
   "id": "misoprostol_incomplete_abortion_13to22wk",
   "name": "Misoprostol",
   "route": "sublingual",
   "indication": "incomplete abortion at 13 to 22 weeks",
-  "pregnancy_only": true
+  "pregnancy_only": true,
+  "confirm_condition": {
+   "keywords": [],
+   "question": "Has it been confirmed that this pregnancy has already failed (no living pregnancy: missed abortion or fetal death), or is this an incomplete abortion with tissue left after the pregnancy has passed? This medicine ends a living pregnancy. If the pregnancy may still be alive (bleeding but possibly continuing, threatened abortion), do NOT give it; get skilled help. If confirmed, call again with indication set to this entry id."
+  }
  },
  {
   "alternative_names": [
@@ -757,7 +783,8 @@
    "Ectopic pregnancy (pregnancy outside the womb) is a different diagnosis - pain on one side, fainting, shoulder-tip pain: misoprostol does not treat it; get help (writer adaptation; MSF lists ectopic in the differential diagnosis).",
    "MSF ONC 2.1 lists no misoprostol contraindications. Prior uterine incision (caesarean): WHO says providers 'decide the maximum number of doses of misoprostol'.",
    "Live misoprostol_pph (bleeding after birth) is a different use with different doses.",
-   "MSF: 'no urgency' for evacuation without signs of infection or heavy bleeding; manual vacuum aspiration is the alternative. Bleeding and cramping expected within 3 hours (MSF)."
+   "MSF: 'no urgency' for evacuation without signs of infection or heavy bleeding; manual vacuum aspiration is the alternative. Bleeding and cramping expected within 3 hours (MSF).",
+   "ONLY after the pregnancy is known to have failed (missed abortion or fetal death) or after an incomplete abortion. These medicines end a living pregnancy (writer adaptation). MSF: 'Ultrasound is useful for confirming failed pregnancy or the presence of retained products of conception after incomplete abortion'; a pregnancy test helps when history and examination are inconclusive. Threatened abortion (pregnancy may continue): MSF advises reduced activity and looking for and treating infection (e.g. malaria, an STI) - not misoprostol. WHO Rec 10: 'there may be clinical reasons for using ultrasound scanning' case by case. Neither page requires a scan (vetter B 8b)"
   ],
   "seek_help": [
    "Very heavy bleeding (soaking pads), fever, foul discharge, severe pain, or fainting: get skilled help - evacuation (aspiration) may be needed (MSF ONC 2.1; writer adaptation).",
@@ -806,13 +833,19 @@
   "field_notes": [
    "Sources disagree on the sublingual dose (600 vs 800) -> Provisional; 800 vaginal agreed by both.",
    "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
-   "Vetter A 8b 2026-12-23: MSF re-opened: '600 micrograms sublingually or 800 micrograms vaginally (in the posterior fornix)', every 3 hours, 'max. 3 doses in total' - match. WHO Rec 31 re-opened: mifepristone 200 mg then 800 μg misoprostol by any route, interval at least 24 hours; or 800 μg misoprostol alone - match. WHO cut-off is '< 14 weeks' gestational age (Rec 36 alone says uterine size) - alternative label fixed. 600 vs 800 sublingual same use -> Provisional stands. pregnancy_only checked."
+   "Vetter A 8b 2026-12-23: MSF re-opened: '600 micrograms sublingually or 800 micrograms vaginally (in the posterior fornix)', every 3 hours, 'max. 3 doses in total' - match. WHO Rec 31 re-opened: mifepristone 200 mg then 800 μg misoprostol by any route, interval at least 24 hours; or 800 μg misoprostol alone - match. WHO cut-off is '< 14 weeks' gestational age (Rec 36 alone says uterine size) - alternative label fixed. 600 vs 800 sublingual same use -> Provisional stands. pregnancy_only checked.",
+   "Vetter B 8b 2026-12-23: added confirm_condition (vetter B design choice, lead may overturn): asks that failed pregnancy / incomplete abortion is confirmed before a dose is shown; keyword 'confirmed' or the entry id. pregnancy_only true - correct.",
+   "Vetter B 8b 2026-12-23: MSF re-opened: 600 ug sublingual or 800 ug vaginal, repeat every 3 hours if not started, up to 3 doses total - match. WHO Rec 31 (gestational age <14 weeks) 800 ug any route alone or 24 h after mifepristone 200 mg; footnote '>= 9 weeks repeat dosing ... more efficacious' and 'we do not provide a maximum number of doses' - both in Rec 31, match. 600 vs 800 sublingual disagreement kept -> Provisional."
   ],
   "id": "misoprostol_missed_abortion_before13wk",
   "name": "Misoprostol",
   "route": "sublingual or vaginal",
   "indication": "missed abortion before 13 weeks (pregnancy stopped but not expelled)",
-  "pregnancy_only": true
+  "pregnancy_only": true,
+  "confirm_condition": {
+   "keywords": [],
+   "question": "Has it been confirmed that this pregnancy has already failed (no living pregnancy: missed abortion or fetal death), or is this an incomplete abortion with tissue left after the pregnancy has passed? This medicine ends a living pregnancy. If the pregnancy may still be alive (bleeding but possibly continuing, threatened abortion), do NOT give it; get skilled help. If confirmed, call again with indication set to this entry id."
+  }
  },
  {
   "alternative_names": [
@@ -843,8 +876,9 @@
    "Ectopic pregnancy (pregnancy outside the womb) is a different diagnosis - pain on one side, fainting, shoulder-tip pain: misoprostol does not treat it; get help (writer adaptation; MSF lists ectopic in the differential diagnosis).",
    "MSF ONC 2.1 lists no misoprostol contraindications. Prior uterine incision (caesarean): WHO says providers 'decide the maximum number of doses of misoprostol'.",
    "Live misoprostol_pph (bleeding after birth) is a different use with different doses.",
-   "Uterine scars (MSF): watch closely for impending uterine rupture (constant severe pain, bleeding, baby parts felt under the skin - writer adaptation).",
-   "WHO Rec 32 footnote: the misoprostol dose 'should be reduced for IUFD beyond 28 weeks' (fetal death after 28 weeks is outside this entry) (vetter A addition)"
+   "Uterine scars (MSF): watch closely for impending uterine rupture - MSF lists heart rate, blood pressure, contractions and pain (vetter B read); constant severe pain, bleeding, baby parts felt under the skin are writer adaptation.",
+   "WHO Rec 32 footnote: the misoprostol dose 'should be reduced for IUFD beyond 28 weeks' (fetal death after 28 weeks is outside this entry) (vetter A addition)",
+   "ONLY after the pregnancy is known to have failed (missed abortion or fetal death) or after an incomplete abortion. These medicines end a living pregnancy (writer adaptation). MSF: 'Ultrasound is useful for confirming failed pregnancy or the presence of retained products of conception after incomplete abortion'; a pregnancy test helps when history and examination are inconclusive. Threatened abortion (pregnancy may continue): MSF advises reduced activity and looking for and treating infection (e.g. malaria, an STI) - not misoprostol. WHO Rec 10: 'there may be clinical reasons for using ultrasound scanning' case by case. Neither page requires a scan (vetter B 8b)"
   ],
   "seek_help": [
    "Very heavy bleeding (soaking pads), fever, foul discharge, severe pain, or fainting: get skilled help - evacuation (aspiration) may be needed (MSF ONC 2.1; writer adaptation).",
@@ -880,9 +914,9 @@
     "max_daily_mg": null,
     "max_daily_mg_per_kg": null,
     "duration": null,
-    "fixed_dose": "200 micrograms every 6 hours, after mifepristone 200 mg (MSF).",
+    "fixed_dose": "200 micrograms every 6 hours; MSF prefers the combined regimen after mifepristone 200 mg ('Preferably use the combined regimen mifepristone + misoprostol, as fewer numbers of misoprostol doses are required'); the reduced-dose bullet sits under the scar heading after both regimens and is not tied to one (MSF; corrected by vetter B from 'after mifepristone').",
     "source_url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/2-1-abortion-51416075.html",
-    "quote": "prefer the combined regimen, reduce misoprostol to '200 micrograms every 6 hours,' and monitor closely for impending rupture",
+    "quote": "Under 'In case of 2 or more previous uterine scars or grand multiparity or overdistention of the uterus': 'Preferably use the combined regimen mifepristone + misoprostol, as fewer numbers of misoprostol doses are required.' 'Reduce the dose of misoprostol to 200 micrograms every 6 hours.' (exact, vetter B)",
     "min_age_years": null,
     "max_age_years": null,
     "min_weight_kg": null,
@@ -893,13 +927,19 @@
   "field_notes": [
    "400 micrograms every 4-6 hours read on MSF and WHO -> Verified (dose). Scar reduction single-source (MSF), shown as an alternative.",
    "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
-   "Vetter A 8b 2026-12-23: MSF re-opened: mifepristone '200 mg single dose', 1 to 2 days later misoprostol '400 micrograms sublingually or intravaginally ... every 4 to 6 hours until labour starts', repeat next day if needed; misoprostol alone same; scars '200 micrograms every 6 hours' - match. WHO Rec 32 '≥ 14 to ≤ 28 weeks': 200 mg mifepristone, 1-2 days later 400 μg sublingually or vaginally every 4-6 hours - match. Verified stands. pregnancy_only checked."
+   "Vetter A 8b 2026-12-23: MSF re-opened: mifepristone '200 mg single dose', 1 to 2 days later misoprostol '400 micrograms sublingually or intravaginally ... every 4 to 6 hours until labour starts', repeat next day if needed; misoprostol alone same; scars '200 micrograms every 6 hours' - match. WHO Rec 32 '≥ 14 to ≤ 28 weeks': 200 mg mifepristone, 1-2 days later 400 μg sublingually or vaginally every 4-6 hours - match. Verified stands. pregnancy_only checked.",
+   "Vetter B 8b 2026-12-23: added confirm_condition (vetter B design choice, lead may overturn): asks that failed pregnancy / incomplete abortion is confirmed before a dose is shown; keyword 'confirmed' or the entry id. pregnancy_only true - correct.",
+   "Vetter B 8b 2026-12-23: MSF re-opened: mifepristone 200 mg then 1-2 days later 400 ug sublingual/vaginal every 4-6 h until labour, repeat next day; misoprostol alone same; scar precaution exact wording read - alternative wording corrected (not tied to the combined regimen). WHO Rec 32 (>=14 to <=28 weeks) 400 ug every 4-6 h, 1-2 days after mifepristone; 'reduced for IUFD beyond 28 weeks' - match. Verified stands (main dose two Tier 1)."
   ],
   "id": "misoprostol_missed_abortion_13to22wk",
   "name": "Misoprostol",
   "route": "sublingual or vaginal",
   "indication": "missed abortion or fetal death at 13 to 22 weeks",
-  "pregnancy_only": true
+  "pregnancy_only": true,
+  "confirm_condition": {
+   "keywords": [],
+   "question": "Has it been confirmed that this pregnancy has already failed (no living pregnancy: missed abortion or fetal death), or is this an incomplete abortion with tissue left after the pregnancy has passed? This medicine ends a living pregnancy. If the pregnancy may still be alive (bleeding but possibly continuing, threatened abortion), do NOT give it; get skilled help. If confirmed, call again with indication set to this entry id."
+  }
  },
  {
   "alternative_names": [
@@ -929,7 +969,8 @@
    "Ectopic pregnancy (pregnancy outside the womb) is a different diagnosis - pain on one side, fainting, shoulder-tip pain: misoprostol does not treat it; get help (writer adaptation; MSF lists ectopic in the differential diagnosis).",
    "MSF ONC 2.1 lists no misoprostol contraindications. Prior uterine incision (caesarean): WHO says providers 'decide the maximum number of doses of misoprostol'.",
    "Live misoprostol_pph (bleeding after birth) is a different use with different doses.",
-   "Misoprostol after mifepristone: misoprostol_missed_abortion_before13wk (WHO alternative 800 micrograms) or misoprostol_missed_abortion_13to22wk (400 micrograms every 4-6 hours)."
+   "Misoprostol after mifepristone: misoprostol_missed_abortion_before13wk (WHO alternative 800 micrograms) or misoprostol_missed_abortion_13to22wk (400 micrograms every 4-6 hours).",
+   "ONLY after the pregnancy is known to have failed (missed abortion or fetal death) or after an incomplete abortion. These medicines end a living pregnancy (writer adaptation). MSF: 'Ultrasound is useful for confirming failed pregnancy or the presence of retained products of conception after incomplete abortion'; a pregnancy test helps when history and examination are inconclusive. Threatened abortion (pregnancy may continue): MSF advises reduced activity and looking for and treating infection (e.g. malaria, an STI) - not misoprostol. WHO Rec 10: 'there may be clinical reasons for using ultrasound scanning' case by case. Neither page requires a scan (vetter B 8b)"
   ],
   "seek_help": [
    "Very heavy bleeding (soaking pads), fever, foul discharge, severe pain, or fainting: get skilled help - evacuation (aspiration) may be needed (MSF ONC 2.1; writer adaptation).",
@@ -960,13 +1001,19 @@
    "200 mg single dose read on MSF and WHO -> Verified.",
    "Mifepristone is not a controlled substance (writer knowledge; check EXCLUDED_TOPICS policy with owner if in doubt).",
    "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
-   "Vetter A 8b 2026-12-23: MSF (13-22 weeks) 'mifepristone 200 mg single dose' and WHO Rec 31/32 '200 mg mifepristone administered orally' - match. Intervals: WHO minimum 24 hours (Rec 31), 1-2 days (Rec 32, MSF) - match. Verified stands. pregnancy_only checked. Not a controlled substance."
+   "Vetter A 8b 2026-12-23: MSF (13-22 weeks) 'mifepristone 200 mg single dose' and WHO Rec 31/32 '200 mg mifepristone administered orally' - match. Intervals: WHO minimum 24 hours (Rec 31), 1-2 days (Rec 32, MSF) - match. Verified stands. pregnancy_only checked. Not a controlled substance.",
+   "Vetter B 8b 2026-12-23: added confirm_condition (vetter B design choice, lead may overturn): asks that failed pregnancy / incomplete abortion is confirmed before a dose is shown; keyword 'confirmed' or the entry id. pregnancy_only true - correct.",
+   "Vetter B 8b 2026-12-23: MSF '200 mg' single dose PO (13-22 weeks) and WHO Rec 31/32 '200 mg mifepristone administered orally' - match; intervals 24 h minimum (Rec 31) and 1-2 days (MSF, Rec 32) - match. Not a controlled substance. Verified stands."
   ],
   "id": "mifepristone_missed_abortion",
   "name": "Mifepristone",
   "route": "oral",
   "indication": "missed abortion or fetal death in the womb: before misoprostol",
-  "pregnancy_only": true
+  "pregnancy_only": true,
+  "confirm_condition": {
+   "keywords": [],
+   "question": "Has it been confirmed that this pregnancy has already failed (no living pregnancy: missed abortion or fetal death), or is this an incomplete abortion with tissue left after the pregnancy has passed? This medicine ends a living pregnancy. If the pregnancy may still be alive (bleeding but possibly continuing, threatened abortion), do NOT give it; get skilled help. If confirmed, call again with indication set to this entry id."
+  }
  },
  {
   "alternative_names": [
@@ -1000,7 +1047,8 @@
    "Not for children and adolescents under 18 (PIL, over-the-counter product); NHS: for children 'the doctor will use your child's weight or age to work out the right dose' (no dose printed - GAP for heavy periods in girls under 18).",
    "PIL: 'not for use in the elderly'; over 45 talk to a pharmacist or doctor first. Breastfeeding: ask a pharmacist or doctor (PIL).",
    "Live tranexamic acid entries (IV, bleeding after birth and trauma) are different uses.",
-   "'start with the period' is a writer adaptation (not on the opened pages)."
+   "'start with the period' is a writer adaptation (not on the opened pages).",
+   "NHS: 'Doses are usually lower for people with kidney problems' (the PIL says do not take with kidney problems). PIL: 'Do not take Evana Heavy Period Relief for more than 4 days during each of your periods.' NHS page 'Next review due: 9 March 2026' (overdue when read) (vetter B 8b)"
   ],
   "seek_help": [
    "Bleeding not reduced after 3 periods in a row, or no better or worse after 4 days (PIL).",
@@ -1032,7 +1080,8 @@
    "max_daily_mg 4000 and 1 g / 1.5 g are writer arithmetic from '8 tablets', '2 or 3 tablets' x 500 mg.",
    "min_age 18 from the PIL (over-the-counter limit).",
    "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
-   "Vetter A 8b 2026-12-23: PIL re-opened: 'two tablets taken 3 times a day', extra 2 tablets at night, 'Do not take more than 8 tablets per day', not more than 4 days per period, under 18 and pregnancy 'Do not', 'not for use in the elderly', over 45 talk first, 3 periods in a row - match; reduce to 2 twice a day and missing contraindications added. NHS re-opened: dose sentence sits under 'Dosage' for adults generally; heavy periods tied only to duration - disagreement relabelled. avoid_in_pregnancy checked. Dose single source for heavy periods (PIL) -> Provisional."
+   "Vetter A 8b 2026-12-23: PIL re-opened: 'two tablets taken 3 times a day', extra 2 tablets at night, 'Do not take more than 8 tablets per day', not more than 4 days per period, under 18 and pregnancy 'Do not', 'not for use in the elderly', over 45 talk first, 3 periods in a row - match; reduce to 2 twice a day and missing contraindications added. NHS re-opened: dose sentence sits under 'Dosage' for adults generally; heavy periods tied only to duration - disagreement relabelled. avoid_in_pregnancy checked. Dose single source for heavy periods (PIL) -> Provisional.",
+   "Vetter B 8b 2026-12-23: Evana PIL re-opened: 'two tablets taken 3 times a day ... for up to 4 days', 'extra 2 tablets at night', 'Do not take more than 8 tablets per day', reduce e.g. to 2 tablets twice a day, under 18, elderly, over 45, do-not-take list, pregnancy - match. NHS re-opened: dose sentences under 'Dosage' and 'Changes to your dose' are not tied to periods; only 'for 4 days for heavy periods' is - vetter A's relabel confirmed. Heavy-period dose single source (PIL) -> Provisional (open item resolved: stays Provisional). avoid_in_pregnancy true - correct."
   ],
   "id": "tranexamic_acid_heavy_periods",
   "name": "Tranexamic acid",
@@ -1065,18 +1114,19 @@
   "contraindications": [
    "Taking an irreversible MAOI antidepressant (e.g. iproniazid) (SmPC).",
    "Metoprolol used for heart failure (SmPC).",
-   "Pregnancy: mhGAP - avoid antidepressants in pregnancy if possible; if no response to psychosocial help, consider the lowest effective dose. SmPC: first-trimester heart defects about 2 in 100 vs 1 in 100; late pregnancy lung problem in the newborn (PPHN) about 5 per 1,000 vs 1 to 2 per 1,000; use only if needed.",
+   "Pregnancy: mhGAP 'Avoid antidepressants, if possible' (read by vetter B); 'if no response to psychosocial help, consider the lowest effective dose' was read by the drafter/vetter A only. SmPC 4.6: 'Fluoxetine should not be used during pregnancy unless the clinical condition of the woman requires treatment'. SmPC: first-trimester heart defects about 2 in 100 vs 1 in 100; late pregnancy lung problem in the newborn (PPHN) about 5 per 1,000 vs 1 to 2 per 1,000; use only if needed.",
    "Hypersensitivity to fluoxetine or an excipient (SmPC 4.3)."
   ],
   "warnings": [
    "Suicidal thoughts can increase early in treatment, especially under 25 (SmPC); check often in the first weeks and after dose changes. mhGAP: adolescents return weekly for the first 4 weeks.",
    "Do not stop suddenly (NHS; SmPC 'Abrupt discontinuation should be avoided'). Taper: over at least 1 to 2 weeks (SmPC); over a minimum of 4 weeks (mhGAP); 'gradually over several weeks or months' (NHS) - all shown; the longer taper is the cautious one.",
    "Bleeding risk with aspirin, NSAIDs (ibuprofen) or warfarin (mhGAP 'Avoid combination with warfarin'; SmPC). Low sodium (confusion, fits) can occur, more with diuretics (SmPC, mhGAP).",
-   "Seizures: caution with a history of seizures; avoid in unstable epilepsy (SmPC) [unverified: SmPC 4.4 epilepsy and serotonin wording not re-read by vetter A; mhGAP prints only 'caution' with seizures]. Serotonin syndrome (agitation, fever, stiffness, shaking) with other serotonergic medicines: stop and get help (SmPC).",
+   "Seizures (SmPC 4.4, read by vetter B): 'Fluoxetine should be avoided in patients with unstable seizure disorders/epilepsy'; 'patients with controlled epilepsy should be carefully monitored'; 'Treatment should be discontinued in any patient who develops seizures or where there is an increase in seizure frequency.' mhGAP: 'Caution in persons with history of seizure.' Serotonin syndrome or NMS-like events: 'treatment with fluoxetine should be discontinued' and 'supportive symptomatic treatment should be initiated' (SmPC); the symptom list (agitation, fever, stiffness, shaking) is writer adaptation.",
    "Breastfeeding: mhGAP 'avoid long acting antidepressant medication such as fluoxetine'; SmPC: consider stopping breastfeeding or use the lowest effective dose.",
-   "Tamoxifen: avoid taking together whenever possible (SmPC) [unverified: SmPC 4.5 not re-read by vetter A]. mhGAP: use with caution with tamoxifen, codeine and tramadol (fluoxetine reduces their effect); may raise levels of tricyclics, antipsychotics and beta-blockers.",
+   "Tamoxifen (SmPC, read by vetter B): 'fluoxetine should whenever possible be avoided during tamoxifen treatment' (4.4); 4.5 same. mhGAP: use with caution with tamoxifen, codeine and tramadol (fluoxetine reduces their effect); may raise levels of tricyclics, antipsychotics and beta-blockers.",
    "Takes a few weeks to work (NHS). Live amitriptyline_depression is another medicine for the same illness.",
-   "Liver disease: lower or less frequent dose, e.g. 20 mg every second day (SmPC)."
+   "Liver disease: lower or less frequent dose, e.g. 20 mg every second day (SmPC).",
+   "SmPC 4.5 'combinations requiring caution' (closer monitoring): lithium, tramadol, triptans, tryptophan, buprenorphine, selegiline, St John's Wort; linezolid and methylene blue carry serotonin syndrome risk. Oral anticoagulants: monitoring and more frequent INR checks. Diabetes: 'Hypoglycaemia has occurred during therapy with fluoxetine' and hyperglycaemia after stopping - insulin or tablet doses may need adjusting. Low sodium risk higher with diuretics, desmopressin, carbamazepine, oxcarbazepine (vetter B 8b)"
   ],
   "seek_help": [
    "Thoughts of suicide or self-harm, or a plan: urgent help; do not leave the person alone (writer adaptation; see mental health cards).",
@@ -1135,7 +1185,8 @@
    "SmPC read was a fetch-tool paraphrase; vetters re-open.",
    "avoid_in_pregnancy set because mhGAP says avoid antidepressants in pregnancy if possible.",
    "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
-   "Vetter A 8b 2026-12-23: SmPC re-opened twice (exact fragments): 'The recommended dose is 20 mg daily'; 'Dosage should be reviewed and adjusted if necessary within 3 to 4 weeks of initiation of therapy'; maximum 60 mg; 'at least 6 months'; elderly 'the daily dose should generally not exceed 40mg', max 60; liver 20 mg every second day; under 25 suicidality; 4.3 and 4.6 figures - match. The fetch tool refused full verbatim text (125-character limit); fragments only. mhGAP Table 1 re-read (paraphrase): adult 10 mg one week, 20 mg, 40 mg at 6 weeks, max 80; elderly max 40 - match. NHS: no mg doses; raise after 3 or 4 weeks; 'several months, or longer' - match. avoid_in_pregnancy checked. Provisional."
+   "Vetter A 8b 2026-12-23: SmPC re-opened twice (exact fragments): 'The recommended dose is 20 mg daily'; 'Dosage should be reviewed and adjusted if necessary within 3 to 4 weeks of initiation of therapy'; maximum 60 mg; 'at least 6 months'; elderly 'the daily dose should generally not exceed 40mg', max 60; liver 20 mg every second day; under 25 suicidality; 4.3 and 4.6 figures - match. The fetch tool refused full verbatim text (125-character limit); fragments only. mhGAP Table 1 re-read (paraphrase): adult 10 mg one week, 20 mg, 40 mg at 6 weeks, max 80; elderly max 40 - match. NHS: no mg doses; raise after 3 or 4 weeks; 'several months, or longer' - match. avoid_in_pregnancy checked. Provisional.",
+   "Vetter B 8b 2026-12-23: SmPC re-opened twice: 4.2 doses (adult 20 mg, max 60; 8+ start 10 mg, 'After one to two weeks, the dose may be increased to 20 mg/day', 'greater than 20 mg is minimal', 9 weeks; elderly 'generally not exceed 40mg', max 60; hepatic 20 mg every second day; taper at least 1-2 weeks), 4.3, 4.4 seizures/tamoxifen/suicidality 'less than 25 years old', 4.5, 4.6 ('2/100' vs '1/100'; PPHN '5 cases per 1000' vs '1 to 2') - match; vetter A's [unverified] marks resolved. mhGAP re-opened: adult, elderly, adolescent lines, 'ADOLESCENTS 12 YEARS OF AGE OR OLDER', cautions, interactions, breastfeeding, 9-12 months, 4-week taper, weekly review - match. NHS fluoxetine page NOT re-opened by vetter B (fetch budget); its claims carry no numbers except '3 or 4 weeks' and rest on drafter + vetter A reads. avoid_in_pregnancy true - correct. Provisional (SmPC vs mhGAP disagree on start/maximum)."
   ],
   "id": "fluoxetine_depression_adult",
   "name": "Fluoxetine",
@@ -1168,19 +1219,20 @@
   "contraindications": [
    "Taking an irreversible MAOI antidepressant (e.g. iproniazid) (SmPC).",
    "Metoprolol used for heart failure (SmPC).",
-   "Pregnancy: mhGAP - avoid antidepressants in pregnancy if possible; if no response to psychosocial help, consider the lowest effective dose. SmPC: first-trimester heart defects about 2 in 100 vs 1 in 100; late pregnancy lung problem in the newborn (PPHN) about 5 per 1,000 vs 1 to 2 per 1,000; use only if needed.",
+   "Pregnancy: mhGAP 'Avoid antidepressants, if possible' (read by vetter B); 'if no response to psychosocial help, consider the lowest effective dose' was read by the drafter/vetter A only. SmPC 4.6: 'Fluoxetine should not be used during pregnancy unless the clinical condition of the woman requires treatment'. SmPC: first-trimester heart defects about 2 in 100 vs 1 in 100; late pregnancy lung problem in the newborn (PPHN) about 5 per 1,000 vs 1 to 2 per 1,000; use only if needed.",
    "Hypersensitivity to fluoxetine or an excipient (SmPC 4.3)."
   ],
   "warnings": [
    "Suicidal thoughts can increase early in treatment, especially under 25 (SmPC); check often in the first weeks and after dose changes. mhGAP: adolescents return weekly for the first 4 weeks.",
    "Do not stop suddenly (NHS; SmPC 'Abrupt discontinuation should be avoided'). Taper: over at least 1 to 2 weeks (SmPC); over a minimum of 4 weeks (mhGAP); 'gradually over several weeks or months' (NHS) - all shown; the longer taper is the cautious one.",
    "Bleeding risk with aspirin, NSAIDs (ibuprofen) or warfarin (mhGAP 'Avoid combination with warfarin'; SmPC). Low sodium (confusion, fits) can occur, more with diuretics (SmPC, mhGAP).",
-   "Seizures: caution with a history of seizures; avoid in unstable epilepsy (SmPC) [unverified: SmPC 4.4 epilepsy and serotonin wording not re-read by vetter A; mhGAP prints only 'caution' with seizures]. Serotonin syndrome (agitation, fever, stiffness, shaking) with other serotonergic medicines: stop and get help (SmPC).",
+   "Seizures (SmPC 4.4, read by vetter B): 'Fluoxetine should be avoided in patients with unstable seizure disorders/epilepsy'; 'patients with controlled epilepsy should be carefully monitored'; 'Treatment should be discontinued in any patient who develops seizures or where there is an increase in seizure frequency.' mhGAP: 'Caution in persons with history of seizure.' Serotonin syndrome or NMS-like events: 'treatment with fluoxetine should be discontinued' and 'supportive symptomatic treatment should be initiated' (SmPC); the symptom list (agitation, fever, stiffness, shaking) is writer adaptation.",
    "Breastfeeding: mhGAP 'avoid long acting antidepressant medication such as fluoxetine'; SmPC: consider stopping breastfeeding or use the lowest effective dose.",
-   "Tamoxifen: avoid taking together whenever possible (SmPC) [unverified: SmPC 4.5 not re-read by vetter A]. mhGAP: use with caution with tamoxifen, codeine and tramadol (fluoxetine reduces their effect); may raise levels of tricyclics, antipsychotics and beta-blockers.",
+   "Tamoxifen (SmPC, read by vetter B): 'fluoxetine should whenever possible be avoided during tamoxifen treatment' (4.4); 4.5 same. mhGAP: use with caution with tamoxifen, codeine and tramadol (fluoxetine reduces their effect); may raise levels of tricyclics, antipsychotics and beta-blockers.",
    "Takes a few weeks to work (NHS). Live amitriptyline_depression is another medicine for the same illness.",
    "SmPC: children and adolescents only for moderate to severe depression and under specialist supervision; mhGAP: consider fluoxetine in adolescents if symptoms persist or worsen after psychosocial help.",
-   "SmPC: 'If no clinical benefit is achieved within 9 weeks, treatment should be reconsidered.' mhGAP: no fluoxetine dose for children under 12 on the pages read; depression in children is in the CMH module (not opened) - GAP for 8-11 beyond the SmPC (vetter A addition)"
+   "SmPC: 'If no clinical benefit is achieved within 9 weeks, treatment should be reconsidered.' mhGAP: no fluoxetine dose for children under 12 on the pages read; depression in children is in the CMH module (not opened) - GAP for 8-11 beyond the SmPC (vetter A addition)",
+   "SmPC 4.5 'combinations requiring caution' (closer monitoring): lithium, tramadol, triptans, tryptophan, buprenorphine, selegiline, St John's Wort; linezolid and methylene blue carry serotonin syndrome risk. Oral anticoagulants: monitoring and more frequent INR checks. Diabetes: 'Hypoglycaemia has occurred during therapy with fluoxetine' and hyperglycaemia after stopping - insulin or tablet doses may need adjusting. Low sodium risk higher with diuretics, desmopressin, carbamazepine, oxcarbazepine (vetter B 8b)"
   ],
   "seek_help": [
    "Thoughts of suicide or self-harm, or a plan: urgent help; do not leave the person alone (writer adaptation; see mental health cards).",
@@ -1237,7 +1289,8 @@
    "Start 10 mg agreed; step-up and maximum differ -> Provisional.",
    "min_age 8 from SmPC; mhGAP alternative 12-17: lower edge from mhGAP 'adolescents 12 years of age or older' (vetter A read); upper edge 17.99 writer choice.",
    "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
-   "Vetter A 8b 2026-12-23: SmPC: 'The starting dose is 10 mg.' 'After one to two weeks, the dose may be increased to 20 mg/day.' 'Clinical trial experience with daily doses greater than 20 mg is minimal' - match. mhGAP heading 'adolescents 12 years of age or older' - the 12-17 alternative band is now sourced, not a writer choice. max_daily_mg 20 is a writer choice from 'experience ... minimal' (no SmPC maximum printed for children). avoid_in_pregnancy checked. Provisional."
+   "Vetter A 8b 2026-12-23: SmPC: 'The starting dose is 10 mg.' 'After one to two weeks, the dose may be increased to 20 mg/day.' 'Clinical trial experience with daily doses greater than 20 mg is minimal' - match. mhGAP heading 'adolescents 12 years of age or older' - the 12-17 alternative band is now sourced, not a writer choice. max_daily_mg 20 is a writer choice from 'experience ... minimal' (no SmPC maximum printed for children). avoid_in_pregnancy checked. Provisional.",
+   "Vetter B 8b 2026-12-23: SmPC re-opened twice: 4.2 doses (adult 20 mg, max 60; 8+ start 10 mg, 'After one to two weeks, the dose may be increased to 20 mg/day', 'greater than 20 mg is minimal', 9 weeks; elderly 'generally not exceed 40mg', max 60; hepatic 20 mg every second day; taper at least 1-2 weeks), 4.3, 4.4 seizures/tamoxifen/suicidality 'less than 25 years old', 4.5, 4.6 ('2/100' vs '1/100'; PPHN '5 cases per 1000' vs '1 to 2') - match; vetter A's [unverified] marks resolved. mhGAP re-opened: adult, elderly, adolescent lines, 'ADOLESCENTS 12 YEARS OF AGE OR OLDER', cautions, interactions, breastfeeding, 9-12 months, 4-week taper, weekly review - match. NHS fluoxetine page NOT re-opened by vetter B (fetch budget); its claims carry no numbers except '3 or 4 weeks' and rest on drafter + vetter A reads. avoid_in_pregnancy true - correct. Provisional (SmPC vs mhGAP disagree on start/maximum)."
   ],
   "id": "fluoxetine_depression_adolescent",
   "name": "Fluoxetine",
@@ -1280,7 +1333,8 @@
    "NHS Highland: 'Nicorette Invisipatch is recommended for pregnant women and those who suffer sleep disturbance with the 24-hour patch.'",
    "Varenicline and bupropion 'should not be offered to pregnant or breastfeeding women' (DBTH); not in this table.",
    "Exactly 10 cigarettes a day falls between the DBTH rows ('>10' and '<10') - GAP.",
-   "Pregnant, after birth or breastfeeding: DBTH uses the 16-hour patch instead - see nicotine_patch_16h_pregnancy. DBTH: apply '1 daily in the morning' (vetter A addition)"
+   "Pregnant, after birth or breastfeeding: DBTH uses the 16-hour patch instead - see nicotine_patch_16h_pregnancy. DBTH: apply '1 daily in the morning' (vetter A addition)",
+   "CHILDREN: keep all nicotine products (patches, used patches, lozenges, spray, gum) away from children - nicotine is a poison for children, worse for small children; if a child is exposed even briefly, call a provider or poison control right away (MedlinePlus, paraphrase). Folding used patches sticky sides together before disposal and poisoning signs: not on any opened page (GAP) (vetter B 8b)"
   ],
   "seek_help": [
    "Chest pain, fast or irregular heartbeat, or severe nausea and dizziness on NRT: stop and get help (writer adaptation)."
@@ -1299,6 +1353,13 @@
     "quote": "Patch 24-hour '7mg/24 hours, 14mg/24 hours, 21mg/24 hours'; 16-hour (Nicorette Invisipatch) '10mg/16 hours, 15mg/16 hours, 25mg/16 hours'; lozenge 1mg, 2mg; mini lozenge 2mg, 4mg; gum 2mg, 4mg; inhalator '15mg/cartridge'; mouth spray '1mg/metered dose'; nasal spray '500 micrograms/metered spray'. 'Nicorette Invisipatch® is recommended for pregnant women and those who suffer sleep disturbance with the 24-hour patch.' 'Sprays are fast-acting and may be particularly targeted for heavy smokers.' No doses or durations printed (points to BNF). [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-23"
+   },
+   {
+    "source": "MedlinePlus (US National Library of Medicine), medical encyclopedia article 007438 on nicotine replacement therapy",
+    "url": "https://medlineplus.gov/ency/article/007438.htm",
+    "quote": "Lists gum, inhalers, lozenges, nasal spray and skin patch. Keep all nicotine products away from children: nicotine is a poison for children, a greater concern for small children; if a child is exposed to a nicotine replacement product, even briefly, call the provider or a poison control center right away. No poisoning symptoms and nothing on used-patch disposal on this page. [fetch-tool paraphrase, vetter B; stored copy 2026-12-01]",
+    "tier": 1,
+    "date": "2026-12-23"
    }
   ],
   "disagreements": [],
@@ -1308,7 +1369,8 @@
    "Doses from DBTH only (NHS Highland prints strengths, no doses) -> Provisional.",
    "Total-duration ranges are writer arithmetic from the DBTH step-down weeks.",
    "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
-   "Vetter A 8b 2026-12-23: DBTH re-opened: scope 'For adults (≥ 18 years old)'; doses match the draft. NHS Highland re-opened: strengths match. Single dose source -> Provisional. No pregnancy flag needed (DBTH/Highland use NRT in pregnancy; 16-hour patch preferred)."
+   "Vetter A 8b 2026-12-23: DBTH re-opened: scope 'For adults (≥ 18 years old)'; doses match the draft. NHS Highland re-opened: strengths match. Single dose source -> Provisional. No pregnancy flag needed (DBTH/Highland use NRT in pregnancy; 16-hour patch preferred).",
+   "Vetter B 8b 2026-12-23: DBTH re-opened: patch, 16-h patch, lozenge and spray rows and thresholds - match ('1 daily in the morning'; no version number; approved D&TC Nov 2025, review due Nov 2028). NHS Highland re-opened: strengths - match. MedlinePlus NRT article opened for the child-poisoning warning (Tier 1, approved domain). Provisional (DBTH single source for doses)."
   ],
   "id": "nicotine_patch_24h_adult",
   "name": "Nicotine",
@@ -1348,7 +1410,8 @@
    "Patches '+/- lozenges first-line' (DBTH): a patch plus a short-acting product when urges come is the usual plan.",
    "Under 18s, heart disease and gum/nasal spray are not addressed on the opened DBTH guideline (GAP).",
    "NHS Highland: 'Nicorette Invisipatch is recommended for pregnant women and those who suffer sleep disturbance with the 24-hour patch.'",
-   "Varenicline and bupropion 'should not be offered to pregnant or breastfeeding women' (DBTH); not in this table."
+   "Varenicline and bupropion 'should not be offered to pregnant or breastfeeding women' (DBTH); not in this table.",
+   "CHILDREN: keep all nicotine products (patches, used patches, lozenges, spray, gum) away from children - nicotine is a poison for children, worse for small children; if a child is exposed even briefly, call a provider or poison control right away (MedlinePlus, paraphrase). Folding used patches sticky sides together before disposal and poisoning signs: not on any opened page (GAP) (vetter B 8b)"
   ],
   "seek_help": [
    "Chest pain, fast or irregular heartbeat, or severe nausea and dizziness on NRT: stop and get help (writer adaptation)."
@@ -1367,6 +1430,13 @@
     "quote": "Patch 24-hour '7mg/24 hours, 14mg/24 hours, 21mg/24 hours'; 16-hour (Nicorette Invisipatch) '10mg/16 hours, 15mg/16 hours, 25mg/16 hours'; lozenge 1mg, 2mg; mini lozenge 2mg, 4mg; gum 2mg, 4mg; inhalator '15mg/cartridge'; mouth spray '1mg/metered dose'; nasal spray '500 micrograms/metered spray'. 'Nicorette Invisipatch® is recommended for pregnant women and those who suffer sleep disturbance with the 24-hour patch.' 'Sprays are fast-acting and may be particularly targeted for heavy smokers.' No doses or durations printed (points to BNF). [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-23"
+   },
+   {
+    "source": "MedlinePlus (US National Library of Medicine), medical encyclopedia article 007438 on nicotine replacement therapy",
+    "url": "https://medlineplus.gov/ency/article/007438.htm",
+    "quote": "Lists gum, inhalers, lozenges, nasal spray and skin patch. Keep all nicotine products away from children: nicotine is a poison for children, a greater concern for small children; if a child is exposed to a nicotine replacement product, even briefly, call the provider or a poison control center right away. No poisoning symptoms and nothing on used-patch disposal on this page. [fetch-tool paraphrase, vetter B; stored copy 2026-12-01]",
+    "tier": 1,
+    "date": "2026-12-23"
    }
   ],
   "disagreements": [],
@@ -1376,7 +1446,8 @@
    "Doses from DBTH only -> Provisional. NHS Highland agrees the 16-hour patch is the one for pregnancy (no dose).",
    "Not pregnancy_only: DBTH also uses it after birth and while breastfeeding (writer choice). min_age 18 because DBTH is adult-scoped (writer choice).",
    "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
-   "Vetter A 8b 2026-12-23: DBTH re-opened: scope 'For adults (≥ 18 years old)'; doses match the draft. NHS Highland re-opened: strengths match. Single dose source -> Provisional. No pregnancy flag needed (DBTH/Highland use NRT in pregnancy; 16-hour patch preferred)."
+   "Vetter A 8b 2026-12-23: DBTH re-opened: scope 'For adults (≥ 18 years old)'; doses match the draft. NHS Highland re-opened: strengths match. Single dose source -> Provisional. No pregnancy flag needed (DBTH/Highland use NRT in pregnancy; 16-hour patch preferred).",
+   "Vetter B 8b 2026-12-23: DBTH re-opened: patch, 16-h patch, lozenge and spray rows and thresholds - match ('1 daily in the morning'; no version number; approved D&TC Nov 2025, review due Nov 2028). NHS Highland re-opened: strengths - match. MedlinePlus NRT article opened for the child-poisoning warning (Tier 1, approved domain). Provisional (DBTH single source for doses)."
   ],
   "id": "nicotine_patch_16h_pregnancy",
   "name": "Nicotine",
@@ -1420,7 +1491,8 @@
    "NHS Highland: 'Nicorette Invisipatch is recommended for pregnant women and those who suffer sleep disturbance with the 24-hour patch.'",
    "Varenicline and bupropion 'should not be offered to pregnant or breastfeeding women' (DBTH); not in this table.",
    "Pregnancy: DBTH pregnancy section read only for patches (GAP for lozenges in pregnancy).",
-   "Exactly 20 cigarettes a day falls between the DBTH lozenge rows ('fewer than 20' -> 2 mg; 'more than 20' -> 4 mg) - GAP. DBTH product named 'Nicotine Mint 2mg/4mg' (vetter A addition)"
+   "Exactly 20 cigarettes a day falls between the DBTH lozenge rows ('fewer than 20' -> 2 mg; 'more than 20' -> 4 mg) - GAP. DBTH product named 'Nicotine Mint 2mg/4mg' (vetter A addition)",
+   "CHILDREN: keep all nicotine products (patches, used patches, lozenges, spray, gum) away from children - nicotine is a poison for children, worse for small children; if a child is exposed even briefly, call a provider or poison control right away (MedlinePlus, paraphrase). Folding used patches sticky sides together before disposal and poisoning signs: not on any opened page (GAP) (vetter B 8b)"
   ],
   "seek_help": [
    "Chest pain, fast or irregular heartbeat, or severe nausea and dizziness on NRT: stop and get help (writer adaptation)."
@@ -1439,6 +1511,13 @@
     "quote": "Patch 24-hour '7mg/24 hours, 14mg/24 hours, 21mg/24 hours'; 16-hour (Nicorette Invisipatch) '10mg/16 hours, 15mg/16 hours, 25mg/16 hours'; lozenge 1mg, 2mg; mini lozenge 2mg, 4mg; gum 2mg, 4mg; inhalator '15mg/cartridge'; mouth spray '1mg/metered dose'; nasal spray '500 micrograms/metered spray'. 'Nicorette Invisipatch® is recommended for pregnant women and those who suffer sleep disturbance with the 24-hour patch.' 'Sprays are fast-acting and may be particularly targeted for heavy smokers.' No doses or durations printed (points to BNF). [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-23"
+   },
+   {
+    "source": "MedlinePlus (US National Library of Medicine), medical encyclopedia article 007438 on nicotine replacement therapy",
+    "url": "https://medlineplus.gov/ency/article/007438.htm",
+    "quote": "Lists gum, inhalers, lozenges, nasal spray and skin patch. Keep all nicotine products away from children: nicotine is a poison for children, a greater concern for small children; if a child is exposed to a nicotine replacement product, even briefly, call the provider or a poison control center right away. No poisoning symptoms and nothing on used-patch disposal on this page. [fetch-tool paraphrase, vetter B; stored copy 2026-12-01]",
+    "tier": 1,
+    "date": "2026-12-23"
    }
   ],
   "disagreements": [],
@@ -1447,7 +1526,8 @@
   "field_notes": [
    "Single source for the dose (DBTH) -> Provisional.",
    "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
-   "Vetter A 8b 2026-12-23: DBTH re-opened: scope 'For adults (≥ 18 years old)'; doses match the draft. NHS Highland re-opened: strengths match. Single dose source -> Provisional. No pregnancy flag needed (DBTH/Highland use NRT in pregnancy; 16-hour patch preferred)."
+   "Vetter A 8b 2026-12-23: DBTH re-opened: scope 'For adults (≥ 18 years old)'; doses match the draft. NHS Highland re-opened: strengths match. Single dose source -> Provisional. No pregnancy flag needed (DBTH/Highland use NRT in pregnancy; 16-hour patch preferred).",
+   "Vetter B 8b 2026-12-23: DBTH re-opened: patch, 16-h patch, lozenge and spray rows and thresholds - match ('1 daily in the morning'; no version number; approved D&TC Nov 2025, review due Nov 2028). NHS Highland re-opened: strengths - match. MedlinePlus NRT article opened for the child-poisoning warning (Tier 1, approved domain). Provisional (DBTH single source for doses)."
   ],
   "id": "nicotine_lozenge_adult",
   "name": "Nicotine",
@@ -1489,8 +1569,9 @@
    "NHS Highland: 'Nicorette Invisipatch is recommended for pregnant women and those who suffer sleep disturbance with the 24-hour patch.'",
    "Varenicline and bupropion 'should not be offered to pregnant or breastfeeding women' (DBTH); not in this table.",
    "DBTH: short-acting products other than lozenges need specialist (TobTA) advice or patient preference.",
-   "'Sprays are fast-acting and may be particularly targeted for heavy smokers' (NHS Highland) [unverified: in vetter A's read this sentence sits with the nasal spray (500 micrograms per spray) row, so it may not refer to the mouth spray].",
-   "NHS Highland also lists (strengths only, no doses): nasal spray 500 micrograms per spray, gum 2 mg and 4 mg, inhalator 15 mg cartridge, sublingual tablet 2 mg - not drafted (vetter A addition)"
+   "NHS Highland's sentence 'Sprays are fast-acting and may be particularly targeted for heavy smokers' sits under the NASAL spray heading ('Dosage:'), not under the oromucosal (mouth) spray, which has no dosage note - it does not describe this product (resolved by vetter B).",
+   "NHS Highland also lists (strengths only, no doses): nasal spray 500 micrograms per spray, gum 2 mg and 4 mg, inhalator 15 mg cartridge, sublingual tablet 2 mg - not drafted (vetter A addition)",
+   "CHILDREN: keep all nicotine products (patches, used patches, lozenges, spray, gum) away from children - nicotine is a poison for children, worse for small children; if a child is exposed even briefly, call a provider or poison control right away (MedlinePlus, paraphrase). Folding used patches sticky sides together before disposal and poisoning signs: not on any opened page (GAP) (vetter B 8b)"
   ],
   "seek_help": [
    "Chest pain, fast or irregular heartbeat, or severe nausea and dizziness on NRT: stop and get help (writer adaptation)."
@@ -1509,6 +1590,13 @@
     "quote": "Patch 24-hour '7mg/24 hours, 14mg/24 hours, 21mg/24 hours'; 16-hour (Nicorette Invisipatch) '10mg/16 hours, 15mg/16 hours, 25mg/16 hours'; lozenge 1mg, 2mg; mini lozenge 2mg, 4mg; gum 2mg, 4mg; inhalator '15mg/cartridge'; mouth spray '1mg/metered dose'; nasal spray '500 micrograms/metered spray'. 'Nicorette Invisipatch® is recommended for pregnant women and those who suffer sleep disturbance with the 24-hour patch.' 'Sprays are fast-acting and may be particularly targeted for heavy smokers.' No doses or durations printed (points to BNF). [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
     "tier": 1,
     "date": "2026-12-23"
+   },
+   {
+    "source": "MedlinePlus (US National Library of Medicine), medical encyclopedia article 007438 on nicotine replacement therapy",
+    "url": "https://medlineplus.gov/ency/article/007438.htm",
+    "quote": "Lists gum, inhalers, lozenges, nasal spray and skin patch. Keep all nicotine products away from children: nicotine is a poison for children, a greater concern for small children; if a child is exposed to a nicotine replacement product, even briefly, call the provider or a poison control center right away. No poisoning symptoms and nothing on used-patch disposal on this page. [fetch-tool paraphrase, vetter B; stored copy 2026-12-01]",
+    "tier": 1,
+    "date": "2026-12-23"
    }
   ],
   "disagreements": [],
@@ -1518,7 +1606,8 @@
    "Single source for the dose (DBTH) -> Provisional.",
    "max_daily_mg 64 is writer arithmetic (64 sprays x 1 mg).",
    "Drafter round 8b 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
-   "Vetter A 8b 2026-12-23: DBTH re-opened: scope 'For adults (≥ 18 years old)'; doses match the draft. NHS Highland re-opened: strengths match. Single dose source -> Provisional. No pregnancy flag needed (DBTH/Highland use NRT in pregnancy; 16-hour patch preferred)."
+   "Vetter A 8b 2026-12-23: DBTH re-opened: scope 'For adults (≥ 18 years old)'; doses match the draft. NHS Highland re-opened: strengths match. Single dose source -> Provisional. No pregnancy flag needed (DBTH/Highland use NRT in pregnancy; 16-hour patch preferred).",
+   "Vetter B 8b 2026-12-23: DBTH re-opened: patch, 16-h patch, lozenge and spray rows and thresholds - match ('1 daily in the morning'; no version number; approved D&TC Nov 2025, review due Nov 2028). NHS Highland re-opened: strengths - match. MedlinePlus NRT article opened for the child-poisoning warning (Tier 1, approved domain). Provisional (DBTH single source for doses)."
   ],
   "id": "nicotine_mouth_spray_adult",
   "name": "Nicotine",
