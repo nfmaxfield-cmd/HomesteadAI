@@ -1,5 +1,5 @@
 {
- "title": "Proposed patch to live tools/data/drug_doses.json from round 9 writer (2026-12-23). NOT applied. Apply only after both round 9 vets.",
+ "title": "Proposed patch to live tools/data/drug_doses.json from round 9 writer (2026-12-23). NOT applied. Apply only after both round 9 vets. Vetter A round 9 (2026-12-23) added patches 2-3 (ciprofloxacin_cholera, ciprofloxacin_cholera_adult spacing warning) ; patch 1 (iron) sources were NOT re-opened by vetter A (fetch budget) - vetter B re-open MSF ferrous salts and Fersamal.",
  "how_to_apply": "Find the live entry by id; append each list item to the named list field; for 'set' replace the field value. Do not remove anything.",
  "reason": "Card H533/H536 first vetter: iron_anaemia_adult lacks the antacid spacing warning that iron_anaemia_6to11 and iron_folic_acid_pregnancy carry. Both sources of iron_anaemia_adult were re-opened today.",
  "patches": [
@@ -13,6 +13,46 @@
     ],
     "field_notes": [
      "Writer round 9 2026-12-23: spacing warnings added from the entry's own two sources, re-opened today. MSF ferrous salts page (stored copy dated 2026-10-25), exact fragments: 'Do not give simultaneously with doxycycline, ciprofloxacin, dolutegravir, antacids' / '(aluminium hydroxide or magnesium, etc.), levodopa or zinc sulfate' / 'Administer each drug at least 2 hours apart.' / 'To reduce gastrointestinal disturbances, take during meals and gradually increase dosage.' Fersamal 140mg/5ml SmPC rev. 23/07/2026, 4.5 exact fragments as quoted in the warning. Fersamal does not name antacids as a class; it names calcium salts and magnesium trisilicate. No numbers other than the 2 hours were added."
+    ]
+   }
+  },
+  {
+   "id": "ciprofloxacin_cholera",
+   "append": {
+    "warnings": [
+     "Take ciprofloxacin 2 hours before or 4 hours after antacids (aluminium or magnesium hydroxide, etc.); give iron salts, calcium and zinc sulfate 2 hours apart (MSF Essential drugs: 'take ciprofloxacin 2 hours before or 4 hours after antacids;' 'iron salts, calcium, zinc sulfate: take 2 hours apart.'). Drink a lot of liquid during treatment (risk of crystalluria) (MSF)."
+    ],
+    "sources": [
+     {
+      "source": "MSF Essential drugs, Ciprofloxacin oral (last updated September 2023)",
+      "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/ciprofloxacin-oral-16683360.html",
+      "quote": "'antacids (aluminium or magnesium hydroxide, etc.): take ciprofloxacin 2 hours before or 4 hours after antacids;' 'iron salts, calcium, zinc sulfate: take 2 hours apart.' 'Drink a lot of liquid during treatment (risk of crystalluria).' 'Pregnancy: reserved for severe infections, when there is no therapeutic alternative.' 'Breast-feeding: no contra-indication' [vetter A round 9 fetch-tool excerpt, short quotes]",
+      "tier": 1,
+      "date": "2026-12-23"
+     }
+    ],
+    "field_notes": [
+     "Vetter A round 9 2026-12-23: spacing warning added from the MSF Essential drugs ciprofloxacin oral page, the same source the other live ciprofloxacin entries use for this warning (re-opened today; URL as recorded on ciprofloxacin_shigellosis). The page is added to sources as a caution-only source; the cholera dose is not changed."
+    ]
+   }
+  },
+  {
+   "id": "ciprofloxacin_cholera_adult",
+   "append": {
+    "warnings": [
+     "Take ciprofloxacin 2 hours before or 4 hours after antacids (aluminium or magnesium hydroxide, etc.); give iron salts, calcium and zinc sulfate 2 hours apart (MSF Essential drugs: 'take ciprofloxacin 2 hours before or 4 hours after antacids;' 'iron salts, calcium, zinc sulfate: take 2 hours apart.'). Drink a lot of liquid during treatment (risk of crystalluria) (MSF)."
+    ],
+    "sources": [
+     {
+      "source": "MSF Essential drugs, Ciprofloxacin oral (last updated September 2023)",
+      "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/ciprofloxacin-oral-16683360.html",
+      "quote": "'antacids (aluminium or magnesium hydroxide, etc.): take ciprofloxacin 2 hours before or 4 hours after antacids;' 'iron salts, calcium, zinc sulfate: take 2 hours apart.' 'Drink a lot of liquid during treatment (risk of crystalluria).' 'Pregnancy: reserved for severe infections, when there is no therapeutic alternative.' 'Breast-feeding: no contra-indication' [vetter A round 9 fetch-tool excerpt, short quotes]",
+      "tier": 1,
+      "date": "2026-12-23"
+     }
+    ],
+    "field_notes": [
+     "Vetter A round 9 2026-12-23: spacing warning added from the MSF Essential drugs ciprofloxacin oral page, the same source the other live ciprofloxacin entries use for this warning (re-opened today; URL as recorded on ciprofloxacin_shigellosis). The page is added to sources as a caution-only source; the cholera dose is not changed."
     ]
    }
   }
