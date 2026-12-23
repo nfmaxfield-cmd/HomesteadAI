@@ -90,6 +90,24 @@ def load_dose_ids(root):
     return {e["id"] for e in entries if isinstance(e, dict) and "id" in e}
 
 
+_PREG_ONLY = None
+
+
+def pregnancy_only_ids(root=None):
+    """Ids whose entries carry pregnancy_only (the calculator refuses them unless pregnant=True)."""
+    global _PREG_ONLY
+    if _PREG_ONLY is None:
+        root = root or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        path = os.path.join(root, "tools", "data", "drug_doses.json")
+        _PREG_ONLY = set()
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as fh:
+                data = json.load(fh)
+            entries = data.get("entries", data) if isinstance(data, dict) else data
+            _PREG_ONLY = {e["id"] for e in entries if isinstance(e, dict) and e.get("pregnancy_only")}
+    return _PREG_ONLY
+
+
 def card_files(root):
     return sorted(glob.glob(os.path.join(root, "cards", "batch*", "H*.md")))
 
@@ -198,6 +216,13 @@ def lint_card(path, known_ids, master_ids, dose_ids):
                 add(i, "tool_dose_no_id", "warn", line[:140])
             for d in sorted(ids - dose_ids):
                 add(i, "tool_dose_unknown_id", "error", "%s not in drug_doses.json" % d)
+            # added 2026-12-23: pregnancy-only entries are refused unless the call passes pregnant=True
+            called = set(re.findall(r'indication\s*=\s*"([a-z0-9_]+)"', line))
+            for m in re.finditer(r"\(ids?:\s*([^)]+)\)", line):
+                called.update(re.findall(r"[a-z][a-z0-9]*(?:_[a-z0-9]+)+", m.group(1)))
+            preg = sorted(called & pregnancy_only_ids())
+            if preg and "drug_dose(" in line and not re.search(r"pregnant\s*=\s*True", line):
+                add(i, "tool_dose_pregnancy_flag", "error", "%s is pregnancy_only; the call needs pregnant=True" % ", ".join(preg))
 
     # possible human doses outside TOOL/SRC/VET
     for i, line, parts in records:
