@@ -1,0 +1,478 @@
+Vetter A calculator run, round7 (25 entries) merged onto drug_doses.json (temp copy /home/claude/scratch/vet7A/data), 2026-12-23
+duplicate ids with live table: []
+validate(): 0 errors []
+
+=== isoniazid_tb_child_under30kg (Isoniazid; tuberculosis (drug-susceptible) treatment: child under 30 kg)
+  newborn 0.02y 3kg: REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y:             id=isoniazid_tb_child_under30kg status=Provisional
+    arithmetic: 7-15 mg/kg x 10 kg = 70-150 mg per dose; 150 mg x 1 doses a day = 150 mg a day
+    frequency: once daily
+    duration: Intensive phase (first 2 months) and, for isoniazid and rifampicin, the continuation phase; total 4, 6, 9-12 or 12 months by regimen (MSF/PIH Table 9.1).
+  5y:             id=isoniazid_tb_child_under30kg status=Provisional
+    arithmetic: 7-15 mg/kg x 18 kg = 126-270 mg per dose; 270 mg x 1 doses a day = 270 mg a day
+    frequency: once daily
+    duration: Intensive phase (first 2 months) and, for isoniazid and rifampicin, the continuation phase; total 4, 6, 9-12 or 12 months by regimen (MSF/PIH Table 9.1).
+  10y:            REFUSED: Only covers weight under 30 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['isoniazid_tb_30kg_adult']
+  15y:            REFUSED: Only covers weight under 30 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['isoniazid_tb_30kg_adult']
+  adult:          REFUSED: Only covers weight under 30 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['isoniazid_tb_30kg_adult']
+  pregnant adult: REFUSED: Only covers weight under 30 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['isoniazid_tb_30kg_adult']
+
+=== isoniazid_tb_30kg_adult (Isoniazid; tuberculosis (drug-susceptible) treatment: 30 kg and over (child or adult))
+  newborn 0.02y 3kg: REFUSED: Not covered under 30 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under 30 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['isoniazid_tb_child_under30kg']
+  5y:             REFUSED: Not covered under 30 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['isoniazid_tb_child_under30kg']
+  10y:            id=isoniazid_tb_30kg_adult status=Provisional
+    arithmetic: 4-6 mg/kg x 30 kg = 120-180 mg per dose; 180 mg x 1 doses a day = 180 mg a day
+    frequency: once daily
+    duration: Intensive phase (first 2 months) and, for isoniazid and rifampicin, the continuation phase; total 4, 6, 9-12 or 12 months by regimen (MSF/PIH Table 9.1).
+  15y:            id=isoniazid_tb_30kg_adult status=Provisional
+    arithmetic: 4-6 mg/kg x 50 kg = 200-300 mg per dose; 300 mg x 1 doses a day = 300 mg a day
+    frequency: once daily
+    duration: Intensive phase (first 2 months) and, for isoniazid and rifampicin, the continuation phase; total 4, 6, 9-12 or 12 months by regimen (MSF/PIH Table 9.1).
+  adult:          id=isoniazid_tb_30kg_adult status=Provisional
+    arithmetic: 4-6 mg/kg x 70 kg = 280-420 mg per dose; capped at the maximum single dose of 300 mg; 300 mg x 1 doses a day = 300 mg a day
+    frequency: once daily
+    duration: Intensive phase (first 2 months) and, for isoniazid and rifampicin, the continuation phase; total 4, 6, 9-12 or 12 months by regimen (MSF/PIH Table 9.1).
+  pregnant adult: id=isoniazid_tb_30kg_adult status=Provisional
+    arithmetic: 4-6 mg/kg x 70 kg = 280-420 mg per dose; capped at the maximum single dose of 300 mg; 300 mg x 1 doses a day = 300 mg a day
+    frequency: once daily
+    duration: Intensive phase (first 2 months) and, for isoniazid and rifampicin, the continuation phase; total 4, 6, 9-12 or 12 months by regimen (MSF/PIH Table 9.1).
+
+=== rifampicin_tb_child_under30kg (Rifampicin; tuberculosis (drug-susceptible) treatment: child under 30 kg)
+  newborn 0.02y 3kg: REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y:             id=rifampicin_tb_child_under30kg status=Provisional
+    arithmetic: 10-20 mg/kg x 10 kg = 100-200 mg per dose; 200 mg x 1 doses a day = 200 mg a day
+    frequency: once daily
+    duration: Intensive phase (first 2 months) and, for isoniazid and rifampicin, the continuation phase; total 4, 6, 9-12 or 12 months by regimen (MSF/PIH Table 9.1).
+  5y:             id=rifampicin_tb_child_under30kg status=Provisional
+    arithmetic: 10-20 mg/kg x 18 kg = 180-360 mg per dose; 360 mg x 1 doses a day = 360 mg a day
+    frequency: once daily
+    duration: Intensive phase (first 2 months) and, for isoniazid and rifampicin, the continuation phase; total 4, 6, 9-12 or 12 months by regimen (MSF/PIH Table 9.1).
+  10y:            REFUSED: Only covers weight under 30 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['rifampicin_tb_30kg_adult']
+  15y:            REFUSED: Only covers weight under 30 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['rifampicin_tb_30kg_adult']
+  adult:          REFUSED: Only covers weight under 30 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['rifampicin_tb_30kg_adult']
+  pregnant adult: REFUSED: Only covers weight under 30 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['rifampicin_tb_30kg_adult']
+
+=== rifampicin_tb_30kg_adult (Rifampicin; tuberculosis (drug-susceptible) treatment: 30 kg and over (child or adult))
+  newborn 0.02y 3kg: REFUSED: Not covered under 30 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under 30 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['rifampicin_tb_child_under30kg']
+  5y:             REFUSED: Not covered under 30 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['rifampicin_tb_child_under30kg']
+  10y:            id=rifampicin_tb_30kg_adult status=Provisional
+    arithmetic: 8-12 mg/kg x 30 kg = 240-360 mg per dose; 360 mg x 1 doses a day = 360 mg a day
+    frequency: once daily
+    duration: Intensive phase (first 2 months) and, for isoniazid and rifampicin, the continuation phase; total 4, 6, 9-12 or 12 months by regimen (MSF/PIH Table 9.1).
+  15y:            id=rifampicin_tb_30kg_adult status=Provisional
+    arithmetic: 8-12 mg/kg x 50 kg = 400-600 mg per dose; 600 mg x 1 doses a day = 600 mg a day
+    frequency: once daily
+    duration: Intensive phase (first 2 months) and, for isoniazid and rifampicin, the continuation phase; total 4, 6, 9-12 or 12 months by regimen (MSF/PIH Table 9.1).
+  adult:          id=rifampicin_tb_30kg_adult status=Provisional
+    arithmetic: 8-12 mg/kg x 70 kg = 560-840 mg per dose; capped at the maximum single dose of 600 mg; 600 mg x 1 doses a day = 600 mg a day
+    frequency: once daily
+    duration: Intensive phase (first 2 months) and, for isoniazid and rifampicin, the continuation phase; total 4, 6, 9-12 or 12 months by regimen (MSF/PIH Table 9.1).
+  pregnant adult: id=rifampicin_tb_30kg_adult status=Provisional
+    arithmetic: 8-12 mg/kg x 70 kg = 560-840 mg per dose; capped at the maximum single dose of 600 mg; 600 mg x 1 doses a day = 600 mg a day
+    frequency: once daily
+    duration: Intensive phase (first 2 months) and, for isoniazid and rifampicin, the continuation phase; total 4, 6, 9-12 or 12 months by regimen (MSF/PIH Table 9.1).
+
+=== pyrazinamide_tb_child_under30kg (Pyrazinamide; tuberculosis (drug-susceptible) treatment: child under 30 kg)
+  newborn 0.02y 3kg: REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y:             id=pyrazinamide_tb_child_under30kg status=Provisional
+    arithmetic: 30-40 mg/kg x 10 kg = 300-400 mg per dose; 400 mg x 1 doses a day = 400 mg a day
+    frequency: once daily
+    duration: Intensive phase only: first 2 months (HRZE) (MSF/PIH Table 9.1).
+  5y:             id=pyrazinamide_tb_child_under30kg status=Provisional
+    arithmetic: 30-40 mg/kg x 18 kg = 540-720 mg per dose; 720 mg x 1 doses a day = 720 mg a day
+    frequency: once daily
+    duration: Intensive phase only: first 2 months (HRZE) (MSF/PIH Table 9.1).
+  10y:            REFUSED: Only covers weight under 30 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['pyrazinamide_tb_30kg_adult']
+  15y:            REFUSED: Only covers weight under 30 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['pyrazinamide_tb_30kg_adult']
+  adult:          REFUSED: Only covers weight under 30 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['pyrazinamide_tb_30kg_adult']
+  pregnant adult: REFUSED: Only covers weight under 30 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['pyrazinamide_tb_30kg_adult']
+
+=== pyrazinamide_tb_30kg_adult (Pyrazinamide; tuberculosis (drug-susceptible) treatment: 30 kg and over (child or adult))
+  newborn 0.02y 3kg: REFUSED: Not covered under 30 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under 30 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['pyrazinamide_tb_child_under30kg']
+  5y:             REFUSED: Not covered under 30 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['pyrazinamide_tb_child_under30kg']
+  10y:            id=pyrazinamide_tb_30kg_adult status=Provisional
+    arithmetic: 20-30 mg/kg x 30 kg = 600-900 mg per dose; 900 mg x 1 doses a day = 900 mg a day
+    frequency: once daily
+    duration: Intensive phase only: first 2 months (HRZE) (MSF/PIH Table 9.1).
+  15y:            id=pyrazinamide_tb_30kg_adult status=Provisional
+    arithmetic: 20-30 mg/kg x 50 kg = 1000-1500 mg per dose; 1500 mg x 1 doses a day = 1500 mg a day
+    frequency: once daily
+    duration: Intensive phase only: first 2 months (HRZE) (MSF/PIH Table 9.1).
+  adult:          id=pyrazinamide_tb_30kg_adult status=Provisional
+    arithmetic: 20-30 mg/kg x 70 kg = 1400-2100 mg per dose; capped at the maximum single dose of 2000 mg; 2000 mg x 1 doses a day = 2000 mg a day
+    frequency: once daily
+    duration: Intensive phase only: first 2 months (HRZE) (MSF/PIH Table 9.1).
+  pregnant adult: id=pyrazinamide_tb_30kg_adult status=Provisional
+    arithmetic: 20-30 mg/kg x 70 kg = 1400-2100 mg per dose; capped at the maximum single dose of 2000 mg; 2000 mg x 1 doses a day = 2000 mg a day
+    frequency: once daily
+    duration: Intensive phase only: first 2 months (HRZE) (MSF/PIH Table 9.1).
+
+=== ethambutol_tb (Ethambutol; tuberculosis (drug-susceptible) treatment: child and adult)
+  newborn 0.02y 3kg: REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y:             id=ethambutol_tb status=Provisional
+    arithmetic: 15-25 mg/kg x 10 kg = 150-250 mg per dose; 250 mg x 1 doses a day = 250 mg a day
+    frequency: once daily
+    duration: Intensive phase only: first 2 months (HRZE) (MSF/PIH Table 9.1).
+  5y:             id=ethambutol_tb status=Provisional
+    arithmetic: 15-25 mg/kg x 18 kg = 270-450 mg per dose; 450 mg x 1 doses a day = 450 mg a day
+    frequency: once daily
+    duration: Intensive phase only: first 2 months (HRZE) (MSF/PIH Table 9.1).
+  10y:            id=ethambutol_tb status=Provisional
+    arithmetic: 15-25 mg/kg x 30 kg = 450-750 mg per dose; 750 mg x 1 doses a day = 750 mg a day
+    frequency: once daily
+    duration: Intensive phase only: first 2 months (HRZE) (MSF/PIH Table 9.1).
+  15y:            id=ethambutol_tb status=Provisional
+    arithmetic: 15-25 mg/kg x 50 kg = 750-1250 mg per dose; capped at the maximum single dose of 1200 mg; 1200 mg x 1 doses a day = 1200 mg a day
+    frequency: once daily
+    duration: Intensive phase only: first 2 months (HRZE) (MSF/PIH Table 9.1).
+  adult:          id=ethambutol_tb status=Provisional
+    arithmetic: 15-25 mg/kg x 70 kg = 1050-1750 mg per dose; capped at the maximum single dose of 1200 mg; 1200 mg x 1 doses a day = 1200 mg a day
+    frequency: once daily
+    duration: Intensive phase only: first 2 months (HRZE) (MSF/PIH Table 9.1).
+  pregnant adult: id=ethambutol_tb status=Provisional
+    arithmetic: 15-25 mg/kg x 70 kg = 1050-1750 mg per dose; capped at the maximum single dose of 1200 mg; 1200 mg x 1 doses a day = 1200 mg a day
+    frequency: once daily
+    duration: Intensive phase only: first 2 months (HRZE) (MSF/PIH Table 9.1).
+
+=== hrze_fdc_tb_intensive_30to34kg (HRZE fixed-dose combination; tuberculosis intensive phase fixed-dose combination: 30 to under 35 kg)
+  newborn 0.02y 3kg: REFUSED: Not covered under 30 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under 30 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5y:             REFUSED: Not covered under 30 kg (person is 18 kg). No vetted dose covers this person; get help.
+  10y:            id=hrze_fdc_tb_intensive_30to34kg status=Provisional
+    arithmetic: Fixed dose (not weight-based): 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13).
+    fixed_dose: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13).
+    frequency: once daily
+    duration: Intensive phase: first 2 months (MSF/PIH Table 9.1).
+  15y:            REFUSED: Only covers weight under 35 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_40to54kg']
+  adult:          REFUSED: Only covers weight under 35 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_55kg']
+  pregnant adult: REFUSED: Only covers weight under 35 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_55kg']
+
+=== hrze_fdc_tb_intensive_35to39kg (HRZE fixed-dose combination; tuberculosis intensive phase fixed-dose combination: 35 to under 40 kg)
+  newborn 0.02y 3kg: REFUSED: Not covered under 35 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under 35 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5y:             REFUSED: Not covered under 35 kg (person is 18 kg). No vetted dose covers this person; get help.
+  10y:            REFUSED: Not covered under 35 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_30to34kg']
+  15y:            REFUSED: Only covers weight under 40 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_40to54kg']
+  adult:          REFUSED: Only covers weight under 40 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_55kg']
+  pregnant adult: REFUSED: Only covers weight under 40 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_55kg']
+
+=== hrze_fdc_tb_intensive_40to54kg (HRZE fixed-dose combination; tuberculosis intensive phase fixed-dose combination: 40 to under 55 kg)
+  newborn 0.02y 3kg: REFUSED: Not covered under 40 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under 40 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5y:             REFUSED: Not covered under 40 kg (person is 18 kg). No vetted dose covers this person; get help.
+  10y:            REFUSED: Not covered under 40 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_30to34kg']
+  15y:            id=hrze_fdc_tb_intensive_40to54kg status=Provisional
+    arithmetic: Fixed dose (not weight-based): 40 to under 55 kg: 3 tablets once daily (MSF/PIH Appendix 13).
+    fixed_dose: 40 to under 55 kg: 3 tablets once daily (MSF/PIH Appendix 13).
+    frequency: once daily
+    duration: Intensive phase: first 2 months (MSF/PIH Table 9.1).
+  adult:          REFUSED: Only covers weight under 55 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_55kg']
+  pregnant adult: REFUSED: Only covers weight under 55 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_55kg']
+
+=== hrze_fdc_tb_intensive_55kg (HRZE fixed-dose combination; tuberculosis intensive phase fixed-dose combination: 55 kg and over)
+  newborn 0.02y 3kg: REFUSED: Not covered under 55 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under 55 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5y:             REFUSED: Not covered under 55 kg (person is 18 kg). No vetted dose covers this person; get help.
+  10y:            REFUSED: Not covered under 55 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_30to34kg']
+  15y:            REFUSED: Not covered under 55 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_40to54kg']
+  adult:          id=hrze_fdc_tb_intensive_55kg status=Provisional
+    arithmetic: Fixed dose (not weight-based): 55 kg and over: 4 tablets once daily (MSF/PIH Appendix 13).
+    fixed_dose: 55 kg and over: 4 tablets once daily (MSF/PIH Appendix 13).
+    frequency: once daily
+    duration: Intensive phase: first 2 months (MSF/PIH Table 9.1).
+  pregnant adult: id=hrze_fdc_tb_intensive_55kg status=Provisional
+    arithmetic: Fixed dose (not weight-based): 55 kg and over: 4 tablets once daily (MSF/PIH Appendix 13).
+    fixed_dose: 55 kg and over: 4 tablets once daily (MSF/PIH Appendix 13).
+    frequency: once daily
+    duration: Intensive phase: first 2 months (MSF/PIH Table 9.1).
+
+=== hr_fdc_tb_continuation_30to34kg (HR fixed-dose combination; tuberculosis continuation phase fixed-dose combination: 30 to under 35 kg)
+  newborn 0.02y 3kg: REFUSED: Not covered under 30 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under 30 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5y:             REFUSED: Not covered under 30 kg (person is 18 kg). No vetted dose covers this person; get help.
+  10y:            id=hr_fdc_tb_continuation_30to34kg status=Provisional
+    arithmetic: Fixed dose (not weight-based): 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13).
+    fixed_dose: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13).
+    frequency: once daily
+    duration: Continuation phase: 4 months (6-month regimen), 2 months (4-month child regimen), 10 months (TB meningitis/miliary) or 7-10 months (bone and joint) (MSF/PIH Table 9.1).
+  15y:            REFUSED: Only covers weight under 35 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hr_fdc_tb_continuation_35to54kg']
+  adult:          REFUSED: Only covers weight under 35 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hr_fdc_tb_continuation_55kg']
+  pregnant adult: REFUSED: Only covers weight under 35 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hr_fdc_tb_continuation_55kg']
+
+=== hr_fdc_tb_continuation_35to54kg (HR fixed-dose combination; tuberculosis continuation phase fixed-dose combination: 35 to under 55 kg)
+  newborn 0.02y 3kg: REFUSED: Not covered under 35 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under 35 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5y:             REFUSED: Not covered under 35 kg (person is 18 kg). No vetted dose covers this person; get help.
+  10y:            REFUSED: Not covered under 35 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hr_fdc_tb_continuation_30to34kg']
+  15y:            id=hr_fdc_tb_continuation_35to54kg status=Provisional
+    arithmetic: Fixed dose (not weight-based): 35 to under 55 kg: 3 tablets once daily (MSF/PIH Appendix 13).
+    fixed_dose: 35 to under 55 kg: 3 tablets once daily (MSF/PIH Appendix 13).
+    frequency: once daily
+    duration: Continuation phase: 4 months (6-month regimen), 2 months (4-month child regimen), 10 months (TB meningitis/miliary) or 7-10 months (bone and joint) (MSF/PIH Table 9.1).
+  adult:          REFUSED: Only covers weight under 55 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hr_fdc_tb_continuation_55kg']
+  pregnant adult: REFUSED: Only covers weight under 55 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hr_fdc_tb_continuation_55kg']
+
+=== hr_fdc_tb_continuation_55kg (HR fixed-dose combination; tuberculosis continuation phase fixed-dose combination: 55 kg and over)
+  newborn 0.02y 3kg: REFUSED: Not covered under 55 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under 55 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5y:             REFUSED: Not covered under 55 kg (person is 18 kg). No vetted dose covers this person; get help.
+  10y:            REFUSED: Not covered under 55 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hr_fdc_tb_continuation_30to34kg']
+  15y:            REFUSED: Not covered under 55 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hr_fdc_tb_continuation_35to54kg']
+  adult:          id=hr_fdc_tb_continuation_55kg status=Provisional
+    arithmetic: Fixed dose (not weight-based): 55 kg and over: 4 tablets once daily (MSF/PIH Appendix 13).
+    fixed_dose: 55 kg and over: 4 tablets once daily (MSF/PIH Appendix 13).
+    frequency: once daily
+    duration: Continuation phase: 4 months (6-month regimen), 2 months (4-month child regimen), 10 months (TB meningitis/miliary) or 7-10 months (bone and joint) (MSF/PIH Table 9.1).
+  pregnant adult: id=hr_fdc_tb_continuation_55kg status=Provisional
+    arithmetic: Fixed dose (not weight-based): 55 kg and over: 4 tablets once daily (MSF/PIH Appendix 13).
+    fixed_dose: 55 kg and over: 4 tablets once daily (MSF/PIH Appendix 13).
+    frequency: once daily
+    duration: Continuation phase: 4 months (6-month regimen), 2 months (4-month child regimen), 10 months (TB meningitis/miliary) or 7-10 months (bone and joint) (MSF/PIH Table 9.1).
+
+=== vitamin_k_rifampicin_late_pregnancy (vitamin K; late pregnancy on rifampicin for TB: pregnant woman, last 2 weeks before deliver)
+  newborn 0.02y 3kg: REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult:          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult: id=vitamin_k_rifampicin_late_pregnancy status=Provisional
+    arithmetic: Fixed dose (not weight-based): Pregnant woman on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (MSF/PIH).
+    fixed_dose: Pregnant woman on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (MSF/PIH).
+    frequency: once daily
+    duration: 2 weeks before expected delivery
+
+=== fluconazole_thrush_child (Fluconazole; oral thrush (oropharyngeal candidiasis, moderate to severe) or oesophageal candi)
+  newborn 0.02y 3kg: id=fluconazole_thrush_child status=Provisional
+    main_dose_withheld: Not covered under age 0.08 years (person is 0.02).
+      COVERING ALT [newborn 0 to 14 days (SmPC; MSF remark)] 3-6 mg/kg x 3 kg = 9-18 mg per dose; 18 mg x 0.33 doses a day = 6 mg a day 
+  1y:             id=fluconazole_thrush_child status=Provisional
+    arithmetic: 3-6 mg/kg x 10 kg = 30-60 mg per dose; 60 mg x 1 doses a day = 60 mg a day
+    frequency: once daily
+    duration: Oropharyngeal 7 to 14 days; oesophageal 14 to 21 days (MSF)
+      ALT [SmPC mucosal candidiasis (28 days to 11 years)] 3-3 mg/kg x 10 kg = 30-30 mg per dose; 30 mg x 1 doses a day = 30 mg a day | once daily | day 1 may be 6 mg/kg; oropharyngeal 7-21 days, oesophageal 14-30 days (adult SmPC durations; child duration not in fetch)
+      ALT [newborn 0 to 14 days (SmPC; MSF remark)] not for this person: Not covered above age 0.04 years (person is 1).
+      ALT [newborn 15 to 27 days (SmPC; MSF remark)] not for this person: Not covered above age 0.08 years (person is 1).
+  5y:             id=fluconazole_thrush_child status=Provisional
+    arithmetic: 3-6 mg/kg x 18 kg = 54-108 mg per dose; 108 mg x 1 doses a day = 108 mg a day
+    frequency: once daily
+    duration: Oropharyngeal 7 to 14 days; oesophageal 14 to 21 days (MSF)
+      ALT [SmPC mucosal candidiasis (28 days to 11 years)] 3-3 mg/kg x 18 kg = 54-54 mg per dose; 54 mg x 1 doses a day = 54 mg a day | once daily | day 1 may be 6 mg/kg; oropharyngeal 7-21 days, oesophageal 14-30 days (adult SmPC durations; child duration not in fetch)
+      ALT [newborn 0 to 14 days (SmPC; MSF remark)] not for this person: Not covered above age 0.04 years (person is 5).
+      ALT [newborn 15 to 27 days (SmPC; MSF remark)] not for this person: Not covered above age 0.08 years (person is 5).
+  10y:            id=fluconazole_thrush_child status=Provisional
+    arithmetic: 3-6 mg/kg x 30 kg = 90-180 mg per dose; 180 mg x 1 doses a day = 180 mg a day
+    frequency: once daily
+    duration: Oropharyngeal 7 to 14 days; oesophageal 14 to 21 days (MSF)
+      ALT [SmPC mucosal candidiasis (28 days to 11 years)] 3-3 mg/kg x 30 kg = 90-90 mg per dose; 90 mg x 1 doses a day = 90 mg a day | once daily | day 1 may be 6 mg/kg; oropharyngeal 7-21 days, oesophageal 14-30 days (adult SmPC durations; child duration not in fetch)
+      ALT [newborn 0 to 14 days (SmPC; MSF remark)] not for this person: Not covered above age 0.04 years (person is 10).
+      ALT [newborn 15 to 27 days (SmPC; MSF remark)] not for this person: Not covered above age 0.08 years (person is 10).
+  15y:            id=fluconazole_thrush_child status=Provisional
+    arithmetic: 3-6 mg/kg x 50 kg = 150-300 mg per dose; capped at the maximum single dose of 200 mg; 200 mg x 1 doses a day = 200 mg a day
+    frequency: once daily
+    duration: Oropharyngeal 7 to 14 days; oesophageal 14 to 21 days (MSF)
+      ALT [SmPC mucosal candidiasis (28 days to 11 years)] not for this person: Not covered above age 11.99 years (person is 15).
+      ALT [newborn 0 to 14 days (SmPC; MSF remark)] not for this person: Not covered above age 0.04 years (person is 15).
+      ALT [newborn 15 to 27 days (SmPC; MSF remark)] not for this person: Not covered above age 0.08 years (person is 15).
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_thrush_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_thrush_adult']
+
+=== fluconazole_thrush_adult (Fluconazole; oral thrush (oropharyngeal candidiasis, moderate to severe) or oesophageal candi)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_thrush_child']
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_thrush_child']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_thrush_child']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_thrush_child']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_thrush_child']
+  adult:          id=fluconazole_thrush_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): Adults: 50 to 200 mg once daily (max. 400 mg) (MSF).
+    fixed_dose: Adults: 50 to 200 mg once daily (max. 400 mg) (MSF).
+    frequency: once daily
+    duration: Oropharyngeal 7 to 14 days; oesophageal 14 to 21 days (MSF)
+    daily_limit_note: Do not go over 400 mg in 24 hours (doses per day could not be read from the frequency).
+      ALT [SmPC adult (loading then daily)] Fixed dose (not weight-based): Adults: 200 to 400 mg on day 1, then 100 to 200 mg once daily; oropharyngeal 7-21 days, oesophageal 14-30 days (SmPC). | once daily | None
+  pregnant adult: id=fluconazole_thrush_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): Adults: 50 to 200 mg once daily (max. 400 mg) (MSF).
+    fixed_dose: Adults: 50 to 200 mg once daily (max. 400 mg) (MSF).
+    frequency: once daily
+    duration: Oropharyngeal 7 to 14 days; oesophageal 14 to 21 days (MSF)
+    daily_limit_note: Do not go over 400 mg in 24 hours (doses per day could not be read from the frequency).
+      ALT [SmPC adult (loading then daily)] Fixed dose (not weight-based): Adults: 200 to 400 mg on day 1, then 100 to 200 mg once daily; oropharyngeal 7-21 days, oesophageal 14-30 days (SmPC). | once daily | None
+    PREGNANCY WARNING (1 cautions shown)
+
+=== fluconazole_vaginal_candidiasis_adult (Fluconazole; vaginal yeast infection (vulvovaginal candidiasis) or candidal balanitis: adult)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y:             REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y:            REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y:            REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult:          id=fluconazole_vaginal_candidiasis_adult status=Verified
+    arithmetic: Fixed dose (not weight-based): Adults: 150 mg as a single dose (MSF: only if local treatment fails; SmPC).
+    fixed_dose: Adults: 150 mg as a single dose (MSF: only if local treatment fails; SmPC).
+    frequency: single dose
+  pregnant adult: id=fluconazole_vaginal_candidiasis_adult status=Verified
+    arithmetic: Fixed dose (not weight-based): Adults: 150 mg as a single dose (MSF: only if local treatment fails; SmPC).
+    fixed_dose: Adults: 150 mg as a single dose (MSF: only if local treatment fails; SmPC).
+    frequency: single dose
+    PREGNANCY WARNING (1 cautions shown)
+
+=== fluconazole_cryptococcal_child (Fluconazole; cryptococcal meningitis (with or after amphotericin B / flucytosine): child 1 mo)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=fluconazole_cryptococcal_child status=Provisional
+    arithmetic: 12-12 mg/kg x 10 kg = 120-120 mg per dose; 120 mg x 1 doses a day = 120 mg a day
+    frequency: once daily
+    duration: 12 mg/kg for 1 week (after amphotericin B + flucytosine) or 2 weeks (in combination with amphotericin B or flucytosine), then 6 to 12 mg/kg once daily for 8 weeks (MSF)
+      ALT [MSF consolidation (next 8 weeks)] 6-12 mg/kg x 10 kg = 60-120 mg per dose; 120 mg x 1 doses a day = 120 mg a day | once daily | 8 weeks
+      ALT [MSF secondary prophylaxis] 6-6 mg/kg x 10 kg = 60-60 mg per dose; 60 mg x 1 doses a day = 60 mg a day | once daily | as long as required
+      ALT [SmPC cryptococcal meningitis (28 days to 11 years)] 6-12 mg/kg x 10 kg = 60-120 mg per dose; 120 mg x 1 doses a day = 120 mg a day | once daily | None
+  5y:             id=fluconazole_cryptococcal_child status=Provisional
+    arithmetic: 12-12 mg/kg x 18 kg = 216-216 mg per dose; 216 mg x 1 doses a day = 216 mg a day
+    frequency: once daily
+    duration: 12 mg/kg for 1 week (after amphotericin B + flucytosine) or 2 weeks (in combination with amphotericin B or flucytosine), then 6 to 12 mg/kg once daily for 8 weeks (MSF)
+      ALT [MSF consolidation (next 8 weeks)] 6-12 mg/kg x 18 kg = 108-216 mg per dose; 216 mg x 1 doses a day = 216 mg a day | once daily | 8 weeks
+      ALT [MSF secondary prophylaxis] 6-6 mg/kg x 18 kg = 108-108 mg per dose; 108 mg x 1 doses a day = 108 mg a day | once daily | as long as required
+      ALT [SmPC cryptococcal meningitis (28 days to 11 years)] 6-12 mg/kg x 18 kg = 108-216 mg per dose; 216 mg x 1 doses a day = 216 mg a day | once daily | None
+  10y:            id=fluconazole_cryptococcal_child status=Provisional
+    arithmetic: 12-12 mg/kg x 30 kg = 360-360 mg per dose; 360 mg x 1 doses a day = 360 mg a day
+    frequency: once daily
+    duration: 12 mg/kg for 1 week (after amphotericin B + flucytosine) or 2 weeks (in combination with amphotericin B or flucytosine), then 6 to 12 mg/kg once daily for 8 weeks (MSF)
+      ALT [MSF consolidation (next 8 weeks)] 6-12 mg/kg x 30 kg = 180-360 mg per dose; 360 mg x 1 doses a day = 360 mg a day | once daily | 8 weeks
+      ALT [MSF secondary prophylaxis] 6-6 mg/kg x 30 kg = 180-180 mg per dose; 180 mg x 1 doses a day = 180 mg a day | once daily | as long as required
+      ALT [SmPC cryptococcal meningitis (28 days to 11 years)] 6-12 mg/kg x 30 kg = 180-360 mg per dose; 360 mg x 1 doses a day = 360 mg a day | once daily | None
+  15y:            id=fluconazole_cryptococcal_child status=Provisional
+    arithmetic: 12-12 mg/kg x 50 kg = 600-600 mg per dose; 600 mg x 1 doses a day = 600 mg a day
+    frequency: once daily
+    duration: 12 mg/kg for 1 week (after amphotericin B + flucytosine) or 2 weeks (in combination with amphotericin B or flucytosine), then 6 to 12 mg/kg once daily for 8 weeks (MSF)
+      ALT [MSF consolidation (next 8 weeks)] 6-12 mg/kg x 50 kg = 300-600 mg per dose; 600 mg x 1 doses a day = 600 mg a day | once daily | 8 weeks
+      ALT [MSF secondary prophylaxis] 6-6 mg/kg x 50 kg = 300-300 mg per dose; capped at the maximum single dose of 200 mg; 200 mg x 1 doses a day = 200 mg a day | once daily | as long as required
+      ALT [SmPC cryptococcal meningitis (28 days to 11 years)] not for this person: Not covered above age 11.99 years (person is 15).
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_cryptococcal_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_cryptococcal_adult']
+
+=== fluconazole_cryptococcal_adult (Fluconazole; cryptococcal meningitis (with or after amphotericin B / flucytosine): adult)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_cryptococcal_child']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_cryptococcal_child']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_cryptococcal_child']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_cryptococcal_child']
+  adult:          id=fluconazole_cryptococcal_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): Adults: 1200 mg once daily for 1 week (after amphotericin B + flucytosine) or 2 weeks (with amphotericin B or flucytosine), then 800 mg once daily for 8 weeks (MSF).
+    fixed_dose: Adults: 1200 mg once daily for 1 week (after amphotericin B + flucytosine) or 2 weeks (with amphotericin B or flucytosine), then 800 mg once daily for 8 weeks (MSF).
+    frequency: once daily
+    duration: 1 or 2 weeks, then 8 weeks (MSF)
+      ALT [MSF secondary prophylaxis] Fixed dose (not weight-based): Adults: 200 mg once daily, as long as required (MSF). | once daily | None
+      ALT [SmPC adult] Fixed dose (not weight-based): Adults: 400 mg on day 1, then 200 to 400 mg once daily for usually at least 6-8 weeks (up to 800 mg daily in life-threatening infection); maintenance 200 mg once daily (SmPC). | once daily | None
+  pregnant adult: id=fluconazole_cryptococcal_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): Adults: 1200 mg once daily for 1 week (after amphotericin B + flucytosine) or 2 weeks (with amphotericin B or flucytosine), then 800 mg once daily for 8 weeks (MSF).
+    fixed_dose: Adults: 1200 mg once daily for 1 week (after amphotericin B + flucytosine) or 2 weeks (with amphotericin B or flucytosine), then 800 mg once daily for 8 weeks (MSF).
+    frequency: once daily
+    duration: 1 or 2 weeks, then 8 weeks (MSF)
+      ALT [MSF secondary prophylaxis] Fixed dose (not weight-based): Adults: 200 mg once daily, as long as required (MSF). | once daily | None
+      ALT [SmPC adult] Fixed dose (not weight-based): Adults: 400 mg on day 1, then 200 to 400 mg once daily for usually at least 6-8 weeks (up to 800 mg daily in life-threatening infection); maintenance 200 mg once daily (SmPC). | once daily | None
+    PREGNANCY WARNING (1 cautions shown)
+
+=== nifedipine_severe_hypertension_pregnancy (Nifedipine; severe high blood pressure in pregnancy or after birth (systolic 160 or more or )
+  newborn 0.02y 3kg: REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y:             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y:            REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult:          REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult: id=nifedipine_severe_hypertension_pregnancy status=Provisional
+    arithmetic: Fixed dose (not weight-based): Pregnant or postpartum woman: immediate-release nifedipine 10 mg by mouth; if BP still 160/110 or more after 20 minutes give 20 mg; if still high after another 20 minutes give 20 mg; then move to another antihypertensive (UIHC, adapted from ACOG).
+    fixed_dose: Pregnant or postpartum woman: immediate-release nifedipine 10 mg by mouth; if BP still 160/110 or more after 20 minutes give 20 mg; if still high after another 20 minutes give 20 mg; then move to another antihypertensive (UIHC, adapted from ACOG).
+    frequency: up to 3 doses, 20 minutes apart
+    duration: acute treatment only
+      ALT [NSW RHW (Australia)] Fixed dose (not weight-based): Pregnant or postpartum woman: immediate-release nifedipine 10 to 20 mg by mouth; repeat after 45 minutes if required; maximum 40 mg (NSW RHW; no time window printed for the maximum). | repeat after 45 minutes if required | None
+
+=== vitamin_k_rodenticide_child (vitamin K; anticoagulant rat poison (warfarin or superwarfarin rodenticide) with prolonged )
+  newborn 0.02y 3kg: REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             id=vitamin_k_rodenticide_child status=Provisional
+    arithmetic: 0.4-0.4 mg/kg x 10 kg = 4-4 mg per dose; 4 mg x 4 doses a day = 16 mg a day
+    frequency: 2 to 4 times a day
+    duration: until clotting test is normal and stable; weeks to months for superwarfarins (EPA, Quebec)
+      ALT [EPA child fixed dose] Fixed dose (not weight-based): Child: 5 to 10 mg by mouth, 2 to 4 times a day (EPA). | 2 to 4 times a day | None
+      ALT [Quebec antidote guide, no active bleeding] Fixed dose (not weight-based): Child: 1 to 5 mg by mouth, repeat as needed by INR (Quebec). | repeat as needed | None
+      ALT [Quebec antidote guide, active bleeding (IV)] Fixed dose (not weight-based): Child with active bleeding: 1 to 5 mg slow IV over 30 minutes, max rate 1 mg/min (Quebec). | repeat by INR every 6-8 hours | None
+  5y:             id=vitamin_k_rodenticide_child status=Provisional
+    arithmetic: 0.4-0.4 mg/kg x 18 kg = 7.2-7.2 mg per dose; 7.2 mg x 4 doses a day = 28.8 mg a day
+    frequency: 2 to 4 times a day
+    duration: until clotting test is normal and stable; weeks to months for superwarfarins (EPA, Quebec)
+      ALT [EPA child fixed dose] Fixed dose (not weight-based): Child: 5 to 10 mg by mouth, 2 to 4 times a day (EPA). | 2 to 4 times a day | None
+      ALT [Quebec antidote guide, no active bleeding] Fixed dose (not weight-based): Child: 1 to 5 mg by mouth, repeat as needed by INR (Quebec). | repeat as needed | None
+      ALT [Quebec antidote guide, active bleeding (IV)] Fixed dose (not weight-based): Child with active bleeding: 1 to 5 mg slow IV over 30 minutes, max rate 1 mg/min (Quebec). | repeat by INR every 6-8 hours | None
+  10y:            id=vitamin_k_rodenticide_child status=Provisional
+    arithmetic: 0.4-0.4 mg/kg x 30 kg = 12-12 mg per dose; 12 mg x 4 doses a day = 48 mg a day
+    frequency: 2 to 4 times a day
+    duration: until clotting test is normal and stable; weeks to months for superwarfarins (EPA, Quebec)
+      ALT [EPA child fixed dose] Fixed dose (not weight-based): Child: 5 to 10 mg by mouth, 2 to 4 times a day (EPA). | 2 to 4 times a day | None
+      ALT [Quebec antidote guide, no active bleeding] Fixed dose (not weight-based): Child: 1 to 5 mg by mouth, repeat as needed by INR (Quebec). | repeat as needed | None
+      ALT [Quebec antidote guide, active bleeding (IV)] Fixed dose (not weight-based): Child with active bleeding: 1 to 5 mg slow IV over 30 minutes, max rate 1 mg/min (Quebec). | repeat by INR every 6-8 hours | None
+  15y:            id=vitamin_k_rodenticide_child status=Provisional
+    arithmetic: 0.4-0.4 mg/kg x 50 kg = 20-20 mg per dose; 20 mg x 4 doses a day = 80 mg a day
+    frequency: 2 to 4 times a day
+    duration: until clotting test is normal and stable; weeks to months for superwarfarins (EPA, Quebec)
+      ALT [EPA child fixed dose] Fixed dose (not weight-based): Child: 5 to 10 mg by mouth, 2 to 4 times a day (EPA). | 2 to 4 times a day | None
+      ALT [Quebec antidote guide, no active bleeding] Fixed dose (not weight-based): Child: 1 to 5 mg by mouth, repeat as needed by INR (Quebec). | repeat as needed | None
+      ALT [Quebec antidote guide, active bleeding (IV)] Fixed dose (not weight-based): Child with active bleeding: 1 to 5 mg slow IV over 30 minutes, max rate 1 mg/min (Quebec). | repeat by INR every 6-8 hours | None
+  adult:          REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['vitamin_k_rodenticide_adult']
+  pregnant adult: REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['vitamin_k_rodenticide_adult']
+
+=== vitamin_k_rodenticide_adult (vitamin K; anticoagulant rat poison (warfarin or superwarfarin rodenticide) with prolonged )
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['vitamin_k_rodenticide_child']
+  5y:             REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['vitamin_k_rodenticide_child']
+  10y:            REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['vitamin_k_rodenticide_child']
+  15y:            REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['vitamin_k_rodenticide_child']
+  adult:          id=vitamin_k_rodenticide_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): Adults: 10 to 50 mg by mouth, 2 to 4 times a day (EPA).
+    fixed_dose: Adults: 10 to 50 mg by mouth, 2 to 4 times a day (EPA).
+    frequency: 2 to 4 times a day
+    duration: until clotting test is normal and stable; weeks to months for superwarfarins (EPA, Quebec)
+      ALT [EPA large initial dose, second-generation (superwarfarin)] Fixed dose (not weight-based): Adults, second-generation (superwarfarin) agents: 100 mg to 400 mg initially may be needed, for weeks to months (EPA). | 2 to 4 times a day | None
+      ALT [Quebec antidote guide, no active bleeding] Fixed dose (not weight-based): Adults, no active bleeding, not on warfarin: 2.5 to 10 mg by mouth, repeat as needed by INR (Quebec). | repeat as needed | None
+      ALT [Quebec antidote guide, active bleeding (IV)] Fixed dose (not weight-based): Adults with active bleeding: 5 to 10 mg slow IV over 30 minutes, max rate 1 mg/min, with prothrombin complex concentrates (first line) or fresh frozen plasma (second line); INR every 6-8 h, repeat as needed. 'Some patients have received up to 125 mg/day of vitamin K1' (printed in this active-bleeding row) (Quebec). | repeat by INR every 6-8 hours | None
+  pregnant adult: id=vitamin_k_rodenticide_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): Adults: 10 to 50 mg by mouth, 2 to 4 times a day (EPA).
+    fixed_dose: Adults: 10 to 50 mg by mouth, 2 to 4 times a day (EPA).
+    frequency: 2 to 4 times a day
+    duration: until clotting test is normal and stable; weeks to months for superwarfarins (EPA, Quebec)
+      ALT [EPA large initial dose, second-generation (superwarfarin)] Fixed dose (not weight-based): Adults, second-generation (superwarfarin) agents: 100 mg to 400 mg initially may be needed, for weeks to months (EPA). | 2 to 4 times a day | None
+      ALT [Quebec antidote guide, no active bleeding] Fixed dose (not weight-based): Adults, no active bleeding, not on warfarin: 2.5 to 10 mg by mouth, repeat as needed by INR (Quebec). | repeat as needed | None
+      ALT [Quebec antidote guide, active bleeding (IV)] Fixed dose (not weight-based): Adults with active bleeding: 5 to 10 mg slow IV over 30 minutes, max rate 1 mg/min, with prothrombin complex concentrates (first line) or fresh frozen plasma (second line); INR every 6-8 h, repeat as needed. 'Some patients have received up to 125 mg/day of vitamin K1' (printed in this active-bleeding row) (Quebec). | repeat by INR every 6-8 hours | None
+
+=== hydroxocobalamin_b12_deficiency_adult (Hydroxocobalamin; vitamin B12 deficiency (pernicious anaemia or low B12) without nerve symptoms: a)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y:             REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y:            REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y:            REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult:          id=hydroxocobalamin_b12_deficiency_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): Adults: 1 mg IM 3 times a week for 2 weeks, then 1 mg every 2-3 months for life if not diet related; diet related: 1 mg twice a year (NHS SWL).
+    fixed_dose: Adults: 1 mg IM 3 times a week for 2 weeks, then 1 mg every 2-3 months for life if not diet related; diet related: 1 mg twice a year (NHS SWL).
+    frequency: 3 times a week
+    duration: 2 weeks, then maintenance
+      ALT [with nerve (neurological) symptoms] Fixed dose (not weight-based): Adults with nerve symptoms: seek urgent haematology advice first; if unavailable, 1 mg IM on alternate days until no further improvement (review after 3 weeks), then 1 mg every 2 months for life (NHS SWL). | every other day | None
+  pregnant adult: id=hydroxocobalamin_b12_deficiency_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): Adults: 1 mg IM 3 times a week for 2 weeks, then 1 mg every 2-3 months for life if not diet related; diet related: 1 mg twice a year (NHS SWL).
+    fixed_dose: Adults: 1 mg IM 3 times a week for 2 weeks, then 1 mg every 2-3 months for life if not diet related; diet related: 1 mg twice a year (NHS SWL).
+    frequency: 3 times a week
+    duration: 2 weeks, then maintenance
+      ALT [with nerve (neurological) symptoms] Fixed dose (not weight-based): Adults with nerve symptoms: seek urgent haematology advice first; if unavailable, 1 mg IM on alternate days until no further improvement (review after 3 weeks), then 1 mg every 2 months for life (NHS SWL). | every other day | None
+
+=== cyanocobalamin_b12_diet_adult (Cyanocobalamin; vitamin B12 deficiency from diet (e.g. vegan) or maintenance: adult)
+  newborn 0.02y 3kg: REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y:             REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y:             REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y:            REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y:            REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult:          id=cyanocobalamin_b12_diet_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): Adults: cyanocobalamin tablets 50 to 150 micrograms daily, between meals (NHS SWL).
+    fixed_dose: Adults: cyanocobalamin tablets 50 to 150 micrograms daily, between meals (NHS SWL).
+    frequency: once daily
+  pregnant adult: id=cyanocobalamin_b12_diet_adult status=Provisional
+    arithmetic: Fixed dose (not weight-based): Adults: cyanocobalamin tablets 50 to 150 micrograms daily, between meals (NHS SWL).
+    fixed_dose: Adults: cyanocobalamin tablets 50 to 150 micrograms daily, between meals (NHS SWL).
+    frequency: once daily
