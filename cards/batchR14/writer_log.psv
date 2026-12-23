@@ -12,3 +12,10 @@ H584|37|Merck Vet beef vaccination; Merck Vet swine erysipelas|storage temperatu
 H585|57|Merck Vet parturient paresis; Merck Vet hypomagnesemic tetany; MSU Ext white muscle disease M2512|ketosis and pregnancy toxaemia; Canada low-Se regions and feed limits; winter tetany; IV route alternative for down cow|shared
 H586|34|OSHA 29 CFR 1926.251 (+ H440 pointers)|block and tackle, gin poles, rollers/levers, anchors (FM 5-125 not on approved host); safety factors; Table H-2 rows|shared
 H587|30|UF IFAS THAD Cordage with Plant Fibers|splicing; nettle/dogbane/milkweed processing; flax retting; rope walk; strength|shared
+H588|44|OSHA FS-3647; Canada ESDC welding guide; carried H222 (NIOSH lead)|spark, magnet, file tests (no opened source); coating ID; grind fire/dust|6 searches, 10 fetches shared across H588-H594
+H589|44|OSHA FS-3647; Canada ESDC welding guide; carried H068 (CDC CO)|all forge technique; heat-treat temps/colours/quench; forge CO numbers; coal smoke; fabrics|shared
+H590|52|OSHA FS-3647; Canada ESDC welding guide; carried H222|filter shades; O2/acetylene cylinders; arc shock; hot-work fire; process methods; brazing fume|shared
+H591|46|US EPA used oil; carried H117 (UGA, Penn State, PERC, OSU, NIOSH), H068, H116|burning used oil; substitutes in engines; biofuels (Practical Action not opened); kerosene; NFPA 30|shared
+H592|48|UAF EEM-00251; carried H221/H222/H224 (Sandia, AZ1983, DOE, FEMA), H116|typical appliance watts table (DOE Energy Saver failed to load); sun hours; inverter losses; DC metering|shared
+H593|48|repo cards H015 H051 H068 H073 H117 H118 H155 H221 H222 H414 H477; master_list|tyres; hand tools; panel degradation; many items not on any card; planning horizon (owner)|0 own fetches
+H594|48|AFDC idle reduction; carried H068 H116 H222 H224 H477|fuel per idle hour; big inverters on battery; alternator; EV V2L; battery voltage|shared
