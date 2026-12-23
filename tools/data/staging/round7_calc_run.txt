@@ -1,0 +1,225 @@
+================================================================================
+isoniazid_tb_child_under30kg | Isoniazid | Provisional
+  newborn         REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y              id=isoniazid_tb_child_under30kg mg 70.0-150.0 once daily | fixed=
+  5y              id=isoniazid_tb_child_under30kg mg 126.0-270.0 once daily | fixed=
+  10y             REFUSED: Only covers weight under 30 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['isoniazid_tb_30kg_adult']
+  15y             REFUSED: Only covers weight under 30 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['isoniazid_tb_30kg_adult']
+  adult           REFUSED: Only covers weight under 30 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['isoniazid_tb_30kg_adult']
+  pregnant adult  REFUSED: Only covers weight under 30 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['isoniazid_tb_30kg_adult']
+================================================================================
+isoniazid_tb_30kg_adult | Isoniazid | Provisional
+  newborn         REFUSED: Not covered under 30 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y              REFUSED: Not covered under 30 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['isoniazid_tb_child_under30kg']
+  5y              REFUSED: Not covered under 30 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['isoniazid_tb_child_under30kg']
+  10y             id=isoniazid_tb_30kg_adult mg 120.0-180.0 once daily | fixed=
+  15y             id=isoniazid_tb_30kg_adult mg 200.0-300.0 once daily | fixed=
+  adult           id=isoniazid_tb_30kg_adult mg 280.0-300 once daily | fixed= [capped]
+  pregnant adult  id=isoniazid_tb_30kg_adult mg 280.0-300 once daily | fixed= [capped]
+================================================================================
+rifampicin_tb_child_under30kg | Rifampicin | Provisional
+  newborn         REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y              id=rifampicin_tb_child_under30kg mg 100.0-200.0 once daily | fixed=
+  5y              id=rifampicin_tb_child_under30kg mg 180.0-360.0 once daily | fixed=
+  10y             REFUSED: Only covers weight under 30 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['rifampicin_tb_30kg_adult']
+  15y             REFUSED: Only covers weight under 30 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['rifampicin_tb_30kg_adult']
+  adult           REFUSED: Only covers weight under 30 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['rifampicin_tb_30kg_adult']
+  pregnant adult  REFUSED: Only covers weight under 30 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['rifampicin_tb_30kg_adult']
+================================================================================
+rifampicin_tb_30kg_adult | Rifampicin | Provisional
+  newborn         REFUSED: Not covered under 30 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y              REFUSED: Not covered under 30 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['rifampicin_tb_child_under30kg']
+  5y              REFUSED: Not covered under 30 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['rifampicin_tb_child_under30kg']
+  10y             id=rifampicin_tb_30kg_adult mg 240.0-360.0 once daily | fixed=
+  15y             id=rifampicin_tb_30kg_adult mg 400.0-600.0 once daily | fixed=
+  adult           id=rifampicin_tb_30kg_adult mg 560.0-600 once daily | fixed= [capped]
+  pregnant adult  id=rifampicin_tb_30kg_adult mg 560.0-600 once daily | fixed= [capped]
+================================================================================
+pyrazinamide_tb_child_under30kg | Pyrazinamide | Provisional
+  newborn         REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y              id=pyrazinamide_tb_child_under30kg mg 300.0-400.0 once daily | fixed=
+  5y              id=pyrazinamide_tb_child_under30kg mg 540.0-720.0 once daily | fixed=
+  10y             REFUSED: Only covers weight under 30 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['pyrazinamide_tb_30kg_adult']
+  15y             REFUSED: Only covers weight under 30 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['pyrazinamide_tb_30kg_adult']
+  adult           REFUSED: Only covers weight under 30 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['pyrazinamide_tb_30kg_adult']
+  pregnant adult  REFUSED: Only covers weight under 30 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['pyrazinamide_tb_30kg_adult']
+================================================================================
+pyrazinamide_tb_30kg_adult | Pyrazinamide | Provisional
+  newborn         REFUSED: Not covered under 30 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y              REFUSED: Not covered under 30 kg (person is 10 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['pyrazinamide_tb_child_under30kg']
+  5y              REFUSED: Not covered under 30 kg (person is 18 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['pyrazinamide_tb_child_under30kg']
+  10y             id=pyrazinamide_tb_30kg_adult mg 600.0-900.0 once daily | fixed=
+  15y             id=pyrazinamide_tb_30kg_adult mg 1000.0-1500.0 once daily | fixed=
+  adult           id=pyrazinamide_tb_30kg_adult mg 1400.0-2000 once daily | fixed= [capped]
+  pregnant adult  id=pyrazinamide_tb_30kg_adult mg 1400.0-2000 once daily | fixed= [capped]
+================================================================================
+ethambutol_tb | Ethambutol | Provisional
+  newborn         REFUSED: Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.
+  1y              id=ethambutol_tb mg 150.0-250.0 once daily | fixed=
+  5y              id=ethambutol_tb mg 270.0-450.0 once daily | fixed=
+  10y             id=ethambutol_tb mg 450.0-750.0 once daily | fixed=
+  15y             id=ethambutol_tb mg 750.0-1200 once daily | fixed= [capped]
+  adult           id=ethambutol_tb mg 1050.0-1200 once daily | fixed= [capped]
+  pregnant adult  id=ethambutol_tb mg 1050.0-1200 once daily | fixed= [capped]
+================================================================================
+hrze_fdc_tb_intensive_30to34kg | HRZE fixed-dose combination | Provisional
+  newborn         REFUSED: Not covered under 30 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y              REFUSED: Not covered under 30 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5y              REFUSED: Not covered under 30 kg (person is 18 kg). No vetted dose covers this person; get help.
+  10y             id=hrze_fdc_tb_intensive_30to34kg mg None-None once daily | fixed=30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13).
+  15y             REFUSED: Only covers weight under 35 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_40to54kg']
+  adult           REFUSED: Only covers weight under 35 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_55kg']
+  pregnant adult  REFUSED: Only covers weight under 35 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_55kg']
+================================================================================
+hrze_fdc_tb_intensive_35to39kg | HRZE fixed-dose combination | Provisional
+  newborn         REFUSED: Not covered under 35 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y              REFUSED: Not covered under 35 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5y              REFUSED: Not covered under 35 kg (person is 18 kg). No vetted dose covers this person; get help.
+  10y             REFUSED: Not covered under 35 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_30to34kg']
+  15y             REFUSED: Only covers weight under 40 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_40to54kg']
+  adult           REFUSED: Only covers weight under 40 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_55kg']
+  pregnant adult  REFUSED: Only covers weight under 40 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_55kg']
+================================================================================
+hrze_fdc_tb_intensive_40to54kg | HRZE fixed-dose combination | Provisional
+  newborn         REFUSED: Not covered under 40 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y              REFUSED: Not covered under 40 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5y              REFUSED: Not covered under 40 kg (person is 18 kg). No vetted dose covers this person; get help.
+  10y             REFUSED: Not covered under 40 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_30to34kg']
+  15y             id=hrze_fdc_tb_intensive_40to54kg mg None-None once daily | fixed=40 to under 55 kg: 3 tablets once daily (MSF/PIH Appendix 13).
+  adult           REFUSED: Only covers weight under 55 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_55kg']
+  pregnant adult  REFUSED: Only covers weight under 55 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_55kg']
+================================================================================
+hrze_fdc_tb_intensive_55kg | HRZE fixed-dose combination | Provisional
+  newborn         REFUSED: Not covered under 55 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y              REFUSED: Not covered under 55 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5y              REFUSED: Not covered under 55 kg (person is 18 kg). No vetted dose covers this person; get help.
+  10y             REFUSED: Not covered under 55 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_30to34kg']
+  15y             REFUSED: Not covered under 55 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hrze_fdc_tb_intensive_40to54kg']
+  adult           id=hrze_fdc_tb_intensive_55kg mg None-None once daily | fixed=55 kg and over: 4 tablets once daily (MSF/PIH Appendix 13).
+  pregnant adult  id=hrze_fdc_tb_intensive_55kg mg None-None once daily | fixed=55 kg and over: 4 tablets once daily (MSF/PIH Appendix 13).
+================================================================================
+hr_fdc_tb_continuation_30to34kg | HR fixed-dose combination | Provisional
+  newborn         REFUSED: Not covered under 30 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y              REFUSED: Not covered under 30 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5y              REFUSED: Not covered under 30 kg (person is 18 kg). No vetted dose covers this person; get help.
+  10y             id=hr_fdc_tb_continuation_30to34kg mg None-None once daily | fixed=30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13).
+  15y             REFUSED: Only covers weight under 35 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hr_fdc_tb_continuation_35to54kg']
+  adult           REFUSED: Only covers weight under 35 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hr_fdc_tb_continuation_55kg']
+  pregnant adult  REFUSED: Only covers weight under 35 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hr_fdc_tb_continuation_55kg']
+================================================================================
+hr_fdc_tb_continuation_35to54kg | HR fixed-dose combination | Provisional
+  newborn         REFUSED: Not covered under 35 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y              REFUSED: Not covered under 35 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5y              REFUSED: Not covered under 35 kg (person is 18 kg). No vetted dose covers this person; get help.
+  10y             REFUSED: Not covered under 35 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hr_fdc_tb_continuation_30to34kg']
+  15y             id=hr_fdc_tb_continuation_35to54kg mg None-None once daily | fixed=35 to under 55 kg: 3 tablets once daily (MSF/PIH Appendix 13).
+  adult           REFUSED: Only covers weight under 55 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hr_fdc_tb_continuation_55kg']
+  pregnant adult  REFUSED: Only covers weight under 55 kg (person is 70 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hr_fdc_tb_continuation_55kg']
+================================================================================
+hr_fdc_tb_continuation_55kg | HR fixed-dose combination | Provisional
+  newborn         REFUSED: Not covered under 55 kg (person is 3 kg). No vetted dose covers this person; get help.
+  1y              REFUSED: Not covered under 55 kg (person is 10 kg). No vetted dose covers this person; get help.
+  5y              REFUSED: Not covered under 55 kg (person is 18 kg). No vetted dose covers this person; get help.
+  10y             REFUSED: Not covered under 55 kg (person is 30 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hr_fdc_tb_continuation_30to34kg']
+  15y             REFUSED: Not covered under 55 kg (person is 50 kg). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['hr_fdc_tb_continuation_35to54kg']
+  adult           id=hr_fdc_tb_continuation_55kg mg None-None once daily | fixed=55 kg and over: 4 tablets once daily (MSF/PIH Appendix 13).
+  pregnant adult  id=hr_fdc_tb_continuation_55kg mg None-None once daily | fixed=55 kg and over: 4 tablets once daily (MSF/PIH Appendix 13).
+================================================================================
+vitamin_k_rifampicin_late_pregnancy | vitamin K | Provisional
+  newborn         REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y              REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y              REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult  id=vitamin_k_rifampicin_late_pregnancy mg None-None once daily | fixed=Pregnant woman on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery
+================================================================================
+fluconazole_thrush_child | Fluconazole | Provisional
+  newborn         id=fluconazole_thrush_child MAIN WITHHELD; alt doses: [('newborn 0 to 14 days (SmPC; MSF remark)', 9.0, 18.0, 'every 72 hours')]
+  1y              id=fluconazole_thrush_child mg 30.0-60.0 once daily | fixed= | alts applying: SmPC mucosal candidiasis (28 days to 11 years)
+  5y              id=fluconazole_thrush_child mg 54.0-108.0 once daily | fixed= | alts applying: SmPC mucosal candidiasis (28 days to 11 years)
+  10y             id=fluconazole_thrush_child mg 90.0-180.0 once daily | fixed= | alts applying: SmPC mucosal candidiasis (28 days to 11 years)
+  15y             id=fluconazole_thrush_child mg 150.0-200 once daily | fixed= [capped]
+  adult           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_thrush_adult']
+  pregnant adult  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_thrush_adult']
+================================================================================
+fluconazole_thrush_adult | Fluconazole | Provisional
+  newborn         REFUSED: Not covered under age 18 years (person is 0.02). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_thrush_child']
+  1y              REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_thrush_child']
+  5y              REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_thrush_child']
+  10y             REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_thrush_child']
+  15y             REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_thrush_child']
+  adult           id=fluconazole_thrush_adult mg None-None once daily | fixed=Adults: 50 to 200 mg once daily (max. 400 mg) (MSF). | alts applying: SmPC adult (loading then daily)
+  pregnant adult  id=fluconazole_thrush_adult mg None-None once daily | fixed=Adults: 50 to 200 mg once daily (max. 400 mg) (MSF). | alts applying: SmPC adult (loading then daily) | PREGNANCY WARNING
+================================================================================
+fluconazole_vaginal_candidiasis_adult | Fluconazole | Provisional
+  newborn         REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y              REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y             REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y             REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult           id=fluconazole_vaginal_candidiasis_adult mg None-None single dose | fixed=Adults: 150 mg as a single dose (MSF: only if local treatment fails; SmPC).
+  pregnant adult  id=fluconazole_vaginal_candidiasis_adult mg None-None single dose | fixed=Adults: 150 mg as a single dose (MSF: only if local treatment fails; SmPC). | PREGNANCY WARNING
+================================================================================
+fluconazole_cryptococcal_child | Fluconazole | Provisional
+  newborn         REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              id=fluconazole_cryptococcal_child mg 120.0-120.0 once daily | fixed= | alts applying: MSF consolidation (next 8 weeks); MSF secondary prophylaxis; SmPC cryptococcal meningitis (28 days to 11 years)
+  5y              id=fluconazole_cryptococcal_child mg 216.0-216.0 once daily | fixed= | alts applying: MSF consolidation (next 8 weeks); MSF secondary prophylaxis; SmPC cryptococcal meningitis (28 days to 11 years)
+  10y             id=fluconazole_cryptococcal_child mg 360.0-360.0 once daily | fixed= | alts applying: MSF consolidation (next 8 weeks); MSF secondary prophylaxis; SmPC cryptococcal meningitis (28 days to 11 years)
+  15y             id=fluconazole_cryptococcal_child mg 600.0-600.0 once daily | fixed= | alts applying: MSF consolidation (next 8 weeks); MSF secondary prophylaxis
+  adult           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_cryptococcal_adult']
+  pregnant adult  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_cryptococcal_adult']
+================================================================================
+fluconazole_cryptococcal_adult | Fluconazole | Provisional
+  newborn         REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_cryptococcal_child']
+  5y              REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_cryptococcal_child']
+  10y             REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_cryptococcal_child']
+  15y             REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['fluconazole_cryptococcal_child']
+  adult           id=fluconazole_cryptococcal_adult mg None-None once daily | fixed=Adults: 1200 mg once daily for 1 week (after amphotericin B + flucytosine) or 2 weeks (with amphotericin B or flucytosin | alts applying: MSF secondary prophylaxis; SmPC adult
+  pregnant adult  id=fluconazole_cryptococcal_adult mg None-None once daily | fixed=Adults: 1200 mg once daily for 1 week (after amphotericin B + flucytosine) or 2 weeks (with amphotericin B or flucytosin | alts applying: MSF secondary prophylaxis; SmPC adult | PREGNANCY WARNING
+================================================================================
+nifedipine_severe_hypertension_pregnancy | Nifedipine | Provisional
+  newborn         REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  1y              REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  5y              REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  10y             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  15y             REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  adult           REFUSED: This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help.
+  pregnant adult  id=nifedipine_severe_hypertension_pregnancy mg None-None up to 3 doses, 20 minutes apart | fixed=Pregnant or postpartum woman: immediate-release nifedipine 10 mg by mouth; if BP still 160/110 or more after 20 minutes  | alts applying: NSW RHW (Australia)
+================================================================================
+vitamin_k_rodenticide_child | vitamin K | Provisional
+  newborn         REFUSED: Not covered under age 0.08 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              id=vitamin_k_rodenticide_child mg 4.0-4.0 2 to 4 times a day | fixed= | alts applying: EPA child fixed dose; Quebec antidote guide, no active bleeding; Quebec antidote guide, active bleeding (IV)
+  5y              id=vitamin_k_rodenticide_child mg 7.2-7.2 2 to 4 times a day | fixed= | alts applying: EPA child fixed dose; Quebec antidote guide, no active bleeding; Quebec antidote guide, active bleeding (IV)
+  10y             id=vitamin_k_rodenticide_child mg 12.0-12.0 2 to 4 times a day | fixed= | alts applying: EPA child fixed dose; Quebec antidote guide, no active bleeding; Quebec antidote guide, active bleeding (IV)
+  15y             id=vitamin_k_rodenticide_child mg 20.0-20.0 2 to 4 times a day | fixed= | alts applying: EPA child fixed dose; Quebec antidote guide, no active bleeding; Quebec antidote guide, active bleeding (IV)
+  adult           REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['vitamin_k_rodenticide_adult']
+  pregnant adult  REFUSED: Not covered above age 17.99 years (person is 30). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['vitamin_k_rodenticide_adult']
+================================================================================
+vitamin_k_rodenticide_adult | vitamin K | Provisional
+  newborn         REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              REFUSED: Not covered under age 18 years (person is 1). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['vitamin_k_rodenticide_child']
+  5y              REFUSED: Not covered under age 18 years (person is 5). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['vitamin_k_rodenticide_child']
+  10y             REFUSED: Not covered under age 18 years (person is 10). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['vitamin_k_rodenticide_child']
+  15y             REFUSED: Not covered under age 18 years (person is 15). Another vetted entry covers this age and weight; call again with indication set to its id. use_instead=['vitamin_k_rodenticide_child']
+  adult           id=vitamin_k_rodenticide_adult mg None-None 2 to 4 times a day | fixed=Adults: 10 to 50 mg by mouth, 2 to 4 times a day (EPA). | alts applying: EPA large initial dose, second-generation (superwarfarin); Quebec antidote guide, no active bleeding; Quebec antidote guide, active bleeding (IV)
+  pregnant adult  id=vitamin_k_rodenticide_adult mg None-None 2 to 4 times a day | fixed=Adults: 10 to 50 mg by mouth, 2 to 4 times a day (EPA). | alts applying: EPA large initial dose, second-generation (superwarfarin); Quebec antidote guide, no active bleeding; Quebec antidote guide, active bleeding (IV)
+================================================================================
+hydroxocobalamin_b12_deficiency_adult | Hydroxocobalamin | Provisional
+  newborn         REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y              REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y             REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y             REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult           id=hydroxocobalamin_b12_deficiency_adult mg 1-1 3 times a week | fixed=Adults: 1 mg IM 3 times a week for 2 weeks, then 1 mg every 2-3 months for life if not diet related; diet related: 1 mg  | alts applying: with nerve (neurological) symptoms
+  pregnant adult  id=hydroxocobalamin_b12_deficiency_adult mg 1-1 3 times a week | fixed=Adults: 1 mg IM 3 times a week for 2 weeks, then 1 mg every 2-3 months for life if not diet related; diet related: 1 mg  | alts applying: with nerve (neurological) symptoms
+================================================================================
+cyanocobalamin_b12_diet_adult | Cyanocobalamin | Provisional
+  newborn         REFUSED: Not covered under age 18 years (person is 0.02). No vetted dose covers this person; get help.
+  1y              REFUSED: Not covered under age 18 years (person is 1). No vetted dose covers this person; get help.
+  5y              REFUSED: Not covered under age 18 years (person is 5). No vetted dose covers this person; get help.
+  10y             REFUSED: Not covered under age 18 years (person is 10). No vetted dose covers this person; get help.
+  15y             REFUSED: Not covered under age 18 years (person is 15). No vetted dose covers this person; get help.
+  adult           id=cyanocobalamin_b12_diet_adult mg None-None once daily | fixed=Adults: cyanocobalamin tablets 50 to 150 micrograms daily, between meals (NHS SWL).
+  pregnant adult  id=cyanocobalamin_b12_diet_adult mg None-None once daily | fixed=Adults: cyanocobalamin tablets 50 to 150 micrograms daily, between meals (NHS SWL).
