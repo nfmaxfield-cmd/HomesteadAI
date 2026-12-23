@@ -67,3 +67,4 @@
 - Next: R16 writers (7 groups); then second vets of R15 remaining flagged (H626, H791, H805); med round 11; R17/R18 (rest of P3).
 - R16 cautions for writers: H666 archery for hunting (lawful hunting only), H681 fuel siphoning (salvage from own/abandoned with permission; CO/fire/ingestion STOPs), H689 defending the site (design only, no traps, no tactics), H672 brewing (legal notes), H663 reindeer (regional).
 - Med round 11 add: acetazolamide (altitude illness prevention/treatment, CDC Yellow Book/WMS), dexamethasone for HACE (different use from croup/asthma), nifedipine for HAPE (different use) — from H643.
+- 18:45 12-23 STATE: R15 fully done (all high-risk second-vetted: vetting2_a-d; gap fill H599/H626). R16 written so far: H643-H649, H664-H670. Running: R16 writers H650-H656 (resumed after restart), H657-H663 (permission prompt), H671-H677, H678-H684, H685-H691; first vets a (H643-H649), d (H664-H670).
