@@ -1,0 +1,44 @@
+ID|Domain|Subcategory|Covers|Priority|Best source|Notes
+H616|Teeth, eyes and ears|Eyeglasses and vision|Fitting stocked reading glasses, vision testing, eye protection|P2|To identify|
+H617|Teeth, eyes and ears|Ear, nose and throat|Ear infections, glue ear, nosebleeds, foreign bodies in nose and ear, hearing loss|P2|Where There Is No Doctor (Hesperian)|
+H618|Teeth, eyes and ears|Long-term dentistry|Temporary filling stock, tooth powder and brushes, fluoride sources, making and fitting dentures|P2|Where There Is No Dentist (Hesperian)|
+H619|Seeds and plant breeding|Seed storage and germination testing|Moisture, cold storage, germination tests|P2|Seed to Seed (Ashworth)|
+H620|Seeds and plant breeding|Grafting and propagation|Cuttings, layering, grafting|P2|The Grafter's Handbook (Garner)|
+H621|Electrical and electronics|Electronics repair|Multimeter use, soldering, repairing chargers and radios|P2|To identify|
+H622|Electrical and electronics|Computer and phone upkeep offline|Keeping laptops and phones running without internet|P2|To identify|
+H623|Electrical and electronics|12-volt systems|DC wiring, fuses, wire sizing, connectors|P2|To identify|
+H624|Electrical and electronics|Electrical troubleshooting|Finding faults with a multimeter|P2|To identify|
+H625|Electrical and electronics|Battery charging and care|Chargers, AA and AAA rechargeables, storage|P2|To identify|
+H626|Personal self-defense and fitness|Lifting and ergonomics|Safe lifting, injury prevention|P2|NIOSH lifting guidance|
+H627|Firearms (lawful use and care)|Marksmanship|Fundamentals, zeroing, practice|P2|IHEA hunter education|
+H628|Firearms (lawful use and care)|Firearm cleaning and repair|Cleaning, maintenance, replacing worn parts with factory parts; misfire, hangfire, squib and barrel obstruction|P2|Manufacturer manuals; IHEA standards|
+H629|Firearms (lawful use and care)|Ammunition storage and stockpile planning|Shelf life, storage conditions, stockpile arithmetic (no load data, no powder or primer making)|P2|SAAMI storage guidance|
+H630|Firearms (lawful use and care)|Self-defense law (Regional)|Self-defense statutes, use of force|P2|State and provincial statutes|
+H631|Firearms (lawful use and care)|Firearms law (Regional)|Possession, transport, US and Canada differences|P2|ATF; RCMP Canadian Firearms Program|
+H632|Home and property security|Caching and dispersal|Dispersed caches, records, hiding stores|P2|To identify|
+H633|Home and property security|Light, smoke and noise discipline|Not advertising stores, camouflage of the homestead|P2|FM 21-76 camouflage chapter|
+H634|Home and property security|Perimeter, alarms and observation|Simple alarms, dogs, lighting, observation posts (defensive only)|P2|To identify|
+H635|Home and property security|Recognising threats|Scouting, rumours, false alarms, verifying information|P2|To identify|
+H636|Home and property security|Night watch schedules|Rotations, fatigue, shift lengths|P2|To identify|
+H637|Home and property security|Securing stores and outbuildings|Locks, alarms, dogs for stores|P2|To identify|
+H638|Home and property security|Secure communication|Codes, call signs, what not to say on radio|P2|To identify|
+H639|Elders and disability|Mobility aids|Crutches, wheelchairs, walkers, repair and making|P2|To identify|
+H640|Elders and disability|Stroke recovery|Rehabilitation after stroke|P2|To identify|
+H641|Elders and disability|End-of-life care|Comfort care, dying at home|P2|To identify|
+H642|Religion, ethics and meaning|Religious texts and rites|Scriptures, prayers, rites for comfort and burial|P2|To identify|
+H807|Firearms (lawful use and care)|Bullet casting|Casting lead bullets: lead exposure and ventilation, moulds, sizing and lubing, safety; NO load data, no powder or primer making (owner approved casting 2026-11-05 before the loss; old K808)|P2|Lyman cast bullet handbook (process sections only); CDC/NIOSH lead|
+H789|Software and automation|Offline development environment|Keeping Arduino IDE, Python, VS Code, Node-RED, board packages, libraries and docs installable and usable with no internet; backup copies; testing an offline reinstall|P2|Arduino IDE docs; python.org; Espressif offline installer docs|
+H790|Software and automation|Programming fundamentals: Python|Teaching Python basics for homestead tools: variables, loops, files, serial and MQTT, logging data; usable as lessons for a child|P2|Python tutorial (docs.python.org)|
+H791|Software and automation|Programming fundamentals: C/C++ for microcontrollers|Arduino-style C/C++: setup/loop, pins, timing without delay, interrupts, debugging over serial|P2|Arduino language reference|
+H792|Software and automation|Microcontrollers|Choosing and using Arduino AVR, ESP32 and STM32 boards: power, pins, flashing, recovering a bricked board|P2|Arduino docs; Espressif ESP-IDF docs; ST STM32 docs|
+H793|Software and automation|Raspberry Pi and single-board computers|Setting up Raspberry Pi OS offline, SD card imaging and backups, headless use, safe shutdown, SD card wear|P2|Raspberry Pi documentation|
+H794|Software and automation|Sensors|Temperature, humidity, water level (ultrasonic, pressure, float), soil moisture, current, motion and door sensors: wiring, calibration, failure modes|P2|Manufacturer datasheets; university extension sensor guides|
+H795|Software and automation|Relays, actuators and safe switching|Low-voltage relays, MOSFETs, contactors, enclosures, flyback diodes; mains only via listed modules and the electrical cards (H271, H623)|P2|Manufacturer datasheets; NFPA 70 via H271|
+H796|Software and automation|Pump and irrigation control|Timed and level-based pump and irrigation control with HAND-OFF-AUTO switch, dry-run and low-tank cutoff, fail-off|P2|University extension irrigation guides; pump manuals|
+H798|Software and automation|Greenhouse monitoring and venting|Temperature/humidity logging, vent and fan control, non-electric backup vent openers, heater fail-off|P2|University extension greenhouse guides|
+H800|Software and automation|Property cameras and motion alerts|Own-property cameras and motion/gate alerts (lawful, not aimed at neighbours or roads): Frigate or MotionEye, wired cameras, storage, power|P2|Frigate docs (docs.frigate.video); Home Assistant docs|
+H801|Software and automation|Local networks without internet|Own Wi-Fi access point, LoRa sensor links, mesh; addressing, range testing; see H761 for messaging|P2|Raspberry Pi docs; LoRa/Meshtastic docs (to approve)|
+H802|Software and automation|MQTT, Node-RED and Home Assistant (local only)|Running Mosquitto, Node-RED and Home Assistant with no cloud: install while online, cold-start offline, backups|P2|Home Assistant docs; Node-RED docs; Mosquitto docs|
+H803|Software and automation|Data logging and records|Logging sensor data to SD/CSV/database, timekeeping without internet (RTC), reviewing trends|P2|Python docs; Node-RED docs|
+H805|Software and automation|Powering electronics off-grid|12/24 V supplies, buck converters, battery backup, solar, sleep modes, power budgets|P2|Manufacturer datasheets; see H623 and Energy and power|
+H806|Software and automation|Power monitoring|Battery state, current clamps and DC shunts, logging energy use to find waste|P2|Manufacturer datasheets; university extension energy guides|
