@@ -1,0 +1,8 @@
+ID|status|claims checked|errors found|errors fixed|first|note
+H476|Provisional|40|4|4|2026-12-23|All repo claims match build_instructions/MCP_SERVER; HomesteadAI-on-SSD was mis-cited to R2 (now writer adaptation); add-pdf, selftest, fault-2 completed; AnythingLLM storage page added (path, contents, embedder in storage\models, v1.21 move)
+H477|Provisional|30|1|1|2026-12-23|UKY/UW/Health Canada re-opened, match; inverter must match battery voltage added; Dell 54/64 Wh 15 V, 65 W barrel or USB-C adapter, TB4 Power Delivery (charging not stated), temps added; adapter-ceiling example
+H478|Provisional|28|3|3|2026-12-23|Store-at-room-temperature mis-read of Health Canada fixed; conflict FACT rewritten/split; children's reach unverified; Dell battery, CR2032, adapter, depleted-battery step, storage range added
+H479|Unverified|12|0|0|2026-12-23|Repo facts match CLAUDE.md and docs; teaching method all writer adaptation, no source
+H480|Provisional|35|5|5|2026-12-23|Hesperian/CDC/OJJDP re-opened; consent, phone, support wording fixed; CDC item corrected and missing items added; money/shelter step added; regain-control unverified; no force/weapons; OVW page fetch failed (robots)
+H481|Provisional|30|6|6|2026-12-23|OJJDP/OVC/NDSU re-opened; coercion wording, STOP unsafe (consult both first; ending unverified), prepare, follow-up, circle, restitution, suitable-cases fixed to print
+H482|Provisional|25|2|2|2026-12-23|UMaine/NDSU re-opened; suspend-the-rules split per NDSU footnote; minutes/length to print; unconfirmed agenda, ground-rule and minutes parts marked unverified
