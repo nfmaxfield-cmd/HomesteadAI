@@ -227,3 +227,10 @@ R7 counts: 13 human medicine/use needs (5 drafting in round 5), 1 veterinary gro
 - HIV post-exposure prophylaxis and hepatitis B vaccine/immune globulin after a needlestick (no opened source with regimen or time window) — cards: H462
 - intrapartum antibiotics for group B strep (NHS says midwife decides; no regimen opened) — cards: H467
 - varicella-zoster immune globulin or aciclovir after chickenpox contact in pregnancy (no opened source) — cards: H467
+
+## R12 writer needs (H490-H496, 2026-12-23)
+
+- fluoxetine for moderate-severe depression in adults, first choice with suicidal thoughts (mhGAP-HIG 2015 names it; doses not copied) — cards: H491
+- antidepressant (SSRI such as fluoxetine, or TCA) for adult PTSD when therapy fails or is unavailable (mhGAP-HIG 2015; NHS PTSD); table amitriptyline_depression is a different use — cards: H490
+- nicotine replacement for stopping smoking (no source opened) — cards: H493
+- alcohol withdrawal medicine: mhGAP uses diazepam (3-4 days, max 7) — controlled substance, kept out of the library by EXCLUDED_TOPICS; listed so the owner can see the gap, NOT a request to add — cards: H493
