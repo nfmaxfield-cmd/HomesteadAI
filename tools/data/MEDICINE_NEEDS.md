@@ -184,3 +184,21 @@ R7 counts: 13 human medicine/use needs (5 drafting in round 5), 1 veterinary gro
 - aspirin after stroke (only once bleeding excluded) — cards: H453 — needs a source first
 - levodopa (Parkinson's disease) — cards: H453
 - Not added (controlled, excluded on purpose): buccal/intranasal midazolam and phenobarbital for seizures; codeine combinations for migraine or pain — cards: H448, H453
+
+## R11 writer needs (H462-H468, 2026-12-23)
+
+- antihistamine (promethazine or diphenhydramine) as pre-treatment before high-risk antitoxin, and doubled antihistamine after allergic shock (Hesperian WTND ch. 9 p. 70) — cards: H462
+- subcutaneous fluids (hypodermoclysis): normal saline and other fluids, per-site rate, per-site and total daily volume, 2-hour maximum, potassium addition, hyaluronidase (AAFP 2001) — cards: H462
+- antibiotics for septic arthritis and osteomyelitis (by-mouth step-down, course length, penicillin allergy); only IV cloxacillin is in the table — cards: H463 — needs a source first
+- steroid nasal sprays, allergic rhinitis (NHS) — cards: H464
+- long-term immune medicines (methotrexate, hydroxychloroquine, azathioprine) and long-term steroid plans — cards: H464 — needs a source first; doctor-started only
+- tenofovir (chronic hepatitis B) and sofosbuvir-based regimens (hepatitis C; not in pregnancy or breastfeeding) (MSF viral hepatitis) — cards: H465
+- hepatitis B vaccine: birth dose, catch-up and post-exposure schedules (MSF viral hepatitis) — cards: H465
+- contraceptive injection (DMPA), implants (levonorgestrel/etonogestrel), copper and hormonal IUDs — cards: H466, H262 — needs a source (FPH chapters on these not opened)
+- gentamicin for severe kidney infection in pregnancy (MSF ONC 4.2) — cards: H467
+- benzathine benzylpenicillin IM for syphilis, and erythromycin for syphilis with penicillin allergy (MSF ONC 4.2) — cards: H467
+- chlamydia: azithromycin (pregnancy, with ceftriaxone for gonorrhoea), doxycycline, erythromycin (pregnancy) (MSF ONC 4.2; MSF CG abnormal vaginal discharge) — cards: H467, H468
+- cefixime by mouth for gonorrhoea when ceftriaxone unavailable (MSF CG) — cards: H468
+- tinidazole or metronidazole single dose (and longer course for failure) for bacterial vaginosis and trichomoniasis (MSF CG) — cards: H468
+- clindamycin IV with gentamicin, infection after birth/abortion with penicillin allergy (MSF CG UGTI) — cards: H468
+- chickenpox and rubella exposure in pregnancy (immune globulin, antivirals) — cards: H467 — needs a source first
