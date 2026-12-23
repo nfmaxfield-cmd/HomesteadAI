@@ -1,0 +1,89 @@
+# Medicine round 10, vetter B (independent), 2026-12-23
+
+What I vetted: round10.json (17 entries), round10_live_patch.json (8 patches) and round10_archived_entries.json, as of commit 101b461. That commit already holds vetter A's data edits. I formed my verdicts from my own fetches before I saw those edits. I did not read MED_VET_10_A.md or round10_NOTES.md conclusions.
+Budget used: 6 searches and 14 fetches. Every domain was checked against cards/approved_sites.txt before the fetch.
+Calculator check: I merged staging and patch into a temp copy of the table (HOMESTEAD_TOOLDATA=/tmp/r10b/data) and spot-ran it. Tests: `python3 -m pytest -q homestead_tools test_lint.py` gave 49 passed.
+
+## Sources I opened (all fetch-tool summaries, not raw text)
+- S1 CDC STI 2021 Chlamydial Infections, cdc.gov/std/treatment-guidelines/chlamydia.htm (stored copy dated 2026-12-22). Eye, aged ≤30 days: erythromycin 50 mg/kg/day in 4 doses for 14 days, no alternative listed. Azithromycin: data are "limited" and "a short therapy course might be effective" (no dose given). Also on the page: topical treatment alone is inadequate; about 80% efficacy; follow-up; IHPS in infants "<6 weeks". Pneumonia "typically occurs at age 1–3 months": erythromycin as above, alternative "Azithromycin suspension 20 mg/kg body weight/day orally, 1 dose daily for 3 days", and "a second course of therapy might be required". Doxycycline "contraindicated during the second and third trimesters". Presumptive treatment of exposed neonates is "not indicated".
+- S2 MSF Clinical guidelines, Neonatal conjunctivitis (medicalguidelines.msf.org). 0-7 days: ceftriaxone 50 mg/kg IM once, max 125 mg. 8-28 days: the same, plus azithromycin 20 mg/kg once daily for 3 days. If azithromycin is unavailable: erythromycin 12.5 mg/kg 4 times daily for 14 days. Also: the 48-hour persistence rule, tetracycline 1% every hour until systemic treatment, eye cleaning 4 times a day, a pyloric-stenosis warning (higher risk with erythromycin), and treat the mother and partner.
+- S3 MSD Manual Professional, Neonatal conjunctivitis (msdmanuals.com; different publisher). Recommends erythromycin or azithromycin systemically. Prints no mg/kg dose, so it is not a dose source. Also: efficacy "only 80%", topical treatment alone ineffective, HPS warning.
+- S4 Losec MUPS 10 mg SmPC (Neon Healthcare), emc product 1493. This is a **second omeprazole SmPC, from a different company than the writer's Zentiva SmPC 15127**. Child over 4 years, H. pylori, specialist-supervised, "most commonly 7 days but sometimes up to 14 days". Bands: 15-30 kg omeprazole 10 mg + amoxicillin 25 mg/kg + clarithromycin 7.5 mg/kg; 31-40 kg 20 mg + 750 mg + 7.5 mg/kg; >40 kg 20 mg + 1 g + 500 mg; all twice daily for one week. 4.3: hypersensitivity, nelfinavir.
+- S5 Metronidazole 500 mg SmPC (Zentiva), emc product 14660. This is a **second metronidazole SmPC, from a different company than the writer's Milpharm SmPC 12817**. H. pylori, paediatric, combination therapy: "20 mg/kg/day not to exceed 500 mg twice daily for 7-14 days". No age is printed. "Official guidelines should be consulted". Paraphrased extra lines: under 10 years "a more suitable dosage form should be used"; 4.6 pregnancy "contraindicated in the first trimester" (fetch-tool paraphrase), short high-dose regimens not recommended; stop breastfeeding until 12-24 h after therapy ends.
+- S6 WHO TB operational handbook Module 5 (2022) PDF, tbksp.who.int, offset 255000. Section 5.2.7.4 "Dosing of first-line medicines in older children and adolescents over 25 kg". **Table 5.7 "Recommended dosage by weight for children and adolescents weighing over 25 kg using adult fixed-dose combinations (excluding the short intensive TB meningitis regimen)"**, columns HRZE 75/150/400/275 and HR 75/150. Rows: 25–<30 kg 2/2 with footnote a ("Dosages based on expert opinion"); 30–<35 kg 3/3; 35–<50 kg 4/4; 50–<65 kg 4/4; ≥65 kg 5/5. Text: "For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed." Table 5.5 (dispersible tablets) ends "≥25 Adult dosages recommended".
+- S7 tbksp.who.int node 2145 (section 5.2.7.2). Table 5.5 is an image here; no 25 kg data. node 2149: no table.
+- S8 MSF/PIH Appendix 13, Daily dose using FDCs (medicalguidelines.msf.org/ar/node/1205, updated Oct 2022). The fetch came back **garbled**. It shows bands of **23-29 kg (intensive)** and **22-29 kg (continuation)** rather than 25-29, with tablet counts I could not read reliably.
+- S9 Levofloxacin 500 mg SmPC (Ipca), emc product 12153, 4.2 renal table. 50-20 ml/min: first dose 500 mg (500 mg regimens), then 250 mg/24 h. 19-10: 125 mg/24 h. <10 (including HD and CAPD): 125 mg/24 h. No extra doses after HD or CAPD. Liver: no change. Elderly: no change other than for kidney function. The fetch tool also **could not tell whether the "first dose" cell spans all rows**.
+- S10 Movicol Paediatric Plain SmPC, emc 52. S11 NHS "How and when to take macrogol". S12 Bristol lactulose 3.335 g/5 ml SmPC, emc 14902 (rev 21/01/2025). Every macrogol and lactulose number on the staged entries matches what I read (details are under the entries below).
+
+## Verdicts: new entries
+| id | verdict | reason |
+|---|---|---|
+| erythromycin_chlamydia_eye_newborn | **fit** | S1 and S2 agree: 12.5 mg/kg 4 times a day (CDC 50 mg/kg/day ÷ 4) for 14 days. The age band matches CDC "≤30 days" (0.083 is 30.3 days, close enough). Verified is correct: two Tier 1 sources agree. MSF's "if azithromycin unavailable" ranking is kept. |
+| erythromycin_chlamydia_pneumonia_infant | **fit** (see the coverage note) | Matches S1. CDC is the single source, so Provisional is correct. |
+| azithromycin_chlamydia_eye_newborn | **change needed (minor)** | Matches S2: 20 mg/kg once daily for 3 days, 8-28 days with ceftriaxone, and only for persistence at 0-7 days. Provisional is correct. Change 1 below. |
+| azithromycin_chlamydia_pneumonia_infant | **fit** | Matches S1 (CDC alternative). Provisional is correct. |
+| omeprazole_h_pylori_child_15to30kg | **change needed (source and status)** | The dose matches S4. Change 2 below. |
+| omeprazole_h_pylori_child_31kg | **change needed (source and status)** | Omeprazole 20 mg matches S4 for 31-40 kg and >40 kg. The companion doses match too. Change 2 below. |
+| metronidazole_h_pylori_child | **change needed** | 10 mg/kg twice a day, max 500 mg a dose, 7-14 days matches S5 (second SmPC). It stays Provisional because the age-4 floor is an inference. Changes 3 and 4 below. |
+| hrze_fdc_tb_intensive_25to29kg | **fit + minor GAP line** | The Table 5.7 identity is confirmed (S6): drug-susceptible first-line, adult FDCs, children and adolescents over 25 kg, not TBM. The row "25–<30" gives 2 tablets with the "expert opinion" footnote. max_weight 30 (exclusive) is correct. Provisional is correct (SHINE agrees, but that is a copy already marked unverified). Change 5 below. |
+| hr_fdc_tb_continuation_25to29kg | **fit + minor GAP line** | As above: 2 HR tablets. Change 5 below. |
+| lactulose_constipation_child_1to6 | **fit** | S12: 5-10 ml, start and maintenance (3-7 g). The 1 to 6.99 band meets the live 7to14 entry. Provisional is correct (one dose source; NHS prints no doses). |
+| lactulose_constipation_infant_under1 | **fit** | S12: up to 5 ml (up to 3 g). I agree with newborn_ok false: the SmPC says children's use should be "exceptional and under medical supervision", and newborns go to get-help. Calculator note A below. |
+| macrogol_constipation_infant_1to11m | **change needed (lookup)** | NHS "half to 1 sachet a day" and the SmPC's "not recommended under 1 year" are both shown. Provisional is correct. Change 6 below. |
+| macrogol_constipation_child_1to5 | **change needed (lookup)** | Start 1 sachet a day agrees. Under 2 years the maximum differs: SmPC 2 a day, NHS up to 4; both are kept. Provisional is correct (I reached this before seeing vetter A's identical change). Change 6 below. |
+| macrogol_constipation_child_6 | **change needed (lookup)** | SmPC 1 sachet (1-6 years band) and NHS 1 twice a day (6-11) are both kept. "Stricter" is used correctly here: same use and same quantity (the start dose). Provisional is correct. Change 6 below. |
+| macrogol_constipation_child_7to11 | **change needed (lookup)** | 2 a day with a maximum of normally 4 agrees in SmPC and NHS. Verified is correct. Change 6 below. |
+| macrogol_faecal_impaction_child_5to11 | **change needed (lookup)** | Day 1-4: 4, 6, 8, 10 sachets; days 5-7: 12; all within 12 h; stop at disimpaction. SmPC and NHS agree (NHS also says "within 12 hours" for under-12s). Both durations are kept (SmPC up to 7 days, NHS usually up to 3). Verified is correct. The confirm_condition is good. Change 6 below. |
+| macrogol_faecal_impaction_child_1to4 | **change needed (lookup)** | The NHS schedule (2, 4×2 days, 6×2 days, 8) matches S11. The SmPC's "not recommended under 5" is kept as a disagreement. Provisional is correct. Change 6 below. |
+
+## Verdicts: live patch and archive
+| patch | verdict | reason |
+|---|---|---|
+| archive erythromycin_/azithromycin_chlamydia_newborn_infant | **fit (approve)**, with the coverage note acknowledged | Replacement ids exist, there are no duplicate uses, and the archive copy is complete. |
+| doxycycline_epididymitis_adult: avoid_in_pregnancy plus cautions | **fit** | The CDC wording matches S1. I did not re-open MSF doxycycline (budget); it was opened by the writer and by vetter A. The calculator shows PREGNANCY WARNING when pregnant=True. |
+| levofloxacin_epididymitis_adult: renal alternatives | **change needed (minor)** | The numbers match S9. The fixed_dose now states the first-dose ambiguity (good: field_notes are not shown to the reader). Change 7 below. |
+| lactulose_constipation_child_7to14: Bristol source and maintenance disagreement | **fit** | Matches S12: start 15 ml (10 g), maintenance 10-15 ml (7-10 g). It stays Provisional. I did not see vetter A's added "maintenance below 15 ml use bottles" line in my fetch, so I neither confirm nor dispute it. |
+| hrz 16-24.9, hrze 30-34, hr 30-34 pointer warnings, plus vetter A's WHO 30–<35 = 3 tablets disagreement and alternative | **fit** | I independently read WHO 30–<35 kg = 3/3 (S6). Keeping it beside MSF/PIH's 2 (and SHINE's 2) follows include-all. I agree with not patching the 35 kg+ rows until Table 5.7 is re-read verbatim. |
+
+## Exact changes needed (apply to round10.json and the patch before merge)
+1. **azithromycin_chlamydia_eye_newborn**: add to seek_help: "29 to 30 days old: the MSF azithromycin eye dose stops at 28 days; CDC's erythromycin eye regimen covers infants aged ≤30 days - use erythromycin_chlamydia_eye_newborn (vetter B round 10)." Reason: a 29-30-day-old is refused here with "No vetted dose covers this person", and the calculator's sibling pointer only looks at the same medicine.
+2. **omeprazole_h_pylori_child_15to30kg** and **omeprazole_h_pylori_child_31kg**:
+   - Add the source: {source: "Losec MUPS 10 mg gastro-resistant tablets, SmPC (Neon Healthcare Ltd), via emc medicines.org.uk, 4.2 children over 4 years H. pylori; fetch tool served a stored copy dated 2026-10-07", url: "https://www.medicines.org.uk/emc/product/1493/smpc", quote: "children over 4 years, H. pylori duodenal ulcer, 'should be supervised by a specialist'; 'most commonly 7 days but sometimes up to 14 days'; 15 to 30 kg 'Losec 10 mg, amoxicillin 25 mg/kg body weight and clarithromycin 7.5 mg/kg body weight'; 31 to 40 kg 'Losec 20 mg, amoxicillin 750 mg and clarithromycin 7.5 mg/kg body weight'; > 40 kg 'Losec 20 mg, amoxicillin 1 g and clarithromycin 500 mg', twice daily for one week; 4.3 hypersensitivity to substituted benzimidazoles; nelfinavir [fetch-tool excerpt]", tier 2, date 2026-12-23}.
+   - Status: **Verified** for both. Two Tier 2 SmPCs from different companies (Zentiva and Neon/Losec) agree on dose, bands, age and duration. The GGC 14-day course stays as a disagreement.
+   - On 15to30, add a field_note: "30 to under 31 kg is in neither SmPC band; given the lower 10 mg (writer/round 9 boundary)". If the coordinator treats that edge as critical, keep 15to30 Provisional and lift only 31kg.
+   - Strengths on 15to30: add "Losec MUPS 10 mg gastro-resistant tablets (SmPC read)".
+3. **metronidazole_h_pylori_child**:
+   - Add the source: {source: "Metronidazole 500 mg Film-Coated Tablets, SmPC (Zentiva Pharma UK Limited), via emc medicines.org.uk; fetch tool served a stored copy, date unknown", url: "https://www.medicines.org.uk/emc/product/14660/smpc", quote: "H. pylori eradication, paediatric, as part of combination therapy: 20 mg/kg/day not to exceed 500 mg twice daily for 7-14 days; 'Official guidelines should be consulted before initiating therapy'; no age printed for this use [fetch-tool paraphrase]", tier 2, date 2026-12-23}.
+   - Add a warning: "Zentiva metronidazole SmPC (fetch-tool paraphrase): children under 10 years - 'a more suitable dosage form should be used' (liquid, not 500 mg tablets)."
+   - Add to contraindications (include-all, teenagers): "Zentiva SmPC 4.6 (fetch-tool paraphrase): contraindicated in the first trimester; short high-dose regimens not recommended in pregnancy or lactation; breastfeeding stop until 12-24 hours after therapy ends."
+   - Status stays Provisional: the dose now has two sources, but the age floor is an inference.
+4. **metronidazole_h_pylori_child**: set min_weight_kg 15, and add a field_note: "inference, same basis as min_age 4: the only sourced child H. pylori omeprazole dose starts at 15 kg (two omeprazole SmPCs); under 15 kg no complete regimen exists". Without this, a 13 kg 5-year-old gets a metronidazole dose (calculator run: 130 mg twice a day) with no omeprazole partner.
+5. **hrze_fdc_tb_intensive_25to29kg** and **hr_fdc_tb_continuation_25to29kg**: add a warning: "MSF/PIH Appendix 13 (Oct 2022) uses a 23-29 kg band (intensive) and a 22-29 kg band (continuation) rather than 25-29 kg; the tablet counts in those rows could not be read reliably (garbled fetch, vetter B round 10) - GAP, re-read next round; if they differ from WHO Table 5.7, add them as a disagreement (include-all)." No number goes on the entry.
+6. **All six macrogol entries**: add `"macrogol"` and `"Movicol"` to alternative_names, labelled in the existing writer-knowledge field note. Calculator run: `drug_dose('macrogol', 3, 14, 'constipation')` and `drug_dose('Movicol', ...)` both return "No vetted entry for medicine ... do not guess a dose". Only the exact name or "macrogol 3350" works, so the offline AI would most likely be told there is no dose. Add both names: no adult macrogol entry exists, so there is no clash. If an adult macrogol entry is added later, it must use the same name or the child bands will not be found.
+7. **levofloxacin_epididymitis_adult patch**: in the appended warning "Kidney disease (levofloxacin SmPC 4.2)...", add "the earlier line '...no reduced dose in this entry - GAP' is superseded by the three kidney alternatives (kept for history)". The live entry would otherwise say both "GAP" and "see alternatives".
+
+## Coverage note: the newborn chlamydia split (no change required; coordinator should acknowledge)
+- Eye, by age: erythromycin 0 to 0.083 (≤30 days, CDC); azithromycin 0 to 0.077 (28 days, MSF). There are no overlaps within a use. The only azithromycin gap is 29-30 days, and erythromycin covers it (change 1 adds a pointer).
+- Pneumonia: both medicines cover 0.083 to 0.25. Eye and pneumonia meet at 0.083. They are different uses, so there is no duplicate answer.
+- **What narrowed compared with the archived merged entries (0 to 0.25 for both uses):**
+  - Pneumonia under 1 month and eye infection from 1 to 3 months no longer have an entry. Both age limits come from CDC wording ("≤30 days"; "typically 1–3 months"), which matches the stricter reading that round 9 vetters A and B used for the 0.25 upper bound.
+  - The writer's pneumonia seek_help already sends under-1-month cough or fast breathing to the newborn sepsis entries, which is sound.
+  - I recommend accepting the narrowing, not lowering pneumonia to age 0. CDC's 1–3 months is a description of typical onset, but there is no sourced dose statement for pneumonia in neonates.
+
+## Calculator notes (tool side, not data; for the coordinator)
+- A. `drug_dose('lactulose', 0.02, 3.5)` refuses correctly, but the message names lactulose_constipation_adult ("Not covered under age 15"). This happens because `chosen or matched[0]` falls back to the first entry. It is harmless, but it may confuse the reader. The same applies to macrogol at age 12 (the message names the infant entry).
+- B. A child H. pylori query without an id lists every gated entry (adult and child) for confirmation. This works, but the list is long.
+
+## Holds
+None. No entry needs to be held back. Changes 1-7 are text, source, status and limit edits, and none of them needs a new number.
+
+## Merge recommendation
+Merge after changes 2, 3, 4 and 6. Change 6 is the important one: without it the macrogol entries cannot be found by their common name. Changes 1, 5 and 7 are small, safe text additions and can go in the same pass. Run all tests after applying.
+
+## Next round (from this vet)
+- Re-read WHO Table 5.7 verbatim and decide the 35 kg+ child/adolescent rows (4/4/4/5) against MSF/PIH.
+- Re-read MSF/PIH Appendix 13's 22/23-29 kg rows.
+- Open a second levofloxacin renal source (for example DailyMed/FDA) for the first-dose question and the 750 mg tularemia regimen.
+- Re-read NHS GGC's child H. pylori dose image if any text version exists.
+- Assumptions this vet relied on: fetch-tool summaries, not raw text, for every source. S5's pregnancy and "under 10" lines are paraphrase. S4 counts as independent of the Zentiva SmPC only by company; generic SmPCs copy the originator, and Losec is that originator.
