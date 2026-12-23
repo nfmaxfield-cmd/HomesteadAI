@@ -36,7 +36,8 @@
    "Pyridoxine to patients at risk of neuropathy (MSF/PIH isoniazid sheet): child 5 to 10 mg once daily; adult 10 mg once daily; breastfed infant 5 mg once daily. Dose from the live entries: pyridoxine_isoniazid_prevention (prevention) and pyridoxine_isoniazid_neuropathy (treatment of nerve damage).",
    "High-dose isoniazid (Hh, MSF/PIH, other regimens only): child under 30 kg 15-20 mg/kg, 30 kg and over 10-15 mg/kg, max 600 mg daily - NOT the standard first-line dose; not drafted. Hh pyridoxine (MSF/PIH): child 1-2 mg/kg (usual 10-50 mg) once daily, adult 100 mg once daily.",
    "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
-   "Isoniazid interactions (MSF/PIH sheet): antiseizure drugs, benzodiazepines and warfarin may need dose adjustment. Renal impairment is a neuropathy risk factor; no renal dose change printed."
+   "Isoniazid interactions (MSF/PIH sheet): antiseizure drugs, benzodiazepines and warfarin may need dose adjustment. Renal impairment is a neuropathy risk factor; no renal dose change printed.",
+   "Appendix 17 (MSF/PIH): pyridoxine advised for at-risk patients, 10 mg daily for adults and for children at or above 5 kg (differs from the sheet's child 5-10 mg; both printed by the same publisher - different sections)."
   ],
   "seek_help": [
    "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
@@ -65,7 +66,8 @@
    "'Child under 30 kg' (MSF/PIH). No minimum age printed in the opened appendix text; newborns left uncovered by the calculator (newborn_ok false) - writer choice, re-open for a newborn line.",
    "Main dose shown as the printed RANGE 7-15 mg/kg; the printed target is 10 mg/kg (in warnings).",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "isoniazid_tb_child_under30kg",
   "name": "Isoniazid",
@@ -109,7 +111,8 @@
    "Pyridoxine to patients at risk of neuropathy (MSF/PIH isoniazid sheet): child 5 to 10 mg once daily; adult 10 mg once daily; breastfed infant 5 mg once daily. Dose from the live entries: pyridoxine_isoniazid_prevention (prevention) and pyridoxine_isoniazid_neuropathy (treatment of nerve damage).",
    "High-dose isoniazid (Hh, MSF/PIH, other regimens only): child under 30 kg 15-20 mg/kg, 30 kg and over 10-15 mg/kg, max 600 mg daily - NOT the standard first-line dose; not drafted. Hh pyridoxine (MSF/PIH): child 1-2 mg/kg (usual 10-50 mg) once daily, adult 100 mg once daily.",
    "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
-   "Isoniazid interactions (MSF/PIH sheet): antiseizure drugs, benzodiazepines and warfarin may need dose adjustment. Renal impairment is a neuropathy risk factor; no renal dose change printed."
+   "Isoniazid interactions (MSF/PIH sheet): antiseizure drugs, benzodiazepines and warfarin may need dose adjustment. Renal impairment is a neuropathy risk factor; no renal dose change printed.",
+   "Appendix 17 (MSF/PIH): pyridoxine advised for at-risk patients, 10 mg daily for adults and for children at or above 5 kg (differs from the sheet's child 5-10 mg; both printed by the same publisher - different sections)."
   ],
   "seek_help": [
    "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
@@ -137,7 +140,8 @@
    "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
    "Printed target 5 mg/kg (range 4-6 mg/kg).",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "isoniazid_tb_30kg_adult",
   "name": "Isoniazid",
@@ -168,8 +172,7 @@
   "duration": "Intensive phase (first 2 months) and, for isoniazid and rifampicin, the continuation phase; total 4, 6, 9-12 or 12 months by regimen (MSF/PIH Table 9.1).",
   "strengths": [],
   "contraindications": [
-   "Hypersensitivity to rifamycins, or severe haematologic disorder (thrombocytopenia, purpura) during a previous rifamycin treatment (MSF/PIH).",
-   "As read by vetter A 2026-12-23 (fetch excerpt): 'Do not administer to patients with hypersensitivity reaction or severe haematologic disorders.' The fuller wording above (thrombocytopenia, purpura, previous rifamycin) was not seen in this read - kept from drafter read."
+   "Hypersensitivity reaction or severe haematologic disorders (thrombocytopenia, purpura) during a previous treatment with a rifamycin (MSF/PIH rifampicin sheet; full wording confirmed by vetter B 2026-12-23)."
   ],
   "warnings": [
    "Printed target dose 15 mg/kg once daily (range 10 to 20 mg/kg), max 600 mg daily (MSF/PIH).",
@@ -181,7 +184,8 @@
    "Rifampicin adverse effects (MSF/PIH): hepatotoxicity; influenza-like symptoms, thrombocytopenia, hypersensitivity reactions. Avoid or use with caution in hepatic disorders: hepatic impairment max 8 mg/kg once daily.",
    "Rifampicin reduces the effect of many drugs (MSF/PIH sheet: 'antimicrobials, some antiretrovirals, some hormones, antidiabetics' and others, including warfarin); hormonal contraception - see contraception warning (now READ on the page, writer-knowledge label removed). With fluconazole: give 12 hours apart, rifampicin in the morning, fluconazole in the evening (MSF rifampicin and fluconazole sheets).",
    "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
-   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; women of childbearing age on contraception should use an intrauterine device or a progestogen-only injectable (injectable medroxyprogesterone) for the whole TB treatment."
+   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken.",
+   "TB meningitis on the 6HRZEto regimen (a different, short intensive regimen; not drafted): rifampicin 20 mg/kg once daily, max 600 mg daily (MSF/PIH rifampicin sheet). Not the standard dose in this entry."
   ],
   "seek_help": [
    "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
@@ -209,7 +213,8 @@
    "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
    "'Child under 30 kg' (MSF/PIH). No minimum age printed in the opened appendix text; newborns left uncovered by the calculator (newborn_ok false) - writer choice, re-open for a newborn line.",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "rifampicin_tb_child_under30kg",
   "name": "Rifampicin",
@@ -240,8 +245,7 @@
   "duration": "Intensive phase (first 2 months) and, for isoniazid and rifampicin, the continuation phase; total 4, 6, 9-12 or 12 months by regimen (MSF/PIH Table 9.1).",
   "strengths": [],
   "contraindications": [
-   "Hypersensitivity to rifamycins, or severe haematologic disorder (thrombocytopenia, purpura) during a previous rifamycin treatment (MSF/PIH).",
-   "As read by vetter A 2026-12-23 (fetch excerpt): 'Do not administer to patients with hypersensitivity reaction or severe haematologic disorders.' The fuller wording above (thrombocytopenia, purpura, previous rifamycin) was not seen in this read - kept from drafter read."
+   "Hypersensitivity reaction or severe haematologic disorders (thrombocytopenia, purpura) during a previous treatment with a rifamycin (MSF/PIH rifampicin sheet; full wording confirmed by vetter B 2026-12-23)."
   ],
   "warnings": [
    "Printed target dose 10 mg/kg once daily (range 8 to 12 mg/kg), max 600 mg daily (MSF/PIH).",
@@ -253,7 +257,8 @@
    "Rifampicin adverse effects (MSF/PIH): hepatotoxicity; influenza-like symptoms, thrombocytopenia, hypersensitivity reactions. Avoid or use with caution in hepatic disorders: hepatic impairment max 8 mg/kg once daily.",
    "Rifampicin reduces the effect of many drugs (MSF/PIH sheet: 'antimicrobials, some antiretrovirals, some hormones, antidiabetics' and others, including warfarin); hormonal contraception - see contraception warning (now READ on the page, writer-knowledge label removed). With fluconazole: give 12 hours apart, rifampicin in the morning, fluconazole in the evening (MSF rifampicin and fluconazole sheets).",
    "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
-   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; women of childbearing age on contraception should use an intrauterine device or a progestogen-only injectable (injectable medroxyprogesterone) for the whole TB treatment."
+   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken.",
+   "TB meningitis on the 6HRZEto regimen (a different, short intensive regimen; not drafted): rifampicin 20 mg/kg once daily, max 600 mg daily (MSF/PIH rifampicin sheet). Not the standard dose in this entry."
   ],
   "seek_help": [
    "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
@@ -280,7 +285,8 @@
   "field_notes": [
    "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "rifampicin_tb_30kg_adult",
   "name": "Rifampicin",
@@ -349,7 +355,8 @@
    "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
    "'Child under 30 kg' (MSF/PIH). No minimum age printed in the opened appendix text; newborns left uncovered by the calculator (newborn_ok false) - writer choice, re-open for a newborn line.",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "pyrazinamide_tb_child_under30kg",
   "name": "Pyrazinamide",
@@ -417,7 +424,8 @@
   "field_notes": [
    "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "pyrazinamide_tb_30kg_adult",
   "name": "Pyrazinamide",
@@ -457,9 +465,11 @@
    "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
    "Writer adaptation: TB diagnosis and drug-resistance testing normally need a laboratory; treating presumed TB without them risks wrong treatment and resistance. Missed doses breed resistance - the full course matters.",
    "Ethambutol adverse effect (MSF/PIH): dose-related retrobulbar optic neuritis (vision loss), worse in renal impairment; hypersensitivity. Dose must be carefully adjusted to weight 'especially for children under 5 years' (visual changes hard to detect).",
-   "MSF/PIH: ethambutol is not routinely given to all children; it can be removed in non-HIV-infected children where HIV and/or isoniazid resistance is low.",
+   "MSF/PIH: ethambutol is not routinely given to all children (Appendix 13); 'Ethambutol can be removed from the 4- and 6-month regimens in non-HIV-infected children' where HIV and/or isoniazid resistance is low (Chapter 9).",
    "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
-   "Renal insufficiency (MSF/PIH ethambutol sheet): 15 to 25 mg/kg three times a week (not daily)."
+   "Renal insufficiency (MSF/PIH ethambutol sheet): 15 to 25 mg/kg three times a week (not daily).",
+   "Both printed on the MSF/PIH ethambutol sheet: 'Do not administer to patients with severe renal impairment' AND 'Renal insufficiency: 15 to 25 mg/kg 3 times a week'. Appendix 12 gives the 3-times-a-week schedule for creatinine clearance under 30 ml/min. Vetter note: the sheet does not say where 'renal insufficiency' ends and 'severe renal impairment' begins - get help before using it with kidney disease.",
+   "Optic neuritis (MSF/PIH Appendix 17): ethambutol and linezolid are the main causes; stop the suspect drug immediately if red-green colour vision is lost."
   ],
   "seek_help": [
    "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help.",
@@ -488,7 +498,8 @@
    "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
    "MSF/PIH prints one range for child and adult (no 30 kg split). Newborn: not covered (newborn_ok false, writer choice).",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "ethambutol_tb",
   "name": "Ethambutol",
@@ -521,15 +532,17 @@
    "See the single-drug TB entries for each component's contra-indications (MSF/PIH): severe hepatic impairment (H, Z), severe gout (Z), severe renal impairment or optic neuritis (E), past severe blood disorder on a rifamycin (R)."
   ],
   "warnings": [
+   "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
    "Adult tablet strengths as printed (MSF/PIH Appendix 13): intensive EHZR = ethambutol 275 mg / isoniazid 75 mg / pyrazinamide 400 mg / rifampicin 150 mg; continuation HR = isoniazid 75 mg / rifampicin 150 mg.",
    "Under 30 kg: the Appendix 13 rows (paediatric HZR 50/150/75 + ethambutol 100 mg, HR 50/75) came back garbled in two fetches - NOT used. Use the single-drug child entries (isoniazid/rifampicin/pyrazinamide _tb_child_under30kg, ethambutol_tb) or re-open the table. Vetter A 2026-12-23 third read (PDF p.246-247) returned under-30 kg rows, but the fetch tool said it 'inferred the column for each value from the dash positions', and the online page read said lower-band row assignments are unclear - still NOT used.",
    "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
    "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
    "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
    "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
-   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; women of childbearing age on contraception should use an intrauterine device or a progestogen-only injectable (injectable medroxyprogesterone) for the whole TB treatment."
+   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken."
   ],
   "seek_help": [
+   "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
    "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
   ],
   "sources": [
@@ -564,7 +577,8 @@
    "Band edges are writer choices from the printed bands: '30-34' = 30 to under 35 kg, '35-39' = 35 to under 40, '40-54' = 40 to under 55; '55-70' and 'over 70' both print 4 tablets, merged as 55 kg and over. A source with decimal edges would settle it; a design of experiment would not help.",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-23: re-read Appendix 13 in the PDF and online page (node/1205). Online page headings: '13.1 Conventional regimens for drug-susceptible TB' - 'Intensive phase' / 'Continuation phase'; the HR table used here is under 13.1 Continuation phase. 30 kg and over rows match both reads: EHZR 2 / 2 1/2 / 3 / 4 / 4; HR 2 / 3 / 3 / 4 / 4 (30-34 / 35-39 / 40-54 / 55-70 / >70). Bands meet with no gaps (calculator: min inclusive, max exclusive).",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "hrze_fdc_tb_intensive_30to34kg",
   "name": "HRZE fixed-dose combination",
@@ -597,15 +611,17 @@
    "See the single-drug TB entries for each component's contra-indications (MSF/PIH): severe hepatic impairment (H, Z), severe gout (Z), severe renal impairment or optic neuritis (E), past severe blood disorder on a rifamycin (R)."
   ],
   "warnings": [
+   "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
    "Adult tablet strengths as printed (MSF/PIH Appendix 13): intensive EHZR = ethambutol 275 mg / isoniazid 75 mg / pyrazinamide 400 mg / rifampicin 150 mg; continuation HR = isoniazid 75 mg / rifampicin 150 mg.",
    "Under 30 kg: the Appendix 13 rows (paediatric HZR 50/150/75 + ethambutol 100 mg, HR 50/75) came back garbled in two fetches - NOT used. Use the single-drug child entries (isoniazid/rifampicin/pyrazinamide _tb_child_under30kg, ethambutol_tb) or re-open the table. Vetter A 2026-12-23 third read (PDF p.246-247) returned under-30 kg rows, but the fetch tool said it 'inferred the column for each value from the dash positions', and the online page read said lower-band row assignments are unclear - still NOT used.",
    "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
    "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
    "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
    "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
-   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; women of childbearing age on contraception should use an intrauterine device or a progestogen-only injectable (injectable medroxyprogesterone) for the whole TB treatment."
+   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken."
   ],
   "seek_help": [
+   "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
    "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
   ],
   "sources": [
@@ -640,7 +656,8 @@
    "Band edges are writer choices from the printed bands: '30-34' = 30 to under 35 kg, '35-39' = 35 to under 40, '40-54' = 40 to under 55; '55-70' and 'over 70' both print 4 tablets, merged as 55 kg and over. A source with decimal edges would settle it; a design of experiment would not help.",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-23: re-read Appendix 13 in the PDF and online page (node/1205). Online page headings: '13.1 Conventional regimens for drug-susceptible TB' - 'Intensive phase' / 'Continuation phase'; the HR table used here is under 13.1 Continuation phase. 30 kg and over rows match both reads: EHZR 2 / 2 1/2 / 3 / 4 / 4; HR 2 / 3 / 3 / 4 / 4 (30-34 / 35-39 / 40-54 / 55-70 / >70). Bands meet with no gaps (calculator: min inclusive, max exclusive).",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "hrze_fdc_tb_intensive_35to39kg",
   "name": "HRZE fixed-dose combination",
@@ -673,15 +690,17 @@
    "See the single-drug TB entries for each component's contra-indications (MSF/PIH): severe hepatic impairment (H, Z), severe gout (Z), severe renal impairment or optic neuritis (E), past severe blood disorder on a rifamycin (R)."
   ],
   "warnings": [
+   "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
    "Adult tablet strengths as printed (MSF/PIH Appendix 13): intensive EHZR = ethambutol 275 mg / isoniazid 75 mg / pyrazinamide 400 mg / rifampicin 150 mg; continuation HR = isoniazid 75 mg / rifampicin 150 mg.",
    "Under 30 kg: the Appendix 13 rows (paediatric HZR 50/150/75 + ethambutol 100 mg, HR 50/75) came back garbled in two fetches - NOT used. Use the single-drug child entries (isoniazid/rifampicin/pyrazinamide _tb_child_under30kg, ethambutol_tb) or re-open the table. Vetter A 2026-12-23 third read (PDF p.246-247) returned under-30 kg rows, but the fetch tool said it 'inferred the column for each value from the dash positions', and the online page read said lower-band row assignments are unclear - still NOT used.",
    "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
    "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
    "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
    "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
-   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; women of childbearing age on contraception should use an intrauterine device or a progestogen-only injectable (injectable medroxyprogesterone) for the whole TB treatment."
+   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken."
   ],
   "seek_help": [
+   "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
    "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
   ],
   "sources": [
@@ -716,7 +735,8 @@
    "Band edges are writer choices from the printed bands: '30-34' = 30 to under 35 kg, '35-39' = 35 to under 40, '40-54' = 40 to under 55; '55-70' and 'over 70' both print 4 tablets, merged as 55 kg and over. A source with decimal edges would settle it; a design of experiment would not help.",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-23: re-read Appendix 13 in the PDF and online page (node/1205). Online page headings: '13.1 Conventional regimens for drug-susceptible TB' - 'Intensive phase' / 'Continuation phase'; the HR table used here is under 13.1 Continuation phase. 30 kg and over rows match both reads: EHZR 2 / 2 1/2 / 3 / 4 / 4; HR 2 / 3 / 3 / 4 / 4 (30-34 / 35-39 / 40-54 / 55-70 / >70). Bands meet with no gaps (calculator: min inclusive, max exclusive).",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "hrze_fdc_tb_intensive_40to54kg",
   "name": "HRZE fixed-dose combination",
@@ -749,15 +769,17 @@
    "See the single-drug TB entries for each component's contra-indications (MSF/PIH): severe hepatic impairment (H, Z), severe gout (Z), severe renal impairment or optic neuritis (E), past severe blood disorder on a rifamycin (R)."
   ],
   "warnings": [
+   "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
    "Adult tablet strengths as printed (MSF/PIH Appendix 13): intensive EHZR = ethambutol 275 mg / isoniazid 75 mg / pyrazinamide 400 mg / rifampicin 150 mg; continuation HR = isoniazid 75 mg / rifampicin 150 mg.",
    "Under 30 kg: the Appendix 13 rows (paediatric HZR 50/150/75 + ethambutol 100 mg, HR 50/75) came back garbled in two fetches - NOT used. Use the single-drug child entries (isoniazid/rifampicin/pyrazinamide _tb_child_under30kg, ethambutol_tb) or re-open the table. Vetter A 2026-12-23 third read (PDF p.246-247) returned under-30 kg rows, but the fetch tool said it 'inferred the column for each value from the dash positions', and the online page read said lower-band row assignments are unclear - still NOT used.",
    "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
    "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
    "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
    "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
-   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; women of childbearing age on contraception should use an intrauterine device or a progestogen-only injectable (injectable medroxyprogesterone) for the whole TB treatment."
+   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken."
   ],
   "seek_help": [
+   "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
    "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
   ],
   "sources": [
@@ -792,7 +814,8 @@
    "Band edges are writer choices from the printed bands: '30-34' = 30 to under 35 kg, '35-39' = 35 to under 40, '40-54' = 40 to under 55; '55-70' and 'over 70' both print 4 tablets, merged as 55 kg and over. A source with decimal edges would settle it; a design of experiment would not help.",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-23: re-read Appendix 13 in the PDF and online page (node/1205). Online page headings: '13.1 Conventional regimens for drug-susceptible TB' - 'Intensive phase' / 'Continuation phase'; the HR table used here is under 13.1 Continuation phase. 30 kg and over rows match both reads: EHZR 2 / 2 1/2 / 3 / 4 / 4; HR 2 / 3 / 3 / 4 / 4 (30-34 / 35-39 / 40-54 / 55-70 / >70). Bands meet with no gaps (calculator: min inclusive, max exclusive).",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "hrze_fdc_tb_intensive_55kg",
   "name": "HRZE fixed-dose combination",
@@ -824,15 +847,17 @@
    "See the single-drug TB entries for each component's contra-indications (MSF/PIH): severe hepatic impairment (H, Z), severe gout (Z), severe renal impairment or optic neuritis (E), past severe blood disorder on a rifamycin (R)."
   ],
   "warnings": [
+   "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
    "Adult tablet strengths as printed (MSF/PIH Appendix 13): intensive EHZR = ethambutol 275 mg / isoniazid 75 mg / pyrazinamide 400 mg / rifampicin 150 mg; continuation HR = isoniazid 75 mg / rifampicin 150 mg.",
    "Under 30 kg: the Appendix 13 rows (paediatric HZR 50/150/75 + ethambutol 100 mg, HR 50/75) came back garbled in two fetches - NOT used. Use the single-drug child entries (isoniazid/rifampicin/pyrazinamide _tb_child_under30kg, ethambutol_tb) or re-open the table. Vetter A 2026-12-23 third read (PDF p.246-247) returned under-30 kg rows, but the fetch tool said it 'inferred the column for each value from the dash positions', and the online page read said lower-band row assignments are unclear - still NOT used.",
    "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
    "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
    "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
    "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
-   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; women of childbearing age on contraception should use an intrauterine device or a progestogen-only injectable (injectable medroxyprogesterone) for the whole TB treatment."
+   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken."
   ],
   "seek_help": [
+   "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
    "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
   ],
   "sources": [
@@ -868,7 +893,8 @@
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
    "Printed: 30-34 kg 2 tablets, fewer than the 3 tablets printed for 22-29 kg (under-30 rows not used): as printed - vetter check.",
    "Vetter A 2026-12-23: re-read Appendix 13 in the PDF and online page (node/1205). Online page headings: '13.1 Conventional regimens for drug-susceptible TB' - 'Intensive phase' / 'Continuation phase'; the HR table used here is under 13.1 Continuation phase. 30 kg and over rows match both reads: EHZR 2 / 2 1/2 / 3 / 4 / 4; HR 2 / 3 / 3 / 4 / 4 (30-34 / 35-39 / 40-54 / 55-70 / >70). Bands meet with no gaps (calculator: min inclusive, max exclusive).",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "hr_fdc_tb_continuation_30to34kg",
   "name": "HR fixed-dose combination",
@@ -900,15 +926,17 @@
    "See the single-drug TB entries for each component's contra-indications (MSF/PIH): severe hepatic impairment (H, Z), severe gout (Z), severe renal impairment or optic neuritis (E), past severe blood disorder on a rifamycin (R)."
   ],
   "warnings": [
+   "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
    "Adult tablet strengths as printed (MSF/PIH Appendix 13): intensive EHZR = ethambutol 275 mg / isoniazid 75 mg / pyrazinamide 400 mg / rifampicin 150 mg; continuation HR = isoniazid 75 mg / rifampicin 150 mg.",
    "Under 30 kg: the Appendix 13 rows (paediatric HZR 50/150/75 + ethambutol 100 mg, HR 50/75) came back garbled in two fetches - NOT used. Use the single-drug child entries (isoniazid/rifampicin/pyrazinamide _tb_child_under30kg, ethambutol_tb) or re-open the table. Vetter A 2026-12-23 third read (PDF p.246-247) returned under-30 kg rows, but the fetch tool said it 'inferred the column for each value from the dash positions', and the online page read said lower-band row assignments are unclear - still NOT used.",
    "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
    "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
    "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
    "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
-   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; women of childbearing age on contraception should use an intrauterine device or a progestogen-only injectable (injectable medroxyprogesterone) for the whole TB treatment."
+   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken."
   ],
   "seek_help": [
+   "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
    "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
   ],
   "sources": [
@@ -944,7 +972,8 @@
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
    "35-39 kg and 40-54 kg both print 3 tablets (merged). Note 35-39 kg gets 3 HR tablets (450 mg rifampicin, 11.5-12.9 mg/kg) but 2 1/2 HRZE in the intensive phase: as printed in both reads - vetter check.",
    "Vetter A 2026-12-23: re-read Appendix 13 in the PDF and online page (node/1205). Online page headings: '13.1 Conventional regimens for drug-susceptible TB' - 'Intensive phase' / 'Continuation phase'; the HR table used here is under 13.1 Continuation phase. 30 kg and over rows match both reads: EHZR 2 / 2 1/2 / 3 / 4 / 4; HR 2 / 3 / 3 / 4 / 4 (30-34 / 35-39 / 40-54 / 55-70 / >70). Bands meet with no gaps (calculator: min inclusive, max exclusive).",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "hr_fdc_tb_continuation_35to54kg",
   "name": "HR fixed-dose combination",
@@ -976,15 +1005,17 @@
    "See the single-drug TB entries for each component's contra-indications (MSF/PIH): severe hepatic impairment (H, Z), severe gout (Z), severe renal impairment or optic neuritis (E), past severe blood disorder on a rifamycin (R)."
   ],
   "warnings": [
+   "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
    "Adult tablet strengths as printed (MSF/PIH Appendix 13): intensive EHZR = ethambutol 275 mg / isoniazid 75 mg / pyrazinamide 400 mg / rifampicin 150 mg; continuation HR = isoniazid 75 mg / rifampicin 150 mg.",
    "Under 30 kg: the Appendix 13 rows (paediatric HZR 50/150/75 + ethambutol 100 mg, HR 50/75) came back garbled in two fetches - NOT used. Use the single-drug child entries (isoniazid/rifampicin/pyrazinamide _tb_child_under30kg, ethambutol_tb) or re-open the table. Vetter A 2026-12-23 third read (PDF p.246-247) returned under-30 kg rows, but the fetch tool said it 'inferred the column for each value from the dash positions', and the online page read said lower-band row assignments are unclear - still NOT used.",
    "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
    "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
    "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
    "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
-   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; women of childbearing age on contraception should use an intrauterine device or a progestogen-only injectable (injectable medroxyprogesterone) for the whole TB treatment."
+   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken."
   ],
   "seek_help": [
+   "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
    "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
   ],
   "sources": [
@@ -1019,7 +1050,8 @@
    "Band edges are writer choices from the printed bands: '30-34' = 30 to under 35 kg, '35-39' = 35 to under 40, '40-54' = 40 to under 55; '55-70' and 'over 70' both print 4 tablets, merged as 55 kg and over. A source with decimal edges would settle it; a design of experiment would not help.",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-23: re-read Appendix 13 in the PDF and online page (node/1205). Online page headings: '13.1 Conventional regimens for drug-susceptible TB' - 'Intensive phase' / 'Continuation phase'; the HR table used here is under 13.1 Continuation phase. 30 kg and over rows match both reads: EHZR 2 / 2 1/2 / 3 / 4 / 4; HR 2 / 3 / 3 / 4 / 4 (30-34 / 35-39 / 40-54 / 55-70 / >70). Bands meet with no gaps (calculator: min inclusive, max exclusive).",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "hr_fdc_tb_continuation_55kg",
   "name": "HR fixed-dose combination",
@@ -1070,7 +1102,8 @@
    "pregnancy_only: the source line is for pregnant women in late pregnancy.",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-23: MSF/PIH 9.4.1 re-read - 10 mg by mouth once daily for 2 weeks before expected delivery; neonate 1 mg IM single dose at birth. Matches. Single publisher -> Provisional.",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "vitamin_k_rifampicin_late_pregnancy",
   "name": "vitamin K",
@@ -1109,11 +1142,13 @@
   "warnings": [
    "Caution in hepatic or renal impairment and cardiac disorders (bradycardia, rhythm disorders); monitor liver function during prolonged treatment (MSF). Renal: MSF - halve the dose; SmPC - after the loading dose, creatinine clearance over 50 ml/min 100%, 50 ml/min or less (no dialysis) 50%, haemodialysis 100% after each session.",
    "Adverse (MSF): GI upset, headache, sometimes severe skin reactions, anaphylaxis, severe hepatic disorders, leukopenia, thrombocytopenia, QT prolongation. Stop for anaphylaxis, liver problems or severe skin reaction.",
-   "Interactions (MSF): give rifampicin in the morning and fluconazole in the evening (12 h apart); avoid or monitor with QT-prolonging drugs (amiodarone, chloroquine, erythromycin, haloperidol, mefloquine, pentamidine, quinine); raises levels of warfarin, carbamazepine, phenytoin, rifabutin, benzodiazepines, calcium-channel blockers, nevirapine, zidovudine.",
+   "Interactions (MSF): give rifampicin in the morning and fluconazole in the evening (12 h apart); SmPC 4.5 (different advice, both kept): rifampicin lowered fluconazole AUC by 25% and half-life by 20% - 'an increase of the fluconazole dose should be considered'; avoid or monitor with QT-prolonging drugs (amiodarone, chloroquine, erythromycin, haloperidol, mefloquine, pentamidine, quinine); raises levels of warfarin, carbamazepine, phenytoin, rifabutin, benzodiazepines, calcium-channel blockers, nevirapine, zidovudine.",
    "Breastfeeding (SmPC): may continue after a single 150 mg dose; not recommended after repeated or high doses.",
    "MSF prints the indication as 'moderate to severe oropharyngeal candidiasis' and oesophageal candidiasis; the page does not address mild thrush. Vetter adaptation (not printed): for mild thrush see the live local-treatment entries nystatin_thrush_infant / nystatin_thrush.",
    "Secondary prophylaxis of recurrent candidiasis (immunocompromised): same doses, as long as required (MSF).",
-   "Age 12-17 (SmPC 4.2): depending on weight and pubertal development the prescriber decides adult or child dosing; adult 100, 200 and 400 mg correspond to about 3, 6 and 12 mg/kg in children. MSF uses child doses from 1 month without an upper age."
+   "Age 12-17 (SmPC 4.2): depending on weight and pubertal development the prescriber decides adult or child dosing; adult 100, 200 and 400 mg correspond to about 3, 6 and 12 mg/kg in children. SmPC 4.2: 'A maximum dose of 400 mg daily should not be exceeded in paediatric population' and the SmPC's paediatric population is 0 to 17 years, so the 400 mg cap reaches 17 years when child posology is chosen; if adult posology is chosen for 12-17, the adult SmPC doses apply. MSF uses child doses from 1 month without an upper age (MSF cap: 200 mg thrush, 800 mg cryptococcal).",
+   "Liver (SmPC 4.4): 'rare cases of serious hepatic toxicity including fatalities'; with signs of liver damage, stop fluconazole immediately and get help. QT prolongation and torsades de pointes reported rarely (SmPC 4.4).",
+   "SmPC durations (adult section; child duration 'based on the clinical and mycological response'): oropharyngeal 7-21 days, oesophageal 14-30 days, until in remission."
   ],
   "seek_help": [],
   "sources": [
@@ -1139,7 +1174,7 @@
   "status": "Provisional",
   "alternative_doses": [
    {
-    "label": "SmPC mucosal candidiasis (28 days to 11 years)",
+    "label": "SmPC mucosal candidiasis (28 days to 17 years; 12-17 only if child posology chosen)",
     "when": "same use; loading dose then lower daily dose",
     "dose_mg_per_kg": [
      3,
@@ -1152,9 +1187,9 @@
     "duration": "day 1 may be 6 mg/kg; oropharyngeal 7-21 days, oesophageal 14-30 days (adult SmPC durations; child duration not in fetch)",
     "fixed_dose": null,
     "source_url": "https://www.medicines.org.uk/emc/product/5268",
-    "quote": "Mucosal candidiasis 28 days-11 years: initial 6 mg/kg (may be used on day 1) then 3 mg/kg once daily; max 400 mg daily (SmPC) [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "quote": "Mucosal candidiasis 28 days-11 years: initial 6 mg/kg (may be used on day 1) then 3 mg/kg once daily; max 400 mg daily (SmPC) [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] Vetter B re-read: 'A maximum dose of 400 mg daily should not be exceeded in paediatric population' (paediatric population 0-17 years); 12-17: 'the prescriber would need to assess which posology (adults or children) is the most appropriate'.",
     "min_age_years": 0.077,
-    "max_age_years": 11.99,
+    "max_age_years": 17.99,
     "min_weight_kg": null,
     "max_weight_kg": null,
     "covers_outside_main": false
@@ -1207,7 +1242,8 @@
    "Newborn alternatives: mg/kg range 3-6 is writer adaptation = MSF child range applied at the newborn interval the sources print; SmPC prints 'child mg/kg dosing'. Age edges 14 days = 0.038 y and 28 days = 0.077 y are writer conversions.",
    "max_age 17.99: SmPC says for 12-17 years the prescriber judges adult or child dosing by weight and puberty; MSF says only 'child'. Writer choice; a design of experiment would not help.",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "fluconazole_thrush_child",
   "name": "Fluconazole",
@@ -1243,8 +1279,9 @@
   "warnings": [
    "Caution in hepatic or renal impairment and cardiac disorders (bradycardia, rhythm disorders); monitor liver function during prolonged treatment (MSF). Renal: MSF - halve the dose; SmPC - after the loading dose, creatinine clearance over 50 ml/min 100%, 50 ml/min or less (no dialysis) 50%, haemodialysis 100% after each session.",
    "Adverse (MSF): GI upset, headache, sometimes severe skin reactions, anaphylaxis, severe hepatic disorders, leukopenia, thrombocytopenia, QT prolongation. Stop for anaphylaxis, liver problems or severe skin reaction.",
-   "Interactions (MSF): give rifampicin in the morning and fluconazole in the evening (12 h apart); avoid or monitor with QT-prolonging drugs (amiodarone, chloroquine, erythromycin, haloperidol, mefloquine, pentamidine, quinine); raises levels of warfarin, carbamazepine, phenytoin, rifabutin, benzodiazepines, calcium-channel blockers, nevirapine, zidovudine.",
-   "Breastfeeding (SmPC): may continue after a single 150 mg dose; not recommended after repeated or high doses."
+   "Interactions (MSF): give rifampicin in the morning and fluconazole in the evening (12 h apart); SmPC 4.5 (different advice, both kept): rifampicin lowered fluconazole AUC by 25% and half-life by 20% - 'an increase of the fluconazole dose should be considered'; avoid or monitor with QT-prolonging drugs (amiodarone, chloroquine, erythromycin, haloperidol, mefloquine, pentamidine, quinine); raises levels of warfarin, carbamazepine, phenytoin, rifabutin, benzodiazepines, calcium-channel blockers, nevirapine, zidovudine.",
+   "Breastfeeding (SmPC): may continue after a single 150 mg dose; not recommended after repeated or high doses.",
+   "Liver (SmPC 4.4): 'rare cases of serious hepatic toxicity including fatalities'; with signs of liver damage, stop fluconazole immediately and get help. QT prolongation and torsades de pointes reported rarely (SmPC 4.4)."
   ],
   "seek_help": [],
   "sources": [
@@ -1290,7 +1327,8 @@
   "field_notes": [
    "Two publishers (MSF, Genus SmPC) but doses differ -> Provisional; both shown, neither ranked (different schedules for the same use).",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "fluconazole_thrush_adult",
   "name": "Fluconazole",
@@ -1326,10 +1364,11 @@
   "warnings": [
    "Caution in hepatic or renal impairment and cardiac disorders (bradycardia, rhythm disorders); monitor liver function during prolonged treatment (MSF). Renal: MSF - halve the dose; SmPC - after the loading dose, creatinine clearance over 50 ml/min 100%, 50 ml/min or less (no dialysis) 50%, haemodialysis 100% after each session.",
    "Adverse (MSF): GI upset, headache, sometimes severe skin reactions, anaphylaxis, severe hepatic disorders, leukopenia, thrombocytopenia, QT prolongation. Stop for anaphylaxis, liver problems or severe skin reaction.",
-   "Interactions (MSF): give rifampicin in the morning and fluconazole in the evening (12 h apart); avoid or monitor with QT-prolonging drugs (amiodarone, chloroquine, erythromycin, haloperidol, mefloquine, pentamidine, quinine); raises levels of warfarin, carbamazepine, phenytoin, rifabutin, benzodiazepines, calcium-channel blockers, nevirapine, zidovudine.",
+   "Interactions (MSF): give rifampicin in the morning and fluconazole in the evening (12 h apart); SmPC 4.5 (different advice, both kept): rifampicin lowered fluconazole AUC by 25% and half-life by 20% - 'an increase of the fluconazole dose should be considered'; avoid or monitor with QT-prolonging drugs (amiodarone, chloroquine, erythromycin, haloperidol, mefloquine, pentamidine, quinine); raises levels of warfarin, carbamazepine, phenytoin, rifabutin, benzodiazepines, calcium-channel blockers, nevirapine, zidovudine.",
    "Breastfeeding (SmPC): may continue after a single 150 mg dose; not recommended after repeated or high doses.",
    "MSF: use oral fluconazole only if local treatment fails (see clotrimazole_vaginal).",
-   "Recurrent vaginal candidiasis (4 or more episodes a year, SmPC): 150 mg on days 1, 4 and 7, then 150 mg once weekly for 6 months."
+   "Recurrent vaginal candidiasis (4 or more episodes a year, SmPC): 150 mg on days 1, 4 and 7, then 150 mg once weekly for 6 months.",
+   "Liver (SmPC 4.4): 'rare cases of serious hepatic toxicity including fatalities'; with signs of liver damage, stop fluconazole immediately and get help. QT prolongation and torsades de pointes reported rarely (SmPC 4.4)."
   ],
   "seek_help": [],
   "sources": [
@@ -1355,7 +1394,8 @@
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
    "Vetter A 2026-12-23: VERIFIED. SmPC 4.2 re-read cleanly: 'Acute vaginal candidiasis' and 'Candidal balanitis': 150 mg single dose (adults). MSF Essential drugs re-read: genital candidiasis (vulvovaginitis, balanitis) adult 150 mg single dose, only if local treatment fails; no child dose. Two publishers (MSF Tier 1, Genus SmPC Tier 2) agree on the dose; pregnancy and contraindication text from both opened pages.",
    "Drafter note kept (superseded): 'Both sources print 150 mg single dose, but the SmPC row was read with an unclear table layout and MSF prints it only as a remark -> Provisional.'",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "fluconazole_vaginal_candidiasis_adult",
   "name": "Fluconazole",
@@ -1394,11 +1434,12 @@
   "warnings": [
    "Caution in hepatic or renal impairment and cardiac disorders (bradycardia, rhythm disorders); monitor liver function during prolonged treatment (MSF). Renal: MSF - halve the dose; SmPC - after the loading dose, creatinine clearance over 50 ml/min 100%, 50 ml/min or less (no dialysis) 50%, haemodialysis 100% after each session.",
    "Adverse (MSF): GI upset, headache, sometimes severe skin reactions, anaphylaxis, severe hepatic disorders, leukopenia, thrombocytopenia, QT prolongation. Stop for anaphylaxis, liver problems or severe skin reaction.",
-   "Interactions (MSF): give rifampicin in the morning and fluconazole in the evening (12 h apart); avoid or monitor with QT-prolonging drugs (amiodarone, chloroquine, erythromycin, haloperidol, mefloquine, pentamidine, quinine); raises levels of warfarin, carbamazepine, phenytoin, rifabutin, benzodiazepines, calcium-channel blockers, nevirapine, zidovudine.",
+   "Interactions (MSF): give rifampicin in the morning and fluconazole in the evening (12 h apart); SmPC 4.5 (different advice, both kept): rifampicin lowered fluconazole AUC by 25% and half-life by 20% - 'an increase of the fluconazole dose should be considered'; avoid or monitor with QT-prolonging drugs (amiodarone, chloroquine, erythromycin, haloperidol, mefloquine, pentamidine, quinine); raises levels of warfarin, carbamazepine, phenytoin, rifabutin, benzodiazepines, calcium-channel blockers, nevirapine, zidovudine.",
    "Breastfeeding (SmPC): may continue after a single 150 mg dose; not recommended after repeated or high doses.",
    "Cryptococcal meningitis is normally treated FIRST with amphotericin B and/or flucytosine (hospital medicines); MSF fluconazole doses are for after or alongside them. Fluconazole alone is weaker (writer adaptation of MSF table structure; MSF prints no fluconazole-alone regimen).",
    "Secondary prophylaxis (maintenance after treatment): see the alternative dose.",
-   "Age 12-17 (SmPC 4.2): depending on weight and pubertal development the prescriber decides adult or child dosing; adult 100, 200 and 400 mg correspond to about 3, 6 and 12 mg/kg in children. MSF uses child doses from 1 month without an upper age."
+   "Age 12-17 (SmPC 4.2): depending on weight and pubertal development the prescriber decides adult or child dosing; adult 100, 200 and 400 mg correspond to about 3, 6 and 12 mg/kg in children. SmPC 4.2: 'A maximum dose of 400 mg daily should not be exceeded in paediatric population' and the SmPC's paediatric population is 0 to 17 years, so the 400 mg cap reaches 17 years when child posology is chosen; if adult posology is chosen for 12-17, the adult SmPC doses apply. MSF uses child doses from 1 month without an upper age (MSF cap: 200 mg thrush, 800 mg cryptococcal).",
+   "Liver (SmPC 4.4): 'rare cases of serious hepatic toxicity including fatalities'; with signs of liver damage, stop fluconazole immediately and get help. QT prolongation and torsades de pointes reported rarely (SmPC 4.4)."
   ],
   "seek_help": [
    "Headache with fever, stiff neck, confusion or fits: meningitis - hospital care needed (writer adaptation)."
@@ -1420,7 +1461,8 @@
    }
   ],
   "disagreements": [
-   "MSF caps at 800 mg once daily; SmPC child maximum 400 mg daily. MSF starts 12 mg/kg; SmPC 6-12 mg/kg by severity. Same use; the SmPC cap is the lower (stricter) cap for the same use - both shown."
+   "MSF caps at 800 mg once daily; SmPC child maximum 400 mg daily. MSF starts 12 mg/kg; SmPC 6-12 mg/kg by severity. Same use; the SmPC cap is the lower (stricter) cap for the same use - both shown.",
+   "12-17 years (vetter B 2026-12-23): MSF 12 mg/kg, max 800 mg; SmPC child posology 6-12 mg/kg, max 400 mg (paediatric cap 0-17 y) or, at the prescriber's choice, adult posology (400 mg day 1 then 200-400 mg, up to 800 mg in life-threatening infection). SmPC child cap is the stricter for the same use; all shown."
   ],
   "status": "Provisional",
   "alternative_doses": [
@@ -1467,7 +1509,7 @@
     "covers_outside_main": false
    },
    {
-    "label": "SmPC cryptococcal meningitis (28 days to 11 years)",
+    "label": "SmPC cryptococcal meningitis (28 days to 17 years; 12-17 only if child posology chosen)",
     "when": "same use",
     "dose_mg_per_kg": [
      6,
@@ -1480,9 +1522,9 @@
     "duration": null,
     "fixed_dose": null,
     "source_url": "https://www.medicines.org.uk/emc/product/5268",
-    "quote": "Invasive candidiasis and cryptococcal meningitis 28 days-11 years: 6-12 mg/kg once daily depending on severity; maintenance 6 mg/kg; maximum 400 mg daily (SmPC) [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "quote": "Invasive candidiasis and cryptococcal meningitis 28 days-11 years: 6-12 mg/kg once daily depending on severity; maintenance 6 mg/kg; maximum 400 mg daily (SmPC) [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open] Vetter B re-read: 'A maximum dose of 400 mg daily should not be exceeded in paediatric population' (paediatric population 0-17 years); 12-17: 'the prescriber would need to assess which posology (adults or children) is the most appropriate'.",
     "min_age_years": 0.077,
-    "max_age_years": 11.99,
+    "max_age_years": 17.99,
     "min_weight_kg": null,
     "max_weight_kg": null,
     "covers_outside_main": false
@@ -1492,7 +1534,8 @@
    "Two publishers (MSF, Genus SmPC) but doses differ -> Provisional; both shown, neither ranked (different schedules for the same use).",
    "Newborn cryptococcal: no fetched line - not covered.",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "fluconazole_cryptococcal_child",
   "name": "Fluconazole",
@@ -1528,10 +1571,11 @@
   "warnings": [
    "Caution in hepatic or renal impairment and cardiac disorders (bradycardia, rhythm disorders); monitor liver function during prolonged treatment (MSF). Renal: MSF - halve the dose; SmPC - after the loading dose, creatinine clearance over 50 ml/min 100%, 50 ml/min or less (no dialysis) 50%, haemodialysis 100% after each session.",
    "Adverse (MSF): GI upset, headache, sometimes severe skin reactions, anaphylaxis, severe hepatic disorders, leukopenia, thrombocytopenia, QT prolongation. Stop for anaphylaxis, liver problems or severe skin reaction.",
-   "Interactions (MSF): give rifampicin in the morning and fluconazole in the evening (12 h apart); avoid or monitor with QT-prolonging drugs (amiodarone, chloroquine, erythromycin, haloperidol, mefloquine, pentamidine, quinine); raises levels of warfarin, carbamazepine, phenytoin, rifabutin, benzodiazepines, calcium-channel blockers, nevirapine, zidovudine.",
+   "Interactions (MSF): give rifampicin in the morning and fluconazole in the evening (12 h apart); SmPC 4.5 (different advice, both kept): rifampicin lowered fluconazole AUC by 25% and half-life by 20% - 'an increase of the fluconazole dose should be considered'; avoid or monitor with QT-prolonging drugs (amiodarone, chloroquine, erythromycin, haloperidol, mefloquine, pentamidine, quinine); raises levels of warfarin, carbamazepine, phenytoin, rifabutin, benzodiazepines, calcium-channel blockers, nevirapine, zidovudine.",
    "Breastfeeding (SmPC): may continue after a single 150 mg dose; not recommended after repeated or high doses.",
    "Cryptococcal meningitis is normally treated FIRST with amphotericin B and/or flucytosine (hospital medicines); MSF fluconazole doses are for after or alongside them. Fluconazole alone is weaker (writer adaptation of MSF table structure; MSF prints no fluconazole-alone regimen).",
-   "Secondary prophylaxis (maintenance after treatment): see the alternative dose."
+   "Secondary prophylaxis (maintenance after treatment): see the alternative dose.",
+   "Liver (SmPC 4.4): 'rare cases of serious hepatic toxicity including fatalities'; with signs of liver damage, stop fluconazole immediately and get help. QT prolongation and torsades de pointes reported rarely (SmPC 4.4)."
   ],
   "seek_help": [
    "Headache with fever, stiff neck, confusion or fits: meningitis - hospital care needed (writer adaptation)."
@@ -1597,7 +1641,8 @@
   "field_notes": [
    "Two publishers (MSF, Genus SmPC) but doses differ -> Provisional; both shown, neither ranked (different schedules for the same use).",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "fluconazole_cryptococcal_adult",
   "name": "Fluconazole",
@@ -1631,7 +1676,11 @@
    "Adverse effects: maternal hypotension and maternal tachycardia (UIHC). UIHC notifies the clinician immediately if SBP below 110, DBP below 70, maternal pulse over 120 or under 60, or fetal heart rate changes (minimal or absent variability, variable or late decelerations) - get help.",
    "Monitoring: NSW RHW - BP every 5-15 minutes during acute management until stable (150/95 or less) for 3 readings, then hourly for 4 hours; UIHC - repeat BP 20 minutes after each dose. Onset about 10 min, peak about 30 min, lasts 4-8 hours (UIHC); onset 30-45 minutes (NSW RHW).",
    "Give magnesium sulfate for severe pre-eclampsia/eclampsia (see magnesium_sulfate_eclampsia; writer cross-reference). NSW RHW: 'IV labetalol: Preferred for its rapid onset and favourable safety profile'; oral IR nifedipine is 'An alternative option that is effective and can be administered orally', listed as a first-line agent alongside IV labetalol and IV hydralazine.",
-   "Postpartum (UIHC): the guideline covers pregnancy and the postpartum period with no postpartum time limit on nifedipine; the 6-weeks-or-less line is an exception for severe hypertension found IN CLINIC in a patient 6 or fewer weeks postpartum - nifedipine may be given while awaiting transport, with an obstetric provider present."
+   "Postpartum (UIHC): the guideline covers pregnancy and the postpartum period with no postpartum time limit on nifedipine; the 6-weeks-or-less line is an exception for severe hypertension found IN CLINIC in a patient 6 or fewer weeks postpartum - nifedipine may be given while awaiting transport, with an obstetric provider present.",
+   "UIHC: nifedipine 'May be considered first-line if no IV access or contraindications to labetalol or hydralazine'. NSW RHW: IV labetalol preferred; oral IR nifedipine is an alternative (Table 1: PRN short-acting option).",
+   "UIHC monitoring once goal BP is reached: BP, pulse and breathing every 10 min for 1 hour, every 15 min for 1 hour, every 30 min for 1 hour, then hourly for 4 hours.",
+   "Low BP after a dose (UIHC): flushing, headache, nausea, dizziness or shortness of breath - lay her on her left side, raise her legs, oxygen 10 L by mask if the baby shows distress, get help.",
+   "Thresholds differ: UIHC treats at 160/110 or more; NSW RHW calls 150/95 or more 'severe' and 160/110 or more 'urgent' (both treated). Both shown; the entry's indication uses 160/110."
   ],
   "seek_help": [
    "Severe hypertension in pregnancy is an emergency: deliver care at a hospital if at all possible; headache, vision changes, fits or pain under the ribs mean severe pre-eclampsia (writer adaptation)."
@@ -1681,7 +1730,8 @@
    "pregnancy_only: both sources are for pregnancy and the postpartum period.",
    "No WHO, NICE or MSF dose opened: NICE NG133 prints no dose in the search; MSF ONC 4.5 does not mention nifedipine (opened 2026-12-23).",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "nifedipine_severe_hypertension_pregnancy",
   "name": "Nifedipine",
@@ -1720,9 +1770,10 @@
    "Writer adaptation for the homestead: without an INR test, watch for bleeding signs (gums, nose, blood in urine or stool, big bruises) for the days after a swallowed rat poison. Printed timing: EPA - coumarin effects may show within 12-24 hours, brodifacoum may not raise PT/INR until about 48 hours; a normal PT/INR 48-72 hours after ingestion makes significant bleeding very unlikely. Quebec - 'Onset of action on INR': warfarin 8-12 h, superwarfarin 48-72 h; brodifacoum-type 'can cause anticoagulation lasting several months'.",
    "Must be vitamin K1 (phytonadione/phytomenadione): 'Neither vitamin K3 (menadione, Hykinone) nor vitamin K4 (menadiol) is an antidote' (EPA).",
    "Long-acting (superwarfarin, e.g. brodifacoum) poisoning can need treatment for weeks to months - EPA 'as long as 3 or 4 months'; Quebec 'several weeks', stop when INR stable 48 hours.",
-   "By mouth is preferred (EPA, Quebec; Quebec: injectable form can be diluted in juice). IM/SC: EPA - significant hematoma in anticoagulated patients, reserve for those who cannot take it by mouth; Quebec - SC and IM 'no longer recommended' (erratic absorption, IM hematoma if INR very high). IV only if critically ill: 'Anaphylactoid reactions resulting in death have been reported via the IV route' (EPA); Quebec - direct IV push 'Not recommended', dilute in 10 mL, 'Slowly infuse at a maximum rate of 1 mg/min'; anaphylaxis, shock and cardiac arrest even with slow infusion.",
+   "By mouth is preferred (EPA, Quebec; Quebec: injectable form can be diluted in juice). IM/SC: EPA - significant hematoma in anticoagulated patients, reserve for those who cannot take it by mouth; Quebec - administration section: SC and IM 'no longer recommended' (erratic absorption, IM hematoma if INR very high); key points: IM 'generally not recommended due to risk of hematoma' (softer; both printed). IV only if critically ill: 'Anaphylactoid reactions resulting in death have been reported via the IV route' (EPA); Quebec - direct IV push 'Not recommended', dilute in 10 mL, 'Slowly infuse at a maximum rate of 1 mg/min'; anaphylaxis, shock and cardiac arrest even with slow infusion.",
    "Active bleeding also needs fresh frozen plasma or whole blood (EPA); Quebec - prothrombin complex concentrates first line, fresh frozen plasma second line, INR every 6-8 h - hospital care.",
-   "Monitoring (Quebec, no active bleeding): INR 1.5 to under 5 - check every 24 h; INR 5 or more - every 8-12 h; repeat dose as needed; stop when INR stable at desired level for 48 hours. EPA: unknown amount or deliberate ingestion - PT/INR at baseline then daily; reduce doses once PT/INR declining; confirm the patient keeps taking it. Patient on warfarin: consult physician or hematologist (Quebec)."
+   "Monitoring (Quebec, no active bleeding): INR 1.5 to under 5 - check every 24 h; INR 5 or more - every 8-12 h; repeat dose as needed; stop when INR stable at desired level for 48 hours. EPA: unknown amount or deliberate ingestion - PT/INR at baseline then daily; reduce doses once PT/INR declining; confirm the patient keeps taking it. Patient on warfarin: consult physician or hematologist (Quebec).",
+   "Quebec key points: consult a poison centre before using this antidote; bleeding risk is higher with INR above 5 and in elderly or hypertensive patients."
   ],
   "seek_help": [
    "Any bleeding after swallowing rat or mouse poison: get help (EPA: plasma or whole blood)."
@@ -1745,7 +1796,7 @@
   ],
   "disagreements": [
    "EPA child 0.4 mg/kg or 5-10 mg per dose, 2-4 times a day (for rodenticides); Quebec child 1-5 mg PO or slow IV (written for warfarin/no-bleeding generally). Same use broadly; Quebec's amount is lower. EPA adds that second-generation agents may need large doses (100-400 mg initially; not split by age). Both shown, not ranked.",
-   "EPA's two child forms diverge with weight: 0.4 mg/kg per dose passes the 10 mg top of the EPA fixed child dose (5-10 mg) above 25 kg (calculator arithmetic: 0.4 x 25 = 10). No child maximum is printed; both shown."
+   "GAP (vetter B 2026-12-23, A's open item): EPA's two child forms diverge with weight - 0.4 mg/kg per dose passes the 10 mg top of the EPA fixed child dose (5-10 mg) above 25 kg (arithmetic: 0.4 x 25 = 10; at 50 kg 20 mg a dose, up to 80 mg a day at 4 doses). Neither EPA nor Quebec prints a child maximum (both re-opened; Quebec child doses are flat 1-5 mg, no mg/kg). No cap was added. For context only: EPA adult dose is 10-50 mg 2-4 times a day."
   ],
   "status": "Provisional",
   "alternative_doses": [
@@ -1809,7 +1860,8 @@
    "Age edges 0.083 / 17.99 are writer choices (sources say 'children'/'paediatric'). No child maximum printed.",
    "Name 'vitamin K' matches the live newborn entry (alternative names phytonadione, phytomenadione, vitamin K1).",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "vitamin_k_rodenticide_child",
   "name": "vitamin K",
@@ -1846,10 +1898,11 @@
    "Writer adaptation for the homestead: without an INR test, watch for bleeding signs (gums, nose, blood in urine or stool, big bruises) for the days after a swallowed rat poison. Printed timing: EPA - coumarin effects may show within 12-24 hours, brodifacoum may not raise PT/INR until about 48 hours; a normal PT/INR 48-72 hours after ingestion makes significant bleeding very unlikely. Quebec - 'Onset of action on INR': warfarin 8-12 h, superwarfarin 48-72 h; brodifacoum-type 'can cause anticoagulation lasting several months'.",
    "Must be vitamin K1 (phytonadione/phytomenadione): 'Neither vitamin K3 (menadione, Hykinone) nor vitamin K4 (menadiol) is an antidote' (EPA).",
    "Long-acting (superwarfarin, e.g. brodifacoum) poisoning can need treatment for weeks to months - EPA 'as long as 3 or 4 months'; Quebec 'several weeks', stop when INR stable 48 hours.",
-   "By mouth is preferred (EPA, Quebec; Quebec: injectable form can be diluted in juice). IM/SC: EPA - significant hematoma in anticoagulated patients, reserve for those who cannot take it by mouth; Quebec - SC and IM 'no longer recommended' (erratic absorption, IM hematoma if INR very high). IV only if critically ill: 'Anaphylactoid reactions resulting in death have been reported via the IV route' (EPA); Quebec - direct IV push 'Not recommended', dilute in 10 mL, 'Slowly infuse at a maximum rate of 1 mg/min'; anaphylaxis, shock and cardiac arrest even with slow infusion.",
+   "By mouth is preferred (EPA, Quebec; Quebec: injectable form can be diluted in juice). IM/SC: EPA - significant hematoma in anticoagulated patients, reserve for those who cannot take it by mouth; Quebec - administration section: SC and IM 'no longer recommended' (erratic absorption, IM hematoma if INR very high); key points: IM 'generally not recommended due to risk of hematoma' (softer; both printed). IV only if critically ill: 'Anaphylactoid reactions resulting in death have been reported via the IV route' (EPA); Quebec - direct IV push 'Not recommended', dilute in 10 mL, 'Slowly infuse at a maximum rate of 1 mg/min'; anaphylaxis, shock and cardiac arrest even with slow infusion.",
    "Active bleeding also needs fresh frozen plasma or whole blood (EPA); Quebec - prothrombin complex concentrates first line, fresh frozen plasma second line, INR every 6-8 h - hospital care.",
    "Monitoring (Quebec, no active bleeding): INR 1.5 to under 5 - check every 24 h; INR 5 or more - every 8-12 h; repeat dose as needed; stop when INR stable at desired level for 48 hours. EPA: unknown amount or deliberate ingestion - PT/INR at baseline then daily; reduce doses once PT/INR declining; confirm the patient keeps taking it. Patient on warfarin: consult physician or hematologist (Quebec).",
-   "Quebec stocking line (context now read): under the heading 'Amount required to treat a person weighing 70kg during 24 hours' the page prints 'At least 100 mg' - an amount to have on hand for 24 hours, not a dosing instruction."
+   "Quebec stocking line (context now read): under the heading 'Amount required to treat a person weighing 70kg during 24 hours' the page prints 'At least 100 mg' - an amount to have on hand for 24 hours, not a dosing instruction.",
+   "Quebec key points: consult a poison centre before using this antidote; bleeding risk is higher with INR above 5 and in elderly or hypertensive patients."
   ],
   "seek_help": [
    "Any bleeding after swallowing rat or mouse poison: get help (EPA: plasma or whole blood)."
@@ -1933,7 +1986,8 @@
   "field_notes": [
    "Two publishers, doses differ -> Provisional.",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "vitamin_k_rodenticide_adult",
   "name": "vitamin K",
@@ -2005,7 +2059,8 @@
    "No child dose on the opened page - GAP.",
    "Owner rule note: frequency '3 times a week' gives doses_per_day None in the calculator (fixed dose; arithmetic not needed).",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "hydroxocobalamin_b12_deficiency_adult",
   "name": "Hydroxocobalamin",
@@ -2036,7 +2091,7 @@
    "Pregnant, or numbness/tingling/weak legs/memory problems (neurological symptoms): the NHS guideline refers to a haematologist - get help.",
    "Check full blood count and reticulocytes within 7-10 days of starting and after 8 weeks; iron and folate after 8 weeks if not done (NHS SWL). Macrocytic anaemia should correct within 2 months; neurological signs improve or correct within 6 months; nerve symptoms begin to improve within a week, complete resolution usually 6 weeks to 3 months.",
    "Writer adaptation: do not give folic acid alone to someone who may be B12 deficient (live folic_acid entry: 'can hide B12 deficiency'). (Not printed on the NHS SWL page.)",
-   "Writer adaptation: tablets suit diet-caused deficiency; absorption problems (pernicious anaemia) need injections (see hydroxocobalamin_b12_deficiency_adult).",
+   "NHS SWL lists oral cyanocobalamin only for diet-related deficiency; 'in cases of manifest B12 deficiency, parenteral therapy should be preferred for faster remission and liver repletion'; oral absorption is about 1% of a 1 mg dose. Writer adaptation: absorption problems (pernicious anaemia) need injections (see hydroxocobalamin_b12_deficiency_adult).",
    "NHS SWL: diet-related maintenance can instead be twice-yearly hydroxocobalamin 1 mg injections (see hydroxocobalamin_b12_deficiency_adult); injections may be preferred for the elderly and for vegans, who may need lifelong treatment."
   ],
   "seek_help": [],
@@ -2056,7 +2111,8 @@
    "Single source -> Provisional.",
    "adult_dose_mg left null: the dose is in micrograms (0.05-0.15 mg).",
    "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
-   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
+   "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md."
   ],
   "id": "cyanocobalamin_b12_diet_adult",
   "name": "Cyanocobalamin",

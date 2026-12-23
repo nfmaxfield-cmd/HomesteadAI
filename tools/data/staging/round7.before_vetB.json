@@ -1,0 +1,2066 @@
+[
+ {
+  "alternative_names": [
+   "INH",
+   "H"
+  ],
+  "dose_mg_per_kg": [
+   7,
+   15
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": 300,
+  "max_daily_mg": 300,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": 30,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "Intensive phase (first 2 months) and, for isoniazid and rifampicin, the continuation phase; total 4, 6, 9-12 or 12 months by regimen (MSF/PIH Table 9.1).",
+  "strengths": [],
+  "contraindications": [
+   "Severe hepatic impairment (MSF/PIH isoniazid sheet)."
+  ],
+  "warnings": [
+   "Printed target dose 10 mg/kg once daily (range 7 to 15 mg/kg), max 300 mg daily (MSF/PIH).",
+   "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
+   "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
+   "Fixed-dose combination tablets by weight band exist (see HRZE fixed-dose combination and HR fixed-dose combination entries); this single-drug entry is for when only loose tablets are available.",
+   "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
+   "Writer adaptation: TB diagnosis and drug-resistance testing normally need a laboratory; treating presumed TB without them risks wrong treatment and resistance. Missed doses breed resistance - the full course matters.",
+   "Isoniazid adverse effects (MSF/PIH): peripheral neuropathy, hepatotoxicity, hypersensitivity reactions, arthralgias, optic neuritis, psychotic reactions, seizures, depression. Monitor closely in pregnancy, breastfeeding, renal impairment, diabetes, malnutrition, HIV, alcohol dependence, chronic liver disease, age 35 or over.",
+   "Pyridoxine to patients at risk of neuropathy (MSF/PIH isoniazid sheet): child 5 to 10 mg once daily; adult 10 mg once daily; breastfed infant 5 mg once daily. Dose from the live entries: pyridoxine_isoniazid_prevention (prevention) and pyridoxine_isoniazid_neuropathy (treatment of nerve damage).",
+   "High-dose isoniazid (Hh, MSF/PIH, other regimens only): child under 30 kg 15-20 mg/kg, 30 kg and over 10-15 mg/kg, max 600 mg daily - NOT the standard first-line dose; not drafted. Hh pyridoxine (MSF/PIH): child 1-2 mg/kg (usual 10-50 mg) once daily, adult 100 mg once daily.",
+   "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
+   "Isoniazid interactions (MSF/PIH sheet): antiseizure drugs, benzodiazepines and warfarin may need dose adjustment. Renal impairment is a neuropathy risk factor; no renal dose change printed."
+  ],
+  "seek_help": [
+   "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Appendix 10 Isoniazid (update Jan 2022)",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "Isoniazid standard dose: Child under 30 kg: 10 mg/kg (7 to 15 mg/kg) once daily. Child 30 kg and over and adult: 5 mg/kg (4 to 6 mg/kg) once daily. Maximum 300 mg daily. Do not administer to patients with severe hepatic impairment. Give pyridoxine to patients at risk of neuropathy (child 5 to 10 mg once daily; adult 10 mg once daily). Pregnancy/breast-feeding: no contra-indication. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Chapter 9 Table 9.1 p.74 and 9.4.1 p.77",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "2(HRZE)/2(HR) 4 months: children over 3 months and adolescents under 16 with non-severe PTB or EPTB. 2(HRZE)/4(HR) 6 months: PTB and EPTB (except miliary TB, TB meningitis, bone/joint TB) in adolescents 16 and over and adults, and children not eligible for the 4-month regimen. 2(HRZE)/10(HR) 12 months: miliary TB and TB meningitis. 2(HRZE)/7-10(HR): bone and joint TB. Ethambutol can be removed in non-HIV-infected children where HIV and/or isoniazid resistance is low. All conventional TB drugs except rifabutin can be used in pregnancy and breastfeeding. Pyridoxine 10 mg PO daily for pregnant and breastfeeding women; 5 mg daily for breastfed infants. Women in late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg PO daily for 2 weeks before expected delivery; neonates 1 mg IM once at birth. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
+   "'Child under 30 kg' (MSF/PIH). No minimum age printed in the opened appendix text; newborns left uncovered by the calculator (newborn_ok false) - writer choice, re-open for a newborn line.",
+   "Main dose shown as the printed RANGE 7-15 mg/kg; the printed target is 10 mg/kg (in warnings).",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "isoniazid_tb_child_under30kg",
+  "name": "Isoniazid",
+  "route": "oral",
+  "indication": "tuberculosis (drug-susceptible) treatment: child under 30 kg"
+ },
+ {
+  "alternative_names": [
+   "INH",
+   "H"
+  ],
+  "dose_mg_per_kg": [
+   4,
+   6
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": 300,
+  "max_daily_mg": 300,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": 30,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "Intensive phase (first 2 months) and, for isoniazid and rifampicin, the continuation phase; total 4, 6, 9-12 or 12 months by regimen (MSF/PIH Table 9.1).",
+  "strengths": [],
+  "contraindications": [
+   "Severe hepatic impairment (MSF/PIH isoniazid sheet)."
+  ],
+  "warnings": [
+   "Printed target dose 5 mg/kg once daily (range 4 to 6 mg/kg), max 300 mg daily (MSF/PIH).",
+   "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
+   "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
+   "Fixed-dose combination tablets by weight band exist (see HRZE fixed-dose combination and HR fixed-dose combination entries); this single-drug entry is for when only loose tablets are available.",
+   "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
+   "Writer adaptation: TB diagnosis and drug-resistance testing normally need a laboratory; treating presumed TB without them risks wrong treatment and resistance. Missed doses breed resistance - the full course matters.",
+   "Isoniazid adverse effects (MSF/PIH): peripheral neuropathy, hepatotoxicity, hypersensitivity reactions, arthralgias, optic neuritis, psychotic reactions, seizures, depression. Monitor closely in pregnancy, breastfeeding, renal impairment, diabetes, malnutrition, HIV, alcohol dependence, chronic liver disease, age 35 or over.",
+   "Pyridoxine to patients at risk of neuropathy (MSF/PIH isoniazid sheet): child 5 to 10 mg once daily; adult 10 mg once daily; breastfed infant 5 mg once daily. Dose from the live entries: pyridoxine_isoniazid_prevention (prevention) and pyridoxine_isoniazid_neuropathy (treatment of nerve damage).",
+   "High-dose isoniazid (Hh, MSF/PIH, other regimens only): child under 30 kg 15-20 mg/kg, 30 kg and over 10-15 mg/kg, max 600 mg daily - NOT the standard first-line dose; not drafted. Hh pyridoxine (MSF/PIH): child 1-2 mg/kg (usual 10-50 mg) once daily, adult 100 mg once daily.",
+   "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
+   "Isoniazid interactions (MSF/PIH sheet): antiseizure drugs, benzodiazepines and warfarin may need dose adjustment. Renal impairment is a neuropathy risk factor; no renal dose change printed."
+  ],
+  "seek_help": [
+   "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Appendix 10 Isoniazid (update Jan 2022)",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "Isoniazid standard dose: Child under 30 kg: 10 mg/kg (7 to 15 mg/kg) once daily. Child 30 kg and over and adult: 5 mg/kg (4 to 6 mg/kg) once daily. Maximum 300 mg daily. Do not administer to patients with severe hepatic impairment. Give pyridoxine to patients at risk of neuropathy (child 5 to 10 mg once daily; adult 10 mg once daily). Pregnancy/breast-feeding: no contra-indication. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Chapter 9 Table 9.1 p.74 and 9.4.1 p.77",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "2(HRZE)/2(HR) 4 months: children over 3 months and adolescents under 16 with non-severe PTB or EPTB. 2(HRZE)/4(HR) 6 months: PTB and EPTB (except miliary TB, TB meningitis, bone/joint TB) in adolescents 16 and over and adults, and children not eligible for the 4-month regimen. 2(HRZE)/10(HR) 12 months: miliary TB and TB meningitis. 2(HRZE)/7-10(HR): bone and joint TB. Ethambutol can be removed in non-HIV-infected children where HIV and/or isoniazid resistance is low. All conventional TB drugs except rifabutin can be used in pregnancy and breastfeeding. Pyridoxine 10 mg PO daily for pregnant and breastfeeding women; 5 mg daily for breastfed infants. Women in late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg PO daily for 2 weeks before expected delivery; neonates 1 mg IM once at birth. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
+   "Printed target 5 mg/kg (range 4-6 mg/kg).",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "isoniazid_tb_30kg_adult",
+  "name": "Isoniazid",
+  "route": "oral",
+  "indication": "tuberculosis (drug-susceptible) treatment: 30 kg and over (child or adult)"
+ },
+ {
+  "alternative_names": [
+   "rifampin",
+   "Rifadin"
+  ],
+  "dose_mg_per_kg": [
+   10,
+   20
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": 600,
+  "max_daily_mg": 600,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": 30,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "Intensive phase (first 2 months) and, for isoniazid and rifampicin, the continuation phase; total 4, 6, 9-12 or 12 months by regimen (MSF/PIH Table 9.1).",
+  "strengths": [],
+  "contraindications": [
+   "Hypersensitivity to rifamycins, or severe haematologic disorder (thrombocytopenia, purpura) during a previous rifamycin treatment (MSF/PIH).",
+   "As read by vetter A 2026-12-23 (fetch excerpt): 'Do not administer to patients with hypersensitivity reaction or severe haematologic disorders.' The fuller wording above (thrombocytopenia, purpura, previous rifamycin) was not seen in this read - kept from drafter read."
+  ],
+  "warnings": [
+   "Printed target dose 15 mg/kg once daily (range 10 to 20 mg/kg), max 600 mg daily (MSF/PIH).",
+   "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
+   "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
+   "Fixed-dose combination tablets by weight band exist (see HRZE fixed-dose combination and HR fixed-dose combination entries); this single-drug entry is for when only loose tablets are available.",
+   "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
+   "Writer adaptation: TB diagnosis and drug-resistance testing normally need a laboratory; treating presumed TB without them risks wrong treatment and resistance. Missed doses breed resistance - the full course matters.",
+   "Rifampicin adverse effects (MSF/PIH): hepatotoxicity; influenza-like symptoms, thrombocytopenia, hypersensitivity reactions. Avoid or use with caution in hepatic disorders: hepatic impairment max 8 mg/kg once daily.",
+   "Rifampicin reduces the effect of many drugs (MSF/PIH sheet: 'antimicrobials, some antiretrovirals, some hormones, antidiabetics' and others, including warfarin); hormonal contraception - see contraception warning (now READ on the page, writer-knowledge label removed). With fluconazole: give 12 hours apart, rifampicin in the morning, fluconazole in the evening (MSF rifampicin and fluconazole sheets).",
+   "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
+   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; women of childbearing age on contraception should use an intrauterine device or a progestogen-only injectable (injectable medroxyprogesterone) for the whole TB treatment."
+  ],
+  "seek_help": [
+   "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Appendix 10 Rifampicin (update Jan 2022)",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "Rifampicin: Child under 30 kg: 15 mg/kg (10 to 20 mg/kg) once daily. Child 30 kg and over and adult: 10 mg/kg (8 to 12 mg/kg) once daily. Maximum 600 mg daily. Hepatic impairment: 8 mg/kg once daily maximum. Contra-indications: hypersensitivity, or severe haematologic disorders (thrombocytopenia, purpura) during previous rifamycin treatment. Pregnancy: no contra-indication. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Chapter 9 Table 9.1 p.74 and 9.4.1 p.77",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "2(HRZE)/2(HR) 4 months: children over 3 months and adolescents under 16 with non-severe PTB or EPTB. 2(HRZE)/4(HR) 6 months: PTB and EPTB (except miliary TB, TB meningitis, bone/joint TB) in adolescents 16 and over and adults, and children not eligible for the 4-month regimen. 2(HRZE)/10(HR) 12 months: miliary TB and TB meningitis. 2(HRZE)/7-10(HR): bone and joint TB. Ethambutol can be removed in non-HIV-infected children where HIV and/or isoniazid resistance is low. All conventional TB drugs except rifabutin can be used in pregnancy and breastfeeding. Pyridoxine 10 mg PO daily for pregnant and breastfeeding women; 5 mg daily for breastfed infants. Women in late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg PO daily for 2 weeks before expected delivery; neonates 1 mg IM once at birth. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
+   "'Child under 30 kg' (MSF/PIH). No minimum age printed in the opened appendix text; newborns left uncovered by the calculator (newborn_ok false) - writer choice, re-open for a newborn line.",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "rifampicin_tb_child_under30kg",
+  "name": "Rifampicin",
+  "route": "oral",
+  "indication": "tuberculosis (drug-susceptible) treatment: child under 30 kg"
+ },
+ {
+  "alternative_names": [
+   "rifampin",
+   "Rifadin"
+  ],
+  "dose_mg_per_kg": [
+   8,
+   12
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": 600,
+  "max_daily_mg": 600,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": 30,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "Intensive phase (first 2 months) and, for isoniazid and rifampicin, the continuation phase; total 4, 6, 9-12 or 12 months by regimen (MSF/PIH Table 9.1).",
+  "strengths": [],
+  "contraindications": [
+   "Hypersensitivity to rifamycins, or severe haematologic disorder (thrombocytopenia, purpura) during a previous rifamycin treatment (MSF/PIH).",
+   "As read by vetter A 2026-12-23 (fetch excerpt): 'Do not administer to patients with hypersensitivity reaction or severe haematologic disorders.' The fuller wording above (thrombocytopenia, purpura, previous rifamycin) was not seen in this read - kept from drafter read."
+  ],
+  "warnings": [
+   "Printed target dose 10 mg/kg once daily (range 8 to 12 mg/kg), max 600 mg daily (MSF/PIH).",
+   "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
+   "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
+   "Fixed-dose combination tablets by weight band exist (see HRZE fixed-dose combination and HR fixed-dose combination entries); this single-drug entry is for when only loose tablets are available.",
+   "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
+   "Writer adaptation: TB diagnosis and drug-resistance testing normally need a laboratory; treating presumed TB without them risks wrong treatment and resistance. Missed doses breed resistance - the full course matters.",
+   "Rifampicin adverse effects (MSF/PIH): hepatotoxicity; influenza-like symptoms, thrombocytopenia, hypersensitivity reactions. Avoid or use with caution in hepatic disorders: hepatic impairment max 8 mg/kg once daily.",
+   "Rifampicin reduces the effect of many drugs (MSF/PIH sheet: 'antimicrobials, some antiretrovirals, some hormones, antidiabetics' and others, including warfarin); hormonal contraception - see contraception warning (now READ on the page, writer-knowledge label removed). With fluconazole: give 12 hours apart, rifampicin in the morning, fluconazole in the evening (MSF rifampicin and fluconazole sheets).",
+   "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
+   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; women of childbearing age on contraception should use an intrauterine device or a progestogen-only injectable (injectable medroxyprogesterone) for the whole TB treatment."
+  ],
+  "seek_help": [
+   "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Appendix 10 Rifampicin (update Jan 2022)",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "Rifampicin: Child under 30 kg: 15 mg/kg (10 to 20 mg/kg) once daily. Child 30 kg and over and adult: 10 mg/kg (8 to 12 mg/kg) once daily. Maximum 600 mg daily. Hepatic impairment: 8 mg/kg once daily maximum. Contra-indications: hypersensitivity, or severe haematologic disorders (thrombocytopenia, purpura) during previous rifamycin treatment. Pregnancy: no contra-indication. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Chapter 9 Table 9.1 p.74 and 9.4.1 p.77",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "2(HRZE)/2(HR) 4 months: children over 3 months and adolescents under 16 with non-severe PTB or EPTB. 2(HRZE)/4(HR) 6 months: PTB and EPTB (except miliary TB, TB meningitis, bone/joint TB) in adolescents 16 and over and adults, and children not eligible for the 4-month regimen. 2(HRZE)/10(HR) 12 months: miliary TB and TB meningitis. 2(HRZE)/7-10(HR): bone and joint TB. Ethambutol can be removed in non-HIV-infected children where HIV and/or isoniazid resistance is low. All conventional TB drugs except rifabutin can be used in pregnancy and breastfeeding. Pyridoxine 10 mg PO daily for pregnant and breastfeeding women; 5 mg daily for breastfed infants. Women in late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg PO daily for 2 weeks before expected delivery; neonates 1 mg IM once at birth. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "rifampicin_tb_30kg_adult",
+  "name": "Rifampicin",
+  "route": "oral",
+  "indication": "tuberculosis (drug-susceptible) treatment: 30 kg and over (child or adult)"
+ },
+ {
+  "alternative_names": [
+   "PZA",
+   "Z"
+  ],
+  "dose_mg_per_kg": [
+   30,
+   40
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": 2000,
+  "max_daily_mg": 2000,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": 30,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "Intensive phase only: first 2 months (HRZE) (MSF/PIH Table 9.1).",
+  "strengths": [],
+  "contraindications": [
+   "Severe hepatic impairment or severe gout (MSF/PIH)."
+  ],
+  "warnings": [
+   "Printed target dose 35 mg/kg once daily (range 30 to 40 mg/kg), max 2000 mg daily (MSF/PIH).",
+   "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
+   "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
+   "Fixed-dose combination tablets by weight band exist (see HRZE fixed-dose combination and HR fixed-dose combination entries); this single-drug entry is for when only loose tablets are available.",
+   "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
+   "Writer adaptation: TB diagnosis and drug-resistance testing normally need a laboratory; treating presumed TB without them risks wrong treatment and resistance. Missed doses breed resistance - the full course matters.",
+   "Pyrazinamide adverse effects (MSF/PIH): gout and arthralgias; hepatotoxicity; gastrointestinal disturbances; hypersensitivity; rarely photosensitivity. Renal insufficiency: 25 mg/kg three times a week (MSF/PIH). Appendix 12 gives the same 3-times-a-week schedule for creatinine clearance below 30 ml/minute.",
+   "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups."
+  ],
+  "seek_help": [
+   "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Appendix 10 Pyrazinamide (update Jan 2022)",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "Pyrazinamide: Child under 30 kg: 35 mg/kg (30 to 40 mg/kg) once daily. Child 30 kg and over and adult: 25 mg/kg (20 to 30 mg/kg) once daily. Maximum 2000 mg daily. Renal insufficiency: 25 mg/kg three times a week. Contra-indications: severe hepatic impairment or severe gout. Pregnancy/breast-feeding: no contra-indication. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Chapter 9 Table 9.1 p.74 and 9.4.1 p.77",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "2(HRZE)/2(HR) 4 months: children over 3 months and adolescents under 16 with non-severe PTB or EPTB. 2(HRZE)/4(HR) 6 months: PTB and EPTB (except miliary TB, TB meningitis, bone/joint TB) in adolescents 16 and over and adults, and children not eligible for the 4-month regimen. 2(HRZE)/10(HR) 12 months: miliary TB and TB meningitis. 2(HRZE)/7-10(HR): bone and joint TB. Ethambutol can be removed in non-HIV-infected children where HIV and/or isoniazid resistance is low. All conventional TB drugs except rifabutin can be used in pregnancy and breastfeeding. Pyridoxine 10 mg PO daily for pregnant and breastfeeding women; 5 mg daily for breastfed infants. Women in late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg PO daily for 2 weeks before expected delivery; neonates 1 mg IM once at birth. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
+   "'Child under 30 kg' (MSF/PIH). No minimum age printed in the opened appendix text; newborns left uncovered by the calculator (newborn_ok false) - writer choice, re-open for a newborn line.",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "pyrazinamide_tb_child_under30kg",
+  "name": "Pyrazinamide",
+  "route": "oral",
+  "indication": "tuberculosis (drug-susceptible) treatment: child under 30 kg"
+ },
+ {
+  "alternative_names": [
+   "PZA",
+   "Z"
+  ],
+  "dose_mg_per_kg": [
+   20,
+   30
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": 2000,
+  "max_daily_mg": 2000,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": 30,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "Intensive phase only: first 2 months (HRZE) (MSF/PIH Table 9.1).",
+  "strengths": [],
+  "contraindications": [
+   "Severe hepatic impairment or severe gout (MSF/PIH)."
+  ],
+  "warnings": [
+   "Printed target dose 25 mg/kg once daily (range 20 to 30 mg/kg), max 2000 mg daily (MSF/PIH).",
+   "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
+   "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
+   "Fixed-dose combination tablets by weight band exist (see HRZE fixed-dose combination and HR fixed-dose combination entries); this single-drug entry is for when only loose tablets are available.",
+   "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
+   "Writer adaptation: TB diagnosis and drug-resistance testing normally need a laboratory; treating presumed TB without them risks wrong treatment and resistance. Missed doses breed resistance - the full course matters.",
+   "Pyrazinamide adverse effects (MSF/PIH): gout and arthralgias; hepatotoxicity; gastrointestinal disturbances; hypersensitivity; rarely photosensitivity. Renal insufficiency: 25 mg/kg three times a week (MSF/PIH). Appendix 12 gives the same 3-times-a-week schedule for creatinine clearance below 30 ml/minute.",
+   "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups."
+  ],
+  "seek_help": [
+   "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Appendix 10 Pyrazinamide (update Jan 2022)",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "Pyrazinamide: Child under 30 kg: 35 mg/kg (30 to 40 mg/kg) once daily. Child 30 kg and over and adult: 25 mg/kg (20 to 30 mg/kg) once daily. Maximum 2000 mg daily. Renal insufficiency: 25 mg/kg three times a week. Contra-indications: severe hepatic impairment or severe gout. Pregnancy/breast-feeding: no contra-indication. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Chapter 9 Table 9.1 p.74 and 9.4.1 p.77",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "2(HRZE)/2(HR) 4 months: children over 3 months and adolescents under 16 with non-severe PTB or EPTB. 2(HRZE)/4(HR) 6 months: PTB and EPTB (except miliary TB, TB meningitis, bone/joint TB) in adolescents 16 and over and adults, and children not eligible for the 4-month regimen. 2(HRZE)/10(HR) 12 months: miliary TB and TB meningitis. 2(HRZE)/7-10(HR): bone and joint TB. Ethambutol can be removed in non-HIV-infected children where HIV and/or isoniazid resistance is low. All conventional TB drugs except rifabutin can be used in pregnancy and breastfeeding. Pyridoxine 10 mg PO daily for pregnant and breastfeeding women; 5 mg daily for breastfed infants. Women in late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg PO daily for 2 weeks before expected delivery; neonates 1 mg IM once at birth. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "pyrazinamide_tb_30kg_adult",
+  "name": "Pyrazinamide",
+  "route": "oral",
+  "indication": "tuberculosis (drug-susceptible) treatment: 30 kg and over (child or adult)"
+ },
+ {
+  "alternative_names": [
+   "EMB",
+   "E"
+  ],
+  "dose_mg_per_kg": [
+   15,
+   25
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": 1200,
+  "max_daily_mg": 1200,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "Intensive phase only: first 2 months (HRZE) (MSF/PIH Table 9.1).",
+  "strengths": [],
+  "contraindications": [
+   "Severe renal impairment or optic neuritis (e.g. diabetic retinopathy) (MSF/PIH)."
+  ],
+  "warnings": [
+   "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
+   "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
+   "Fixed-dose combination tablets by weight band exist (see HRZE fixed-dose combination and HR fixed-dose combination entries); this single-drug entry is for when only loose tablets are available.",
+   "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
+   "Writer adaptation: TB diagnosis and drug-resistance testing normally need a laboratory; treating presumed TB without them risks wrong treatment and resistance. Missed doses breed resistance - the full course matters.",
+   "Ethambutol adverse effect (MSF/PIH): dose-related retrobulbar optic neuritis (vision loss), worse in renal impairment; hypersensitivity. Dose must be carefully adjusted to weight 'especially for children under 5 years' (visual changes hard to detect).",
+   "MSF/PIH: ethambutol is not routinely given to all children; it can be removed in non-HIV-infected children where HIV and/or isoniazid resistance is low.",
+   "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
+   "Renal insufficiency (MSF/PIH ethambutol sheet): 15 to 25 mg/kg three times a week (not daily)."
+  ],
+  "seek_help": [
+   "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help.",
+   "Blurred vision or trouble telling red from green on ethambutol: stop it and get help (writer adaptation of MSF 'optic neuritis')."
+  ],
+  "sources": [
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Appendix 10 Ethambutol (update Jan 2022)",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "\"Child and adult: 15 to 25 mg/kg once daily.\" Maximum \"1200 mg daily.\" \"Do not administer to patients with severe renal impairment or optic neuritis (e.g. diabetic retinopathy).\" Dose must be carefully adjusted to weight, \"especially for children under 5 years\". Pregnancy/breast-feeding: \"no contra-indication.\" [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Chapter 9 Table 9.1 p.74 and 9.4.1 p.77",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "2(HRZE)/2(HR) 4 months: children over 3 months and adolescents under 16 with non-severe PTB or EPTB. 2(HRZE)/4(HR) 6 months: PTB and EPTB (except miliary TB, TB meningitis, bone/joint TB) in adolescents 16 and over and adults, and children not eligible for the 4-month regimen. 2(HRZE)/10(HR) 12 months: miliary TB and TB meningitis. 2(HRZE)/7-10(HR): bone and joint TB. Ethambutol can be removed in non-HIV-infected children where HIV and/or isoniazid resistance is low. All conventional TB drugs except rifabutin can be used in pregnancy and breastfeeding. Pyridoxine 10 mg PO daily for pregnant and breastfeeding women; 5 mg daily for breastfed infants. Women in late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg PO daily for 2 weeks before expected delivery; neonates 1 mg IM once at birth. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
+   "MSF/PIH prints one range for child and adult (no 30 kg split). Newborn: not covered (newborn_ok false, writer choice).",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "ethambutol_tb",
+  "name": "Ethambutol",
+  "route": "oral",
+  "indication": "tuberculosis (drug-susceptible) treatment: child and adult"
+ },
+ {
+  "alternative_names": [
+   "RHZE",
+   "EHZR",
+   "4FDC",
+   "isoniazid-rifampicin-pyrazinamide-ethambutol"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": 30,
+  "max_weight_kg": 35,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13).",
+  "duration": "Intensive phase: first 2 months (MSF/PIH Table 9.1).",
+  "strengths": [],
+  "contraindications": [
+   "See the single-drug TB entries for each component's contra-indications (MSF/PIH): severe hepatic impairment (H, Z), severe gout (Z), severe renal impairment or optic neuritis (E), past severe blood disorder on a rifamycin (R)."
+  ],
+  "warnings": [
+   "Adult tablet strengths as printed (MSF/PIH Appendix 13): intensive EHZR = ethambutol 275 mg / isoniazid 75 mg / pyrazinamide 400 mg / rifampicin 150 mg; continuation HR = isoniazid 75 mg / rifampicin 150 mg.",
+   "Under 30 kg: the Appendix 13 rows (paediatric HZR 50/150/75 + ethambutol 100 mg, HR 50/75) came back garbled in two fetches - NOT used. Use the single-drug child entries (isoniazid/rifampicin/pyrazinamide _tb_child_under30kg, ethambutol_tb) or re-open the table. Vetter A 2026-12-23 third read (PDF p.246-247) returned under-30 kg rows, but the fetch tool said it 'inferred the column for each value from the dash positions', and the online page read said lower-band row assignments are unclear - still NOT used.",
+   "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
+   "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
+   "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
+   "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
+   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; women of childbearing age on contraception should use an intrauterine device or a progestogen-only injectable (injectable medroxyprogesterone) for the whole TB treatment."
+  ],
+  "seek_help": [
+   "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Appendix 13 Daily dose of TB drugs using fixed-dose combinations (update Oct 2022), pp.246-247",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "13.1 intensive phase, adult EHZR (E 275 mg / H 75 mg / Z 400 mg / R 150 mg): 30-34 kg 2 tab; 35-39 kg 2 1/2 tab; 40-54 kg 3 tab; 55-70 kg 4 tab; over 70 kg 4 tab. 13.2 continuation phase, adult HR 75/150: 30-34 kg 2 tab; 35-39 kg 3 tab; 40-54 kg 3 tab; 55-70 kg 4 tab; over 70 kg 4 tab. (Rows under 30 kg read garbled - not used.) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/PIH TB guide online, Appendix 13 Daily dose of TB drugs using fixed-dose combinations (update Oct 2022)",
+    "url": "https://medicalguidelines.msf.org/ar/node/1205",
+    "quote": "Intensive phase bands 30-34: 2 tab; 35-39: 2 1/2 tab; 40-54: 3 tab; 55-70: 4 tab; over 70: 4 tab. Continuation phase 30-34: 2 tab; 35-39: 3 tab; 40-54: 3 tab; 55-70: 4 tab; over 70: 4 tab. Text extraction scrambles the column layout below about 23 kg (fetch tool). Note: 'ethambutol is not routinely given to all children: see Chapter 9.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Chapter 9 Table 9.1 p.74 and 9.4.1 p.77",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "2(HRZE)/2(HR) 4 months: children over 3 months and adolescents under 16 with non-severe PTB or EPTB. 2(HRZE)/4(HR) 6 months: PTB and EPTB (except miliary TB, TB meningitis, bone/joint TB) in adolescents 16 and over and adults, and children not eligible for the 4-month regimen. 2(HRZE)/10(HR) 12 months: miliary TB and TB meningitis. 2(HRZE)/7-10(HR): bone and joint TB. Ethambutol can be removed in non-HIV-infected children where HIV and/or isoniazid resistance is low. All conventional TB drugs except rifabutin can be used in pregnancy and breastfeeding. Pyridoxine 10 mg PO daily for pregnant and breastfeeding women; 5 mg daily for breastfed infants. Women in late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg PO daily for 2 weeks before expected delivery; neonates 1 mg IM once at birth. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
+   "Two reads of the same MSF/PIH Appendix 13 (PDF guide and online page) agree on the 30 kg and over rows - one publisher = one source.",
+   "Band edges are writer choices from the printed bands: '30-34' = 30 to under 35 kg, '35-39' = 35 to under 40, '40-54' = 40 to under 55; '55-70' and 'over 70' both print 4 tablets, merged as 55 kg and over. A source with decimal edges would settle it; a design of experiment would not help.",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23: re-read Appendix 13 in the PDF and online page (node/1205). Online page headings: '13.1 Conventional regimens for drug-susceptible TB' - 'Intensive phase' / 'Continuation phase'; the HR table used here is under 13.1 Continuation phase. 30 kg and over rows match both reads: EHZR 2 / 2 1/2 / 3 / 4 / 4; HR 2 / 3 / 3 / 4 / 4 (30-34 / 35-39 / 40-54 / 55-70 / >70). Bands meet with no gaps (calculator: min inclusive, max exclusive).",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "hrze_fdc_tb_intensive_30to34kg",
+  "name": "HRZE fixed-dose combination",
+  "route": "oral",
+  "indication": "tuberculosis intensive phase fixed-dose combination: 30 to under 35 kg"
+ },
+ {
+  "alternative_names": [
+   "RHZE",
+   "EHZR",
+   "4FDC",
+   "isoniazid-rifampicin-pyrazinamide-ethambutol"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": 35,
+  "max_weight_kg": 40,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "35 to under 40 kg: 2 1/2 tablets once daily (MSF/PIH Appendix 13).",
+  "duration": "Intensive phase: first 2 months (MSF/PIH Table 9.1).",
+  "strengths": [],
+  "contraindications": [
+   "See the single-drug TB entries for each component's contra-indications (MSF/PIH): severe hepatic impairment (H, Z), severe gout (Z), severe renal impairment or optic neuritis (E), past severe blood disorder on a rifamycin (R)."
+  ],
+  "warnings": [
+   "Adult tablet strengths as printed (MSF/PIH Appendix 13): intensive EHZR = ethambutol 275 mg / isoniazid 75 mg / pyrazinamide 400 mg / rifampicin 150 mg; continuation HR = isoniazid 75 mg / rifampicin 150 mg.",
+   "Under 30 kg: the Appendix 13 rows (paediatric HZR 50/150/75 + ethambutol 100 mg, HR 50/75) came back garbled in two fetches - NOT used. Use the single-drug child entries (isoniazid/rifampicin/pyrazinamide _tb_child_under30kg, ethambutol_tb) or re-open the table. Vetter A 2026-12-23 third read (PDF p.246-247) returned under-30 kg rows, but the fetch tool said it 'inferred the column for each value from the dash positions', and the online page read said lower-band row assignments are unclear - still NOT used.",
+   "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
+   "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
+   "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
+   "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
+   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; women of childbearing age on contraception should use an intrauterine device or a progestogen-only injectable (injectable medroxyprogesterone) for the whole TB treatment."
+  ],
+  "seek_help": [
+   "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Appendix 13 Daily dose of TB drugs using fixed-dose combinations (update Oct 2022), pp.246-247",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "13.1 intensive phase, adult EHZR (E 275 mg / H 75 mg / Z 400 mg / R 150 mg): 30-34 kg 2 tab; 35-39 kg 2 1/2 tab; 40-54 kg 3 tab; 55-70 kg 4 tab; over 70 kg 4 tab. 13.2 continuation phase, adult HR 75/150: 30-34 kg 2 tab; 35-39 kg 3 tab; 40-54 kg 3 tab; 55-70 kg 4 tab; over 70 kg 4 tab. (Rows under 30 kg read garbled - not used.) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/PIH TB guide online, Appendix 13 Daily dose of TB drugs using fixed-dose combinations (update Oct 2022)",
+    "url": "https://medicalguidelines.msf.org/ar/node/1205",
+    "quote": "Intensive phase bands 30-34: 2 tab; 35-39: 2 1/2 tab; 40-54: 3 tab; 55-70: 4 tab; over 70: 4 tab. Continuation phase 30-34: 2 tab; 35-39: 3 tab; 40-54: 3 tab; 55-70: 4 tab; over 70: 4 tab. Text extraction scrambles the column layout below about 23 kg (fetch tool). Note: 'ethambutol is not routinely given to all children: see Chapter 9.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Chapter 9 Table 9.1 p.74 and 9.4.1 p.77",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "2(HRZE)/2(HR) 4 months: children over 3 months and adolescents under 16 with non-severe PTB or EPTB. 2(HRZE)/4(HR) 6 months: PTB and EPTB (except miliary TB, TB meningitis, bone/joint TB) in adolescents 16 and over and adults, and children not eligible for the 4-month regimen. 2(HRZE)/10(HR) 12 months: miliary TB and TB meningitis. 2(HRZE)/7-10(HR): bone and joint TB. Ethambutol can be removed in non-HIV-infected children where HIV and/or isoniazid resistance is low. All conventional TB drugs except rifabutin can be used in pregnancy and breastfeeding. Pyridoxine 10 mg PO daily for pregnant and breastfeeding women; 5 mg daily for breastfed infants. Women in late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg PO daily for 2 weeks before expected delivery; neonates 1 mg IM once at birth. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
+   "Two reads of the same MSF/PIH Appendix 13 (PDF guide and online page) agree on the 30 kg and over rows - one publisher = one source.",
+   "Band edges are writer choices from the printed bands: '30-34' = 30 to under 35 kg, '35-39' = 35 to under 40, '40-54' = 40 to under 55; '55-70' and 'over 70' both print 4 tablets, merged as 55 kg and over. A source with decimal edges would settle it; a design of experiment would not help.",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23: re-read Appendix 13 in the PDF and online page (node/1205). Online page headings: '13.1 Conventional regimens for drug-susceptible TB' - 'Intensive phase' / 'Continuation phase'; the HR table used here is under 13.1 Continuation phase. 30 kg and over rows match both reads: EHZR 2 / 2 1/2 / 3 / 4 / 4; HR 2 / 3 / 3 / 4 / 4 (30-34 / 35-39 / 40-54 / 55-70 / >70). Bands meet with no gaps (calculator: min inclusive, max exclusive).",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "hrze_fdc_tb_intensive_35to39kg",
+  "name": "HRZE fixed-dose combination",
+  "route": "oral",
+  "indication": "tuberculosis intensive phase fixed-dose combination: 35 to under 40 kg"
+ },
+ {
+  "alternative_names": [
+   "RHZE",
+   "EHZR",
+   "4FDC",
+   "isoniazid-rifampicin-pyrazinamide-ethambutol"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": 40,
+  "max_weight_kg": 55,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "40 to under 55 kg: 3 tablets once daily (MSF/PIH Appendix 13).",
+  "duration": "Intensive phase: first 2 months (MSF/PIH Table 9.1).",
+  "strengths": [],
+  "contraindications": [
+   "See the single-drug TB entries for each component's contra-indications (MSF/PIH): severe hepatic impairment (H, Z), severe gout (Z), severe renal impairment or optic neuritis (E), past severe blood disorder on a rifamycin (R)."
+  ],
+  "warnings": [
+   "Adult tablet strengths as printed (MSF/PIH Appendix 13): intensive EHZR = ethambutol 275 mg / isoniazid 75 mg / pyrazinamide 400 mg / rifampicin 150 mg; continuation HR = isoniazid 75 mg / rifampicin 150 mg.",
+   "Under 30 kg: the Appendix 13 rows (paediatric HZR 50/150/75 + ethambutol 100 mg, HR 50/75) came back garbled in two fetches - NOT used. Use the single-drug child entries (isoniazid/rifampicin/pyrazinamide _tb_child_under30kg, ethambutol_tb) or re-open the table. Vetter A 2026-12-23 third read (PDF p.246-247) returned under-30 kg rows, but the fetch tool said it 'inferred the column for each value from the dash positions', and the online page read said lower-band row assignments are unclear - still NOT used.",
+   "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
+   "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
+   "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
+   "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
+   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; women of childbearing age on contraception should use an intrauterine device or a progestogen-only injectable (injectable medroxyprogesterone) for the whole TB treatment."
+  ],
+  "seek_help": [
+   "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Appendix 13 Daily dose of TB drugs using fixed-dose combinations (update Oct 2022), pp.246-247",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "13.1 intensive phase, adult EHZR (E 275 mg / H 75 mg / Z 400 mg / R 150 mg): 30-34 kg 2 tab; 35-39 kg 2 1/2 tab; 40-54 kg 3 tab; 55-70 kg 4 tab; over 70 kg 4 tab. 13.2 continuation phase, adult HR 75/150: 30-34 kg 2 tab; 35-39 kg 3 tab; 40-54 kg 3 tab; 55-70 kg 4 tab; over 70 kg 4 tab. (Rows under 30 kg read garbled - not used.) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/PIH TB guide online, Appendix 13 Daily dose of TB drugs using fixed-dose combinations (update Oct 2022)",
+    "url": "https://medicalguidelines.msf.org/ar/node/1205",
+    "quote": "Intensive phase bands 30-34: 2 tab; 35-39: 2 1/2 tab; 40-54: 3 tab; 55-70: 4 tab; over 70: 4 tab. Continuation phase 30-34: 2 tab; 35-39: 3 tab; 40-54: 3 tab; 55-70: 4 tab; over 70: 4 tab. Text extraction scrambles the column layout below about 23 kg (fetch tool). Note: 'ethambutol is not routinely given to all children: see Chapter 9.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Chapter 9 Table 9.1 p.74 and 9.4.1 p.77",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "2(HRZE)/2(HR) 4 months: children over 3 months and adolescents under 16 with non-severe PTB or EPTB. 2(HRZE)/4(HR) 6 months: PTB and EPTB (except miliary TB, TB meningitis, bone/joint TB) in adolescents 16 and over and adults, and children not eligible for the 4-month regimen. 2(HRZE)/10(HR) 12 months: miliary TB and TB meningitis. 2(HRZE)/7-10(HR): bone and joint TB. Ethambutol can be removed in non-HIV-infected children where HIV and/or isoniazid resistance is low. All conventional TB drugs except rifabutin can be used in pregnancy and breastfeeding. Pyridoxine 10 mg PO daily for pregnant and breastfeeding women; 5 mg daily for breastfed infants. Women in late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg PO daily for 2 weeks before expected delivery; neonates 1 mg IM once at birth. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
+   "Two reads of the same MSF/PIH Appendix 13 (PDF guide and online page) agree on the 30 kg and over rows - one publisher = one source.",
+   "Band edges are writer choices from the printed bands: '30-34' = 30 to under 35 kg, '35-39' = 35 to under 40, '40-54' = 40 to under 55; '55-70' and 'over 70' both print 4 tablets, merged as 55 kg and over. A source with decimal edges would settle it; a design of experiment would not help.",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23: re-read Appendix 13 in the PDF and online page (node/1205). Online page headings: '13.1 Conventional regimens for drug-susceptible TB' - 'Intensive phase' / 'Continuation phase'; the HR table used here is under 13.1 Continuation phase. 30 kg and over rows match both reads: EHZR 2 / 2 1/2 / 3 / 4 / 4; HR 2 / 3 / 3 / 4 / 4 (30-34 / 35-39 / 40-54 / 55-70 / >70). Bands meet with no gaps (calculator: min inclusive, max exclusive).",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "hrze_fdc_tb_intensive_40to54kg",
+  "name": "HRZE fixed-dose combination",
+  "route": "oral",
+  "indication": "tuberculosis intensive phase fixed-dose combination: 40 to under 55 kg"
+ },
+ {
+  "alternative_names": [
+   "RHZE",
+   "EHZR",
+   "4FDC",
+   "isoniazid-rifampicin-pyrazinamide-ethambutol"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": 55,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "55 kg and over: 4 tablets once daily (MSF/PIH Appendix 13).",
+  "duration": "Intensive phase: first 2 months (MSF/PIH Table 9.1).",
+  "strengths": [],
+  "contraindications": [
+   "See the single-drug TB entries for each component's contra-indications (MSF/PIH): severe hepatic impairment (H, Z), severe gout (Z), severe renal impairment or optic neuritis (E), past severe blood disorder on a rifamycin (R)."
+  ],
+  "warnings": [
+   "Adult tablet strengths as printed (MSF/PIH Appendix 13): intensive EHZR = ethambutol 275 mg / isoniazid 75 mg / pyrazinamide 400 mg / rifampicin 150 mg; continuation HR = isoniazid 75 mg / rifampicin 150 mg.",
+   "Under 30 kg: the Appendix 13 rows (paediatric HZR 50/150/75 + ethambutol 100 mg, HR 50/75) came back garbled in two fetches - NOT used. Use the single-drug child entries (isoniazid/rifampicin/pyrazinamide _tb_child_under30kg, ethambutol_tb) or re-open the table. Vetter A 2026-12-23 third read (PDF p.246-247) returned under-30 kg rows, but the fetch tool said it 'inferred the column for each value from the dash positions', and the online page read said lower-band row assignments are unclear - still NOT used.",
+   "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
+   "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
+   "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
+   "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
+   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; women of childbearing age on contraception should use an intrauterine device or a progestogen-only injectable (injectable medroxyprogesterone) for the whole TB treatment."
+  ],
+  "seek_help": [
+   "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Appendix 13 Daily dose of TB drugs using fixed-dose combinations (update Oct 2022), pp.246-247",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "13.1 intensive phase, adult EHZR (E 275 mg / H 75 mg / Z 400 mg / R 150 mg): 30-34 kg 2 tab; 35-39 kg 2 1/2 tab; 40-54 kg 3 tab; 55-70 kg 4 tab; over 70 kg 4 tab. 13.2 continuation phase, adult HR 75/150: 30-34 kg 2 tab; 35-39 kg 3 tab; 40-54 kg 3 tab; 55-70 kg 4 tab; over 70 kg 4 tab. (Rows under 30 kg read garbled - not used.) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/PIH TB guide online, Appendix 13 Daily dose of TB drugs using fixed-dose combinations (update Oct 2022)",
+    "url": "https://medicalguidelines.msf.org/ar/node/1205",
+    "quote": "Intensive phase bands 30-34: 2 tab; 35-39: 2 1/2 tab; 40-54: 3 tab; 55-70: 4 tab; over 70: 4 tab. Continuation phase 30-34: 2 tab; 35-39: 3 tab; 40-54: 3 tab; 55-70: 4 tab; over 70: 4 tab. Text extraction scrambles the column layout below about 23 kg (fetch tool). Note: 'ethambutol is not routinely given to all children: see Chapter 9.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Chapter 9 Table 9.1 p.74 and 9.4.1 p.77",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "2(HRZE)/2(HR) 4 months: children over 3 months and adolescents under 16 with non-severe PTB or EPTB. 2(HRZE)/4(HR) 6 months: PTB and EPTB (except miliary TB, TB meningitis, bone/joint TB) in adolescents 16 and over and adults, and children not eligible for the 4-month regimen. 2(HRZE)/10(HR) 12 months: miliary TB and TB meningitis. 2(HRZE)/7-10(HR): bone and joint TB. Ethambutol can be removed in non-HIV-infected children where HIV and/or isoniazid resistance is low. All conventional TB drugs except rifabutin can be used in pregnancy and breastfeeding. Pyridoxine 10 mg PO daily for pregnant and breastfeeding women; 5 mg daily for breastfed infants. Women in late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg PO daily for 2 weeks before expected delivery; neonates 1 mg IM once at birth. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
+   "Two reads of the same MSF/PIH Appendix 13 (PDF guide and online page) agree on the 30 kg and over rows - one publisher = one source.",
+   "Band edges are writer choices from the printed bands: '30-34' = 30 to under 35 kg, '35-39' = 35 to under 40, '40-54' = 40 to under 55; '55-70' and 'over 70' both print 4 tablets, merged as 55 kg and over. A source with decimal edges would settle it; a design of experiment would not help.",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23: re-read Appendix 13 in the PDF and online page (node/1205). Online page headings: '13.1 Conventional regimens for drug-susceptible TB' - 'Intensive phase' / 'Continuation phase'; the HR table used here is under 13.1 Continuation phase. 30 kg and over rows match both reads: EHZR 2 / 2 1/2 / 3 / 4 / 4; HR 2 / 3 / 3 / 4 / 4 (30-34 / 35-39 / 40-54 / 55-70 / >70). Bands meet with no gaps (calculator: min inclusive, max exclusive).",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "hrze_fdc_tb_intensive_55kg",
+  "name": "HRZE fixed-dose combination",
+  "route": "oral",
+  "indication": "tuberculosis intensive phase fixed-dose combination: 55 kg and over"
+ },
+ {
+  "alternative_names": [
+   "RH",
+   "isoniazid-rifampicin",
+   "2FDC"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": 30,
+  "max_weight_kg": 35,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13).",
+  "duration": "Continuation phase: 4 months (6-month regimen), 2 months (4-month child regimen), 10 months (TB meningitis/miliary) or 7-10 months (bone and joint) (MSF/PIH Table 9.1).",
+  "strengths": [],
+  "contraindications": [
+   "See the single-drug TB entries for each component's contra-indications (MSF/PIH): severe hepatic impairment (H, Z), severe gout (Z), severe renal impairment or optic neuritis (E), past severe blood disorder on a rifamycin (R)."
+  ],
+  "warnings": [
+   "Adult tablet strengths as printed (MSF/PIH Appendix 13): intensive EHZR = ethambutol 275 mg / isoniazid 75 mg / pyrazinamide 400 mg / rifampicin 150 mg; continuation HR = isoniazid 75 mg / rifampicin 150 mg.",
+   "Under 30 kg: the Appendix 13 rows (paediatric HZR 50/150/75 + ethambutol 100 mg, HR 50/75) came back garbled in two fetches - NOT used. Use the single-drug child entries (isoniazid/rifampicin/pyrazinamide _tb_child_under30kg, ethambutol_tb) or re-open the table. Vetter A 2026-12-23 third read (PDF p.246-247) returned under-30 kg rows, but the fetch tool said it 'inferred the column for each value from the dash positions', and the online page read said lower-band row assignments are unclear - still NOT used.",
+   "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
+   "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
+   "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
+   "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
+   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; women of childbearing age on contraception should use an intrauterine device or a progestogen-only injectable (injectable medroxyprogesterone) for the whole TB treatment."
+  ],
+  "seek_help": [
+   "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Appendix 13 Daily dose of TB drugs using fixed-dose combinations (update Oct 2022), pp.246-247",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "13.1 intensive phase, adult EHZR (E 275 mg / H 75 mg / Z 400 mg / R 150 mg): 30-34 kg 2 tab; 35-39 kg 2 1/2 tab; 40-54 kg 3 tab; 55-70 kg 4 tab; over 70 kg 4 tab. 13.2 continuation phase, adult HR 75/150: 30-34 kg 2 tab; 35-39 kg 3 tab; 40-54 kg 3 tab; 55-70 kg 4 tab; over 70 kg 4 tab. (Rows under 30 kg read garbled - not used.) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/PIH TB guide online, Appendix 13 Daily dose of TB drugs using fixed-dose combinations (update Oct 2022)",
+    "url": "https://medicalguidelines.msf.org/ar/node/1205",
+    "quote": "Intensive phase bands 30-34: 2 tab; 35-39: 2 1/2 tab; 40-54: 3 tab; 55-70: 4 tab; over 70: 4 tab. Continuation phase 30-34: 2 tab; 35-39: 3 tab; 40-54: 3 tab; 55-70: 4 tab; over 70: 4 tab. Text extraction scrambles the column layout below about 23 kg (fetch tool). Note: 'ethambutol is not routinely given to all children: see Chapter 9.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Chapter 9 Table 9.1 p.74 and 9.4.1 p.77",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "2(HRZE)/2(HR) 4 months: children over 3 months and adolescents under 16 with non-severe PTB or EPTB. 2(HRZE)/4(HR) 6 months: PTB and EPTB (except miliary TB, TB meningitis, bone/joint TB) in adolescents 16 and over and adults, and children not eligible for the 4-month regimen. 2(HRZE)/10(HR) 12 months: miliary TB and TB meningitis. 2(HRZE)/7-10(HR): bone and joint TB. Ethambutol can be removed in non-HIV-infected children where HIV and/or isoniazid resistance is low. All conventional TB drugs except rifabutin can be used in pregnancy and breastfeeding. Pyridoxine 10 mg PO daily for pregnant and breastfeeding women; 5 mg daily for breastfed infants. Women in late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg PO daily for 2 weeks before expected delivery; neonates 1 mg IM once at birth. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
+   "Two reads of the same MSF/PIH Appendix 13 (PDF guide and online page) agree on the 30 kg and over rows - one publisher = one source.",
+   "Band edges are writer choices from the printed bands: '30-34' = 30 to under 35 kg, '35-39' = 35 to under 40, '40-54' = 40 to under 55; '55-70' and 'over 70' both print 4 tablets, merged as 55 kg and over. A source with decimal edges would settle it; a design of experiment would not help.",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Printed: 30-34 kg 2 tablets, fewer than the 3 tablets printed for 22-29 kg (under-30 rows not used): as printed - vetter check.",
+   "Vetter A 2026-12-23: re-read Appendix 13 in the PDF and online page (node/1205). Online page headings: '13.1 Conventional regimens for drug-susceptible TB' - 'Intensive phase' / 'Continuation phase'; the HR table used here is under 13.1 Continuation phase. 30 kg and over rows match both reads: EHZR 2 / 2 1/2 / 3 / 4 / 4; HR 2 / 3 / 3 / 4 / 4 (30-34 / 35-39 / 40-54 / 55-70 / >70). Bands meet with no gaps (calculator: min inclusive, max exclusive).",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "hr_fdc_tb_continuation_30to34kg",
+  "name": "HR fixed-dose combination",
+  "route": "oral",
+  "indication": "tuberculosis continuation phase fixed-dose combination: 30 to under 35 kg"
+ },
+ {
+  "alternative_names": [
+   "RH",
+   "isoniazid-rifampicin",
+   "2FDC"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": 35,
+  "max_weight_kg": 55,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "35 to under 55 kg: 3 tablets once daily (MSF/PIH Appendix 13).",
+  "duration": "Continuation phase: 4 months (6-month regimen), 2 months (4-month child regimen), 10 months (TB meningitis/miliary) or 7-10 months (bone and joint) (MSF/PIH Table 9.1).",
+  "strengths": [],
+  "contraindications": [
+   "See the single-drug TB entries for each component's contra-indications (MSF/PIH): severe hepatic impairment (H, Z), severe gout (Z), severe renal impairment or optic neuritis (E), past severe blood disorder on a rifamycin (R)."
+  ],
+  "warnings": [
+   "Adult tablet strengths as printed (MSF/PIH Appendix 13): intensive EHZR = ethambutol 275 mg / isoniazid 75 mg / pyrazinamide 400 mg / rifampicin 150 mg; continuation HR = isoniazid 75 mg / rifampicin 150 mg.",
+   "Under 30 kg: the Appendix 13 rows (paediatric HZR 50/150/75 + ethambutol 100 mg, HR 50/75) came back garbled in two fetches - NOT used. Use the single-drug child entries (isoniazid/rifampicin/pyrazinamide _tb_child_under30kg, ethambutol_tb) or re-open the table. Vetter A 2026-12-23 third read (PDF p.246-247) returned under-30 kg rows, but the fetch tool said it 'inferred the column for each value from the dash positions', and the online page read said lower-band row assignments are unclear - still NOT used.",
+   "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
+   "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
+   "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
+   "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
+   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; women of childbearing age on contraception should use an intrauterine device or a progestogen-only injectable (injectable medroxyprogesterone) for the whole TB treatment."
+  ],
+  "seek_help": [
+   "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Appendix 13 Daily dose of TB drugs using fixed-dose combinations (update Oct 2022), pp.246-247",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "13.1 intensive phase, adult EHZR (E 275 mg / H 75 mg / Z 400 mg / R 150 mg): 30-34 kg 2 tab; 35-39 kg 2 1/2 tab; 40-54 kg 3 tab; 55-70 kg 4 tab; over 70 kg 4 tab. 13.2 continuation phase, adult HR 75/150: 30-34 kg 2 tab; 35-39 kg 3 tab; 40-54 kg 3 tab; 55-70 kg 4 tab; over 70 kg 4 tab. (Rows under 30 kg read garbled - not used.) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/PIH TB guide online, Appendix 13 Daily dose of TB drugs using fixed-dose combinations (update Oct 2022)",
+    "url": "https://medicalguidelines.msf.org/ar/node/1205",
+    "quote": "Intensive phase bands 30-34: 2 tab; 35-39: 2 1/2 tab; 40-54: 3 tab; 55-70: 4 tab; over 70: 4 tab. Continuation phase 30-34: 2 tab; 35-39: 3 tab; 40-54: 3 tab; 55-70: 4 tab; over 70: 4 tab. Text extraction scrambles the column layout below about 23 kg (fetch tool). Note: 'ethambutol is not routinely given to all children: see Chapter 9.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Chapter 9 Table 9.1 p.74 and 9.4.1 p.77",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "2(HRZE)/2(HR) 4 months: children over 3 months and adolescents under 16 with non-severe PTB or EPTB. 2(HRZE)/4(HR) 6 months: PTB and EPTB (except miliary TB, TB meningitis, bone/joint TB) in adolescents 16 and over and adults, and children not eligible for the 4-month regimen. 2(HRZE)/10(HR) 12 months: miliary TB and TB meningitis. 2(HRZE)/7-10(HR): bone and joint TB. Ethambutol can be removed in non-HIV-infected children where HIV and/or isoniazid resistance is low. All conventional TB drugs except rifabutin can be used in pregnancy and breastfeeding. Pyridoxine 10 mg PO daily for pregnant and breastfeeding women; 5 mg daily for breastfed infants. Women in late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg PO daily for 2 weeks before expected delivery; neonates 1 mg IM once at birth. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
+   "Two reads of the same MSF/PIH Appendix 13 (PDF guide and online page) agree on the 30 kg and over rows - one publisher = one source.",
+   "Band edges are writer choices from the printed bands: '30-34' = 30 to under 35 kg, '35-39' = 35 to under 40, '40-54' = 40 to under 55; '55-70' and 'over 70' both print 4 tablets, merged as 55 kg and over. A source with decimal edges would settle it; a design of experiment would not help.",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "35-39 kg and 40-54 kg both print 3 tablets (merged). Note 35-39 kg gets 3 HR tablets (450 mg rifampicin, 11.5-12.9 mg/kg) but 2 1/2 HRZE in the intensive phase: as printed in both reads - vetter check.",
+   "Vetter A 2026-12-23: re-read Appendix 13 in the PDF and online page (node/1205). Online page headings: '13.1 Conventional regimens for drug-susceptible TB' - 'Intensive phase' / 'Continuation phase'; the HR table used here is under 13.1 Continuation phase. 30 kg and over rows match both reads: EHZR 2 / 2 1/2 / 3 / 4 / 4; HR 2 / 3 / 3 / 4 / 4 (30-34 / 35-39 / 40-54 / 55-70 / >70). Bands meet with no gaps (calculator: min inclusive, max exclusive).",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "hr_fdc_tb_continuation_35to54kg",
+  "name": "HR fixed-dose combination",
+  "route": "oral",
+  "indication": "tuberculosis continuation phase fixed-dose combination: 35 to under 55 kg"
+ },
+ {
+  "alternative_names": [
+   "RH",
+   "isoniazid-rifampicin",
+   "2FDC"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": 55,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "55 kg and over: 4 tablets once daily (MSF/PIH Appendix 13).",
+  "duration": "Continuation phase: 4 months (6-month regimen), 2 months (4-month child regimen), 10 months (TB meningitis/miliary) or 7-10 months (bone and joint) (MSF/PIH Table 9.1).",
+  "strengths": [],
+  "contraindications": [
+   "See the single-drug TB entries for each component's contra-indications (MSF/PIH): severe hepatic impairment (H, Z), severe gout (Z), severe renal impairment or optic neuritis (E), past severe blood disorder on a rifamycin (R)."
+  ],
+  "warnings": [
+   "Adult tablet strengths as printed (MSF/PIH Appendix 13): intensive EHZR = ethambutol 275 mg / isoniazid 75 mg / pyrazinamide 400 mg / rifampicin 150 mg; continuation HR = isoniazid 75 mg / rifampicin 150 mg.",
+   "Under 30 kg: the Appendix 13 rows (paediatric HZR 50/150/75 + ethambutol 100 mg, HR 50/75) came back garbled in two fetches - NOT used. Use the single-drug child entries (isoniazid/rifampicin/pyrazinamide _tb_child_under30kg, ethambutol_tb) or re-open the table. Vetter A 2026-12-23 third read (PDF p.246-247) returned under-30 kg rows, but the fetch tool said it 'inferred the column for each value from the dash positions', and the online page read said lower-band row assignments are unclear - still NOT used.",
+   "TB treatment needs FOUR medicines together for the first 2 months (isoniazid, rifampicin, pyrazinamide, ethambutol = intensive phase) then TWO (isoniazid + rifampicin = continuation phase). Never give one TB medicine alone (MSF/PIH regimen tables).",
+   "Regimen length (MSF/PIH Table 9.1): 6 months 2(HRZE)/4(HR) for adolescents 16+ and adults and children not eligible for 4 months; 4 months 2(HRZE)/2(HR) for children over 3 months and adolescents under 16 with non-severe TB; 12 months 2(HRZE)/10(HR) for miliary TB and TB meningitis; 9-12 months 2(HRZE)/7-10(HR) for bone and joint TB.",
+   "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
+   "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
+   "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; women of childbearing age on contraception should use an intrauterine device or a progestogen-only injectable (injectable medroxyprogesterone) for the whole TB treatment."
+  ],
+  "seek_help": [
+   "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three): stop and get help."
+  ],
+  "sources": [
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Appendix 13 Daily dose of TB drugs using fixed-dose combinations (update Oct 2022), pp.246-247",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "13.1 intensive phase, adult EHZR (E 275 mg / H 75 mg / Z 400 mg / R 150 mg): 30-34 kg 2 tab; 35-39 kg 2 1/2 tab; 40-54 kg 3 tab; 55-70 kg 4 tab; over 70 kg 4 tab. 13.2 continuation phase, adult HR 75/150: 30-34 kg 2 tab; 35-39 kg 3 tab; 40-54 kg 3 tab; 55-70 kg 4 tab; over 70 kg 4 tab. (Rows under 30 kg read garbled - not used.) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/PIH TB guide online, Appendix 13 Daily dose of TB drugs using fixed-dose combinations (update Oct 2022)",
+    "url": "https://medicalguidelines.msf.org/ar/node/1205",
+    "quote": "Intensive phase bands 30-34: 2 tab; 35-39: 2 1/2 tab; 40-54: 3 tab; 55-70: 4 tab; over 70: 4 tab. Continuation phase 30-34: 2 tab; 35-39: 3 tab; 40-54: 3 tab; 55-70: 4 tab; over 70: 4 tab. Text extraction scrambles the column layout below about 23 kg (fetch tool). Note: 'ethambutol is not routinely given to all children: see Chapter 9.' [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Chapter 9 Table 9.1 p.74 and 9.4.1 p.77",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "2(HRZE)/2(HR) 4 months: children over 3 months and adolescents under 16 with non-severe PTB or EPTB. 2(HRZE)/4(HR) 6 months: PTB and EPTB (except miliary TB, TB meningitis, bone/joint TB) in adolescents 16 and over and adults, and children not eligible for the 4-month regimen. 2(HRZE)/10(HR) 12 months: miliary TB and TB meningitis. 2(HRZE)/7-10(HR): bone and joint TB. Ethambutol can be removed in non-HIV-infected children where HIV and/or isoniazid resistance is low. All conventional TB drugs except rifabutin can be used in pregnancy and breastfeeding. Pyridoxine 10 mg PO daily for pregnant and breastfeeding women; 5 mg daily for breastfed infants. Women in late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg PO daily for 2 weeks before expected delivery; neonates 1 mg IM once at birth. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
+   "Two reads of the same MSF/PIH Appendix 13 (PDF guide and online page) agree on the 30 kg and over rows - one publisher = one source.",
+   "Band edges are writer choices from the printed bands: '30-34' = 30 to under 35 kg, '35-39' = 35 to under 40, '40-54' = 40 to under 55; '55-70' and 'over 70' both print 4 tablets, merged as 55 kg and over. A source with decimal edges would settle it; a design of experiment would not help.",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23: re-read Appendix 13 in the PDF and online page (node/1205). Online page headings: '13.1 Conventional regimens for drug-susceptible TB' - 'Intensive phase' / 'Continuation phase'; the HR table used here is under 13.1 Continuation phase. 30 kg and over rows match both reads: EHZR 2 / 2 1/2 / 3 / 4 / 4; HR 2 / 3 / 3 / 4 / 4 (30-34 / 35-39 / 40-54 / 55-70 / >70). Bands meet with no gaps (calculator: min inclusive, max exclusive).",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "hr_fdc_tb_continuation_55kg",
+  "name": "HR fixed-dose combination",
+  "route": "oral",
+  "indication": "tuberculosis continuation phase fixed-dose combination: 55 kg and over"
+ },
+ {
+  "alternative_names": [
+   "phytomenadione",
+   "phytonadione",
+   "vitamin K1",
+   "Konakion"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Pregnant woman on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (MSF/PIH).",
+  "duration": "2 weeks before expected delivery",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "The newborn still needs vitamin K 1 mg IM once at birth (MSF/PIH; see vitamin_k_newborn_term)."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025, ISBN 978-2-37585-289-7), Chapter 9 Table 9.1 p.74 and 9.4.1 p.77",
+    "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+    "quote": "2(HRZE)/2(HR) 4 months: children over 3 months and adolescents under 16 with non-severe PTB or EPTB. 2(HRZE)/4(HR) 6 months: PTB and EPTB (except miliary TB, TB meningitis, bone/joint TB) in adolescents 16 and over and adults, and children not eligible for the 4-month regimen. 2(HRZE)/10(HR) 12 months: miliary TB and TB meningitis. 2(HRZE)/7-10(HR): bone and joint TB. Ethambutol can be removed in non-HIV-infected children where HIV and/or isoniazid resistance is low. All conventional TB drugs except rifabutin can be used in pregnancy and breastfeeding. Pyridoxine 10 mg PO daily for pregnant and breastfeeding women; 5 mg daily for breastfed infants. Women in late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg PO daily for 2 weeks before expected delivery; neonates 1 mg IM once at birth. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "pregnancy_only: the source line is for pregnant women in late pregnancy.",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23: MSF/PIH 9.4.1 re-read - 10 mg by mouth once daily for 2 weeks before expected delivery; neonate 1 mg IM single dose at birth. Matches. Single publisher -> Provisional.",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "vitamin_k_rifampicin_late_pregnancy",
+  "name": "vitamin K",
+  "route": "oral",
+  "indication": "late pregnancy on rifampicin for TB: pregnant woman, last 2 weeks before delivery",
+  "pregnancy_only": true
+ },
+ {
+  "alternative_names": [
+   "Diflucan"
+  ],
+  "dose_mg_per_kg": [
+   3,
+   6
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": 200,
+  "max_daily_mg": 200,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "Oropharyngeal 7 to 14 days; oesophageal 14 to 21 days (MSF)",
+  "strengths": [
+   "50 mg and 200 mg capsules; 50 mg/5 ml oral suspension (MSF)"
+  ],
+  "contraindications": [
+   "Hypersensitivity to fluconazole or related azoles; with terfenadine 400 mg/day or more, cisapride, astemizole, pimozide, quinidine, erythromycin (SmPC 4.3).",
+   "Pregnancy: MSF - use only for severe or life-threatening infections, especially in the first trimester (risk of foetal malformations); SmPC 4.6 - standard doses and short courses should not be used in pregnancy unless clearly necessary; high-dose or prolonged regimens not in pregnancy except for potentially life-threatening infections (fetch paraphrase)."
+  ],
+  "warnings": [
+   "Caution in hepatic or renal impairment and cardiac disorders (bradycardia, rhythm disorders); monitor liver function during prolonged treatment (MSF). Renal: MSF - halve the dose; SmPC - after the loading dose, creatinine clearance over 50 ml/min 100%, 50 ml/min or less (no dialysis) 50%, haemodialysis 100% after each session.",
+   "Adverse (MSF): GI upset, headache, sometimes severe skin reactions, anaphylaxis, severe hepatic disorders, leukopenia, thrombocytopenia, QT prolongation. Stop for anaphylaxis, liver problems or severe skin reaction.",
+   "Interactions (MSF): give rifampicin in the morning and fluconazole in the evening (12 h apart); avoid or monitor with QT-prolonging drugs (amiodarone, chloroquine, erythromycin, haloperidol, mefloquine, pentamidine, quinine); raises levels of warfarin, carbamazepine, phenytoin, rifabutin, benzodiazepines, calcium-channel blockers, nevirapine, zidovudine.",
+   "Breastfeeding (SmPC): may continue after a single 150 mg dose; not recommended after repeated or high doses.",
+   "MSF prints the indication as 'moderate to severe oropharyngeal candidiasis' and oesophageal candidiasis; the page does not address mild thrush. Vetter adaptation (not printed): for mild thrush see the live local-treatment entries nystatin_thrush_infant / nystatin_thrush.",
+   "Secondary prophylaxis of recurrent candidiasis (immunocompromised): same doses, as long as required (MSF).",
+   "Age 12-17 (SmPC 4.2): depending on weight and pubertal development the prescriber decides adult or child dosing; adult 100, 200 and 400 mg correspond to about 3, 6 and 12 mg/kg in children. MSF uses child doses from 1 month without an upper age."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential drugs, Fluconazole oral (last updated Sept 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/fluconazole-oral-16683670.html",
+    "quote": "Oesophageal candidiasis: Child >=1 month: 3 to 6 mg/kg once daily (max. 200 mg); Adult: 50 to 200 mg once daily (max. 400 mg); 14 to 21 days. Oropharyngeal candidiasis (moderate to severe): same doses, 7 to 14 days. Cryptococcal meningitis after amphotericin B + flucytosine: child 12 mg/kg once daily 1 week then 6 to 12 mg/kg once daily 8 weeks, max. 800 mg once daily; adult 1200 mg once daily 1 week then 800 mg once daily 8 weeks. In combination with amphotericin B or flucytosine: same doses, first step 2 weeks. Secondary prophylaxis of cryptococcal infections: child 6 mg/kg once daily (max. 200 mg), adult 200 mg once daily. Pregnancy: use only for severe or life-threatening infections, especially in the first trimester (risk of foetal malformations). Neonates: every 72 hours (<14 days old) or every 48 hours (>=14 days old). Genital candidiasis: 150 mg single dose in adults, only if local treatment fails. Halve the dose in renal impairment. Separate from rifampicin by 12 hours. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "Fluconazole 50mg/5ml powder for oral suspension SmPC, Genus Pharmaceuticals (rev. 29/10/2024), emc",
+    "url": "https://www.medicines.org.uk/emc/product/5268",
+    "quote": "Adults: oropharyngeal candidiasis loading 200-400 mg day 1 then 100-200 mg once daily 7-21 days; oesophageal 200-400 mg day 1 then 100-200 mg once daily 14-30 days; vaginal candidiasis/balanitis 150 mg single dose (table layout unclear in fetch); cryptococcal meningitis 400 mg day 1 then 200-400 mg once daily, usually at least 6-8 weeks, up to 800 mg daily in life-threatening infection; maintenance 200 mg once daily. Children 28 days-11 years: mucosal candidiasis initial 6 mg/kg then 3 mg/kg once daily; cryptococcal meningitis 6-12 mg/kg once daily; maintenance 6 mg/kg; maximum 400 mg daily. Term newborns 0-14 days: every 72 hours, max 12 mg/kg every 72 hours; 15-27 days: every 48 hours, max 12 mg/kg every 48 hours. Pregnancy: 'Fluconazole in standard doses and short-term treatments should not be used in pregnancy unless clearly necessary.' Contraindicated with cisapride, astemizole, pimozide, quinidine, erythromycin; terfenadine at 400 mg/day or more. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 2,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [
+   "Child dose: MSF 3-6 mg/kg once daily (max 200 mg); SmPC 6 mg/kg day 1 then 3 mg/kg daily (max 400 mg daily). Same use; MSF cap is the lower. Newborn: SmPC and MSF both lengthen the interval (72 h under 2 weeks, 48 h after); MSF main table starts at 1 month.",
+   "Newborn interval edge (both shown): MSF - every 72 h under 14 days, every 48 h at 14 days and older; SmPC - every 72 h at 0-14 days, every 48 h at 15-27 days. They differ only on day 14 (MSF 48 h, SmPC 72 h); the longer interval (SmPC) is the stricter for that day. Calculator edge 0.038 y = about 13.9 days. SmPC newborn max: 12 mg/kg per 72 h (0-14 d) or per 48 h (15-27 d)."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "SmPC mucosal candidiasis (28 days to 11 years)",
+    "when": "same use; loading dose then lower daily dose",
+    "dose_mg_per_kg": [
+     3,
+     3
+    ],
+    "frequency": "once daily",
+    "max_single_dose_mg": 400,
+    "max_daily_mg": 400,
+    "max_daily_mg_per_kg": null,
+    "duration": "day 1 may be 6 mg/kg; oropharyngeal 7-21 days, oesophageal 14-30 days (adult SmPC durations; child duration not in fetch)",
+    "fixed_dose": null,
+    "source_url": "https://www.medicines.org.uk/emc/product/5268",
+    "quote": "Mucosal candidiasis 28 days-11 years: initial 6 mg/kg (may be used on day 1) then 3 mg/kg once daily; max 400 mg daily (SmPC) [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "min_age_years": 0.077,
+    "max_age_years": 11.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   },
+   {
+    "label": "newborn 0 to 14 days (SmPC; MSF remark)",
+    "when": "term newborn under 15 days",
+    "dose_mg_per_kg": [
+     3,
+     6
+    ],
+    "frequency": "every 72 hours",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://www.medicines.org.uk/emc/product/5268",
+    "quote": "Term newborns 0-14 days: child mg/kg dosing every 72 hours, max 12 mg/kg every 72 hours (SmPC); MSF remark: neonates every 72 hours (<14 days old) [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "min_age_years": 0,
+    "max_age_years": 0.038,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": true
+   },
+   {
+    "label": "newborn 15 to 27 days (SmPC; MSF remark)",
+    "when": "term newborn 15 to 27 days",
+    "dose_mg_per_kg": [
+     3,
+     6
+    ],
+    "frequency": "every 48 hours",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://www.medicines.org.uk/emc/product/5268",
+    "quote": "Term newborns 15-27 days: child mg/kg dosing every 48 hours, max 12 mg/kg every 48 hours (SmPC); MSF remark: every 48 hours (>=14 days old) [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "min_age_years": 0.038,
+    "max_age_years": 0.083,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": true
+   }
+  ],
+  "field_notes": [
+   "Two publishers (MSF, Genus SmPC) but doses differ -> Provisional; both shown, neither ranked (different schedules for the same use).",
+   "Newborn alternatives: mg/kg range 3-6 is writer adaptation = MSF child range applied at the newborn interval the sources print; SmPC prints 'child mg/kg dosing'. Age edges 14 days = 0.038 y and 28 days = 0.077 y are writer conversions.",
+   "max_age 17.99: SmPC says for 12-17 years the prescriber judges adult or child dosing by weight and puberty; MSF says only 'child'. Writer choice; a design of experiment would not help.",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "fluconazole_thrush_child",
+  "name": "Fluconazole",
+  "route": "oral",
+  "indication": "oral thrush (oropharyngeal candidiasis, moderate to severe) or oesophageal candidiasis: child 1 month to 17 years",
+  "avoid_in_pregnancy": true
+ },
+ {
+  "alternative_names": [
+   "Diflucan"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": 400,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 50 to 200 mg once daily (max. 400 mg) (MSF).",
+  "duration": "Oropharyngeal 7 to 14 days; oesophageal 14 to 21 days (MSF)",
+  "strengths": [
+   "50 mg and 200 mg capsules; 50 mg/5 ml oral suspension (MSF)"
+  ],
+  "contraindications": [
+   "Hypersensitivity to fluconazole or related azoles; with terfenadine 400 mg/day or more, cisapride, astemizole, pimozide, quinidine, erythromycin (SmPC 4.3).",
+   "Pregnancy: MSF - use only for severe or life-threatening infections, especially in the first trimester (risk of foetal malformations); SmPC 4.6 - standard doses and short courses should not be used in pregnancy unless clearly necessary; high-dose or prolonged regimens not in pregnancy except for potentially life-threatening infections (fetch paraphrase)."
+  ],
+  "warnings": [
+   "Caution in hepatic or renal impairment and cardiac disorders (bradycardia, rhythm disorders); monitor liver function during prolonged treatment (MSF). Renal: MSF - halve the dose; SmPC - after the loading dose, creatinine clearance over 50 ml/min 100%, 50 ml/min or less (no dialysis) 50%, haemodialysis 100% after each session.",
+   "Adverse (MSF): GI upset, headache, sometimes severe skin reactions, anaphylaxis, severe hepatic disorders, leukopenia, thrombocytopenia, QT prolongation. Stop for anaphylaxis, liver problems or severe skin reaction.",
+   "Interactions (MSF): give rifampicin in the morning and fluconazole in the evening (12 h apart); avoid or monitor with QT-prolonging drugs (amiodarone, chloroquine, erythromycin, haloperidol, mefloquine, pentamidine, quinine); raises levels of warfarin, carbamazepine, phenytoin, rifabutin, benzodiazepines, calcium-channel blockers, nevirapine, zidovudine.",
+   "Breastfeeding (SmPC): may continue after a single 150 mg dose; not recommended after repeated or high doses."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential drugs, Fluconazole oral (last updated Sept 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/fluconazole-oral-16683670.html",
+    "quote": "Oesophageal candidiasis: Child >=1 month: 3 to 6 mg/kg once daily (max. 200 mg); Adult: 50 to 200 mg once daily (max. 400 mg); 14 to 21 days. Oropharyngeal candidiasis (moderate to severe): same doses, 7 to 14 days. Cryptococcal meningitis after amphotericin B + flucytosine: child 12 mg/kg once daily 1 week then 6 to 12 mg/kg once daily 8 weeks, max. 800 mg once daily; adult 1200 mg once daily 1 week then 800 mg once daily 8 weeks. In combination with amphotericin B or flucytosine: same doses, first step 2 weeks. Secondary prophylaxis of cryptococcal infections: child 6 mg/kg once daily (max. 200 mg), adult 200 mg once daily. Pregnancy: use only for severe or life-threatening infections, especially in the first trimester (risk of foetal malformations). Neonates: every 72 hours (<14 days old) or every 48 hours (>=14 days old). Genital candidiasis: 150 mg single dose in adults, only if local treatment fails. Halve the dose in renal impairment. Separate from rifampicin by 12 hours. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "Fluconazole 50mg/5ml powder for oral suspension SmPC, Genus Pharmaceuticals (rev. 29/10/2024), emc",
+    "url": "https://www.medicines.org.uk/emc/product/5268",
+    "quote": "Adults: oropharyngeal candidiasis loading 200-400 mg day 1 then 100-200 mg once daily 7-21 days; oesophageal 200-400 mg day 1 then 100-200 mg once daily 14-30 days; vaginal candidiasis/balanitis 150 mg single dose (table layout unclear in fetch); cryptococcal meningitis 400 mg day 1 then 200-400 mg once daily, usually at least 6-8 weeks, up to 800 mg daily in life-threatening infection; maintenance 200 mg once daily. Children 28 days-11 years: mucosal candidiasis initial 6 mg/kg then 3 mg/kg once daily; cryptococcal meningitis 6-12 mg/kg once daily; maintenance 6 mg/kg; maximum 400 mg daily. Term newborns 0-14 days: every 72 hours, max 12 mg/kg every 72 hours; 15-27 days: every 48 hours, max 12 mg/kg every 48 hours. Pregnancy: 'Fluconazole in standard doses and short-term treatments should not be used in pregnancy unless clearly necessary.' Contraindicated with cisapride, astemizole, pimozide, quinidine, erythromycin; terfenadine at 400 mg/day or more. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 2,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [
+   "MSF 50-200 mg daily (max 400 mg), no loading dose, 7-14 / 14-21 days; SmPC 200-400 mg on day 1 then 100-200 mg, 7-21 / 14-30 days. Same use; both shown."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "SmPC adult (loading then daily)",
+    "when": "same use",
+    "dose_mg_per_kg": null,
+    "frequency": "once daily",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "Adults: 200 to 400 mg on day 1, then 100 to 200 mg once daily; oropharyngeal 7-21 days, oesophageal 14-30 days (SmPC).",
+    "source_url": "https://www.medicines.org.uk/emc/product/5268",
+    "quote": "Oropharyngeal: loading 200-400 mg day 1 then 100-200 mg once daily 7-21 days; oesophageal: 200-400 mg day 1 then 100-200 mg once daily 14-30 days (SmPC) [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "min_age_years": 18,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "Two publishers (MSF, Genus SmPC) but doses differ -> Provisional; both shown, neither ranked (different schedules for the same use).",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "fluconazole_thrush_adult",
+  "name": "Fluconazole",
+  "route": "oral",
+  "indication": "oral thrush (oropharyngeal candidiasis, moderate to severe) or oesophageal candidiasis: adult",
+  "avoid_in_pregnancy": true
+ },
+ {
+  "alternative_names": [
+   "Diflucan"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "single dose",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 150 mg as a single dose (MSF: only if local treatment fails; SmPC).",
+  "duration": null,
+  "strengths": [
+   "50 mg and 200 mg capsules; 50 mg/5 ml oral suspension (MSF)"
+  ],
+  "contraindications": [
+   "Hypersensitivity to fluconazole or related azoles; with terfenadine 400 mg/day or more, cisapride, astemizole, pimozide, quinidine, erythromycin (SmPC 4.3).",
+   "Pregnancy: MSF - use only for severe or life-threatening infections, especially in the first trimester (risk of foetal malformations); SmPC 4.6 - standard doses and short courses should not be used in pregnancy unless clearly necessary; high-dose or prolonged regimens not in pregnancy except for potentially life-threatening infections (fetch paraphrase)."
+  ],
+  "warnings": [
+   "Caution in hepatic or renal impairment and cardiac disorders (bradycardia, rhythm disorders); monitor liver function during prolonged treatment (MSF). Renal: MSF - halve the dose; SmPC - after the loading dose, creatinine clearance over 50 ml/min 100%, 50 ml/min or less (no dialysis) 50%, haemodialysis 100% after each session.",
+   "Adverse (MSF): GI upset, headache, sometimes severe skin reactions, anaphylaxis, severe hepatic disorders, leukopenia, thrombocytopenia, QT prolongation. Stop for anaphylaxis, liver problems or severe skin reaction.",
+   "Interactions (MSF): give rifampicin in the morning and fluconazole in the evening (12 h apart); avoid or monitor with QT-prolonging drugs (amiodarone, chloroquine, erythromycin, haloperidol, mefloquine, pentamidine, quinine); raises levels of warfarin, carbamazepine, phenytoin, rifabutin, benzodiazepines, calcium-channel blockers, nevirapine, zidovudine.",
+   "Breastfeeding (SmPC): may continue after a single 150 mg dose; not recommended after repeated or high doses.",
+   "MSF: use oral fluconazole only if local treatment fails (see clotrimazole_vaginal).",
+   "Recurrent vaginal candidiasis (4 or more episodes a year, SmPC): 150 mg on days 1, 4 and 7, then 150 mg once weekly for 6 months."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "MSF Essential drugs, Fluconazole oral (last updated Sept 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/fluconazole-oral-16683670.html",
+    "quote": "Oesophageal candidiasis: Child >=1 month: 3 to 6 mg/kg once daily (max. 200 mg); Adult: 50 to 200 mg once daily (max. 400 mg); 14 to 21 days. Oropharyngeal candidiasis (moderate to severe): same doses, 7 to 14 days. Cryptococcal meningitis after amphotericin B + flucytosine: child 12 mg/kg once daily 1 week then 6 to 12 mg/kg once daily 8 weeks, max. 800 mg once daily; adult 1200 mg once daily 1 week then 800 mg once daily 8 weeks. In combination with amphotericin B or flucytosine: same doses, first step 2 weeks. Secondary prophylaxis of cryptococcal infections: child 6 mg/kg once daily (max. 200 mg), adult 200 mg once daily. Pregnancy: use only for severe or life-threatening infections, especially in the first trimester (risk of foetal malformations). Neonates: every 72 hours (<14 days old) or every 48 hours (>=14 days old). Genital candidiasis: 150 mg single dose in adults, only if local treatment fails. Halve the dose in renal impairment. Separate from rifampicin by 12 hours. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "Fluconazole 50mg/5ml powder for oral suspension SmPC, Genus Pharmaceuticals (rev. 29/10/2024), emc",
+    "url": "https://www.medicines.org.uk/emc/product/5268",
+    "quote": "Adults: oropharyngeal candidiasis loading 200-400 mg day 1 then 100-200 mg once daily 7-21 days; oesophageal 200-400 mg day 1 then 100-200 mg once daily 14-30 days; vaginal candidiasis/balanitis 150 mg single dose (table layout unclear in fetch); cryptococcal meningitis 400 mg day 1 then 200-400 mg once daily, usually at least 6-8 weeks, up to 800 mg daily in life-threatening infection; maintenance 200 mg once daily. Children 28 days-11 years: mucosal candidiasis initial 6 mg/kg then 3 mg/kg once daily; cryptococcal meningitis 6-12 mg/kg once daily; maintenance 6 mg/kg; maximum 400 mg daily. Term newborns 0-14 days: every 72 hours, max 12 mg/kg every 72 hours; 15-27 days: every 48 hours, max 12 mg/kg every 48 hours. Pregnancy: 'Fluconazole in standard doses and short-term treatments should not be used in pregnancy unless clearly necessary.' Contraindicated with cisapride, astemizole, pimozide, quinidine, erythromycin; terfenadine at 400 mg/day or more. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 2,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [],
+  "status": "Verified",
+  "alternative_doses": [],
+  "field_notes": [
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23: VERIFIED. SmPC 4.2 re-read cleanly: 'Acute vaginal candidiasis' and 'Candidal balanitis': 150 mg single dose (adults). MSF Essential drugs re-read: genital candidiasis (vulvovaginitis, balanitis) adult 150 mg single dose, only if local treatment fails; no child dose. Two publishers (MSF Tier 1, Genus SmPC Tier 2) agree on the dose; pregnancy and contraindication text from both opened pages.",
+   "Drafter note kept (superseded): 'Both sources print 150 mg single dose, but the SmPC row was read with an unclear table layout and MSF prints it only as a remark -> Provisional.'",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "fluconazole_vaginal_candidiasis_adult",
+  "name": "Fluconazole",
+  "route": "oral",
+  "indication": "vaginal yeast infection (vulvovaginal candidiasis) or candidal balanitis: adult",
+  "avoid_in_pregnancy": true
+ },
+ {
+  "alternative_names": [
+   "Diflucan"
+  ],
+  "dose_mg_per_kg": [
+   12,
+   12
+  ],
+  "frequency": "once daily",
+  "max_single_dose_mg": 800,
+  "max_daily_mg": 800,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "12 mg/kg for 1 week (after amphotericin B + flucytosine) or 2 weeks (in combination with amphotericin B or flucytosine), then 6 to 12 mg/kg once daily for 8 weeks (MSF)",
+  "strengths": [
+   "50 mg and 200 mg capsules; 50 mg/5 ml oral suspension (MSF)"
+  ],
+  "contraindications": [
+   "Hypersensitivity to fluconazole or related azoles; with terfenadine 400 mg/day or more, cisapride, astemizole, pimozide, quinidine, erythromycin (SmPC 4.3).",
+   "Pregnancy: MSF - use only for severe or life-threatening infections, especially in the first trimester (risk of foetal malformations); SmPC 4.6 - standard doses and short courses should not be used in pregnancy unless clearly necessary; high-dose or prolonged regimens not in pregnancy except for potentially life-threatening infections (fetch paraphrase)."
+  ],
+  "warnings": [
+   "Caution in hepatic or renal impairment and cardiac disorders (bradycardia, rhythm disorders); monitor liver function during prolonged treatment (MSF). Renal: MSF - halve the dose; SmPC - after the loading dose, creatinine clearance over 50 ml/min 100%, 50 ml/min or less (no dialysis) 50%, haemodialysis 100% after each session.",
+   "Adverse (MSF): GI upset, headache, sometimes severe skin reactions, anaphylaxis, severe hepatic disorders, leukopenia, thrombocytopenia, QT prolongation. Stop for anaphylaxis, liver problems or severe skin reaction.",
+   "Interactions (MSF): give rifampicin in the morning and fluconazole in the evening (12 h apart); avoid or monitor with QT-prolonging drugs (amiodarone, chloroquine, erythromycin, haloperidol, mefloquine, pentamidine, quinine); raises levels of warfarin, carbamazepine, phenytoin, rifabutin, benzodiazepines, calcium-channel blockers, nevirapine, zidovudine.",
+   "Breastfeeding (SmPC): may continue after a single 150 mg dose; not recommended after repeated or high doses.",
+   "Cryptococcal meningitis is normally treated FIRST with amphotericin B and/or flucytosine (hospital medicines); MSF fluconazole doses are for after or alongside them. Fluconazole alone is weaker (writer adaptation of MSF table structure; MSF prints no fluconazole-alone regimen).",
+   "Secondary prophylaxis (maintenance after treatment): see the alternative dose.",
+   "Age 12-17 (SmPC 4.2): depending on weight and pubertal development the prescriber decides adult or child dosing; adult 100, 200 and 400 mg correspond to about 3, 6 and 12 mg/kg in children. MSF uses child doses from 1 month without an upper age."
+  ],
+  "seek_help": [
+   "Headache with fever, stiff neck, confusion or fits: meningitis - hospital care needed (writer adaptation)."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential drugs, Fluconazole oral (last updated Sept 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/fluconazole-oral-16683670.html",
+    "quote": "Oesophageal candidiasis: Child >=1 month: 3 to 6 mg/kg once daily (max. 200 mg); Adult: 50 to 200 mg once daily (max. 400 mg); 14 to 21 days. Oropharyngeal candidiasis (moderate to severe): same doses, 7 to 14 days. Cryptococcal meningitis after amphotericin B + flucytosine: child 12 mg/kg once daily 1 week then 6 to 12 mg/kg once daily 8 weeks, max. 800 mg once daily; adult 1200 mg once daily 1 week then 800 mg once daily 8 weeks. In combination with amphotericin B or flucytosine: same doses, first step 2 weeks. Secondary prophylaxis of cryptococcal infections: child 6 mg/kg once daily (max. 200 mg), adult 200 mg once daily. Pregnancy: use only for severe or life-threatening infections, especially in the first trimester (risk of foetal malformations). Neonates: every 72 hours (<14 days old) or every 48 hours (>=14 days old). Genital candidiasis: 150 mg single dose in adults, only if local treatment fails. Halve the dose in renal impairment. Separate from rifampicin by 12 hours. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "Fluconazole 50mg/5ml powder for oral suspension SmPC, Genus Pharmaceuticals (rev. 29/10/2024), emc",
+    "url": "https://www.medicines.org.uk/emc/product/5268",
+    "quote": "Adults: oropharyngeal candidiasis loading 200-400 mg day 1 then 100-200 mg once daily 7-21 days; oesophageal 200-400 mg day 1 then 100-200 mg once daily 14-30 days; vaginal candidiasis/balanitis 150 mg single dose (table layout unclear in fetch); cryptococcal meningitis 400 mg day 1 then 200-400 mg once daily, usually at least 6-8 weeks, up to 800 mg daily in life-threatening infection; maintenance 200 mg once daily. Children 28 days-11 years: mucosal candidiasis initial 6 mg/kg then 3 mg/kg once daily; cryptococcal meningitis 6-12 mg/kg once daily; maintenance 6 mg/kg; maximum 400 mg daily. Term newborns 0-14 days: every 72 hours, max 12 mg/kg every 72 hours; 15-27 days: every 48 hours, max 12 mg/kg every 48 hours. Pregnancy: 'Fluconazole in standard doses and short-term treatments should not be used in pregnancy unless clearly necessary.' Contraindicated with cisapride, astemizole, pimozide, quinidine, erythromycin; terfenadine at 400 mg/day or more. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 2,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [
+   "MSF caps at 800 mg once daily; SmPC child maximum 400 mg daily. MSF starts 12 mg/kg; SmPC 6-12 mg/kg by severity. Same use; the SmPC cap is the lower (stricter) cap for the same use - both shown."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "MSF consolidation (next 8 weeks)",
+    "when": "after the first 1 or 2 weeks",
+    "dose_mg_per_kg": [
+     6,
+     12
+    ],
+    "frequency": "once daily",
+    "max_single_dose_mg": 800,
+    "max_daily_mg": 800,
+    "max_daily_mg_per_kg": null,
+    "duration": "8 weeks",
+    "fixed_dose": null,
+    "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/fluconazole-oral-16683670.html",
+    "quote": "then 6 to 12 mg/kg once daily for 8 weeks; max. 800 mg once daily (MSF) [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "min_age_years": 0.083,
+    "max_age_years": 17.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   },
+   {
+    "label": "MSF secondary prophylaxis",
+    "when": "after treatment, as long as required",
+    "dose_mg_per_kg": [
+     6,
+     6
+    ],
+    "frequency": "once daily",
+    "max_single_dose_mg": 200,
+    "max_daily_mg": 200,
+    "max_daily_mg_per_kg": null,
+    "duration": "as long as required",
+    "fixed_dose": null,
+    "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/fluconazole-oral-16683670.html",
+    "quote": "Secondary prophylaxis of cryptococcal infections: child 6 mg/kg once daily (max. 200 mg), as long as required (MSF) [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "min_age_years": 0.083,
+    "max_age_years": 17.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   },
+   {
+    "label": "SmPC cryptococcal meningitis (28 days to 11 years)",
+    "when": "same use",
+    "dose_mg_per_kg": [
+     6,
+     12
+    ],
+    "frequency": "once daily",
+    "max_single_dose_mg": 400,
+    "max_daily_mg": 400,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": null,
+    "source_url": "https://www.medicines.org.uk/emc/product/5268",
+    "quote": "Invasive candidiasis and cryptococcal meningitis 28 days-11 years: 6-12 mg/kg once daily depending on severity; maintenance 6 mg/kg; maximum 400 mg daily (SmPC) [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "min_age_years": 0.077,
+    "max_age_years": 11.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "Two publishers (MSF, Genus SmPC) but doses differ -> Provisional; both shown, neither ranked (different schedules for the same use).",
+   "Newborn cryptococcal: no fetched line - not covered.",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "fluconazole_cryptococcal_child",
+  "name": "Fluconazole",
+  "route": "oral",
+  "indication": "cryptococcal meningitis (with or after amphotericin B / flucytosine): child 1 month to 17 years",
+  "avoid_in_pregnancy": true
+ },
+ {
+  "alternative_names": [
+   "Diflucan"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 1200 mg once daily for 1 week (after amphotericin B + flucytosine) or 2 weeks (with amphotericin B or flucytosine), then 800 mg once daily for 8 weeks (MSF).",
+  "duration": "1 or 2 weeks, then 8 weeks (MSF)",
+  "strengths": [
+   "50 mg and 200 mg capsules; 50 mg/5 ml oral suspension (MSF)"
+  ],
+  "contraindications": [
+   "Hypersensitivity to fluconazole or related azoles; with terfenadine 400 mg/day or more, cisapride, astemizole, pimozide, quinidine, erythromycin (SmPC 4.3).",
+   "Pregnancy: MSF - use only for severe or life-threatening infections, especially in the first trimester (risk of foetal malformations); SmPC 4.6 - standard doses and short courses should not be used in pregnancy unless clearly necessary; high-dose or prolonged regimens not in pregnancy except for potentially life-threatening infections (fetch paraphrase)."
+  ],
+  "warnings": [
+   "Caution in hepatic or renal impairment and cardiac disorders (bradycardia, rhythm disorders); monitor liver function during prolonged treatment (MSF). Renal: MSF - halve the dose; SmPC - after the loading dose, creatinine clearance over 50 ml/min 100%, 50 ml/min or less (no dialysis) 50%, haemodialysis 100% after each session.",
+   "Adverse (MSF): GI upset, headache, sometimes severe skin reactions, anaphylaxis, severe hepatic disorders, leukopenia, thrombocytopenia, QT prolongation. Stop for anaphylaxis, liver problems or severe skin reaction.",
+   "Interactions (MSF): give rifampicin in the morning and fluconazole in the evening (12 h apart); avoid or monitor with QT-prolonging drugs (amiodarone, chloroquine, erythromycin, haloperidol, mefloquine, pentamidine, quinine); raises levels of warfarin, carbamazepine, phenytoin, rifabutin, benzodiazepines, calcium-channel blockers, nevirapine, zidovudine.",
+   "Breastfeeding (SmPC): may continue after a single 150 mg dose; not recommended after repeated or high doses.",
+   "Cryptococcal meningitis is normally treated FIRST with amphotericin B and/or flucytosine (hospital medicines); MSF fluconazole doses are for after or alongside them. Fluconazole alone is weaker (writer adaptation of MSF table structure; MSF prints no fluconazole-alone regimen).",
+   "Secondary prophylaxis (maintenance after treatment): see the alternative dose."
+  ],
+  "seek_help": [
+   "Headache with fever, stiff neck, confusion or fits: meningitis - hospital care needed (writer adaptation)."
+  ],
+  "sources": [
+   {
+    "source": "MSF Essential drugs, Fluconazole oral (last updated Sept 2023)",
+    "url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/fluconazole-oral-16683670.html",
+    "quote": "Oesophageal candidiasis: Child >=1 month: 3 to 6 mg/kg once daily (max. 200 mg); Adult: 50 to 200 mg once daily (max. 400 mg); 14 to 21 days. Oropharyngeal candidiasis (moderate to severe): same doses, 7 to 14 days. Cryptococcal meningitis after amphotericin B + flucytosine: child 12 mg/kg once daily 1 week then 6 to 12 mg/kg once daily 8 weeks, max. 800 mg once daily; adult 1200 mg once daily 1 week then 800 mg once daily 8 weeks. In combination with amphotericin B or flucytosine: same doses, first step 2 weeks. Secondary prophylaxis of cryptococcal infections: child 6 mg/kg once daily (max. 200 mg), adult 200 mg once daily. Pregnancy: use only for severe or life-threatening infections, especially in the first trimester (risk of foetal malformations). Neonates: every 72 hours (<14 days old) or every 48 hours (>=14 days old). Genital candidiasis: 150 mg single dose in adults, only if local treatment fails. Halve the dose in renal impairment. Separate from rifampicin by 12 hours. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "Fluconazole 50mg/5ml powder for oral suspension SmPC, Genus Pharmaceuticals (rev. 29/10/2024), emc",
+    "url": "https://www.medicines.org.uk/emc/product/5268",
+    "quote": "Adults: oropharyngeal candidiasis loading 200-400 mg day 1 then 100-200 mg once daily 7-21 days; oesophageal 200-400 mg day 1 then 100-200 mg once daily 14-30 days; vaginal candidiasis/balanitis 150 mg single dose (table layout unclear in fetch); cryptococcal meningitis 400 mg day 1 then 200-400 mg once daily, usually at least 6-8 weeks, up to 800 mg daily in life-threatening infection; maintenance 200 mg once daily. Children 28 days-11 years: mucosal candidiasis initial 6 mg/kg then 3 mg/kg once daily; cryptococcal meningitis 6-12 mg/kg once daily; maintenance 6 mg/kg; maximum 400 mg daily. Term newborns 0-14 days: every 72 hours, max 12 mg/kg every 72 hours; 15-27 days: every 48 hours, max 12 mg/kg every 48 hours. Pregnancy: 'Fluconazole in standard doses and short-term treatments should not be used in pregnancy unless clearly necessary.' Contraindicated with cisapride, astemizole, pimozide, quinidine, erythromycin; terfenadine at 400 mg/day or more. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 2,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [
+   "MSF 1200 mg then 800 mg; SmPC 400 mg then 200-400 mg (up to 800 mg). Same use, very different amounts; MSF's regimen is tied to amphotericin B / flucytosine. Both shown, not ranked."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "MSF secondary prophylaxis",
+    "when": "after treatment, as long as required",
+    "dose_mg_per_kg": null,
+    "frequency": "once daily",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "Adults: 200 mg once daily, as long as required (MSF).",
+    "source_url": "https://medicalguidelines.msf.org/en/viewport/EssDr/english/fluconazole-oral-16683670.html",
+    "quote": "Secondary prophylaxis: adult 200 mg once daily, as long as required (MSF) [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "min_age_years": 18,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   },
+   {
+    "label": "SmPC adult",
+    "when": "same use",
+    "dose_mg_per_kg": null,
+    "frequency": "once daily",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "Adults: 400 mg on day 1, then 200 to 400 mg once daily for usually at least 6-8 weeks (up to 800 mg daily in life-threatening infection); maintenance 200 mg once daily (SmPC).",
+    "source_url": "https://www.medicines.org.uk/emc/product/5268",
+    "quote": "Cryptococcal meningitis 400 mg day 1 then 200-400 mg once daily, usually at least 6-8 weeks; up to 800 mg daily in life-threatening infection; maintenance 200 mg once daily (SmPC) [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "min_age_years": 18,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "Two publishers (MSF, Genus SmPC) but doses differ -> Provisional; both shown, neither ranked (different schedules for the same use).",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "fluconazole_cryptococcal_adult",
+  "name": "Fluconazole",
+  "route": "oral",
+  "indication": "cryptococcal meningitis (with or after amphotericin B / flucytosine): adult",
+  "avoid_in_pregnancy": true
+ },
+ {
+  "alternative_names": [
+   "Adalat"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "up to 3 doses, 20 minutes apart",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": null,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Pregnant or postpartum woman: immediate-release nifedipine 10 mg by mouth; if BP still 160/110 or more after 20 minutes give 20 mg; if still high after another 20 minutes give 20 mg; then move to another antihypertensive (UIHC, adapted from ACOG).",
+  "duration": "acute treatment only",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Swallow the IMMEDIATE-RELEASE tablet or capsule: 'Administer orally and do not puncture or otherwise administer sublingually' (UIHC). Slow-release (SR) nifedipine is for ongoing control, not this emergency step (NSW RHW).",
+   "Targets differ: UIHC goal SBP 140-150 and DBP 90-100; NSW RHW 'Aim to reduce SBP to <=160 mmHg and DBP to <=110 mmHg', lower target <=150/95 may be considered, not below 120/80. Live MSF entries: diastolic must not go below 90 mmHg (see hydralazine_severe_hypertension_pregnancy).",
+   "Adverse effects: maternal hypotension and maternal tachycardia (UIHC). UIHC notifies the clinician immediately if SBP below 110, DBP below 70, maternal pulse over 120 or under 60, or fetal heart rate changes (minimal or absent variability, variable or late decelerations) - get help.",
+   "Monitoring: NSW RHW - BP every 5-15 minutes during acute management until stable (150/95 or less) for 3 readings, then hourly for 4 hours; UIHC - repeat BP 20 minutes after each dose. Onset about 10 min, peak about 30 min, lasts 4-8 hours (UIHC); onset 30-45 minutes (NSW RHW).",
+   "Give magnesium sulfate for severe pre-eclampsia/eclampsia (see magnesium_sulfate_eclampsia; writer cross-reference). NSW RHW: 'IV labetalol: Preferred for its rapid onset and favourable safety profile'; oral IR nifedipine is 'An alternative option that is effective and can be administered orally', listed as a first-line agent alongside IV labetalol and IV hydralazine.",
+   "Postpartum (UIHC): the guideline covers pregnancy and the postpartum period with no postpartum time limit on nifedipine; the 6-weeks-or-less line is an exception for severe hypertension found IN CLINIC in a patient 6 or fewer weeks postpartum - nifedipine may be given while awaiting transport, with an obstetric provider present."
+  ],
+  "seek_help": [
+   "Severe hypertension in pregnancy is an emergency: deliver care at a hospital if at all possible; headache, vision changes, fits or pain under the ribs mean severe pre-eclampsia (writer adaptation)."
+  ],
+  "sources": [
+   {
+    "source": "University of Iowa Hospitals and Clinics, Emergent Therapy for Acute-Onset, Severe Hypertension during Pregnancy and the Postpartum Period (rev. Oct 2020; adapted from ACOG)",
+    "url": "https://www.healthcare.uiowa.edu/familymedicine/fpinfo/OB/OB2020/Severe%20HTN%20Pregnancy%2010.28.2020.pdf",
+    "quote": "\"Dose: 10 mg orally; if not effective in 20 minutes, give 20 mg orally; if not effective in 20 minutes, give 20 mg orally\" then \"Move to another antihypertensive.\" Repeat BP at 20 minutes; give next dose if SBP >=160 and/or DBP >=110. Goal SBP 140-150, DBP 90-100. \"Administer orally and do not puncture or otherwise administer sublingually.\" Adverse: maternal hypotension, maternal tachycardia; notify if SBP below 110 or DBP below 70, HR >120 or <60. Onset 10 min, peak 30 min, duration 4-8 hours. Postpartum use up to 6 weeks. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 2,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "Royal Hospital for Women (NSW Health, SESLHD), Severe and/or Urgent Hypertension in Pregnancy, RHW CLIN112 rev 3 (Dec 2024)",
+    "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/SevereandorUrgentHypertensioninPregnancy.pdf",
+    "quote": "Oral Nifedipine (immediate release) PRN for severe hypertension: \"10-20mg, up to max of 40mg\"; onset 30-45 minutes; \"Repeat after 45 minutes if required.\" Urgent hypertension SBP >=160 and/or DBP >=110. \"Aim to reduce SBP to <=160 mmHg and DBP to <=110 mmHg\" (lower target <=150/95 may be considered); not below 120/80. IV labetalol preferred; oral IR nifedipine \"an alternative option\". BP every 5-15 minutes until stable. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [
+   "UIHC/ACOG: 10 mg, then 20 mg, then 20 mg at 20-minute steps (vetter arithmetic: 10+20+20 = 50 mg, doses at 0, 20 and 40 minutes), then change drug. NSW RHW: 10-20 mg, repeat after 45 minutes, max 40 mg. Same use; NSW total (40 mg) is the lower maximum; neither ranked - interval and step sizes differ."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "NSW RHW (Australia)",
+    "when": "same use; different steps",
+    "dose_mg_per_kg": null,
+    "frequency": "repeat after 45 minutes if required",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "Pregnant or postpartum woman: immediate-release nifedipine 10 to 20 mg by mouth; repeat after 45 minutes if required; maximum 40 mg (NSW RHW; no time window printed for the maximum).",
+    "source_url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/SevereandorUrgentHypertensioninPregnancy.pdf",
+    "quote": "Oral Nifedipine (immediate release): '10-20mg, up to max of 40mg'; 'Repeat after 45 minutes if required' (NSW RHW CLIN112) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "min_age_years": null,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "Two publishers (UIHC Tier 2 hospital guideline adapted from ACOG; NSW Health hospital rule Tier 1) give different schedules -> Provisional.",
+   "pregnancy_only: both sources are for pregnancy and the postpartum period.",
+   "No WHO, NICE or MSF dose opened: NICE NG133 prints no dose in the search; MSF ONC 4.5 does not mention nifedipine (opened 2026-12-23).",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "nifedipine_severe_hypertension_pregnancy",
+  "name": "Nifedipine",
+  "route": "oral (immediate-release)",
+  "indication": "severe high blood pressure in pregnancy or after birth (systolic 160 or more or diastolic 110 or more): pregnant or postpartum woman",
+  "pregnancy_only": true
+ },
+ {
+  "alternative_names": [
+   "phytomenadione",
+   "phytonadione",
+   "vitamin K1",
+   "Konakion"
+  ],
+  "dose_mg_per_kg": [
+   0.4,
+   0.4
+  ],
+  "frequency": "2 to 4 times a day",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 0.083,
+  "max_age_years": 17.99,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": null,
+  "duration": "until clotting test is normal and stable; weeks to months for superwarfarins (EPA, Quebec)",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Give ONLY after the clotting test (INR/prothrombin time) shows the blood is too thin, or for bleeding: EPA 'not recommended empirically after ingestion' (early vitamin K1 can hide how serious the poisoning is); Quebec 'Do not give vitamin K prophylactically if the INR is normal'.",
+   "Writer adaptation for the homestead: without an INR test, watch for bleeding signs (gums, nose, blood in urine or stool, big bruises) for the days after a swallowed rat poison. Printed timing: EPA - coumarin effects may show within 12-24 hours, brodifacoum may not raise PT/INR until about 48 hours; a normal PT/INR 48-72 hours after ingestion makes significant bleeding very unlikely. Quebec - 'Onset of action on INR': warfarin 8-12 h, superwarfarin 48-72 h; brodifacoum-type 'can cause anticoagulation lasting several months'.",
+   "Must be vitamin K1 (phytonadione/phytomenadione): 'Neither vitamin K3 (menadione, Hykinone) nor vitamin K4 (menadiol) is an antidote' (EPA).",
+   "Long-acting (superwarfarin, e.g. brodifacoum) poisoning can need treatment for weeks to months - EPA 'as long as 3 or 4 months'; Quebec 'several weeks', stop when INR stable 48 hours.",
+   "By mouth is preferred (EPA, Quebec; Quebec: injectable form can be diluted in juice). IM/SC: EPA - significant hematoma in anticoagulated patients, reserve for those who cannot take it by mouth; Quebec - SC and IM 'no longer recommended' (erratic absorption, IM hematoma if INR very high). IV only if critically ill: 'Anaphylactoid reactions resulting in death have been reported via the IV route' (EPA); Quebec - direct IV push 'Not recommended', dilute in 10 mL, 'Slowly infuse at a maximum rate of 1 mg/min'; anaphylaxis, shock and cardiac arrest even with slow infusion.",
+   "Active bleeding also needs fresh frozen plasma or whole blood (EPA); Quebec - prothrombin complex concentrates first line, fresh frozen plasma second line, INR every 6-8 h - hospital care.",
+   "Monitoring (Quebec, no active bleeding): INR 1.5 to under 5 - check every 24 h; INR 5 or more - every 8-12 h; repeat dose as needed; stop when INR stable at desired level for 48 hours. EPA: unknown amount or deliberate ingestion - PT/INR at baseline then daily; reduce doses once PT/INR declining; confirm the patient keeps taking it. Patient on warfarin: consult physician or hematologist (Quebec)."
+  ],
+  "seek_help": [
+   "Any bleeding after swallowing rat or mouse poison: get help (EPA: plasma or whole blood)."
+  ],
+  "sources": [
+   {
+    "source": "US EPA, Recognition and Management of Pesticide Poisonings, 6th ed., Ch.18 Rodenticides, pp.175-176",
+    "url": "https://www.epa.gov/sites/default/files/documents/rmpp_6thed_ch18_rodenticides.pdf",
+    "quote": "Phytonadione: adults 10-50 mg orally 2-4 times per day; children 5-10 mg (or 0.4 mg/kg/dose) orally 2-4 times per day; large doses (100 mg to 400 mg initially) may be needed for second-generation agents, for weeks to months; superwarfarin ingestions 'may need to be treated for as long as 3 or 4 months.' Oral preferred; IM or SC 'can result in significant hematoma'; IV only if critically ill: 'Anaphylactoid reactions resulting in death have been reported via the IV route.' Give only after laboratory evidence of excessive anticoagulation; 'not recommended empirically after ingestion'. 'Neither vitamin K3 (menadione, Hykinone) nor vitamin K4 (menadiol) is an antidote for these anticoagulants.' 'Phytonadione, specifically, is required.' Active bleeding: fresh frozen plasma or whole blood. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "Sante Quebec Capitale-Nationale (Centre antipoison du Quebec), Canadian antidote guide: Vitamin K1 (updated 2026-02-23)",
+    "url": "https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/vitamin-k1",
+    "quote": "Adults, active bleeding: \"5 to 10 mg slow IV over 30 minutes\"; \"Some patients have received up to 125 mg/day.\" Adults, no active bleeding, not on warfarin: \"2.5 to 10 mg PO\". Paediatric active bleeding: \"1 to 5 mg slow IV over 30 minutes\"; no active bleeding: \"1 to 5 mg PO\". INR 1.5 to <5 check every 24 h; INR >=5 every 8-12 h; bleeding every 6-8 h. \"Do not give vitamin K prophylactically if the INR is normal.\" 70 kg person: \"At least 100 mg\" over 24 hours (context per fetch). Superwarfarin: onset 48-72 hrs, anticoagulation can last several months; stop when INR stable 48 h. Slow IV: dilute in 10 mL, max rate 1 mg/min; direct IV not recommended; SC no longer recommended; IM generally not recommended. Rapid IV: \"cyanosis, dizziness, hypotension, bronchospasm, death\". Pregnancy: \"Safety has not been established\" but use if toxic effects pose significant risk. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [
+   "EPA child 0.4 mg/kg or 5-10 mg per dose, 2-4 times a day (for rodenticides); Quebec child 1-5 mg PO or slow IV (written for warfarin/no-bleeding generally). Same use broadly; Quebec's amount is lower. EPA adds that second-generation agents may need large doses (100-400 mg initially; not split by age). Both shown, not ranked.",
+   "EPA's two child forms diverge with weight: 0.4 mg/kg per dose passes the 10 mg top of the EPA fixed child dose (5-10 mg) above 25 kg (calculator arithmetic: 0.4 x 25 = 10). No child maximum is printed; both shown."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "EPA child fixed dose",
+    "when": "same use; fixed instead of mg/kg",
+    "dose_mg_per_kg": null,
+    "frequency": "2 to 4 times a day",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "Child: 5 to 10 mg by mouth, 2 to 4 times a day (EPA).",
+    "source_url": "https://www.epa.gov/sites/default/files/documents/rmpp_6thed_ch18_rodenticides.pdf",
+    "quote": "children 5-10 mg (or 0.4 mg/kg/dose) orally 2-4 times per day (EPA) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "min_age_years": 0.083,
+    "max_age_years": 17.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   },
+   {
+    "label": "Quebec antidote guide, no active bleeding",
+    "when": "no bleeding; INR 1.5 or more",
+    "dose_mg_per_kg": null,
+    "frequency": "repeat as needed",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "Child: 1 to 5 mg by mouth, repeat as needed by INR (Quebec).",
+    "source_url": "https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/vitamin-k1",
+    "quote": "Paediatric, no active bleeding, not on warfarin: '1 to 5 mg PO' (Quebec) [vetter A re-read 2026-12-23: matches, fetch excerpt]",
+    "min_age_years": 0.083,
+    "max_age_years": 17.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   },
+   {
+    "label": "Quebec antidote guide, active bleeding (IV)",
+    "when": "active bleeding, IV only with trained staff",
+    "dose_mg_per_kg": null,
+    "frequency": "repeat by INR every 6-8 hours",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "Child with active bleeding: 1 to 5 mg slow IV over 30 minutes, max rate 1 mg/min (Quebec).",
+    "source_url": "https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/vitamin-k1",
+    "quote": "Paediatric, active bleeding: '1 to 5 mg slow IV over 30 minutes' (Quebec) [vetter A re-read 2026-12-23: matches, fetch excerpt]",
+    "min_age_years": 0.083,
+    "max_age_years": 17.99,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "Two publishers (US EPA, Quebec poison centre), doses differ -> Provisional.",
+   "Age edges 0.083 / 17.99 are writer choices (sources say 'children'/'paediatric'). No child maximum printed.",
+   "Name 'vitamin K' matches the live newborn entry (alternative names phytonadione, phytomenadione, vitamin K1).",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "vitamin_k_rodenticide_child",
+  "name": "vitamin K",
+  "route": "oral",
+  "indication": "anticoagulant rat poison (warfarin or superwarfarin rodenticide) with prolonged clotting test or bleeding: child"
+ },
+ {
+  "alternative_names": [
+   "phytomenadione",
+   "phytonadione",
+   "vitamin K1",
+   "Konakion"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "2 to 4 times a day",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 10 to 50 mg by mouth, 2 to 4 times a day (EPA).",
+  "duration": "until clotting test is normal and stable; weeks to months for superwarfarins (EPA, Quebec)",
+  "strengths": [],
+  "contraindications": [
+   "Pregnancy: 'Safety has not been established' but use if expected toxic effects pose a significant risk (Quebec) - not an avoid."
+  ],
+  "warnings": [
+   "Give ONLY after the clotting test (INR/prothrombin time) shows the blood is too thin, or for bleeding: EPA 'not recommended empirically after ingestion' (early vitamin K1 can hide how serious the poisoning is); Quebec 'Do not give vitamin K prophylactically if the INR is normal'.",
+   "Writer adaptation for the homestead: without an INR test, watch for bleeding signs (gums, nose, blood in urine or stool, big bruises) for the days after a swallowed rat poison. Printed timing: EPA - coumarin effects may show within 12-24 hours, brodifacoum may not raise PT/INR until about 48 hours; a normal PT/INR 48-72 hours after ingestion makes significant bleeding very unlikely. Quebec - 'Onset of action on INR': warfarin 8-12 h, superwarfarin 48-72 h; brodifacoum-type 'can cause anticoagulation lasting several months'.",
+   "Must be vitamin K1 (phytonadione/phytomenadione): 'Neither vitamin K3 (menadione, Hykinone) nor vitamin K4 (menadiol) is an antidote' (EPA).",
+   "Long-acting (superwarfarin, e.g. brodifacoum) poisoning can need treatment for weeks to months - EPA 'as long as 3 or 4 months'; Quebec 'several weeks', stop when INR stable 48 hours.",
+   "By mouth is preferred (EPA, Quebec; Quebec: injectable form can be diluted in juice). IM/SC: EPA - significant hematoma in anticoagulated patients, reserve for those who cannot take it by mouth; Quebec - SC and IM 'no longer recommended' (erratic absorption, IM hematoma if INR very high). IV only if critically ill: 'Anaphylactoid reactions resulting in death have been reported via the IV route' (EPA); Quebec - direct IV push 'Not recommended', dilute in 10 mL, 'Slowly infuse at a maximum rate of 1 mg/min'; anaphylaxis, shock and cardiac arrest even with slow infusion.",
+   "Active bleeding also needs fresh frozen plasma or whole blood (EPA); Quebec - prothrombin complex concentrates first line, fresh frozen plasma second line, INR every 6-8 h - hospital care.",
+   "Monitoring (Quebec, no active bleeding): INR 1.5 to under 5 - check every 24 h; INR 5 or more - every 8-12 h; repeat dose as needed; stop when INR stable at desired level for 48 hours. EPA: unknown amount or deliberate ingestion - PT/INR at baseline then daily; reduce doses once PT/INR declining; confirm the patient keeps taking it. Patient on warfarin: consult physician or hematologist (Quebec).",
+   "Quebec stocking line (context now read): under the heading 'Amount required to treat a person weighing 70kg during 24 hours' the page prints 'At least 100 mg' - an amount to have on hand for 24 hours, not a dosing instruction."
+  ],
+  "seek_help": [
+   "Any bleeding after swallowing rat or mouse poison: get help (EPA: plasma or whole blood)."
+  ],
+  "sources": [
+   {
+    "source": "US EPA, Recognition and Management of Pesticide Poisonings, 6th ed., Ch.18 Rodenticides, pp.175-176",
+    "url": "https://www.epa.gov/sites/default/files/documents/rmpp_6thed_ch18_rodenticides.pdf",
+    "quote": "Phytonadione: adults 10-50 mg orally 2-4 times per day; children 5-10 mg (or 0.4 mg/kg/dose) orally 2-4 times per day; large doses (100 mg to 400 mg initially) may be needed for second-generation agents, for weeks to months; superwarfarin ingestions 'may need to be treated for as long as 3 or 4 months.' Oral preferred; IM or SC 'can result in significant hematoma'; IV only if critically ill: 'Anaphylactoid reactions resulting in death have been reported via the IV route.' Give only after laboratory evidence of excessive anticoagulation; 'not recommended empirically after ingestion'. 'Neither vitamin K3 (menadione, Hykinone) nor vitamin K4 (menadiol) is an antidote for these anticoagulants.' 'Phytonadione, specifically, is required.' Active bleeding: fresh frozen plasma or whole blood. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   },
+   {
+    "source": "Sante Quebec Capitale-Nationale (Centre antipoison du Quebec), Canadian antidote guide: Vitamin K1 (updated 2026-02-23)",
+    "url": "https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/vitamin-k1",
+    "quote": "Adults, active bleeding: \"5 to 10 mg slow IV over 30 minutes\"; \"Some patients have received up to 125 mg/day.\" Adults, no active bleeding, not on warfarin: \"2.5 to 10 mg PO\". Paediatric active bleeding: \"1 to 5 mg slow IV over 30 minutes\"; no active bleeding: \"1 to 5 mg PO\". INR 1.5 to <5 check every 24 h; INR >=5 every 8-12 h; bleeding every 6-8 h. \"Do not give vitamin K prophylactically if the INR is normal.\" 70 kg person: \"At least 100 mg\" over 24 hours (context per fetch). Superwarfarin: onset 48-72 hrs, anticoagulation can last several months; stop when INR stable 48 h. Slow IV: dilute in 10 mL, max rate 1 mg/min; direct IV not recommended; SC no longer recommended; IM generally not recommended. Rapid IV: \"cyanosis, dizziness, hypotension, bronchospasm, death\". Pregnancy: \"Safety has not been established\" but use if toxic effects pose significant risk. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+    "tier": 1,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [
+   "EPA adult 10-50 mg PO 2-4 times a day (100-400 mg initially for superwarfarins); Quebec 2.5-10 mg PO (no bleeding) or 5-10 mg slow IV (active bleeding; up to 125 mg/day reported in that row); Quebec amount on hand for 70 kg over 24 h 'At least 100 mg'. Same use (anticoagulant poisoning); amounts differ widely - both shown, not ranked. Quebec's table is written for vitamin K antagonists generally, with no separate superwarfarin dose."
+  ],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "EPA large initial dose, second-generation (superwarfarin)",
+    "when": "large superwarfarin ingestion",
+    "dose_mg_per_kg": null,
+    "frequency": "2 to 4 times a day",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "Adults, second-generation (superwarfarin) agents: 100 mg to 400 mg initially may be needed, for weeks to months (EPA).",
+    "source_url": "https://www.epa.gov/sites/default/files/documents/rmpp_6thed_ch18_rodenticides.pdf",
+    "quote": "large doses (100 mg to 400 mg initially) may be needed for second-generation agents, for weeks to months (EPA) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "min_age_years": 18,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   },
+   {
+    "label": "Quebec antidote guide, no active bleeding",
+    "when": "no bleeding; INR 1.5 or more",
+    "dose_mg_per_kg": null,
+    "frequency": "repeat as needed",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "Adults, no active bleeding, not on warfarin: 2.5 to 10 mg by mouth, repeat as needed by INR (Quebec).",
+    "source_url": "https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/vitamin-k1",
+    "quote": "Adults, no active bleeding, not on warfarin: 'Vitamin K1: 2.5 to 10 mg PO' (Quebec) [vetter A re-read 2026-12-23, fetch excerpt]",
+    "min_age_years": 18,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   },
+   {
+    "label": "Quebec antidote guide, active bleeding (IV)",
+    "when": "active bleeding, IV only with trained staff",
+    "dose_mg_per_kg": null,
+    "frequency": "repeat by INR every 6-8 hours",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "Adults with active bleeding: 5 to 10 mg slow IV over 30 minutes, max rate 1 mg/min, with prothrombin complex concentrates (first line) or fresh frozen plasma (second line); INR every 6-8 h, repeat as needed. 'Some patients have received up to 125 mg/day of vitamin K1' (printed in this active-bleeding row) (Quebec).",
+    "source_url": "https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/vitamin-k1",
+    "quote": "Adult active bleeding: 'Vitamin K1: 5 to 10 mg slow IV over 30 minutes'; 'Some patients have received up to 125 mg/day of vitamin K1.' (Quebec) [vetter A re-read 2026-12-23, fetch excerpt]",
+    "min_age_years": 18,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "Two publishers, doses differ -> Provisional.",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "vitamin_k_rodenticide_adult",
+  "name": "vitamin K",
+  "route": "oral",
+  "indication": "anticoagulant rat poison (warfarin or superwarfarin rodenticide) with prolonged clotting test or bleeding: adult"
+ },
+ {
+  "alternative_names": [
+   "vitamin B12",
+   "hydroxycobalamin"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "3 times a week",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": 1,
+  "adult_dose": null,
+  "fixed_dose": "Adults: 1 mg IM 3 times a week for 2 weeks, then 1 mg every 2-3 months for life if not diet related; diet related: 1 mg twice a year (NHS SWL).",
+  "duration": "2 weeks, then maintenance",
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Pregnant, or numbness/tingling/weak legs/memory problems (neurological symptoms): the NHS guideline refers to a haematologist - get help.",
+   "Check full blood count and reticulocytes within 7-10 days of starting and after 8 weeks; iron and folate after 8 weeks if not done (NHS SWL). Macrocytic anaemia should correct within 2 months; neurological signs improve or correct within 6 months; nerve symptoms begin to improve within a week, complete resolution usually 6 weeks to 3 months.",
+   "Writer adaptation: do not give folic acid alone to someone who may be B12 deficient (live folic_acid entry: 'can hide B12 deficiency'). (Not printed on the NHS SWL page.)"
+  ],
+  "seek_help": [
+   "Nerve symptoms (numbness, tingling, unsteady walking, memory change) or pregnancy: get help (NHS SWL refers to haematology)."
+  ],
+  "sources": [
+   {
+    "source": "NHS South West London Integrated Medicines Optimisation Committee, Vitamin B12 deficiency (approved 16/11/2022)",
+    "url": "https://swlimo.southwestlondon.icb.nhs.uk/clinical-guidance/nutrition-and-blood/vitamin-deficiency/vitamin-b12/",
+    "quote": "With neurological involvement: \"IM hydroxocobalamin 1 mg once daily on alternate days until no further improvement. Review after 3 weeks.\" then \"IM hydroxocobalamin 1 mg every 2 months for life.\" Without neurological involvement: \"IM hydroxocobalamin 1 mg 3 times a week for 2 weeks.\" then (not diet related) \"IM hydroxocobalamin 1 mg every 2- 3 months for life.\" Diet related: \"Twice-yearly hydroxocobalamin 1 mg injections.\" \"Cyanocobalamin tablets 50-150 micrograms daily between meals\". Refer to haematologist \"If the patient is pregnant or neurological symptoms are present\". FBC and reticulocytes within 7 to 10 days and after 8 weeks. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [
+   {
+    "label": "with nerve (neurological) symptoms",
+    "when": "neurological involvement",
+    "dose_mg_per_kg": null,
+    "frequency": "every other day",
+    "max_single_dose_mg": null,
+    "max_daily_mg": null,
+    "max_daily_mg_per_kg": null,
+    "duration": null,
+    "fixed_dose": "Adults with nerve symptoms: seek urgent haematology advice first; if unavailable, 1 mg IM on alternate days until no further improvement (review after 3 weeks), then 1 mg every 2 months for life (NHS SWL).",
+    "source_url": "https://swlimo.southwestlondon.icb.nhs.uk/clinical-guidance/nutrition-and-blood/vitamin-deficiency/vitamin-b12/",
+    "quote": "'IM hydroxocobalamin 1 mg once daily on alternate days until no further improvement. Review after 3 weeks.' then 'IM hydroxocobalamin 1 mg every 2 months for life.' (NHS SWL) [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "min_age_years": 18,
+    "max_age_years": null,
+    "min_weight_kg": null,
+    "max_weight_kg": null,
+    "covers_outside_main": false
+   }
+  ],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "No child dose on the opened page - GAP.",
+   "Owner rule note: frequency '3 times a week' gives doses_per_day None in the calculator (fixed dose; arithmetic not needed).",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "hydroxocobalamin_b12_deficiency_adult",
+  "name": "Hydroxocobalamin",
+  "route": "IM",
+  "indication": "vitamin B12 deficiency (pernicious anaemia or low B12) without nerve symptoms: adult"
+ },
+ {
+  "alternative_names": [
+   "vitamin B12"
+  ],
+  "dose_mg_per_kg": null,
+  "frequency": "once daily",
+  "max_single_dose_mg": null,
+  "max_daily_mg": null,
+  "max_daily_mg_per_kg": null,
+  "min_age_years": 18,
+  "max_age_years": null,
+  "min_weight_kg": null,
+  "max_weight_kg": null,
+  "newborn_ok": false,
+  "adult_dose_mg": null,
+  "adult_dose": null,
+  "fixed_dose": "Adults: cyanocobalamin tablets 50 to 150 micrograms daily, between meals (NHS SWL).",
+  "duration": null,
+  "strengths": [],
+  "contraindications": [],
+  "warnings": [
+   "Pregnant, or numbness/tingling/weak legs/memory problems (neurological symptoms): the NHS guideline refers to a haematologist - get help.",
+   "Check full blood count and reticulocytes within 7-10 days of starting and after 8 weeks; iron and folate after 8 weeks if not done (NHS SWL). Macrocytic anaemia should correct within 2 months; neurological signs improve or correct within 6 months; nerve symptoms begin to improve within a week, complete resolution usually 6 weeks to 3 months.",
+   "Writer adaptation: do not give folic acid alone to someone who may be B12 deficient (live folic_acid entry: 'can hide B12 deficiency'). (Not printed on the NHS SWL page.)",
+   "Writer adaptation: tablets suit diet-caused deficiency; absorption problems (pernicious anaemia) need injections (see hydroxocobalamin_b12_deficiency_adult).",
+   "NHS SWL: diet-related maintenance can instead be twice-yearly hydroxocobalamin 1 mg injections (see hydroxocobalamin_b12_deficiency_adult); injections may be preferred for the elderly and for vegans, who may need lifelong treatment."
+  ],
+  "seek_help": [],
+  "sources": [
+   {
+    "source": "NHS South West London Integrated Medicines Optimisation Committee, Vitamin B12 deficiency (approved 16/11/2022)",
+    "url": "https://swlimo.southwestlondon.icb.nhs.uk/clinical-guidance/nutrition-and-blood/vitamin-deficiency/vitamin-b12/",
+    "quote": "With neurological involvement: \"IM hydroxocobalamin 1 mg once daily on alternate days until no further improvement. Review after 3 weeks.\" then \"IM hydroxocobalamin 1 mg every 2 months for life.\" Without neurological involvement: \"IM hydroxocobalamin 1 mg 3 times a week for 2 weeks.\" then (not diet related) \"IM hydroxocobalamin 1 mg every 2- 3 months for life.\" Diet related: \"Twice-yearly hydroxocobalamin 1 mg injections.\" \"Cyanocobalamin tablets 50-150 micrograms daily between meals\". Refer to haematologist \"If the patient is pregnant or neurological symptoms are present\". FBC and reticulocytes within 7 to 10 days and after 8 weeks. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
+    "tier": 1,
+    "date": "2026-12-23"
+   }
+  ],
+  "disagreements": [],
+  "status": "Provisional",
+  "alternative_doses": [],
+  "field_notes": [
+   "Single source -> Provisional.",
+   "adult_dose_mg left null: the dose is in micrograms (0.05-0.15 mg).",
+   "Drafter round 7 2026-12-23: alternative_names are writer knowledge, not read on a page.",
+   "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md."
+  ],
+  "id": "cyanocobalamin_b12_diet_adult",
+  "name": "Cyanocobalamin",
+  "route": "oral",
+  "indication": "vitamin B12 deficiency from diet (e.g. vegan) or maintenance: adult"
+ }
+]
