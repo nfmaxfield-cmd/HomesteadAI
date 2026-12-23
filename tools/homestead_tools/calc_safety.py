@@ -399,6 +399,22 @@ def _drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
                 "message": "%s has several vetted uses/routes. Call again with indication set to "
                            "one of the uses or ids (and route if needed)." % name}
 
+    # entries that apply only under a condition (e.g. severe allergy) must be confirmed:
+    # the caller names the entry id or puts a confirm keyword in the indication (added 2026-12-23)
+    q = " ".join(str(indication or "").lower().split())
+    gated = [e for e in matched if e.get("confirm_condition")]
+    if gated:
+        def _confirmed(e):
+            cc = e["confirm_condition"]
+            return q == str(e.get("id", "")).lower() or any(k.lower() in q for k in cc.get("keywords", []))
+        if not all(_confirmed(e) for e in gated):
+            return {"confirm": [{"id": e.get("id"), "question": e["confirm_condition"].get("question")}
+                                for e in gated if not _confirmed(e)],
+                    "message": "%s for this use applies only under a condition. Answer the question; if yes, "
+                               "call again with indication set to the entry id. If no, use the first-line "
+                               "medicine named in the entry's seek_help." % name,
+                    "seek_help": [s for e in gated for s in (e.get("seek_help") or [])][:6]}
+
     # same main use and route: prefer the first entry that covers the person
     chosen = None
     for e in matched:

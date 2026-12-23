@@ -297,3 +297,22 @@ def test_frequency_weekly_forms():
     assert d({"frequency": "twice daily for 2 weeks"}) == [2.0, 2.0]
     assert d({"frequency": "once daily for 6 months"}) == [1.0, 1.0]
     assert d({"frequency": "every 8 hours for 1 week"}) == [3.0, 3.0]
+
+
+def test_confirm_condition_gate():
+    """Condition-only entries (e.g. severe allergy) ask before dosing (added 2026-12-23). Fake data only."""
+    import copy
+    real = cs.load_table
+    t = copy.deepcopy(real())
+    e = next(x for x in t["entries"] if x["name"] == "testacillin")
+    e["confirm_condition"] = {"keywords": ["allerg"], "question": "Severe allergy?"}
+    t["entries"] = [e]
+    cs.load_table = lambda path=None: t
+    try:
+        r = drug_dose("testacillin", 10, 30)
+        assert "confirm" in r and "doses" not in r, r
+        r = drug_dose("testacillin", 10, 30, indication="allergy " + e["indication"])
+        r2 = drug_dose("testacillin", 10, 30, indication=e["id"])
+        assert "confirm" not in r2, r2
+    finally:
+        cs.load_table = real

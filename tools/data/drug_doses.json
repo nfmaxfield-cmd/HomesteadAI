@@ -29,7 +29,8 @@
     "disagreements": "List of text notes where sources disagree (both values shown, which is main and why, or the owner's 'both and notate the difference').",
     "status": "Verified, Provisional or Unverified (see status_meanings).",
     "alternative_doses": "List of other doses from other sources: {label, when, dose_mg_per_kg, frequency, max_single_dose_mg, max_daily_mg, max_daily_mg_per_kg, duration, fixed_dose, source_url, quote, min_age_years, max_age_years, min_weight_kg, max_weight_kg, covers_outside_main}. Each alternative uses only its OWN limits (nothing is inherited from the main dose, so no number is mixed between sources). covers_outside_main=true means this source covers ages/weights the main source refuses; it is shown, with a note that the sources disagree, when the main dose is withheld.",
-    "field_notes": "Optional, per entry: free-text notes on how this entry's fields were filled (e.g. which source a limit came from)."
+    "field_notes": "Optional, per entry: free-text notes on how this entry's fields were filled (e.g. which source a limit came from).",
+    "confirm_condition": "confirm_condition: {keywords, question}. The calculator returns a 'confirm' question unless the indication names the entry id or contains a keyword (added 2026-12-23)."
   },
   "status_meanings": {
     "Verified": "Every critical number has two agreeing Tier 1/2 sources that were opened, with quotes.",
@@ -34356,12 +34357,19 @@
         "Vetter A 8a 2026-12-23: re-opened Children's Minnesota PDF and UTH paediatric consensus page; doses, intervals, maxima and durations in this entry match. Children's MN revision label corrected to 'Rev 8/24 | Exp 3/27' (revised 09/03/24) - the drafter's 'rev 9/24' was close but not as printed.",
         "Vetter A 8a 2026-12-23: ERROR FIXED (indication): drafter wrote 'type II or III with significant contamination (added to cefazolin)'. The re-read shows gentamicin for Type II with significant contamination and for Type III with severe allergy (with clindamycin); for Type III with contamination UTH adds penicillin. Vetter B please re-check this layout (fetch-tool reading of a table-like page). 2.5 mg/kg q8h, no maximum printed - match.",
         "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
-        "Vetter B 8a 2026-12-23: ERROR FIXED (indication, second time): Vetter A's indication 'added for type II with significant contamination, or with clindamycin for type III with severe allergy' implied gentamicin is a first-line add-on for contaminated Type II. Two targeted re-reads of UTH (one asking for the column layout) show gentamicin only in the severe-allergy column, with clindamycin, for Type II with significant contamination and for Type III. Indication changed from 'open fracture antibiotic prophylaxis: added for type II with significant contamination, or with clindamycin for type III with severe penicillin/cephalosporin allergy: child'. Dose 2.5 mg/kg every 8 hours, no maximum printed, 24 hours (Type III up to 72 hours) - match. Provisional (single source)."
+        "Vetter B 8a 2026-12-23: ERROR FIXED (indication, second time): Vetter A's indication 'added for type II with significant contamination, or with clindamycin for type III with severe allergy' implied gentamicin is a first-line add-on for contaminated Type II. Two targeted re-reads of UTH (one asking for the column layout) show gentamicin only in the severe-allergy column, with clindamycin, for Type II with significant contamination and for Type III. Indication changed from 'open fracture antibiotic prophylaxis: added for type II with significant contamination, or with clindamycin for type III with severe penicillin/cephalosporin allergy: child'. Dose 2.5 mg/kg every 8 hours, no maximum printed, 24 hours (Type III up to 72 hours) - match. Provisional (single source).",
+        "Lead 2026-12-23: confirm_condition added (vet B 8a open item): a plain 'open fracture' request now asks about severe allergy instead of returning the allergy-option dose."
       ],
       "id": "gentamicin_open_fracture_contaminated_child",
       "name": "Gentamicin",
       "route": "IV",
-      "indication": "open fracture antibiotic prophylaxis in severe penicillin or cephalosporin allergy, added to clindamycin: type II with significant contamination, or type III: child"
+      "indication": "open fracture antibiotic prophylaxis in severe penicillin or cephalosporin allergy, added to clindamycin: type II with significant contamination, or type III: child",
+      "confirm_condition": {
+        "keywords": [
+          "allerg"
+        ],
+        "question": "Does the person have a SEVERE penicillin or cephalosporin allergy (anaphylaxis, or a severe reaction such as hives with breathing trouble)? This entry is the allergy option only; first line is cefazolin (types I-II) or ceftriaxone (type III)."
+      }
     },
     {
       "alternative_names": [
@@ -34428,12 +34436,19 @@
         "Vetter A 8a 2026-12-23: re-opened Children's Minnesota PDF and UTH paediatric consensus page; doses, intervals, maxima and durations in this entry match. Children's MN revision label corrected to 'Rev 8/24 | Exp 3/27' (revised 09/03/24) - the drafter's 'rev 9/24' was close but not as printed.",
         "Vetter A 8a 2026-12-23: Provisional kept: only UTH prints clindamycin for this use; Children's MN prints the same dose for different uses (bites, pre-op).",
         "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
-        "Vetter B 8a 2026-12-23: re-opened UTH (clindamycin IV 10 mg/kg/dose every 8 hours, max 900 mg/dose, second-line column for severe penicillin or cephalosporin allergy, Types I/II and III) and Children's MN (same dose for bites with allergy, and 10 mg/kg max 900 mg pre-incision; vancomycin for severe allergy) - match. Provisional (single source for this use)."
+        "Vetter B 8a 2026-12-23: re-opened UTH (clindamycin IV 10 mg/kg/dose every 8 hours, max 900 mg/dose, second-line column for severe penicillin or cephalosporin allergy, Types I/II and III) and Children's MN (same dose for bites with allergy, and 10 mg/kg max 900 mg pre-incision; vancomycin for severe allergy) - match. Provisional (single source for this use).",
+        "Lead 2026-12-23: confirm_condition added (vet B 8a open item): a plain 'open fracture' request now asks about severe allergy instead of returning the allergy-option dose."
       ],
       "id": "clindamycin_open_fracture_child",
       "name": "Clindamycin",
       "route": "IV",
-      "indication": "open fracture antibiotic prophylaxis with severe penicillin or cephalosporin allergy: child"
+      "indication": "open fracture antibiotic prophylaxis with severe penicillin or cephalosporin allergy: child",
+      "confirm_condition": {
+        "keywords": [
+          "allerg"
+        ],
+        "question": "Does the person have a SEVERE penicillin or cephalosporin allergy (anaphylaxis, or a severe reaction such as hives with breathing trouble)? This entry is the allergy option only; first line is cefazolin (types I-II) or ceftriaxone (type III)."
+      }
     }
   ],
   "merge_log": [
@@ -34503,6 +34518,11 @@
       "date": "2026-12-23",
       "by": "lead",
       "change": "merged round 8a (20 entries: child TB FDC bands x5, pregnancy/STI, open-fracture prophylaxis) and applied round8a_live_patch.json (12 patches: child pointers on 7 adult HRZE/HR entries, 25-36.9 kg disagreement, ceftriaxone_gonorrhoea_adult include-all) after med vet A and B (MED_VET_8a_A.md, MED_VET_8a_B.md). HELD cefazolin_open_fracture_adult_over120kg (new by vet B only; needs a second check) in staging/round8a_held.json."
+    },
+    {
+      "date": "2026-12-23",
+      "by": "lead",
+      "change": "confirm_condition added to gentamicin_open_fracture_contaminated_child and clindamycin_open_fracture_child (allergy-only options); calculator asks before dosing."
     }
   ]
 }
