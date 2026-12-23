@@ -223,3 +223,7 @@ R7 counts: 13 human medicine/use needs (5 drafting in round 5), 1 veterinary gro
 - presumptive chlamydia and syphilis treatment after sexual assault (WHO CMR 2020; same medicines as R11 chlamydia/syphilis needs, new use) — cards: H472
 - escalating oxytocin infusion to restart contractions before the second twin (MSF ONC 7.4, not opened) — cards: H474
 - single-dose IV cefazolin or ampicillin after internal manoeuvres at twin birth; clindamycin + gentamicin with penicillin allergy (MSF ONC 6.2) — cards: H474
+- steroid sick-day dose increases (fever, injury) and the high-dose threshold for a steroid emergency card (UHS NHS factsheet Oct 2025, opened; kept off card) — cards: H464
+- HIV post-exposure prophylaxis and hepatitis B vaccine/immune globulin after a needlestick (no opened source with regimen or time window) — cards: H462
+- intrapartum antibiotics for group B strep (NHS says midwife decides; no regimen opened) — cards: H467
+- varicella-zoster immune globulin or aciclovir after chickenpox contact in pregnancy (no opened source) — cards: H467
