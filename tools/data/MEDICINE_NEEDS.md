@@ -254,3 +254,11 @@ R7 counts: 13 human medicine/use needs (5 drafting in round 5), 1 veterinary gro
 - routine childhood and adult vaccine schedules (tetanus/diphtheria boosters without a wound, MMR, polio, hepatitis B, pertussis): no table entries and no opened source; table has only wound tetanus, rabies PEP and hepatitis A PEP — cards: H531
 - lidocaine toxicity: signs and treatment of local-anaesthetic overdose (no opened source; table gives maximum per procedure only) — cards: H528
 - home-made ORS recipe amounts were not re-opened in R13 (H089 holds the sourced recipe); no new entry needed unless H089 lacks it — cards: H529
+
+## R13 writer needs (H532-H538, 2026-12-23)
+
+- loperamide for short-term watery diarrhoea, 12 and over (NHS who-can/cannot page opened; no dose or maximum on it) — cards: H536
+- antacid (e.g. calcium carbonate or aluminium/magnesium) and acid reducer for heartburn or indigestion (no dose opened) — cards: H536
+- wound antiseptic (povidone-iodine, chlorhexidine for skin/wounds) strengths for wound cleaning; the table chlorhexidine entry is newborn cord care only (no source opened) — cards: H532, H534
+- antibiotic ointment for minor wounds (e.g. bacitracin, triple-antibiotic; CDC wound sheet does not cover it) — cards: H534
+- owner rule pending: how cream/ointment amounts appear on cards (mupirocin, miconazole, clotrimazole, hydrocortisone, permethrin entries exist) — cards: H534
