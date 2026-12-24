@@ -210,3 +210,9 @@
 - Second-vet pass: 12/13 done; v01 running.
 - Verified push (cards/verify_pass, 111 high-risk cards, p00-p11): p00 done (0 Verified; H274 3 items short, H172 1 item short); p01-p04 running.
 - Sites waiting: te.com pa.gov.
+
+## State 2026-12-24 ~10:00 (lead, check-in)
+- Marks pass: 19/20 batches + sweeps done; batch 12 running. Second-vet pass 13/13 + vR done. Unverified 0. Verified: H274 (new) + 3 old; H068 back to Provisional (rule: include all).
+- Verify wave 1 (p00-p11) and wave 2 (q00-q06) done except p01, p07 running. Dose-fix (4bfa232): 54 dose items moved off 6 cards into tools/data/MEDICINE_NEEDS.md -> next medicine round, H472 first (owner Q).
+- Search budget (~900 for the job) nearly spent; no new web agents.
+- Lead rulings pending owner: publisher families (NIH one; StatPearls separate), dose timings/tapers -> dose table, "background" figures non-critical, safety leads don't lower status, MSKCC Tier 2, same-publisher redirects OK, single-protocol Verified rule (owner Q).
