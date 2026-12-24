@@ -1,0 +1,341 @@
+{
+ "title": "Final round 14 patch (2026-12-24): drafter patch + all FIX items from med vet A (V1-V4) and B (M1-M5), append only, merged by staging/round14_merge.py.",
+ "how_to_apply": "Find each live entry by id. 'append': add each list item to the named list field. Round 14 has no 'set' and no 'set_items': no live value changes, nothing is removed, no new entries. WHO Table A4.1 = GAP (not read). Items labelled 'WHO-PQ' are outside the round-14 brief; the lead may strip them. Merge: append only; no set/set_items; the WHO-PQ items were kept (lead decision).",
+ "patches": [
+  {
+   "id": "hrze_fdc_tb_intensive_25to29kg",
+   "append": {
+    "alternative_doses": [
+     {
+      "label": "WHO-PQ TB090 section 4.2 (adults and children over 25 kg): 2 tablets",
+      "when": "adults and children weighing more than 25 kg, initial (intensive) phase, WHO-PQ TB090 section 4.2 (applies to adults: yes, printed). Product-specific WHO-PQ text for one prequalified HRZE 75/150/400/275 tablet, not WHO handbook Table A4.1; also given for age 20 and over, where the WHO child/adolescent main dose is withheld (drafter round 14)",
+      "dose_mg_per_kg": null,
+      "frequency": "once daily",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "duration": "Intensive phase: 'normally given for 2 months' (WHO-PQ TB090 section 4.2).",
+      "fixed_dose": "25 to under 30 kg: 2 HRZE 75/150/400/275 tablets once daily, intensive phase (WHO-PQ TB090 section 4.2, row '25–29.9 kg 2 tablets').",
+      "source_url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB090part4v1.pdf",
+      "quote": "WHO-PQ TB090 part 4, section 4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' '25–29.9 kg 2 tablets once daily' [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "min_age_years": null,
+      "max_age_years": null,
+      "min_weight_kg": 25,
+      "max_weight_kg": 30,
+      "covers_outside_main": true
+     }
+    ],
+    "disagreements": [
+     "25 to under 30 kg, intensive phase (include-all, drafter round 14): WHO-PQ TB090 '25–29.9 kg 2 tablets' (adults and children over 25 kg) gives the same count as the live WHO Table 5.7 main dose (2 adult HRZE; child/adolescent table, age-gated 19.99) and differs from MSF/PIH Appendix 13 '23-29' row (2 EHZR + 1 isoniazid 100 mg tablet): one isoniazid 100 mg tablet more in MSF/PIH. Both kept, neither ranked (a tablet count, not a limit).",
+     "25 to under 30 kg, intensive phase (vetter A round 14): the SHINE trial paper (Clin Infect Dis 2021 Table 1, children; live warning on this entry, unverified copy) prints an adult-formulation row '25.0-36.9 kg' = 2 HRZE 75/150/400/275 tablets. At 25 to under 30 kg this agrees with WHO-PQ TB090 '25–29.9 kg 2 tablets' and WHO Table 5.7 (2). Different populations: SHINE is a trial in children; WHO-PQ is printed for adults and children over 25 kg. Above 29.9 kg SHINE still gives 2 where WHO-PQ gives 3 (30–34.9 kg) and 4 (35–64.9 kg): see hrze_fdc_tb_intensive_30to34kg and hrze_fdc_tb_intensive_35to39kg. Same finding, vetter B round 14 (M2): 'SHINE 2 also agrees with WHO-PQ 2 at 25–<30 kg.'"
+    ],
+    "warnings": [
+     "Adults (age 20 and over) at 25 to under 30 kg now get TWO unranked doses on the calculator's first call, both marked as covering ages outside the WHO Table 5.7 main dose: MSF/PIH Appendix 13 (2 EHZR + 1 isoniazid 100 mg) and WHO-PQ TB090 (2 HRZE 75/150/400/275, printed for adults and children over 25 kg). This supersedes the earlier warnings 'This is the only dose read for this weight that is not limited to children/adolescents' and '... the MSF/PIH row as the dose'. (drafter round 14, 2026-12-24)"
+    ],
+    "sources": [
+     {
+      "source": "WHO Prequalification (WHO-PQ), WHOPAR TB090 part 4, 'WHO-PQ recommended clinical and preclinical information for the health care provider', ethambutol hydrochloride/isoniazid/pyrazinamide/rifampicin 275 mg/75 mg/400 mg/150 mg film-coated tablets, date of revision March 2026, section 4.2 Posology (read twice by drafter round 14); fetch tool served a stored copy dated 2026-12-22",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB090part4v1.pdf",
+      "quote": "Section 4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' '25–29.9 kg 2 tablets once daily' '30–34.9 kg 3 tablets once daily' '35–64.9 kg 4 tablets once daily' '65 kg and over 5 tablets once daily'. 'is not suitable for patients with a body weight below 25 kg' (alternative formulations to be used). 'Initial (intensive phase) treatment with [TB090 trade name] is normally given for 2 months', generally followed by isoniazid and rifampicin (continuation phase). 4.1: 'a combination medicine for the initial treatment of tuberculosis due to Mycobacterium tuberculosis.' References: WHO consolidated guidelines Module 4 (2022), Module 5 (2022) and the related operational handbooks. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     },
+     {
+      "source": "WHO Prequalification (WHO-PQ), WHOPAR TB070 part 4 (Lupin Ltd, Mumbai), 'ethambutol hydrochloride 275 mg, isoniazid 75 mg, pyrazinamide 400 mg and rifampicin 150 mg' FDC tablets, July 2022 (section 6 updated August 2023), section 4.2 (read by vetter B round 14). Merger adaptation: vetter B recorded the URL without 'https://'; the scheme was added, host and path unchanged.",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB070part4.pdf",
+      "quote": "Section 4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' 25–29.9 kg 2; 30–34.9 kg 3; 35–64.9 kg 4; 65 kg and over 5 tablets once daily. 'not suitable for patients with a body weight below 25 kg'; 'normally given for 2 months'. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     }
+    ],
+    "field_notes": [
+     "Drafter round 14 2026-12-24: WHO-PQ TB090 part 4 section 4.2 read twice (two fetches, different prompts); both reads gave the same four rows, the same 'adults and children weighing more than 25 kg' sentence and the same under-25 kg exclusion. It is dated March 2026 and cites WHO Module 4 (2022) and Module 5 (2022): it is not WHO Annex 4 Table A4.1 (2025) and does not say which WHO table its bands come from. Added as an alternative OUTSIDE the round-14 brief (A4.1 only): the lead may strip every item labelled 'WHO-PQ'.",
+     "Drafter round 14: WHO-PQ TB090 part 4 entered as Tier 1 (WHO document). Vetters may rate it Tier 2 (it is product information for one prequalified tablet, like a manufacturer's label). WHO-PQ and the WHO M5 handbook (Table 5.7) are both WHO: treat as ONE publisher for agreement counting. Status stays Provisional.",
+     "Band edges (drafter choice, same rule as rounds 12-13): WHO-PQ prints '25–29.9', '30–34.9', '35–64.9' kg and '65 kg and over'; read as 25 to under 30, 30 to under 35, 35 to under 65 kg and 65 kg and over (a person at 29.95 kg is in the 25-29.9 row). Clipped to this entry's own band. Section 4.2 also says 'weighing more than 25 kg' while the first row starts at 25: exactly 25 kg is covered by the row, not by the sentence (noted, not resolved). A design of experiment would not help: this is a reading of printed bands, not a tuned number. Vetter B round 14 (R3/M4), inference (same publisher, same band scheme on the HR sheets): the WHO-PQ HR 75/150 sheets TB068 and TB085 print '25 to less than 30 kg', '30 to less than 35 kg', '35 to less than 65 kg', '65 kg and over', 'Less than 25 kg: An alternative formulation should be used' and 'indicated in patients weighing 25 kg or over'. That supports reading '25–29.9' as 25 to under 30 kg, and shows that exactly 25 kg is covered. A design of experiment would not help: these are printed bands.",
+     "inference (letter order): WHO-PQ 'ethambutol/isoniazid/pyrazinamide/rifampicin 275 mg/75 mg/400 mg/150 mg' is the same tablet as this entry's HRZE 75/150/400/275 and MSF/PIH's EHZR 275/75/400/150 (same mg per drug, different order).",
+     "GAP (drafter round 14): WHO Module 4 operational handbook Annex 4 Table A4.1 (adults and children) NOT read. 8 searches did not return the 2025 accessible handbook PDF on tbksp.who.int (round-13 vetter B lead), so it was not fetched (fetch rule: search-returned URLs only); tbksp.who.int/en/node/3053 re-opened: Table A4.1 is an image (A4_TableA4-1.gif), only its legend is text; NCBI Bookshelf NBK613096 rate-limited then reCAPTCHA. No A4.1 number is on this entry. Vetter B round 13's raw-text lead (HRZE and HR rows '2 3 4 / 4 5' over 25-<30, 30-<35, 35-<50, 50-<65, 65+) is consistent with WHO-PQ TB090 but was not mapped cell-to-band by anyone; not used.",
+     "Drafter round 14: append only; no live value edited. Status stays Provisional.",
+     "Vetter A round 14 (2026-12-24): WHO-PQ TB090 part 4 section 4.2 re-read in two fetches; per-cell quotes '25–29.9 kg' '2 tablets once daily', '30–34.9 kg' '3 tablets once daily', '35–64.9 kg' '4 tablets once daily', '65 kg and over' '5 tablets once daily'; intensive phase only; 'adults' appears only in the lead-in. Ruling: exactly 25 kg IS covered — the first row prints '25–29.9 kg' and the section says the tablet 'is not suitable for patients with a body weight below 25 kg' (vetter inference; resolves the drafter's open 'more than 25 kg' note). Band edges, Tier 1 (one publisher with WHO Table 5.7) and the letter-order inference (section 2: 'Ethambutol hydrochloride/isoniazid/pyrazinamide/rifampicin 275mg/75mg/400mg/150mg') accepted.",
+     "Vetter B round 14 (M1, R1, R2): WHO-PQ WHOPAR TB070 part 4 (Lupin, July 2022) section 4.2 matches TB090 word for word, from a second maker. Same publisher as TB090; confirms the read, not an independent source. Tier 1 (published by WHO Prequalification; product-specific information). WHO-PQ (TB090, TB070, TB068, TB085) and WHO GTB Table 5.7 count as one publisher (WHO): status stays Provisional until a second publisher agrees."
+    ]
+   }
+  },
+  {
+   "id": "hrze_fdc_tb_intensive_30to34kg",
+   "append": {
+    "alternative_doses": [
+     {
+      "label": "WHO-PQ TB090 section 4.2 (adults and children over 25 kg): 3 tablets",
+      "when": "adults and children weighing more than 25 kg, initial (intensive) phase, WHO-PQ TB090 section 4.2 (applies to adults: yes, printed). Product-specific WHO-PQ text for one prequalified HRZE 75/150/400/275 tablet, not WHO handbook Table A4.1",
+      "dose_mg_per_kg": null,
+      "frequency": "once daily",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "duration": "Intensive phase: 'normally given for 2 months' (WHO-PQ TB090 section 4.2).",
+      "fixed_dose": "30 to under 35 kg: 3 HRZE 75/150/400/275 tablets once daily, intensive phase (WHO-PQ TB090 section 4.2, row '30–34.9 kg 3 tablets').",
+      "source_url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB090part4v1.pdf",
+      "quote": "WHO-PQ TB090 part 4, section 4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' '30–34.9 kg 3 tablets once daily' [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "min_age_years": null,
+      "max_age_years": null,
+      "min_weight_kg": 30,
+      "max_weight_kg": 35,
+      "covers_outside_main": false
+     }
+    ],
+    "disagreements": [
+     "30 to under 35 kg, intensive phase (include-all, drafter round 14): WHO-PQ TB090 '30–34.9 kg 3 tablets' (adults and children over 25 kg) differs from the live MSF/PIH main dose (2 tablets) and agrees with WHO Table 5.7 (3 tablets, child/adolescent table, age-gated 19.99). Unlike Table 5.7, the WHO-PQ row is printed for adults: from age 20 it shows applies True. Both kept, neither ranked.",
+     "30 to under 35 kg, intensive phase (vetter A round 14): WHO-PQ TB090 '30–34.9 kg 3 tablets' (adults and children over 25 kg) differs from the SHINE trial paper (Clin Infect Dis 2021 Table 1, children) adult-formulation row '25.0-36.9 kg' = 2 HRZE tablets, which agrees with the MSF/PIH main dose (2). Different populations and band layouts (SHINE: children in a trial). All kept, neither ranked (a tablet count, not a limit). Same finding, vetter B round 14 (M2/R5): SHINE '25.0–36.9 kg = 2 tablets' differs from WHO-PQ 3 at 30–<35 kg; different uses, neither ranked."
+    ],
+    "warnings": [
+     "From age 20 the WHO Table 5.7 alternative still shows applies False (child/adolescent table); the WHO-PQ TB090 alternative (3 tablets, printed for adults) shows applies True. The main dose (MSF/PIH, 2 tablets) is unchanged. (drafter round 14, 2026-12-24)",
+     "Superseded, kept for history (vetter B round 14, M5): the text '25 to under 30 kg: no tablet entry - use the single-drug child entries' in the 'CHILD UNDER 25 kg' warning on this entry is out of date and contradicts the 25 to under 30 kg entries. 25 to under 30 kg now has tablet entries: hrze_fdc_tb_intensive_25to29kg (intensive phase) and hr_fdc_tb_continuation_25to29kg (continuation phase). The single-drug child entries stay listed on those entries as a single-drug alternative. Old text not edited (append-only round)."
+    ],
+    "sources": [
+     {
+      "source": "WHO Prequalification (WHO-PQ), WHOPAR TB090 part 4, 'WHO-PQ recommended clinical and preclinical information for the health care provider', ethambutol hydrochloride/isoniazid/pyrazinamide/rifampicin 275 mg/75 mg/400 mg/150 mg film-coated tablets, date of revision March 2026, section 4.2 Posology (read twice by drafter round 14); fetch tool served a stored copy dated 2026-12-22",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB090part4v1.pdf",
+      "quote": "Section 4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' '25–29.9 kg 2 tablets once daily' '30–34.9 kg 3 tablets once daily' '35–64.9 kg 4 tablets once daily' '65 kg and over 5 tablets once daily'. 'is not suitable for patients with a body weight below 25 kg' (alternative formulations to be used). 'Initial (intensive phase) treatment with [TB090 trade name] is normally given for 2 months', generally followed by isoniazid and rifampicin (continuation phase). 4.1: 'a combination medicine for the initial treatment of tuberculosis due to Mycobacterium tuberculosis.' References: WHO consolidated guidelines Module 4 (2022), Module 5 (2022) and the related operational handbooks. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     },
+     {
+      "source": "WHO Prequalification (WHO-PQ), WHOPAR TB070 part 4 (Lupin Ltd, Mumbai), 'ethambutol hydrochloride 275 mg, isoniazid 75 mg, pyrazinamide 400 mg and rifampicin 150 mg' FDC tablets, July 2022 (section 6 updated August 2023), section 4.2 (read by vetter B round 14). Merger adaptation: vetter B recorded the URL without 'https://'; the scheme was added, host and path unchanged.",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB070part4.pdf",
+      "quote": "Section 4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' 25–29.9 kg 2; 30–34.9 kg 3; 35–64.9 kg 4; 65 kg and over 5 tablets once daily. 'not suitable for patients with a body weight below 25 kg'; 'normally given for 2 months'. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     }
+    ],
+    "field_notes": [
+     "Drafter round 14 2026-12-24: WHO-PQ TB090 part 4 section 4.2 read twice (two fetches, different prompts); both reads gave the same four rows, the same 'adults and children weighing more than 25 kg' sentence and the same under-25 kg exclusion. It is dated March 2026 and cites WHO Module 4 (2022) and Module 5 (2022): it is not WHO Annex 4 Table A4.1 (2025) and does not say which WHO table its bands come from. Added as an alternative OUTSIDE the round-14 brief (A4.1 only): the lead may strip every item labelled 'WHO-PQ'.",
+     "Drafter round 14: WHO-PQ TB090 part 4 entered as Tier 1 (WHO document). Vetters may rate it Tier 2 (it is product information for one prequalified tablet, like a manufacturer's label). WHO-PQ and the WHO M5 handbook (Table 5.7) are both WHO: treat as ONE publisher for agreement counting. Status stays Provisional.",
+     "Band edges (drafter choice, same rule as rounds 12-13): WHO-PQ prints '25–29.9', '30–34.9', '35–64.9' kg and '65 kg and over'; read as 25 to under 30, 30 to under 35, 35 to under 65 kg and 65 kg and over (a person at 29.95 kg is in the 25-29.9 row). Clipped to this entry's own band. Section 4.2 also says 'weighing more than 25 kg' while the first row starts at 25: exactly 25 kg is covered by the row, not by the sentence (noted, not resolved). A design of experiment would not help: this is a reading of printed bands, not a tuned number. Vetter B round 14 (R3/M4), inference (same publisher, same band scheme on the HR sheets): the WHO-PQ HR 75/150 sheets TB068 and TB085 print '25 to less than 30 kg', '30 to less than 35 kg', '35 to less than 65 kg', '65 kg and over', 'Less than 25 kg: An alternative formulation should be used' and 'indicated in patients weighing 25 kg or over'. That supports reading '25–29.9' as 25 to under 30 kg, and shows that exactly 25 kg is covered. A design of experiment would not help: these are printed bands.",
+     "inference (letter order): WHO-PQ 'ethambutol/isoniazid/pyrazinamide/rifampicin 275 mg/75 mg/400 mg/150 mg' is the same tablet as this entry's HRZE 75/150/400/275 and MSF/PIH's EHZR 275/75/400/150 (same mg per drug, different order).",
+     "GAP (drafter round 14): WHO Module 4 operational handbook Annex 4 Table A4.1 (adults and children) NOT read. 8 searches did not return the 2025 accessible handbook PDF on tbksp.who.int (round-13 vetter B lead), so it was not fetched (fetch rule: search-returned URLs only); tbksp.who.int/en/node/3053 re-opened: Table A4.1 is an image (A4_TableA4-1.gif), only its legend is text; NCBI Bookshelf NBK613096 rate-limited then reCAPTCHA. No A4.1 number is on this entry. Vetter B round 13's raw-text lead (HRZE and HR rows '2 3 4 / 4 5' over 25-<30, 30-<35, 35-<50, 50-<65, 65+) is consistent with WHO-PQ TB090 but was not mapped cell-to-band by anyone; not used.",
+     "Drafter round 14: append only; no live value edited. Status stays Provisional.",
+     "Vetter A round 14 (2026-12-24): WHO-PQ TB090 part 4 section 4.2 re-read in two fetches; per-cell quotes '25–29.9 kg' '2 tablets once daily', '30–34.9 kg' '3 tablets once daily', '35–64.9 kg' '4 tablets once daily', '65 kg and over' '5 tablets once daily'; intensive phase only; 'adults' appears only in the lead-in. Ruling: exactly 25 kg IS covered — the first row prints '25–29.9 kg' and the section says the tablet 'is not suitable for patients with a body weight below 25 kg' (vetter inference; resolves the drafter's open 'more than 25 kg' note). Band edges, Tier 1 (one publisher with WHO Table 5.7) and the letter-order inference (section 2: 'Ethambutol hydrochloride/isoniazid/pyrazinamide/rifampicin 275mg/75mg/400mg/150mg') accepted.",
+     "Vetter B round 14 (M1, R1, R2): WHO-PQ WHOPAR TB070 part 4 (Lupin, July 2022) section 4.2 matches TB090 word for word, from a second maker. Same publisher as TB090; confirms the read, not an independent source. Tier 1 (published by WHO Prequalification; product-specific information). WHO-PQ (TB090, TB070, TB068, TB085) and WHO GTB Table 5.7 count as one publisher (WHO): status stays Provisional until a second publisher agrees."
+    ]
+   }
+  },
+  {
+   "id": "hrze_fdc_tb_intensive_35to39kg",
+   "append": {
+    "alternative_doses": [
+     {
+      "label": "WHO-PQ TB090 section 4.2 (adults and children over 25 kg): 4 tablets",
+      "when": "adults and children weighing more than 25 kg, initial (intensive) phase, WHO-PQ TB090 section 4.2 (applies to adults: yes, printed). Product-specific WHO-PQ text for one prequalified HRZE 75/150/400/275 tablet, not WHO handbook Table A4.1",
+      "dose_mg_per_kg": null,
+      "frequency": "once daily",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "duration": "Intensive phase: 'normally given for 2 months' (WHO-PQ TB090 section 4.2).",
+      "fixed_dose": "35 to under 40 kg: 4 HRZE 75/150/400/275 tablets once daily, intensive phase (WHO-PQ TB090 section 4.2, row '35–64.9 kg 4 tablets').",
+      "source_url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB090part4v1.pdf",
+      "quote": "WHO-PQ TB090 part 4, section 4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' '35–64.9 kg 4 tablets once daily' [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "min_age_years": null,
+      "max_age_years": null,
+      "min_weight_kg": 35,
+      "max_weight_kg": 40,
+      "covers_outside_main": false
+     }
+    ],
+    "disagreements": [
+     "35 to under 40 kg, intensive phase (include-all, drafter round 14): WHO-PQ TB090 '35–64.9 kg 4 tablets' (adults and children over 25 kg) differs from the live MSF/PIH main dose (2 1/2 tablets) and agrees with WHO Table 5.7 (4 tablets, child/adolescent table, age-gated 19.99). The WHO-PQ row is printed for adults. Both kept, neither ranked.",
+     "35 to 36.9 kg, intensive phase (vetter A round 14): the SHINE trial paper (Clin Infect Dis 2021 Table 1, children) adult-formulation row '25.0-36.9 kg' gives 2 HRZE tablets; WHO-PQ TB090 '35–64.9 kg' gives 4; MSF/PIH Appendix 13 '35-39' gives 2 1/2 (main dose). Above 36.9 kg the SHINE row does not apply. Different populations and band layouts (SHINE: children in a trial; WHO-PQ: adults and children over 25 kg). All kept, neither ranked. Same finding, vetter B round 14 (M2/R5): SHINE '25.0–36.9 kg = 2 tablets' differs from WHO-PQ 4 at 35–36.9 kg; different uses, neither ranked."
+    ],
+    "sources": [
+     {
+      "source": "WHO Prequalification (WHO-PQ), WHOPAR TB090 part 4, 'WHO-PQ recommended clinical and preclinical information for the health care provider', ethambutol hydrochloride/isoniazid/pyrazinamide/rifampicin 275 mg/75 mg/400 mg/150 mg film-coated tablets, date of revision March 2026, section 4.2 Posology (read twice by drafter round 14); fetch tool served a stored copy dated 2026-12-22",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB090part4v1.pdf",
+      "quote": "Section 4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' '25–29.9 kg 2 tablets once daily' '30–34.9 kg 3 tablets once daily' '35–64.9 kg 4 tablets once daily' '65 kg and over 5 tablets once daily'. 'is not suitable for patients with a body weight below 25 kg' (alternative formulations to be used). 'Initial (intensive phase) treatment with [TB090 trade name] is normally given for 2 months', generally followed by isoniazid and rifampicin (continuation phase). 4.1: 'a combination medicine for the initial treatment of tuberculosis due to Mycobacterium tuberculosis.' References: WHO consolidated guidelines Module 4 (2022), Module 5 (2022) and the related operational handbooks. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     },
+     {
+      "source": "WHO Prequalification (WHO-PQ), WHOPAR TB070 part 4 (Lupin Ltd, Mumbai), 'ethambutol hydrochloride 275 mg, isoniazid 75 mg, pyrazinamide 400 mg and rifampicin 150 mg' FDC tablets, July 2022 (section 6 updated August 2023), section 4.2 (read by vetter B round 14). Merger adaptation: vetter B recorded the URL without 'https://'; the scheme was added, host and path unchanged.",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB070part4.pdf",
+      "quote": "Section 4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' 25–29.9 kg 2; 30–34.9 kg 3; 35–64.9 kg 4; 65 kg and over 5 tablets once daily. 'not suitable for patients with a body weight below 25 kg'; 'normally given for 2 months'. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     }
+    ],
+    "field_notes": [
+     "Drafter round 14 2026-12-24: WHO-PQ TB090 part 4 section 4.2 read twice (two fetches, different prompts); both reads gave the same four rows, the same 'adults and children weighing more than 25 kg' sentence and the same under-25 kg exclusion. It is dated March 2026 and cites WHO Module 4 (2022) and Module 5 (2022): it is not WHO Annex 4 Table A4.1 (2025) and does not say which WHO table its bands come from. Added as an alternative OUTSIDE the round-14 brief (A4.1 only): the lead may strip every item labelled 'WHO-PQ'.",
+     "Drafter round 14: WHO-PQ TB090 part 4 entered as Tier 1 (WHO document). Vetters may rate it Tier 2 (it is product information for one prequalified tablet, like a manufacturer's label). WHO-PQ and the WHO M5 handbook (Table 5.7) are both WHO: treat as ONE publisher for agreement counting. Status stays Provisional.",
+     "Band edges (drafter choice, same rule as rounds 12-13): WHO-PQ prints '25–29.9', '30–34.9', '35–64.9' kg and '65 kg and over'; read as 25 to under 30, 30 to under 35, 35 to under 65 kg and 65 kg and over (a person at 29.95 kg is in the 25-29.9 row). Clipped to this entry's own band. Section 4.2 also says 'weighing more than 25 kg' while the first row starts at 25: exactly 25 kg is covered by the row, not by the sentence (noted, not resolved). A design of experiment would not help: this is a reading of printed bands, not a tuned number. Vetter B round 14 (R3/M4), inference (same publisher, same band scheme on the HR sheets): the WHO-PQ HR 75/150 sheets TB068 and TB085 print '25 to less than 30 kg', '30 to less than 35 kg', '35 to less than 65 kg', '65 kg and over', 'Less than 25 kg: An alternative formulation should be used' and 'indicated in patients weighing 25 kg or over'. That supports reading '25–29.9' as 25 to under 30 kg, and shows that exactly 25 kg is covered. A design of experiment would not help: these are printed bands.",
+     "inference (letter order): WHO-PQ 'ethambutol/isoniazid/pyrazinamide/rifampicin 275 mg/75 mg/400 mg/150 mg' is the same tablet as this entry's HRZE 75/150/400/275 and MSF/PIH's EHZR 275/75/400/150 (same mg per drug, different order).",
+     "GAP (drafter round 14): WHO Module 4 operational handbook Annex 4 Table A4.1 (adults and children) NOT read. 8 searches did not return the 2025 accessible handbook PDF on tbksp.who.int (round-13 vetter B lead), so it was not fetched (fetch rule: search-returned URLs only); tbksp.who.int/en/node/3053 re-opened: Table A4.1 is an image (A4_TableA4-1.gif), only its legend is text; NCBI Bookshelf NBK613096 rate-limited then reCAPTCHA. No A4.1 number is on this entry. Vetter B round 13's raw-text lead (HRZE and HR rows '2 3 4 / 4 5' over 25-<30, 30-<35, 35-<50, 50-<65, 65+) is consistent with WHO-PQ TB090 but was not mapped cell-to-band by anyone; not used.",
+     "Drafter round 14: append only; no live value edited. Status stays Provisional.",
+     "Vetter A round 14 (2026-12-24): WHO-PQ TB090 part 4 section 4.2 re-read in two fetches; per-cell quotes '25–29.9 kg' '2 tablets once daily', '30–34.9 kg' '3 tablets once daily', '35–64.9 kg' '4 tablets once daily', '65 kg and over' '5 tablets once daily'; intensive phase only; 'adults' appears only in the lead-in. Ruling: exactly 25 kg IS covered — the first row prints '25–29.9 kg' and the section says the tablet 'is not suitable for patients with a body weight below 25 kg' (vetter inference; resolves the drafter's open 'more than 25 kg' note). Band edges, Tier 1 (one publisher with WHO Table 5.7) and the letter-order inference (section 2: 'Ethambutol hydrochloride/isoniazid/pyrazinamide/rifampicin 275mg/75mg/400mg/150mg') accepted.",
+     "Vetter B round 14 (M1, R1, R2): WHO-PQ WHOPAR TB070 part 4 (Lupin, July 2022) section 4.2 matches TB090 word for word, from a second maker. Same publisher as TB090; confirms the read, not an independent source. Tier 1 (published by WHO Prequalification; product-specific information). WHO-PQ (TB090, TB070, TB068, TB085) and WHO GTB Table 5.7 count as one publisher (WHO): status stays Provisional until a second publisher agrees."
+    ],
+    "warnings": [
+     "Superseded, kept for history (vetter B round 14, M5): the text '25 to under 30 kg: no tablet entry - use the single-drug child entries' in the 'CHILD UNDER 25 kg' warning on this entry is out of date and contradicts the 25 to under 30 kg entries. 25 to under 30 kg now has tablet entries: hrze_fdc_tb_intensive_25to29kg (intensive phase) and hr_fdc_tb_continuation_25to29kg (continuation phase). The single-drug child entries stay listed on those entries as a single-drug alternative. Old text not edited (append-only round)."
+    ]
+   }
+  },
+  {
+   "id": "hrze_fdc_tb_intensive_40to54kg",
+   "append": {
+    "alternative_doses": [
+     {
+      "label": "WHO-PQ TB090 section 4.2 (adults and children over 25 kg): 4 tablets",
+      "when": "adults and children weighing more than 25 kg, initial (intensive) phase, WHO-PQ TB090 section 4.2 (applies to adults: yes, printed). Product-specific WHO-PQ text for one prequalified HRZE 75/150/400/275 tablet, not WHO handbook Table A4.1",
+      "dose_mg_per_kg": null,
+      "frequency": "once daily",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "duration": "Intensive phase: 'normally given for 2 months' (WHO-PQ TB090 section 4.2).",
+      "fixed_dose": "40 to under 55 kg: 4 HRZE 75/150/400/275 tablets once daily, intensive phase (WHO-PQ TB090 section 4.2, row '35–64.9 kg 4 tablets').",
+      "source_url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB090part4v1.pdf",
+      "quote": "WHO-PQ TB090 part 4, section 4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' '35–64.9 kg 4 tablets once daily' [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "min_age_years": null,
+      "max_age_years": null,
+      "min_weight_kg": 40,
+      "max_weight_kg": 55,
+      "covers_outside_main": false
+     }
+    ],
+    "disagreements": [
+     "40 to under 55 kg, intensive phase (include-all, drafter round 14): WHO-PQ TB090 '35–64.9 kg 4 tablets' (adults and children over 25 kg) differs from the live MSF/PIH main dose (3 tablets) and agrees with WHO Table 5.7 (4 tablets, child/adolescent table, age-gated 19.99). The WHO-PQ row is printed for adults. Both kept, neither ranked."
+    ],
+    "sources": [
+     {
+      "source": "WHO Prequalification (WHO-PQ), WHOPAR TB090 part 4, 'WHO-PQ recommended clinical and preclinical information for the health care provider', ethambutol hydrochloride/isoniazid/pyrazinamide/rifampicin 275 mg/75 mg/400 mg/150 mg film-coated tablets, date of revision March 2026, section 4.2 Posology (read twice by drafter round 14); fetch tool served a stored copy dated 2026-12-22",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB090part4v1.pdf",
+      "quote": "Section 4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' '25–29.9 kg 2 tablets once daily' '30–34.9 kg 3 tablets once daily' '35–64.9 kg 4 tablets once daily' '65 kg and over 5 tablets once daily'. 'is not suitable for patients with a body weight below 25 kg' (alternative formulations to be used). 'Initial (intensive phase) treatment with [TB090 trade name] is normally given for 2 months', generally followed by isoniazid and rifampicin (continuation phase). 4.1: 'a combination medicine for the initial treatment of tuberculosis due to Mycobacterium tuberculosis.' References: WHO consolidated guidelines Module 4 (2022), Module 5 (2022) and the related operational handbooks. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     },
+     {
+      "source": "WHO Prequalification (WHO-PQ), WHOPAR TB070 part 4 (Lupin Ltd, Mumbai), 'ethambutol hydrochloride 275 mg, isoniazid 75 mg, pyrazinamide 400 mg and rifampicin 150 mg' FDC tablets, July 2022 (section 6 updated August 2023), section 4.2 (read by vetter B round 14). Merger adaptation: vetter B recorded the URL without 'https://'; the scheme was added, host and path unchanged.",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB070part4.pdf",
+      "quote": "Section 4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' 25–29.9 kg 2; 30–34.9 kg 3; 35–64.9 kg 4; 65 kg and over 5 tablets once daily. 'not suitable for patients with a body weight below 25 kg'; 'normally given for 2 months'. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     }
+    ],
+    "field_notes": [
+     "Drafter round 14 2026-12-24: WHO-PQ TB090 part 4 section 4.2 read twice (two fetches, different prompts); both reads gave the same four rows, the same 'adults and children weighing more than 25 kg' sentence and the same under-25 kg exclusion. It is dated March 2026 and cites WHO Module 4 (2022) and Module 5 (2022): it is not WHO Annex 4 Table A4.1 (2025) and does not say which WHO table its bands come from. Added as an alternative OUTSIDE the round-14 brief (A4.1 only): the lead may strip every item labelled 'WHO-PQ'.",
+     "Drafter round 14: WHO-PQ TB090 part 4 entered as Tier 1 (WHO document). Vetters may rate it Tier 2 (it is product information for one prequalified tablet, like a manufacturer's label). WHO-PQ and the WHO M5 handbook (Table 5.7) are both WHO: treat as ONE publisher for agreement counting. Status stays Provisional.",
+     "Band edges (drafter choice, same rule as rounds 12-13): WHO-PQ prints '25–29.9', '30–34.9', '35–64.9' kg and '65 kg and over'; read as 25 to under 30, 30 to under 35, 35 to under 65 kg and 65 kg and over (a person at 29.95 kg is in the 25-29.9 row). Clipped to this entry's own band. Section 4.2 also says 'weighing more than 25 kg' while the first row starts at 25: exactly 25 kg is covered by the row, not by the sentence (noted, not resolved). A design of experiment would not help: this is a reading of printed bands, not a tuned number. Vetter B round 14 (R3/M4), inference (same publisher, same band scheme on the HR sheets): the WHO-PQ HR 75/150 sheets TB068 and TB085 print '25 to less than 30 kg', '30 to less than 35 kg', '35 to less than 65 kg', '65 kg and over', 'Less than 25 kg: An alternative formulation should be used' and 'indicated in patients weighing 25 kg or over'. That supports reading '25–29.9' as 25 to under 30 kg, and shows that exactly 25 kg is covered. A design of experiment would not help: these are printed bands.",
+     "inference (letter order): WHO-PQ 'ethambutol/isoniazid/pyrazinamide/rifampicin 275 mg/75 mg/400 mg/150 mg' is the same tablet as this entry's HRZE 75/150/400/275 and MSF/PIH's EHZR 275/75/400/150 (same mg per drug, different order).",
+     "GAP (drafter round 14): WHO Module 4 operational handbook Annex 4 Table A4.1 (adults and children) NOT read. 8 searches did not return the 2025 accessible handbook PDF on tbksp.who.int (round-13 vetter B lead), so it was not fetched (fetch rule: search-returned URLs only); tbksp.who.int/en/node/3053 re-opened: Table A4.1 is an image (A4_TableA4-1.gif), only its legend is text; NCBI Bookshelf NBK613096 rate-limited then reCAPTCHA. No A4.1 number is on this entry. Vetter B round 13's raw-text lead (HRZE and HR rows '2 3 4 / 4 5' over 25-<30, 30-<35, 35-<50, 50-<65, 65+) is consistent with WHO-PQ TB090 but was not mapped cell-to-band by anyone; not used.",
+     "Drafter round 14: append only; no live value edited. Status stays Provisional.",
+     "Vetter A round 14 (2026-12-24): WHO-PQ TB090 part 4 section 4.2 re-read in two fetches; per-cell quotes '25–29.9 kg' '2 tablets once daily', '30–34.9 kg' '3 tablets once daily', '35–64.9 kg' '4 tablets once daily', '65 kg and over' '5 tablets once daily'; intensive phase only; 'adults' appears only in the lead-in. Ruling: exactly 25 kg IS covered — the first row prints '25–29.9 kg' and the section says the tablet 'is not suitable for patients with a body weight below 25 kg' (vetter inference; resolves the drafter's open 'more than 25 kg' note). Band edges, Tier 1 (one publisher with WHO Table 5.7) and the letter-order inference (section 2: 'Ethambutol hydrochloride/isoniazid/pyrazinamide/rifampicin 275mg/75mg/400mg/150mg') accepted.",
+     "Vetter B round 14 (M1, R1, R2): WHO-PQ WHOPAR TB070 part 4 (Lupin, July 2022) section 4.2 matches TB090 word for word, from a second maker. Same publisher as TB090; confirms the read, not an independent source. Tier 1 (published by WHO Prequalification; product-specific information). WHO-PQ (TB090, TB070, TB068, TB085) and WHO GTB Table 5.7 count as one publisher (WHO): status stays Provisional until a second publisher agrees."
+    ],
+    "warnings": [
+     "Superseded, kept for history (vetter B round 14, M5): the text '25 to under 30 kg: no tablet entry - use the single-drug child entries' in the 'CHILD UNDER 25 kg' warning on this entry is out of date and contradicts the 25 to under 30 kg entries. 25 to under 30 kg now has tablet entries: hrze_fdc_tb_intensive_25to29kg (intensive phase) and hr_fdc_tb_continuation_25to29kg (continuation phase). The single-drug child entries stay listed on those entries as a single-drug alternative. Old text not edited (append-only round)."
+    ]
+   }
+  },
+  {
+   "id": "hrze_fdc_tb_intensive_55kg",
+   "append": {
+    "alternative_doses": [
+     {
+      "label": "WHO-PQ TB090 section 4.2 (adults and children over 25 kg): 5 tablets",
+      "when": "adults and children weighing more than 25 kg, initial (intensive) phase, WHO-PQ TB090 section 4.2 (applies to adults: yes, printed). Product-specific WHO-PQ text for one prequalified HRZE 75/150/400/275 tablet, not WHO handbook Table A4.1",
+      "dose_mg_per_kg": null,
+      "frequency": "once daily",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "duration": "Intensive phase: 'normally given for 2 months' (WHO-PQ TB090 section 4.2).",
+      "fixed_dose": "65 kg and over: 5 HRZE 75/150/400/275 tablets once daily, intensive phase (WHO-PQ TB090 section 4.2, row '65 kg and over 5 tablets').",
+      "source_url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB090part4v1.pdf",
+      "quote": "WHO-PQ TB090 part 4, section 4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' '65 kg and over 5 tablets once daily' [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "min_age_years": null,
+      "max_age_years": null,
+      "min_weight_kg": 65,
+      "max_weight_kg": null,
+      "covers_outside_main": false
+     }
+    ],
+    "disagreements": [
+     "65 kg and over, intensive phase (include-all, drafter round 14): WHO-PQ TB090 '65 kg and over 5 tablets' (adults and children over 25 kg) differs from the live MSF/PIH main dose (4 tablets at 55 kg and over) and agrees with WHO Table 5.7 (5 tablets, child/adolescent table, age-gated 19.99). The WHO-PQ row is printed for adults. Both kept, neither ranked."
+    ],
+    "warnings": [
+     "55 to under 65 kg: WHO-PQ TB090 '35–64.9 kg 4 tablets once daily' (adults and children over 25 kg) AGREES with the live MSF/PIH main dose (4 tablets); recorded here, not as a duplicate alternative. From 65 kg WHO-PQ prints 5 tablets (see alternatives). (drafter round 14, 2026-12-24)",
+     "Superseded, kept for history (vetter B round 14, M5): the text '25 to under 30 kg: no tablet entry - use the single-drug child entries' in the 'CHILD UNDER 25 kg' warning on this entry is out of date and contradicts the 25 to under 30 kg entries. 25 to under 30 kg now has tablet entries: hrze_fdc_tb_intensive_25to29kg (intensive phase) and hr_fdc_tb_continuation_25to29kg (continuation phase). The single-drug child entries stay listed on those entries as a single-drug alternative. Old text not edited (append-only round)."
+    ],
+    "sources": [
+     {
+      "source": "WHO Prequalification (WHO-PQ), WHOPAR TB090 part 4, 'WHO-PQ recommended clinical and preclinical information for the health care provider', ethambutol hydrochloride/isoniazid/pyrazinamide/rifampicin 275 mg/75 mg/400 mg/150 mg film-coated tablets, date of revision March 2026, section 4.2 Posology (read twice by drafter round 14); fetch tool served a stored copy dated 2026-12-22",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB090part4v1.pdf",
+      "quote": "Section 4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' '25–29.9 kg 2 tablets once daily' '30–34.9 kg 3 tablets once daily' '35–64.9 kg 4 tablets once daily' '65 kg and over 5 tablets once daily'. 'is not suitable for patients with a body weight below 25 kg' (alternative formulations to be used). 'Initial (intensive phase) treatment with [TB090 trade name] is normally given for 2 months', generally followed by isoniazid and rifampicin (continuation phase). 4.1: 'a combination medicine for the initial treatment of tuberculosis due to Mycobacterium tuberculosis.' References: WHO consolidated guidelines Module 4 (2022), Module 5 (2022) and the related operational handbooks. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     },
+     {
+      "source": "WHO Prequalification (WHO-PQ), WHOPAR TB070 part 4 (Lupin Ltd, Mumbai), 'ethambutol hydrochloride 275 mg, isoniazid 75 mg, pyrazinamide 400 mg and rifampicin 150 mg' FDC tablets, July 2022 (section 6 updated August 2023), section 4.2 (read by vetter B round 14). Merger adaptation: vetter B recorded the URL without 'https://'; the scheme was added, host and path unchanged.",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB070part4.pdf",
+      "quote": "Section 4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' 25–29.9 kg 2; 30–34.9 kg 3; 35–64.9 kg 4; 65 kg and over 5 tablets once daily. 'not suitable for patients with a body weight below 25 kg'; 'normally given for 2 months'. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     }
+    ],
+    "field_notes": [
+     "Drafter round 14 2026-12-24: WHO-PQ TB090 part 4 section 4.2 read twice (two fetches, different prompts); both reads gave the same four rows, the same 'adults and children weighing more than 25 kg' sentence and the same under-25 kg exclusion. It is dated March 2026 and cites WHO Module 4 (2022) and Module 5 (2022): it is not WHO Annex 4 Table A4.1 (2025) and does not say which WHO table its bands come from. Added as an alternative OUTSIDE the round-14 brief (A4.1 only): the lead may strip every item labelled 'WHO-PQ'.",
+     "Drafter round 14: WHO-PQ TB090 part 4 entered as Tier 1 (WHO document). Vetters may rate it Tier 2 (it is product information for one prequalified tablet, like a manufacturer's label). WHO-PQ and the WHO M5 handbook (Table 5.7) are both WHO: treat as ONE publisher for agreement counting. Status stays Provisional.",
+     "Band edges (drafter choice, same rule as rounds 12-13): WHO-PQ prints '25–29.9', '30–34.9', '35–64.9' kg and '65 kg and over'; read as 25 to under 30, 30 to under 35, 35 to under 65 kg and 65 kg and over (a person at 29.95 kg is in the 25-29.9 row). Clipped to this entry's own band. Section 4.2 also says 'weighing more than 25 kg' while the first row starts at 25: exactly 25 kg is covered by the row, not by the sentence (noted, not resolved). A design of experiment would not help: this is a reading of printed bands, not a tuned number. Vetter B round 14 (R3/M4), inference (same publisher, same band scheme on the HR sheets): the WHO-PQ HR 75/150 sheets TB068 and TB085 print '25 to less than 30 kg', '30 to less than 35 kg', '35 to less than 65 kg', '65 kg and over', 'Less than 25 kg: An alternative formulation should be used' and 'indicated in patients weighing 25 kg or over'. That supports reading '25–29.9' as 25 to under 30 kg, and shows that exactly 25 kg is covered. A design of experiment would not help: these are printed bands.",
+     "inference (letter order): WHO-PQ 'ethambutol/isoniazid/pyrazinamide/rifampicin 275 mg/75 mg/400 mg/150 mg' is the same tablet as this entry's HRZE 75/150/400/275 and MSF/PIH's EHZR 275/75/400/150 (same mg per drug, different order).",
+     "GAP (drafter round 14): WHO Module 4 operational handbook Annex 4 Table A4.1 (adults and children) NOT read. 8 searches did not return the 2025 accessible handbook PDF on tbksp.who.int (round-13 vetter B lead), so it was not fetched (fetch rule: search-returned URLs only); tbksp.who.int/en/node/3053 re-opened: Table A4.1 is an image (A4_TableA4-1.gif), only its legend is text; NCBI Bookshelf NBK613096 rate-limited then reCAPTCHA. No A4.1 number is on this entry. Vetter B round 13's raw-text lead (HRZE and HR rows '2 3 4 / 4 5' over 25-<30, 30-<35, 35-<50, 50-<65, 65+) is consistent with WHO-PQ TB090 but was not mapped cell-to-band by anyone; not used.",
+     "Drafter round 14: append only; no live value edited. Status stays Provisional.",
+     "Vetter A round 14 (2026-12-24): WHO-PQ TB090 part 4 section 4.2 re-read in two fetches; per-cell quotes '25–29.9 kg' '2 tablets once daily', '30–34.9 kg' '3 tablets once daily', '35–64.9 kg' '4 tablets once daily', '65 kg and over' '5 tablets once daily'; intensive phase only; 'adults' appears only in the lead-in. Ruling: exactly 25 kg IS covered — the first row prints '25–29.9 kg' and the section says the tablet 'is not suitable for patients with a body weight below 25 kg' (vetter inference; resolves the drafter's open 'more than 25 kg' note). Band edges, Tier 1 (one publisher with WHO Table 5.7) and the letter-order inference (section 2: 'Ethambutol hydrochloride/isoniazid/pyrazinamide/rifampicin 275mg/75mg/400mg/150mg') accepted.",
+     "Vetter B round 14 (M1, R1, R2): WHO-PQ WHOPAR TB070 part 4 (Lupin, July 2022) section 4.2 matches TB090 word for word, from a second maker. Same publisher as TB090; confirms the read, not an independent source. Tier 1 (published by WHO Prequalification; product-specific information). WHO-PQ (TB090, TB070, TB068, TB085) and WHO GTB Table 5.7 count as one publisher (WHO): status stays Provisional until a second publisher agrees."
+    ]
+   }
+  },
+  {
+   "id": "hr_fdc_tb_continuation_25to29kg",
+   "append": {
+    "field_notes": [
+     "GAP (drafter round 14): WHO Module 4 operational handbook Annex 4 Table A4.1 (adults and children) NOT read. 8 searches did not return the 2025 accessible handbook PDF on tbksp.who.int (round-13 vetter B lead), so it was not fetched (fetch rule: search-returned URLs only); tbksp.who.int/en/node/3053 re-opened: Table A4.1 is an image (A4_TableA4-1.gif), only its legend is text; NCBI Bookshelf NBK613096 rate-limited then reCAPTCHA. No A4.1 number is on this entry. Vetter B round 13's raw-text lead (HRZE and HR rows '2 3 4 / 4 5' over 25-<30, 30-<35, 35-<50, 50-<65, 65+) is consistent with WHO-PQ TB090 but was not mapped cell-to-band by anyone; not used. Continuation phase: no WHO-PQ HR 75/150 product sheet was searched or read this round (search budget used up) - GAP, next round. (drafter round 14, 2026-12-24)",
+     "Lead for the next round (vetter B round 14, M3; NOT drafted, not a dose on this entry): WHO-PQ HR 75/150 sheets TB068 (Lupin, July 2025) and TB085 (Sept 2025) print 25–<30: 2, 30–<35: 3, 35–<65: 4, ≥65: 5 tablets for 'patients weighing 25 kg or over'. Sections 4.1 and 4.2 never say adults, children or adolescents, so recording these bands as applying to adults would be an inference (no age limit printed); the lead must rule on that before drafting. This supersedes the drafter's 'no WHO-PQ HR 75/150 product sheet was searched or read' line."
+    ]
+   }
+  },
+  {
+   "id": "hr_fdc_tb_continuation_30to34kg",
+   "append": {
+    "field_notes": [
+     "GAP (drafter round 14): WHO Module 4 operational handbook Annex 4 Table A4.1 (adults and children) NOT read. 8 searches did not return the 2025 accessible handbook PDF on tbksp.who.int (round-13 vetter B lead), so it was not fetched (fetch rule: search-returned URLs only); tbksp.who.int/en/node/3053 re-opened: Table A4.1 is an image (A4_TableA4-1.gif), only its legend is text; NCBI Bookshelf NBK613096 rate-limited then reCAPTCHA. No A4.1 number is on this entry. Vetter B round 13's raw-text lead (HRZE and HR rows '2 3 4 / 4 5' over 25-<30, 30-<35, 35-<50, 50-<65, 65+) is consistent with WHO-PQ TB090 but was not mapped cell-to-band by anyone; not used. Continuation phase: no WHO-PQ HR 75/150 product sheet was searched or read this round (search budget used up) - GAP, next round. (drafter round 14, 2026-12-24)",
+     "Lead for the next round (vetter B round 14, M3; NOT drafted, not a dose on this entry): WHO-PQ HR 75/150 sheets TB068 (Lupin, July 2025) and TB085 (Sept 2025) print 25–<30: 2, 30–<35: 3, 35–<65: 4, ≥65: 5 tablets for 'patients weighing 25 kg or over'. Sections 4.1 and 4.2 never say adults, children or adolescents, so recording these bands as applying to adults would be an inference (no age limit printed); the lead must rule on that before drafting. This supersedes the drafter's 'no WHO-PQ HR 75/150 product sheet was searched or read' line."
+    ],
+    "warnings": [
+     "Superseded, kept for history (vetter B round 14, M5): the text '25 to under 30 kg: no tablet entry - use the single-drug child entries' in the 'CHILD UNDER 25 kg' warning on this entry is out of date and contradicts the 25 to under 30 kg entries. 25 to under 30 kg now has tablet entries: hrze_fdc_tb_intensive_25to29kg (intensive phase) and hr_fdc_tb_continuation_25to29kg (continuation phase). The single-drug child entries stay listed on those entries as a single-drug alternative. Old text not edited (append-only round)."
+    ]
+   }
+  },
+  {
+   "id": "hr_fdc_tb_continuation_35to54kg",
+   "append": {
+    "field_notes": [
+     "GAP (drafter round 14): WHO Module 4 operational handbook Annex 4 Table A4.1 (adults and children) NOT read. 8 searches did not return the 2025 accessible handbook PDF on tbksp.who.int (round-13 vetter B lead), so it was not fetched (fetch rule: search-returned URLs only); tbksp.who.int/en/node/3053 re-opened: Table A4.1 is an image (A4_TableA4-1.gif), only its legend is text; NCBI Bookshelf NBK613096 rate-limited then reCAPTCHA. No A4.1 number is on this entry. Vetter B round 13's raw-text lead (HRZE and HR rows '2 3 4 / 4 5' over 25-<30, 30-<35, 35-<50, 50-<65, 65+) is consistent with WHO-PQ TB090 but was not mapped cell-to-band by anyone; not used. Continuation phase: no WHO-PQ HR 75/150 product sheet was searched or read this round (search budget used up) - GAP, next round. (drafter round 14, 2026-12-24)",
+     "Lead for the next round (vetter B round 14, M3; NOT drafted, not a dose on this entry): WHO-PQ HR 75/150 sheets TB068 (Lupin, July 2025) and TB085 (Sept 2025) print 25–<30: 2, 30–<35: 3, 35–<65: 4, ≥65: 5 tablets for 'patients weighing 25 kg or over'. Sections 4.1 and 4.2 never say adults, children or adolescents, so recording these bands as applying to adults would be an inference (no age limit printed); the lead must rule on that before drafting. This supersedes the drafter's 'no WHO-PQ HR 75/150 product sheet was searched or read' line."
+    ],
+    "warnings": [
+     "Superseded, kept for history (vetter B round 14, M5): the text '25 to under 30 kg: no tablet entry - use the single-drug child entries' in the 'CHILD UNDER 25 kg' warning on this entry is out of date and contradicts the 25 to under 30 kg entries. 25 to under 30 kg now has tablet entries: hrze_fdc_tb_intensive_25to29kg (intensive phase) and hr_fdc_tb_continuation_25to29kg (continuation phase). The single-drug child entries stay listed on those entries as a single-drug alternative. Old text not edited (append-only round)."
+    ]
+   }
+  },
+  {
+   "id": "hr_fdc_tb_continuation_55kg",
+   "append": {
+    "field_notes": [
+     "GAP (drafter round 14): WHO Module 4 operational handbook Annex 4 Table A4.1 (adults and children) NOT read. 8 searches did not return the 2025 accessible handbook PDF on tbksp.who.int (round-13 vetter B lead), so it was not fetched (fetch rule: search-returned URLs only); tbksp.who.int/en/node/3053 re-opened: Table A4.1 is an image (A4_TableA4-1.gif), only its legend is text; NCBI Bookshelf NBK613096 rate-limited then reCAPTCHA. No A4.1 number is on this entry. Vetter B round 13's raw-text lead (HRZE and HR rows '2 3 4 / 4 5' over 25-<30, 30-<35, 35-<50, 50-<65, 65+) is consistent with WHO-PQ TB090 but was not mapped cell-to-band by anyone; not used. Continuation phase: no WHO-PQ HR 75/150 product sheet was searched or read this round (search budget used up) - GAP, next round. (drafter round 14, 2026-12-24)",
+     "Lead for the next round (vetter B round 14, M3; NOT drafted, not a dose on this entry): WHO-PQ HR 75/150 sheets TB068 (Lupin, July 2025) and TB085 (Sept 2025) print 25–<30: 2, 30–<35: 3, 35–<65: 4, ≥65: 5 tablets for 'patients weighing 25 kg or over'. Sections 4.1 and 4.2 never say adults, children or adolescents, so recording these bands as applying to adults would be an inference (no age limit printed); the lead must rule on that before drafting. This supersedes the drafter's 'no WHO-PQ HR 75/150 product sheet was searched or read' line."
+    ],
+    "warnings": [
+     "Superseded, kept for history (vetter B round 14, M5): the text '25 to under 30 kg: no tablet entry - use the single-drug child entries' in the 'CHILD UNDER 25 kg' warning on this entry is out of date and contradicts the 25 to under 30 kg entries. 25 to under 30 kg now has tablet entries: hrze_fdc_tb_intensive_25to29kg (intensive phase) and hr_fdc_tb_continuation_25to29kg (continuation phase). The single-drug child entries stay listed on those entries as a single-drug alternative. Old text not edited (append-only round)."
+    ]
+   }
+  }
+ ]
+}

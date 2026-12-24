@@ -420,3 +420,53 @@ def test_first_call_takes_entry_whose_alternative_covers():
         assert "No vetted dose covers this person" in r["error"] and "checked_entries" in r, r
     finally:
         cs.load_table = real
+
+
+# ---------------------------------------------------------------- round 14 regression (LIVE table)
+# These read the real tools/data/drug_doses.json (not the fake test data) because they pin the merged
+# round-14 WHO-PQ TB090 alternatives on the adult TB tablet entries (merge 2026-12-24, vetters A and B).
+LIVE_TABLE = os.path.join(os.path.dirname(HERE), "data", "drug_doses.json")
+HRZE_GENERIC = ("HRZE fixed-dose combination", "tuberculosis intensive phase fixed-dose combination")
+
+
+def _live_hrze(age, weight):
+    real = cs.load_table
+    live = real(LIVE_TABLE)
+    cs.load_table = lambda path=None: live
+    try:
+        return drug_dose(HRZE_GENERIC[0], age, weight, indication=HRZE_GENERIC[1])
+    finally:
+        cs.load_table = real
+
+
+def _pq(r):
+    return [d for d in r.get("other_doses", []) if d["label"].startswith("WHO-PQ TB090")]
+
+
+def test_r14_adult_27kg_gets_two_covering_doses():
+    for age in (20, 40):
+        r = _live_hrze(age, 27)
+        assert r["id"] == "hrze_fdc_tb_intensive_25to29kg", r
+        assert "error" not in r and "use_instead" not in r, r
+        assert "above age 19.99" in r["main_dose_withheld"], r
+        labels = [d["label"] for d in r["doses"]]
+        assert len(labels) == 2, labels
+        assert labels[0].startswith("MSF/PIH Appendix 13") and labels[1].startswith("WHO-PQ TB090"), labels
+
+
+def test_r14_age40_32kg_who_pq_applies():
+    r = _live_hrze(40, 32)
+    assert r["id"] == "hrze_fdc_tb_intensive_30to34kg" and "fixed_dose" in r, r
+    pq = _pq(r)
+    assert len(pq) == 1 and pq[0]["applies"] is True, pq
+
+
+def test_r14_age40_60kg_not_applying_65kg_applying():
+    r = _live_hrze(40, 60)
+    assert r["id"] == "hrze_fdc_tb_intensive_55kg", r
+    pq = _pq(r)
+    assert len(pq) == 1 and pq[0]["applies"] is False, pq  # 55-<65 kg: WHO-PQ 4 = MSF/PIH 4, recorded as a warning
+    r = _live_hrze(40, 65)
+    assert r["id"] == "hrze_fdc_tb_intensive_55kg", r
+    pq = _pq(r)
+    assert len(pq) == 1 and pq[0]["applies"] is True, pq

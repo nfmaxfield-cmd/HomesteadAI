@@ -20,6 +20,11 @@ Patch format = round 13 (hardened apply_patch B1-B5, copied verbatim): this roun
   python3 round14_build.py --validate-only  # validate the existing round14_live_patch.json only (writes nothing)
 
 Two independent vetters must check round 14 before any merge (CLAUDE.md, Vetting).
+
+Merge fixes (vetter B round 14, applied by the merger 2026-12-24): B6 the append-only guard is inside check()
+(shape_errors), so any set/set_items is refused wherever check() is called; B7 a patch item may hold only 'id'
+and 'append'; B8 under --validate-only a stored patch that differs from the built PATCH is an error (exit 1).
+After the merge, set ROUND14_BASE=../drug_doses.before_14merge.json to re-validate the drafted state.
 """
 import json, os, sys, copy, tempfile, subprocess, hashlib
 
@@ -301,9 +306,41 @@ def declared(patch):
     return s
 
 
+ALLOWED_PATCH_KEYS = {"id", "append"}  # merge fix B7 (vetter B round 14): round 14 is append-only
+
+
+def shape_errors(patch):
+    """Merge fixes B6/B7 (vetter B round 14): every patch item may hold only 'id' and 'append' (so 'set',
+    'set_expect', 'set_items', 'archive_and_remove', 'remove' and typos such as 'apend' are all refused),
+    'append' must be a dict of lists, and nothing may be declared as a live change. Checked inside check(),
+    so the guard holds wherever check() is called (build script, merge script, tests)."""
+    errs = []
+    if not isinstance(patch, dict) or not isinstance(patch.get("patches"), list):
+        return ["patch has no 'patches' list"]
+    for n, p in enumerate(patch["patches"]):
+        if not isinstance(p, dict) or not isinstance(p.get("id"), str):
+            errs.append("patch %d: not a dict with a string id" % n); continue
+        bad = sorted(set(p) - ALLOWED_PATCH_KEYS)
+        if bad:
+            errs.append("%s: round 14 is append-only; keys not allowed: %s" % (p["id"], bad))
+        ap = p.get("append")
+        if not isinstance(ap, dict) or not ap or any(not isinstance(v, list) for v in ap.values()):
+            errs.append("%s: 'append' must be a non-empty dict of lists" % p["id"])
+    try:
+        dec = declared(patch)
+    except Exception as ex:  # malformed set_items: still refused
+        dec = {("?", "malformed set_items: %r" % ex)}
+    if dec:
+        errs.append("round 14 is append-only but declares set/set_items: %s" % sorted(dec))
+    return errs
+
+
 def check(live_t, patch):
     sys.path.insert(0, TOOLS)
     from homestead_tools.test_structure import validate
+    errs = shape_errors(patch)  # B6/B7: refuse before anything is applied
+    if errs:
+        return errs, None, []
     tmp, errs = apply_patch(live_t, patch)
     if tmp is None:  # B5: never validate, diff or use a partly applied copy
         return errs, None, []
@@ -369,17 +406,17 @@ def smoke(tmp):
 
 if __name__ == "__main__":
     h0 = hashlib.sha256(open(LIVE_PATH, "rb").read()).hexdigest()
+    pre = []
     if "--validate-only" in sys.argv:
         patch = json.load(open(OUT_PATH, encoding="utf-8"))
-        if json.dumps(patch, sort_keys=True) != json.dumps(PATCH, sort_keys=True):
-            print("NOTE: stored round14_live_patch.json differs from the PATCH this script builds")
+        if json.dumps(patch, sort_keys=True) != json.dumps(PATCH, sort_keys=True):  # merge fix B8: an error
+            pre.append("stored round14_live_patch.json differs from the PATCH this script builds")
     else:
         patch = PATCH
         json.dump(PATCH, open(OUT_PATH, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
         print("wrote", OUT_PATH)
-    errs, tmp, changes = check(LIVE, patch)
-    if declared(patch):
-        errs.append("round 14 is append-only but declares set/set_items: %s" % sorted(declared(patch)))
+    errs, tmp, changes = check(LIVE, patch)  # B6/B7 guard now inside check()
+    errs = pre + errs
     print("%d patches; validate() on live+round14 temp copy: %s" % (len(patch["patches"]), "no errors" if not errs else "%d errors" % len(errs)))
     for m in errs:
         print("  ", m)
