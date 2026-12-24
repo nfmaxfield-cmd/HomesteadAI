@@ -264,3 +264,4 @@ R7 counts: 13 human medicine/use needs (5 drafting in round 5), 1 veterinary gro
 - owner rule pending: how cream/ointment amounts appear on cards (mupirocin, miconazole, clotrimazole, hydrocortisone, permethrin entries exist) — cards: H534
 - pyelonephritis in pregnancy: total course length after IV, and suppressive therapy (cephalexin or nitrofurantoin) through pregnancy to 4-6 weeks after birth (Merck Professional UTI in Pregnancy, opened 2026-12-24) — cards: H467
 - varicella-zoster immune globulin after chickenpox exposure in a non-immune pregnant woman: product, dose and time window (Mayo Clinic FAQ opened 2026-12-24 gives a window, no dose) — cards: H467
+- zinc for child diarrhoea: course length differs, WHO fact sheet 10-14 days vs MSF Acute diarrhoea a different length (both opened 2026-12-24); check zinc_oral_diarrhoea_child duration field carries both — cards: H536
