@@ -25,6 +25,9 @@ ALT_REQUIRED = [
     "max_daily_mg_per_kg", "duration", "fixed_dose", "source_url", "quote",
     "min_age_years", "max_age_years", "min_weight_kg", "max_weight_kg", "covers_outside_main",
 ]
+# Optional keys (round 21 merge): allowed, type-checked, and documented in the table's field_notes when used.
+OPTIONAL = ["max_age_exclusive"]            # entries and alternatives
+ALT_OPTIONAL = ["max_age_exclusive", "lead_if_any_word"]   # alternatives only: lead_if_any_word
 SOURCE_REQUIRED = ["source", "url", "quote", "tier", "date"]
 STATUSES = {"Verified", "Provisional", "Unverified"}
 NUMERIC = ["max_single_dose_mg", "max_daily_mg", "max_daily_mg_per_kg", "min_age_years",
@@ -60,6 +63,17 @@ def _check_mgkg(v, where, errs):
         errs.append("%s: dose_mg_per_kg must be [low, high] or null" % where)
     elif v[0] > v[1] or v[0] <= 0:
         errs.append("%s: dose_mg_per_kg low must be >0 and <= high" % where)
+
+
+def _check_optional(spec, where, errs, fn):
+    """max_age_exclusive (round 21 merge): only ever true, only where max_age_years is set, documented."""
+    if "max_age_exclusive" in spec:
+        if spec["max_age_exclusive"] is not True:
+            errs.append("%s: max_age_exclusive may only be true" % where)
+        if spec.get("max_age_years") is None:
+            errs.append("%s: max_age_exclusive needs max_age_years" % where)
+        if "max_age_exclusive" not in fn:
+            errs.append("field_notes does not document max_age_exclusive")
 
 
 def validate(table, allow_test=False):
@@ -141,6 +155,17 @@ def validate(table, allow_test=False):
                 errs.append("%s: needs dose_mg_per_kg or fixed_dose" % aw)
             if not isinstance(a.get("covers_outside_main"), bool):
                 errs.append("%s: covers_outside_main must be true/false" % aw)
+            _check_optional(a, aw, errs, fn)
+            if "lead_if_any_word" in a:
+                lw = a["lead_if_any_word"]
+                if not (isinstance(lw, list) and lw and all(isinstance(w, str) and re.fullmatch(r"[a-z0-9]+", w)
+                                                            for w in lw)):
+                    errs.append("%s: lead_if_any_word must be a non-empty list of lower-case whole words" % aw)
+                if "lead_if_any_word" not in fn:
+                    errs.append("field_notes does not document lead_if_any_word")
+        _check_optional(e, where, errs, fn)
+        if "lead_if_any_word" in e:
+            errs.append("%s: lead_if_any_word is for alternatives only" % where)
         # controlled substances
         names = " | ".join([str(e.get("name", ""))] + [str(x) for x in e.get("alternative_names") or []]).lower()
         for c in CONTROLLED:
@@ -185,6 +210,20 @@ def test_validator_catches_problems():
     assert errs_for(name="diazepam", route="oral")
     assert not errs_for(name="diazepam", route="rectal", indication="seizure lasting over 5 minutes")
     assert validate(bad, allow_test=False)  # TEST id refused in real file
+    # optional keys (round 21 merge)
+    fn2 = dict(t["field_notes"], max_age_exclusive="x", lead_if_any_word="x")
+    bad["field_notes"] = fn2
+    assert errs_for(max_age_years=0.5, max_age_exclusive=True) == []
+    assert errs_for(max_age_years=0.5, max_age_exclusive=False)
+    assert errs_for(max_age_years=None, max_age_exclusive=True)
+    alt = dict(e["alternative_doses"][0]) if e.get("alternative_doses") else None
+    if alt is not None:
+        assert errs_for(alternative_doses=[dict(alt, lead_if_any_word=["efavirenz"])]) == []
+        assert errs_for(alternative_doses=[dict(alt, lead_if_any_word=["Enzyme inducers"])])
+        assert errs_for(alternative_doses=[dict(alt, lead_if_any_word=[])])
+    assert errs_for(lead_if_any_word=["x"])
+    bad["field_notes"] = t["field_notes"]
+    assert errs_for(max_age_years=0.5, max_age_exclusive=True)   # undocumented
     x = dict(e); del x["warnings"]; bad["entries"] = [x]
     assert validate(bad, allow_test=True)
     bad["entries"] = [e, dict(e)]

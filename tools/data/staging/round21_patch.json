@@ -3,138 +3,9 @@
   "date": "2026-12-24",
   "base_sha256": "486ebb95473667fc5d84e2b3af5b86d09657aeede701a874d21576517b57ccb9",
   "base_calc_sha256": "88c3136f156d7a212eb4f3a3699e2f60a2029d228cda68dd68e34e912e02c327",
+  "base_server_sha256": "439dd9eb647a2616d70536ddb1832db2c7ae84df405ab93ae974253f19c6d0cd",
   "web": "none",
   "sets": [
-    {
-      "sid": "a1",
-      "id": "zinc_oral_diarrhoea_child",
-      "path": [
-        "alternative_doses",
-        0,
-        "max_age_years"
-      ],
-      "before": 0.5,
-      "after": 0.499,
-      "why": "WHO/UNICEF 'infants under six months' encoded as under 6 months (0.499), so at exactly 0.5 y only the 20 mg main dose and the MSF 20 mg line apply; arithmetic encoding, not a printed figure",
-      "quotes": [
-        {
-          "file": "MED_VET_20b_B.md",
-          "item": "O2",
-          "quote": "At exactly 0.5 years, both 10 mg alternatives (WHO and MSF) show applies=True next to the 20 mg main dose, because the alternatives' max_age 0.5 includes 0.5. The live WHO alternative already does this."
-        },
-        {
-          "file": "MED_MERGE_20b.md",
-          "item": "Zinc",
-          "quote": "the MSF under-6-month line ends at 0.499 (arithmetic encoding of \"under 6 months\", the library convention as on vitamin_a_measles_under6m). The MSF 20 mg line starts at 0.5."
-        },
-        {
-          "file": "MED_MERGE_20b.md",
-          "item": "Open (lead)",
-          "quote": "The live WHO zinc under-6-month alternative and the live oxytocin PPH entries still have max age 0.5 / no min age. These are live values, and this round was append-only."
-        }
-      ],
-      "copied_from": [
-        [
-          "vitamin_a_measles_under6m",
-          [
-            "max_age_years"
-          ]
-        ],
-        [
-          "zinc_oral_diarrhoea_child",
-          [
-            "alternative_doses",
-            3,
-            "max_age_years"
-          ]
-        ]
-      ],
-      "chosen": null
-    },
-    {
-      "sid": "b1",
-      "id": "oxytocin_pph_prevention",
-      "path": [
-        "min_age_years"
-      ],
-      "before": null,
-      "after": 12,
-      "why": "pregnant=True alone let any age through; under 12 is now refused",
-      "quotes": [
-        {
-          "file": "MED_VET_20b_B.md",
-          "item": "O1",
-          "quote": "The new pregnancy_only entries have no minimum age. pregnant=True at age 5 returns the twin oxytocin entry, and at 0.5 years returns VariZIG; the live oxytocin entries behave the same."
-        },
-        {
-          "file": "MED_VET_20b_B.md",
-          "item": "O1",
-          "quote": "If wanted, use the library convention of min_age 12 (from cefalexin_cystitis_pregnancy), labelled as chosen."
-        },
-        {
-          "file": "MED_VET_20b_A.md",
-          "item": "C5",
-          "quote": "The warning adds no dose and no limit. It only narrows when to give the drug, so the Verified dose basis is unchanged."
-        }
-      ],
-      "copied_from": [
-        [
-          "oxytocin_labour_second_twin",
-          [
-            "min_age_years"
-          ]
-        ],
-        [
-          "cefalexin_cystitis_pregnancy",
-          [
-            "min_age_years"
-          ]
-        ]
-      ],
-      "chosen": "CHOSEN (library convention for pregnancy entries); no source prints an age"
-    },
-    {
-      "sid": "b2",
-      "id": "oxytocin_pph_treatment",
-      "path": [
-        "min_age_years"
-      ],
-      "before": null,
-      "after": 12,
-      "why": "pregnant=True alone let any age through; under 12 is now refused",
-      "quotes": [
-        {
-          "file": "MED_VET_20b_B.md",
-          "item": "O1",
-          "quote": "The new pregnancy_only entries have no minimum age. pregnant=True at age 5 returns the twin oxytocin entry, and at 0.5 years returns VariZIG; the live oxytocin entries behave the same."
-        },
-        {
-          "file": "MED_VET_20b_B.md",
-          "item": "O1",
-          "quote": "If wanted, use the library convention of min_age 12 (from cefalexin_cystitis_pregnancy), labelled as chosen."
-        },
-        {
-          "file": "MED_VET_20b_A.md",
-          "item": "C5",
-          "quote": "The warning adds no dose and no limit. It only narrows when to give the drug, so the Verified dose basis is unchanged."
-        }
-      ],
-      "copied_from": [
-        [
-          "oxytocin_labour_second_twin",
-          [
-            "min_age_years"
-          ]
-        ],
-        [
-          "cefalexin_cystitis_pregnancy",
-          [
-            "min_age_years"
-          ]
-        ]
-      ],
-      "chosen": "CHOSEN (library convention for pregnancy entries); no source prints an age"
-    },
     {
       "sid": "c1",
       "id": "benzylpenicillin_wound_prophylaxis_adult",
@@ -180,6 +51,11 @@
           "file": "MED_VET_20b_B.md",
           "item": "O5",
           "quote": "\"metronidazole\" + \"prophylaxis\" with no wound named returns the wound 1500 mg IV entry for an adult. The risk is low because the indication names the wound; lead decides whether to require \"wound\"."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "4",
+          "quote": "c1/c2 can merge as drafted."
         }
       ],
       "copied_from": [
@@ -237,6 +113,11 @@
           "file": "MED_VET_20b_B.md",
           "item": "O5",
           "quote": "\"metronidazole\" + \"prophylaxis\" with no wound named returns the wound 1500 mg IV entry for an adult. The risk is low because the indication names the wound; lead decides whether to require \"wound\"."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "4",
+          "quote": "c1/c2 can merge as drafted."
         }
       ],
       "copied_from": [
@@ -256,8 +137,8 @@
         "indication"
       ],
       "before": "emergency contraception after unprotected sex: woman 16 and over",
-      "after": "emergency contraception after unprotected sex or rape for a woman 16 and over (including a repeat or another dose if she vomits or vomited or is vomiting within hours of the tablet and a double dose if she is taking enzyme-inducing drugs or medicines or medication such as rifampicin rifabutin efavirenz nevirapine lopinavir ritonavir phenobarbital phenytoin carbamazepine griseofulvin): woman 16 and over",
-      "why": "main use (before the ':') carries the re-dose and double-dose words so those calls match this entry; the old main use is kept as the prefix (old calls still match by substring)",
+      "after": "emergency contraception after unprotected sex or rape for a woman 16 and over (including a repeat or another dose if she vomits or vomited or is vomiting or threw up within hours of the tablet and a double dose if she is taking enzyme-inducing drugs or enzyme inducers or medicines or medication such as rifampicin or rifampin rifabutin efavirenz nevirapine lopinavir ritonavir phenobarbital phenytoin carbamazepine griseofulvin): woman 16 and over",
+      "why": "main use (before the ':') carries the re-dose and double-dose words so those calls match this entry; the old main use is kept as the prefix (old calls still match by substring). Merger: + 'or threw up' (merger adaptation), 'or enzyme inducers' (vetter B O4) and 'or rifampin' (Plan B line)",
       "quotes": [
         {
           "file": "MED_VET_20a_B.md",
@@ -268,10 +149,392 @@
           "file": "MED_MERGE_20a.md",
           "item": "ruling 12",
           "quote": "The keywords can only be fixed by changing the live entry's main use, which needs a `set`, and round 20a is append-only (the build guard refuses `set`)."
+        },
+        {
+          "file": "MED_VET_21_B.md",
+          "item": "O4",
+          "quote": "Add \"or enzyme inducers\" to the d1 indication. \"inducers\" is already in the entry's WHO SmPC warning line, and it adds no digit."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "O4",
+          "quote": "\"threw up\" and \"sick\" still miss the re-dose route. Adding synonyms is a mechanics choice and would be labelled a writer adaptation."
         }
       ],
       "copied_from": [],
       "chosen": null
+    },
+    {
+      "sid": "l1",
+      "id": "levonorgestrel_emergency_contraception",
+      "path": [
+        "alternative_doses",
+        0,
+        "lead_if_any_word"
+      ],
+      "before": "<absent>",
+      "after": [
+        "inducer",
+        "inducers",
+        "inducing",
+        "rifampicin",
+        "rifampin",
+        "rifabutin",
+        "efavirenz",
+        "nevirapine",
+        "lopinavir",
+        "ritonavir",
+        "phenobarbital",
+        "phenytoin",
+        "carbamazepine",
+        "griseofulvin"
+      ],
+      "why": "the 3 mg double dose leads the reply when the call names an enzyme inducer (lead ruling 5); words from the alternative's own MSF list, 'rifampin' from the entry's Plan B line, and the inducer words",
+      "quotes": [
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "R4",
+          "quote": "(b) Code, later: an alternative field `lead_if_any_word` (the MSF list words plus \"enzyme\"), which puts that alternative first as `lead_dose` when the indication names one of them."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "3",
+          "quote": "For that situation, two Tier 1/2 sources give 3 mg and **no source gives 1.5 mg**"
+        }
+      ],
+      "copied_from": [],
+      "chosen": null
+    },
+    {
+      "sid": "x1",
+      "id": "zinc_oral_diarrhoea_child",
+      "path": [
+        "alternative_doses",
+        0,
+        "max_age_exclusive"
+      ],
+      "before": "<absent>",
+      "after": true,
+      "why": "WHO/UNICEF 'infants under six months': printed 'under X' limit read as printed (max_age_exclusive): age X and over is not covered, and the next band starts at X (no gap, no overlap); max stays 0.5",
+      "quotes": [
+        {
+          "file": "MED_VET_21_B.md",
+          "item": "O1",
+          "quote": "Tested table edits: zinc WHO line 0.5 + flag (set a1 dropped), zinc MSF under-6-months line 0.499→0.5 + flag, vitamin_a_measles_under6m 0.499→0.5 + flag."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "O3",
+          "quote": "Zinc MSF alt3, vitamin_a_measles_under6m, vitamin_a_routine_under6m, vitamin_d_prevention_infant and levothyroxine_3to6m go 0.499→0.5 + flag."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "O3",
+          "quote": "levothyroxine_0to3m and vitamin_d_rickets_under3m go to 0.25 + flag."
+        }
+      ],
+      "copied_from": [],
+      "chosen": null
+    },
+    {
+      "sid": "x2",
+      "id": "zinc_oral_diarrhoea_child",
+      "path": [
+        "alternative_doses",
+        3,
+        "max_age_years"
+      ],
+      "before": 0.499,
+      "after": 0.5,
+      "why": "MSF 'under 6 months': 0.499 was the old encoding; 0.5 with the flag (x3)",
+      "quotes": [
+        {
+          "file": "MED_VET_21_B.md",
+          "item": "O1",
+          "quote": "Tested table edits: zinc WHO line 0.5 + flag (set a1 dropped), zinc MSF under-6-months line 0.499→0.5 + flag, vitamin_a_measles_under6m 0.499→0.5 + flag."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "O3",
+          "quote": "Zinc MSF alt3, vitamin_a_measles_under6m, vitamin_a_routine_under6m, vitamin_d_prevention_infant and levothyroxine_3to6m go 0.499→0.5 + flag."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "O3",
+          "quote": "levothyroxine_0to3m and vitamin_d_rickets_under3m go to 0.25 + flag."
+        }
+      ],
+      "copied_from": [
+        [
+          "zinc_oral_diarrhoea_child",
+          [
+            "alternative_doses",
+            2,
+            "min_age_years"
+          ]
+        ]
+      ],
+      "chosen": null
+    },
+    {
+      "sid": "x3",
+      "id": "zinc_oral_diarrhoea_child",
+      "path": [
+        "alternative_doses",
+        3,
+        "max_age_exclusive"
+      ],
+      "before": "<absent>",
+      "after": true,
+      "why": "printed 'under X' limit read as printed (max_age_exclusive): age X and over is not covered, and the next band starts at X (no gap, no overlap)",
+      "quotes": [
+        {
+          "file": "MED_VET_21_B.md",
+          "item": "O1",
+          "quote": "Tested table edits: zinc WHO line 0.5 + flag (set a1 dropped), zinc MSF under-6-months line 0.499→0.5 + flag, vitamin_a_measles_under6m 0.499→0.5 + flag."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "O3",
+          "quote": "Zinc MSF alt3, vitamin_a_measles_under6m, vitamin_a_routine_under6m, vitamin_d_prevention_infant and levothyroxine_3to6m go 0.499→0.5 + flag."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "O3",
+          "quote": "levothyroxine_0to3m and vitamin_d_rickets_under3m go to 0.25 + flag."
+        }
+      ],
+      "copied_from": [],
+      "chosen": null
+    },
+    {
+      "sid": "x4",
+      "id": "vitamin_a_measles_under6m",
+      "path": [
+        "max_age_years"
+      ],
+      "before": 0.499,
+      "after": 0.5,
+      "why": "MSF 'under 6 months' / '< 6 months': 0.499 was the old encoding; 0.5 with the flag (x5)",
+      "quotes": [
+        {
+          "file": "MED_VET_21_B.md",
+          "item": "O1",
+          "quote": "Tested table edits: zinc WHO line 0.5 + flag (set a1 dropped), zinc MSF under-6-months line 0.499→0.5 + flag, vitamin_a_measles_under6m 0.499→0.5 + flag."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "O3",
+          "quote": "Zinc MSF alt3, vitamin_a_measles_under6m, vitamin_a_routine_under6m, vitamin_d_prevention_infant and levothyroxine_3to6m go 0.499→0.5 + flag."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "O3",
+          "quote": "levothyroxine_0to3m and vitamin_d_rickets_under3m go to 0.25 + flag."
+        }
+      ],
+      "copied_from": [
+        [
+          "vitamin_a_measles_6to11m",
+          [
+            "min_age_years"
+          ]
+        ]
+      ],
+      "chosen": null
+    },
+    {
+      "sid": "x5",
+      "id": "vitamin_a_measles_under6m",
+      "path": [
+        "max_age_exclusive"
+      ],
+      "before": "<absent>",
+      "after": true,
+      "why": "printed 'under X' limit read as printed (max_age_exclusive): age X and over is not covered, and the next band starts at X (no gap, no overlap)",
+      "quotes": [
+        {
+          "file": "MED_VET_21_B.md",
+          "item": "O1",
+          "quote": "Tested table edits: zinc WHO line 0.5 + flag (set a1 dropped), zinc MSF under-6-months line 0.499→0.5 + flag, vitamin_a_measles_under6m 0.499→0.5 + flag."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "O3",
+          "quote": "Zinc MSF alt3, vitamin_a_measles_under6m, vitamin_a_routine_under6m, vitamin_d_prevention_infant and levothyroxine_3to6m go 0.499→0.5 + flag."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "O3",
+          "quote": "levothyroxine_0to3m and vitamin_d_rickets_under3m go to 0.25 + flag."
+        }
+      ],
+      "copied_from": [],
+      "chosen": null
+    },
+    {
+      "sid": "x6",
+      "id": "vitamin_a_routine_under6m",
+      "path": [
+        "max_age_years"
+      ],
+      "before": 0.499,
+      "after": 0.5,
+      "why": "MSF 'Child under 6 months': 0.499 was the old encoding; 0.5 with the flag (x7)",
+      "quotes": [
+        {
+          "file": "MED_VET_21_B.md",
+          "item": "O1",
+          "quote": "Tested table edits: zinc WHO line 0.5 + flag (set a1 dropped), zinc MSF under-6-months line 0.499→0.5 + flag, vitamin_a_measles_under6m 0.499→0.5 + flag."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "O3",
+          "quote": "Zinc MSF alt3, vitamin_a_measles_under6m, vitamin_a_routine_under6m, vitamin_d_prevention_infant and levothyroxine_3to6m go 0.499→0.5 + flag."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "O3",
+          "quote": "levothyroxine_0to3m and vitamin_d_rickets_under3m go to 0.25 + flag."
+        }
+      ],
+      "copied_from": [
+        [
+          "vitamin_a_routine_6to11m",
+          [
+            "min_age_years"
+          ]
+        ]
+      ],
+      "chosen": null
+    },
+    {
+      "sid": "x7",
+      "id": "vitamin_a_routine_under6m",
+      "path": [
+        "max_age_exclusive"
+      ],
+      "before": "<absent>",
+      "after": true,
+      "why": "printed 'under X' limit read as printed (max_age_exclusive): age X and over is not covered, and the next band starts at X (no gap, no overlap)",
+      "quotes": [
+        {
+          "file": "MED_VET_21_B.md",
+          "item": "O1",
+          "quote": "Tested table edits: zinc WHO line 0.5 + flag (set a1 dropped), zinc MSF under-6-months line 0.499→0.5 + flag, vitamin_a_measles_under6m 0.499→0.5 + flag."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "O3",
+          "quote": "Zinc MSF alt3, vitamin_a_measles_under6m, vitamin_a_routine_under6m, vitamin_d_prevention_infant and levothyroxine_3to6m go 0.499→0.5 + flag."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "O3",
+          "quote": "levothyroxine_0to3m and vitamin_d_rickets_under3m go to 0.25 + flag."
+        }
+      ],
+      "copied_from": [],
+      "chosen": null
+    },
+    {
+      "sid": "x8",
+      "id": "vitamin_d_rickets_under3m",
+      "path": [
+        "max_age_years"
+      ],
+      "before": 0.2499,
+      "after": 0.25,
+      "why": "MSF 'Treatment: <3 months' (next band '3 to <12 months'): 0.2499 was the old encoding; 0.25 with the flag (x9)",
+      "quotes": [
+        {
+          "file": "MED_VET_21_B.md",
+          "item": "O1",
+          "quote": "Tested table edits: zinc WHO line 0.5 + flag (set a1 dropped), zinc MSF under-6-months line 0.499→0.5 + flag, vitamin_a_measles_under6m 0.499→0.5 + flag."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "O3",
+          "quote": "Zinc MSF alt3, vitamin_a_measles_under6m, vitamin_a_routine_under6m, vitamin_d_prevention_infant and levothyroxine_3to6m go 0.499→0.5 + flag."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "O3",
+          "quote": "levothyroxine_0to3m and vitamin_d_rickets_under3m go to 0.25 + flag."
+        }
+      ],
+      "copied_from": [
+        [
+          "vitamin_d_rickets_3to11m",
+          [
+            "min_age_years"
+          ]
+        ]
+      ],
+      "chosen": null
+    },
+    {
+      "sid": "x9",
+      "id": "vitamin_d_rickets_under3m",
+      "path": [
+        "max_age_exclusive"
+      ],
+      "before": "<absent>",
+      "after": true,
+      "why": "printed 'under X' limit read as printed (max_age_exclusive): age X and over is not covered, and the next band starts at X (no gap, no overlap)",
+      "quotes": [
+        {
+          "file": "MED_VET_21_B.md",
+          "item": "O1",
+          "quote": "Tested table edits: zinc WHO line 0.5 + flag (set a1 dropped), zinc MSF under-6-months line 0.499→0.5 + flag, vitamin_a_measles_under6m 0.499→0.5 + flag."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "O3",
+          "quote": "Zinc MSF alt3, vitamin_a_measles_under6m, vitamin_a_routine_under6m, vitamin_d_prevention_infant and levothyroxine_3to6m go 0.499→0.5 + flag."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "O3",
+          "quote": "levothyroxine_0to3m and vitamin_d_rickets_under3m go to 0.25 + flag."
+        }
+      ],
+      "copied_from": [],
+      "chosen": null
+    }
+  ],
+  "dropped": [
+    {
+      "sid": "a1",
+      "id": "zinc_oral_diarrhoea_child",
+      "path": [
+        "alternative_doses",
+        0,
+        "max_age_years"
+      ],
+      "before": 0.5,
+      "after": 0.499,
+      "ruling": "lead ruling 3 (vetter A R2, vetter B R3): it moved the overlap at 0.5 into a refusal gap from 0.499 to 0.5; replaced by max_age_exclusive (x1)"
+    },
+    {
+      "sid": "b1",
+      "id": "oxytocin_pph_prevention",
+      "path": [
+        "min_age_years"
+      ],
+      "before": null,
+      "after": 12,
+      "ruling": "lead ruling 2 (vetter A R1): no hard refusal of a life-saving drug on a chosen age alone"
+    },
+    {
+      "sid": "b2",
+      "id": "oxytocin_pph_treatment",
+      "path": [
+        "min_age_years"
+      ],
+      "before": null,
+      "after": 12,
+      "ruling": "lead ruling 2 (vetter A R1): no hard refusal of a life-saving drug on a chosen age alone"
     }
   ],
   "appends": [
@@ -279,29 +542,47 @@
       "id": "zinc_oral_diarrhoea_child",
       "append": {
         "disagreements": [
-          "Drafter round 21 (2026-12-24, set a1): the WHO/UNICEF under-6-month alternative ('10 mg per day for infants under six months old') now ends at 0.499 years (was 0.5), the same arithmetic encoding of 'under 6 months' as the MSF line and vitamin_a_measles_under6m. At exactly 6 months only the 20 mg main dose and the MSF 20 mg line apply. This closes the round 20b merger's open item. No dose changed. (drafter round 21, 2026-12-24)"
+          "Merger round 21 (lead ruling 3): max_age_exclusive true = the printed 'under' limit is read as printed: age 0.5 years and over is not covered by this line, and the 20 mg main dose and the MSF 20 mg line starts at 0.5 (no gap, no overlap). WHO/UNICEF line ('infants under six months'): max stays 0.5 + flag; before, it also applied at exactly 0.5 next to the 20 mg doses. MSF line ('under 6 months'): 0.499 -> 0.5 + flag; before, ages from 0.499 to 0.5 got no MSF line. The draft's set a1 (WHO line to 0.499) was not merged: it would have left no dose at all between 0.499 and 0.5. No dose changed. (merger round 21, 2026-12-24)"
+        ]
+      }
+    },
+    {
+      "id": "vitamin_a_measles_under6m",
+      "append": {
+        "field_notes": [
+          "Merger round 21 (lead ruling 3): max_age_exclusive true = the printed 'under' limit is read as printed: age 0.5 years and over is not covered by this entry, and vitamin_a_measles_6to11m starts at 0.5 (no gap, no overlap). max_age_years 0.499 -> 0.5 + flag; before, ages from 0.499 to 0.5 got no vitamin A entry. No dose changed. (merger round 21, 2026-12-24)"
+        ]
+      }
+    },
+    {
+      "id": "vitamin_a_routine_under6m",
+      "append": {
+        "field_notes": [
+          "Merger round 21 (lead ruling 3): max_age_exclusive true = the printed 'under' limit is read as printed: age 0.5 years and over is not covered by this entry, and vitamin_a_routine_6to11m starts at 0.5 (no gap, no overlap). max_age_years 0.499 -> 0.5 + flag; before, ages from 0.499 to 0.5 got no routine vitamin A entry. No dose changed. (merger round 21, 2026-12-24)"
+        ]
+      }
+    },
+    {
+      "id": "vitamin_d_rickets_under3m",
+      "append": {
+        "field_notes": [
+          "Merger round 21 (lead ruling 3): max_age_exclusive true = the printed 'under' limit is read as printed: age 0.25 years and over is not covered by this entry, and vitamin_d_rickets_3to11m starts at 0.25 (no gap, no overlap). MSF prints '<3 months'. max_age_years 0.2499 -> 0.25 + flag; before, ages from 0.2499 to 0.25 got no rickets entry. No dose changed. (merger round 21, 2026-12-24)"
         ]
       }
     },
     {
       "id": "oxytocin_pph_prevention",
       "append": {
-        "contraindications": [
-          "Under 12 years: refused by the calculator. CHOSEN: no source prints an age; 12 is copied from the other pregnancy entries (cefalexin_cystitis_pregnancy, oxytocin_labour_second_twin). Before, pregnant=True alone let any age through (vetter B round 20b O1). (drafter round 21, 2026-12-24)"
-        ],
         "field_notes": [
-          "Drafter round 21 (set b1): min_age_years None -> 12, CHOSEN (library convention; a design of experiment would not help - it is a source gap). Supersedes the 'Age:' note above for the calculator (the sources still give no age). Status stays Verified: the change only refuses; it adds no dose, limit or source fact (vetter A round 20b C5 reasoning). (drafter round 21, 2026-12-24)"
+          "Merger round 21 (lead ruling 2): min_age_years stays null. The round 21 draft's chosen minimum age (sets b1/b2) was NOT merged: no hard refusal of a life-saving drug on a chosen age alone. Vetter A round 21 R1: it refused this first-line drug for a pregnant girl while misoprostol and carbetocin, which have no minimum age, still gave a dose; a wrong pregnant=True is already guarded by the birth named in this use and by the newborn rule (inference, vetter A). Open for a later set round: a non-blocking AGE CHECK line for pregnancy-only entries (vetter A O1). (merger round 21, 2026-12-24)"
         ]
       }
     },
     {
       "id": "oxytocin_pph_treatment",
       "append": {
-        "contraindications": [
-          "Under 12 years: refused by the calculator. CHOSEN: no source prints an age; 12 is copied from the other pregnancy entries (cefalexin_cystitis_pregnancy, oxytocin_labour_second_twin). Before, pregnant=True alone let any age through (vetter B round 20b O1). (drafter round 21, 2026-12-24)"
-        ],
         "field_notes": [
-          "Drafter round 21 (set b2): min_age_years None -> 12, CHOSEN (library convention; a design of experiment would not help - it is a source gap). Status unchanged (Provisional). (drafter round 21, 2026-12-24)"
+          "Merger round 21 (lead ruling 2): min_age_years stays null. The round 21 draft's chosen minimum age (sets b1/b2) was NOT merged: no hard refusal of a life-saving drug on a chosen age alone. Vetter A round 21 R1: it refused this first-line drug for a pregnant girl while misoprostol and carbetocin, which have no minimum age, still gave a dose; a wrong pregnant=True is already guarded by the birth named in this use and by the newborn rule (inference, vetter A). Open for a later set round: a non-blocking AGE CHECK line for pregnancy-only entries (vetter A O1). (merger round 21, 2026-12-24)"
         ]
       }
     },
@@ -325,28 +606,71 @@
       "id": "levonorgestrel_emergency_contraception",
       "append": {
         "field_notes": [
-          "Drafter round 21 (set d1): main use widened so re-dose and double-dose calls match (vetter B round 20a L9; merger 20a ruling 12). Old indication, kept here: 'emergency contraception after unprotected sex: woman 16 and over'. The added words come from this entry's own sourced lines (vomiting re-dose, double dose with enzyme-inducing drugs and the MSF list); no number added. The reply still gives the 1.5 mg main dose first: the re-dose text is in fixed_dose and the 3 mg double dose is the first alternative (applies to all ages the entry covers). (drafter round 21, 2026-12-24)"
+          "Drafter round 21 (set d1): main use widened so re-dose and double-dose calls match (vetter B round 20a L9; merger 20a ruling 12). Old indication, kept here: 'emergency contraception after unprotected sex: woman 16 and over'. The added words come from this entry's own sourced lines (vomiting re-dose, double dose with enzyme-inducing drugs and the MSF list); no number added. (drafter round 21, 2026-12-24)",
+          "Merger round 21 (lead ruling 5): main use also carries 'or threw up' (merger adaptation: a plain word for the sourced vomiting re-dose), 'or enzyme inducers' (the WHO SmPC word; vetter B O4) and 'or rifampin' (the US name, from the Plan B line). The double-dose alternative has lead_if_any_word: when the call names an enzyme inducer (the MSF list, 'rifampin' from the Plan B line, 'inducer', 'inducers', 'inducing'), the reply leads with that double dose (lead_dose and a first warning); with a negation or doubt word in the call, only the first warning points to it. Basis: for women on enzyme inducers MSF and the WHO SmPC give the double dose and no source gives the single tablet; Plan B gives a referral (vetter A round 21 section 3). Inference (vetter A): MSF's list ends 'etc.', so an inducer not on the list does not trigger the lead; the warnings still name the rule. Vomiting calls still lead with the main dose (the re-dose is the same tablet). (merger round 21, 2026-12-24)"
         ]
       }
     }
   ],
-  "code": {
-    "file": "homestead_tools/calc_safety.py",
-    "staged": "data/staging/round21_calc_safety.py",
-    "diff": "data/staging/round21_calc_safety.diff",
-    "item": "e",
-    "why": "bool weight refused",
-    "quotes": [
+  "top": {
+    "field_notes_add": {
+      "max_age_exclusive": "Optional, entries and alternatives (added 2026-12-24, round 21 merge): true means max_age_years is a printed 'under X' limit, read as printed: age X and over is not covered, and an entry or line starting at min_age_years X takes over exactly there (no gap, no overlap). Only ever true, and only where max_age_years is set. Without it, the older rules in max_age_years apply.",
+      "lead_if_any_word": "Optional, alternatives only (added 2026-12-24, round 21 merge): if the call's indication names one of these whole words (after the entry's own use text is removed) and the alternative applies, the reply leads with it as lead_dose plus a first warning; with a negation or doubt word in the indication, only the first warning points to it. The main dose and every other dose are still shown."
+    },
+    "merge_log_append": [
       {
-        "file": "MED_VET_19_A.md",
-        "item": "O2",
-        "quote": "`weight=True` is read as 1 kg. Refuse bool weights (this was already so in round 18)."
-      },
-      {
-        "file": "MED_MERGE_19.md",
-        "item": "Weak spots",
-        "quote": "`weight=True` is still read as 1 (vetter A O2, not in the rulings; the guard gates it)."
+        "date": "2026-12-24",
+        "by": "lead",
+        "change": "merged round 21 (first round with set edits to live entries) via staging/round21_merge.py after med vet A and B (MED_VET_21_A.md, MED_VET_21_B.md); see MED_MERGE_21.md. Sets: c1/c2 benzylpenicillin wound prophylaxis gated like metronidazole; d1 levonorgestrel main use widened; l1 lead_if_any_word on the double-dose line; x1-x9 max_age_exclusive on zinc (both under-6-month lines), vitamin A measles and routine under 6 months, vitamin D rickets under 3 months. Dropped: a1 (zinc 0.499) and b1/b2 (oxytocin PPH min age). Code: bool age/weight/strength refused, SDK raw arguments with the built-in schema, ages under 1 y to 4 significant figures, 'no wound' negation. No dose number changed; no status changed; entry count unchanged."
       }
     ]
-  }
+  },
+  "code": [
+    {
+      "file": "homestead_tools/calc_safety.py",
+      "staged": "data/staging/round21_calc_safety.py",
+      "diff": "data/staging/round21_calc_safety.diff",
+      "why": "bool age/weight/strength refused; max_age_exclusive; age display; 'no wound'; lead_if_any_word",
+      "quotes": [
+        {
+          "file": "MED_VET_19_A.md",
+          "item": "O2",
+          "quote": "`weight=True` is read as 1 kg. Refuse bool weights (this was already so in round 18)."
+        },
+        {
+          "file": "MED_MERGE_19.md",
+          "item": "Weak spots",
+          "quote": "`weight=True` is still read as 1 (vetter A O2, not in the rulings; the guard gates it)."
+        },
+        {
+          "file": "MED_VET_21_B.md",
+          "item": "R1",
+          "quote": "Refuse `age_years`, `strength_mg` and `strength_per_ml` given as True/False, next to the weight guard (appendix diff A)."
+        },
+        {
+          "file": "MED_VET_21_B.md",
+          "item": "O1",
+          "quote": "Tested table edits: zinc WHO line 0.5 + flag (set a1 dropped), zinc MSF under-6-months line 0.499→0.5 + flag, vitamin_a_measles_under6m 0.499→0.5 + flag."
+        },
+        {
+          "file": "MED_VET_21_A.md",
+          "item": "R4",
+          "quote": "(b) Code, later: an alternative field `lead_if_any_word` (the MSF list words plus \"enzyme\"), which puts that alternative first as `lead_dose` when the indication names one of them."
+        }
+      ]
+    },
+    {
+      "file": "homestead_tools/server.py",
+      "staged": "data/staging/round21_server.py",
+      "diff": "data/staging/round21_server.diff",
+      "why": "SDK path: raw arguments, built-in schema copied",
+      "quotes": [
+        {
+          "file": "MED_VET_21_B.md",
+          "item": "R2",
+          "quote": "Pass the number and true/false arguments to calc_safety raw (`typing.Any`), as the built-in path does, and copy the whole property schema (type, enum, description) from the built-in schema in `sdk_schema_patch`, so the advertised types stay number/boolean (diff B)."
+        }
+      ]
+    }
+  ]
 }

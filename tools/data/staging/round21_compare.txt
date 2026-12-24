@@ -1,101 +1,91 @@
-Round 21 compare (drafter 2026-12-24). Base sha256 486ebb95473667fc; check: no errors
+Round 21 compare (merger 2026-12-24). Base sha256 486ebb95473667fc; check: no errors
 
 PART 1 - data (base -> patched)
   zinc_oral_diarrhoea_child.alternative_doses: value changed
-      [0].max_age_years: 0.5 -> 0.499
+      [0].max_age_exclusive: '<absent>' -> True
+      [3].max_age_exclusive: '<absent>' -> True
+      [3].max_age_years: 0.499 -> 0.5
   zinc_oral_diarrhoea_child.disagreements: appended +1
-  oxytocin_pph_prevention.contraindications: appended +1
+  vitamin_a_measles_under6m.field_notes: appended +1
+  vitamin_a_measles_under6m.max_age_exclusive: value changed
+      before: "<absent>"
+      after:  true
+  vitamin_a_measles_under6m.max_age_years: value changed
+      before: 0.499
+      after:  0.5
+  vitamin_d_rickets_under3m.field_notes: appended +1
+  vitamin_d_rickets_under3m.max_age_exclusive: value changed
+      before: "<absent>"
+      after:  true
+  vitamin_d_rickets_under3m.max_age_years: value changed
+      before: 0.2499
+      after:  0.25
   oxytocin_pph_prevention.field_notes: appended +1
-  oxytocin_pph_prevention.min_age_years: value changed
-      before: null
-      after:  12
-  oxytocin_pph_treatment.contraindications: appended +1
   oxytocin_pph_treatment.field_notes: appended +1
-  oxytocin_pph_treatment.min_age_years: value changed
-      before: null
-      after:  12
-  levonorgestrel_emergency_contraception.field_notes: appended +1
+  levonorgestrel_emergency_contraception.alternative_doses: value changed
+      [0].lead_if_any_word: '<absent>' -> ['inducer', 'inducers', 'inducing', 'rifampicin', 'rifampin', 'rifabutin', 'efavirenz', 'nevirapine', 'lopinavir', 'ritonavir', 'phenobarbital', 'phenytoin', 'carbamazepine', 'griseofulvin']
+  levonorgestrel_emergency_contraception.field_notes: appended +2
   levonorgestrel_emergency_contraception.indication: value changed
       before: "emergency contraception after unprotected sex: woman 16 and over"
-      after:  "emergency contraception after unprotected sex or rape for a woman 16 and over (including a repeat or another dose if she vomits or vomited or is vomiting within hours of the tablet and a double dose if she is taking enzyme-inducing drugs or medicines or medication such as rifampicin rifabutin efavirenz nevirapine lopinavir ritonavir phenobarbital phenytoin carbamazepine griseofulvin): woman 16 an
+      after:  "emergency contraception after unprotected sex or rape for a woman 16 and over (including a repeat or another dose if she vomits or vomited or is vomiting or threw up within hours of the tablet and a double dose if she is taking enzyme-inducing drugs or enzyme inducers or medicines or medication suc
+  vitamin_a_routine_under6m.field_notes: appended +1
+  vitamin_a_routine_under6m.max_age_exclusive: value changed
+      before: "<absent>"
+      after:  true
+  vitamin_a_routine_under6m.max_age_years: value changed
+      before: 0.499
+      after:  0.5
   benzylpenicillin_wound_prophylaxis_adult.confirm_condition: value changed
       before: "<absent>"
-      after:  {"keywords": ["wound", "injur", "laceration", "fracture", "trauma"], "requires_any_word": ["wound", "wounds", "injury", "injuries", "injured", "laceration", "lacerations", "fracture", "fractures", "trauma"], "question": "This is ONE dose of IV prophylaxis for a wound at HIGH risk of infection (WHO Protocol 3), not treatment and not prophylaxis for anything else. WHO: 'Antibiotic prophylaxis is ind
+      after:  {"keywords": ["wound", "injur", "laceration", "fracture", "trauma"], "requires_any_word": ["wound", "wounds", "injury", "injuries", "injured", "laceration", "lacerations", "fracture", "fractures", "trauma"], "question": "This is ONE dose of IV prophylaxis for a wound at HIGH risk of infection (WHO P
   benzylpenicillin_wound_prophylaxis_adult.field_notes: appended +1
   benzylpenicillin_wound_prophylaxis_child.confirm_condition: value changed
       before: "<absent>"
-      after:  {"keywords": ["wound", "injur", "laceration", "fracture", "trauma"], "requires_any_word": ["wound", "wounds", "injury", "injuries", "injured", "laceration", "lacerations", "fracture", "fractures", "trauma"], "question": "This is ONE dose of IV prophylaxis for a wound at HIGH risk of infection (WHO Protocol 3), not treatment and not prophylaxis for anything else. WHO: 'Antibiotic prophylaxis is ind
+      after:  {"keywords": ["wound", "injur", "laceration", "fracture", "trauma"], "requires_any_word": ["wound", "wounds", "injury", "injuries", "injured", "laceration", "lacerations", "fracture", "fractures", "trauma"], "question": "This is ONE dose of IV prophylaxis for a wound at HIGH risk of infection (WHO P
   benzylpenicillin_wound_prophylaxis_child.field_notes: appended +1
-  entries 509 -> 509; statuses of set entries unchanged: True
+  None.field_notes: top keys added: lead_if_any_word, max_age_exclusive
+  None.merge_log: top appended +1
+  entries 509 -> 509; statuses unchanged: True
 
-PART 2 - calculator: 163719 calls per run (A base+live module, B patched+live module, C patched+staged module)
+PART 2 - calculator: 172860 calls per run (A base table + base module, C patched table + staged module)
   exceptions: 0
-  A->B changed: 1683; unexplained: 0
-    a1 zinc            dose -> dose, same entry, same dose fields, other_doses differ 24
-    a1 zinc            dose -> dose, same entry, same dose fields, same other_doses 72
-    a1 zinc            dose -> error at age 0.4995                                  24
-    b oxytocin         dose -> dose, same entry, same dose fields, same other_doses 48
-    b oxytocin         dose -> error at age 0.4995                                  16
-    b oxytocin         dose -> error at age 0.5                                     16
-    b oxytocin         dose -> error at age 1                                       16
-    b oxytocin         dose -> error at age 11                                      16
-    b oxytocin         dose -> error at age 5                                       16
-    b oxytocin         error -> error (text only)                                   16
-    c penicillin       dose -> confirm at age 0.4995                                6
-    c penicillin       dose -> confirm at age 0.5                                   6
-    c penicillin       dose -> confirm at age 1                                     6
-    c penicillin       dose -> confirm at age 11                                    6
-    c penicillin       dose -> confirm at age 15                                    6
-    c penicillin       dose -> confirm at age 30                                    6
-    c penicillin       dose -> confirm at age 5                                     6
-    c penicillin       dose -> confirm at age 70                                    6
-    c penicillin       error -> confirm at age 0.02                                 6
-    d levonorgestrel   dose -> dose, same entry, same dose fields, same other_doses 168
-    d levonorgestrel   error -> dose at age 11                                      35
-    d levonorgestrel   error -> dose at age 15                                      35
-    d levonorgestrel   error -> dose at age 30                                      35
-    d levonorgestrel   error -> dose at age 70                                      35
-    d levonorgestrel   error -> error (text only)                                   1057
-  examples (first per class):
-    Benzylpenicillin | 0.02 y 3.5 kg | 'prophylaxis' | pregnant=None : error -> confirm
-    Benzylpenicillin | 0.4995 y 7.5 kg | 'prophylaxis' | pregnant=None : dose -> confirm
-    Levonelle | 0.02 y 3.5 kg | 'diarrhoea' | pregnant=None : error -> error
-    Levonelle | 11 y 35 kg | None | pregnant=None : dose -> dose
-    Levonelle | 11 y 35 kg | 'emergency contraception, vomited within 2 hours' | pregnant=None : error -> dose
-    Norlevo | 0.02 y 3.5 kg | 'diarrhoea' | pregnant=None : error -> error
-    Norlevo | 11 y 35 kg | None | pregnant=None : dose -> dose
-    Norlevo | 11 y 35 kg | 'emergency contraception, vomited within 2 hours' | pregnant=None : error -> dose
-    Pitocin | 0.02 y 3.5 kg | 'prevention of heavy bleeding after birth' | pregnant=True : error -> error
-    Pitocin | 0.4995 y 7.5 kg | 'prevention of heavy bleeding after birth' | pregnant=True : dose -> error
-    Pitocin | 15 y 50 kg | 'prevention of heavy bleeding after birth' | pregnant=True : dose -> dose
-    Plan B | 0.02 y 3.5 kg | 'diarrhoea' | pregnant=None : error -> error
-    Plan B | 11 y 35 kg | None | pregnant=None : dose -> dose
-    Plan B | 11 y 35 kg | 'emergency contraception, vomited within 2 hours' | pregnant=None : error -> dose
-    Syntocinon | 0.02 y 3.5 kg | 'prevention of heavy bleeding after birth' | pregnant=True : error -> error
-    Syntocinon | 0.4995 y 7.5 kg | 'prevention of heavy bleeding after birth' | pregnant=True : dose -> error
-    Syntocinon | 15 y 50 kg | 'prevention of heavy bleeding after birth' | pregnant=True : dose -> dose
-    crystalline penicillin | 0.02 y 3.5 kg | 'prophylaxis' | pregnant=None : error -> confirm
-    crystalline penicillin | 0.4995 y 7.5 kg | 'prophylaxis' | pregnant=None : dose -> confirm
-    emergency contraceptive pill | 0.02 y 3.5 kg | 'diarrhoea' | pregnant=None : error -> error
-    emergency contraceptive pill | 11 y 35 kg | None | pregnant=None : dose -> dose
-    emergency contraceptive pill | 11 y 35 kg | 'emergency contraception, vomited within 2 hours' | pregnant=None : error -> dose
-    levonorgestrel | 0.02 y 3.5 kg | 'diarrhoea' | pregnant=None : error -> error
-    levonorgestrel | 11 y 35 kg | None | pregnant=None : dose -> dose
-    levonorgestrel | 11 y 35 kg | 'emergency contraception, vomited within 2 hours' | pregnant=None : error -> dose
-    morning after pill | 0.02 y 3.5 kg | 'diarrhoea' | pregnant=None : error -> error
-    morning after pill | 11 y 35 kg | None | pregnant=None : dose -> dose
-    morning after pill | 11 y 35 kg | 'emergency contraception, vomited within 2 hours' | pregnant=None : error -> dose
-    oxytocin | 0.02 y 3.5 kg | 'prevention of heavy bleeding after birth' | pregnant=True : error -> error
-    oxytocin | 0.4995 y 7.5 kg | 'prevention of heavy bleeding after birth' | pregnant=True : dose -> error
-    oxytocin | 15 y 50 kg | 'prevention of heavy bleeding after birth' | pregnant=True : dose -> dose
-    penicillin G | 0.02 y 3.5 kg | 'prophylaxis' | pregnant=None : error -> confirm
-    penicillin G | 0.4995 y 7.5 kg | 'prophylaxis' | pregnant=None : dose -> confirm
-    zinc | 0.02 y 3.5 kg | None | pregnant=None : dose -> dose
-    zinc | 0.4995 y 7.5 kg | None | pregnant=None : dose -> error
-  B->C changed (staged module vs live module, patched table): 0
+  A->C (whole round) changed: 10152; dose-number changes: 0; non-text changes outside the expected medicines: 0; text-only changes not explained: 0
+  text only (same reply kind, same dose signature), by cause: 9108
+    dose   age-display                                 404   e.g. Alphamox | 0.24995 y 5.5 kg | 'infection' | pregnant=None
+    dose   age-display + notes                          24   e.g. zinc | 0.0219 y 3.5 kg | None | pregnant=None
+    dose   exclusive + notes                            48   e.g. zinc | 1 y 10 kg | None | pregnant=None
+    dose   lng-use                                     210   e.g. Levonelle | 11 y 35 kg | None | pregnant=None
+    dose   notes                                        48   e.g. zinc | 0.02 y 3.5 kg | None | pregnant=None
+    error  age-display                                5982   e.g. ACE inhibitor | 0.0219 y 3.5 kg | 'enalapril_bp_adult' | pregnant=None
+    error  age-display + exclusive                      12   e.g. Vitamin D | 0.4995 y 7.5 kg | 'vitamin_d_rickets_under3m' | pregnant=None
+    error  exclusive                                   152   e.g. Vitamin A | 0.5 y 7.5 kg | 'vitamin_a_measles_under6m' | pregnant=None
+    error  gap closed: the refusal now points to the sibling entry that covers this age (use_instead)     44   e.g. Vitamin A | 0.4995 y 7.5 kg | 'vitamin_a_measles' | pregnant=None
+    error  lng-use                                    2184   e.g. Levonelle | 0.02 y 3.5 kg | 'diarrhoea' | pregnant=None
+  kind or dose-line changes, by medicine:
+    benzylpenicillin dose -> confirm (benzylpenicillin_wound_prophylaxis_adult -> ('benzylpenicillin_wound_prophy     24   e.g. Benzylpenicillin | 30 y 70 kg | 'prophylaxis' | pregnant=None
+    benzylpenicillin dose -> confirm (benzylpenicillin_wound_prophylaxis_child -> ('benzylpenicillin_wound_prophy     96   e.g. Benzylpenicillin | 0.24995 y 5.5 kg | 'prophylaxis' | pregnant=None
+    benzylpenicillin error -> confirm (benzylpenicillin_wound_prophylaxis_child -> ('benzylpenicillin_wound_proph     24   e.g. Benzylpenicillin | 0.02 y 3.5 kg | 'prophylaxis' | pregnant=None
+    levonorgestrel   error -> dose ( -> levonorgestrel_emergency_contraception)                                      315   e.g. Levonelle | 11 y 35 kg | 'emergency contraception, vomited within 2 hours' | pregnant=None
+    levonorgestrel   error -> error ( -> levonorgestrel_emergency_contraception)                                     441   e.g. Levonelle | 0.02 y 3.5 kg | 'emergency contraception, vomited within 2 hours' | pregnant=None
+    metronidazole    dose -> confirm (metronidazole_wound_prophylaxis_adult -> ('metronidazole_wound_prophylaxis_      8   e.g. Flagyl | 30 y 70 kg | 'wound at high risk of infection, no wound' | pregnant=None
+    metronidazole    dose -> confirm (metronidazole_wound_prophylaxis_child -> ('metronidazole_wound_prophylaxis_     32   e.g. Flagyl | 0.24995 y 5.5 kg | 'wound at high risk of infection, no wound' | pregnant=None
+    metronidazole    error -> confirm (metronidazole_wound_prophylaxis_child -> ('metronidazole_wound_prophylaxis      8   e.g. Flagyl | 0.02 y 3.5 kg | 'wound at high risk of infection, no wound' | pregnant=None
+    vitamin a        error -> dose (vitamin_a_measles_6to11m -> vitamin_a_measles_under6m)                             4   e.g. Vitamin A | 0.4995 y 7.5 kg | 'measles' | pregnant=None
+    vitamin a        error -> dose (vitamin_a_measles_under6m -> vitamin_a_measles_under6m)                            2   e.g. Vitamin A | 0.4995 y 7.5 kg | 'vitamin_a_measles_under6m' | pregnant=None
+    vitamin a        error -> dose (vitamin_a_routine_6to11m -> vitamin_a_routine_under6m)                             4   e.g. Vitamin A | 0.4995 y 7.5 kg | 'routine vitamin A supplementation (prevention)' | pregnant=None
+    vitamin a        error -> dose (vitamin_a_routine_under6m -> vitamin_a_routine_under6m)                            2   e.g. Vitamin A | 0.4995 y 7.5 kg | 'vitamin_a_routine_under6m' | pregnant=None
+    vitamin d        error -> dose (vitamin_d_rickets_3to11m -> vitamin_d_rickets_under3m)                            24   e.g. Vitamin D | 0.24995 y 5.5 kg | 'rickets' | pregnant=None
+    vitamin d        error -> dose (vitamin_d_rickets_under3m -> vitamin_d_rickets_under3m)                           12   e.g. Vitamin D | 0.24995 y 5.5 kg | 'vitamin_d_rickets_under3m' | pregnant=None
+    zinc             dose, same main dose; lines that apply: +'MSF Acute diarrhoea: under 6 months 10 m'              24   e.g. zinc | 0.4995 y 7.5 kg | None | pregnant=None
+    zinc             dose, same main dose; lines that apply: -'Infant under 6 months'                                 24   e.g. zinc | 0.5 y 7.5 kg | None | pregnant=None
+  unchanged A->C: 162708
 
-PART 3 - bool weights (staged module, live table)
-  weight=True -> WEIGHT IS NOT A NUMBER - NO DOSE GIVEN. The weight was given
-  weight=False -> WEIGHT IS NOT A NUMBER - NO DOSE GIVEN. The weight was given
-  weight_kg=True -> WEIGHT IS NOT A NUMBER - NO DOSE GIVEN. The weight was given
-  weight=1 -> CHECK THE WEIGHT - NO DOSE GIVEN. 1 kg is at or under one te
+PART 3 - bool inputs (staged module, live table)
+  weight=True              -> WEIGHT IS NOT A NUMBER - NO DOSE GIVEN. The weight was given as true/f
+  weight=False             -> WEIGHT IS NOT A NUMBER - NO DOSE GIVEN. The weight was given as true/f
+  weight_kg=True           -> WEIGHT IS NOT A NUMBER - NO DOSE GIVEN. The weight was given as true/f
+  weight=1                 -> CHECK THE WEIGHT - NO DOSE GIVEN. 1 kg is at or under one tenth of the
+  age_years=True           -> AGE_YEARS IS NOT A NUMBER - NO DOSE GIVEN. age_years was given as true
+  age_years=False          -> AGE_YEARS IS NOT A NUMBER - NO DOSE GIVEN. age_years was given as true
+  strength_mg=True         -> STRENGTH_MG IS NOT A NUMBER - NO DOSE GIVEN. strength_mg was given as 
+  strength_per_ml=False    -> STRENGTH_PER_ML IS NOT A NUMBER - NO DOSE GIVEN. strength_per_ml was g

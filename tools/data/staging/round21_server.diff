@@ -1,0 +1,44 @@
+--- a/tools/homestead_tools/server.py
++++ b/tools/homestead_tools/server.py
+@@ -16,6 +16,7 @@
+ import json
+ import os
+ import sys
++from typing import Any
+ 
+ HERE = os.path.dirname(os.path.abspath(__file__))
+ if os.path.dirname(HERE) not in sys.path:
+@@ -288,9 +289,9 @@
+         params["required"] = list(built["required"])
+         params["properties"].pop("weight_kg", None)      # legacy name: accepted, not offered (vetter B O1)
+         params["properties"]["weight_unit"]["enum"] = list(built["properties"]["weight_unit"]["enum"])
+-        for k, v in built["properties"].items():   # same field descriptions as the built-in schema
+-            if k in params["properties"] and v.get("description"):
+-                params["properties"][k]["description"] = v["description"]
++        for k, v in built["properties"].items():   # same field schema (type, enum, description) as built-in
++            if k in params["properties"]:
++                params["properties"][k] = json.loads(json.dumps(v))   # vetter B round 21 R2: Any has no type
+         return True
+     except Exception as e:  # noqa: BLE001 - a schema patch must never stop the server
+         sys.stderr.write("SDK schema patch skipped (%s: %s); calc_safety still refuses a missing unit.\n"
+@@ -306,11 +307,16 @@
+     app = MCPServer(SERVER_NAME, instructions=INSTRUCTIONS, version=SERVER_VERSION)
+ 
+     @app.tool(name="drug_dose", description=TOOL_BY_NAME["drug_dose"]["description"])
+-    def _drug_dose(medicine: str, age_years: float, weight: float | None = None,
++    # vetter B round 21 (R2; lead ruling 4): the number and true/false arguments are passed through RAW (Any), as
++    # on the built-in path. With float/bool annotations pydantic (lax mode) turned JSON true into 1.0 (a 1 kg weight
++    # or a 1-year age) and "yes"/"true"/1 into pregnant=True or weight_confirmed=True before calc_safety could see
++    # them. calc_safety does all the type checks itself (bool refusal, "must be numbers", pregnant must be exactly
++    # True). The advertised schema is copied from the built-in one by sdk_schema_patch (number/boolean types).
++    def _drug_dose(medicine: str, age_years: Any, weight: Any = None,
+                    weight_unit: str | None = None, indication: str | None = None,
+-                   route: str | None = None, strength_mg: float | None = None,
+-                   strength_per_ml: float | None = None, pregnant: bool | None = None,
+-                   weight_confirmed: bool | None = None, weight_kg: float | None = None) -> str:
++                   route: str | None = None, strength_mg: Any = None,
++                   strength_per_ml: Any = None, pregnant: Any = None,
++                   weight_confirmed: Any = None, weight_kg: Any = None) -> str:
+         # round 19: weight and weight_unit have Python defaults so a missing one reaches calc_safety's refusal
+         # text (the SDK would otherwise answer with a bare validation error). The advertised schema is patched
+         # below to mark them required, with the unit enum (lead ruling A R2). weight_kg stays accepted for older

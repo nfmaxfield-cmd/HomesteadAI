@@ -5,6 +5,7 @@ import importlib.util
 import json
 import math
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -630,9 +631,31 @@ def test_merge_migration_idempotent(tmp_path):
     assert twice == once and (n2, k2, c2) == (0, 0, 0)
 
 
+def _later_backups(live_name):
+    """(round, path) of every <name>.before_<NN>merge.py with NN > 19, oldest first (vetter B round 21)."""
+    stem = live_name[:-3]
+    out = []
+    for f in os.listdir(LIVE_DIR):
+        m = re.match(r"%s\.before_(\d+)[a-z]?merge\.py$" % re.escape(stem), f)
+        if m and int(m.group(1)) > 19:
+            out.append((int(m.group(1)), os.path.join(LIVE_DIR, f)))
+    return sorted(out)
+
+
 def test_merge_live_modules_are_round19():
+    """Round 19's modules went live at the round 19 merge. A later merge that replaces one backs it up as
+    <name>.before_<NN>merge.py (NN > 19): then the first such backup must be the round 19 module (round 19's
+    code is what was replaced, unedited), and the live module must be that newest round's staged
+    roundNN_<name>.py. With no later backup, the live module must still be the round 19 module."""
     if not os.path.exists(_BEFORE):
         pytest.skip("not merged yet")
+    rd = lambda p: open(p, encoding="utf-8").read()  # noqa: E731
     for a, b in (("round19_calc_safety.py", "calc_safety.py"), ("round19_server.py", "server.py")):
-        assert open(os.path.join(HERE, a), encoding="utf-8").read() == \
-            open(os.path.join(LIVE_DIR, b), encoding="utf-8").read(), b
+        later = _later_backups(b)
+        if not later:
+            assert rd(os.path.join(HERE, a)) == rd(os.path.join(LIVE_DIR, b)), b
+            continue
+        assert rd(later[0][1]) == rd(os.path.join(HERE, a)), "%s: first later backup is not round 19's" % b
+        newest = os.path.join(HERE, "round%d_%s" % (later[-1][0], b))
+        assert os.path.exists(newest), "%s: no staged module for the round %d merge" % (b, later[-1][0])
+        assert rd(newest) == rd(os.path.join(LIVE_DIR, b)), "%s: live is not round %d's staged module" % (b, later[-1][0])
