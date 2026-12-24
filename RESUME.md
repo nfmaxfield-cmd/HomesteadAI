@@ -188,3 +188,8 @@
 ## State 2026-12-24 ~07:40 (lead)
 - Med round 17 MERGED (1f8fbd1): 491 live (+5 child 3HR prevention entries, MSF Table 16.2; 5 live entries appended). Lead rulings: newborn_ok true on 4-7.9 kg band (inference); tablets-per-10 ml stays GAP (owner Q); MSF not independent of WHO-PQ (no Verified). 994/5438 calc calls changed, all intended. 99 tests pass.
 - Known calculator gap (pre-existing, C1): no weight-for-age plausibility check (grams/pounds land in adult bands). Round 18 queued for next owner message.
+
+## State 2026-12-24 ~08:00 (lead) — MARKS PASS
+- Owner 07:54: "Finish all cards within 6 hours" = option 1: Unverified to 0 and resolve all open marks (1,019 marks on 398 cards; second-vet high-risk only; GAPs stay); continue with the rest (second-vet every card) if finished. Search cap lifted to ~900 for this job, pace ~125 pages/hour, stop ~14:00.
+- Brief: /home/claude/scratch/marks/BRIEF.md (copy in cards/marks_pass/BRIEF.md); batches /home/claude/scratch/marks/batch01..20.txt; logs cards/marks_pass/batchNN.psv.
+- Repass7 done (331399c, 3acd8f9, d3d2cd1): H412, H015 -> Provisional. Unverified 5: H014 H180 H098 H286 H391.
