@@ -1,0 +1,38 @@
+card | record label | mark | outcome | source | note
+H134 | STEP PRIMARY 8 | unverified mark resolved (history) | not a mark | - | ordinary wording
+H134 | STEP PRIMARY 9 | primary series incomplete (prose) | not a mark | - | ordinary wording
+H135 | FACT symptoms | unverified mark resolved (history) | not a mark | - | ordinary wording
+H135 | DONT suture | unverified mark resolved (history) | not a mark | - | ordinary wording
+H137 | STEP PRIMARY 5 | primary series incomplete (prose) | not a mark | - | ordinary wording
+H138 | FACT vaccine rule CDC | incomplete vaccination (prose) | not a mark | - | ordinary wording
+H138 | FACT vaccine rule MSF | incomplete vaccination (prose) | not a mark | - | ordinary wording
+H138 | FACT vaccine rule MSF (cont.) | incomplete vaccination (prose) | not a mark | - | ordinary wording
+H138 | FACT TIG when | incomplete vaccination (prose) | not a mark | - | ordinary wording
+H138 | WARN TB incomplete treatment | incomplete vaccination (prose) | not a mark | - | ordinary wording
+H138 | DECIDE booster or not | incomplete vaccination (prose) | not a mark | - | ordinary wording
+H163 | GAP honey-grade | GAP wording | not a mark | - | ordinary wording
+H163 | WARN sepsis-child-other | VET2 resolved note | not a mark | - | ordinary wording
+H164 | WARN child-other | VET2 resolved note | not a mark | - | ordinary wording
+H164 | GAP aspiration | GAP wording | not a mark | - | ordinary wording
+H193 | WARN mould | removed-part history note | not a mark | - | ordinary wording
+H240 | ASKS q3 | status names (prose) | not a mark | - | ordinary wording
+H240 | FACT status meanings | status names (prose) | not a mark | - | ordinary wording
+H240 | STEP check the status line | status names (prose) | not a mark | - | ordinary wording
+H254 | STEP after | unverified mark resolved (history) | not a mark | - | ordinary wording
+H259 | GAP mineral solution | GAP prose | not a mark | - | ordinary wording
+H270 | GAP weather lore | GAP prose | not a mark | - | ordinary wording
+H294 | STOP carcass disease | incomplete rigor (prose) | not a mark | - | ordinary wording
+H314 | FACT gypsum-factor | incomplete replacement (prose) | not a mark | - | ordinary wording
+H322 | FACT wood-ash | incomplete burning (prose) | not a mark | - | ordinary wording
+H323 | WARN rotary | mark cleared (history) | not a mark | - | ordinary wording
+H326 | GAP regional | GAP wording | not a mark | - | ordinary wording
+H339 | WARN weak-members | incomplete bracing (prose) | not a mark | - | ordinary wording
+H351 | STOP collapse | unsupported roof (prose) | not a mark | - | ordinary wording
+H352 | STEP spark-arrestor-2 | first vetter fixed (history) | not a mark | - | ordinary wording
+H354 | GAP outbuildings-2 | removal history in GAP | not a mark | - | ordinary wording
+H368 | WARN pile-edge | unsupported edges (prose) | not a mark | - | ordinary wording
+H221 | STEP controller | [× 1.25 unverified] MPPT | confirmed | [4] AZ1983 re-opened | example 41.67 A -> 50 A added
+H228 | FACT landline | [battery-backup detail unverified] | confirmed | [1] FEMA P-1094 weather.gov copy | battery-backup wording added verbatim
+H257 | FACT pressure sources | "AAMI" unverified | corrected (relabel) | - | AAMI attribution note dropped; no AAMI claim on record
+H166 | DECIDE which-b | writer caution, unverified | corrected (relabel) | [6] | labelled inference from swallow-after-stroke
+H182 | FACT category overlap | (unverified) | corrected (relabel) | - | labelled writer adaptation
