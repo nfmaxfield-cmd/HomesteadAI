@@ -335,3 +335,9 @@ Lead ruling 2026-12-24: dose amounts, timings/intervals, course lengths and tape
 
 ## 2026-12-24 gap-fill (lead g0)
 - H063 (cards/batchR2/H063.md) — inhaled bronchodilator for wheeze after smoke inhalation: Merck Consumer "Smoke Inhalation" (https://merckmanuals.com/home/injuries-and-poisoning/burns/smoke-inhalation, opened 2026-12-24) says wheezing "may be treated with albuterol" mist by face mask. No dose read. Same medicine as the H095 salbutamol GAP; needs a dose-table entry (medicine round).
+
+## 2026-12-24 gap-fill first vet
+- H165 (cards/batchR4/H165.md) — MSF repeat interval for a second benzodiazepine dose (source [1] https://medicalguidelines.msf.org/en/viewport/CG/english/seizures-16688992.html; NICE [3] https://www.nice.org.uk/guidance/NG217/chapter/7-Treating-status-epilepticus gives 5 to 10 minutes, already in GAP dose-table timing). Moved off card by first vet; for round 20b (diazepam_rectal timing field). ORIGINAL records:
+  - `STEP | backup | BACKUP: if it lasts over 5 minutes, rectal diazepam (pre-hospital route in MSF), repeat once after 5 more minutes if still fitting; no more than 2 doses | [1]; [3] agrees on 5 min and benzodiazepine first line (verify pass)`
+  - `FACT | benzo-rule | MSF first line: a benzodiazepine, no more than 2 doses; pre-hospital routes are buccal or nasal midazolam or rectal diazepam; repeat the same dose if still fitting 5 minutes after the first; after the second dose, second-line drugs are needed | [1]; [3] (verify pass)`
+  - `DECIDE | rescue | Rule: under 5 minutes, first aid only. Over 5 minutes, or a second fit without waking, give rectal diazepam; second dose only if still fitting 5 minutes later; never a third | [1]`
