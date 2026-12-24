@@ -165,3 +165,9 @@
 - Med round 16 (3HR TB prevention, 4 new entries): drafted (671867e), vetted A (395bc2a) and B (1697a3f); merge running with calculator safety fixes (prevention entries need a prevention token; negation guard for confirm keywords, whole-table before/after diff). Lead rulings: 65 kg main = CDC/Canada 300/600 mg in mg only; no tablet-count equivalent (owner Q).
 - New owner Qs: no chest x-ray -> decline 3HR? (A decline / B show Canada's requirement); tablet count for CDC dose at >=65 kg (A labelled arithmetic / B mg only, current).
 - Running: re-pass 5H (H410 H412 H432 H433 H444).
+
+## State 2026-12-24 ~06:00 (lead)
+- Med round 16 MERGED (a105263): 4 3HR TB prevention entries, 486 live; calculator: prevention token required, treatment words excluded, negation guard on all gated entries (96 negated calls dose->confirm on old table, all intended).
+- Confirm use-text bypass FIXED (4800e6a): own use text no longer counts as confirmation; 66 calls dose->confirm, all intended; 84 tests pass.
+- Re-pass 5H done (752160a: H444 -> Provisional). H433 still unsourced.
+- Known calculator limits (fail safe): nifedipine HAPE prevention confirms only by id or part of its indication; extra words after full indication match nothing.
