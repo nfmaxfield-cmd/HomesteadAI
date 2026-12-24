@@ -30,7 +30,9 @@
     "status": "Verified, Provisional or Unverified (see status_meanings).",
     "alternative_doses": "List of other doses from other sources: {label, when, dose_mg_per_kg, frequency, max_single_dose_mg, max_daily_mg, max_daily_mg_per_kg, duration, fixed_dose, source_url, quote, min_age_years, max_age_years, min_weight_kg, max_weight_kg, covers_outside_main}. Each alternative uses only its OWN limits (nothing is inherited from the main dose, so no number is mixed between sources). covers_outside_main=true means this source covers ages/weights the main source refuses; it is shown, with a note that the sources disagree, when the main dose is withheld.",
     "field_notes": "Optional, per entry: free-text notes on how this entry's fields were filled (e.g. which source a limit came from).",
-    "confirm_condition": "confirm_condition: {keywords, question, optional requires_any_word, optional excluded_if_any_word}. The calculator returns a 'confirm' question unless the indication names the entry id or contains a keyword (added 2026-12-23). A keyword does not count when the indication negates or doubts it (not, no as an answer, unsure, unknown, '?' and similar; added 2026-12-24). requires_any_word: a keyword counts only if one of these whole words is also in the indication. excluded_if_any_word: if one of these whole words is in the indication (other than the entry id), the entry never matches (added 2026-12-24, round 16)."
+    "confirm_condition": "confirm_condition: {keywords, question, optional requires_any_word, optional excluded_if_any_word}. The calculator returns a 'confirm' question unless the indication names the entry id or contains a keyword (added 2026-12-23). A keyword does not count when the indication negates or doubts it (not, no as an answer, unsure, unknown, '?' and similar; added 2026-12-24). requires_any_word: a keyword counts only if one of these whole words is also in the indication. excluded_if_any_word: if one of these whole words is in the indication (other than the entry id), the entry never matches (added 2026-12-24, round 16).",
+    "max_age_exclusive": "Optional, entries and alternatives (added 2026-12-24, round 21 merge): true means max_age_years is a printed 'under X' limit, read as printed: age X and over is not covered, and an entry or line starting at min_age_years X takes over exactly there (no gap, no overlap). Only ever true, and only where max_age_years is set. Without it, the older rules in max_age_years apply.",
+    "lead_if_any_word": "Optional, alternatives only (added 2026-12-24, round 21 merge): if the call's indication names one of these whole words (after the entry's own use text is removed) and the alternative applies, the reply leads with it as lead_dose plus a first warning; with a negation or doubt word in the indication, only the first warning points to it. The main dose and every other dose are still shown."
   },
   "status_meanings": {
     "Verified": "Every critical number has two agreeing Tier 1/2 sources that were opened, with quotes.",
@@ -2113,7 +2115,8 @@
         "Newborns under 4 weeks: STM gives zinc sulphate 1 mg/kg daily instead of a fixed 10 mg.",
         "Course length, same use and same daily amount (drafter round 20b, include-all): WHO/UNICEF 10-14 days (in the duration field); Solomon Is. STM 14 days; MSF Acute diarrhoea 10 days. The mg amounts agree in all three (20 mg from 6 months, 10 mg under 6 months). MSF's 10 days is the shortest printed course and lies at the lower end of the WHO range; all kept, neither ranked (the duration field is not a ranking).",
         "Drafter note (field_notes is a string on this entry, so the note is here): answers the H536 GAP 'zinc course length' (MEDICINE_NEEDS R13 line and 2026-12-24 move): the duration field keeps WHO/UNICEF '10-14 days'; MSF's 10 days is added as alternatives with its own quotes. MSF is a third publisher for the mg amounts (agreeing). The WHO 2024 fact sheet the card cites was not re-opened (search did not return its URL); WHO's 10-14 days is already sourced here from the WHO/UNICEF joint statement. 'half a 20 mg tablet' in the under-6-month text reads MSF's '(½ tablet)' beside its '20 mg (1 tablet)' line.",
-        "Merger round 20b: the MSF under-6-month line now ends at 0.499 years (under 6 months, arithmetic encoding) and the MSF 20 mg line starts at 0.5 years (the printed 6 months in years), so at exactly 6 months only the 20 mg line applies. The live WHO under-6-month alternative still ends at 0.5 (live value; append-only round, not changed - open item for the lead)."
+        "Merger round 20b: the MSF under-6-month line now ends at 0.499 years (under 6 months, arithmetic encoding) and the MSF 20 mg line starts at 0.5 years (the printed 6 months in years), so at exactly 6 months only the 20 mg line applies. The live WHO under-6-month alternative still ends at 0.5 (live value; append-only round, not changed - open item for the lead).",
+        "Merger round 21 (lead ruling 3): max_age_exclusive true = the printed 'under' limit is read as printed: age 0.5 years and over is not covered by this line, and the 20 mg main dose and the MSF 20 mg line starts at 0.5 (no gap, no overlap). WHO/UNICEF line ('infants under six months'): max stays 0.5 + flag; before, it also applied at exactly 0.5 next to the 20 mg doses. MSF line ('under 6 months'): 0.499 -> 0.5 + flag; before, ages from 0.499 to 0.5 got no MSF line. The draft's set a1 (WHO line to 0.499) was not merged: it would have left no dose at all between 0.499 and 0.5. No dose changed. (merger round 21, 2026-12-24)"
       ],
       "status": "Verified",
       "alternative_doses": [
@@ -2133,7 +2136,8 @@
           "max_age_years": 0.5,
           "min_weight_kg": null,
           "max_weight_kg": null,
-          "covers_outside_main": true
+          "covers_outside_main": true,
+          "max_age_exclusive": true
         },
         {
           "label": "Newborn under 4 weeks (STM)",
@@ -2191,14 +2195,15 @@
           "source_url": "https://medicalguidelines.msf.org/en/viewport/CG/english/acute-diarrhoea-16689593.html",
           "quote": "'Children under 6 months: 10 mg (½ tablet) once daily for 10 days' [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
           "min_age_years": null,
-          "max_age_years": 0.499,
+          "max_age_years": 0.5,
           "min_weight_kg": null,
           "max_weight_kg": null,
           "covers_outside_main": true,
           "doses_per_day": [
             1,
             1
-          ]
+          ],
+          "max_age_exclusive": true
         }
       ],
       "field_notes": "Verified: WHO/UNICEF joint statement and Solomon Is. STM agree on 20 mg (6 months+) and 10 mg (under 6 months). VETTER A: main now starts at 6 months; before, under-6-month babies and newborns got the 20 mg main dose. Elemental: WHO/UNICEF annex gives \"20 mg of elemental zinc per 5 ml\" syrup (resolved). CHOSEN: max_age 5 (statement names children; no upper age given). Newborn STM 1 mg/kg zinc sulphate: salt vs elemental not stated."
@@ -5431,7 +5436,7 @@
       "max_daily_mg": null,
       "max_daily_mg_per_kg": null,
       "min_age_years": 0,
-      "max_age_years": 0.499,
+      "max_age_years": 0.5,
       "min_weight_kg": null,
       "max_weight_kg": null,
       "newborn_ok": true,
@@ -5492,8 +5497,10 @@
         "Verified: MSF (Tier 1) + STM (Tier 2) agree on amounts and day 1 + day 2; WHO fact sheet gives the restriction, no amounts.",
         "WHO fact sheet wording is for children under 5.",
         "Vetter B 2026-12-17: one all-ages entry split into three age bands so the calculator shows only the band's amount (it previously showed every band to any age, including newborns). Newborns: MSF band 'under 6 months' starts at birth -> min_age 0, newborn_ok true on that band only. 0.499 / 0.99 = 'under 6 months' / 'under 1 year' (vetter arithmetic).",
-        "Vetter B 2026-12-17: MSF retinol page does not restate the amounts for measles; amounts confirmed by MSF measles Appendix 13 (same three bands, D1 and D2)."
-      ]
+        "Vetter B 2026-12-17: MSF retinol page does not restate the amounts for measles; amounts confirmed by MSF measles Appendix 13 (same three bands, D1 and D2).",
+        "Merger round 21 (lead ruling 3): max_age_exclusive true = the printed 'under' limit is read as printed: age 0.5 years and over is not covered by this entry, and vitamin_a_measles_6to11m starts at 0.5 (no gap, no overlap). max_age_years 0.499 -> 0.5 + flag; before, ages from 0.499 to 0.5 got no vitamin A entry. No dose changed. (merger round 21, 2026-12-24)"
+      ],
+      "max_age_exclusive": true
     },
     {
       "id": "vitamin_a_measles_6to11m",
@@ -8889,7 +8896,7 @@
       "max_daily_mg": null,
       "max_daily_mg_per_kg": null,
       "min_age_years": 0,
-      "max_age_years": 0.2499,
+      "max_age_years": 0.25,
       "min_weight_kg": null,
       "max_weight_kg": null,
       "newborn_ok": true,
@@ -8931,8 +8938,10 @@
       "alternative_doses": [],
       "field_notes": [
         "Single source (MSF) -> Provisional. 0.2499 / 0.99 / 11.99 encode MSF '< 3 months' / '< 12 months' / '< 12 years' (writer arithmetic).",
-        "MSF ergocalciferol page only says 'See COLECALCIFEROL'."
-      ]
+        "MSF ergocalciferol page only says 'See COLECALCIFEROL'.",
+        "Merger round 21 (lead ruling 3): max_age_exclusive true = the printed 'under' limit is read as printed: age 0.25 years and over is not covered by this entry, and vitamin_d_rickets_3to11m starts at 0.25 (no gap, no overlap). MSF prints '<3 months'. max_age_years 0.2499 -> 0.25 + flag; before, ages from 0.2499 to 0.25 got no rickets entry. No dose changed. (merger round 21, 2026-12-24)"
+      ],
+      "max_age_exclusive": true
     },
     {
       "id": "vitamin_d_rickets_3to11m",
@@ -10372,7 +10381,8 @@
         "WHO quick card prevention line also lists other medicines as alternatives to oxytocin: \"Carbetocin 100 µg IM or IV or Misoprostol 400-600 µg PO\" (other medicines; not dosed by this entry; misoprostol has its own entry).",
         "Vetter B 2026-12-17: re-opened MSF + WHO card; all doses, routes, 6-h prostaglandin gap, 2-caesarean rule, storage match. Added grand-multipara caution (MSF) and WHO card alternative-uterotonic line as note. Verified kept (10 IU IM in MSF and WHO).",
         "Drafter round 20b 2026-12-24: MSF ONC 7.4 read for card H474; only the 'Verify that there is no second twin.' line is added here (no dose change).",
-        "Merger round 20b 2026-12-24 (vetter A C5/O1): the second-twin warning is single publisher (MSF ONC 7.4 and 6.2); WHO-PPH has no such sentence (checked by vetter A). It narrows when to give the drug and adds no dose or limit, so the status is unchanged; it is not part of the Verified basis."
+        "Merger round 20b 2026-12-24 (vetter A C5/O1): the second-twin warning is single publisher (MSF ONC 7.4 and 6.2); WHO-PPH has no such sentence (checked by vetter A). It narrows when to give the drug and adds no dose or limit, so the status is unchanged; it is not part of the Verified basis.",
+        "Merger round 21 (lead ruling 2): min_age_years stays null. The round 21 draft's chosen minimum age (sets b1/b2) was NOT merged: no hard refusal of a life-saving drug on a chosen age alone. Vetter A round 21 R1: it refused this first-line drug for a pregnant girl while misoprostol and carbetocin, which have no minimum age, still gave a dose; a wrong pregnant=True is already guarded by the birth named in this use and by the newborn rule (inference, vetter A). Open for a later set round: a non-blocking AGE CHECK line for pregnancy-only entries (vetter A O1). (merger round 21, 2026-12-24)"
       ],
       "pregnancy_only": true
     },
@@ -10466,7 +10476,8 @@
         "Vetter A 2026-12-17: re-opened MSF + WHO card: 10 IU IV/IM, 20 units/1 L over 4 h, at least 1 h after bleeding stops (WHO); 20 IU/1 L over 2 h, 5-10 IU repeat, max 60 IU (MSF) match. Writer-note bundle line reworded to what the card prints. Added 2-caesarean contraindication.",
         "Vetter B 2026-12-17: re-opened MSF + WHO card; 10 IU / 5-10 IU, 20 IU in 1 L over 4 h (WHO) / 2 h (MSF), 60 IU max match. Added grand-multipara caution, WHO 15-min monitoring and escalation line.",
         "Drafter round 20b 2026-12-24: MSF ONC 7.4 read for card H474; only the 'Verify that there is no second twin.' line is added here (no dose change).",
-        "Merger round 20b 2026-12-24 (vetter A C5/O1): the second-twin warning is single publisher (MSF ONC 7.4 and 6.2); WHO-PPH has no such sentence (checked by vetter A). It narrows when to give the drug and adds no dose or limit, so the status is unchanged; it is not part of the Verified basis."
+        "Merger round 20b 2026-12-24 (vetter A C5/O1): the second-twin warning is single publisher (MSF ONC 7.4 and 6.2); WHO-PPH has no such sentence (checked by vetter A). It narrows when to give the drug and adds no dose or limit, so the status is unchanged; it is not part of the Verified basis.",
+        "Merger round 21 (lead ruling 2): min_age_years stays null. The round 21 draft's chosen minimum age (sets b1/b2) was NOT merged: no hard refusal of a life-saving drug on a chosen age alone. Vetter A round 21 R1: it refused this first-line drug for a pregnant girl while misoprostol and carbetocin, which have no minimum age, still gave a dose; a wrong pregnant=True is already guarded by the birth named in this use and by the newborn rule (inference, vetter A). Open for a later set round: a non-blocking AGE CHECK line for pregnancy-only entries (vetter A O1). (merger round 21, 2026-12-24)"
       ],
       "pregnancy_only": true
     },
@@ -20614,7 +20625,7 @@
         "Norlevo"
       ],
       "route": "oral",
-      "indication": "emergency contraception after unprotected sex: woman 16 and over",
+      "indication": "emergency contraception after unprotected sex or rape for a woman 16 and over (including a repeat or another dose if she vomits or vomited or is vomiting or threw up within hours of the tablet and a double dose if she is taking enzyme-inducing drugs or enzyme inducers or medicines or medication such as rifampicin or rifampin rifabutin efavirenz nevirapine lopinavir ritonavir phenobarbital phenytoin carbamazepine griseofulvin): woman 16 and over",
       "dose_mg_per_kg": null,
       "frequency": "single dose",
       "max_single_dose_mg": null,
@@ -20716,6 +20727,22 @@
           "doses_per_day": [
             1,
             1
+          ],
+          "lead_if_any_word": [
+            "inducer",
+            "inducers",
+            "inducing",
+            "rifampicin",
+            "rifampin",
+            "rifabutin",
+            "efavirenz",
+            "nevirapine",
+            "lopinavir",
+            "ritonavir",
+            "phenobarbital",
+            "phenytoin",
+            "carbamazepine",
+            "griseofulvin"
           ]
         },
         {
@@ -20749,7 +20776,9 @@
         "[vetter A 2026-12-17] Under-16 alternative max_age 15.99 = WHO 'under 16' (so it no longer shows as applying to adults).",
         "[vetter B 2026-12-17] Re-opened MSF and WHO PQ SmPC: all doses, windows, enzyme-inducer rule, vaginal route (WHO 4.2), pregnancy and breastfeeding lines match; MSF list corrected to the full printed list. Opened the Plan B One-Step DailyMed label: NO age wording -> lower age 10 stays chosen and labelled. Status stays Provisional only because of that chosen age (main 16+ dose: MSF + WHO + Plan B agree).",
         "[vetter B 2026-12-17] Removed the [unsupported] seek_help line on sex without consent (no opened source; writer note). The topic belongs on a card with a source, not in the dose table.",
-        "[drafter round 20a 2026-12-24] Card H472 items 'EC vomiting re-dose' and 'enzyme-inducer double dose' moved here. Two more publishers' documents opened (WHO/UNFPA/UNHCR CMR 2020; MSF 2014 protocol): both print the 2-hour re-dose and the double dose, agreeing with the live MSF ED and WHO SmPC doubling. CMR 'within 120 hours' agrees with MSF. No live value changed; status stays Provisional (the chosen lower age 10 is unchanged)."
+        "[drafter round 20a 2026-12-24] Card H472 items 'EC vomiting re-dose' and 'enzyme-inducer double dose' moved here. Two more publishers' documents opened (WHO/UNFPA/UNHCR CMR 2020; MSF 2014 protocol): both print the 2-hour re-dose and the double dose, agreeing with the live MSF ED and WHO SmPC doubling. CMR 'within 120 hours' agrees with MSF. No live value changed; status stays Provisional (the chosen lower age 10 is unchanged).",
+        "Drafter round 21 (set d1): main use widened so re-dose and double-dose calls match (vetter B round 20a L9; merger 20a ruling 12). Old indication, kept here: 'emergency contraception after unprotected sex: woman 16 and over'. The added words come from this entry's own sourced lines (vomiting re-dose, double dose with enzyme-inducing drugs and the MSF list); no number added. (drafter round 21, 2026-12-24)",
+        "Merger round 21 (lead ruling 5): main use also carries 'or threw up' (merger adaptation: a plain word for the sourced vomiting re-dose), 'or enzyme inducers' (the WHO SmPC word; vetter B O4) and 'or rifampin' (the US name, from the Plan B line). The double-dose alternative has lead_if_any_word: when the call names an enzyme inducer (the MSF list, 'rifampin' from the Plan B line, 'inducer', 'inducers', 'inducing'), the reply leads with that double dose (lead_dose and a first warning); with a negation or doubt word in the call, only the first warning points to it. Basis: for women on enzyme inducers MSF and the WHO SmPC give the double dose and no source gives the single tablet; Plan B gives a referral (vetter A round 21 section 3). Inference (vetter A): MSF's list ends 'etc.', so an inducer not on the list does not trigger the lead; the warnings still name the rule. Vomiting calls still lead with the main dose (the re-dose is the same tablet). (merger round 21, 2026-12-24)"
       ],
       "doses_per_day": [
         1,
@@ -25139,7 +25168,7 @@
       "max_daily_mg": null,
       "max_daily_mg_per_kg": null,
       "min_age_years": 0,
-      "max_age_years": 0.499,
+      "max_age_years": 0.5,
       "min_weight_kg": null,
       "max_weight_kg": null,
       "newborn_ok": true,
@@ -25175,9 +25204,11 @@
         "Provisional: single source (MSF).",
         "Vetter A 2026-12-17: MSF and WHO NLIS re-opened; all figures match. WHO line is now quoted fragments, no longer a paraphrase.",
         "Vetter A 2026-12-17: every source re-opened (23 pages); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
-        "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional."
+        "Vetter B 2026-12-17: sources re-opened independently (26 fetches of the 20 source URLs, 0 WebSearches); doses, frequencies, maxima, bands, routes and contraindications checked against the re-read before reading vetter A's report. Re-reads are fetch-tool output (quoted fragments + paraphrase), not raw text. Status: Provisional.",
+        "Merger round 21 (lead ruling 3): max_age_exclusive true = the printed 'under' limit is read as printed: age 0.5 years and over is not covered by this entry, and vitamin_a_routine_6to11m starts at 0.5 (no gap, no overlap). max_age_years 0.499 -> 0.5 + flag; before, ages from 0.499 to 0.5 got no routine vitamin A entry. No dose changed. (merger round 21, 2026-12-24)"
       ],
-      "avoid_in_pregnancy": null
+      "avoid_in_pregnancy": null,
+      "max_age_exclusive": true
     },
     {
       "id": "vitamin_a_routine_6to11m",
@@ -44877,7 +44908,8 @@
       "alternative_doses": [],
       "field_notes": [
         "Single publisher -> Provisional (drafter round 20b 2026-12-24).",
-        "Age bands: WHO prints only 'ADULT' and 'CHILD' with no ages. Child 1 month to 17 years and adult 18 and over are copied from the live benzylpenicillin_leptospirosis entries (drafter choice, not a sourced number; a design of experiment would not help - lead/vetters decide). Newborns refused (WHO names none)."
+        "Age bands: WHO prints only 'ADULT' and 'CHILD' with no ages. Child 1 month to 17 years and adult 18 and over are copied from the live benzylpenicillin_leptospirosis entries (drafter choice, not a sourced number; a design of experiment would not help - lead/vetters decide). Newborns refused (WHO names none).",
+        "Drafter round 21 (set c1): confirm_condition added, keywords and required words copied from metronidazole_wound_prophylaxis_adult (question adapted: penicillin treatment pointer). A call must name a wound or injury, or the entry id. Closes the round 20b merger's open item. (drafter round 21, 2026-12-24)"
       ],
       "id": "benzylpenicillin_wound_prophylaxis_adult",
       "name": "Benzylpenicillin",
@@ -44886,7 +44918,29 @@
       "doses_per_day": [
         1,
         1
-      ]
+      ],
+      "confirm_condition": {
+        "keywords": [
+          "wound",
+          "injur",
+          "laceration",
+          "fracture",
+          "trauma"
+        ],
+        "requires_any_word": [
+          "wound",
+          "wounds",
+          "injury",
+          "injuries",
+          "injured",
+          "laceration",
+          "lacerations",
+          "fracture",
+          "fractures",
+          "trauma"
+        ],
+        "question": "This is ONE dose of IV prophylaxis for a wound at HIGH risk of infection (WHO Protocol 3), not treatment and not prophylaxis for anything else. WHO: 'Antibiotic prophylaxis is indicated in situations or wounds at high risk to become infected such as:' 'contaminated wounds, penetrating wounds, abdominal trauma, compound fractures, lacerations greater than 5 cm, wounds with devitalized tissue, high risk anatomical sites such as hand or foot. etc.' [vetter A round 20b re-opened the page 2026-12-24; quote as returned verbatim by the fetch tool] Is there such a wound or injury, not yet infected? If yes, call again with indication set to this entry id. If already infected: benzylpenicillin_wound_infection_adult (adults; the WHO child penicillin G treatment line is not in this table - GAP) with metronidazole_wound_infection_adult / _child."
+      }
     },
     {
       "alternative_names": [
@@ -44933,7 +44987,8 @@
       "alternative_doses": [],
       "field_notes": [
         "Single publisher -> Provisional (drafter round 20b 2026-12-24).",
-        "Age bands: WHO prints only 'ADULT' and 'CHILD' with no ages. Child 1 month to 17 years and adult 18 and over are copied from the live benzylpenicillin_leptospirosis entries (drafter choice, not a sourced number; a design of experiment would not help - lead/vetters decide). Newborns refused (WHO names none)."
+        "Age bands: WHO prints only 'ADULT' and 'CHILD' with no ages. Child 1 month to 17 years and adult 18 and over are copied from the live benzylpenicillin_leptospirosis entries (drafter choice, not a sourced number; a design of experiment would not help - lead/vetters decide). Newborns refused (WHO names none).",
+        "Drafter round 21 (set c2): confirm_condition added, keywords and required words copied from metronidazole_wound_prophylaxis_child (question adapted: no child penicillin treatment line in the table). A call must name a wound or injury, or the entry id. Closes the round 20b merger's open item. (drafter round 21, 2026-12-24)"
       ],
       "id": "benzylpenicillin_wound_prophylaxis_child",
       "name": "Benzylpenicillin",
@@ -44942,7 +44997,29 @@
       "doses_per_day": [
         1,
         1
-      ]
+      ],
+      "confirm_condition": {
+        "keywords": [
+          "wound",
+          "injur",
+          "laceration",
+          "fracture",
+          "trauma"
+        ],
+        "requires_any_word": [
+          "wound",
+          "wounds",
+          "injury",
+          "injuries",
+          "injured",
+          "laceration",
+          "lacerations",
+          "fracture",
+          "fractures",
+          "trauma"
+        ],
+        "question": "This is ONE dose of IV prophylaxis for a wound at HIGH risk of infection (WHO Protocol 3), not treatment and not prophylaxis for anything else. WHO: 'Antibiotic prophylaxis is indicated in situations or wounds at high risk to become infected such as:' 'contaminated wounds, penetrating wounds, abdominal trauma, compound fractures, lacerations greater than 5 cm, wounds with devitalized tissue, high risk anatomical sites such as hand or foot. etc.' [vetter A round 20b re-opened the page 2026-12-24; quote as returned verbatim by the fetch tool] Is there such a wound or injury, not yet infected? If yes, call again with indication set to this entry id. If already infected: benzylpenicillin_wound_infection_adult (adults; the WHO child penicillin G treatment line is not in this table - GAP) with metronidazole_wound_infection_adult / _child."
+      }
     },
     {
       "alternative_names": [
@@ -45377,6 +45454,11 @@
       "date": "2026-12-24",
       "by": "lead",
       "change": "merged round 16 (4 entries: 3HR TB prevention with HR 75/150, bands 25-<30, 30-<35, 35-<65, 65+ kg) after med vet A and B (MED_VET_16_A.md, MED_VET_16_B.md); all FIX items applied in staging/round16_merge.py -> round16_final.json. Lead rulings: 65 kg+ main = CDC/Canada stricter 300/600 mg in printed mg only, WHO-PQ 5 tablets a labelled alternative, no tablet equivalent (owner policy pending); other bands WHO-PQ main, CDC/Canada unranked; avoid_in_pregnancy set (Canada stricter); all Provisional. Calculator: treatment words never match these prevention entries, a prevention word is required to confirm, and a negation guard applies to every gated entry. 482 -> 486 entries."
+    },
+    {
+      "date": "2026-12-24",
+      "by": "lead",
+      "change": "merged round 21 (first round with set edits to live entries) via staging/round21_merge.py after med vet A and B (MED_VET_21_A.md, MED_VET_21_B.md); see MED_MERGE_21.md. Sets: c1/c2 benzylpenicillin wound prophylaxis gated like metronidazole; d1 levonorgestrel main use widened; l1 lead_if_any_word on the double-dose line; x1-x9 max_age_exclusive on zinc (both under-6-month lines), vitamin A measles and routine under 6 months, vitamin D rickets under 3 months. Dropped: a1 (zinc 0.499) and b1/b2 (oxytocin PPH min age). Code: bool age/weight/strength refused, SDK raw arguments with the built-in schema, ages under 1 y to 4 significant figures, 'no wound' negation. No dose number changed; no status changed; entry count unchanged."
     }
   ]
 }

@@ -87,6 +87,22 @@ def _negated(q):
     return bool(_NEG_RE.search(q)) or bool(_DOUBT_WORDS & set(_words(q)))
 
 
+_REQ_NEG_WORDS = {"no", "without", "non"}
+
+
+def _negated_words(q):
+    """Whole words of q that have 'no', 'without' or 'non' among the two words before them in the same clause
+    (round 21 merge, lead ruling 6; vetter B O3): 'no wound', 'without a wound', 'no open wound' -> 'wound'.
+    Used for requires_any_word only: a required word named this way vetoes the confirmation."""
+    out = set()
+    for clause in re.split(r"[,;.:!?()\n]", str(q or "").lower()):
+        ws = _words(clause)
+        for i, w in enumerate(ws):
+            if _REQ_NEG_WORDS & set(ws[max(0, i - 2):i]):
+                out.add(w)
+    return out
+
+
 def _excluded_by_words(e, q):
     """True if the indication carries one of the entry's excluded_if_any_word (e.g. 'treatment' on a
     prevention entry). The entry id itself never excludes."""
@@ -127,15 +143,34 @@ def _fmt_w(x):
     return _fmt(x)
 
 
+def _fmt_age(x, limit=None):
+    """Ages in refusal and limit texts (round 21 merge, lead ruling 3; vetter A R3, vetter B O2): under 1 year,
+    4 significant figures (0.0218 shows as 0.0218, not 0.02; 0.4995 as 0.4995, not 0.5); otherwise as _fmt. If the
+    age would still look equal to the limit it is refused against (11.999 under 12), up to 6 significant figures.
+    Display only: no limit is changed."""
+    if x is None:
+        return "None"
+    v = float(x)
+    s = ("%.4g" % v) if 0 < abs(v) < 1 else _fmt(v)
+    if limit is not None and v != float(limit) and s == _fmt_age(limit):
+        s = "%.6g" % v
+    return s
+
+
 # ---------------------------------------------------------------- limits
-def _over_max(age, mx):
+def _over_max(age, mx, exclusive=False):
     """True if age is above the maximum age mx.
 
     A maximum with a fractional part >= .98 (e.g. 5.99) means 'under the next
     whole year': age >= ceil(mx) is over, so 5.995 is still covered.
+    exclusive=True (the spec's max_age_exclusive; round 21 merge, vetter B O1 / vetter A O3): mx is a printed
+    'under X' limit, so age >= mx is over, with the same 1e-9 tolerance as the min_age check: an entry or line
+    starting at min_age_years == mx picks up exactly where this one stops (no gap, no overlap).
     """
     if mx is None or age is None:
         return False
+    if exclusive:
+        return age >= mx - 1e-9
     if mx - math.floor(mx) >= 0.98 - 1e-9:
         return age >= math.ceil(mx)
     return age > mx
@@ -152,10 +187,12 @@ def _refusal(spec, age, weight, newborn_ok=False):
     this age/weight, else None. Uses only spec's own limits."""
     mn = spec.get("min_age_years")
     if mn is not None and age < mn - 1e-9:
-        return "Not covered under age %s years (person is %s)." % (_fmt(mn), _fmt(age))
+        return "Not covered under age %s years (person is %s)." % (_fmt_age(mn), _fmt_age(age, mn))
     mx = spec.get("max_age_years")
-    if _over_max(age, mx):
-        return "Not covered above age %s years (person is %s)." % (_fmt(mx), _fmt(age))
+    if _over_max(age, mx, spec.get("max_age_exclusive") is True):
+        if spec.get("max_age_exclusive") is True:
+            return "Only covers age under %s years (person is %s)." % (_fmt_age(mx), _fmt_age(age, mx))
+        return "Not covered above age %s years (person is %s)." % (_fmt_age(mx), _fmt_age(age, mx))
     mw = spec.get("min_weight_kg")
     if mw is not None and weight < mw - 1e-9:
         return "Not covered under %s kg (person is %s kg)." % (_fmt(mw), _fmt(weight))
@@ -163,7 +200,7 @@ def _refusal(spec, age, weight, newborn_ok=False):
     if xw is not None and weight >= xw:
         return "Only covers weight under %s kg (person is %s kg)." % (_fmt(xw), _fmt(weight))
     if _adult_only_fixed(spec) and age < ADULT_YEARS:
-        return "This is an adult-only fixed dose; the source gives no dose under 18 (person is %s)." % _fmt(age)
+        return "This is an adult-only fixed dose; the source gives no dose under 18 (person is %s)." % _fmt_age(age, ADULT_YEARS)
     if age < NEWBORN_YEARS and not newborn_ok and mn is None:
         return "Newborns (under 1 month) are not covered by this source."
     return None
@@ -174,12 +211,13 @@ def _range_text(e):
     """Plain text of an entry's age/weight limits, e.g. 'age 1 to 6.99 years, 15 kg and over'."""
     parts = []
     mn, mx = e.get("min_age_years"), e.get("max_age_years")
+    under = "under " if e.get("max_age_exclusive") is True else ""
     if mn is not None and mx is not None:
-        parts.append("age %s to %s years" % (_fmt(mn), _fmt(mx)))
+        parts.append("age %s to %s%s years" % (_fmt_age(mn), under, _fmt_age(mx)))
     elif mn is not None:
-        parts.append("age %s years and over" % _fmt(mn))
+        parts.append("age %s years and over" % _fmt_age(mn))
     elif mx is not None:
-        parts.append("age up to %s years" % _fmt(mx))
+        parts.append("age %s%s years" % (under or "up to ", _fmt_age(mx)))
     mw, xw = e.get("min_weight_kg"), e.get("max_weight_kg")
     if mw is not None and xw is not None:
         parts.append("%s to under %s kg" % (_fmt(mw), _fmt(xw)))
@@ -202,8 +240,8 @@ def _distance(e, age, weight):
     mn, mx = e.get("min_age_years"), e.get("max_age_years")
     if mn is not None and age < mn:
         d = max(d, (mn - age) / max(mn, 1e-3))
-    if mx is not None and _over_max(age, mx):
-        d = max(d, (age - mx) / max(age, 1e-3))
+    if mx is not None and _over_max(age, mx, e.get("max_age_exclusive") is True):
+        d = max(d, (age - mx) / max(age, 1e-3) + (1e-6 if e.get("max_age_exclusive") is True else 0.0))
     mw, xw = e.get("min_weight_kg"), e.get("max_weight_kg")
     if mw is not None and weight < mw:
         d = max(d, (mw - weight) / mw)
@@ -835,6 +873,19 @@ def drug_dose(medicine, age_years, weight=None, indication=None, route=None,
     yourself. weight_kg is a keyword-only legacy name: it is accepted only with weight_unit 'kg' (a number
     named kg sent with 'lb' or 'g' is refused - lead ruling A R1). weight_confirmed=True is the same as adding a
     ', weight confirmed' clause to the indication (same rules)."""
+    # round 21 (drafter 2026-12-24; vetter A round 19 O2): True/False is not a weight. Python reads True as 1 and
+    # False as 0, so weight=True was a 1 kg dose (the weight guard only gated it). Refused before anything else.
+    if isinstance(weight, bool) or isinstance(weight_kg, bool):
+        return {"error": "WEIGHT IS NOT A NUMBER - NO DOSE GIVEN. The weight was given as true/false (%r), not as "
+                         "the number on the scale. Call again with weight set to the number exactly as weighed "
+                         "and weight_unit. %s" % (weight if isinstance(weight, bool) else weight_kg, _UNIT_HELP),
+                "weight_unit_options": list(WEIGHT_UNITS)}
+    # vetter B round 21 (R1; lead ruling 4): the same for age and the strength numbers. age_years=True was read as
+    # 1 year (a dose for a 1-year-old), False as a newborn; strength_mg=True as a 1 mg tablet (tablet count off).
+    for _nm, _v in (("age_years", age_years), ("strength_mg", strength_mg), ("strength_per_ml", strength_per_ml)):
+        if isinstance(_v, bool):
+            return {"error": "%s IS NOT A NUMBER - NO DOSE GIVEN. %s was given as true/false (%r), not as a "
+                             "number. Call again with %s set to the number." % (_nm.upper(), _nm, _v, _nm)}
     if weight is not None and weight_kg is not None and weight is not weight_kg:
         same = False
         try:
@@ -1115,7 +1166,9 @@ def _drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
             if _negated(q) or not any(k.lower() in _strip_own_use(e, q) for k in cc.get("keywords", [])):
                 return False
             need = {w.lower() for w in cc.get("requires_any_word") or []}
-            return not need or bool(need & set(_words(q)))
+            # round 21 merge (lead ruling 6, vetter B O3): a required word right after no/without/non ('no wound')
+            # vetoes the confirmation, even if the entry's own use text names it elsewhere in the call
+            return not need or (bool(need & set(_words(q))) and not (need & _negated_words(q)))
         if not all(_confirmed(e) for e in gated):
             return {"confirm": [{"id": e.get("id"), "question": e["confirm_condition"].get("question")}
                                 for e in gated if not _confirmed(e)],
@@ -1215,6 +1268,25 @@ def _drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
     if res["other_doses"]:
         res["other_doses_note"] = ("Other sources give these doses. They are shown alongside the main "
                                    "dose; see disagreements for how they differ.")
+    # round 21 merge (lead ruling 5; vetter A R4): an alternative with lead_if_any_word leads the reply when the
+    # call names one of its words. The entry's own use text is removed first, so a copied use never triggers it.
+    # With a negation or doubt word in the call, only a first warning points to it. Nothing is removed.
+    rest = _strip_own_use(e, q)
+    for a, b in zip(alts, res["other_doses"]):
+        hit = sorted({str(w).lower() for w in a.get("lead_if_any_word") or []} & set(_words(rest)))
+        if not hit or not b.get("applies"):
+            continue
+        if _negated(rest):
+            res["warnings"].insert(0, "CHECK: the call names %s but also a negation or doubt word. If that "
+                                       "applies to this person, the dose is the other dose '%s' (in other_doses), "
+                                       "not the main dose." % (", ".join(hit), b.get("label")))
+        else:
+            res["warnings"].insert(0, "LEAD DOSE: the call names %s, so the dose for this person is '%s' "
+                                       "(lead_dose, also in other_doses), not the main dose. The main dose and "
+                                       "every other dose are still shown." % (", ".join(hit), b.get("label")))
+            res = dict([("lead_dose", b), ("lead_reason", "The call names %s." % ", ".join(hit))]
+                       + list(res.items()))
+        break
     return res
 
 
