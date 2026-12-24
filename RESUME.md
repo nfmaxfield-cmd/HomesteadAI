@@ -96,3 +96,9 @@
 - R17 second vet D done (1b40c4a). R18 first vet a done (858e234: H741-H747 all Provisional, all need 2nd vet).
 - Running: R17 second vet A (resumed after restart), R17 first vet a H692-H698 (waiting on owner permission), R18 writer G2 H748-H754 (resumed), R18 second vets E (H741-H743) and F (H744-H747), R18 writer G3 H755-H761.
 - Next: R16 re-pass; R18 writers H762-H768, H769-H775, H776-H782, H783-H788; first vets of G2/G3; second vet of H693-H696 after first vet a.
+
+## State 2026-12-23 ~23:10 (lead, check-in)
+- R17 fully vetted (second vets A 8984833, D 1b40c4a, G 2c4aa91). R18 done so far: H741-H747 (2nd vets E 86b7e5e, F 58aa058), H755-H761 (1st c 1e9e1a6, 2nd h 091e14a for H755-H759).
+- Running: R18 first vet b H748-H754 (waiting on owner permission), writer G4 H762-H768 (resumed), writer G5 H769-H775, re-pass (H715 NIOSH, H601 lye carry, H669 H666 H668 H656 H670 H651).
+- Next: second vet of H748 H749 H753 (+H750) after first vet b; R18 writers H776-H782 (care: H776 unarmed self-defense, H778 reloading process/safety NO load data, H781 requests to die = palliative/communication/law, no methods) and H783-H788; first vets of G4/G5.
+- Medicine round 11 candidates also: antimalarial (H695).
