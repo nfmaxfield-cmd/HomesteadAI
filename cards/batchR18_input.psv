@@ -1,0 +1,49 @@
+ID|Domain|Subcategory|Covers|Priority|Best source|Notes
+H741|Metalworking|Smelting ore|Bloomery iron from ore|P3|To identify|planning/GAP_AUDIT.md old K259 named (not proposed)
+H742|Metalworking|Soldering and tinsmithing|Soldering, repairing pots and containers|P3|To identify|reconstructed
+H743|Metalworking|Heat treating and hardening|Hardening, tempering tools|P3|To identify|reconstructed
+H744|Energy and power|Long-life batteries|Nickel-iron cells, electrolyte renewal, lead-acid reconditioning|P3|To identify|planning/add_expert.psv
+H745|Energy and power|Power transmission|Belts, pulleys, line shafts, clutches for shared machines|P3|To identify|planning/add_expert.psv
+H746|Energy and power|Wind power|Small wind turbines, repair|P3|To identify|reconstructed
+H747|Energy and power|Micro-hydro|Small hydro, water wheels|P3|Practical Action micro-hydro briefs|recovered/7becf8be-saturation2.txt old K228/K247 inferred
+H748|Energy and power|Wood gas|Gasifiers for engines|P3|FEMA wood gas generator plans (1989)|recovered/d08959fa-review.md K226 -> Repair
+H749|Energy and power|Alcohol fuel and biodiesel|Fuel alcohol, engine conversion, biodiesel|P3|Practical Action brief "Liquid Biofuels"|recovered/03a0f674-anchors_check.md 23 / Fuels and lubricants; recovered/d08959fa-review.md K227
+H750|Energy and power|Solar water heating|Batch and thermosiphon heaters|P3|Practical Action brief "Solar Water Heating"|recovered/03a0f674-anchors_check.md 23 / Solar water heating; recovered/d08959fa-review.md overlap K223 vs K485
+H751|Energy and power|Candles and lighting fuels|Candle making, tallow and wax|P3|To identify|reconstructed
+H752|Energy and power|Human and animal power|Treadles, pedal power, animal treadmills|P3|To identify|reconstructed
+H753|Basic chemistry and materials|Basic industrial chemicals|Potash and soda ash; sulfuric acid and chlorine are excluded (see docs/EXCLUDED_TOPICS.md)|P3|The Knowledge (Dartnell), substances and applied chemistry chapters|planning/add_expert.psv; covers trimmed to library limits
+H754|Basic chemistry and materials|Plastics repair and reuse|Plastic types, welding polyethylene tanks and pipe, safe reuse|P3|To identify|planning/add_expert.psv
+H755|Basic chemistry and materials|Lime and plaster|Burning lime, plaster of Paris, mortar|P3|To identify|recovered/7becf8be-saturation2.txt old K305 inferred
+H756|Basic chemistry and materials|Charcoal making|Kilns, retorts, forge charcoal|P3|To identify|recovered/d08959fa-review.md K306 -> Repair
+H757|Basic chemistry and materials|Chemistry reference|General chemistry, safe lab practice|P3|To identify|recovered/d08959fa-review.md K312 -> Repair
+H758|Basic chemistry and materials|Coal, peat and coking|Finding and cutting coal and peat, coking (Regional)|P3|To identify|recovered/d08959fa-review.md overlap K219 vs K316
+H759|Communications|Wired telephone and telegraph|Field-telephone lines, magneto phones, telegraph keys|P3|To identify|planning/add_expert.psv
+H760|Communications|Morse code|Learning and using CW|P3|To identify|reconstructed
+H761|Communications|Mesh and local data networks|Offline wifi mesh, LoRa messaging|P3|To identify|reconstructed
+H762|Hides, leather and fur|Bone, horn and antler work|Tools, handles, buttons, combs, containers|P3|To identify|planning/add_expert.psv
+H763|Hides, leather and fur|Leatherwork|Harness, belts, sewing leather|P3|To identify|reconstructed
+H764|Hides, leather and fur|Fur processing|Skinning, fleshing, drying furs|P3|To identify|reconstructed
+H765|History, arts and recreation|Oral history and storytelling|Recording elders' skills, passing stories down|P3|Foxfire series (as the method model)|planning/add_expert.psv; review keep K514 drop K475 (recording elders' skills)
+H766|History, arts and recreation|History reference|World and local history, how we got here|P3|To identify|recovered/d08959fa-review.md K469/K470 -> Repair
+H767|History, arts and recreation|Music and instruments|Making and repairing instruments, songs|P3|To identify|recovered/d08959fa-review.md K471 -> Repair
+H768|History, arts and recreation|Arts and crafts|Drawing, carving, decorating|P3|To identify|reconstructed
+H769|History, arts and recreation|Literature and stories|Books for reading aloud, story collections|P3|Project Gutenberg|reconstructed
+H770|Weather and climate|Long-term climate shift (Regional)|Shifting zones over decades, choosing varieties for the future climate (Regional)|P3|To identify|planning/add_expert.psv
+H771|Teeth, eyes and ears|Lens grinding|Grinding and fitting spectacle lenses|P3|To identify|planning/GAP_AUDIT.md old K033 named (not proposed)
+H772|Seeds and plant breeding|Plant breeding and selection|Selecting for local adaptation, landraces|P3|Breed Your Own Vegetable Varieties (Deppe)|recovered/d08959fa-review.md thin domain (Seeds 3 rows)
+H773|Seeds and plant breeding|Seed bank and community exchange|Community seed libraries, regional varieties|P3|To identify|reconstructed
+H774|Electrical and electronics|Electric motor repair and rewinding|Motor faults, bearings, rewinding|P3|To identify|recovered/d08959fa-review.md K237 -> Repair
+H775|Electrical and electronics|Protecting electronics|EMP and surge protection myths and facts, storage|P3|To identify|reconstructed
+H776|Personal self-defense and fitness|Unarmed self-defense|Basic self-defense and escape|P3|US Army TC 3-25.150 Combatives (supersedes FM 3-25.150)|recovered/03a0f674-anchors_check.md 34 / Unarmed self-defense
+H777|Personal self-defense and fitness|Physical fitness for farm work|Strength, endurance, mobility for heavy work|P3|To identify|reconstructed
+H778|Firearms (lawful use and care)|Reloading process and safety|Process and safety only; charge must be read from a published manual (no load data in library)|P3|Published reloading manuals (owner downloads)|docs/EXCLUDED_TOPICS.md old K332 named
+H779|Home and property security|Guard dogs|Training dogs to guard people and property|P3|To identify|recovered/03a0f674-anchors_check.md 36 / Guard dogs
+H780|Home and property security|Locks and keys|Lock repair, rekeying|P3|To identify|recovered/d08959fa-review.md K341 -> Repair
+H781|Elders and disability|Requests to die|Ethics and response to requests for assisted death|P3|To identify|recovered/7becf8be-saturation2.txt old K437/K676 inferred
+H782|Elders and disability|Hearing and vision loss in elders|Communication, aids|P3|To identify|reconstructed
+H783|Religion, ethics and meaning|Philosophy and ethics|Ethics, moral reasoning|P3|To identify|recovered/d08959fa-review.md K477 -> Repair
+H784|Religion, ethics and meaning|Community celebrations and calendar|Holidays, harvest festivals|P3|To identify|reconstructed
+H785|Religion, ethics and meaning|Pastoral care|Chaplaincy-style support for the dying and grieving|P3|To identify|reconstructed
+H786|Fencing, land and boundaries|Living fences and hedgerows|Live fences, hedge laying|P3|Practical Action brief "Live Fencing"|recovered/03a0f674-anchors_check.md 58 / Living fences and hedgerows; recovered/d08959fa-review.md K488 -> Repair
+H787|Fencing, land and boundaries|Stone walls|Building and rebuilding dry stone walls (Regional)|P3|To identify|recovered/7becf8be-saturation2.txt old K487 inferred
+H788|Fencing, land and boundaries|Land restoration|Restoring overgrazed or damaged land|P3|To identify|recovered/d08959fa-review.md K466 restoration only
