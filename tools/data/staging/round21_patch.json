@@ -1,0 +1,352 @@
+{
+  "round": "21",
+  "date": "2026-12-24",
+  "base_sha256": "486ebb95473667fc5d84e2b3af5b86d09657aeede701a874d21576517b57ccb9",
+  "base_calc_sha256": "88c3136f156d7a212eb4f3a3699e2f60a2029d228cda68dd68e34e912e02c327",
+  "web": "none",
+  "sets": [
+    {
+      "sid": "a1",
+      "id": "zinc_oral_diarrhoea_child",
+      "path": [
+        "alternative_doses",
+        0,
+        "max_age_years"
+      ],
+      "before": 0.5,
+      "after": 0.499,
+      "why": "WHO/UNICEF 'infants under six months' encoded as under 6 months (0.499), so at exactly 0.5 y only the 20 mg main dose and the MSF 20 mg line apply; arithmetic encoding, not a printed figure",
+      "quotes": [
+        {
+          "file": "MED_VET_20b_B.md",
+          "item": "O2",
+          "quote": "At exactly 0.5 years, both 10 mg alternatives (WHO and MSF) show applies=True next to the 20 mg main dose, because the alternatives' max_age 0.5 includes 0.5. The live WHO alternative already does this."
+        },
+        {
+          "file": "MED_MERGE_20b.md",
+          "item": "Zinc",
+          "quote": "the MSF under-6-month line ends at 0.499 (arithmetic encoding of \"under 6 months\", the library convention as on vitamin_a_measles_under6m). The MSF 20 mg line starts at 0.5."
+        },
+        {
+          "file": "MED_MERGE_20b.md",
+          "item": "Open (lead)",
+          "quote": "The live WHO zinc under-6-month alternative and the live oxytocin PPH entries still have max age 0.5 / no min age. These are live values, and this round was append-only."
+        }
+      ],
+      "copied_from": [
+        [
+          "vitamin_a_measles_under6m",
+          [
+            "max_age_years"
+          ]
+        ],
+        [
+          "zinc_oral_diarrhoea_child",
+          [
+            "alternative_doses",
+            3,
+            "max_age_years"
+          ]
+        ]
+      ],
+      "chosen": null
+    },
+    {
+      "sid": "b1",
+      "id": "oxytocin_pph_prevention",
+      "path": [
+        "min_age_years"
+      ],
+      "before": null,
+      "after": 12,
+      "why": "pregnant=True alone let any age through; under 12 is now refused",
+      "quotes": [
+        {
+          "file": "MED_VET_20b_B.md",
+          "item": "O1",
+          "quote": "The new pregnancy_only entries have no minimum age. pregnant=True at age 5 returns the twin oxytocin entry, and at 0.5 years returns VariZIG; the live oxytocin entries behave the same."
+        },
+        {
+          "file": "MED_VET_20b_B.md",
+          "item": "O1",
+          "quote": "If wanted, use the library convention of min_age 12 (from cefalexin_cystitis_pregnancy), labelled as chosen."
+        },
+        {
+          "file": "MED_VET_20b_A.md",
+          "item": "C5",
+          "quote": "The warning adds no dose and no limit. It only narrows when to give the drug, so the Verified dose basis is unchanged."
+        }
+      ],
+      "copied_from": [
+        [
+          "oxytocin_labour_second_twin",
+          [
+            "min_age_years"
+          ]
+        ],
+        [
+          "cefalexin_cystitis_pregnancy",
+          [
+            "min_age_years"
+          ]
+        ]
+      ],
+      "chosen": "CHOSEN (library convention for pregnancy entries); no source prints an age"
+    },
+    {
+      "sid": "b2",
+      "id": "oxytocin_pph_treatment",
+      "path": [
+        "min_age_years"
+      ],
+      "before": null,
+      "after": 12,
+      "why": "pregnant=True alone let any age through; under 12 is now refused",
+      "quotes": [
+        {
+          "file": "MED_VET_20b_B.md",
+          "item": "O1",
+          "quote": "The new pregnancy_only entries have no minimum age. pregnant=True at age 5 returns the twin oxytocin entry, and at 0.5 years returns VariZIG; the live oxytocin entries behave the same."
+        },
+        {
+          "file": "MED_VET_20b_B.md",
+          "item": "O1",
+          "quote": "If wanted, use the library convention of min_age 12 (from cefalexin_cystitis_pregnancy), labelled as chosen."
+        },
+        {
+          "file": "MED_VET_20b_A.md",
+          "item": "C5",
+          "quote": "The warning adds no dose and no limit. It only narrows when to give the drug, so the Verified dose basis is unchanged."
+        }
+      ],
+      "copied_from": [
+        [
+          "oxytocin_labour_second_twin",
+          [
+            "min_age_years"
+          ]
+        ],
+        [
+          "cefalexin_cystitis_pregnancy",
+          [
+            "min_age_years"
+          ]
+        ]
+      ],
+      "chosen": "CHOSEN (library convention for pregnancy entries); no source prints an age"
+    },
+    {
+      "sid": "c1",
+      "id": "benzylpenicillin_wound_prophylaxis_adult",
+      "path": [
+        "confirm_condition"
+      ],
+      "before": "<absent>",
+      "after": {
+        "keywords": [
+          "wound",
+          "injur",
+          "laceration",
+          "fracture",
+          "trauma"
+        ],
+        "requires_any_word": [
+          "wound",
+          "wounds",
+          "injury",
+          "injuries",
+          "injured",
+          "laceration",
+          "lacerations",
+          "fracture",
+          "fractures",
+          "trauma"
+        ],
+        "question": "This is ONE dose of IV prophylaxis for a wound at HIGH risk of infection (WHO Protocol 3), not treatment and not prophylaxis for anything else. WHO: 'Antibiotic prophylaxis is indicated in situations or wounds at high risk to become infected such as:' 'contaminated wounds, penetrating wounds, abdominal trauma, compound fractures, lacerations greater than 5 cm, wounds with devitalized tissue, high risk anatomical sites such as hand or foot. etc.' [vetter A round 20b re-opened the page 2026-12-24; quote as returned verbatim by the fetch tool] Is there such a wound or injury, not yet infected? If yes, call again with indication set to this entry id. If already infected: benzylpenicillin_wound_infection_adult (adults; the WHO child penicillin G treatment line is not in this table - GAP) with metronidazole_wound_infection_adult / _child."
+      },
+      "why": "gate like metronidazole_wound_prophylaxis_adult: a wound or injury word, or the entry id",
+      "quotes": [
+        {
+          "file": "MED_MERGE_20b.md",
+          "item": "Open (lead)",
+          "quote": "Benzylpenicillin wound prophylaxis is not gated; only metronidazole is, as ruled."
+        },
+        {
+          "file": "MED_MERGE_20b.md",
+          "item": "WHO wound",
+          "quote": "The metronidazole prophylaxis entries now have a `confirm_condition` (a wound or injury word, or the id)."
+        },
+        {
+          "file": "MED_VET_20b_B.md",
+          "item": "O5",
+          "quote": "\"metronidazole\" + \"prophylaxis\" with no wound named returns the wound 1500 mg IV entry for an adult. The risk is low because the indication names the wound; lead decides whether to require \"wound\"."
+        }
+      ],
+      "copied_from": [
+        [
+          "metronidazole_wound_prophylaxis_adult",
+          [
+            "confirm_condition"
+          ]
+        ]
+      ],
+      "chosen": null
+    },
+    {
+      "sid": "c2",
+      "id": "benzylpenicillin_wound_prophylaxis_child",
+      "path": [
+        "confirm_condition"
+      ],
+      "before": "<absent>",
+      "after": {
+        "keywords": [
+          "wound",
+          "injur",
+          "laceration",
+          "fracture",
+          "trauma"
+        ],
+        "requires_any_word": [
+          "wound",
+          "wounds",
+          "injury",
+          "injuries",
+          "injured",
+          "laceration",
+          "lacerations",
+          "fracture",
+          "fractures",
+          "trauma"
+        ],
+        "question": "This is ONE dose of IV prophylaxis for a wound at HIGH risk of infection (WHO Protocol 3), not treatment and not prophylaxis for anything else. WHO: 'Antibiotic prophylaxis is indicated in situations or wounds at high risk to become infected such as:' 'contaminated wounds, penetrating wounds, abdominal trauma, compound fractures, lacerations greater than 5 cm, wounds with devitalized tissue, high risk anatomical sites such as hand or foot. etc.' [vetter A round 20b re-opened the page 2026-12-24; quote as returned verbatim by the fetch tool] Is there such a wound or injury, not yet infected? If yes, call again with indication set to this entry id. If already infected: benzylpenicillin_wound_infection_adult (adults; the WHO child penicillin G treatment line is not in this table - GAP) with metronidazole_wound_infection_adult / _child."
+      },
+      "why": "gate like metronidazole_wound_prophylaxis_child: a wound or injury word, or the entry id",
+      "quotes": [
+        {
+          "file": "MED_MERGE_20b.md",
+          "item": "Open (lead)",
+          "quote": "Benzylpenicillin wound prophylaxis is not gated; only metronidazole is, as ruled."
+        },
+        {
+          "file": "MED_MERGE_20b.md",
+          "item": "WHO wound",
+          "quote": "The metronidazole prophylaxis entries now have a `confirm_condition` (a wound or injury word, or the id)."
+        },
+        {
+          "file": "MED_VET_20b_B.md",
+          "item": "O5",
+          "quote": "\"metronidazole\" + \"prophylaxis\" with no wound named returns the wound 1500 mg IV entry for an adult. The risk is low because the indication names the wound; lead decides whether to require \"wound\"."
+        }
+      ],
+      "copied_from": [
+        [
+          "metronidazole_wound_prophylaxis_child",
+          [
+            "confirm_condition"
+          ]
+        ]
+      ],
+      "chosen": null
+    },
+    {
+      "sid": "d1",
+      "id": "levonorgestrel_emergency_contraception",
+      "path": [
+        "indication"
+      ],
+      "before": "emergency contraception after unprotected sex: woman 16 and over",
+      "after": "emergency contraception after unprotected sex or rape for a woman 16 and over (including a repeat or another dose if she vomits or vomited or is vomiting within hours of the tablet and a double dose if she is taking enzyme-inducing drugs or medicines or medication such as rifampicin rifabutin efavirenz nevirapine lopinavir ritonavir phenobarbital phenytoin carbamazepine griseofulvin): woman 16 and over",
+      "why": "main use (before the ':') carries the re-dose and double-dose words so those calls match this entry; the old main use is kept as the prefix (old calls still match by substring)",
+      "quotes": [
+        {
+          "file": "MED_VET_20a_B.md",
+          "item": "L9",
+          "quote": "Calls: `levonorgestrel, 25, 60, \"emergency contraception, vomited within 2 hours\"` and \"after rape, on efavirenz\" → \"No vetted entry\", because the words are not in the base use."
+        },
+        {
+          "file": "MED_MERGE_20a.md",
+          "item": "ruling 12",
+          "quote": "The keywords can only be fixed by changing the live entry's main use, which needs a `set`, and round 20a is append-only (the build guard refuses `set`)."
+        }
+      ],
+      "copied_from": [],
+      "chosen": null
+    }
+  ],
+  "appends": [
+    {
+      "id": "zinc_oral_diarrhoea_child",
+      "append": {
+        "disagreements": [
+          "Drafter round 21 (2026-12-24, set a1): the WHO/UNICEF under-6-month alternative ('10 mg per day for infants under six months old') now ends at 0.499 years (was 0.5), the same arithmetic encoding of 'under 6 months' as the MSF line and vitamin_a_measles_under6m. At exactly 6 months only the 20 mg main dose and the MSF 20 mg line apply. This closes the round 20b merger's open item. No dose changed. (drafter round 21, 2026-12-24)"
+        ]
+      }
+    },
+    {
+      "id": "oxytocin_pph_prevention",
+      "append": {
+        "contraindications": [
+          "Under 12 years: refused by the calculator. CHOSEN: no source prints an age; 12 is copied from the other pregnancy entries (cefalexin_cystitis_pregnancy, oxytocin_labour_second_twin). Before, pregnant=True alone let any age through (vetter B round 20b O1). (drafter round 21, 2026-12-24)"
+        ],
+        "field_notes": [
+          "Drafter round 21 (set b1): min_age_years None -> 12, CHOSEN (library convention; a design of experiment would not help - it is a source gap). Supersedes the 'Age:' note above for the calculator (the sources still give no age). Status stays Verified: the change only refuses; it adds no dose, limit or source fact (vetter A round 20b C5 reasoning). (drafter round 21, 2026-12-24)"
+        ]
+      }
+    },
+    {
+      "id": "oxytocin_pph_treatment",
+      "append": {
+        "contraindications": [
+          "Under 12 years: refused by the calculator. CHOSEN: no source prints an age; 12 is copied from the other pregnancy entries (cefalexin_cystitis_pregnancy, oxytocin_labour_second_twin). Before, pregnant=True alone let any age through (vetter B round 20b O1). (drafter round 21, 2026-12-24)"
+        ],
+        "field_notes": [
+          "Drafter round 21 (set b2): min_age_years None -> 12, CHOSEN (library convention; a design of experiment would not help - it is a source gap). Status unchanged (Provisional). (drafter round 21, 2026-12-24)"
+        ]
+      }
+    },
+    {
+      "id": "benzylpenicillin_wound_prophylaxis_adult",
+      "append": {
+        "field_notes": [
+          "Drafter round 21 (set c1): confirm_condition added, keywords and required words copied from metronidazole_wound_prophylaxis_adult (question adapted: penicillin treatment pointer). A call must name a wound or injury, or the entry id. Closes the round 20b merger's open item. (drafter round 21, 2026-12-24)"
+        ]
+      }
+    },
+    {
+      "id": "benzylpenicillin_wound_prophylaxis_child",
+      "append": {
+        "field_notes": [
+          "Drafter round 21 (set c2): confirm_condition added, keywords and required words copied from metronidazole_wound_prophylaxis_child (question adapted: no child penicillin treatment line in the table). A call must name a wound or injury, or the entry id. Closes the round 20b merger's open item. (drafter round 21, 2026-12-24)"
+        ]
+      }
+    },
+    {
+      "id": "levonorgestrel_emergency_contraception",
+      "append": {
+        "field_notes": [
+          "Drafter round 21 (set d1): main use widened so re-dose and double-dose calls match (vetter B round 20a L9; merger 20a ruling 12). Old indication, kept here: 'emergency contraception after unprotected sex: woman 16 and over'. The added words come from this entry's own sourced lines (vomiting re-dose, double dose with enzyme-inducing drugs and the MSF list); no number added. The reply still gives the 1.5 mg main dose first: the re-dose text is in fixed_dose and the 3 mg double dose is the first alternative (applies to all ages the entry covers). (drafter round 21, 2026-12-24)"
+        ]
+      }
+    }
+  ],
+  "code": {
+    "file": "homestead_tools/calc_safety.py",
+    "staged": "data/staging/round21_calc_safety.py",
+    "diff": "data/staging/round21_calc_safety.diff",
+    "item": "e",
+    "why": "bool weight refused",
+    "quotes": [
+      {
+        "file": "MED_VET_19_A.md",
+        "item": "O2",
+        "quote": "`weight=True` is read as 1 kg. Refuse bool weights (this was already so in round 18)."
+      },
+      {
+        "file": "MED_MERGE_19.md",
+        "item": "Weak spots",
+        "quote": "`weight=True` is still read as 1 (vetter A O2, not in the rulings; the guard gates it)."
+      }
+    ]
+  }
+}

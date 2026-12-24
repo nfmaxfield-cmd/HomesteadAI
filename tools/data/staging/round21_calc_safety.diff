@@ -1,0 +1,16 @@
+--- a/tools/homestead_tools/calc_safety.py
++++ b/tools/homestead_tools/calc_safety.py
+@@ -835,6 +835,13 @@
+     yourself. weight_kg is a keyword-only legacy name: it is accepted only with weight_unit 'kg' (a number
+     named kg sent with 'lb' or 'g' is refused - lead ruling A R1). weight_confirmed=True is the same as adding a
+     ', weight confirmed' clause to the indication (same rules)."""
++    # round 21 (drafter 2026-12-24; vetter A round 19 O2): True/False is not a weight. Python reads True as 1 and
++    # False as 0, so weight=True was a 1 kg dose (the weight guard only gated it). Refused before anything else.
++    if isinstance(weight, bool) or isinstance(weight_kg, bool):
++        return {"error": "WEIGHT IS NOT A NUMBER - NO DOSE GIVEN. The weight was given as true/false (%r), not as "
++                         "the number on the scale. Call again with weight set to the number exactly as weighed "
++                         "and weight_unit. %s" % (weight if isinstance(weight, bool) else weight_kg, _UNIT_HELP),
++                "weight_unit_options": list(WEIGHT_UNITS)}
+     if weight is not None and weight_kg is not None and weight is not weight_kg:
+         same = False
+         try:
