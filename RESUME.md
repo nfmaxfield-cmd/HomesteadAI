@@ -221,3 +221,9 @@
 - 808 cards: Verified 6 (H068 H149 H152 H172 H274 H614), Provisional 802, Unverified 0. Open vetter marks on record lines: 0. Every card has a VET2 (second vet). Lint 0 errors; 309 tests pass.
 - Sites: owner approved 19 more at 10:53 (db3038f). Waiting: drugs.com.
 - Next (owner Qs): medicine round for the 54 items moved to tools/data/MEDICINE_NEEDS.md (H472 first); round 19 weight-unit field; lead rulings to confirm (publisher families, dose timings/tapers -> dose table, background figures, safety leads, MSKCC Tier 2, same-publisher redirects, history-line edits); single-protocol Verified rule.
+
+## 2026-12-24 ~11:40 check-in
+- Done since 11:20: gap-fill g0–g3 (18 cards) + first vet + second vet (H729 parsnip fixed, H046/H091/H756 fixed, ~55 marks still open; H019 untouched); round 20a/20b drafted + vets A/B; round 19 drafted + vet A (R1 double-read, R2 SDK schema, R3 under-5 floor: adopt vet A floor; R4 lb confirm adopted by lead, owner may overturn).
+- Running: round 20a merger (live drug_doses.json mid-merge, tests transiently failing), round 20b merger (waits for MED_MERGE_20a.md), round 19 vet B. Then round 19 merger (after round 20).
+- Search budget for 11:04 message spent. Open marks + diazepam intervals + gap-fill dose items need next message's budget.
+- Counts: 808 cards, Verified 6, Provisional 802, lint 0 errors.
