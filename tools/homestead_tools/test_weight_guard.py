@@ -73,13 +73,34 @@ def test_under5_grams_and_pounds(age, real_kg):
     assert gated(rp), (age, rp)
 
 
-@pytest.mark.parametrize("age,real_kg", [(8, 25.0), (9, 28.0), (10, 32.0), (12, 40.0), (14, 50.0)])
-def test_known_miss_pounds_after_next_year_widening(age, real_kg):
-    # ruling 6 (next-year 95th) lets these pound entries through (the draft caught them): 8 y 55.1 < 57.1 (9 y),
-    # 10 y 70.5 < 72.4 (11 y), 12 y 88.2 < 96.2 (13 y). Grams are still gated. Weak spot, see MED_MERGE_18.md.
+# Follow-up ruling (ruling 6 reverted, MED_MERGE_18.md): with CEILING_SMOOTHING OFF the ceiling for 5-17 y is the
+# age's own-year 95th, so these pound entries at real weights (the ranges ruling 6 let through) are caught again.
+# Each pair is (age, real kg); entry = real kg / 0.45359237 rounded to 0.1. Under "next_year" they were all missed.
+POUNDS_CAUGHT_AGAIN = [(5.5, 15.5), (6, 17.0), (7, 20.0), (8, 25.0), (9, 28.0), (10, 32.0), (11, 33.5), (12, 40.0),
+                       (13, 44.0), (14, 50.0), (16, 50.0)]
+
+
+@pytest.mark.parametrize("age,real_kg", POUNDS_CAUGHT_AGAIN)
+def test_pounds_caught_again_after_revert(age, real_kg):
+    lb = round(real_kg / 0.45359237, 1)
+    assert cs.CEILING_SMOOTHING is None
     assert gated(dose(age, real_kg * 1000))
+    r = dose(age, lb)
+    assert gated(r) and r["weight_check"]["confirmable"] is True, (age, lb)
+    assert gated(before_draft_guard(age, lb))                       # same as the vetted draft
+    assert has_dose(dose(age, lb, OK + ", weight confirmed"))      # a real heavy child can still be confirmed
+
+
+@pytest.mark.parametrize("age,real_kg", POUNDS_CAUGHT_AGAIN)
+def test_pounds_missed_with_next_year_toggle(monkeypatch, age, real_kg):
+    # the old ruling 6 behaviour is kept behind the toggle: these were the known misses
+    monkeypatch.setattr(cs, "CEILING_SMOOTHING", "next_year")
     assert not gated(dose(age, round(real_kg / 0.45359237, 1)))
-    assert gated(before_draft_guard(age, round(real_kg / 0.45359237, 1)))
+
+
+def test_eight_year_old_pounds_caught_again():
+    r = dose(8, 55.1)                       # 25 kg entered in pounds
+    assert gated(r) and "55.1 x 0.45359237 = 24.99 kg (if pounds" in r["error"]
 
 
 def before_draft_guard(age, w):
@@ -105,7 +126,7 @@ def test_vetter_b_r17_example_grams_infant():
 
 
 def test_known_miss_teen_pounds_documented():
-    # 14 y, real 42 kg entered as 92.6 lb: under the widened 95th percentile - NOT caught (weak spot)
+    # 14 y, real 42 kg entered as 92.6 lb: under the own-year 95th (99.8 kg) - NOT caught (weak spot, as in the draft)
     assert not gated(dose(14, 92.6))
 
 
@@ -266,8 +287,24 @@ def test_low_over5_warning_only():
     assert cs.weight_check(5.0, 12.0)["gate"] is True      # at 5.0 the WHO band (gate) still applies
 
 
-# ---------------------------------------------------------------- ruling 6: higher of this and next year's 95th (A-F4)
-def test_next_year_widening():
+# ---------------------------------------------------------------- ceiling smoothing toggle (ruling 6 reverted)
+def test_ceiling_off_is_own_year_95th_weak_spots():
+    # default OFF: own-year 95th (as in the vetted draft). Known weak spots, safe direction (extra confirm requests):
+    assert cs.CEILING_SMOOTHING is None
+    assert cs.weight_check(5.0, 29.5) is None                                   # WHO 60 mo 3 SD
+    w = cs.weight_check(5.01, 29.0)                                             # 5.0 y step: 28.5 kg own-year 95th
+    assert w["gate"] is True and w["confirmable"] is True and "(28.5 kg)" in w["rule"]
+    w = cs.weight_check(16.5, 110)                                              # 16 y dip: 102.0 < 114.5 (15 y)
+    assert w["gate"] is True and w["confirmable"] is True and "(102 kg)" in w["rule"]
+    for k in range(5, 18):
+        own = max(G["nhanes_5_plus"]["male"][str(k)][1], G["nhanes_5_plus"]["female"][str(k)][1])
+        assert cs.weight_check(k + 0.5, own) is None and cs.weight_check(k + 0.5, own + 0.01)["problem"] == "high"
+        assert cs.weight_check(k + 0.5, 10 * own)["confirmable"] is False          # 10 x rule on own-year ceiling
+        assert cs.weight_check(k + 0.5, 10 * own - 0.1)["confirmable"] is True
+
+
+def test_ceiling_next_year_mode(monkeypatch):
+    monkeypatch.setattr(cs, "CEILING_SMOOTHING", "next_year")
     assert cs.weight_check(5.0, 29.5) is None and cs.weight_check(5.01, 29.0) is None    # B-L1 step gone
     assert cs.weight_check(16.5, 110) is None                                          # B-L2 dip gone
     p95_17 = max(G["nhanes_5_plus"]["male"]["17"][1], G["nhanes_5_plus"]["female"]["17"][1])
@@ -275,9 +312,32 @@ def test_next_year_widening():
     c = max(p95_17, p95_18)
     assert cs.weight_check(17.5, c) is None and cs.weight_check(17.5, c + 0.1)["gate"] is True
     assert cs.weight_check(18, 120.5) is None and cs.weight_check(18, 120.6)["gate"] is True   # adult row from 18
-    assert cs.weight_check(8, 48.2) is None
     c9 = max(G["nhanes_5_plus"]["male"]["9"][1], G["nhanes_5_plus"]["female"]["9"][1])
     assert cs.weight_check(8, c9) is None and cs.weight_check(8, c9 + 0.01)["problem"] == "high"
+    assert "higher of this year and next year" in cs.weight_check(8, c9 + 0.01)["rule"]
+
+
+def test_ceiling_running_max_mode(monkeypatch):
+    monkeypatch.setattr(cs, "CEILING_SMOOTHING", "running_max")
+    n = G["nhanes_5_plus"]
+    who60 = max(G["who_0_5"]["boys"]["60"][1], G["who_0_5"]["girls"]["60"][1])
+    assert cs.weight_check(5.01, 29.0) is None and cs.weight_check(5.01, who60) is None       # step gone
+    assert cs.weight_check(5.01, who60 + 0.01)["problem"] == "high"
+    c15 = max(n["male"]["15"][1], n["female"]["15"][1])
+    assert cs.weight_check(16.5, 110) is None and cs.weight_check(16.5, c15) is None           # dip gone
+    assert cs.weight_check(16.5, c15 + 0.01)["problem"] == "high"
+    for k in range(5, 18):
+        run = max([who60] + [max(n["male"][str(y)][1], n["female"][str(y)][1]) for y in range(5, k + 1)])
+        assert cs.weight_check(k + 0.5, run) is None and cs.weight_check(k + 0.5, run + 0.01)["gate"] is True
+    assert gated(dose(8, 55.1))             # running max keeps the 8 y pounds catch (48.2 kg ceiling)
+    assert "highest of all years" in cs.weight_check(8, 60)["rule"]
+    assert cs.weight_check(18, 120.6)["gate"] is True                                        # adults unchanged
+
+
+def test_ceiling_bad_mode(monkeypatch):
+    monkeypatch.setattr(cs, "CEILING_SMOOTHING", "bogus")
+    with pytest.raises(ValueError):
+        cs.weight_check(8, 30)
 
 
 # ---------------------------------------------------------------- ruling 7: baby caution (wording only)
@@ -327,3 +387,8 @@ def test_cli_gram_weight():
     assert p.returncode == 0, p.stderr
     r = json.loads(p.stdout)
     assert gated(r) and r["weight_check"]["confirmable"] is False
+
+
+def test_known_miss_small_four_year_old_pounds_documented():
+    # 4 y, real 11 kg entered as 24.3 lb: under the WHO 3 SD ceiling - NOT caught (weak spot, as in the draft)
+    assert not gated(dose(4, 24.3))

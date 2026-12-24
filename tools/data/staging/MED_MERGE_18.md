@@ -75,3 +75,40 @@ against the archived pre-merge module).
 ## Possible inaccuracies relied on
 - Girls WHO values: single drafter read (above). WHO unit kg: inference. NHANES 5th/95th are survey percentiles used as
   limits by proxy. The 10 x rule and grams rule are inferences from the error model, not sourced maxima.
+
+## Follow-up: ruling 6 reverted (lead, 2026-12-24)
+Lead ruling (supersedes ruling 6): safety outranks smoothness. For ages over 5 and under 18 the ceiling is again the
+age's own-year 95th percentile (as in the vetted draft). Floors, rulings 1-5 and 7 unchanged.
+- Toggle `CEILING_SMOOTHING` in `calc_safety.py` (default `None` = OFF). `"next_year"` = old ruling 6 (higher of this and
+  next year's 95th, next capped at 19); `"running_max"` = highest 95th of all years from 5 to this age plus the WHO 3 SD
+  at 60 months. Both implemented and tested; any other value raises ValueError.
+- Check against the draft: ages 5.1-17.9 x 1-1200 kg (515,613 pairs): same problem, gate and range as
+  `round18_calc_safety.py` apart from rulings 2 and 5 (0 other differences).
+- Compare: `round18_calc_compare_final2.py` / `_final2.txt` (+ `_final2_explain.txt`). 8217 calls, 4116 changed,
+  41 classes (the same 41 as `_final.txt`), every class explained. Against the ruling-6 merge one more existing pair is
+  gated (10.995 y at 70 kg, 34 calls), the 8 y pounds entry is gated again (138 calls) and the merge grid's 5.01 y 29 kg,
+  16.5 y 110 kg and 12 y 88.2 kg are gated (confirmable). The file also holds a pounds-entry miss scan per age for all
+  three modes.
+- Unit-mistake grid (138 names x 5 people x grams / pounds / decimal slip): 2070 of 2070 gated; real weights 690 of 690
+  unchanged. (Matches the draft except the adult in pounds, now gated by ruling 1.)
+
+### Known weak spots (default OFF)
+- Extra "weight confirmed" requests (safe direction): the 5.0 y step (WHO 29.5 kg at 60 months, NHANES 28.5 kg from
+  5.01 y) and the 16 y dip (102.0 kg vs 114.5 kg at 15 y). A real child in those bands must be confirmed.
+- Missed pound entries (pounds value falls inside the age's own sourced range, so it gets a normal dose of about 2.2 x
+  the right weight). Pounds-entry scan, real kg in the age's sourced range, step 0.1 kg:
+  4 y 10.9-11.4, 4.5 y 11.5-12.4 (e.g. 11 kg -> 24.3, draft-known), 8 y 21.4-21.8, 9 y 23.6-25.9, 10 y 24.9-28.7,
+  11 y 28.5-32.8, 12 y 30.4-34.4, 13 y 36.7-43.6, 14 y 42.5-45.2 (e.g. 42 kg -> 92.6, draft-known), 15 y 44.2-51.9,
+  17 y 46.0-56.5; adults 20-29 48.5-58.1, 30-39 50.3-63.4, 40-49 53.3-60.4, 50-59 49.2-59.2, 60-69 50.8-58.1,
+  70-79 50.7-54.0, 80+ 46.4-48.9. None at 0.5-3 y, 5-7 y, 16 y. All are the light end of the age range.
+  (`next_year` misses more: e.g. 8 y 21.4-25.9, 12 y 30.4-43.6, 16 y 47.7-56.5; `running_max` equals OFF except
+  16 y 47.7-51.9.)
+- A design of experiment is not possible offline: weighing extra confirms against misses needs real (age, weight)
+  records (as the draft and vetter A said).
+
+### Tests
+`cd tools && python3 -m pytest -q`: **309 passed**. test_weight_guard.py: the ruling-6 known-miss test and the
+next-year test were replaced by: 11 pound entries at real weights in the ranges ruling 6 let through (5.5 y 15.5 kg ...
+16 y 50 kg) are gated, confirmable, equal to the draft, and confirmable to a dose; the same 11 are missed with
+`next_year` (toggle kept); the 8 y 55.1 entry is gated; OFF weak spots (step, dip, own-year ceiling and 10 x rule at
+every age 5-17); `next_year` and `running_max` modes; bad mode; 4 y 24.3 documented as a known miss (14 y 92.6 kept).

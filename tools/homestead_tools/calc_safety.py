@@ -442,6 +442,12 @@ WEIGHT_CONFIRM_PHRASE = "weight confirmed"
 # warning-only path for adults above the 95th percentile (dose given with a CHECK UNITS warning). Default OFF:
 # adults above the 95th are gated and need the confirm phrase, like children.
 ADULT_HIGH_WARN_ONLY = False
+# Toggle (lead follow-up ruling, round 18 - ruling 6 reverted): how the ceiling for ages over 5 and under 18 is
+# smoothed. None (default, OFF) = the age's own-year 95th percentile (vetted draft). "next_year" = higher of this
+# and next year's 95th (old ruling 6). "running_max" = highest 95th of all years from 5 to this age, plus the WHO
+# 3 SD at 60 months. Smoothing removes the 5.0 y step and the 16 y dip but lets more pound entries through for
+# ordinary-weight children; OFF only costs extra "weight confirmed" requests (the safe direction).
+CEILING_SMOOTHING = None
 # a whole clause (split on ; , . newline) that is exactly the phrase, optionally followed by "yes"
 _WCONF_EXACT_RE = re.compile(r"^\s*weight\s+confirmed(?:\s*[:=\-]?\s*yes)?\s*$", re.I)
 _WCONF_ANY_RE = re.compile(r"\bweight\s+confirmed\b", re.I)
@@ -529,16 +535,34 @@ def _nhanes_rows(age, g):
     return [("men %s" % k, n["adult_male"][k]), ("women %s" % k, n["adult_female"][k])]
 
 
-def _p95_ceiling_child(age, g):
-    """Ages over 5 and under 18: the higher of this completed year's and the next year's 95th percentile
-    (next year capped at 19). Lead ruling 6 / vetter A F4 - mechanics: widening to the next year row (removes the
-    step at 5.0 y and the NHANES dips such as males 16 y); no lower limit is changed."""
+def _p95_ceiling_child(age, g, mode=None):
+    """Ages over 5 and under 18: (ceiling, rows it rests on, label).
+    mode None (default, CEILING_SMOOTHING OFF; lead follow-up ruling, round 18): this completed year's own 95th
+    percentile, as in the vetted draft. "next_year" (old ruling 6 / vetter A F4): the higher of this year's and the
+    next year's 95th (next year capped at 19). "running_max": the highest 95th of every year from 5 up to this
+    one, and the WHO 3 SD at 60 months. Both smoothing modes remove the 5.0 y step and the NHANES dips (e.g.
+    males 16 y) but let more pound entries through; mechanics only, no lower limit is changed."""
     n = g["nhanes_5_plus"]
     k = int(math.floor(age))
-    k1 = min(19, k + 1)
-    rows = [("male age %d" % k, n["male"][str(k)]), ("female age %d" % k, n["female"][str(k)]),
-            ("male age %d" % k1, n["male"][str(k1)]), ("female age %d" % k1, n["female"][str(k1)])]
-    return max(r[1][1] for r in rows), rows
+
+    def yr(y):
+        return [("male age %d" % y, n["male"][str(y)]), ("female age %d" % y, n["female"][str(y)])]
+
+    if mode is None:
+        rows = yr(k)
+        label = "95th percentile"
+    elif mode == "next_year":
+        rows = yr(k) + yr(min(19, k + 1))
+        label = "95th percentile, higher of this year and next year"
+    elif mode == "running_max":
+        rows = [r for y in range(5, k + 1) for r in yr(y)]
+        w = g["who_0_5"]
+        rows += [("WHO boys 60 months 3 SD", [None, w["boys"]["60"][1]]),
+                 ("WHO girls 60 months 3 SD", [None, w["girls"]["60"][1]])]
+        label = "95th percentile, highest of all years from 5 to this age (and WHO 3 SD at 60 months)"
+    else:
+        raise ValueError("CEILING_SMOOTHING must be None, 'next_year' or 'running_max'")
+    return max(r[1][1] for r in rows), rows, label
 
 
 def weight_check(age, weight):
@@ -570,8 +594,7 @@ def weight_check(age, weight):
         p5 = min(r[1][0] for r in rows)
         p95_own = max(r[1][1] for r in rows)
         if age < ADULT_YEARS:
-            p95, crow = _p95_ceiling_child(age, g)
-            ceil_label = "95th percentile, higher of this year and next year"
+            p95, crow, ceil_label = _p95_ceiling_child(age, g, CEILING_SMOOTHING)
             src_rows = rows + [r for r in crow if r not in rows]
         else:
             p95, ceil_label, src_rows = p95_own, "95th percentile", rows
@@ -593,7 +616,8 @@ def weight_check(age, weight):
         elif weight > p95 + 1e-9:
             prob = "high"
             if age < ADULT_YEARS:
-                rule = "above the 95th percentile for this age (%s kg, %s)" % (_fmt(p95), ceil_label)
+                rule = ("above the 95th percentile for this age (%s kg)" % _fmt(p95) if CEILING_SMOOTHING is None
+                        else "above the 95th percentile for this age (%s kg, %s)" % (_fmt(p95), ceil_label))
             else:
                 rule = ("above the 95th percentile for this age (%s kg); no sourced adult ceiling is held - "
                         "confirm if real" % _fmt(p95))
