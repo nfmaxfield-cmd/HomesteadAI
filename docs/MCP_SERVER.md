@@ -93,7 +93,7 @@ In the same PowerShell window, type this and press **Enter**:
 py C:\Users\YOURNAME\HomesteadAI\tools\homestead_tools\server.py --selftest
 ```
 
-**You should see** six lines, ending with `SELFTEST DONE`. `Cards loaded` and `Medicines in dose table` must be more than 0, and the dose line must say `answered`.
+**You should see** six lines, ending with `SELFTEST DONE`. `Cards loaded` and `Medicines in dose table` must be more than 0, and the dose line must say `answered`. That line ends `| status: None`: this is normal (paracetamol has several uses, so the check gets a "choose" list, which has no single status; it was the same before round 19).
 
 ### Step B4 — Add it to LM Studio (5 minutes)
 1. Open **LM Studio**, click the **speech-bubble (Chat)** icon in the left bar, and load **qwen3.5-9b** (top bar **Select a model to load** → **qwen3.5-9b**).
