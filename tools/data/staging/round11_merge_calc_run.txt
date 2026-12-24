@@ -1,0 +1,773 @@
+Round 11 merge spot-checks on the live table (merger, 2026-12-24)
+
+== AL, no indication (gate)   drug_dose('artemether-lumefantrine', 30, 70)
+{
+ "confirm": [
+  {
+   "id": "artemether_lumefantrine_malaria_2to4kg",
+   "question": "This entry is for UNCOMPLICATED falciparum malaria only. Severe malaria is a contraindication (WHO-prequalified label MA091 4.3). Also contraindicated with rifampicin, carbamazepine, phenytoin or St John's wort, or a long-QT history (MA091). Can the person swallow and keep tablets down with no severe signs, and is none of those present? If yes, call again with 'uncomplicated' in the indication. Whether malaria is confirmed (test) or suspected is the AI's/card H695's call (drafter note - testing advice not read this round)."
+  },
+  {
+   "id": "artemether_lumefantrine_malaria_5to14kg",
+   "question": "This entry is for UNCOMPLICATED falciparum malaria only. Severe malaria is a contraindication (WHO-prequalified label MA091 4.3). Also contraindicated with rifampicin, carbamazepine, phenytoin or St John's wort, or a long-QT history (MA091). Can the person swallow and keep tablets down with no severe signs, and is none of those present? If yes, call again with 'uncomplicated' in the indication. Whether malaria is confirmed (test) or suspected is the AI's/card H695's call (drafter note - testing advice not read this round)."
+  },
+  {
+   "id": "artemether_lumefantrine_malaria_15to24kg",
+   "question": "This entry is for UNCOMPLICATED falciparum malaria only. Severe malaria is a contraindication (WHO-prequalified label MA091 4.3). Also contraindicated with rifampicin, carbamazepine, phenytoin or St John's wort, or a long-QT history (MA091). Can the person swallow and keep tablets down with no severe signs, and is none of those present? If yes, call again with 'uncomplicated' in the indication. Whether malaria is confirmed (test) or suspected is the AI's/card H695's call (drafter note - testing advice not read this round)."
+  },
+  {
+   "id": "artemether_lumefantrine_malaria_25to34kg",
+   "question": "This entry is for UNCOMPLICATED falciparum malaria only. Severe malaria is a contraindication (WHO-prequalified label MA091 4.3). Also contraindicated with rifampicin, carbamazepine, phenytoin or St John's wort, or a long-QT history (MA091). Can the person swallow and keep tablets down with no severe signs, and is none of those present? If yes, call again with 'uncomplicated' in the indication. Whether malaria is confirmed (test) or suspected is the AI's/card H695's call (drafter note - testing advice not read this round)."
+  },
+  {
+   "id": "artemether_lumefantrine_malaria_35kg",
+   "question": "This entry is for UNCOMPLICATED falciparum malaria only. Severe malaria is a contraindication (WHO-prequalified label MA091 4.3). Also contraindicated with rifampicin, carbamazepine, phenytoin or St John's wort, or a long-QT history (MA091). Can the person swallow and keep tablets down with no severe signs, and is none of those present? If yes, call again with 'uncomplicated' in the indication. Whether malaria is confirmed (test) or suspected is the AI's/card H695's call (drafter note - testing advice not read this round)."
+  }
+ ],
+ "message": "artemether-lumefantrine for this use applies only under a condition. Answer the question; if yes, call again with indication set to the entry id. If no, use the first-line medicine named in the entry's seek_help.",
+ "seek_help": [
+  "Getting worse on treatment: switch to another treatment without delay (MA091 4.4) - get help.",
+  "Signs of severe malaria: this entry does not apply (contraindicated). Severe-malaria signs and injectable treatment were not read this round - GAP; see card H695.",
+  "A baby under 5 kg with malaria: get help if at all possible (drafter adaptation). MSF and the CALINA study give a dose for 2 to <5 kg; CDC does not recommend AL under 5 kg and the FDA label says it is not established under 5 kg."
+ ]
+}
+
+== AL uncomplicated 0.3 y 1.9 kg   drug_dose('artemether-lumefantrine', 0.3, 1.9, 'uncomplicated')
+{
+ "id": "artemether_lumefantrine_malaria_2to4kg",
+ "error": "None of the 5 vetted artemether-lumefantrine entries for this use covers this person. Nearest: artemether_lumefantrine_malaria_2to4kg (2 to under 5 kg, not newborns under 1 month): Not covered under 2 kg (person is 1.9 kg). Others: artemether_lumefantrine_malaria_5to14kg (5 to under 15 kg, not newborns under 1 month); artemether_lumefantrine_malaria_15to24kg (15 to under 25 kg, not newborns under 1 month); artemether_lumefantrine_malaria_25to34kg (25 to under 35 kg, not newborns under 1 month); artemether_lumefantrine_malaria_35kg (35 kg and over, not newborns under 1 month). No vetted dose covers this person; get help.",
+ "seek_help": [
+  "Getting worse on treatment: switch to another treatment without delay (MA091 4.4) - get help.",
+  "Signs of severe malaria: this entry does not apply (contraindicated). Severe-malaria signs and injectable treatment were not read this round - GAP; see card H695.",
+  "A baby under 5 kg with malaria: get help if at all possible (drafter adaptation). MSF and the CALINA study give a dose for 2 to <5 kg; CDC does not recommend AL under 5 kg and the FDA label says it is not established under 5 kg."
+ ]
+}
+
+== AL uncomplicated 0.3 y 2.5 kg   drug_dose('artemether-lumefantrine', 0.3, 2.5, 'uncomplicated')
+{
+ "id": "artemether_lumefantrine_malaria_2to4kg",
+ "fixed_dose": "2 to under 5 kg: 2 dispersible tablets of artemether 2.5 mg/lumefantrine 30 mg per dose, twice a day for 3 days = 6 doses (MSF; CALINA study, the same dose). CDC: 'Not recommended for infants <5 kg' - see disagreements.",
+ "arithmetic": "Fixed dose (not weight-based): 2 to under 5 kg: 2 dispersible tablets of artemether 2.5 mg/lumefantrine 30 mg per dose, twice a day for 3 days = 6 doses (MSF; CALINA study, the same dose). CDC: 'Not recommended for infants <5 kg' - see disagreements.",
+ "other_doses": [],
+ "seek_help": [
+  "Getting worse on treatment: switch to another treatment without delay (MA091 4.4) - get help.",
+  "Signs of severe malaria: this entry does not apply (contraindicated). Severe-malaria signs and injectable treatment were not read this round - GAP; see card H695.",
+  "A baby under 5 kg with malaria: get help if at all possible (drafter adaptation). MSF and the CALINA study give a dose for 2 to <5 kg; CDC does not recommend AL under 5 kg and the FDA label says it is not established under 5 kg."
+ ],
+ "status": "Provisional"
+}
+
+== AL uncomplicated 0.3 y 4.99 kg   drug_dose('artemether-lumefantrine', 0.3, 4.99, 'uncomplicated')
+{
+ "id": "artemether_lumefantrine_malaria_2to4kg",
+ "fixed_dose": "2 to under 5 kg: 2 dispersible tablets of artemether 2.5 mg/lumefantrine 30 mg per dose, twice a day for 3 days = 6 doses (MSF; CALINA study, the same dose). CDC: 'Not recommended for infants <5 kg' - see disagreements.",
+ "arithmetic": "Fixed dose (not weight-based): 2 to under 5 kg: 2 dispersible tablets of artemether 2.5 mg/lumefantrine 30 mg per dose, twice a day for 3 days = 6 doses (MSF; CALINA study, the same dose). CDC: 'Not recommended for infants <5 kg' - see disagreements.",
+ "other_doses": [],
+ "seek_help": [
+  "Getting worse on treatment: switch to another treatment without delay (MA091 4.4) - get help.",
+  "Signs of severe malaria: this entry does not apply (contraindicated). Severe-malaria signs and injectable treatment were not read this round - GAP; see card H695.",
+  "A baby under 5 kg with malaria: get help if at all possible (drafter adaptation). MSF and the CALINA study give a dose for 2 to <5 kg; CDC does not recommend AL under 5 kg and the FDA label says it is not established under 5 kg."
+ ],
+ "status": "Provisional"
+}
+
+== AL uncomplicated 0.02 y 3.0 kg   drug_dose('artemether-lumefantrine', 0.02, 3.0, 'uncomplicated')
+{
+ "id": "artemether_lumefantrine_malaria_2to4kg",
+ "error": "None of the 5 vetted artemether-lumefantrine entries for this use covers this person. Nearest: artemether_lumefantrine_malaria_2to4kg (2 to under 5 kg, not newborns under 1 month): Newborns (under 1 month) are not covered by this source. Others: artemether_lumefantrine_malaria_5to14kg (5 to under 15 kg, not newborns under 1 month); artemether_lumefantrine_malaria_15to24kg (15 to under 25 kg, not newborns under 1 month); artemether_lumefantrine_malaria_25to34kg (25 to under 35 kg, not newborns under 1 month); artemether_lumefantrine_malaria_35kg (35 kg and over, not newborns under 1 month). No vetted dose covers this person; get help.",
+ "seek_help": [
+  "Getting worse on treatment: switch to another treatment without delay (MA091 4.4) - get help.",
+  "Signs of severe malaria: this entry does not apply (contraindicated). Severe-malaria signs and injectable treatment were not read this round - GAP; see card H695.",
+  "A baby under 5 kg with malaria: get help if at all possible (drafter adaptation). MSF and the CALINA study give a dose for 2 to <5 kg; CDC does not recommend AL under 5 kg and the FDA label says it is not established under 5 kg."
+ ]
+}
+
+== AL uncomplicated 0.5 y 5 kg   drug_dose('artemether-lumefantrine', 0.5, 5, 'uncomplicated')
+{
+ "id": "artemether_lumefantrine_malaria_5to14kg",
+ "fixed_dose": "5 to under 15 kg: 1 tablet of artemether 20 mg/lumefantrine 120 mg per dose, twice a day for 3 days = 6 doses (MSF; WHO-prequalified label MA091); CDC: same tablets per dose for 5 days (alternative).",
+ "arithmetic": "Fixed dose (not weight-based): 5 to under 15 kg: 1 tablet of artemether 20 mg/lumefantrine 120 mg per dose, twice a day for 3 days = 6 doses (MSF; WHO-prequalified label MA091); CDC: same tablets per dose for 5 days (alternative).",
+ "other_doses": [
+  {
+   "label": "CDC 2026: five-day course",
+   "arithmetic": "Fixed dose (not weight-based): 5 to under 15 kg: 1 tablet of artemether 20 mg/lumefantrine 120 mg per dose; day 1 two doses 8 hours apart, days 2 to 5 twice a day (10 doses) (CDC 2026).",
+   "fixed_dose": "5 to under 15 kg: 1 tablet of artemether 20 mg/lumefantrine 120 mg per dose; day 1 two doses 8 hours apart, days 2 to 5 twice a day (10 doses) (CDC 2026)."
+  }
+ ],
+ "seek_help": [
+  "Getting worse on treatment: switch to another treatment without delay (MA091 4.4) - get help.",
+  "Signs of severe malaria: this entry does not apply (contraindicated). Severe-malaria signs and injectable treatment were not read this round - GAP; see card H695."
+ ],
+ "status": "Verified"
+}
+
+== AL uncomplicated 1 y 14.9 kg   drug_dose('artemether-lumefantrine', 1, 14.9, 'uncomplicated')
+{
+ "id": "artemether_lumefantrine_malaria_5to14kg",
+ "fixed_dose": "5 to under 15 kg: 1 tablet of artemether 20 mg/lumefantrine 120 mg per dose, twice a day for 3 days = 6 doses (MSF; WHO-prequalified label MA091); CDC: same tablets per dose for 5 days (alternative).",
+ "arithmetic": "Fixed dose (not weight-based): 5 to under 15 kg: 1 tablet of artemether 20 mg/lumefantrine 120 mg per dose, twice a day for 3 days = 6 doses (MSF; WHO-prequalified label MA091); CDC: same tablets per dose for 5 days (alternative).",
+ "other_doses": [
+  {
+   "label": "CDC 2026: five-day course",
+   "arithmetic": "Fixed dose (not weight-based): 5 to under 15 kg: 1 tablet of artemether 20 mg/lumefantrine 120 mg per dose; day 1 two doses 8 hours apart, days 2 to 5 twice a day (10 doses) (CDC 2026).",
+   "fixed_dose": "5 to under 15 kg: 1 tablet of artemether 20 mg/lumefantrine 120 mg per dose; day 1 two doses 8 hours apart, days 2 to 5 twice a day (10 doses) (CDC 2026)."
+  }
+ ],
+ "seek_help": [
+  "Getting worse on treatment: switch to another treatment without delay (MA091 4.4) - get help.",
+  "Signs of severe malaria: this entry does not apply (contraindicated). Severe-malaria signs and injectable treatment were not read this round - GAP; see card H695."
+ ],
+ "status": "Verified"
+}
+
+== AL uncomplicated 3 y 15 kg   drug_dose('artemether-lumefantrine', 3, 15, 'uncomplicated')
+{
+ "id": "artemether_lumefantrine_malaria_15to24kg",
+ "fixed_dose": "15 to under 25 kg: 2 tablets of artemether 20 mg/lumefantrine 120 mg per dose, twice a day for 3 days = 6 doses (MSF; WHO-prequalified label MA091); CDC: same tablets per dose for 5 days (alternative).",
+ "arithmetic": "Fixed dose (not weight-based): 15 to under 25 kg: 2 tablets of artemether 20 mg/lumefantrine 120 mg per dose, twice a day for 3 days = 6 doses (MSF; WHO-prequalified label MA091); CDC: same tablets per dose for 5 days (alternative).",
+ "other_doses": [
+  {
+   "label": "CDC 2026: five-day course",
+   "arithmetic": "Fixed dose (not weight-based): 15 to under 25 kg: 2 tablets of artemether 20 mg/lumefantrine 120 mg per dose; day 1 two doses 8 hours apart, days 2 to 5 twice a day (10 doses) (CDC 2026).",
+   "fixed_dose": "15 to under 25 kg: 2 tablets of artemether 20 mg/lumefantrine 120 mg per dose; day 1 two doses 8 hours apart, days 2 to 5 twice a day (10 doses) (CDC 2026)."
+  }
+ ],
+ "seek_help": [
+  "Getting worse on treatment: switch to another treatment without delay (MA091 4.4) - get help.",
+  "Signs of severe malaria: this entry does not apply (contraindicated). Severe-malaria signs and injectable treatment were not read this round - GAP; see card H695."
+ ],
+ "status": "Verified"
+}
+
+== AL uncomplicated 8 y 25 kg   drug_dose('artemether-lumefantrine', 8, 25, 'uncomplicated')
+{
+ "id": "artemether_lumefantrine_malaria_25to34kg",
+ "fixed_dose": "25 to under 35 kg: 3 tablets of artemether 20 mg/lumefantrine 120 mg per dose, twice a day for 3 days = 6 doses (MSF; WHO-prequalified label MA091); CDC: same tablets per dose for 5 days (alternative).",
+ "arithmetic": "Fixed dose (not weight-based): 25 to under 35 kg: 3 tablets of artemether 20 mg/lumefantrine 120 mg per dose, twice a day for 3 days = 6 doses (MSF; WHO-prequalified label MA091); CDC: same tablets per dose for 5 days (alternative).",
+ "other_doses": [
+  {
+   "label": "CDC 2026: five-day course",
+   "arithmetic": "Fixed dose (not weight-based): 25 to under 35 kg: 3 tablets of artemether 20 mg/lumefantrine 120 mg per dose; day 1 two doses 8 hours apart, days 2 to 5 twice a day (10 doses) (CDC 2026).",
+   "fixed_dose": "25 to under 35 kg: 3 tablets of artemether 20 mg/lumefantrine 120 mg per dose; day 1 two doses 8 hours apart, days 2 to 5 twice a day (10 doses) (CDC 2026)."
+  }
+ ],
+ "seek_help": [
+  "Getting worse on treatment: switch to another treatment without delay (MA091 4.4) - get help.",
+  "Signs of severe malaria: this entry does not apply (contraindicated). Severe-malaria signs and injectable treatment were not read this round - GAP; see card H695."
+ ],
+ "status": "Verified"
+}
+
+== AL uncomplicated 11 y 34.9 kg   drug_dose('artemether-lumefantrine', 11, 34.9, 'uncomplicated')
+{
+ "id": "artemether_lumefantrine_malaria_25to34kg",
+ "fixed_dose": "25 to under 35 kg: 3 tablets of artemether 20 mg/lumefantrine 120 mg per dose, twice a day for 3 days = 6 doses (MSF; WHO-prequalified label MA091); CDC: same tablets per dose for 5 days (alternative).",
+ "arithmetic": "Fixed dose (not weight-based): 25 to under 35 kg: 3 tablets of artemether 20 mg/lumefantrine 120 mg per dose, twice a day for 3 days = 6 doses (MSF; WHO-prequalified label MA091); CDC: same tablets per dose for 5 days (alternative).",
+ "other_doses": [
+  {
+   "label": "CDC 2026: five-day course",
+   "arithmetic": "Fixed dose (not weight-based): 25 to under 35 kg: 3 tablets of artemether 20 mg/lumefantrine 120 mg per dose; day 1 two doses 8 hours apart, days 2 to 5 twice a day (10 doses) (CDC 2026).",
+   "fixed_dose": "25 to under 35 kg: 3 tablets of artemether 20 mg/lumefantrine 120 mg per dose; day 1 two doses 8 hours apart, days 2 to 5 twice a day (10 doses) (CDC 2026)."
+  }
+ ],
+ "seek_help": [
+  "Getting worse on treatment: switch to another treatment without delay (MA091 4.4) - get help.",
+  "Signs of severe malaria: this entry does not apply (contraindicated). Severe-malaria signs and injectable treatment were not read this round - GAP; see card H695."
+ ],
+ "status": "Verified"
+}
+
+== AL uncomplicated 12 y 35 kg   drug_dose('artemether-lumefantrine', 12, 35, 'uncomplicated')
+{
+ "id": "artemether_lumefantrine_malaria_35kg",
+ "fixed_dose": "35 kg and over (including adults): 4 tablets of artemether 20 mg/lumefantrine 120 mg (or one 80/480 mg tablet, MSF) per dose, twice a day for 3 days = 6 doses (MSF; MA091; CDC 'Adults: 4 tabs po per dose'); CDC: 5 days (alternative).",
+ "arithmetic": "Fixed dose (not weight-based): 35 kg and over (including adults): 4 tablets of artemether 20 mg/lumefantrine 120 mg (or one 80/480 mg tablet, MSF) per dose, twice a day for 3 days = 6 doses (MSF; MA091; CDC 'Adults: 4 tabs po per dose'); CDC: 5 days (alternative).",
+ "other_doses": [
+  {
+   "label": "CDC 2026: five-day course",
+   "arithmetic": "Fixed dose (not weight-based): 35 kg and over (including adults): 4 tablets of artemether 20 mg/lumefantrine 120 mg per dose; day 1 two doses 8 hours apart, days 2 to 5 twice a day (10 doses) (CDC 2026).",
+   "fixed_dose": "35 kg and over (including adults): 4 tablets of artemether 20 mg/lumefantrine 120 mg per dose; day 1 two doses 8 hours apart, days 2 to 5 twice a day (10 doses) (CDC 2026)."
+  }
+ ],
+ "seek_help": [
+  "Getting worse on treatment: switch to another treatment without delay (MA091 4.4) - get help.",
+  "Signs of severe malaria: this entry does not apply (contraindicated). Severe-malaria signs and injectable treatment were not read this round - GAP; see card H695."
+ ],
+ "status": "Verified"
+}
+
+== AL uncomplicated 30 y 70 kg   drug_dose('artemether-lumefantrine', 30, 70, 'uncomplicated')
+{
+ "id": "artemether_lumefantrine_malaria_35kg",
+ "fixed_dose": "35 kg and over (including adults): 4 tablets of artemether 20 mg/lumefantrine 120 mg (or one 80/480 mg tablet, MSF) per dose, twice a day for 3 days = 6 doses (MSF; MA091; CDC 'Adults: 4 tabs po per dose'); CDC: 5 days (alternative).",
+ "arithmetic": "Fixed dose (not weight-based): 35 kg and over (including adults): 4 tablets of artemether 20 mg/lumefantrine 120 mg (or one 80/480 mg tablet, MSF) per dose, twice a day for 3 days = 6 doses (MSF; MA091; CDC 'Adults: 4 tabs po per dose'); CDC: 5 days (alternative).",
+ "other_doses": [
+  {
+   "label": "CDC 2026: five-day course",
+   "arithmetic": "Fixed dose (not weight-based): 35 kg and over (including adults): 4 tablets of artemether 20 mg/lumefantrine 120 mg per dose; day 1 two doses 8 hours apart, days 2 to 5 twice a day (10 doses) (CDC 2026).",
+   "fixed_dose": "35 kg and over (including adults): 4 tablets of artemether 20 mg/lumefantrine 120 mg per dose; day 1 two doses 8 hours apart, days 2 to 5 twice a day (10 doses) (CDC 2026)."
+  }
+ ],
+ "seek_help": [
+  "Getting worse on treatment: switch to another treatment without delay (MA091 4.4) - get help.",
+  "Signs of severe malaria: this entry does not apply (contraindicated). Severe-malaria signs and injectable treatment were not read this round - GAP; see card H695."
+ ],
+ "status": "Verified"
+}
+
+== AL adult pregnant   drug_dose('artemether-lumefantrine', 28, 65, 'uncomplicated malaria') {'pregnant': True}
+{
+ "id": "artemether_lumefantrine_malaria_35kg",
+ "fixed_dose": "35 kg and over (including adults): 4 tablets of artemether 20 mg/lumefantrine 120 mg (or one 80/480 mg tablet, MSF) per dose, twice a day for 3 days = 6 doses (MSF; MA091; CDC 'Adults: 4 tabs po per dose'); CDC: 5 days (alternative).",
+ "arithmetic": "Fixed dose (not weight-based): 35 kg and over (including adults): 4 tablets of artemether 20 mg/lumefantrine 120 mg (or one 80/480 mg tablet, MSF) per dose, twice a day for 3 days = 6 doses (MSF; MA091; CDC 'Adults: 4 tabs po per dose'); CDC: 5 days (alternative).",
+ "other_doses": [
+  {
+   "label": "CDC 2026: five-day course",
+   "arithmetic": "Fixed dose (not weight-based): 35 kg and over (including adults): 4 tablets of artemether 20 mg/lumefantrine 120 mg per dose; day 1 two doses 8 hours apart, days 2 to 5 twice a day (10 doses) (CDC 2026).",
+   "fixed_dose": "35 kg and over (including adults): 4 tablets of artemether 20 mg/lumefantrine 120 mg per dose; day 1 two doses 8 hours apart, days 2 to 5 twice a day (10 doses) (CDC 2026)."
+  }
+ ],
+ "seek_help": [
+  "Getting worse on treatment: switch to another treatment without delay (MA091 4.4) - get help.",
+  "Signs of severe malaria: this entry does not apply (contraindicated). Severe-malaria signs and injectable treatment were not read this round - GAP; see card H695."
+ ],
+ "status": "Verified"
+}
+
+== Coartem alias adult   drug_dose('Coartem', 30, 70, 'uncomplicated')
+{
+ "id": "artemether_lumefantrine_malaria_35kg",
+ "fixed_dose": "35 kg and over (including adults): 4 tablets of artemether 20 mg/lumefantrine 120 mg (or one 80/480 mg tablet, MSF) per dose, twice a day for 3 days = 6 doses (MSF; MA091; CDC 'Adults: 4 tabs po per dose'); CDC: 5 days (alternative).",
+ "arithmetic": "Fixed dose (not weight-based): 35 kg and over (including adults): 4 tablets of artemether 20 mg/lumefantrine 120 mg (or one 80/480 mg tablet, MSF) per dose, twice a day for 3 days = 6 doses (MSF; MA091; CDC 'Adults: 4 tabs po per dose'); CDC: 5 days (alternative).",
+ "other_doses": [
+  {
+   "label": "CDC 2026: five-day course",
+   "arithmetic": "Fixed dose (not weight-based): 35 kg and over (including adults): 4 tablets of artemether 20 mg/lumefantrine 120 mg per dose; day 1 two doses 8 hours apart, days 2 to 5 twice a day (10 doses) (CDC 2026).",
+   "fixed_dose": "35 kg and over (including adults): 4 tablets of artemether 20 mg/lumefantrine 120 mg per dose; day 1 two doses 8 hours apart, days 2 to 5 twice a day (10 doses) (CDC 2026)."
+  }
+ ],
+ "seek_help": [
+  "Getting worse on treatment: switch to another treatment without delay (MA091 4.4) - get help.",
+  "Signs of severe malaria: this entry does not apply (contraindicated). Severe-malaria signs and injectable treatment were not read this round - GAP; see card H695."
+ ],
+ "status": "Verified"
+}
+
+== acetazolamide, altitude (choose)   drug_dose('acetazolamide', 30, 70, 'altitude sickness')
+{
+ "choose": [
+  [
+   "acetazolamide_altitude_prevention_adult",
+   "acetazolamide_altitude_prevention_child"
+  ],
+  [
+   "acetazolamide_altitude_treatment_adult",
+   "acetazolamide_altitude_treatment_child"
+  ]
+ ],
+ "message": "acetazolamide has several vetted uses/routes. Call again with indication set to one of the uses or ids (and route if needed)."
+}
+
+== acetazolamide prevention adult   drug_dose('acetazolamide', 30, 70, 'prevention')
+{
+ "id": "acetazolamide_altitude_prevention_adult",
+ "fixed_dose": "Adult: 125 mg by mouth every 12 hours (CDC; AAFP/WMS; NHS SPS '125mg twice daily'; JTS). CDC: 250 mg twice a day if over 100 kg (alternative). US label: 500 to 1000 mg a day (alternative).",
+ "arithmetic": "125 mg x 2 doses a day = 250 mg a day",
+ "other_doses": [
+  {
+   "label": "CDC: over 100 kg"
+  },
+  {
+   "label": "US FDA acetazolamide label: 500 to 1000 mg a day",
+   "arithmetic": "Fixed dose (not weight-based): 500 mg to 1000 mg a day in divided doses; 1000 mg for rapid ascent (rescue or military) (US label)",
+   "fixed_dose": "500 mg to 1000 mg a day in divided doses; 1000 mg for rapid ascent (rescue or military) (US label)"
+  }
+ ],
+ "seek_help": [
+  "Rash, blistering skin or breathing trouble after a dose: stop and get help (SmPC 4.4 toxic skin reactions; drafter adaptation)."
+ ],
+ "status": "Verified"
+}
+
+== acetazolamide prevention adult 100 kg   drug_dose('acetazolamide', 40, 100, 'prevention')
+{
+ "id": "acetazolamide_altitude_prevention_adult",
+ "fixed_dose": "Adult: 125 mg by mouth every 12 hours (CDC; AAFP/WMS; NHS SPS '125mg twice daily'; JTS). CDC: 250 mg twice a day if over 100 kg (alternative). US label: 500 to 1000 mg a day (alternative).",
+ "arithmetic": "125 mg x 2 doses a day = 250 mg a day",
+ "other_doses": [
+  {
+   "label": "CDC: over 100 kg",
+   "arithmetic": "Fixed dose (not weight-based): Adult over 100 kg: 250 mg twice a day (CDC).",
+   "fixed_dose": "Adult over 100 kg: 250 mg twice a day (CDC)."
+  },
+  {
+   "label": "US FDA acetazolamide label: 500 to 1000 mg a day",
+   "arithmetic": "Fixed dose (not weight-based): 500 mg to 1000 mg a day in divided doses; 1000 mg for rapid ascent (rescue or military) (US label)",
+   "fixed_dose": "500 mg to 1000 mg a day in divided doses; 1000 mg for rapid ascent (rescue or military) (US label)"
+  }
+ ],
+ "seek_help": [
+  "Rash, blistering skin or breathing trouble after a dose: stop and get help (SmPC 4.4 toxic skin reactions; drafter adaptation)."
+ ],
+ "status": "Verified"
+}
+
+== acetazolamide prevention adult pregnant   drug_dose('acetazolamide', 30, 65, 'prevention') {'pregnant': True}
+{
+ "id": "acetazolamide_altitude_prevention_adult",
+ "fixed_dose": "Adult: 125 mg by mouth every 12 hours (CDC; AAFP/WMS; NHS SPS '125mg twice daily'; JTS). CDC: 250 mg twice a day if over 100 kg (alternative). US label: 500 to 1000 mg a day (alternative).",
+ "arithmetic": "125 mg x 2 doses a day = 250 mg a day",
+ "other_doses": [
+  {
+   "label": "CDC: over 100 kg"
+  },
+  {
+   "label": "US FDA acetazolamide label: 500 to 1000 mg a day",
+   "arithmetic": "Fixed dose (not weight-based): 500 mg to 1000 mg a day in divided doses; 1000 mg for rapid ascent (rescue or military) (US label)",
+   "fixed_dose": "500 mg to 1000 mg a day in divided doses; 1000 mg for rapid ascent (rescue or military) (US label)"
+  }
+ ],
+ "pregnancy_warning": "PREGNANCY WARNING: at least one source says to avoid this medicine in pregnancy (exact wording, trimester and exceptions in pregnancy_cautions). The dose is shown because the owner's rule is to give all information; prefer another vetted medicine unless the sources' exceptions apply.",
+ "pregnancy_cautions": [
+  "Pregnancy: the SmPC says it should not be used in pregnancy, especially the first trimester (animal studies: teratogenic at high doses). CDC and AAFP print no pregnancy statement for acetazolamide. US label: 'teratogenic (defects of the limbs)' in animals; use only if benefit justifies risk (the SmPC 'should not be used' is the stricter reading; avoid_in_pregnancy stays true)."
+ ],
+ "seek_help": [
+  "Rash, blistering skin or breathing trouble after a dose: stop and get help (SmPC 4.4 toxic skin reactions; drafter adaptation)."
+ ],
+ "status": "Verified"
+}
+
+== acetazolamide prevention child 8 y 25 kg   drug_dose('acetazolamide', 8, 25, 'prevention')
+{
+ "id": "acetazolamide_altitude_prevention_child",
+ "arithmetic": "1.25-1.25 mg/kg x 25 kg = 31.25-31.25 mg per dose; 31.25 mg x 2 doses a day = 62.5 mg a day",
+ "other_doses": [
+  {
+   "label": "AAFP/WMS 2019: 2.5 mg/kg",
+   "arithmetic": "2.5-2.5 mg/kg x 25 kg = 62.5-62.5 mg per dose; 62.5 mg x 2 doses a day = 125 mg a day"
+  },
+  {
+   "label": "CDC current page body text: 2.5 to 5 mg/kg/day",
+   "arithmetic": "1.25-2.5 mg/kg x 25 kg = 31.25-62.5 mg per dose; 62.5 mg x 2 doses a day = 125 mg a day"
+  },
+  {
+   "label": "CDC Yellow Book 2024 edition: 2.5 mg/kg",
+   "arithmetic": "2.5-2.5 mg/kg x 25 kg = 62.5-62.5 mg per dose; 62.5 mg x 2 doses a day = 125 mg a day"
+  }
+ ],
+ "seek_help": [
+  "Rash, blistering skin or breathing trouble after a dose: stop and get help (SmPC 4.4 toxic skin reactions; drafter adaptation)."
+ ],
+ "status": "Provisional"
+}
+
+== acetazolamide prevention newborn   drug_dose('acetazolamide', 0.02, 3.5, 'prevention')
+{
+ "id": "acetazolamide_altitude_prevention_child",
+ "error": "None of the 2 vetted acetazolamide entries for this use covers this person. Nearest: acetazolamide_altitude_prevention_child (age up to 17.99 years, not newborns under 1 month): Newborns (under 1 month) are not covered by this source. Others: acetazolamide_altitude_prevention_adult (adult-only fixed dose (18 and over), not newborns under 1 month). No vetted dose covers this person; get help.",
+ "seek_help": [
+  "Rash, blistering skin or breathing trouble after a dose: stop and get help (SmPC 4.4 toxic skin reactions; drafter adaptation)."
+ ]
+}
+
+== acetazolamide prevention, vague 'altitude prevention' (gate keyword)   drug_dose('acetazolamide', 30, 70, 'altitude sickness prevention')
+{
+ "id": "acetazolamide_altitude_prevention_adult",
+ "fixed_dose": "Adult: 125 mg by mouth every 12 hours (CDC; AAFP/WMS; NHS SPS '125mg twice daily'; JTS). CDC: 250 mg twice a day if over 100 kg (alternative). US label: 500 to 1000 mg a day (alternative).",
+ "arithmetic": "125 mg x 2 doses a day = 250 mg a day",
+ "other_doses": [
+  {
+   "label": "CDC: over 100 kg"
+  },
+  {
+   "label": "US FDA acetazolamide label: 500 to 1000 mg a day",
+   "arithmetic": "Fixed dose (not weight-based): 500 mg to 1000 mg a day in divided doses; 1000 mg for rapid ascent (rescue or military) (US label)",
+   "fixed_dose": "500 mg to 1000 mg a day in divided doses; 1000 mg for rapid ascent (rescue or military) (US label)"
+  }
+ ],
+ "seek_help": [
+  "Rash, blistering skin or breathing trouble after a dose: stop and get help (SmPC 4.4 toxic skin reactions; drafter adaptation)."
+ ],
+ "status": "Verified"
+}
+
+== acetazolamide treatment adult   drug_dose('acetazolamide', 30, 70, 'altitude sickness treatment')
+{
+ "id": "acetazolamide_altitude_treatment_adult",
+ "fixed_dose": "Adult: 250 mg by mouth every 12 hours (CDC; AAFP/WMS; JTS at AMS score 10-12: 'Administer acetazolamide - 250mg every 12 hours'). CDC: 'the only dose studied for treatment is 250 mg'. AAFP/WMS: an 'adjunct' to dexamethasone for AMS or HACE treatment.",
+ "arithmetic": "250 mg x 2 doses a day = 500 mg a day",
+ "other_doses": [],
+ "seek_help": [
+  "Rash, blistering skin or breathing trouble after a dose: stop and get help (SmPC 4.4 toxic skin reactions; drafter adaptation).",
+  "Confusion, unsteady walking or drowsiness (possible HACE) or breathlessness at rest (possible HAPE): descend now; see dexamethasone_hace_adult and nifedipine_hape_treatment_adult (drafter adaptation; HACE and HAPE treatment per CDC)."
+ ],
+ "status": "Provisional"
+}
+
+== acetazolamide treatment child 6 y 20 kg   drug_dose('acetazolamide', 6, 20, 'altitude sickness treatment')
+{
+ "id": "acetazolamide_altitude_treatment_child",
+ "arithmetic": "2.5-2.5 mg/kg x 20 kg = 50-50 mg per dose; 50 mg x 2 doses a day = 100 mg a day",
+ "other_doses": [],
+ "seek_help": [
+  "Rash, blistering skin or breathing trouble after a dose: stop and get help (SmPC 4.4 toxic skin reactions; drafter adaptation)."
+ ],
+ "status": "Provisional"
+}
+
+== acetazolamide treatment child 15 y 120 kg (cap)   drug_dose('acetazolamide', 15, 120, 'altitude sickness treatment')
+{
+ "id": "acetazolamide_altitude_treatment_child",
+ "arithmetic": "2.5-2.5 mg/kg x 120 kg = 300-300 mg per dose; capped at the maximum single dose of 250 mg; 250 mg x 2 doses a day = 500 mg a day",
+ "other_doses": [],
+ "seek_help": [
+  "Rash, blistering skin or breathing trouble after a dose: stop and get help (SmPC 4.4 toxic skin reactions; drafter adaptation)."
+ ],
+ "status": "Provisional"
+}
+
+== acetazolamide prevention child pregnant 16 y   drug_dose('acetazolamide', 16, 55, 'prevention') {'pregnant': True}
+{
+ "id": "acetazolamide_altitude_prevention_child",
+ "arithmetic": "1.25-1.25 mg/kg x 55 kg = 68.75-68.75 mg per dose; 68.75 mg x 2 doses a day = 137.5 mg a day",
+ "other_doses": [
+  {
+   "label": "AAFP/WMS 2019: 2.5 mg/kg",
+   "arithmetic": "2.5-2.5 mg/kg x 55 kg = 137.5-137.5 mg per dose; capped at the maximum single dose of 125 mg; 125 mg x 2 doses a day = 250 mg a day"
+  },
+  {
+   "label": "CDC current page body text: 2.5 to 5 mg/kg/day",
+   "arithmetic": "1.25-2.5 mg/kg x 55 kg = 68.75-137.5 mg per dose; capped at the maximum single dose of 125 mg; 125 mg x 2 doses a day = 250 mg a day"
+  },
+  {
+   "label": "CDC Yellow Book 2024 edition: 2.5 mg/kg",
+   "arithmetic": "2.5-2.5 mg/kg x 55 kg = 137.5-137.5 mg per dose; capped at the maximum single dose of 125 mg; 125 mg x 2 doses a day = 250 mg a day"
+  }
+ ],
+ "pregnancy_warning": "PREGNANCY WARNING: at least one source says to avoid this medicine in pregnancy (exact wording, trimester and exceptions in pregnancy_cautions). The dose is shown because the owner's rule is to give all information; prefer another vetted medicine unless the sources' exceptions apply.",
+ "pregnancy_cautions": [
+  "Pregnancy: the SmPC says it should not be used in pregnancy, especially the first trimester (animal studies: teratogenic at high doses). CDC and AAFP print no pregnancy statement for acetazolamide. US label: 'teratogenic (defects of the limbs)' in animals; use only if benefit justifies risk (the SmPC 'should not be used' is the stricter reading; avoid_in_pregnancy stays true)."
+ ],
+ "seek_help": [
+  "Rash, blistering skin or breathing trouble after a dose: stop and get help (SmPC 4.4 toxic skin reactions; drafter adaptation)."
+ ],
+ "status": "Provisional"
+}
+
+== acetazolamide treatment newborn   drug_dose('acetazolamide', 0.02, 3.5, 'altitude sickness treatment')
+{
+ "id": "acetazolamide_altitude_treatment_child",
+ "error": "None of the 2 vetted acetazolamide entries for this use covers this person. Nearest: acetazolamide_altitude_treatment_child (age up to 17.99 years, not newborns under 1 month): Newborns (under 1 month) are not covered by this source. Others: acetazolamide_altitude_treatment_adult (adult-only fixed dose (18 and over), not newborns under 1 month). No vetted dose covers this person; get help.",
+ "seek_help": [
+  "Rash, blistering skin or breathing trouble after a dose: stop and get help (SmPC 4.4 toxic skin reactions; drafter adaptation)."
+ ]
+}
+
+== dexamethasone prevention adult   drug_dose('dexamethasone', 30, 70, 'prevention')
+{
+ "id": "dexamethasone_altitude_prevention_adult",
+ "fixed_dose": "Adult: 2 mg every 6 hours, or 4 mg every 12 hours (CDC; AAFP/WMS). Not for children: 'Dexamethasone prophylaxis is not recommended in children' (AAFP/WMS; CDC). Very high risk: 4 mg every 6 hours (AAFP/WMS; JTS with acetazolamide for rapid ascent to 3500 m or higher) - alternative.",
+ "arithmetic": "Fixed dose (not weight-based): Adult: 2 mg every 6 hours, or 4 mg every 12 hours (CDC; AAFP/WMS). Not for children: 'Dexamethasone prophylaxis is not recommended in children' (AAFP/WMS; CDC). Very high risk: 4 mg every 6 hours (AAFP/WMS; JTS with acetazolamide for rapid ascent to 3500 m or higher) - alternative.",
+ "other_doses": [
+  {
+   "label": "AAFP/WMS + JTS: 4 mg every 6 hours (very high risk)",
+   "arithmetic": "Fixed dose (not weight-based): Adult: 4 mg every 6 hours (AAFP/WMS 'very high-risk situations'; JTS 'dexamethasone 4mg q6h and acetazolamide 125mg PO BID' for rapid ascent to 3500 m or higher).",
+   "fixed_dose": "Adult: 4 mg every 6 hours (AAFP/WMS 'very high-risk situations'; JTS 'dexamethasone 4mg q6h and acetazolamide 125mg PO BID' for rapid ascent to 3500 m or higher)."
+  }
+ ],
+ "seek_help": [],
+ "status": "Provisional"
+}
+
+== dexamethasone prevention child (refused)   drug_dose('dexamethasone', 10, 30, 'dexamethasone_altitude_prevention_adult')
+{
+ "id": "dexamethasone_altitude_prevention_adult",
+ "error": "This is an adult-only fixed dose; the source gives no dose under 18 (person is 10). No vetted dose covers this person; get help.",
+ "seek_help": []
+}
+
+== dexamethasone prevention adult pregnant   drug_dose('dexamethasone', 30, 65, 'prevention') {'pregnant': True}
+{
+ "id": "dexamethasone_altitude_prevention_adult",
+ "fixed_dose": "Adult: 2 mg every 6 hours, or 4 mg every 12 hours (CDC; AAFP/WMS). Not for children: 'Dexamethasone prophylaxis is not recommended in children' (AAFP/WMS; CDC). Very high risk: 4 mg every 6 hours (AAFP/WMS; JTS with acetazolamide for rapid ascent to 3500 m or higher) - alternative.",
+ "arithmetic": "Fixed dose (not weight-based): Adult: 2 mg every 6 hours, or 4 mg every 12 hours (CDC; AAFP/WMS). Not for children: 'Dexamethasone prophylaxis is not recommended in children' (AAFP/WMS; CDC). Very high risk: 4 mg every 6 hours (AAFP/WMS; JTS with acetazolamide for rapid ascent to 3500 m or higher) - alternative.",
+ "other_doses": [
+  {
+   "label": "AAFP/WMS + JTS: 4 mg every 6 hours (very high risk)",
+   "arithmetic": "Fixed dose (not weight-based): Adult: 4 mg every 6 hours (AAFP/WMS 'very high-risk situations'; JTS 'dexamethasone 4mg q6h and acetazolamide 125mg PO BID' for rapid ascent to 3500 m or higher).",
+   "fixed_dose": "Adult: 4 mg every 6 hours (AAFP/WMS 'very high-risk situations'; JTS 'dexamethasone 4mg q6h and acetazolamide 125mg PO BID' for rapid ascent to 3500 m or higher)."
+  }
+ ],
+ "seek_help": [],
+ "status": "Provisional"
+}
+
+== dexamethasone HACE (choose)   drug_dose('dexamethasone', 30, 70, 'HACE')
+{
+ "choose": [
+  [
+   "dexamethasone_altitude_prevention_adult"
+  ],
+  [
+   "dexamethasone_hace_adult",
+   "dexamethasone_hace_child"
+  ]
+ ],
+ "message": "dexamethasone has several vetted uses/routes. Call again with indication set to one of the uses or ids (and route if needed)."
+}
+
+== dexamethasone HACE adult id   drug_dose('dexamethasone', 30, 70, 'dexamethasone_hace_adult')
+{
+ "id": "dexamethasone_hace_adult",
+ "fixed_dose": "Adult: 8 mg once, then 4 mg every 6 hours (CDC; AAFP/WMS: 'until symptoms resolve'; JTS 'dexamethasone - 8mg followed by 4mg every 6 hours'). The same doses may be given by mouth, IV or IM (AAFP/WMS 'orally, intravenously, or intramuscularly'; CDC routes oral, IV, IM; MSD 'may be given IM or IV').",
+ "arithmetic": "Fixed dose (not weight-based): Adult: 8 mg once, then 4 mg every 6 hours (CDC; AAFP/WMS: 'until symptoms resolve'; JTS 'dexamethasone - 8mg followed by 4mg every 6 hours'). The same doses may be given by mouth, IV or IM (AAFP/WMS 'orally, intravenously, or intramuscularly'; CDC routes oral, IV, IM; MSD 'may be given IM or IV').",
+ "other_doses": [],
+ "seek_help": [
+  "HACE is an emergency: descend now (CDC). Child: see dexamethasone_hace_child."
+ ],
+ "status": "Provisional"
+}
+
+== dexamethasone HACE child 10 y 40 kg (cap)   drug_dose('dexamethasone', 10, 40, 'dexamethasone_hace_child')
+{
+ "id": "dexamethasone_hace_child",
+ "arithmetic": "0.15-0.15 mg/kg x 40 kg = 6-6 mg per dose; capped at the maximum single dose of 4 mg; 4 mg x 4 doses a day = 16 mg a day",
+ "other_doses": [],
+ "seek_help": [
+  "HACE is an emergency: descend now (CDC)."
+ ],
+ "status": "Provisional"
+}
+
+== dexamethasone AMS treatment adult   drug_dose('dexamethasone', 30, 70, 'dexamethasone_ams_treatment_adult')
+{
+ "id": "dexamethasone_ams_treatment_adult",
+ "fixed_dose": "Adult: 4 mg every 6 hours (CDC; AAFP/WMS; JTS 'dexamethasone - 4mg every 6 hours'). MSD: 2 to 4 mg every 6 hours (alternative).",
+ "arithmetic": "4 mg x 4 doses a day = 16 mg a day",
+ "other_doses": [
+  {
+   "label": "MSD Manual (WMS family): 2 to 4 mg every 6 hours",
+   "arithmetic": "Fixed dose (not weight-based): Adult: 2 to 4 mg by mouth every 6 hours (MSD).",
+   "fixed_dose": "Adult: 2 to 4 mg by mouth every 6 hours (MSD)."
+  }
+ ],
+ "seek_help": [
+  "Confusion, unsteady walking or drowsiness: possible HACE - descend now and use dexamethasone_hace_adult (CDC HACE section; drafter pointer)."
+ ],
+ "status": "Provisional"
+}
+
+== dexamethasone AMS treatment child 5 y 18 kg   drug_dose('dexamethasone', 5, 18, 'dexamethasone_ams_treatment_child')
+{
+ "id": "dexamethasone_ams_treatment_child",
+ "arithmetic": "0.15-0.15 mg/kg x 18 kg = 2.7-2.7 mg per dose; 2.7 mg x 4 doses a day = 10.8 mg a day",
+ "other_doses": [],
+ "seek_help": [
+  "Confusion, unsteady walking or drowsiness: possible HACE - descend now (CDC); see dexamethasone_hace_child."
+ ],
+ "status": "Provisional"
+}
+
+== dexamethasone AMS treatment newborn   drug_dose('dexamethasone', 0.02, 3.5, 'dexamethasone_ams_treatment_child')
+{
+ "id": "dexamethasone_ams_treatment_child",
+ "error": "Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help.",
+ "seek_help": [
+  "Confusion, unsteady walking or drowsiness: possible HACE - descend now (CDC); see dexamethasone_hace_child."
+ ]
+}
+
+== nifedipine HAPE prevention (gate)   drug_dose('nifedipine', 30, 70, 'HAPE prevention')
+{
+ "confirm": [
+  {
+   "id": "nifedipine_hape_prevention_adult",
+   "question": "Nifedipine prevention is only for people who have had HAPE before. AAFP/WMS: 'Pharmacologic prophylaxis should be considered only for people with a history of HAPE, especially recurrent episodes.' CDC: generally reserved for people especially susceptible to HAPE. Has this person had HAPE before? If yes, call again with indication set to nifedipine_hape_prevention_adult."
+  }
+ ],
+ "message": "Nifedipine for this use applies only under a condition. Answer the question; if yes, call again with indication set to the entry id. If no, use the first-line medicine named in the entry's seek_help.",
+ "seek_help": []
+}
+
+== nifedipine prevention, old wording 'history of HAPE' (documented failure, now not suggested)   drug_dose('nifedipine', 30, 70, 'history of HAPE')
+{
+ "error": "No vetted Nifedipine entry for 'history of HAPE'. Listed uses: severe high blood pressure in pregnancy or after birth (systolic 160 or more or diastolic 110 or more) (nifedipine_severe_hypertension_pregnancy); high altitude pulmonary edema (HAPE) treatment (nifedipine_hape_treatment_adult); high altitude pulmonary edema (HAPE) prevention (nifedipine_hape_prevention_adult)"
+}
+
+== nifedipine prevention via id (gate passed)   drug_dose('nifedipine', 30, 70, 'nifedipine_hape_prevention_adult')
+{
+ "id": "nifedipine_hape_prevention_adult",
+ "fixed_dose": "Adult: 30 mg extended-release (sustained-release) every 12 hours (CDC; AAFP/WMS; MSD 'sustained-release nifedipine 30 mg orally twice a day'). CDC also: 20 mg sustained-release every 8 hours (alternative).",
+ "arithmetic": "30 mg x 2 doses a day = 60 mg a day",
+ "other_doses": [
+  {
+   "label": "CDC: 20 mg every 8 hours",
+   "arithmetic": "Fixed dose (not weight-based): Adult: 20 mg sustained-release every 8 hours (CDC).",
+   "fixed_dose": "Adult: 20 mg sustained-release every 8 hours (CDC)."
+  }
+ ],
+ "seek_help": [],
+ "status": "Provisional"
+}
+
+== nifedipine prevention pregnant   drug_dose('nifedipine', 30, 65, 'nifedipine_hape_prevention_adult') {'pregnant': True}
+{
+ "id": "nifedipine_hape_prevention_adult",
+ "fixed_dose": "Adult: 30 mg extended-release (sustained-release) every 12 hours (CDC; AAFP/WMS; MSD 'sustained-release nifedipine 30 mg orally twice a day'). CDC also: 20 mg sustained-release every 8 hours (alternative).",
+ "arithmetic": "30 mg x 2 doses a day = 60 mg a day",
+ "other_doses": [
+  {
+   "label": "CDC: 20 mg every 8 hours",
+   "arithmetic": "Fixed dose (not weight-based): Adult: 20 mg sustained-release every 8 hours (CDC).",
+   "fixed_dose": "Adult: 20 mg sustained-release every 8 hours (CDC)."
+  }
+ ],
+ "pregnancy_warning": "PREGNANCY WARNING: at least one source says to avoid this medicine in pregnancy (exact wording, trimester and exceptions in pregnancy_cautions). The dose is shown because the owner's rule is to give all information; prefer another vetted medicine unless the sources' exceptions apply.",
+ "pregnancy_cautions": [
+  "Pregnancy: SmPC 4.6: avoid unless clinically required (animal embryotoxic/teratogenic; acute pulmonary oedema reported with tocolytic use). Breast-feeding: small amounts in milk; watch the infant for low blood pressure. Live entry nifedipine_severe_hypertension_pregnancy is a different use and is not touched."
+ ],
+ "seek_help": [],
+ "status": "Provisional"
+}
+
+== nifedipine 'HAPE treatment' (choose: 'treatment' is not a content word, so both HAPE entries match - pre-existing, safe)   drug_dose('nifedipine', 30, 70, 'HAPE treatment')
+{
+ "choose": [
+  [
+   "nifedipine_hape_treatment_adult"
+  ],
+  [
+   "nifedipine_hape_prevention_adult"
+  ]
+ ],
+ "message": "Nifedipine has several vetted uses/routes. Call again with indication set to one of the uses or ids (and route if needed)."
+}
+
+== nifedipine HAPE treatment adult   drug_dose('nifedipine', 30, 70, 'nifedipine_hape_treatment_adult')
+{
+ "id": "nifedipine_hape_treatment_adult",
+ "fixed_dose": "Adult (CDC): 30 mg sustained-release every 12 hours, or 20 mg sustained-release every 8 hours. JTS: 'Extended release: 30mg orally every 12 hours' (agrees) or 'Immediate release: 20mg orally every 8 hours' (alternative). AAFP/WMS (if neither oxygen nor a hyperbaric chamber is available): 10 mg immediate-release, then 20 mg extended-release every 6 hours (alternative). Not ranked.",
+ "arithmetic": "Fixed dose (not weight-based): Adult (CDC): 30 mg sustained-release every 12 hours, or 20 mg sustained-release every 8 hours. JTS: 'Extended release: 30mg orally every 12 hours' (agrees) or 'Immediate release: 20mg orally every 8 hours' (alternative). AAFP/WMS (if neither oxygen nor a hyperbaric chamber is available): 10 mg immediate-release, then 20 mg extended-release every 6 hours (alternative). Not ranked.",
+ "other_doses": [
+  {
+   "label": "AAFP/WMS 2019: no oxygen or hyperbaric chamber",
+   "arithmetic": "Fixed dose (not weight-based): Adult: 10 mg immediate-release nifedipine once, then 20 mg extended-release every 6 hours (AAFP/WMS).",
+   "fixed_dose": "Adult: 10 mg immediate-release nifedipine once, then 20 mg extended-release every 6 hours (AAFP/WMS)."
+  },
+  {
+   "label": "JTS: immediate-release 20 mg every 8 hours",
+   "arithmetic": "Fixed dose (not weight-based): Adult: 20 mg immediate-release nifedipine by mouth every 8 hours (JTS).",
+   "fixed_dose": "Adult: 20 mg immediate-release nifedipine by mouth every 8 hours (JTS)."
+  }
+ ],
+ "seek_help": [
+  "Breathless at rest, cough, can't keep up: HAPE is an emergency - descend now (CDC; drafter wording)."
+ ],
+ "status": "Provisional"
+}
+
+== nifedipine HAPE treatment pregnant   drug_dose('nifedipine', 30, 65, 'nifedipine_hape_treatment_adult') {'pregnant': True}
+{
+ "id": "nifedipine_hape_treatment_adult",
+ "fixed_dose": "Adult (CDC): 30 mg sustained-release every 12 hours, or 20 mg sustained-release every 8 hours. JTS: 'Extended release: 30mg orally every 12 hours' (agrees) or 'Immediate release: 20mg orally every 8 hours' (alternative). AAFP/WMS (if neither oxygen nor a hyperbaric chamber is available): 10 mg immediate-release, then 20 mg extended-release every 6 hours (alternative). Not ranked.",
+ "arithmetic": "Fixed dose (not weight-based): Adult (CDC): 30 mg sustained-release every 12 hours, or 20 mg sustained-release every 8 hours. JTS: 'Extended release: 30mg orally every 12 hours' (agrees) or 'Immediate release: 20mg orally every 8 hours' (alternative). AAFP/WMS (if neither oxygen nor a hyperbaric chamber is available): 10 mg immediate-release, then 20 mg extended-release every 6 hours (alternative). Not ranked.",
+ "other_doses": [
+  {
+   "label": "AAFP/WMS 2019: no oxygen or hyperbaric chamber",
+   "arithmetic": "Fixed dose (not weight-based): Adult: 10 mg immediate-release nifedipine once, then 20 mg extended-release every 6 hours (AAFP/WMS).",
+   "fixed_dose": "Adult: 10 mg immediate-release nifedipine once, then 20 mg extended-release every 6 hours (AAFP/WMS)."
+  },
+  {
+   "label": "JTS: immediate-release 20 mg every 8 hours",
+   "arithmetic": "Fixed dose (not weight-based): Adult: 20 mg immediate-release nifedipine by mouth every 8 hours (JTS).",
+   "fixed_dose": "Adult: 20 mg immediate-release nifedipine by mouth every 8 hours (JTS)."
+  }
+ ],
+ "pregnancy_warning": "PREGNANCY WARNING: at least one source says to avoid this medicine in pregnancy (exact wording, trimester and exceptions in pregnancy_cautions). The dose is shown because the owner's rule is to give all information; prefer another vetted medicine unless the sources' exceptions apply.",
+ "pregnancy_cautions": [
+  "Pregnancy: SmPC 4.6: avoid unless clinically required (animal embryotoxic/teratogenic; acute pulmonary oedema reported with tocolytic use). Breast-feeding: small amounts in milk; watch the infant for low blood pressure. Live entry nifedipine_severe_hypertension_pregnancy is a different use and is not touched."
+ ],
+ "seek_help": [
+  "Breathless at rest, cough, can't keep up: HAPE is an emergency - descend now (CDC; drafter wording)."
+ ],
+ "status": "Provisional"
+}
+
+== nifedipine HAPE treatment child (refused)   drug_dose('nifedipine', 12, 40, 'nifedipine_hape_treatment_adult')
+{
+ "id": "nifedipine_hape_treatment_adult",
+ "error": "This is an adult-only fixed dose; the source gives no dose under 18 (person is 12). No vetted dose covers this person; get help.",
+ "seek_help": [
+  "Breathless at rest, cough, can't keep up: HAPE is an emergency - descend now (CDC; drafter wording)."
+ ]
+}
+
+== nifedipine HAPE prevention child (refused)   drug_dose('nifedipine', 12, 40, 'nifedipine_hape_prevention_adult')
+{
+ "id": "nifedipine_hape_prevention_adult",
+ "error": "This is an adult-only fixed dose; the source gives no dose under 18 (person is 12). No vetted dose covers this person; get help.",
+ "seek_help": []
+}
+
+== ibuprofen plain (choose)   drug_dose('ibuprofen', 30, 70)
+{
+ "choose": [
+  [
+   "ibuprofen_oral_child",
+   "ibuprofen_oral_child_30kg",
+   "ibuprofen_oral_adult"
+  ],
+  [
+   "ibuprofen_altitude_prevention_adult"
+  ]
+ ],
+ "message": "ibuprofen has several vetted uses/routes. Call again with indication set to one of the uses or ids (and route if needed)."
+}
+
+== ibuprofen altitude adult   drug_dose('ibuprofen', 30, 70, 'altitude')
+{
+ "id": "ibuprofen_altitude_prevention_adult",
+ "fixed_dose": "Adult: 600 mg every 8 hours (CDC text: helps prevent AMS, 'not quite as effectively as acetazolamide'; AAFP/WMS: 'Two studies found that 600 mg three times daily is more effective than placebo, but a smaller study found no benefit.').",
+ "arithmetic": "600 mg x 3 doses a day = 1800 mg a day",
+ "other_doses": [],
+ "seek_help": [],
+ "status": "Provisional"
+}
+
+== ibuprofen altitude pregnant   drug_dose('ibuprofen', 30, 65, 'altitude') {'pregnant': True}
+{
+ "id": "ibuprofen_altitude_prevention_adult",
+ "fixed_dose": "Adult: 600 mg every 8 hours (CDC text: helps prevent AMS, 'not quite as effectively as acetazolamide'; AAFP/WMS: 'Two studies found that 600 mg three times daily is more effective than placebo, but a smaller study found no benefit.').",
+ "arithmetic": "600 mg x 3 doses a day = 1800 mg a day",
+ "other_doses": [],
+ "pregnancy_warning": "PREGNANCY WARNING: at least one source says to avoid this medicine in pregnancy (exact wording, trimester and exceptions in pregnancy_cautions). The dose is shown because the owner's rule is to give all information; prefer another vetted medicine unless the sources' exceptions apply.",
+ "pregnancy_cautions": [
+  "Third trimester of pregnancy (MSF; copied from live ibuprofen_oral_adult, round 11 merge)."
+ ],
+ "seek_help": [],
+ "status": "Provisional"
+}
+
+== ibuprofen altitude child (refused)   drug_dose('ibuprofen', 12, 40, 'altitude')
+{
+ "id": "ibuprofen_altitude_prevention_adult",
+ "error": "This is an adult-only fixed dose; the source gives no dose under 18 (person is 12). No vetted dose covers this person; get help.",
+ "seek_help": []
+}
+
+== ibuprofen (child) alias no longer reaches altitude entry   drug_dose('ibuprofen (child)', 30, 70, 'altitude')
+{
+ "error": "No vetted ibuprofen entry for 'altitude'. Listed uses: Pain and fever (ibuprofen_oral_child, ibuprofen_oral_child_30kg)"
+}
+
+== Confirm questions followed as written
+OK   artemether_lumefantrine_malaria_2to4kg: indication 'uncomplicated', age 0.2, 3.5 kg -> artemether_lumefantrine_malaria_2to4kg
+OK   artemether_lumefantrine_malaria_5to14kg: indication 'uncomplicated', age 2, 10.0 kg -> artemether_lumefantrine_malaria_5to14kg
+OK   artemether_lumefantrine_malaria_15to24kg: indication 'uncomplicated', age 2, 20.0 kg -> artemether_lumefantrine_malaria_15to24kg
+OK   artemether_lumefantrine_malaria_25to34kg: indication 'uncomplicated', age 2, 30.0 kg -> artemether_lumefantrine_malaria_25to34kg
+OK   artemether_lumefantrine_malaria_35kg: indication 'uncomplicated', age 30, 35 kg -> artemether_lumefantrine_malaria_35kg
+OK   acetazolamide_altitude_prevention_adult: indication 'prevention', age 30, 70 kg -> acetazolamide_altitude_prevention_adult
+OK   acetazolamide_altitude_prevention_child: indication 'prevention', age 8, 70 kg -> acetazolamide_altitude_prevention_child
+OK   dexamethasone_altitude_prevention_adult: indication 'prevention', age 30, 70 kg -> dexamethasone_altitude_prevention_adult
+OK   nifedipine_hape_prevention_adult: indication 'nifedipine_hape_prevention_adult', age 30, 70 kg -> nifedipine_hape_prevention_adult
+confirm paths failing: 0
