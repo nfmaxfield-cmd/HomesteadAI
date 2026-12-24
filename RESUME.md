@@ -198,3 +198,9 @@
 - Marks pass: batches 02-06, 09-11, 15, 16 done (10/20). Running: 01, 07, 08, 12-14, 17; Unverified agent (H014 H180 H098 H286 H391; H075 dropped to Unverified in batch 03).
 - Round 18 weight-for-age guard: drafted (d31f674), vetted A (7d796c4) and B (5d37f30), merger running with lead rulings (gate+confirm for 5-17 and adults >95th; >=10x ceiling not confirmable; exact-clause confirm phrase; reject NaN/inf (also a live bug); low-weight warning >5y; smoothed 95th; infant caution).
 - Hunting/trapping 8 states done (4136014, ab71102). te.com awaiting approval.
+
+## State 2026-12-24 ~08:57 (lead, check-in)
+- Marks pass: 13/20 batches done (02-06, 09-11, 15-18, 20); running 01, 07, 08, 12, 13, 14, 19. Real open marks library-wide ~219.
+- Round 18 MERGED (bce7c53) + ruling 6 reverted (6acf7b6): weight-for-age guard live; 309 tests. Known misses: light people entered in lb. Owner Q: round 19 require weight unit.
+- Second-vet pass (151 cards, cards/vet2_pass/v00-v12): v00, v02-v06 done; running v01, v07, v08, v09.
+- Lint 0 errors; Unverified 6 (H014 H180 H098 H286 H391 H075).
