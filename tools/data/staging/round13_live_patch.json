@@ -71,6 +71,9 @@
    "set": {
     "max_age_years": 19.99
    },
+   "set_expect": {
+    "max_age_years": null
+   },
    "set_items": [
     {
      "field": "alternative_doses",
@@ -107,6 +110,9 @@
    "id": "hr_fdc_tb_continuation_25to29kg",
    "set": {
     "max_age_years": 19.99
+   },
+   "set_expect": {
+    "max_age_years": null
    },
    "set_items": [
     {

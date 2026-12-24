@@ -1,0 +1,114 @@
+# Round 13 merge run, 2026-12-24 (live table after merge)
+## pytest homestead_tools test_lint.py
+...................................................                      [100%]
+51 passed in 2.19s
+## pytest data/staging/test_round13_build.py
+8 passed in 0.06s
+
+== drafter smoke checks (round13_build.SMOKE) ==
+HRZE fixed-dose combination 15 27 hrze_fdc_tb_intensive_25to29kg -> MAIN id=hrze_fdc_tb_intensive_25to29kg: 25 to under 30 kg: 2 adult HRZE tablets (isoniazid 75 mg / rifampicin 150 mg / pyrazinamide 400 mg / ethambuto | alts=[('MSF/PIH Appendix 13 (23-29 kg row): 2 EHZR tablets + 1 ', True)]
+HRZE fixed-dose combination 19.995 27 hrze_fdc_tb_intensive_25to29kg -> MAIN id=hrze_fdc_tb_intensive_25to29kg: 25 to under 30 kg: 2 adult HRZE tablets (isoniazid 75 mg / rifampicin 150 mg / pyrazinamide 400 mg / ethambuto | alts=[('MSF/PIH Appendix 13 (23-29 kg row): 2 EHZR tablets + 1 ', True)]
+HRZE fixed-dose combination 20 27 hrze_fdc_tb_intensive_25to29kg -> WITHHELD(Not covered above age 19.99 years (person is 20).) id=hrze_fdc_tb_intensive_25to29kg doses=['MSF/PIH Appendix 13 (23-29 kg row): 2 EHZR tablets + 1 isoniazid 100 mg tablet'] fixed=['25 to under 30 kg: 2 adult EHZR 275/75/400/150 tablets + 1 isoniazid (H) 100 mg tablet once daily, intensive phase (MSF/PIH Appendix 13, 23-29 kg row).'] disagree_note=True
+HRZE fixed-dose combination 40 27 tuberculosis intensive phase fixed-dose combination -> WITHHELD(Not covered above age 19.99 years (person is 40).) id=hrze_fdc_tb_intensive_25to29kg doses=['MSF/PIH Appendix 13 (23-29 kg row): 2 EHZR tablets + 1 isoniazid 100 mg tablet'] fixed=['25 to under 30 kg: 2 adult EHZR 275/75/400/150 tablets + 1 isoniazid (H) 100 mg tablet once daily, intensive phase (MSF/PIH Appendix 13, 23-29 kg row).'] disagree_note=True
+HR fixed-dose combination 15 27 hr_fdc_tb_continuation_25to29kg -> MAIN id=hr_fdc_tb_continuation_25to29kg: 25 to under 30 kg: 2 adult HR tablets (isoniazid 75 mg / rifampicin 150 mg) once daily (WHO handbook 2022 Tabl | alts=[('MSF/PIH Appendix 13 (22-29 kg row): 3 adult HR 75/150 t', True)]
+HR fixed-dose combination 40 27 hr_fdc_tb_continuation_25to29kg -> WITHHELD(Not covered above age 19.99 years (person is 40).) id=hr_fdc_tb_continuation_25to29kg doses=['MSF/PIH Appendix 13 (22-29 kg row): 3 adult HR 75/150 tablets'] fixed=['25 to under 30 kg: 3 adult HR 75/150 tablets once daily, continuation phase (MSF/PIH Appendix 13, 22-29 kg row).'] disagree_note=True
+HRZE fixed-dose combination 15 32 hrze_fdc_tb_intensive_30to34kg -> MAIN id=hrze_fdc_tb_intensive_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', True)]
+HRZE fixed-dose combination 40 32 hrze_fdc_tb_intensive_30to34kg -> MAIN id=hrze_fdc_tb_intensive_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', False)]
+HR fixed-dose combination 15 32 hr_fdc_tb_continuation_30to34kg -> MAIN id=hr_fdc_tb_continuation_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', True)]
+HR fixed-dose combination 40 32 hr_fdc_tb_continuation_30to34kg -> MAIN id=hr_fdc_tb_continuation_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', False)]
+HRZ child fixed-dose combination 4 13 hrz_fdc_tb_child_12to15_9kg -> MAIN id=hrz_fdc_tb_child_12to15_9kg: Child 12 to under 16 kg: 3 tablet(s) once daily. Intensive phase (first 2 months): 3 dispersible H50/R75/Z150  | alts=[('Intensive phase - MSF/PIH Appendix 13 (12-13 kg row): 3', True), ('Continuation phase - MSF/PIH Appendix 13 (15-21 kg row)', False)]
+HRZ child fixed-dose combination 4 15 hrz_fdc_tb_child_12to15_9kg -> MAIN id=hrz_fdc_tb_child_12to15_9kg: Child 12 to under 16 kg: 3 tablet(s) once daily. Intensive phase (first 2 months): 3 dispersible H50/R75/Z150  | alts=[('Intensive phase - MSF/PIH Appendix 13 (12-13 kg row): 3', False), ('Continuation phase - MSF/PIH Appendix 13 (15-21 kg row)', True)]
+HRZ child fixed-dose combination 5 17 hrz_fdc_tb_child_16to24_9kg -> MAIN id=hrz_fdc_tb_child_16to24_9kg: Child 16 to under 25 kg: 4 tablet(s) once daily. Intensive phase (first 2 months): 4 dispersible H50/R75/Z150  | alts=[('Intensive phase - MSF/PIH Appendix 13 (23-29 kg row): 2', False), ('Continuation phase - MSF/PIH Appendix 13 (22-29 kg row)', False), ('Intensive phase - MSF/PIH Appendix 13 (16-17 kg row): 4', True), ('Intensive phase - MSF/PIH Appendix 13 (18-22 kg row): 4', False), ('Continuation phase - MSF/PIH Appendix 13 (15-21 kg row)', True)]
+HRZ child fixed-dose combination 6 20 hrz_fdc_tb_child_16to24_9kg -> MAIN id=hrz_fdc_tb_child_16to24_9kg: Child 16 to under 25 kg: 4 tablet(s) once daily. Intensive phase (first 2 months): 4 dispersible H50/R75/Z150  | alts=[('Intensive phase - MSF/PIH Appendix 13 (23-29 kg row): 2', False), ('Continuation phase - MSF/PIH Appendix 13 (22-29 kg row)', False), ('Intensive phase - MSF/PIH Appendix 13 (16-17 kg row): 4', False), ('Intensive phase - MSF/PIH Appendix 13 (18-22 kg row): 4', True), ('Continuation phase - MSF/PIH Appendix 13 (15-21 kg row)', True)]
+HRZ child fixed-dose combination 7 24 hrz_fdc_tb_child_16to24_9kg -> MAIN id=hrz_fdc_tb_child_16to24_9kg: Child 16 to under 25 kg: 4 tablet(s) once daily. Intensive phase (first 2 months): 4 dispersible H50/R75/Z150  | alts=[('Intensive phase - MSF/PIH Appendix 13 (23-29 kg row): 2', True), ('Continuation phase - MSF/PIH Appendix 13 (22-29 kg row)', True), ('Intensive phase - MSF/PIH Appendix 13 (16-17 kg row): 4', False), ('Intensive phase - MSF/PIH Appendix 13 (18-22 kg row): 4', False), ('Continuation phase - MSF/PIH Appendix 13 (15-21 kg row)', False)]
+
+== vetter A grid: generic indication, ages x weights x phases (first call only; C1) ==
+intensive 15 25 :: MAIN id=hrze_fdc_tb_intensive_25to29kg: 25 to under 30 kg: 2 adult HRZE tablets (isoniazid 75 mg / rifampicin 150 mg / pyrazinamide 400 mg / ethambuto | alts=[('MSF/PIH Appendix 13 (23-29 kg row): 2 EHZR tablets + 1 ', True)]
+intensive 15 29.99 :: MAIN id=hrze_fdc_tb_intensive_25to29kg: 25 to under 30 kg: 2 adult HRZE tablets (isoniazid 75 mg / rifampicin 150 mg / pyrazinamide 400 mg / ethambuto | alts=[('MSF/PIH Appendix 13 (23-29 kg row): 2 EHZR tablets + 1 ', True)]
+intensive 15 30 :: MAIN id=hrze_fdc_tb_intensive_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', True)]
+intensive 15 34.9 :: MAIN id=hrze_fdc_tb_intensive_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', True)]
+intensive 19 25 :: MAIN id=hrze_fdc_tb_intensive_25to29kg: 25 to under 30 kg: 2 adult HRZE tablets (isoniazid 75 mg / rifampicin 150 mg / pyrazinamide 400 mg / ethambuto | alts=[('MSF/PIH Appendix 13 (23-29 kg row): 2 EHZR tablets + 1 ', True)]
+intensive 19 29.99 :: MAIN id=hrze_fdc_tb_intensive_25to29kg: 25 to under 30 kg: 2 adult HRZE tablets (isoniazid 75 mg / rifampicin 150 mg / pyrazinamide 400 mg / ethambuto | alts=[('MSF/PIH Appendix 13 (23-29 kg row): 2 EHZR tablets + 1 ', True)]
+intensive 19 30 :: MAIN id=hrze_fdc_tb_intensive_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', True)]
+intensive 19 34.9 :: MAIN id=hrze_fdc_tb_intensive_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', True)]
+intensive 19.995 25 :: MAIN id=hrze_fdc_tb_intensive_25to29kg: 25 to under 30 kg: 2 adult HRZE tablets (isoniazid 75 mg / rifampicin 150 mg / pyrazinamide 400 mg / ethambuto | alts=[('MSF/PIH Appendix 13 (23-29 kg row): 2 EHZR tablets + 1 ', True)]
+intensive 19.995 29.99 :: MAIN id=hrze_fdc_tb_intensive_25to29kg: 25 to under 30 kg: 2 adult HRZE tablets (isoniazid 75 mg / rifampicin 150 mg / pyrazinamide 400 mg / ethambuto | alts=[('MSF/PIH Appendix 13 (23-29 kg row): 2 EHZR tablets + 1 ', True)]
+intensive 19.995 30 :: MAIN id=hrze_fdc_tb_intensive_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', True)]
+intensive 19.995 34.9 :: MAIN id=hrze_fdc_tb_intensive_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', True)]
+intensive 20 25 :: WITHHELD(Not covered above age 19.99 years (person is 20).) id=hrze_fdc_tb_intensive_25to29kg doses=['MSF/PIH Appendix 13 (23-29 kg row): 2 EHZR tablets + 1 isoniazid 100 mg tablet'] fixed=['25 to under 30 kg: 2 adult EHZR 275/75/400/150 tablets + 1 isoniazid (H) 100 mg tablet once daily, intensive phase (MSF/PIH Appendix 13, 23-29 kg row).'] disagree_note=True
+intensive 20 29.99 :: WITHHELD(Not covered above age 19.99 years (person is 20).) id=hrze_fdc_tb_intensive_25to29kg doses=['MSF/PIH Appendix 13 (23-29 kg row): 2 EHZR tablets + 1 isoniazid 100 mg tablet'] fixed=['25 to under 30 kg: 2 adult EHZR 275/75/400/150 tablets + 1 isoniazid (H) 100 mg tablet once daily, intensive phase (MSF/PIH Appendix 13, 23-29 kg row).'] disagree_note=True
+intensive 20 30 :: MAIN id=hrze_fdc_tb_intensive_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', False)]
+intensive 20 34.9 :: MAIN id=hrze_fdc_tb_intensive_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', False)]
+intensive 40 25 :: WITHHELD(Not covered above age 19.99 years (person is 40).) id=hrze_fdc_tb_intensive_25to29kg doses=['MSF/PIH Appendix 13 (23-29 kg row): 2 EHZR tablets + 1 isoniazid 100 mg tablet'] fixed=['25 to under 30 kg: 2 adult EHZR 275/75/400/150 tablets + 1 isoniazid (H) 100 mg tablet once daily, intensive phase (MSF/PIH Appendix 13, 23-29 kg row).'] disagree_note=True
+intensive 40 29.99 :: WITHHELD(Not covered above age 19.99 years (person is 40).) id=hrze_fdc_tb_intensive_25to29kg doses=['MSF/PIH Appendix 13 (23-29 kg row): 2 EHZR tablets + 1 isoniazid 100 mg tablet'] fixed=['25 to under 30 kg: 2 adult EHZR 275/75/400/150 tablets + 1 isoniazid (H) 100 mg tablet once daily, intensive phase (MSF/PIH Appendix 13, 23-29 kg row).'] disagree_note=True
+intensive 40 30 :: MAIN id=hrze_fdc_tb_intensive_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', False)]
+intensive 40 34.9 :: MAIN id=hrze_fdc_tb_intensive_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', False)]
+continuation 15 25 :: MAIN id=hr_fdc_tb_continuation_25to29kg: 25 to under 30 kg: 2 adult HR tablets (isoniazid 75 mg / rifampicin 150 mg) once daily (WHO handbook 2022 Tabl | alts=[('MSF/PIH Appendix 13 (22-29 kg row): 3 adult HR 75/150 t', True)]
+continuation 15 29.99 :: MAIN id=hr_fdc_tb_continuation_25to29kg: 25 to under 30 kg: 2 adult HR tablets (isoniazid 75 mg / rifampicin 150 mg) once daily (WHO handbook 2022 Tabl | alts=[('MSF/PIH Appendix 13 (22-29 kg row): 3 adult HR 75/150 t', True)]
+continuation 15 30 :: MAIN id=hr_fdc_tb_continuation_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', True)]
+continuation 15 34.9 :: MAIN id=hr_fdc_tb_continuation_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', True)]
+continuation 19 25 :: MAIN id=hr_fdc_tb_continuation_25to29kg: 25 to under 30 kg: 2 adult HR tablets (isoniazid 75 mg / rifampicin 150 mg) once daily (WHO handbook 2022 Tabl | alts=[('MSF/PIH Appendix 13 (22-29 kg row): 3 adult HR 75/150 t', True)]
+continuation 19 29.99 :: MAIN id=hr_fdc_tb_continuation_25to29kg: 25 to under 30 kg: 2 adult HR tablets (isoniazid 75 mg / rifampicin 150 mg) once daily (WHO handbook 2022 Tabl | alts=[('MSF/PIH Appendix 13 (22-29 kg row): 3 adult HR 75/150 t', True)]
+continuation 19 30 :: MAIN id=hr_fdc_tb_continuation_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', True)]
+continuation 19 34.9 :: MAIN id=hr_fdc_tb_continuation_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', True)]
+continuation 19.995 25 :: MAIN id=hr_fdc_tb_continuation_25to29kg: 25 to under 30 kg: 2 adult HR tablets (isoniazid 75 mg / rifampicin 150 mg) once daily (WHO handbook 2022 Tabl | alts=[('MSF/PIH Appendix 13 (22-29 kg row): 3 adult HR 75/150 t', True)]
+continuation 19.995 29.99 :: MAIN id=hr_fdc_tb_continuation_25to29kg: 25 to under 30 kg: 2 adult HR tablets (isoniazid 75 mg / rifampicin 150 mg) once daily (WHO handbook 2022 Tabl | alts=[('MSF/PIH Appendix 13 (22-29 kg row): 3 adult HR 75/150 t', True)]
+continuation 19.995 30 :: MAIN id=hr_fdc_tb_continuation_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', True)]
+continuation 19.995 34.9 :: MAIN id=hr_fdc_tb_continuation_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', True)]
+continuation 20 25 :: WITHHELD(Not covered above age 19.99 years (person is 20).) id=hr_fdc_tb_continuation_25to29kg doses=['MSF/PIH Appendix 13 (22-29 kg row): 3 adult HR 75/150 tablets'] fixed=['25 to under 30 kg: 3 adult HR 75/150 tablets once daily, continuation phase (MSF/PIH Appendix 13, 22-29 kg row).'] disagree_note=True
+continuation 20 29.99 :: WITHHELD(Not covered above age 19.99 years (person is 20).) id=hr_fdc_tb_continuation_25to29kg doses=['MSF/PIH Appendix 13 (22-29 kg row): 3 adult HR 75/150 tablets'] fixed=['25 to under 30 kg: 3 adult HR 75/150 tablets once daily, continuation phase (MSF/PIH Appendix 13, 22-29 kg row).'] disagree_note=True
+continuation 20 30 :: MAIN id=hr_fdc_tb_continuation_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', False)]
+continuation 20 34.9 :: MAIN id=hr_fdc_tb_continuation_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', False)]
+continuation 40 25 :: WITHHELD(Not covered above age 19.99 years (person is 40).) id=hr_fdc_tb_continuation_25to29kg doses=['MSF/PIH Appendix 13 (22-29 kg row): 3 adult HR 75/150 tablets'] fixed=['25 to under 30 kg: 3 adult HR 75/150 tablets once daily, continuation phase (MSF/PIH Appendix 13, 22-29 kg row).'] disagree_note=True
+continuation 40 29.99 :: WITHHELD(Not covered above age 19.99 years (person is 40).) id=hr_fdc_tb_continuation_25to29kg doses=['MSF/PIH Appendix 13 (22-29 kg row): 3 adult HR 75/150 tablets'] fixed=['25 to under 30 kg: 3 adult HR 75/150 tablets once daily, continuation phase (MSF/PIH Appendix 13, 22-29 kg row).'] disagree_note=True
+continuation 40 30 :: MAIN id=hr_fdc_tb_continuation_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', False)]
+continuation 40 34.9 :: MAIN id=hr_fdc_tb_continuation_30to34kg: 30 to under 35 kg: 2 tablets once daily (MSF/PIH Appendix 13). | alts=[('Child/adolescent table only — WHO 2022 Table 5.7 (child', False)]
+grid first calls without a dose: 0
+
+== child band edges 12-24.99 kg (ages 5, 15, 40) ==
+5 12 :: id=hrz_fdc_tb_child_12to15_9kg | MSF/PIH alts applying: ['Intensive phase 12-13 kg row']
+5 13.99 :: id=hrz_fdc_tb_child_12to15_9kg | MSF/PIH alts applying: ['Intensive phase 12-13 kg row']
+5 14 :: id=hrz_fdc_tb_child_12to15_9kg | MSF/PIH alts applying: []
+5 15 :: id=hrz_fdc_tb_child_12to15_9kg | MSF/PIH alts applying: ['Continuation phase 15-21 kg row']
+5 15.99 :: id=hrz_fdc_tb_child_12to15_9kg | MSF/PIH alts applying: ['Continuation phase 15-21 kg row']
+5 16 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Intensive phase 16-17 kg row', 'Continuation phase 15-21 kg row']
+5 17.99 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Intensive phase 16-17 kg row', 'Continuation phase 15-21 kg row']
+5 18 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Intensive phase 18-22 kg row', 'Continuation phase 15-21 kg row']
+5 21.99 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Intensive phase 18-22 kg row', 'Continuation phase 15-21 kg row']
+5 22 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Continuation phase 22-29 kg row', 'Intensive phase 18-22 kg row']
+5 22.99 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Continuation phase 22-29 kg row', 'Intensive phase 18-22 kg row']
+5 23 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Intensive phase 23-29 kg row', 'Continuation phase 22-29 kg row']
+5 24.99 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Intensive phase 23-29 kg row', 'Continuation phase 22-29 kg row']
+15 12 :: id=hrz_fdc_tb_child_12to15_9kg | MSF/PIH alts applying: ['Intensive phase 12-13 kg row']
+15 13.99 :: id=hrz_fdc_tb_child_12to15_9kg | MSF/PIH alts applying: ['Intensive phase 12-13 kg row']
+15 14 :: id=hrz_fdc_tb_child_12to15_9kg | MSF/PIH alts applying: []
+15 15 :: id=hrz_fdc_tb_child_12to15_9kg | MSF/PIH alts applying: ['Continuation phase 15-21 kg row']
+15 15.99 :: id=hrz_fdc_tb_child_12to15_9kg | MSF/PIH alts applying: ['Continuation phase 15-21 kg row']
+15 16 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Intensive phase 16-17 kg row', 'Continuation phase 15-21 kg row']
+15 17.99 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Intensive phase 16-17 kg row', 'Continuation phase 15-21 kg row']
+15 18 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Intensive phase 18-22 kg row', 'Continuation phase 15-21 kg row']
+15 21.99 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Intensive phase 18-22 kg row', 'Continuation phase 15-21 kg row']
+15 22 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Continuation phase 22-29 kg row', 'Intensive phase 18-22 kg row']
+15 22.99 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Continuation phase 22-29 kg row', 'Intensive phase 18-22 kg row']
+15 23 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Intensive phase 23-29 kg row', 'Continuation phase 22-29 kg row']
+15 24.99 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Intensive phase 23-29 kg row', 'Continuation phase 22-29 kg row']
+40 12 :: id=hrz_fdc_tb_child_12to15_9kg | MSF/PIH alts applying: ['Intensive phase 12-13 kg row']
+40 13.99 :: id=hrz_fdc_tb_child_12to15_9kg | MSF/PIH alts applying: ['Intensive phase 12-13 kg row']
+40 14 :: id=hrz_fdc_tb_child_12to15_9kg | MSF/PIH alts applying: []
+40 15 :: id=hrz_fdc_tb_child_12to15_9kg | MSF/PIH alts applying: ['Continuation phase 15-21 kg row']
+40 15.99 :: id=hrz_fdc_tb_child_12to15_9kg | MSF/PIH alts applying: ['Continuation phase 15-21 kg row']
+40 16 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Intensive phase 16-17 kg row', 'Continuation phase 15-21 kg row']
+40 17.99 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Intensive phase 16-17 kg row', 'Continuation phase 15-21 kg row']
+40 18 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Intensive phase 18-22 kg row', 'Continuation phase 15-21 kg row']
+40 21.99 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Intensive phase 18-22 kg row', 'Continuation phase 15-21 kg row']
+40 22 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Continuation phase 22-29 kg row', 'Intensive phase 18-22 kg row']
+40 22.99 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Continuation phase 22-29 kg row', 'Intensive phase 18-22 kg row']
+40 23 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Intensive phase 23-29 kg row', 'Continuation phase 22-29 kg row']
+40 24.99 :: id=hrz_fdc_tb_child_16to24_9kg | MSF/PIH alts applying: ['Intensive phase 23-29 kg row', 'Continuation phase 22-29 kg row']
+
+== C1 whole-table check: calculator before C1 (git HEAD e3143d9) vs after, both on the merged live table ==
+Every medicine name x ages (0.5, 5, 15, 19.995, 20, 40) x weights (6, 14, 22, 27, 32, 60) kg, each listed use/route.
+11016 calls; 4 differ, all intended (adults at 27 kg, generic TB indication: before = use_instead error, after = 25to29 entry, main_dose_withheld + MSF/PIH dose):
+  HR  20 27 -> hr_fdc_tb_continuation_25to29kg ; HR  40 27 -> same
+  HRZE 20 27 -> hrze_fdc_tb_intensive_25to29kg ; HRZE 40 27 -> same
+No under-20 result changed.

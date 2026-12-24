@@ -31131,7 +31131,7 @@
         "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken.",
         "CHILD UNDER 25 kg: use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)",
         "25 to under 30 kg: round 10 entry hrze_fdc_tb_intensive_25to29kg (WHO 2022 Table 5.7, 2 adult HRZE tablets) (writer round 10).",
-        "GAP (lead ruling round 12): the age gate on the WHO Table 5.7 alternative on this entry is pending - it carries no max age yet, so the calculator treats it as applying to adults too. The round-12 WHO alternatives on the 35 kg+ entries are gated at max_age_years 19.99 (WHO M5 definitions: 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over', vetter B round 12). WHO 5.2.7.4: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.'"
+        "Age gate (drafter round 13; the round-12 lead ruling left it pending): the WHO Table 5.7 alternative on this entry carries max_age_years 19.99 (WHO M5 handbook p.xiii 'Age groups': 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over'). From age 20 it is shown with applies False. The main MSF/PIH Appendix 13 dose (2 tablets, no age limit printed) is unchanged and covers adults. WHO 5.2.7.4: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' WHO's adult weight-band table (Module 4 operational handbook Annex 4, Table A4.1 'Dosages of anti-TB medicines by weight band for treatment of DS-TB', tbksp node/3053) is an image (A4_TableA4-1.gif) - not read (GAP)."
       ],
       "seek_help": [
         "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
@@ -31182,8 +31182,8 @@
       "status": "Provisional",
       "alternative_doses": [
         {
-          "label": "WHO 2022 Table 5.7 (children and adolescents): 3 tablets",
-          "when": "child or adolescent 30 to under 35 kg treated by the WHO child/adolescent table (4-month 2HRZ(E)/2HR under 16, or 6-month 2HRZE/4HR)",
+          "label": "Child/adolescent table only — WHO 2022 Table 5.7 (children and adolescents): 3 tablets",
+          "when": "child or adolescent 30 to under 35 kg treated by the WHO child/adolescent table (4-month 2HRZ(E)/2HR under 16, or 6-month 2HRZE/4HR) WHO handbook definitions (p.xiii): adolescent 'aged 10–19 years (inclusive)', adult 'aged 20 years or over' (gate 19.99, drafter round 13).",
           "dose_mg_per_kg": null,
           "frequency": "once daily",
           "max_single_dose_mg": null,
@@ -31194,7 +31194,7 @@
           "source_url": "https://tbksp.who.int/sites/default/files/inline-files/WHO%20OperationalHandbook_M5_Mx%20of%20TB%20in%20children%20%26%20adolescents_Jun22.pdf",
           "quote": "Table 5.7 'Recommended dosage by weight for children and adolescents weighing over 25 kg using adult fixed-dose combinations': 30-<35 kg 3 HRZE / 3 HR [fetch-tool summary, read twice by vetter A round 10, not verbatim]",
           "min_age_years": null,
-          "max_age_years": null,
+          "max_age_years": 19.99,
           "min_weight_kg": 30,
           "max_weight_kg": 35,
           "covers_outside_main": false
@@ -31217,7 +31217,11 @@
         "Vetter B round 12: the live MSF PDF quote's label '13.2 continuation phase' is wrong - the HR 75/150 table is under 13.1 'Continuation phase' (online page node/1205); 13.2 is the 2HPZ-Mfx/2HP-Mfx table (HP/P/Z/Mfx columns). Tablet counts unaffected.",
         "Lead ruling round 12 (MSF heading): both vetters agree the MSF/PIH HR 75/150 table is Appendix 13.1 Conventional regimens – Continuation phase, not 13.2. The live MSF/PIH PDF source quote on this entry ('13.2 continuation phase, adult HR 75/150') is NOT rewritten (append-only); read it as '13.1 continuation phase'. Tablet counts unchanged.",
         "Lead ruling round 12: age gate on this entry's WHO Table 5.7 alternative deliberately NOT applied this round (gate pending; see the GAP warning).",
-        "Lead ruling round 12: status stays Provisional (both vetters)."
+        "Lead ruling round 12: status stays Provisional (both vetters).",
+        "Drafter round 13 2026-12-24 (LIVE ITEM EDIT, set_items): alternative_doses[0] (WHO Table 5.7, 3 tablets) edited in place: label prefixed 'Child/adolescent table only — ', max_age_years None -> 19.99, WHO definitions appended to 'when'. Gate from WHO M5 handbook p.xiii 'Age groups': 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over' (re-read by drafter round 13 on the tbksp.who.int PDF, fetch tool served a stored copy dated 2026-11-02; first read vetter B round 12). Same gate and label as the round-12 WHO alternatives on the 35 kg+ entries. Supersedes 'Lead ruling round 12: age gate ... deliberately NOT applied this round'.",
+        "Drafter round 13 2026-12-24 (LIVE ITEM EDIT, set_items): warnings[10] replaced because it said the calculator treats the WHO alternative as applying to adults (no longer true once gated). Old text kept here verbatim: 'GAP (lead ruling round 12): the age gate on the WHO Table 5.7 alternative on this entry is pending - it carries no max age yet, so the calculator treats it as applying to adults too. The round-12 WHO alternatives on the 35 kg+ entries are gated at max_age_years 19.99 (WHO M5 definitions: 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over', vetter B round 12). WHO 5.2.7.4: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.''",
+        "Drafter round 13 2026-12-24, WHO adult DS-TB table (Module 4 Annex 4 Table A4.1) - GAP stays: tbksp.who.int/fr/node/3053 re-opened: Table A4.1 is an image (A4_TableA4-1.gif), only the legend 'DS-TB: drug-susceptible TB; FDC: fixed-dose combination; TB: tuberculosis.' is text. NCBI Bookshelf NBK613096 (returned by search; title not seen): first try rate-limited by the fetch service, second try served a reCAPTCHA page - not read. The WHO publication page for the 'WHO consolidated operational handbook on tuberculosis: module 4: treatment and care' (23 April 2025, who.int 9789240108141) lists a PDF download on iris.who.int; no search returned that PDF URL, so it was NOT fetched (fetch rule: only URLs returned by a search). Next round: a search that returns the iris PDF, or owner/lead ruling on following a download link from an opened approved page.",
+        "Vetter A round 13: old alternative_doses[0] values kept verbatim. label: 'WHO 2022 Table 5.7 (children and adolescents): 3 tablets'; when: 'child or adolescent 30 to under 35 kg treated by the WHO child/adolescent table (4-month 2HRZ(E)/2HR under 16, or 6-month 2HRZE/4HR)'; max_age_years: null. Vetter B round 13 (M3), old value verbatim: alternative_doses[0] {\"label\": \"WHO 2022 Table 5.7 (children and adolescents): 3 tablets\", \"max_age_years\": null, \"when\": \"child or adolescent 30 to under 35 kg treated by the WHO child/adolescent table (4-month 2HRZ(E)/2HR under 16, or 6-month 2HRZE/4HR)\"}."
       ],
       "id": "hrze_fdc_tb_intensive_30to34kg",
       "name": "HRZE fixed-dose combination",
@@ -31626,7 +31630,7 @@
         "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken.",
         "CHILD UNDER 25 kg: use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)",
         "25 to under 30 kg: round 10 entry hr_fdc_tb_continuation_25to29kg (WHO 2022 Table 5.7, 2 adult HR tablets) (writer round 10).",
-        "GAP (lead ruling round 12): the age gate on the WHO Table 5.7 alternative on this entry is pending - it carries no max age yet, so the calculator treats it as applying to adults too. The round-12 WHO alternatives on the 35 kg+ entries are gated at max_age_years 19.99 (WHO M5 definitions: 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over', vetter B round 12). WHO 5.2.7.4: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.'"
+        "Age gate (drafter round 13; the round-12 lead ruling left it pending): the WHO Table 5.7 alternative on this entry carries max_age_years 19.99 (WHO M5 handbook p.xiii 'Age groups': 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over'). From age 20 it is shown with applies False. The main MSF/PIH Appendix 13 dose (2 tablets, no age limit printed) is unchanged and covers adults. WHO 5.2.7.4: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' WHO's adult weight-band table (Module 4 operational handbook Annex 4, Table A4.1 'Dosages of anti-TB medicines by weight band for treatment of DS-TB', tbksp node/3053) is an image (A4_TableA4-1.gif) - not read (GAP)."
       ],
       "seek_help": [
         "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
@@ -31677,8 +31681,8 @@
       "status": "Provisional",
       "alternative_doses": [
         {
-          "label": "WHO 2022 Table 5.7 (children and adolescents): 3 tablets",
-          "when": "child or adolescent 30 to under 35 kg treated by the WHO child/adolescent table (4-month 2HRZ(E)/2HR under 16, or 6-month 2HRZE/4HR)",
+          "label": "Child/adolescent table only — WHO 2022 Table 5.7 (children and adolescents): 3 tablets",
+          "when": "child or adolescent 30 to under 35 kg treated by the WHO child/adolescent table (4-month 2HRZ(E)/2HR under 16, or 6-month 2HRZE/4HR) WHO handbook definitions (p.xiii): adolescent 'aged 10–19 years (inclusive)', adult 'aged 20 years or over' (gate 19.99, drafter round 13).",
           "dose_mg_per_kg": null,
           "frequency": "once daily",
           "max_single_dose_mg": null,
@@ -31689,7 +31693,7 @@
           "source_url": "https://tbksp.who.int/sites/default/files/inline-files/WHO%20OperationalHandbook_M5_Mx%20of%20TB%20in%20children%20%26%20adolescents_Jun22.pdf",
           "quote": "Table 5.7 'Recommended dosage by weight for children and adolescents weighing over 25 kg using adult fixed-dose combinations': 30-<35 kg 3 HRZE / 3 HR [fetch-tool summary, read twice by vetter A round 10, not verbatim]",
           "min_age_years": null,
-          "max_age_years": null,
+          "max_age_years": 19.99,
           "min_weight_kg": 30,
           "max_weight_kg": 35,
           "covers_outside_main": false
@@ -31713,7 +31717,11 @@
         "Vetter B round 12: the live MSF PDF quote's label '13.2 continuation phase' is wrong - the HR 75/150 table is under 13.1 'Continuation phase' (online page node/1205); 13.2 is the 2HPZ-Mfx/2HP-Mfx table (HP/P/Z/Mfx columns). Tablet counts unaffected.",
         "Lead ruling round 12 (MSF heading): both vetters agree the MSF/PIH HR 75/150 table is Appendix 13.1 Conventional regimens – Continuation phase, not 13.2. The live MSF/PIH PDF source quote on this entry ('13.2 continuation phase, adult HR 75/150') is NOT rewritten (append-only); read it as '13.1 continuation phase'. Tablet counts unchanged.",
         "Lead ruling round 12: age gate on this entry's WHO Table 5.7 alternative deliberately NOT applied this round (gate pending; see the GAP warning).",
-        "Lead ruling round 12: status stays Provisional (both vetters)."
+        "Lead ruling round 12: status stays Provisional (both vetters).",
+        "Drafter round 13 2026-12-24 (LIVE ITEM EDIT, set_items): alternative_doses[0] (WHO Table 5.7, 3 tablets) edited in place: label prefixed 'Child/adolescent table only — ', max_age_years None -> 19.99, WHO definitions appended to 'when'. Gate from WHO M5 handbook p.xiii 'Age groups': 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over' (re-read by drafter round 13 on the tbksp.who.int PDF, fetch tool served a stored copy dated 2026-11-02; first read vetter B round 12). Same gate and label as the round-12 WHO alternatives on the 35 kg+ entries. Supersedes 'Lead ruling round 12: age gate ... deliberately NOT applied this round'.",
+        "Drafter round 13 2026-12-24 (LIVE ITEM EDIT, set_items): warnings[10] replaced because it said the calculator treats the WHO alternative as applying to adults (no longer true once gated). Old text kept here verbatim: 'GAP (lead ruling round 12): the age gate on the WHO Table 5.7 alternative on this entry is pending - it carries no max age yet, so the calculator treats it as applying to adults too. The round-12 WHO alternatives on the 35 kg+ entries are gated at max_age_years 19.99 (WHO M5 definitions: 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over', vetter B round 12). WHO 5.2.7.4: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.''",
+        "Drafter round 13 2026-12-24, WHO adult DS-TB table (Module 4 Annex 4 Table A4.1) - GAP stays: tbksp.who.int/fr/node/3053 re-opened: Table A4.1 is an image (A4_TableA4-1.gif), only the legend 'DS-TB: drug-susceptible TB; FDC: fixed-dose combination; TB: tuberculosis.' is text. NCBI Bookshelf NBK613096 (returned by search; title not seen): first try rate-limited by the fetch service, second try served a reCAPTCHA page - not read. The WHO publication page for the 'WHO consolidated operational handbook on tuberculosis: module 4: treatment and care' (23 April 2025, who.int 9789240108141) lists a PDF download on iris.who.int; no search returned that PDF URL, so it was NOT fetched (fetch rule: only URLs returned by a search). Next round: a search that returns the iris PDF, or owner/lead ruling on following a download link from an opened approved page.",
+        "Vetter A round 13: old alternative_doses[0] values kept verbatim. label: 'WHO 2022 Table 5.7 (children and adolescents): 3 tablets'; when: 'child or adolescent 30 to under 35 kg treated by the WHO child/adolescent table (4-month 2HRZ(E)/2HR under 16, or 6-month 2HRZE/4HR)'; max_age_years: null. Vetter B round 13 (M3), old value verbatim: alternative_doses[0] {\"label\": \"WHO 2022 Table 5.7 (children and adolescents): 3 tablets\", \"max_age_years\": null, \"when\": \"child or adolescent 30 to under 35 kg treated by the WHO child/adolescent table (4-month 2HRZ(E)/2HR under 16, or 6-month 2HRZE/4HR)\"}."
       ],
       "id": "hr_fdc_tb_continuation_30to34kg",
       "name": "HR fixed-dose combination",
@@ -33336,7 +33344,10 @@
         "Isoniazid nerve damage: pyridoxine (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy).",
         "Writer adaptation: TB diagnosis and drug-resistance testing normally need a laboratory; treating presumed TB without them risks wrong treatment and resistance. Missed doses breed resistance - the full course matters.",
         "SHINE trial (Trials 2018) excluded pregnancy and babies born before 37 weeks who were under 3 months old; it enrolled ages 0-16 years, 3 kg and over, non-severe TB (Vetter A 8a, fetch-tool excerpt). The 3-3.9 kg and 4-7.9 kg bands therefore come from a population that did not include premature young babies.",
-        "MSF/PIH child dispersible table (garbled fetch read, Vetter B 8a, [unverified]): 4 tablets reads as 16-22 kg; Trials 2018 / CID print 16.0-24.9 kg for 4 tablets. A child 23-24.9 kg: Trials/CID give 4 tablets; MSF/PIH row not readable. Both noted."
+        "MSF/PIH child dispersible table (garbled fetch read, Vetter B 8a, [unverified]): 4 tablets reads as 16-22 kg; Trials 2018 / CID print 16.0-24.9 kg for 4 tablets. A child 23-24.9 kg: Trials/CID give 4 tablets; MSF/PIH row not readable. Both noted.",
+        "MSF/PIH Appendix 13 agrees with the main dose at 14 to under 16 kg intensive phase ('14-15' row: 3 HZR + 3 ethambutol 100 mg) and at 12 to under 15 kg continuation phase ('12-14' row: 3 paediatric HR 50/75). It differs at 12-13 kg intensive (2 ethambutol, not 3) and at 15 kg continuation (2 adult HR 75/150) - see the alternatives. (drafter round 13, 2026-12-24)",
+        "MSF/PIH intensive and continuation bands do not line up (12-13/14-15 vs 12-14/15-21); pick the row by phase. (drafter round 13, 2026-12-24)",
+        "Superseded, kept for history (vetter A round 13): warnings 'MSF/PIH child dispersible table (garbled fetch read …)' and '25 to under 30 kg: … MSF Appendix 13 rows under 30 kg unreadable …'. MSF/PIH Appendix 13 was read cleanly in rounds 12–13 (rows 12-13, 14-15, 12-14, 15-21 on this entry). For 25 to under 30 kg use entries hrze_fdc_tb_intensive_25to29kg and hr_fdc_tb_continuation_25to29kg (WHO Table 5.7 under age 20; MSF/PIH row from age 20)."
       ],
       "seek_help": [
         "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three, live TB entries): stop and get help.",
@@ -33356,13 +33367,66 @@
           "quote": "Table 1 (WHO weight bands): paediatric dispersible, intensive HRZ (50/75/150-mg FDC) 1/2/3/4 tablets and E 100 mg 1/2/3/4 tablets for 4.0-7.9/8.0-11.9/12.0-15.9/16.0-24.9 kg; continuation HR (50/75-mg FDC) 1/2/3/4 tablets for the same bands. Adult formulation 25.0-36.9 kg: intensive HRZE (75/150/400/275-mg FDC) 2 tablets; continuation HR (75/150-mg FDC) 2 tablets. Methods: 'RHZ (75/50/150-mg dispersible tablets)', 'RH 75/50-mg tablets were used for children <24.9 kg'; 'Children >=25 kg received weight band-based adult doses, using RHZE (150/75/400/275-mg tablets)'; 'Ethambutol use was guided by local tuberculosis treatment recommendations'; South Africa 'if the child was HIV positive or >8 years of age'; Zambia 'all children received ethambutol'. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [unverified: copy on library/other site - owner rule pending]",
           "tier": 1,
           "date": "2026-12-23"
+        },
+        {
+          "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025), Appendix 13 Daily dose of TB drugs using fixed-dose combinations ('Update: October 2022'), 13.1 Conventional regimens, read at character offset 393000 of 503428 (drafter round 13)",
+          "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+          "quote": "Intensive-phase headers as extracted: 'Weight (kg)', 'Paediatric formulations', 'Adult formulations'; sub-headers 'HZR 50/150/75 mg', 'E 100 mg', 'E 400 mg', 'H 100 mg', 'EHZR 275/75/400/150 mg'. Rows: '12-13 3 tab 2 tab − − −'; '14-15 3 tab 3 tab − − −'; '16-17 4 tab 3 tab − − −'; '18-22 4 tab − 1 tab − −'; '23-29 − − − 1 tab 2 tab'. 'Note: ethambutol is not routinely given to all children: see Chapter 9.' Worked examples: 'A child weighing 9 kg takes 2 tablets of HZR (50 mg/150 mg/75 mg) + 2 tablets of E (100 mg) once daily.' 'A child weighing 20 kg takes 4 tablets of HZR (50 mg/150 mg/75 mg) + 1 tablet of E (400 mg) once daily.' HR table headers 'Paediatric formulation HR 50/75 mg', 'Adult formulation HR 75/150 mg'; rows '12-14 3 tab −'; '15-21 − 2 tab'; '22-29 − 3 tab' (the extraction labels the HR table '13.2': known off-by-one heading artefact, resolved in round 12 as 13.1 Continuation phase). [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-24"
+        },
+        {
+          "source": "MSF/PIH Tuberculose: Guide pratique, Annexe 13 'Posologies journalieres des antituberculeux avec les associations a doses fixes', 13.1 Schemas therapeutiques conventionnels, French online viewport page (drafter round 13); fetch tool served a stored copy dated 2026-10-24",
+          "url": "https://medicalguidelines.msf.org/fr/viewport/TUB/francais/annexe-8-posologies-journalieres-des-anti-tb-avec-les-adf-20323784.html",
+          "quote": "Headings '13.1 Schémas thérapeutiques conventionnels pour la TB pharmacosensible', 'Phase intensive', 'Phase d'entretien'. Intensive (paediatric HZR 50/150/75 and E 100; adult E 400, H 100, EHZR 275/75/400/150): 4-7 kg 1 HZR + 1 E; 8-11 kg 2 + 2; 12-13 kg 3 HZR + 2 E; 14-15 kg 3 HZR + 3 E; 16-17 kg 4 HZR + 3 E; 18-22 kg 4 HZR + 1 adult E 400; 23-29 kg 1 adult H + 2 EHZR; 30-34 kg 2 EHZR. Continuation (paediatric HR 50/75, adult HR 75/150): 4-7 kg 1 paediatric; 8-11 kg 2 paediatric; 12-14 kg 3 paediatric; 15-21 kg 2 adult; 22-29 kg 3 adult; 30-34 kg 2 adult. 'Remarque': ethambutol not given to all children. Fetch tool flagged: intensive 12-13 vs continuation 12-14 bands do not line up; 18-22 kg switches to adult E 400 (not explained). [fetch-tool SUMMARY of the table, not verbatim cells; agrees with the English PDF read]",
+          "tier": 1,
+          "date": "2026-12-24"
         }
       ],
       "disagreements": [
-        "Clin Infect Dis 2021 notes its table labels the tablet 50/75/150 mg while its text says 75/50/150 mg (R/H/Z order). Trials 2018 heading reads '50H, 75R, 150Z'. Same tablet, different letter order (writer reading) - vetters check."
+        "Clin Infect Dis 2021 notes its table labels the tablet 50/75/150 mg while its text says 75/50/150 mg (R/H/Z order). Trials 2018 heading reads '50H, 75R, 150Z'. Same tablet, different letter order (writer reading) - vetters check.",
+        "12 to under 14 kg, intensive phase (include-all): Trials 2018 / CID 2021 (live main dose) print 3 dispersible HRZ + 3 ethambutol 100 mg tablets; MSF/PIH Appendix 13 '12-13' row prints 3 HZR + 2 ethambutol 100 mg. Same HRZ count, one ethambutol 100 mg tablet fewer in MSF/PIH. Both kept, neither ranked (a tablet count, not a limit). (drafter round 13, 2026-12-24)",
+        "15 to under 16 kg, continuation phase (include-all): Trials 2018 / CID 2021 (live main dose) print 3 dispersible H50/R75 tablets; MSF/PIH Appendix 13 '15-21' row prints 2 ADULT HR 75/150 tablets (paediatric cell a dash). Different tablet and count; both kept, neither ranked. (drafter round 13, 2026-12-24)"
       ],
       "status": "Provisional",
-      "alternative_doses": [],
+      "alternative_doses": [
+        {
+          "label": "Intensive phase - MSF/PIH Appendix 13 (12-13 kg row): 3 HZR + 2 ethambutol 100 mg tablets",
+          "when": "any age, MSF/PIH Appendix 13 weight band (no age limit printed); ethambutol where used - MSF/PIH: 'ethambutol is not routinely given to all children'",
+          "dose_mg_per_kg": null,
+          "frequency": "once daily",
+          "max_single_dose_mg": null,
+          "max_daily_mg": null,
+          "max_daily_mg_per_kg": null,
+          "duration": "Intensive phase: first 2 months (MSF/PIH Table 9.1).",
+          "fixed_dose": "12 to under 14 kg: 3 paediatric HZR 50/150/75 tablets + 2 ethambutol (E) 100 mg tablets once daily, intensive phase (MSF/PIH Appendix 13, 12-13 kg row).",
+          "source_url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+          "quote": "MSF/PIH Appendix 13.1 intensive phase row '12-13 3 tab 2 tab − − −' (English PDF; columns HZR 50/150/75 | E 100 | E 400 | H 100 | EHZR 275/75/400/150); French online page row 12-13 kg 3 HZR + 2 E agrees [fetch-tool excerpts; column mapping by cell order]",
+          "min_age_years": null,
+          "max_age_years": null,
+          "min_weight_kg": 12,
+          "max_weight_kg": 14,
+          "covers_outside_main": false
+        },
+        {
+          "label": "Continuation phase - MSF/PIH Appendix 13 (15-21 kg row): 2 adult HR 75/150 tablets",
+          "when": "any age, MSF/PIH Appendix 13 weight band (no age limit printed)",
+          "dose_mg_per_kg": null,
+          "frequency": "once daily",
+          "max_single_dose_mg": null,
+          "max_daily_mg": null,
+          "max_daily_mg_per_kg": null,
+          "duration": null,
+          "fixed_dose": "15 to under 16 kg: 2 adult HR 75/150 tablets once daily, continuation phase (MSF/PIH Appendix 13, 15-21 kg row).",
+          "source_url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+          "quote": "MSF/PIH Appendix 13.1 continuation (HR) row '15-21 − 2 tab' (English PDF; columns paediatric HR 50/75 | adult HR 75/150) = 2 adult HR 75/150 tablets; French online page '15-21 kg: 2 adult' agrees [fetch-tool excerpts]",
+          "min_age_years": null,
+          "max_age_years": null,
+          "min_weight_kg": 15,
+          "max_weight_kg": 16,
+          "covers_outside_main": false
+        }
+      ],
       "field_notes": [
         "Provisional: the 4.0-24.9 kg intensive-phase counts agree in two journals (Trials 2018 and Clin Infect Dis 2021), but both are papers from the same SHINE trial group restating WHO guidance, [Vetter A 8a correction: Clin Infect Dis 2021 Table 1 also prints the continuation-phase counts 1/2/3/4 for 4.0-24.9 kg; only the 3.0-3.9 kg band comes from Trials 2018 alone]. No WHO page with a readable table was found (tbksp.who.int node/2145 and node/3053 tables are images).",
         "Band edges as printed with decimals: '4.0-7.9' = 4 to under 8 kg, etc. (calculator: min inclusive, max exclusive). No rounding choice needed.",
@@ -33374,7 +33438,14 @@
         "Vetter A 8a 2026-12-23: CID 50/75/150 vs 75/50/150 label: the read confirms the Table prints 'HRZ (50/75/150-mg FDC)' and the Methods print 'RHZ (75/50/150-mg)'; with H50/R75/Z150 both orders give the same tablet (letter order). Adult tablet likewise HRZE 75/150/400/275 = RHZE 150/75/400/275. No conflict in content.",
         "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
         "Vetter B 8a 2026-12-23: re-opened Trials 2018 Table 2 on PMC (3.0-3.9 kg 0.75; 4.0-7.9 1; 8.0-11.9 2; 12.0-15.9 3; 16.0-24.9 4; >=25 kg adult formulation; footnotes H 10 (7-15) max 300 mg/day, R 15 (10-20) max 600 mg/day, Z 35 (30-40), E 20 (15-25) - match), the Trials 2018 article page (eligibility 0-16 years, >=3 kg; excluded pregnancy and 'premature (<37 weeks) and aged under 3 months'; 4-month arm 8+8 weeks, 6-month arm 8+16 weeks - match) and Clin Infect Dis Table 1 (4.0-24.9 kg 1/2/3/4 in both phases; adult formulation 25.0-36.9 kg 2 HRZE / 2 HR; CID does not list a 3.0-3.9 kg row - match). Provisional kept (one trial group).",
-        "Vetter B 8a 2026-12-23: MSF/PIH TB guideline (medicalguidelines.msf.org/ar/node/1205) child dispersible table re-read, but the fetch tool reported the layout as garbled: intensive HRZ 4-7 kg 1, 8-11 kg 2, 12-15 kg 3, 16-22 kg 4 tablets; continuation HR 4-7 kg 1, 8-11 kg 2, 12-14 kg 3 (higher rows not assignable). These agree with Trials/CID where readable, but MSF's top child band reads 16-22 kg (not 16-24.9) and rows 23-29 kg could not be assigned. [unverified: garbled table read] - not used to upgrade status; a clean MSF/PIH or WHO table read would make these entries Verified (WHO consolidated guideline on NCBI Bookshelf NBK579377 was rate-limited by the fetch service, not read)."
+        "Vetter B 8a 2026-12-23: MSF/PIH TB guideline (medicalguidelines.msf.org/ar/node/1205) child dispersible table re-read, but the fetch tool reported the layout as garbled: intensive HRZ 4-7 kg 1, 8-11 kg 2, 12-15 kg 3, 16-22 kg 4 tablets; continuation HR 4-7 kg 1, 8-11 kg 2, 12-14 kg 3 (higher rows not assignable). These agree with Trials/CID where readable, but MSF's top child band reads 16-22 kg (not 16-24.9) and rows 23-29 kg could not be assigned. [unverified: garbled table read] - not used to upgrade status; a clean MSF/PIH or WHO table read would make these entries Verified (WHO consolidated guideline on NCBI Bookshelf NBK579377 was rate-limited by the fetch service, not read).",
+        "Drafter round 13 2026-12-24: MSF/PIH Appendix 13 child rows read twice: English PDF (offset 393000, raw rows with dashes) and French online page (fetch-tool summary of the table). Both agree on every row used. MSF/PIH is one publisher (PDF and online pages = one source); Trials 2018 and CID 2021 are one trial group: so where MSF/PIH agrees with the main dose there are two independent publishers for that band, but the entry stays Provisional (status = weakest critical fact; other bands and the continuation phase disagree).",
+        "Band edges (drafter choice, same rule as round 12's '23-29' = 23 to under 30 kg): MSF/PIH prints whole-kg bands with no decimals; '12-13' = 12 to under 14, '14-15' = 14 to under 16, '16-17' = 16 to under 18, '18-22' = 18 to under 23 (next row starts 23), '12-14' = 12 to under 15, '15-21' = 15 to under 22 kg. A design of experiment would not help: this is a reading of printed bands, not a tuned number.",
+        "inference (letter order): MSF/PIH 'HZR 50/150/75 mg' = isoniazid 50, pyrazinamide 150, rifampicin 75 mg - the same tablet as this entry's 'H50/R75/Z150' (same mg per drug, different letter order; as already noted for CID's RHZ label). Printed base (vetter B round 13, V4): MSF/PIH 8.5 'Tuberculosis drug formulations', Table 8.6, Children: 'HZR: H50 mg/Z150 mg/R75 mg', 'HR: H50 mg/R75 mg' [fetch-tool excerpt; URL not recorded in the vetter report, so not added]. The inference is now only that this is the same tablet as Trials/CID's H50/R75/Z150.",
+        "Drafter round 13: the 12-13 kg intensive row was not in the task list (14-15, 16-17, 18-22, 15-21) but was read on both pages and differs from the main dose, so it is added (owner rule: include all sourced figures). The 14-15 and 12-14 rows agree and are recorded as a warning, not as duplicate alternatives.",
+        "inference (arithmetic on printed strengths; vetter B round 13 R2, replaces the stripped writer-arithmetic note): MSF/PIH's 2 adult HR 75/150 give the same isoniazid as 3 H50/R75 at 15 kg; rifampicin is higher than 3 H50/R75.",
+        "Drafter round 13: status stays Provisional.",
+        "Vetter B round 13: 'dispersible' dropped from this entry's MSF/PIH Appendix 13 alternatives' fixed_dose (now 'paediatric HZR 50/150/75 tablets'): MSF/PIH Appendix 13 and Table 8.6 do not print 'dispersible'; the word comes from Trials 2018 / CID 2021 (main dose)."
       ],
       "id": "hrz_fdc_tb_child_12to15_9kg",
       "name": "HRZ child fixed-dose combination",
@@ -33427,7 +33498,9 @@
         "Writer adaptation: TB diagnosis and drug-resistance testing normally need a laboratory; treating presumed TB without them risks wrong treatment and resistance. Missed doses breed resistance - the full course matters.",
         "SHINE trial (Trials 2018) excluded pregnancy and babies born before 37 weeks who were under 3 months old; it enrolled ages 0-16 years, 3 kg and over, non-severe TB (Vetter A 8a, fetch-tool excerpt). The 3-3.9 kg and 4-7.9 kg bands therefore come from a population that did not include premature young babies.",
         "MSF/PIH child dispersible table (garbled fetch read, Vetter B 8a, [unverified]): 4 tablets reads as 16-22 kg; Trials 2018 / CID print 16.0-24.9 kg for 4 tablets. A child 23-24.9 kg: Trials/CID give 4 tablets; MSF/PIH row not readable. Both noted.",
-        "25 to under 30 kg: round 10 entries hrze_fdc_tb_intensive_25to29kg and hr_fdc_tb_continuation_25to29kg (WHO handbook 2022 Table 5.7: 2 adult tablets in both phases, 'Dosages based on expert opinion'). The earlier 'no tablet entry' line is kept for history (writer round 10)."
+        "25 to under 30 kg: round 10 entries hrze_fdc_tb_intensive_25to29kg and hr_fdc_tb_continuation_25to29kg (WHO handbook 2022 Table 5.7: 2 adult tablets in both phases, 'Dosages based on expert opinion'). The earlier 'no tablet entry' line is kept for history (writer round 10).",
+        "MSF/PIH Appendix 13 rows inside 16 to under 25 kg (round 13, include-all): intensive 16-17 kg 4 HZR + 3 E 100; 18-22 kg 4 HZR + 1 E 400; 23-29 kg 2 adult EHZR + 1 H 100 (round 12); continuation 15-21 kg 2 adult HR 75/150; 22-29 kg 3 adult HR 75/150 (round 12). The earlier line 'MSF/PIH child dispersible table (garbled fetch read ...)' is superseded by these clean reads; kept for history. (drafter round 13, 2026-12-24)",
+        "MSF/PIH intensive and continuation bands do not line up (16-17/18-22/23-29 vs 15-21/22-29); pick the row by phase. (drafter round 13, 2026-12-24)"
       ],
       "seek_help": [
         "Yellow skin or eyes, dark urine, vomiting or abdominal pain on treatment (possible liver damage from isoniazid, rifampicin or pyrazinamide - MSF lists hepatotoxicity for all three, live TB entries): stop and get help.",
@@ -33461,11 +33534,28 @@
           "quote": "Intensive headers: Poids (kg) | HZR 50/150/75 mg | E 100 mg | E 400 mg | H 100 mg | EHZR 275/75/400/150 mg. Rows: 16-17: 4 cp | 3 cp | - | - | -; 18-22: 4 cp | - | 1 cp | - | -; 23-29: - | - | - | 1 cp | 2 cp; 30-34: - | - | - | - | 2 cp. Continuation headers: Poids (kg) | Formulation pediatrique HR 50/75 mg | (blank) | Formulation adulte HR 75/150 mg. Rows: 15-21: - | | 2 cp; 22-29: - | | 3 cp; 30-34: - | | 2 cp. Fetch tool: page came as Markdown converted from HTML; 'consistent cell counts' (6 intensive, 4 continuation); column mapping is a positional reading it 'consider[s] reliable, but it is still an inference'. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
           "tier": 1,
           "date": "2026-12-24"
+        },
+        {
+          "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025), Appendix 13 Daily dose of TB drugs using fixed-dose combinations ('Update: October 2022'), 13.1 Conventional regimens, read at character offset 393000 of 503428 (drafter round 13)",
+          "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+          "quote": "Intensive-phase headers as extracted: 'Weight (kg)', 'Paediatric formulations', 'Adult formulations'; sub-headers 'HZR 50/150/75 mg', 'E 100 mg', 'E 400 mg', 'H 100 mg', 'EHZR 275/75/400/150 mg'. Rows: '12-13 3 tab 2 tab − − −'; '14-15 3 tab 3 tab − − −'; '16-17 4 tab 3 tab − − −'; '18-22 4 tab − 1 tab − −'; '23-29 − − − 1 tab 2 tab'. 'Note: ethambutol is not routinely given to all children: see Chapter 9.' Worked examples: 'A child weighing 9 kg takes 2 tablets of HZR (50 mg/150 mg/75 mg) + 2 tablets of E (100 mg) once daily.' 'A child weighing 20 kg takes 4 tablets of HZR (50 mg/150 mg/75 mg) + 1 tablet of E (400 mg) once daily.' HR table headers 'Paediatric formulation HR 50/75 mg', 'Adult formulation HR 75/150 mg'; rows '12-14 3 tab −'; '15-21 − 2 tab'; '22-29 − 3 tab' (the extraction labels the HR table '13.2': known off-by-one heading artefact, resolved in round 12 as 13.1 Continuation phase). [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-24"
+        },
+        {
+          "source": "MSF/PIH Tuberculose: Guide pratique, Annexe 13 'Posologies journalieres des antituberculeux avec les associations a doses fixes', 13.1 Schemas therapeutiques conventionnels, French online viewport page (drafter round 13); fetch tool served a stored copy dated 2026-10-24",
+          "url": "https://medicalguidelines.msf.org/fr/viewport/TUB/francais/annexe-8-posologies-journalieres-des-anti-tb-avec-les-adf-20323784.html",
+          "quote": "Headings '13.1 Schémas thérapeutiques conventionnels pour la TB pharmacosensible', 'Phase intensive', 'Phase d'entretien'. Intensive (paediatric HZR 50/150/75 and E 100; adult E 400, H 100, EHZR 275/75/400/150): 4-7 kg 1 HZR + 1 E; 8-11 kg 2 + 2; 12-13 kg 3 HZR + 2 E; 14-15 kg 3 HZR + 3 E; 16-17 kg 4 HZR + 3 E; 18-22 kg 4 HZR + 1 adult E 400; 23-29 kg 1 adult H + 2 EHZR; 30-34 kg 2 EHZR. Continuation (paediatric HR 50/75, adult HR 75/150): 4-7 kg 1 paediatric; 8-11 kg 2 paediatric; 12-14 kg 3 paediatric; 15-21 kg 2 adult; 22-29 kg 3 adult; 30-34 kg 2 adult. 'Remarque': ethambutol not given to all children. Fetch tool flagged: intensive 12-13 vs continuation 12-14 bands do not line up; 18-22 kg switches to adult E 400 (not explained). [fetch-tool SUMMARY of the table, not verbatim cells; agrees with the English PDF read]",
+          "tier": 1,
+          "date": "2026-12-24"
         }
       ],
       "disagreements": [
         "Clin Infect Dis 2021 notes its table labels the tablet 50/75/150 mg while its text says 75/50/150 mg (R/H/Z order). Trials 2018 heading reads '50H, 75R, 150Z'. Same tablet, different letter order (writer reading) - vetters check.",
-        "22/23 to under 25 kg (include-all): WHO Table 5.5 (live main dose) uses 4 child dispersible HRZ 50/75/150 (+ E 100) tablets in both phases up to under 25 kg; MSF/PIH Appendix 13 (Oct 2022) switches to adult tablets earlier: intensive 23-29 kg row = 2 adult EHZR 275/75/400/150 + 1 isoniazid 100 mg; continuation 22-29 kg row = 3 adult HR 75/150. Different band layouts and tablets; both kept, neither ranked; MSF/PIH rows are alternatives. (writer round 12, 2026-12-24)"
+        "22/23 to under 25 kg (include-all): WHO Table 5.5 (live main dose) uses 4 child dispersible HRZ 50/75/150 (+ E 100) tablets in both phases up to under 25 kg; MSF/PIH Appendix 13 (Oct 2022) switches to adult tablets earlier: intensive 23-29 kg row = 2 adult EHZR 275/75/400/150 + 1 isoniazid 100 mg; continuation 22-29 kg row = 3 adult HR 75/150. Different band layouts and tablets; both kept, neither ranked; MSF/PIH rows are alternatives. (writer round 12, 2026-12-24)",
+        "16 to under 18 kg, intensive phase (include-all): Trials 2018 / CID 2021 (live main dose) print 4 dispersible HRZ + 4 ethambutol 100 mg; MSF/PIH Appendix 13 '16-17' row prints 4 HZR + 3 ethambutol 100 mg. Same HRZ count, one ethambutol 100 mg tablet fewer in MSF/PIH. Both kept, neither ranked. (drafter round 13, 2026-12-24)",
+        "18 to under 23 kg, intensive phase (include-all): Trials 2018 / CID 2021 print 4 HRZ + 4 ethambutol 100 mg; MSF/PIH '18-22' row (and its 20 kg worked example) prints 4 HZR + 1 ethambutol 400 mg (adult formulation). Same HRZ count, different ethambutol tablet. inference (arithmetic on printed strengths): 4 x 100 mg and 1 x 400 mg are the same ethambutol amount. Both kept, neither ranked. (drafter round 13, 2026-12-24)",
+        "16 to under 22 kg, continuation phase (include-all): Trials 2018 / CID 2021 print 4 dispersible H50/R75; MSF/PIH '15-21' row prints 2 ADULT HR 75/150 tablets (paediatric cell a dash). Different tablet and count; both kept, neither ranked. (drafter round 13, 2026-12-24)"
       ],
       "status": "Provisional",
       "alternative_doses": [
@@ -33504,6 +33594,60 @@
           "min_weight_kg": 22,
           "max_weight_kg": 25,
           "covers_outside_main": false
+        },
+        {
+          "label": "Intensive phase - MSF/PIH Appendix 13 (16-17 kg row): 4 HZR + 3 ethambutol 100 mg tablets",
+          "when": "any age, MSF/PIH Appendix 13 weight band (no age limit printed); ethambutol where used - MSF/PIH: 'ethambutol is not routinely given to all children'",
+          "dose_mg_per_kg": null,
+          "frequency": "once daily",
+          "max_single_dose_mg": null,
+          "max_daily_mg": null,
+          "max_daily_mg_per_kg": null,
+          "duration": "Intensive phase: first 2 months (MSF/PIH Table 9.1).",
+          "fixed_dose": "16 to under 18 kg: 4 paediatric HZR 50/150/75 tablets + 3 ethambutol (E) 100 mg tablets once daily, intensive phase (MSF/PIH Appendix 13, 16-17 kg row).",
+          "source_url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+          "quote": "MSF/PIH Appendix 13.1 intensive phase row '16-17 4 tab 3 tab − − −' (English PDF; columns HZR 50/150/75 | E 100 | E 400 | H 100 | EHZR 275/75/400/150); French online page row 16-17 kg 4 HZR + 3 E agrees [fetch-tool excerpts; column mapping by cell order]",
+          "min_age_years": null,
+          "max_age_years": null,
+          "min_weight_kg": 16,
+          "max_weight_kg": 18,
+          "covers_outside_main": false
+        },
+        {
+          "label": "Intensive phase - MSF/PIH Appendix 13 (18-22 kg row): 4 HZR + 1 ethambutol 400 mg tablet",
+          "when": "any age, MSF/PIH Appendix 13 weight band (no age limit printed); ethambutol where used - MSF/PIH: 'ethambutol is not routinely given to all children'",
+          "dose_mg_per_kg": null,
+          "frequency": "once daily",
+          "max_single_dose_mg": null,
+          "max_daily_mg": null,
+          "max_daily_mg_per_kg": null,
+          "duration": "Intensive phase: first 2 months (MSF/PIH Table 9.1).",
+          "fixed_dose": "18 to under 23 kg: 4 paediatric HZR 50/150/75 tablets + 1 ethambutol (E) 400 mg tablet (adult formulation) once daily, intensive phase (MSF/PIH Appendix 13, 18-22 kg row).",
+          "source_url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+          "quote": "MSF/PIH Appendix 13.1 intensive phase row '18-22 4 tab − 1 tab − −' (English PDF; columns HZR 50/150/75 | E 100 | E 400 | H 100 | EHZR 275/75/400/150); French online page row 18-22 kg 4 HZR + 1 adult E 400 agrees; English PDF worked example: 'A child weighing 20 kg takes 4 tablets of HZR (50 mg/150 mg/75 mg) + 1 tablet of E (400 mg) once daily.' [fetch-tool excerpts; column mapping by cell order]",
+          "min_age_years": null,
+          "max_age_years": null,
+          "min_weight_kg": 18,
+          "max_weight_kg": 23,
+          "covers_outside_main": false
+        },
+        {
+          "label": "Continuation phase - MSF/PIH Appendix 13 (15-21 kg row): 2 adult HR 75/150 tablets",
+          "when": "any age, MSF/PIH Appendix 13 weight band (no age limit printed)",
+          "dose_mg_per_kg": null,
+          "frequency": "once daily",
+          "max_single_dose_mg": null,
+          "max_daily_mg": null,
+          "max_daily_mg_per_kg": null,
+          "duration": null,
+          "fixed_dose": "16 to under 22 kg: 2 adult HR 75/150 tablets once daily, continuation phase (MSF/PIH Appendix 13, 15-21 kg row).",
+          "source_url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+          "quote": "MSF/PIH Appendix 13.1 continuation (HR) row '15-21 − 2 tab' (English PDF; columns paediatric HR 50/75 | adult HR 75/150) = 2 adult HR 75/150 tablets; French online page '15-21 kg: 2 adult' agrees [fetch-tool excerpts]",
+          "min_age_years": null,
+          "max_age_years": null,
+          "min_weight_kg": 16,
+          "max_weight_kg": 22,
+          "covers_outside_main": false
         }
       ],
       "field_notes": [
@@ -33520,7 +33664,14 @@
         "Vetter B 8a 2026-12-23: MSF/PIH TB guideline (medicalguidelines.msf.org/ar/node/1205) child dispersible table re-read, but the fetch tool reported the layout as garbled: intensive HRZ 4-7 kg 1, 8-11 kg 2, 12-15 kg 3, 16-22 kg 4 tablets; continuation HR 4-7 kg 1, 8-11 kg 2, 12-14 kg 3 (higher rows not assignable). These agree with Trials/CID where readable, but MSF's top child band reads 16-22 kg (not 16-24.9) and rows 23-29 kg could not be assigned. [unverified: garbled table read] - not used to upgrade status; a clean MSF/PIH or WHO table read would make these entries Verified (WHO consolidated guideline on NCBI Bookshelf NBK579377 was rate-limited by the fetch service, not read).",
         "Writer round 12 2026-12-24: MSF/PIH Appendix 13 22/23-29 kg rows re-read three times: PDF p.246-247 (two reads, raw rows with dashes), French online page (Markdown cells) and the Arabic-UI online page (node/1205). PDF and French page agree: intensive 23-29 = H 100 mg 1 + EHZR 2; continuation 22-29 = adult HR 75/150 3 (paediatric cell a dash). The node/1205 read had no cell structure: intensive '1 tab' '2 tab' unassigned; continuation '3 tab' guessed under the PAEDIATRIC column ('the page doesn't confirm this') - the two reads that show the dash put it under the adult column. Band edges '23-29' = 23 to under 30 kg and '22-29' = 22 to under 30 kg are writer choices, as for the live 30 kg+ bands. MSF/PIH is one publisher (PDF and online pages = one source).",
         "Read but NOT patched this round (outside the 22-29 kg task): MSF/PIH Appendix 13 rows inside this entry's 16-24.9 kg span - intensive '16-17 4 tab 3 tab - - -' (HZR 4 + E 100 3), '18-22 4 tab - 1 tab - -' (HZR 4 + E 400 1); HR table '15-21 - 2 tab' (2 adult HR 75/150). They differ from WHO Table 5.5's single 16-<25 kg row; next round should add them as include-all alternatives (writer round 12).",
-        "Lead ruling round 12: status stays Provisional (both vetters)."
+        "Lead ruling round 12: status stays Provisional (both vetters).",
+        "Drafter round 13 2026-12-24: MSF/PIH Appendix 13 child rows read twice: English PDF (offset 393000, raw rows with dashes) and French online page (fetch-tool summary of the table). Both agree on every row used. MSF/PIH is one publisher (PDF and online pages = one source); Trials 2018 and CID 2021 are one trial group: so where MSF/PIH agrees with the main dose there are two independent publishers for that band, but the entry stays Provisional (status = weakest critical fact; other bands and the continuation phase disagree).",
+        "Band edges (drafter choice, same rule as round 12's '23-29' = 23 to under 30 kg): MSF/PIH prints whole-kg bands with no decimals; '12-13' = 12 to under 14, '14-15' = 14 to under 16, '16-17' = 16 to under 18, '18-22' = 18 to under 23 (next row starts 23), '12-14' = 12 to under 15, '15-21' = 15 to under 22 kg. A design of experiment would not help: this is a reading of printed bands, not a tuned number.",
+        "inference (letter order): MSF/PIH 'HZR 50/150/75 mg' = isoniazid 50, pyrazinamide 150, rifampicin 75 mg - the same tablet as this entry's 'H50/R75/Z150' (same mg per drug, different letter order; as already noted for CID's RHZ label). Printed base (vetter B round 13, V4): MSF/PIH 8.5 'Tuberculosis drug formulations', Table 8.6, Children: 'HZR: H50 mg/Z150 mg/R75 mg', 'HR: H50 mg/R75 mg' [fetch-tool excerpt; URL not recorded in the vetter report, so not added]. The inference is now only that this is the same tablet as Trials/CID's H50/R75/Z150.",
+        "Drafter round 13: closes the round-12 note 'Read but NOT patched this round ... next round should add them as include-all alternatives' (16-17, 18-22, 15-21 rows now added).",
+        "inference (arithmetic on printed strengths; vetter B round 13 R2, replaces the stripped writer-arithmetic note): MSF/PIH's 2 adult HR 75/150 give less isoniazid than 4 H50/R75 at 16–21 kg; rifampicin is equal to 4 H50/R75.",
+        "Drafter round 13: status stays Provisional.",
+        "Vetter B round 13: 'dispersible' dropped from this entry's MSF/PIH Appendix 13 alternatives' fixed_dose (now 'paediatric HZR 50/150/75 tablets'): MSF/PIH Appendix 13 and Table 8.6 do not print 'dispersible'; the word comes from Trials 2018 / CID 2021 (main dose)."
       ],
       "id": "hrz_fdc_tb_child_16to24_9kg",
       "name": "HRZ child fixed-dose combination",
@@ -38233,7 +38384,7 @@
       "max_daily_mg": null,
       "max_daily_mg_per_kg": null,
       "min_age_years": null,
-      "max_age_years": null,
+      "max_age_years": 19.99,
       "min_weight_kg": 25,
       "max_weight_kg": 30,
       "newborn_ok": false,
@@ -38265,7 +38416,8 @@
         "The earlier line 'MSF/PIH Appendix 13 ... tablet counts in those rows could not be read reliably ... GAP, re-read next round' is superseded: re-read in round 12 (see the MSF/PIH alternative and disagreement); kept for history. (writer round 12, 2026-12-24)",
         "MSF/PIH 23-29 kg row starts at 23 kg: 23 to under 25 kg is covered on hrz_fdc_tb_child_16to24_9kg as an MSF/PIH alternative (WHO uses child dispersible tablets below 25 kg). (writer round 12, 2026-12-24)",
         "Who the main dose is for: WHO Table 5.7 is for children and adolescents (WHO M5 definitions: adolescent 10–19 years inclusive; adult 20 or over). For an adult of 25 to under 30 kg, the MSF/PIH Appendix 13 row (no age limit printed) is the only row read that is not limited to children/adolescents; WHO's adult table was not readable (image) - GAP. (vetter B round 12)",
-        "GAP (lead ruling round 12): the age gate on the WHO Table 5.7 main dose on this entry is pending - it carries no max age yet, so the calculator treats it as applying to adults too. The round-12 WHO alternatives on the 35 kg+ entries are gated at max_age_years 19.99 (WHO M5 definitions: 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over', vetter B round 12). WHO 5.2.7.4: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.'"
+        "Age gate (drafter round 13; the round-12 lead ruling left it pending): the WHO Table 5.7 MAIN dose on this entry is from a child/adolescent table and carries max_age_years 19.99 (WHO M5 handbook p.xiii 'Age groups': 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over'). For age 20 and over at 25 to under 30 kg the calculator withholds the WHO main dose and gives the MSF/PIH Appendix 13 alternative instead (covers_outside_main; MSF/PIH prints no age limit): 2 adult EHZR 275/75/400/150 tablets + 1 isoniazid 100 mg tablet (23-29 kg row) once daily. This is the only dose read for this weight that is not limited to children/adolescents. WHO 5.2.7.4: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' WHO's adult weight-band table (Module 4 operational handbook Annex 4, Table A4.1 'Dosages of anti-TB medicines by weight band for treatment of DS-TB', tbksp node/3053) is an image (A4_TableA4-1.gif) - not read (GAP). No dose was invented; the MSF/PIH row is unchanged.",
+        "Age 20 and over, 25 to under 30 kg: the calculator answer carries 'main_dose_withheld' (WHO main dose above its age 19.99 gate) and the MSF/PIH row as the dose, with the note that the sources disagree on whether this age is covered. Under 20: the WHO main dose with the MSF/PIH row shown as an unranked alternative (as before). (drafter round 13, 2026-12-24) With the generic indication the calculator gives this MSF/PIH dose on the first call (calculator change C1, vetter B round 13, approved by the lead); calling with this entry id gives the same answer (vetter A round 13 A2, reworded at merge)."
       ],
       "seek_help": [
         "UNDER 25 kg: use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg). 30 kg and over: the hrze/hr 30-34 kg and heavier entries. Single-drug alternative at 25 to under 30 kg: isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg, ethambutol_tb. (vetter A round 10, 2026-12-23)",
@@ -38301,7 +38453,7 @@
       "alternative_doses": [
         {
           "label": "MSF/PIH Appendix 13 (23-29 kg row): 2 EHZR tablets + 1 isoniazid 100 mg tablet",
-          "when": "any age, MSF/PIH Appendix 13 weight band (no age limit printed)",
+          "when": "any age, MSF/PIH Appendix 13 weight band (no age limit printed); also the dose given for age 20 and over, where the WHO child/adolescent main dose is withheld (drafter round 13)",
           "dose_mg_per_kg": null,
           "frequency": "once daily",
           "max_single_dose_mg": null,
@@ -38315,7 +38467,7 @@
           "max_age_years": null,
           "min_weight_kg": 25,
           "max_weight_kg": 30,
-          "covers_outside_main": false
+          "covers_outside_main": true
         }
       ],
       "field_notes": [
@@ -38325,7 +38477,12 @@
         "Writer round 12 2026-12-24: MSF/PIH Appendix 13 22/23-29 kg rows re-read three times: PDF p.246-247 (two reads, raw rows with dashes), French online page (Markdown cells) and the Arabic-UI online page (node/1205). PDF and French page agree: intensive 23-29 = H 100 mg 1 + EHZR 2; continuation 22-29 = adult HR 75/150 3 (paediatric cell a dash). The node/1205 read had no cell structure: intensive '1 tab' '2 tab' unassigned; continuation '3 tab' guessed under the PAEDIATRIC column ('the page doesn't confirm this') - the two reads that show the dash put it under the adult column. Band edges '23-29' = 23 to under 30 kg and '22-29' = 22 to under 30 kg are writer choices, as for the live 30 kg+ bands. MSF/PIH is one publisher (PDF and online pages = one source).",
         "Status Provisional (vetter A round 12): WHO and MSF/PIH share the 2-tablet count, but MSF/PIH adds isoniazid 100 mg, so the regimens differ and are not two agreeing sources.",
         "Lead ruling round 12: age gate on this entry's WHO Table 5.7 main dose deliberately NOT applied this round (gate pending; see the GAP warning).",
-        "Lead ruling round 12: status stays Provisional (both vetters)."
+        "Lead ruling round 12: status stays Provisional (both vetters).",
+        "Drafter round 13 2026-12-24 (LIVE FIELD EDIT, set): entry max_age_years None -> 19.99 (WHO Table 5.7 is the main dose and is for children and adolescents; gate from WHO M5 handbook p.xiii 'Age groups': 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over' (re-read by drafter round 13 on the tbksp.who.int PDF, fetch tool served a stored copy dated 2026-11-02; first read vetter B round 12)).",
+        "Drafter round 13 2026-12-24 (LIVE ITEM EDIT, set_items): alternative_doses[0] (MSF/PIH Appendix 13) covers_outside_main False -> True and a note appended to 'when', so adults at 25 to under 30 kg are not left with no dose. Options weighed: (a) gate the entry and let the MSF/PIH row cover adults [chosen: no dose text rewritten, children unchanged]; (b) swap the main dose to MSF/PIH [rejected: rewrites the live main dose and changes the child answer]; (c) leave ungated [rejected: the WHO child/adolescent dose would be the main answer for adults]. Supersedes 'Lead ruling round 12: age gate ... deliberately NOT applied this round'.",
+        "Drafter round 13 2026-12-24 (LIVE ITEM EDIT, set_items): warnings[17] replaced because it said the calculator treats the WHO main dose as applying to adults (no longer true once gated). Old text kept here verbatim: 'GAP (lead ruling round 12): the age gate on the WHO Table 5.7 main dose on this entry is pending - it carries no max age yet, so the calculator treats it as applying to adults too. The round-12 WHO alternatives on the 35 kg+ entries are gated at max_age_years 19.99 (WHO M5 definitions: 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over', vetter B round 12). WHO 5.2.7.4: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.''",
+        "Drafter round 13 2026-12-24, WHO adult DS-TB table (Module 4 Annex 4 Table A4.1) - GAP stays: tbksp.who.int/fr/node/3053 re-opened: Table A4.1 is an image (A4_TableA4-1.gif), only the legend 'DS-TB: drug-susceptible TB; FDC: fixed-dose combination; TB: tuberculosis.' is text. NCBI Bookshelf NBK613096 (returned by search; title not seen): first try rate-limited by the fetch service, second try served a reCAPTCHA page - not read. The WHO publication page for the 'WHO consolidated operational handbook on tuberculosis: module 4: treatment and care' (23 April 2025, who.int 9789240108141) lists a PDF download on iris.who.int; no search returned that PDF URL, so it was NOT fetched (fetch rule: only URLs returned by a search). Next round: a search that returns the iris PDF, or owner/lead ruling on following a download link from an opened approved page.",
+        "Vetter A round 13: old values kept verbatim. max_age_years: null; alternative_doses[0].covers_outside_main: false; alternative_doses[0].when: 'any age, MSF/PIH Appendix 13 weight band (no age limit printed)'. Vetter B round 13 (M3), old value verbatim: max_age_years null; alternative_doses[0] {\"covers_outside_main\": false, \"when\": \"any age, MSF/PIH Appendix 13 weight band (no age limit printed)\"}."
       ],
       "id": "hrze_fdc_tb_intensive_25to29kg",
       "name": "HRZE fixed-dose combination",
@@ -38344,7 +38501,7 @@
       "max_daily_mg": null,
       "max_daily_mg_per_kg": null,
       "min_age_years": null,
-      "max_age_years": null,
+      "max_age_years": 19.99,
       "min_weight_kg": 25,
       "max_weight_kg": 30,
       "newborn_ok": false,
@@ -38375,7 +38532,8 @@
         "The earlier line 'MSF/PIH Appendix 13 ... tablet counts in those rows could not be read reliably ... GAP, re-read next round' is superseded: re-read in round 12 (see the MSF/PIH alternative and disagreement); kept for history. (writer round 12, 2026-12-24)",
         "MSF/PIH next band up (30-34 kg) prints 2 adult HR tablets - fewer than its own 22-29 kg row (3). Printed so; not a reading error as far as the two agreeing reads show. MSF/PIH 22-29 kg row starts at 22 kg: 22 to under 25 kg is covered on hrz_fdc_tb_child_16to24_9kg as an MSF/PIH alternative. (writer round 12, 2026-12-24)",
         "Who the main dose is for: WHO Table 5.7 is for children and adolescents (WHO M5 definitions: adolescent 10–19 years inclusive; adult 20 or over). For an adult of 25 to under 30 kg, the MSF/PIH Appendix 13 row (no age limit printed) is the only row read that is not limited to children/adolescents; WHO's adult table was not readable (image) - GAP. (vetter B round 12)",
-        "GAP (lead ruling round 12): the age gate on the WHO Table 5.7 main dose on this entry is pending - it carries no max age yet, so the calculator treats it as applying to adults too. The round-12 WHO alternatives on the 35 kg+ entries are gated at max_age_years 19.99 (WHO M5 definitions: 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over', vetter B round 12). WHO 5.2.7.4: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.'"
+        "Age gate (drafter round 13; the round-12 lead ruling left it pending): the WHO Table 5.7 MAIN dose on this entry is from a child/adolescent table and carries max_age_years 19.99 (WHO M5 handbook p.xiii 'Age groups': 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over'). For age 20 and over at 25 to under 30 kg the calculator withholds the WHO main dose and gives the MSF/PIH Appendix 13 alternative instead (covers_outside_main; MSF/PIH prints no age limit): 3 adult HR 75/150 tablets (22-29 kg row) once daily. This is the only dose read for this weight that is not limited to children/adolescents. WHO 5.2.7.4: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' WHO's adult weight-band table (Module 4 operational handbook Annex 4, Table A4.1 'Dosages of anti-TB medicines by weight band for treatment of DS-TB', tbksp node/3053) is an image (A4_TableA4-1.gif) - not read (GAP). No dose was invented; the MSF/PIH row is unchanged.",
+        "Age 20 and over, 25 to under 30 kg: the calculator answer carries 'main_dose_withheld' (WHO main dose above its age 19.99 gate) and the MSF/PIH row as the dose, with the note that the sources disagree on whether this age is covered. Under 20: the WHO main dose with the MSF/PIH row shown as an unranked alternative (as before). (drafter round 13, 2026-12-24) With the generic indication the calculator gives this MSF/PIH dose on the first call (calculator change C1, vetter B round 13, approved by the lead); calling with this entry id gives the same answer (vetter A round 13 A2, reworded at merge)."
       ],
       "seek_help": [
         "UNDER 25 kg: use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg). 30 kg and over: the hrze/hr 30-34 kg and heavier entries. Single-drug alternative at 25 to under 30 kg: isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg, ethambutol_tb. (vetter A round 10, 2026-12-23)",
@@ -38411,7 +38569,7 @@
       "alternative_doses": [
         {
           "label": "MSF/PIH Appendix 13 (22-29 kg row): 3 adult HR 75/150 tablets",
-          "when": "any age, MSF/PIH Appendix 13 weight band (no age limit printed)",
+          "when": "any age, MSF/PIH Appendix 13 weight band (no age limit printed); also the dose given for age 20 and over, where the WHO child/adolescent main dose is withheld (drafter round 13)",
           "dose_mg_per_kg": null,
           "frequency": "once daily",
           "max_single_dose_mg": null,
@@ -38425,7 +38583,7 @@
           "max_age_years": null,
           "min_weight_kg": 25,
           "max_weight_kg": 30,
-          "covers_outside_main": false
+          "covers_outside_main": true
         }
       ],
       "field_notes": [
@@ -38434,7 +38592,12 @@
         "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
         "Writer round 12 2026-12-24: MSF/PIH Appendix 13 22/23-29 kg rows re-read three times: PDF p.246-247 (two reads, raw rows with dashes), French online page (Markdown cells) and the Arabic-UI online page (node/1205). PDF and French page agree: intensive 23-29 = H 100 mg 1 + EHZR 2; continuation 22-29 = adult HR 75/150 3 (paediatric cell a dash). The node/1205 read had no cell structure: intensive '1 tab' '2 tab' unassigned; continuation '3 tab' guessed under the PAEDIATRIC column ('the page doesn't confirm this') - the two reads that show the dash put it under the adult column. Band edges '23-29' = 23 to under 30 kg and '22-29' = 22 to under 30 kg are writer choices, as for the live 30 kg+ bands. MSF/PIH is one publisher (PDF and online pages = one source).",
         "Lead ruling round 12: age gate on this entry's WHO Table 5.7 main dose deliberately NOT applied this round (gate pending; see the GAP warning).",
-        "Lead ruling round 12: status stays Provisional (both vetters)."
+        "Lead ruling round 12: status stays Provisional (both vetters).",
+        "Drafter round 13 2026-12-24 (LIVE FIELD EDIT, set): entry max_age_years None -> 19.99 (WHO Table 5.7 is the main dose and is for children and adolescents; gate from WHO M5 handbook p.xiii 'Age groups': 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over' (re-read by drafter round 13 on the tbksp.who.int PDF, fetch tool served a stored copy dated 2026-11-02; first read vetter B round 12)).",
+        "Drafter round 13 2026-12-24 (LIVE ITEM EDIT, set_items): alternative_doses[0] (MSF/PIH Appendix 13) covers_outside_main False -> True and a note appended to 'when', so adults at 25 to under 30 kg are not left with no dose. Options weighed: (a) gate the entry and let the MSF/PIH row cover adults [chosen: no dose text rewritten, children unchanged]; (b) swap the main dose to MSF/PIH [rejected: rewrites the live main dose and changes the child answer]; (c) leave ungated [rejected: the WHO child/adolescent dose would be the main answer for adults]. Supersedes 'Lead ruling round 12: age gate ... deliberately NOT applied this round'.",
+        "Drafter round 13 2026-12-24 (LIVE ITEM EDIT, set_items): warnings[16] replaced because it said the calculator treats the WHO main dose as applying to adults (no longer true once gated). Old text kept here verbatim: 'GAP (lead ruling round 12): the age gate on the WHO Table 5.7 main dose on this entry is pending - it carries no max age yet, so the calculator treats it as applying to adults too. The round-12 WHO alternatives on the 35 kg+ entries are gated at max_age_years 19.99 (WHO M5 definitions: 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over', vetter B round 12). WHO 5.2.7.4: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.''",
+        "Drafter round 13 2026-12-24, WHO adult DS-TB table (Module 4 Annex 4 Table A4.1) - GAP stays: tbksp.who.int/fr/node/3053 re-opened: Table A4.1 is an image (A4_TableA4-1.gif), only the legend 'DS-TB: drug-susceptible TB; FDC: fixed-dose combination; TB: tuberculosis.' is text. NCBI Bookshelf NBK613096 (returned by search; title not seen): first try rate-limited by the fetch service, second try served a reCAPTCHA page - not read. The WHO publication page for the 'WHO consolidated operational handbook on tuberculosis: module 4: treatment and care' (23 April 2025, who.int 9789240108141) lists a PDF download on iris.who.int; no search returned that PDF URL, so it was NOT fetched (fetch rule: only URLs returned by a search). Next round: a search that returns the iris PDF, or owner/lead ruling on following a download link from an opened approved page.",
+        "Vetter A round 13: old values kept verbatim. max_age_years: null; alternative_doses[0].covers_outside_main: false; alternative_doses[0].when: 'any age, MSF/PIH Appendix 13 weight band (no age limit printed)'. Vetter B round 13 (M3), old value verbatim: max_age_years null; alternative_doses[0] {\"covers_outside_main\": false, \"when\": \"any age, MSF/PIH Appendix 13 weight band (no age limit printed)\"}."
       ],
       "id": "hr_fdc_tb_continuation_25to29kg",
       "name": "HR fixed-dose combination",
@@ -41252,6 +41415,11 @@
       "date": "2026-12-24",
       "by": "lead",
       "change": "merged round 12 live patches (12 entries, append-only, nothing removed, no new entries) via staging/round12_merge.py -> round12_final_patch.json, after med vet A (3 PASS/9 FIX) and B (2 PASS/10 FIX); all FIX items applied. WHO Table 5.7 35 kg+ rows added as unranked alternatives on hrze 35to39/40to54/55kg and hr 35to54/55kg; MSF/PIH Appendix 13 22/23-29 kg rows on hrze/hr 25to29kg and hrz_fdc_tb_child_16to24_9kg; US label kidney rows on levofloxacin epididymitis/tularemia. Lead rulings round 12: new WHO alternatives gated max_age_years 19.99 (WHO M5 definitions, vetter B) with 'Child/adolescent table only —' labels; live 30to34 WHO alternatives and 25to29 WHO main doses gate pending (GAP); MSF '13.2' label on 7 live entries corrected by appended field note (13.1 Continuation phase), quote not rewritten; tularemia kidney rows allowed (inference line, IV GAP). All 12 stay Provisional. 482 -> 482 entries."
+    },
+    {
+      "date": "2026-12-24",
+      "by": "lead",
+      "change": "merged round 13 live patches (6 entries; 16 live fields edited in place via set/set_items with expect, 2 scalar sets with set_expect; nothing removed, no new entries) via staging/round13_merge.py -> round13_final_patch.json, after med vet A (0 PASS/6 FIX) and B (2 PASS/4 FIX); all FIX items applied (A1/M3 verbatim archive of old values, A2 first-call note, S1/R2 writer arithmetic stripped and replaced by number-free inference, G1 supersede line, 'dispersible' dropped from MSF/PIH alternatives, Table 8.6 quote on the letter-order inference). Age gate 19.99 on WHO Table 5.7 items (30to34 alternatives; 25to29 main dose with MSF/PIH covers_outside_main). MSF/PIH Appendix 13 child rows 12-13/16-17/18-22 (intensive) and 15-21 (continuation) added as unranked alternatives. Build script hardened (B1-B5). Lead decision: calculator change C1 approved (adults at 25 to under 30 kg get the MSF/PIH dose on the first call). All 6 stay Provisional. 482 entries."
     }
   ]
 }

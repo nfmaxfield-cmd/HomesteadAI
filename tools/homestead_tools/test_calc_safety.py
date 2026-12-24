@@ -359,3 +359,64 @@ def test_refusal_names_all_matched_entries():
         assert "checked_entries" not in r
     finally:
         cs.load_table = real
+
+
+def test_first_call_takes_entry_whose_alternative_covers():
+    """Lead decision round 13 (vetter B C1, 2026-12-24): when several entries share a use and no
+    MAIN dose covers the person, the first entry whose covers_outside_main alternative covers
+    them is chosen, so that dose comes on the first call (before: only use_instead). A main
+    dose that covers still wins. Fake data only (mirrors the age-gated WHO 25-<30 kg TB entry)."""
+    import copy
+    real = cs.load_table
+    t = copy.deepcopy(real())
+    base = next(x for x in t["entries"] if x["id"] == "TEST-testacillin-wound")
+    alt0 = copy.deepcopy(base["alternative_doses"][0])
+
+    def mk(id_, alts=(), **lim):
+        e = copy.deepcopy(base)
+        e.update(id=id_, indication="TEST band use: phase", alternative_doses=list(alts),
+                 min_age_years=None, max_age_years=None, min_weight_kg=None, max_weight_kg=None,
+                 newborn_ok=False, adult_dose_mg=None, adult_dose=None, fixed_dose="TEST main " + id_)
+        e.update(lim)
+        return e
+
+    def alt(label, cover, **lim):
+        a = copy.deepcopy(alt0)
+        a.update(label=label, dose_mg_per_kg=None, fixed_dose="TEST alt " + label, covers_outside_main=cover,
+                 min_age_years=None, max_age_years=None, min_weight_kg=None, max_weight_kg=None)
+        a.update(lim)
+        return a
+
+    t["entries"] = [
+        mk("TEST-band-30to34", [alt("WHO child", False, max_age_years=19.99)], min_weight_kg=30, max_weight_kg=35),
+        mk("TEST-band-25to29", [alt("MSF any age", True, min_weight_kg=25, max_weight_kg=30)],
+           min_weight_kg=25, max_weight_kg=30, max_age_years=19.99),
+        mk("TEST-band-35", [], min_weight_kg=35)]
+    cs.load_table = lambda path=None: t
+    try:
+        for age in (20, 40):
+            for w in (25, 27, 29.99):
+                r = drug_dose("testacillin", age, w, indication="TEST band use")
+                assert r.get("id") == "TEST-band-25to29", r
+                assert "error" not in r and "use_instead" not in r, r
+                assert "above age 19.99" in r["main_dose_withheld"], r
+                assert r["sources_disagree_on_limit"] == cs.SOURCES_DISAGREE_TEXT
+                assert [d["label"] for d in r["doses"]] == ["MSF any age"], r
+                assert "dose" not in r and "fixed_dose" not in r, r
+                # the explicit id gives the same answer
+                r2 = drug_dose("testacillin", age, w, indication="TEST-band-25to29")
+                assert r2["doses"] == r["doses"] and r2["main_dose_withheld"] == r["main_dose_withheld"]
+        # under 20: unchanged, main dose with the alternative shown alongside
+        for age in (15, 19, 19.995):
+            r = drug_dose("testacillin", age, 27, indication="TEST band use")
+            assert r["id"] == "TEST-band-25to29" and r["fixed_dose"] == "TEST main TEST-band-25to29", r
+            assert "main_dose_withheld" not in r and r["other_doses"][0]["applies"] is True, r
+        # a covering main dose still wins over an alternative that covers
+        for age in (15, 40):
+            r = drug_dose("testacillin", age, 32, indication="TEST band use")
+            assert r["id"] == "TEST-band-30to34" and r["fixed_dose"] == "TEST main TEST-band-30to34", r
+        # nobody covers (main or alternative): the multi-entry refusal as before
+        r = drug_dose("testacillin", 40, 20, indication="TEST band use")
+        assert "No vetted dose covers this person" in r["error"] and "checked_entries" in r, r
+    finally:
+        cs.load_table = real

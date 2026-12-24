@@ -5,6 +5,8 @@ EDITS LIVE LIST ITEMS (item 1, the age gate), so the patch format adds 'set_item
 
   per entry id:
     'set'       : {field: new value}  - replace a live scalar field
+    'set_expect': {field: old value}  - required for every 'set' key; the set is refused unless the live
+                                        value equals it (type-strict) (merge fix B3, vetter B round 13)
     'set_items' : [{'field': list field, 'index': i, 'expect': old value (string) or {key: old value},
                     'set': {key: new value} (dict items) | 'replace': new string (string items)}]
                   - edit ONE live list item in place; 'expect' must match the live item first
@@ -27,7 +29,9 @@ EX = " [fetch-tool excerpt; the fetch tool returns a model summary, not raw page
 W13 = " (drafter round 13, 2026-12-24)"
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOOLS = os.path.abspath(os.path.join(HERE, "..", ".."))
-LIVE_PATH = os.path.join(HERE, "..", "drug_doses.json")
+# ROUND13_BASE: after the merge the live table no longer matches the drafted state, so tests and re-runs
+# point this at tools/data/drug_doses.before_13merge.json (merge-time addition, 2026-12-24).
+LIVE_PATH = os.environ.get("ROUND13_BASE") or os.path.join(HERE, "..", "drug_doses.json")
 OUT_PATH = os.path.join(HERE, "round13_live_patch.json")
 
 U = {
@@ -120,6 +124,7 @@ for eid, msf in MSF_ADULT.items():
              % (DEF_Q, msf, Q5274, A41_GAP))
     ITEM1.append({"id": eid,
       "set": {"max_age_years": 19.99},
+      "set_expect": {"max_age_years": None},
       "set_items": [
         {"field": "alternative_doses", "index": 0,
          "expect": {"covers_outside_main": False, "when": alt["when"]},
@@ -293,7 +298,16 @@ PATCH = {
 
 
 # ================================================================== apply + validate (never writes the live table)
+def _same(a, b):
+    """Type-strict equality (merge fix B4, vetter B round 13): False != 0, 1 != 1.0, None only equals None."""
+    return json.dumps(a, sort_keys=True) == json.dumps(b, sort_keys=True)
+
+
 def apply_patch(live_t, patch):
+    """Apply the patch to a deep copy. Hardened at merge (vetter B round 13, B1-B5): an index must be a real
+    int with 0 <= index < len (B1); a dict edit never writes a key that is not in 'expect' (B2); every scalar
+    'set' needs a matching 'set_expect' (B3); all comparisons are type-strict (B4); on ANY error the copy is
+    discarded and None is returned with the errors, so a partly applied copy can never be used (B5)."""
     tmp = copy.deepcopy(live_t)
     ids = {e["id"]: e for e in tmp["entries"]}
     errs = []
@@ -306,27 +320,34 @@ def apply_patch(live_t, patch):
         for k, v in p.get("set", {}).items():
             if isinstance(e.get(k), (list, dict)):
                 errs.append("%s: 'set' on list/dict field %s (use set_items)" % (p["id"], k)); continue
+            if k not in p.get("set_expect", {}) or not _same(e.get(k, "<absent>"), p["set_expect"][k]):
+                errs.append("%s: set %s: set_expect missing or does not match live" % (p["id"], k)); continue
             e[k] = v
         for si in p.get("set_items", []):
-            lst = e.get(si["field"])
-            if not isinstance(lst, list) or si["index"] >= len(lst):
-                errs.append("%s: set_items %s[%s] missing" % (p["id"], si["field"], si["index"])); continue
-            item = lst[si["index"]]
-            exp = si["expect"]
+            lst, i = e.get(si.get("field")), si.get("index")
+            if not isinstance(lst, list) or type(i) is not int or not 0 <= i < len(lst):
+                errs.append("%s: set_items %s[%r] missing or bad index" % (p["id"], si.get("field"), i)); continue
+            item, exp = lst[i], si.get("expect")
             if isinstance(exp, str):
-                if item != exp or "replace" not in si:
-                    errs.append("%s: set_items %s[%d] expect mismatch" % (p["id"], si["field"], si["index"])); continue
-                lst[si["index"]] = si["replace"]
-            else:
-                if not isinstance(item, dict) or any(item.get(k, "<missing>") != v for k, v in exp.items()):
-                    errs.append("%s: set_items %s[%d] expect mismatch" % (p["id"], si["field"], si["index"])); continue
+                if not isinstance(item, str) or item != exp or "replace" not in si or "set" in si:
+                    errs.append("%s: set_items %s[%d] expect mismatch" % (p["id"], si["field"], i)); continue
+                lst[i] = si["replace"]
+            elif isinstance(exp, dict):
+                if (not isinstance(item, dict) or "set" not in si or "replace" in si
+                        or any(not _same(item.get(k, "<missing>"), v) for k, v in exp.items())):
+                    errs.append("%s: set_items %s[%d] expect mismatch" % (p["id"], si["field"], i)); continue
                 if set(si["set"]) - set(exp):
-                    errs.append("%s: set_items %s[%d] sets keys not in expect" % (p["id"], si["field"], si["index"]))
+                    errs.append("%s: set_items %s[%d] sets keys not in expect" % (p["id"], si["field"], i)); continue
                 for k, v in si["set"].items():
                     item[k] = v
+            else:
+                errs.append("%s: set_items %s[%d] expect must be a string or dict" % (p["id"], si["field"], i)); continue
         for k, v in p.get("append", {}).items():
-            e.setdefault(k, [])
+            if not isinstance(e.setdefault(k, []), list):
+                errs.append("%s: append to non-list %s" % (p["id"], k)); continue
             e[k] += copy.deepcopy(v)
+    if errs:
+        return None, errs
     return tmp, errs
 
 
@@ -386,6 +407,8 @@ def check(live_t, patch):
     sys.path.insert(0, TOOLS)
     from homestead_tools.test_structure import validate
     tmp, errs = apply_patch(live_t, patch)
+    if tmp is None:  # B5: never validate, diff or use a partly applied copy
+        return errs, None, []
     errs += validate(tmp, allow_test=False)
     ids = [p["id"] for p in patch["patches"]]
     errs += ["duplicate patch id %s" % i for i in set(ids) if ids.count(i) > 1]
@@ -463,7 +486,8 @@ if __name__ == "__main__":
         print("  %s  %s: %s -> %s" % (i, path, _fmt(o), _fmt(n)))
     na = sum(len(v) for p in patch["patches"] for v in p.get("append", {}).values())
     print("appended list items: %d (no live item removed)" % na)
-    smoke(tmp)
+    if tmp is not None:
+        smoke(tmp)
     assert hashlib.sha256(open(LIVE_PATH, "rb").read()).hexdigest() == h0, "live table changed!"
     print("live drug_doses.json NOT written (hash unchanged %s)." % h0[:16])
     sys.exit(1 if errs else 0)

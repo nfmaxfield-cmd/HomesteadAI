@@ -468,6 +468,15 @@ def _drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
         if _entry_refusal(e, age, weight, pregnant) is None:
             chosen = e
             break
+    if chosen is None:
+        # no main dose covers: take the first entry whose covers_outside_main alternative does,
+        # so that dose comes on the first call (lead decision round 13, vetter B C1: adults
+        # 25-<30 kg on the age-gated WHO TB entries got only use_instead)
+        for e in matched:
+            if (_entry_refusal(e, age, weight, pregnant) != _PREG_ONLY_MSG
+                    and _alt_covers(e, age, weight, pregnant)):
+                chosen = e
+                break
     e = chosen or matched[0]
     reason = _entry_refusal(e, age, weight, pregnant)
     # several entries for this use and none covers the person: the refusal names every entry's
