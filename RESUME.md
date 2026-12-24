@@ -71,3 +71,12 @@
 - Med round 11 add: CDC Yellow Book altitude headache ibuprofen amount exceeds the table adult single-dose max — review ibuprofen_oral_adult alternatives (both kept, different source/use) — from H643 first vet.
 - 19:50 12-23: R16 49/49 written; first vets a, d(resumed, permission), e, f, g done or running; second vet a done. Writer G2 disclosed a fetch to an unapproved mirror (kolibri.teacherinabox.org.au) that failed and gave nothing; reminder added to vet prompts. Batch R17 input built (next 49 P3).
 - 20:55 12-23 STATE: R16 49/49 written; first vets a,c,d,e,f,g done (b H650-H656 resumed after restarts); second vets a-f done except d (H664 H666 H669 H668 H670, permission prompt). R17: H699-H705 written; H692-H698 resumed after restart; running writers H706-H712, H713-H719 (H713 hard limits), H720-H726; first vet b (H699-H705). Owner Q added: settlement rules copy rights (fair hearing, notice, no cruel punishment)? (H699). H703 needs a sourced wax flash point. To-do for owner: save US Constitution and Canadian Charter texts offline by hand.
+
+## State 2026-12-23 ~22:15 (lead)
+- R17 all 49 written (H692-H740). First vets done: b, c (H706-H712), d (H713-H719), e. Running: a (H692-H698), f (H727-H733), g (H734-H740). Second vet A running: H709 H707 H713 H715 H718. Still to second-vet: H700 H703 H704 H710 H722 H723 + H729 H730 H733 + H693-H696 + casting (H739) + any flagged.
+- R16 second vets d (waiting on owner permission prompt, MN DNR page) and g still running.
+- R18 input built: cards/batchR18_input.psv (H741-H788, 48 rows). Writers not launched yet (pacing).
+  Care rows: H778 reloading = process/safety only, NO load data; H753 industrial chemicals = obey EXCLUDED_TOPICS (no chlorine gas, sulfuric acid making, electrolysis cells); H781 requests to die = palliative care, communication and law only, no methods; H741/H743 metal only, no weapons.
+- Med round 11 candidate added: an antimalarial (none in table; from H695).
+- New owner ASK: may the offline AI keep the OpenStax Calculus PDF as a reading document (licence bars LLM training without permission)? (H728)
+- dea.gov added to needs_approval (H718).
