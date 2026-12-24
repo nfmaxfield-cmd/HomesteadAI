@@ -138,3 +138,8 @@
 - Med round 14 MERGED (18a40c4): WHO-PQ TB090 (+TB070 same publisher) adult HRZE bands as alternatives on 5 intensive entries; SHINE disagreements; HR continuation lead (TB068/TB085) as note only; build guard fixes B6-B8 + 8 tests; 3 calculator tests; 70 tests pass; 482 entries, all Provisional.
 - Round 15 candidates: HR continuation alternatives from WHO-PQ TB068/TB085 (adult use = labelled inference, lead to rule); WHO A4.1 still image-only (owner fetch-rule Q); child TB age gate (owner Q).
 - Re-pass 5A done (963df52: H005 H023 H025 -> Provisional). Running: 5B (waiting on owner permission), 5C (R9-R10).
+
+## State 2026-12-24 ~03:25 (lead, check-in)
+- Re-pass 5B done (d187e92: H289 -> Provisional), 5E done (fab3469: H525 -> Provisional). Running: 5C (waiting on owner permission), 5D (resumed after restart), 5F (H014 H015 H098 H141 H180 H213 H320 H335), med round 15 drafter.
+- Lead ruling round 15: WHO-PQ HR 75/150 continuation bands (TB068/TB085) allowed as an alternative on the 4 adult HR entries, adult use labelled inference (no age limit on sheet + companion HRZE sheet says adults, same band scheme).
+- New owner Q: planning cards (A Provisional when all safety facts sourced and planning choices labelled / B stay Unverified). Document-library ruling now blocks several R8-R9 cards.
