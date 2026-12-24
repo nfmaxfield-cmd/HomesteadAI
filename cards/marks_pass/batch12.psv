@@ -5,3 +5,10 @@ H019 | FACT bedding-2 | unverified: Tier 3 sole support | corrected | [7] NDSU, 
 H019 | FACT bedding-2-2 | unverified: Tier 3 sole support | to GAP | - | merged into GAP bedding-t3 with Tier 3 lead; DECIDE relabelled
 H034 | STEP guards | unverified: front U-joint / replace shields not found | corrected | [1] | flagged wording not in record; mark removed, note kept; master-shield text unchanged
 H034 | WARN methane | unverified: ammonia lighter than air | corrected | [11] PSU, [12] MU G1880 (new) | MU SG 0.58 (<1 lighter); split into FACT ammonia-density keeping [2]'s figure
+H049 | FACT scat | unverified: animal examples not printed in [3] | to GAP | [3] re-open blocked (permission prompt) | examples were already out of record; GAP scat-examples added
+H049 | FACT sex_grouse | unverified: sooty 'often squared' | confirmed | [4] ADF&G | "Often, feathers are sqaured-off at the tip" (source typo); female wording added
+H126 | FACT clearance-reduce | [unverified] resolved by second vetter | confirmed | [3] Delaware (per VET2 2026-12-17) | relabel only, no fetch
+H231 | FACT freezer life (cont.) | unsupported: writer note quality limit | removed | - | unsourced writer note dropped; sourced months kept
+H312 | WHY removal-2 | unverified: field bacteria / virus wording not seen on [2] | corrected | [3] CAWST | relabelled single-source; sswm.info page blocked by permission prompt
+H315 | STEP ditch-outlet | unverified: 1-2 m at 1-2% not seen | confirmed | [1] Peace Corps R0062 | "a 3.3- to 6.6-foot (1-2 meters) surface with a slightly steeper slope (1-2 percent)"
+H315 | DONT divert | unverified: roads not on page | corrected | [1] Peace Corps R0062 | quoted fields/houses/other areas; roads moved to siting note as page says
