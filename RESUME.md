@@ -216,3 +216,8 @@
 - Verify wave 1 (p00-p11) and wave 2 (q00-q06) done except p01, p07 running. Dose-fix (4bfa232): 54 dose items moved off 6 cards into tools/data/MEDICINE_NEEDS.md -> next medicine round, H472 first (owner Q).
 - Search budget (~900 for the job) nearly spent; no new web agents.
 - Lead rulings pending owner: publisher families (NIH one; StatPearls separate), dose timings/tapers -> dose table, "background" figures non-critical, safety leads don't lower status, MSKCC Tier 2, same-publisher redirects OK, single-protocol Verified rule (owner Q).
+
+## State 2026-12-24 ~11:20 (lead) — "finish all cards" job COMPLETE
+- 808 cards: Verified 6 (H068 H149 H152 H172 H274 H614), Provisional 802, Unverified 0. Open vetter marks on record lines: 0. Every card has a VET2 (second vet). Lint 0 errors; 309 tests pass.
+- Sites: owner approved 19 more at 10:53 (db3038f). Waiting: drugs.com.
+- Next (owner Qs): medicine round for the 54 items moved to tools/data/MEDICINE_NEEDS.md (H472 first); round 19 weight-unit field; lead rulings to confirm (publisher families, dose timings/tapers -> dose table, background figures, safety leads, MSKCC Tier 2, same-publisher redirects, history-line edits); single-protocol Verified rule.
