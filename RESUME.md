@@ -127,3 +127,9 @@
 - Med round 13 MERGED (7de8218): age gate 19.99 on live WHO 25-34 kg TB rows; MSF/PIH child rows 12-22 kg; build-script bugs B1-B5 fixed with 8 tests; calculator C1 (first call takes entry whose covers_outside_main alternative covers the person) + regression test; 51 tests pass; 482 entries.
 - Round 14 candidates: WHO Module 4 Annex 4 Table A4.1 adult TB weight bands (text in 2025 accessible handbook PDF on tbksp.who.int, offset ~1,000,000; a search returned it) — may change what adults see at 25-35 kg; age gate for child dispersible TB entries 3-25 kg (40-year-old at 24 kg gets child dose; no printed age limit — SHINE enrolled 0-16, needs a sourced approach or owner policy); Table 8.6 source URL not recorded.
 - Owner Qs added: fetch rule for download links on opened approved pages (A allow same site / B search only); newborn malaria band.
+
+## State 2026-12-24 ~02:20 (lead, check-in)
+- Master list fully batched: all 807 rows are in batch inputs (H073b already exists in batchR2).
+- 45 cards Unverified library-wide. Running: re-pass 5A (R1: H005 H010 H014 H015 H023 H024 H025 H036), 5B (H286 H289 H311 H312 H320 H335 H336 H342), med round 14 drafter (WHO A4.1 adult TB bands).
+- Remaining re-pass groups: R9 H343 H354 H369; R10 H377 H391 H407 H410 H412 H417 H419; R11 H421 H432 H433 H444; R12 H479; R13 H519 H522 H525 H556 H557 H559; R2-R6 H098 H141 H180 H213; R18 H752 H766 H767 H784.
+- Owner Q added: age limit for child TB entries under 25 kg (A under-20 owner policy / B open with warning).
