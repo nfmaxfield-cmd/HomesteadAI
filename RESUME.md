@@ -237,3 +237,8 @@
 - Round 19 merged (0e60ea9): weight_unit required; 517 tests. Card-edit vet + quicklime consistency done (4511aed): 394 TOOL lines run, 0 differences; H030/H063/H131/H661 now carry all three quicklime methods from H753.
 - Running: round 21 drafter (set-capable: zinc 6 m edge, oxytocin PPH min age, benzylpenicillin wound gate, EC keywords, refuse boolean weight). Then two vets and merge.
 - Dose table 509 entries (117 Verified, 392 Provisional). Cards 808 (6 Verified).
+
+## 2026-12-24 ~13:17 check-in
+- Round 21 drafted (6bfc6c3, staging): zinc edge, oxytocin PPH min age, benzylpenicillin wound gate, EC main use, bool weight guard. 529 tests.
+- Lead leanings sent to vets: no hard under-12 refusal for oxytocin PPH (review 20b min-age-12 entries too); fix zinc edge in code (exclusive "under X" bound) instead of 0.499; fix bool on SDK path and age_years.
+- Running: round 21 vets A and B. Then merger.
