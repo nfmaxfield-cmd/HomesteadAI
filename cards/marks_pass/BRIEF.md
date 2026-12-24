@@ -1,5 +1,7 @@
 # Mark-clearing brief (owner request 2026-12-24 07:54: finish all cards by ~14:00)
 
+Note: mark text inside VET/VET2 history lines is history, not an open mark — leave those lines alone.
+
 Goal: every open vetter mark — `[unverified...]`, `[unsupported...]`, `[incomplete...]` — on your batch's cards is RESOLVED, and each card's status is re-derived.
 
 Read /home/claude/homesteadai/CLAUDE.md first and follow it exactly. You act as SECOND VETTER (re-check from scratch; may remove unsupported records; resolves marks).
