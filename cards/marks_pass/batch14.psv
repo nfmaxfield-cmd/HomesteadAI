@@ -1,0 +1,37 @@
+card | record label | mark | outcome | source | note
+H045 | STOP relight | unverified: gas company relight sentence | confirmed | [1] Seattle OEM | "Contact your gas company to inspect the system, check and relight appliances"
+H101 | STEP backup | unsupported: against [4] | corrected | [4] UMass | relabelled planning choice/writer adaptation against "Do not plant potato tubers from the previous year"
+H101 | STEP seed-size | unverified: "about 2 oz" | corrected | [2] NDSU FN630 | 1.5 oz, golf ball, 2-3 eyes confirmed; 2 oz note dropped (not on page)
+H101 | STEP harvest | unverified: skin is set | confirmed | [2] NDSU FN630 | "dig potatoes after fully matured and the skin is set"
+H101 | FACT blight-winter | unverified: soil that did not freeze | confirmed | [4] UMass | "left in the garden in soil that did not freeze during the winter"
+H101 | STEP blight-prevent | unverified: drip, morning watering | corrected | [3] UMN, [4] UMass | air circulation and nightshade re-sourced to [4]; drip/morning relabelled writer adaptation; UMN page blocked (permission prompt)
+H101 | DECIDE seed-source | unsupported: no-seed branch | corrected | [4] UMass | relabelled planning choice/writer adaptation
+H130 | FACT collar harms | unverified: pain, interface pressure | corrected | - | items not on record; relabel only; PMC12178445 blocked by permission prompt
+H215 | FACT primary | unsupported: cited source missing | corrected | - | [6] dropped; relabelled planning choice from [1][2]
+H215 | FACT backup | unsupported: cited source missing | corrected | - | [6] dropped
+H234 | FACT two-stroke-ratio | unverified: rows beyond 5 L | confirmed | [2] Husqvarna 585 manual | 10/0.20, 15/0.30, 20/0.40 L
+H318 | DONT divert | unverified: roads | corrected | [1] Peace Corps R0062 | roads is in siting sentence ("consider the positions of neighboring fields, roads, or houses"), not the warning list
+H328 | STOP ergot | unverified (history note) | corrected | [4] NDSU | source-column history relabel; already NDSU-sourced
+H328 | STOP ergot-2 | unverified (history note) | corrected | [4] NDSU | source-column history relabel
+H333 | STEP decay-cut | unverified: cut as low as possible | confirmed | [2] Illinois, [1] OSU | both quoted
+H333 | STEP decay-soil | unverified: sod | confirmed | [1] OSU | "keep it moist and covered in sod"
+H333 | FACT chemicals | unverified: harm decay organisms | confirmed | [2] Illinois | "detrimental to the living decay organisms"
+H333 | FACT chemicals-2 | unverified: pre-burn bans | confirmed | [1] OSU, [2] Illinois | ordinances / towns made burning illegal
+H333 | DONT fuel | unverified: reason and charcoal stove | confirmed | [2] Illinois | "can contaminate the soil"; charcoal stove in metal cylinder
+H333 | WARN saw-ground | unverified: not on [3] | kept as unsourced safety lead | - | no second source opened (budget)
+H392 | FACT yog-store | unverified: additions sentence | confirmed | [2] UAF | "Additions to the yogurt may reduce the shelf life"
+H482 | STEP agenda 2 | unverified | corrected | [1] UMaine | decision-items and input wording confirmed; information-items placement not returned -> new GAP
+H482 | STEP ground rules 2 | unverified: rest of list | confirmed | [1] UMaine | all 7 rules
+H482 | STEP length | unverified: items to defer | confirmed | [1] UMaine | "decide which items to defer for the next meeting"
+H482 | STEP minutes | unverified: leader check, leftovers | confirmed | [1] UMaine | 
+H510 | FACT breadfruit yield (cont.) | unverified: per-tree yield wording | confirmed | [1] CTAHR | no Hawaiian per-tree figure; Oceania 50-150 only
+H510 | STEP breadfruit harvest | unverified: pulp colour | confirmed | [1] CTAHR | white young, creamy yellow mature
+H510 | FACT taro | unverified: staple/substitute wording | corrected | [1] CTAHR | "usual staple" not "preferred"; "very adequate substitute" confirmed
+H510 | FACT traditional times (cont.) | unverified: unpeeled, running water | corrected | [2] FAO X5045E | running water confirmed for fufu; farinha uses peeled roots; "unpeeled" dropped
+H511 | STEP stinger removal (cont.) | unverified | confirmed | [1] UF IN783 | 
+H511 | STEP nest removal | unverified | confirmed | [1] UF IN783 | "Stay away from any honey bee colony you find nesting"
+H568 | FACT keys named by [1] | unverified: VT factsheets | confirmed | [1] UW-Madison | listed under Other resources
+H634 | FACT shrubs-vet | unverified: OCR 2~ | corrected | - | relabelled: only 3 ft upper limit as printed; no fetch (OCR cannot settle)
+H634 | FACT territorial | unverified: bonafide | corrected | - | quote converted to labelled paraphrase
+H634 | STEP sightlines-vet | unverified: OCR 2~ | corrected | - | relabelled writer adaptation, 3 ft planning max
+H651 | FACT tile spacing | unverified: soil-texture direction | confirmed | [1] MSU E3370 | lower range fine-textured, higher range coarse
