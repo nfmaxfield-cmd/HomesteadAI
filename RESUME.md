@@ -232,3 +232,8 @@
 - Round 20a merged (8eb67db, 491→496), round 20b merged (94d33f2, 496→509). 484 tests pass, lint 0 errors at those merges.
 - Round 19 vets A and B done (MED_VET_19_A/B). Round 19 merger running (waits for 20b, then archives calc_safety/server, migrates tests and cards incl. H088/H240/H461/H511, docs, lint rule).
 - Open for later rounds: live zinc <6 m edge 0.5 overlap; oxytocin PPH entries no min age; benzylpenicillin wound prophylaxis not gated; EC keyword tweak needs a `set` round; Merck IV wording/daily, drop factor, child pen G line.
+
+## 2026-12-24 ~12:46 check-in
+- Round 19 merged (0e60ea9): weight_unit required; 517 tests. Card-edit vet + quicklime consistency done (4511aed): 394 TOOL lines run, 0 differences; H030/H063/H131/H661 now carry all three quicklime methods from H753.
+- Running: round 21 drafter (set-capable: zinc 6 m edge, oxytocin PPH min age, benzylpenicillin wound gate, EC keywords, refuse boolean weight). Then two vets and merge.
+- Dose table 509 entries (117 Verified, 392 Provisional). Cards 808 (6 Verified).
