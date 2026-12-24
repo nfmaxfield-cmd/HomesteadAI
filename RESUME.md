@@ -259,3 +259,9 @@
 ## 2026-12-24 ~16:24 check-in
 - Post-merge check of round 21 done (d286771): P1 EC "no rifampin/no inducers" no longer LEADs; P2 strength must be finite > 0 (was -54 tablets / crash). 599 tests, lint 0 errors. Open: "stopped rifampin" and other unrouted EC phrasings, "no wound infection" wrong veto, girl 10-<16 inducer lead.
 - Running: independent review of the d286771 code fixes (REVIEW_POSTCHECK_21.md).
+
+## 2026-12-24 ~16:50 — no-web work COMPLETE, idle
+- Review of post-check fixes (f3adf54): P1 hole fixed (clause-level negation for EC lead); P2 sound. 627 tests pass, lint 0 errors.
+- Done today since 11:04: medicine rounds 20a/20b/21 merged (491→509 entries), round 19 weight_unit merged, gap-fill g0–g3 + two vets, quicklime consistency, post-merge checks.
+- Open, needs web budget: ~55 open card marks; Verified push; diazepam rectal intervals + DailyMed limits; gap-fill dose items (H091 inversion/late PPH/TXA, H046 trimethoprim/folic, H063 albuterol); source re-read for 0.49 and newborn age bands.
+- Open, set/code round (no web): MED_MERGE_21.md list + EC unrouted phrasings ("stopped rifampin", 4-week window), "no wound infection" veto, girl 10–<16 inducer lead, under-12 AGE CHECK for pregnancy-only entries, strength floor (owner policy).
