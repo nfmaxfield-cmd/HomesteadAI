@@ -175,3 +175,12 @@
 ## State 2026-12-24 ~06:35 (lead, upkeep check-in)
 - Re-pass 5I done (2e7d045, d8c382d): H433 and H335 -> Provisional. nc.gov and awc.org added to approval box (H335 stairs/nailing/bracing/design values).
 - Upkeep: lint 0 errors; 84 tests pass; 30 cards Unverified library-wide. Remaining work waits on owner decisions/approvals. Check-ins are upkeep-only until the owner replies.
+
+## State 2026-12-24 ~07:10 (lead)
+- Owner 06:50: approved 124 sites (c57fb67; westmarine/globalsecurity not approved); rulings in CLAUDE.md (423e2e3): document-library copies count as original publisher; planning cards may be Provisional; location shortlist New England/NY/MI.
+- Done today: doc-library marks (b6e5de6, fef5ac3), planning rule (66e3df8), second-vet H343/H421/H559 (17eb817), regional law (31179aa) + first vet (42ec679), regional climate (94a1ff4), regional hazards incl. new H808 (304e4f4) + first vet (1d9c33e), second sources water/building (59ff9eb..320c3ed) + first vet (dad6d8e), goats/sanitation (67d30e5, 4cbe44c), method re-pass 6 (9c2e165, 9c0a10e, 97fd795), second vet H010/H024 (c3b59d6), TB independent check (0fc286d), med round 17 draft (b6c7e9a).
+- Unverified now 7: H286 H098 H180 H014 H015 H412 H391. Lint 0 errors; 94 tests pass (84 + 10 staging round-17).
+- Running: med round 17 vetters A and B. Next: merge round 17 if both approve.
+- Queued for next owner message (search budget ~used): second vets H776/H630/H778 (NH 627:4 III(b)(c) possible reversed sense), H808/H065, H559 (stock hazards), 7 water/building cards; re-open un-reopened CDC/USFWS/Maine/NWS pages.
+- New approval box: malegislature.gov mi.gov nysenate.gov rilegislature.gov vermont.gov iccsafe.org ri.gov uri.edu healthvermont.gov vtfishandwildlife.com leevalley.com finewoodworking.com ccohs.gc.ca mtu.edu stlouisfed.org iko.com (rcfp.org not recommended).
+- Owner Q new: round 17 newborn <4 kg 3HR liquid band allowed while 4 kg+ entries refuse newborns.
