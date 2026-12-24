@@ -1,0 +1,98 @@
+# round20b_calc_run.txt - calculator (calc_safety.drug_dose) on a TEMP copy: base drug_doses.json + round20b_draft.json (8 patches, 13 new entries). Live table not written. 2026-12-24
+
+prednisolone | age 30 | 70 kg | 'prednisolone_allergic_inflammatory' | preg=None
+   -> {"id": "prednisolone_allergic_inflammatory", "arithmetic": "0.5-2 mg/kg x 70 kg = 35-140 mg per dose; capped at the maximum single dose of 80 mg; 80 mg x 1 doses a day = 80 mg a day"}
+   alts: [('Anaphylaxis with persistent wheeze, or 2-day follow-up course after a ', True)]
+zinc | age 2 | 12 kg | 'diarrhoea' | preg=None
+   -> {"id": "zinc_oral_diarrhoea_child", "fixed_dose": "20 mg elemental zinc once a day for 10-14 days (age 6 months and over)", "arithmetic": "Fixed dose (not weight-based): 20 mg elemental zinc once a day for 10-14 days (age 6 months and over)"}
+   alts: [('Infant under 6 months', False), ('Newborn under 4 weeks (STM)', False), ('MSF Acute diarrhoea: 20 mg once daily for 10 days (6 months to 5 years', True), ('MSF Acute diarrhoea: under 6 months 10 mg once daily for 10 days', False)]
+zinc | age 0.3 | 6 kg | 'diarrhoea' | preg=None
+   -> {"id": "zinc_oral_diarrhoea_child"}
+   alts: []
+povidone iodine | age 30 | 70 kg | 'burn dressing change' | preg=None
+   -> {"id": "povidone_iodine_burn_cleaning", "fixed_dose": "Mix '1 volume of 7.5% povidone iodine + 4 volumes of 0.9% sodium chloride or sterile water' and clean the burn with it at each dressing change (MSF Burns). Dressing change: 'Routinely: every 48 hours.' 'Daily in the event of superinfection or in certain areas (e.g. perineum).'", "arithmetic": "Fixed dose (not weight-based): Mix '1 volume of 7.5% povidone iodine + 4 volumes of 0.9% sodium chloride or sterile water' and clean the burn with it at each dressing change (MSF Burns). Dressing change: 'Routinely: every 48 hours.' 'Daily in the eve
+   alts: []
+povidone iodine | age 0.02 | 3.2 kg | 'burn dressing change' | preg=None
+   -> {"id": "povidone_iodine_burn_cleaning", "error": "Newborns (under 1 month) are not covered by this source. No vetted dose covers this person; get help."}
+   alts: []
+silver sulfadiazine | age 0.1 | 4.5 kg | 'burns' | preg=None
+   -> {"id": "silver_sulfadiazine_burn", "error": "Not covered under age 0.17 years (person is 0.1). No vetted dose covers this person; get help."}
+   alts: []
+silver sulfadiazine | age 0.3 | 6 kg | 'burns' | preg=None
+   -> {"id": "silver_sulfadiazine_burn", "fixed_dose": "After cleaning (see povidone_iodine_burn_cleaning), apply silver sulfadiazine 'in a uniform layer of 3-5 mm to all burned areas (except eyelids and lips)', then the dressing. Change: 'Routinely: every 48 hours.' 'Daily in the event of superinfection or in certain areas (e.g. perineum).' (MSF Burns)", "arithmetic": "Fixed dose (not weight-based): After cleaning (see povidone_iodine_burn_cleaning), apply silver sulfadiazine 'in a uniform layer of 3-5 mm to all burned areas (except eyelids and lips)', then the dressing. Change: 'Routinely: every 4
+   alts: []
+silver sulfadiazine | age 30 | 70 kg | 'burns' | preg=None
+   -> {"id": "silver_sulfadiazine_burn", "fixed_dose": "After cleaning (see povidone_iodine_burn_cleaning), apply silver sulfadiazine 'in a uniform layer of 3-5 mm to all burned areas (except eyelids and lips)', then the dressing. Change: 'Routinely: every 48 hours.' 'Daily in the event of superinfection or in certain areas (e.g. perineum).' (MSF Burns)", "arithmetic": "Fixed dose (not weight-based): After cleaning (see povidone_iodine_burn_cleaning), apply silver sulfadiazine 'in a uniform layer of 3-5 mm to all burned areas (except eyelids and lips)', then the dressing. Change: 'Routinely: every 4
+   alts: []
+oxytocin | age 28 | 70 kg | 'second twin' | preg=True
+   -> {"id": "oxytocin_labour_second_twin", "fixed_dose": "Dilution (MSF 7.4): 'Dilute 5 IU in 500 ml or 10 IU in 1 litre of Ringer lactate or 0.9% sodium chloride' ('a solution of 10 milliunits per ml'). Twin row: 'Start or resume oxytocin infusion.As for labour induction, but increase more rapidly: by 5 drops every 5 minutes.' Labour induction starts 'at 5 drops/minute' (and there increases 'by 5 drops/minute every 30 minutes'). 'On average, 20 drops/minute results in satisfactory uterine contractions.' MAXIMUM: the twin row prints none; labour-induction row 'Do not exceed 60 drops/minute.'; 7.4.4
+   alts: []
+oxytocin | age 28 | 70 kg | 'second twin' | preg=None
+   -> {"id": "oxytocin_labour_second_twin", "error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+   alts: []
+oxytocin | age 28 | 70 kg | 'heavy bleeding after birth' | preg=True
+   -> {"choose": ["prevention of heavy bleeding after birth", "heavy bleeding after birth (postpartum haemorrhage from a soft uterus)"]}
+   alts: []
+oxytocin | age 28 | 70 kg | None | preg=True
+   -> {"choose": ["prevention of heavy bleeding after birth", "heavy bleeding after birth (postpartum haemorrhage from a soft uterus)", "second twin"]}
+   alts: []
+cefalexin | age 28 | 70 kg | 'cefalexin_pyelonephritis_suppression_pregnancy' | preg=True
+   -> {"id": "cefalexin_pyelonephritis_suppression_pregnancy", "fixed_dose": "Cefalexin 250 to 500 mg by mouth daily. 'cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily' 'for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum' (Merck Professional).", "arithmetic": "Fixed dose (not weight-based): Cefalexin 250 to 500 mg by mouth daily. 'cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily' 'for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum' (Merck Professional)."}
+   alts: []
+cefalexin | age 28 | 70 kg | 'cefalexin_pyelonephritis_suppression_pregnancy' | preg=False
+   -> {"id": "cefalexin_pyelonephritis_suppression_pregnancy", "fixed_dose": "Cefalexin 250 to 500 mg by mouth daily. 'cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily' 'for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum' (Merck Professional).", "arithmetic": "Fixed dose (not weight-based): Cefalexin 250 to 500 mg by mouth daily. 'cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily' 'for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum' (Merck Professional)."}
+   alts: []
+nitrofurantoin | age 28 | 70 kg | 'nitrofurantoin_pyelonephritis_suppression_pregnancy' | preg=True
+   -> {"id": "nitrofurantoin_pyelonephritis_suppression_pregnancy", "fixed_dose": "Nitrofurantoin 100 mg by mouth daily. 'cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily' 'for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum' (Merck Professional).", "arithmetic": "Fixed dose (not weight-based): Nitrofurantoin 100 mg by mouth daily. 'cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily' 'for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum' (Merck Professional)."}
+   alts: []
+cefalexin | age 28 | 70 kg | 'bladder infection' | preg=True
+   -> {"choose": ["bladder infection (lower urinary tract infection; cystitis)", "bladder infection (lower urinary tract infection; cystitis) in pregnan"]}
+   alts: []
+VariZIG | age 28 | 70 kg | 'chickenpox exposure' | preg=True
+   -> {"id": "varicella_zoster_immune_globulin_pregnancy", "fixed_dose": "'The recommended dose is 125 IU/10 kg of body weight, up to a maximum of 625 IU (five vials).' Give intramuscularly 'as directed by the manufacturer', 'as soon as possible after exposure to varicella-zoster virus and within 10 days.' (CDC MMWR 2013). Text only: the calculator does not work out the IU for a weight.", "arithmetic": "Fixed dose (not weight-based): 'The recommended dose is 125 IU/10 kg of body weight, up to a maximum of 625 IU (five vials).' Give intramuscularly 'as directed by the manufacturer', 'as soon as possi
+   alts: []
+VariZIG | age 28 | 70 kg | 'chickenpox exposure' | preg=None
+   -> {"id": "varicella_zoster_immune_globulin_pregnancy", "error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+   alts: []
+Benzylpenicillin | age 30 | 70 kg | 'wound at high risk of infection' | preg=None
+   -> {"id": "benzylpenicillin_wound_prophylaxis_adult", "fixed_dose": "WHO 'ADULT' (18 and over here): Penicillin G 'IV 8-12 million IU once.', with metronidazole (metronidazole_wound_prophylaxis_adult); 'given once (more than once if the surgical procedure is > 6 hours)'.", "arithmetic": "Fixed dose (not weight-based): WHO 'ADULT' (18 and over here): Penicillin G 'IV 8-12 million IU once.', with metronidazole (metronidazole_wound_prophylaxis_adult); 'given once (more than once if the surgical procedure is > 6 hours)'."}
+   alts: []
+Benzylpenicillin | age 8 | 25 kg | 'wound at high risk of infection' | preg=None
+   -> {"id": "benzylpenicillin_wound_prophylaxis_child", "fixed_dose": "WHO 'CHILD' (1 month to 17 years here): Penicillin G 'IV 200,000 IU/kg once.', with metronidazole (metronidazole_wound_prophylaxis_child); 'given once (more than once if the surgical procedure is > 6 hours)'. WHO prints no child maximum; the adult figure is 8-12 million IU. Text only: the calculator does not work out IU.", "arithmetic": "Fixed dose (not weight-based): WHO 'CHILD' (1 month to 17 years here): Penicillin G 'IV 200,000 IU/kg once.', with metronidazole (metronidazole_wound_prophylaxis_child); 'given once (more than o
+   alts: []
+Benzylpenicillin | age 0.02 | 3.5 kg | 'wound at high risk of infection' | preg=None
+   -> {"id": "benzylpenicillin_wound_prophylaxis_child", "error": "None of the 2 vetted Benzylpenicillin entries for this use covers this person. Nearest: benzylpenicillin_wound_prophylaxis_child (age 0.08 to 17.99 years): Not covered under age 0.08 years (person is 0.02). Others: benzylpenicillin_wound_prophylaxis_adult (age 18 years and over). No vetted dose covers this person; get help."}
+   alts: []
+Benzylpenicillin | age 30 | 70 kg | 'wound infection' | preg=None
+   -> {"id": "benzylpenicillin_wound_infection_adult", "fixed_dose": "WHO 'ADULT' (18 and over here): 'Penicillin G ADULT: IV 1 - 5 MIU every 6 hours.' with metronidazole (metronidazole_wound_infection_adult); 'Penicillin G and metronidazole for 5-7 days provide good coverage.' 'After 2 days it is possible to use oral Penicillin: Penicillin V 2 tablets every 6 hours.' (tablet strength NOT printed - GAP).", "arithmetic": "Fixed dose (not weight-based): WHO 'ADULT' (18 and over here): 'Penicillin G ADULT: IV 1 - 5 MIU every 6 hours.' with metronidazole (metronidazole_wound_infection_adult); 'Penicilli
+   alts: []
+Benzylpenicillin | age 8 | 25 kg | 'wound infection' | preg=None
+   -> {"id": "benzylpenicillin_wound_infection_adult", "error": "Not covered under age 18 years (person is 8). No vetted dose covers this person; get help."}
+   alts: []
+Benzylpenicillin | age 30 | 70 kg | 'leptospirosis' | preg=None
+   -> {"id": "benzylpenicillin_leptospirosis_adult", "fixed_dose": "Adults: 1 to 2 MIU (600 to 1200 mg) IV every 6 hours for 7 days (MSF).", "arithmetic": "1200 mg x 4 doses a day = 4800 mg a day"}
+   alts: [('CDC adult dose', True)]
+metronidazole | age 30 | 70 kg | 'wound at high risk of infection' | preg=None
+   -> {"id": "metronidazole_wound_prophylaxis_adult", "fixed_dose": "WHO 'ADULT' (18 and over here): metronidazole 'IV 1,500 mg once (infused over 30 min).', with penicillin G (benzylpenicillin_wound_prophylaxis_adult).", "arithmetic": "Fixed dose (not weight-based): WHO 'ADULT' (18 and over here): metronidazole 'IV 1,500 mg once (infused over 30 min).', with penicillin G (benzylpenicillin_wound_prophylaxis_adult)."}
+   alts: []
+metronidazole | age 8 | 25 kg | 'wound at high risk of infection' | preg=None
+   -> {"id": "metronidazole_wound_prophylaxis_child", "arithmetic": "20-20 mg/kg x 25 kg = 500-500 mg per dose; 500 mg x 1 doses a day = 500 mg a day"}
+   alts: []
+metronidazole | age 16 | 90 kg | 'wound at high risk of infection' | preg=None
+   -> {"id": "metronidazole_wound_prophylaxis_child", "arithmetic": "20-20 mg/kg x 90 kg = 1800-1800 mg per dose; capped at the maximum single dose of 1500 mg; 1500 mg x 1 doses a day = 1500 mg a day"}
+   alts: []
+metronidazole | age 30 | 70 kg | 'wound infection' | preg=None
+   -> {"id": "metronidazole_wound_infection_adult", "fixed_dose": "WHO 'ADULT' (18 and over here): metronidazole 'IV 500 mg every 8 hours (infused over 20 minutes).' with penicillin G; 'Penicillin G and metronidazole for 5-7 days provide good coverage.'", "arithmetic": "Fixed dose (not weight-based): WHO 'ADULT' (18 and over here): metronidazole 'IV 500 mg every 8 hours (infused over 20 minutes).' with penicillin G; 'Penicillin G and metronidazole for 5-7 days provide good coverage.'"}
+   alts: []
+metronidazole | age 8 | 25 kg | 'wound infection' | preg=None
+   -> {"id": "metronidazole_wound_infection_child", "arithmetic": "7.5-7.5 mg/kg x 25 kg = 187.5-187.5 mg per dose; 187.5 mg x 3 doses a day = 562.5 mg a day"}
+   alts: []
+metronidazole | age 16 | 80 kg | 'wound infection' | preg=None
+   -> {"id": "metronidazole_wound_infection_child", "arithmetic": "7.5-7.5 mg/kg x 80 kg = 600-600 mg per dose; capped at the maximum single dose of 500 mg; 500 mg x 3 doses a day = 1500 mg a day"}
+   alts: []
+metronidazole | age 8 | 25 kg | 'anaerobic infections' | preg=None
+   -> {"id": "metronidazole_anaerobic", "arithmetic": "7.5-7.5 mg/kg x 25 kg = 187.5-187.5 mg per dose; 187.5 mg x 3 doses a day = 562.5 mg a day"}
+   alts: [('MSF', True)]
+ceftriaxone | age 28 | 70 kg | 'ceftriaxone_pyelonephritis_adult' | preg=True
+   -> {"id": "ceftriaxone_pyelonephritis_adult", "fixed_dose": "Adults outpatient: 1 g IM single dose, with ciprofloxacin 500 mg 2 times daily 7 days. Admitted: 1 g IV once daily for at least 3 days (+ gentamicin 5 mg/kg once daily 3 days if sepsis), then oral amoxicillin-clavulanate (MSF).", "arithmetic": "1000 mg x 1 doses a day = 1000 mg a day"}
+   alts: [('NICE NG111 adults 16+, IV', True)]

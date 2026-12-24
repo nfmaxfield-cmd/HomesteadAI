@@ -1,0 +1,913 @@
+{
+ "title": "Round 20b medicine draft (2026-12-24): append-only patches on 8 live entries + 13 new entries. NOT applied. Apply only after two independent vets.",
+ "how_to_apply": "'patches': find each live entry by id; 'append': add each list item to the named list field (no 'set', nothing removed). 'new_entries': add each complete entry to 'entries'.",
+ "excluded": "H261 benzodiazepine taper items (25%/2 wk, 12.5% end steps, 5-10% over 2-4 wk, 25% cap, relapse hold, 3-month reassess, stretch-stock example): excluded: controlled (library rule).",
+ "patches": [
+  {
+   "id": "prednisolone_allergic_inflammatory",
+   "append": {
+    "sources": [
+     {
+      "source": "NHS (nhs.uk), 'How and when to take prednisolone tablets and liquid' (page last reviewed 24 February 2022). Read by drafter round 20b",
+      "url": "https://www.nhs.uk/medicines/prednisolone/how-and-when-to-take-prednisolone-tablets-and-liquid",
+      "quote": "'Stopping prednisolone' section: withdrawal side effects are most likely if you have 'taken prednisolone for more than a few weeks' or 'you take more than 40mg daily'; the doctor will 'reduce your dose gradually over several weeks'; withdrawal side effects: 'severe tiredness,' 'weakness,' 'body aches,' 'joint pain'. Page last reviewed 24 February 2022 (next review due 24 February 2025 - overdue at reading). 3 fetches; the first two returned paraphrase only, the third gave these fragments [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+      "tier": 1,
+      "date": "2026-12-24"
+     },
+     {
+      "source": "NHS (nhs.uk), 'Common questions about prednisolone tablets and liquid' (page last reviewed 24 February 2022). Same publisher as the other NHS page. Read by drafter round 20b",
+      "url": "https://www.nhs.uk/medicines/prednisolone/common-questions-about-prednisolone-tablets-and-liquid",
+      "quote": "Blue card: 'taking prednisolone for longer than 3 weeks' or 'a high dose of more than 40mg daily' - 'your doctor or pharmacist will give you a blue steroid treatment card'. Red card: 'may recommend that you carry an emergency steroid card (red card)'. 'your adrenal glands may not make as much of some of the hormones' 'This is known as adrenal insufficiency.' 'Page last reviewed: 24 February 2022' (next review due 24 February 2025) [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+      "tier": 1,
+      "date": "2026-12-24"
+     }
+    ],
+    "warnings": [
+     "Stopping (NHS): do not stop suddenly after a longer course. Withdrawal side effects - 'severe tiredness,' 'weakness,' 'body aches,' 'joint pain' - and a flare of the condition are most likely if the person has 'taken prednisolone for more than a few weeks' or takes 'more than 40mg daily'; the doctor will 'reduce your dose gradually over several weeks'. No taper steps are printed (GAP). (drafter round 20b, 2026-12-24)",
+     "Steroid cards (NHS): a 'blue steroid treatment card' for 'taking prednisolone for longer than 3 weeks' or 'a high dose of more than 40mg daily'; the doctor 'may recommend that you carry an emergency steroid card (red card)'. Long use can mean the adrenal glands 'may not make as much of some of the hormones' ('adrenal insufficiency'): show the card to any doctor, dentist or helper. (drafter round 20b, 2026-12-24)"
+    ],
+    "disagreements": [
+     "Same use, different wording of the threshold (drafter round 20b): MSF - reduce gradually if longer than 3 weeks (adrenal suppression) and reduce a high dose quickly after 10 days; NHS - withdrawal most likely after 'more than a few weeks' or 'more than 40mg daily', blue card after 'longer than 3 weeks' or 'more than 40mg daily'. The 3-week figure agrees (MSF taper, NHS card); NHS adds the 40 mg daily threshold (NHS only). All kept."
+    ],
+    "field_notes": [
+     "Drafter round 20b 2026-12-24: NHS prednisolone pages (2 pages, one publisher, reviewed Feb 2022, review overdue) read for the H261 steroid-threshold items moved off the card (MEDICINE_NEEDS 2026-12-24). The 3-week threshold now has two publishers (MSF, NHS); the 40 mg daily threshold is NHS only. Status unchanged (Provisional). Card H261 may point here with a TOOL record. Benzodiazepine taper items from the same list are excluded (controlled)."
+    ]
+   }
+  },
+  {
+   "id": "zinc_oral_diarrhoea_child",
+   "append": {
+    "sources": [
+     {
+      "source": "MSF (Médecins Sans Frontières) Clinical guidelines, 'Acute diarrhoea', zinc sulfate lines. No 'last updated' date shown. Read by drafter round 20b (1 fetch). New publisher for this entry",
+      "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/acute-diarrhoea-16689593.html",
+      "quote": "'Children under 6 months: 10 mg (½ tablet) once daily for 10 days'; 'Children from 6 months to 5 years: 20 mg (1 tablet) once daily for 10 days'. (Purpose sentence returned as paraphrase only: given with ORS to shorten and reduce the diarrhoea and help prevent new episodes for 2 to 3 months - not quoted.) No 'last updated' date shown [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+      "tier": 1,
+      "date": "2026-12-24"
+     }
+    ],
+    "alternative_doses": [
+     {
+      "label": "MSF Acute diarrhoea: 20 mg once daily for 10 days (6 months to 5 years)",
+      "when": "same use; MSF course length (10 days) - shorter end of the WHO/UNICEF 10-14 days",
+      "dose_mg_per_kg": null,
+      "frequency": "once daily",
+      "max_single_dose_mg": 20,
+      "max_daily_mg": 20,
+      "max_daily_mg_per_kg": null,
+      "duration": "10 days",
+      "fixed_dose": "20 mg (1 tablet) once daily for 10 days (MSF), age 6 months to 5 years",
+      "source_url": "https://medicalguidelines.msf.org/en/viewport/CG/english/acute-diarrhoea-16689593.html",
+      "quote": "'Children from 6 months to 5 years: 20 mg (1 tablet) once daily for 10 days' [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+      "min_age_years": 0.5,
+      "max_age_years": 5,
+      "min_weight_kg": null,
+      "max_weight_kg": null,
+      "covers_outside_main": false,
+      "doses_per_day": [
+       1,
+       1
+      ]
+     },
+     {
+      "label": "MSF Acute diarrhoea: under 6 months 10 mg once daily for 10 days",
+      "when": "same use; infant under 6 months; MSF course length (10 days)",
+      "dose_mg_per_kg": null,
+      "frequency": "once daily",
+      "max_single_dose_mg": 10,
+      "max_daily_mg": 10,
+      "max_daily_mg_per_kg": null,
+      "duration": "10 days",
+      "fixed_dose": "10 mg (half a 20 mg tablet) once daily for 10 days (MSF), under 6 months",
+      "source_url": "https://medicalguidelines.msf.org/en/viewport/CG/english/acute-diarrhoea-16689593.html",
+      "quote": "'Children under 6 months: 10 mg (½ tablet) once daily for 10 days' [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+      "min_age_years": null,
+      "max_age_years": 0.5,
+      "min_weight_kg": null,
+      "max_weight_kg": null,
+      "covers_outside_main": true,
+      "doses_per_day": [
+       1,
+       1
+      ]
+     }
+    ],
+    "disagreements": [
+     "Course length, same use and same daily amount (drafter round 20b, include-all): WHO/UNICEF 10-14 days (main); Solomon Is. STM 14 days; MSF Acute diarrhoea 10 days. The mg amounts agree in all three (20 mg from 6 months, 10 mg under 6 months). MSF's 10 days is the shortest printed course and lies at the lower end of the WHO range; all kept, neither ranked.",
+     "Drafter note (field_notes is a string on this entry, so the note is here): answers the H536 GAP 'zinc course length' (MEDICINE_NEEDS R13 line and 2026-12-24 move): the duration field keeps WHO/UNICEF '10-14 days'; MSF's 10 days is added as alternatives with its own quotes. MSF is a third publisher for the mg amounts (agreeing). The WHO 2024 fact sheet the card cites was not re-opened (search did not return its URL); WHO's 10-14 days is already sourced here from the WHO/UNICEF joint statement. 'half a 20 mg tablet' in the under-6-month text reads MSF's '(½ tablet)' beside its '20 mg (1 tablet)' line."
+    ]
+   }
+  },
+  {
+   "id": "ringer_lactate_burns",
+   "append": {
+    "field_notes": [
+     "Drafter round 20b 2026-12-24: the H063 items moved to MEDICINE_NEEDS (urine output targets by age, 50% more fluid for inhalation or electrical burns, formula capped at 50% BSA) are ALREADY in this entry (fixed_dose and warnings, MSF Burns). No new reading of those figures this round (MSF Burns page was re-opened only for the dressing items, see povidone_iodine_burn_cleaning and silver_sulfadiazine_burn). Card H063's GAP 'Ringer lactate ... no dose-table entry yet' is stale: lead may replace it with a TOOL pointer to this id."
+    ]
+   }
+  },
+  {
+   "id": "ceftriaxone_pyelonephritis_adult",
+   "append": {
+    "sources": [
+     {
+      "source": "Merck Manual Professional Version, 'Urinary Tract Infection in Pregnancy' (Full Review Jul 2024, last updated Jul 2026). Read by drafter round 20b (1 fetch). Tier 1 as used on card H467",
+      "url": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/urinary-tract-infection-in-pregnancy",
+      "quote": "Pyelonephritis: 'treated initially with intravenous antibiotics'; 'With clinical improvement, patients may be discharged and given oral antibiotics' 'to complete a 14-day course'. Suppressive therapy: 'cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily' 'for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum'. Nitrofurantoin: 'contraindicated in pregnant patients at term' 'when the onset of labor is imminent because hemolytic anemia in the neonate is possible'. 'Full Review: Jul 2024' 'Last updated: Jul 2026'; author Jessian L. Muñoz, MD, PhD, MPH, Baylor College of Medicine [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+      "tier": 1,
+      "date": "2026-12-24"
+     }
+    ],
+    "disagreements": [
+     "Pregnancy (different population, drafter round 20b): Merck Professional 'Urinary Tract Infection in Pregnancy' - pyelonephritis 'treated initially with intravenous antibiotics'; 'With clinical improvement, patients may be discharged and given oral antibiotics' 'to complete a 14-day course'. This entry's MSF course is for adults in general (single dose (outpatient) or at least 3 days (admitted)). Both kept. After a kidney infection in pregnancy Merck adds suppressive therapy for the rest of pregnancy: see cefalexin_pyelonephritis_suppression_pregnancy and nitrofurantoin_pyelonephritis_suppression_pregnancy."
+    ],
+    "field_notes": [
+     "Drafter round 20b 2026-12-24: Merck read for card H467 (MEDICINE_NEEDS 2026-12-24 'pyelonephritis in pregnancy: total course length'). Merck prints no drug names for the IV/oral course on the quoted lines; the 14 days is a total course length, not a dose."
+    ]
+   }
+  },
+  {
+   "id": "amoxicillin_clavulanate_pyelonephritis_40kg",
+   "append": {
+    "sources": [
+     {
+      "source": "Merck Manual Professional Version, 'Urinary Tract Infection in Pregnancy' (Full Review Jul 2024, last updated Jul 2026). Read by drafter round 20b (1 fetch). Tier 1 as used on card H467",
+      "url": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/urinary-tract-infection-in-pregnancy",
+      "quote": "Pyelonephritis: 'treated initially with intravenous antibiotics'; 'With clinical improvement, patients may be discharged and given oral antibiotics' 'to complete a 14-day course'. Suppressive therapy: 'cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily' 'for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum'. Nitrofurantoin: 'contraindicated in pregnant patients at term' 'when the onset of labor is imminent because hemolytic anemia in the neonate is possible'. 'Full Review: Jul 2024' 'Last updated: Jul 2026'; author Jessian L. Muñoz, MD, PhD, MPH, Baylor College of Medicine [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+      "tier": 1,
+      "date": "2026-12-24"
+     }
+    ],
+    "disagreements": [
+     "Pregnancy (different population, drafter round 20b): Merck Professional 'Urinary Tract Infection in Pregnancy' - pyelonephritis 'treated initially with intravenous antibiotics'; 'With clinical improvement, patients may be discharged and given oral antibiotics' 'to complete a 14-day course'. This entry's MSF course is for adults in general (children: to complete 10 days; adults: 10 to 14 days). Both kept. After a kidney infection in pregnancy Merck adds suppressive therapy for the rest of pregnancy: see cefalexin_pyelonephritis_suppression_pregnancy and nitrofurantoin_pyelonephritis_suppression_pregnancy."
+    ],
+    "field_notes": [
+     "Drafter round 20b 2026-12-24: Merck read for card H467 (MEDICINE_NEEDS 2026-12-24 'pyelonephritis in pregnancy: total course length'). Merck prints no drug names for the IV/oral course on the quoted lines; the 14 days is a total course length, not a dose."
+    ]
+   }
+  },
+  {
+   "id": "cefixime_pyelonephritis_adult",
+   "append": {
+    "sources": [
+     {
+      "source": "Merck Manual Professional Version, 'Urinary Tract Infection in Pregnancy' (Full Review Jul 2024, last updated Jul 2026). Read by drafter round 20b (1 fetch). Tier 1 as used on card H467",
+      "url": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/urinary-tract-infection-in-pregnancy",
+      "quote": "Pyelonephritis: 'treated initially with intravenous antibiotics'; 'With clinical improvement, patients may be discharged and given oral antibiotics' 'to complete a 14-day course'. Suppressive therapy: 'cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily' 'for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum'. Nitrofurantoin: 'contraindicated in pregnant patients at term' 'when the onset of labor is imminent because hemolytic anemia in the neonate is possible'. 'Full Review: Jul 2024' 'Last updated: Jul 2026'; author Jessian L. Muñoz, MD, PhD, MPH, Baylor College of Medicine [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+      "tier": 1,
+      "date": "2026-12-24"
+     }
+    ],
+    "disagreements": [
+     "Pregnancy (different population, drafter round 20b): Merck Professional 'Urinary Tract Infection in Pregnancy' - pyelonephritis 'treated initially with intravenous antibiotics'; 'With clinical improvement, patients may be discharged and given oral antibiotics' 'to complete a 14-day course'. This entry's MSF course is for adults in general (10 to 14 days). Both kept. After a kidney infection in pregnancy Merck adds suppressive therapy for the rest of pregnancy: see cefalexin_pyelonephritis_suppression_pregnancy and nitrofurantoin_pyelonephritis_suppression_pregnancy."
+    ],
+    "field_notes": [
+     "Drafter round 20b 2026-12-24: Merck read for card H467 (MEDICINE_NEEDS 2026-12-24 'pyelonephritis in pregnancy: total course length'). Merck prints no drug names for the IV/oral course on the quoted lines; the 14 days is a total course length, not a dose."
+    ]
+   }
+  },
+  {
+   "id": "oxytocin_pph_prevention",
+   "append": {
+    "sources": [
+     {
+      "source": "MSF Essential obstetric and newborn care, '7.4 The use of oxytocin during labour' (no 'last updated' date; footer © Médecins Sans Frontières 2026). Read by drafter round 20b in 2 fetches with different prompts; the dilution, start, twin-row and contraindication wording matched",
+      "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/7-4-the-use-of-oxytocin-during-labour-51417519.html",
+      "quote": "Dilution: 'Dilute 5 IU in 500 ml or 10 IU in 1 litre of Ringer lactate or 0.9% sodium chloride' ('a solution of 10 milliunits per ml'). Labour induction: 'Start at 5 drops/minute, then increase by 5 drops/minute every 30 minutes.'; 'On average, 20 drops/minute results in satisfactory uterine contractions.'; 'Do not exceed 60 drops/minute.' 7.4.4 (high-risk women): 'maximum infusion rate of 30 drops/minute for 5 IU in 500 ml (i.e. 15 milli-units per minute)'. Twin row - Indication: 'No contractions 15 minutes after the birth of first twin'; Before administration: 'Verify that presentation is vertical (not transverse).'; Technique: 'Start or resume oxytocin infusion.As for labour induction, but increase more rapidly: by 5 drops every 5 minutes.'; Monitoring: 'Resumption or augmentation of contractions, uterine relaxation.Foetal heart rate.' This row has no maximum rate (asked directly). Stop: 'uterine hyperkinesia (more than 5 contractions in 10 minutes)' (rest of the stop sentence paraphrase: stop for foetal distress, hyperkinesia or hypertony). Drop factor of the infusion set: not printed (asked directly). Contraindications: 'Obvious foeto-pelvic disproportion, including malpresentation (brow, transverse, etc.).' 'Complete placenta praevia.' 'Spontaneous uterine hypertony.' 'Foetal distress.' 'Two or more prior caesarean sections.' 'Prior classical caesarean section (vertical uterine incision).' 'Absence of indication.' PPH prevention row: 'Verify that there is no second twin.' No 'last updated' date (footer © 2026) [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+      "tier": 1,
+      "date": "2026-12-24"
+     }
+    ],
+    "warnings": [
+     "TWINS: before oxytocin after a birth, MSF 7.4 (PPH prevention row): 'Verify that there is no second twin.' If a second twin is still inside and contractions have stopped, that is a different use: see oxytocin_labour_second_twin. (drafter round 20b, 2026-12-24)"
+    ],
+    "field_notes": [
+     "Drafter round 20b 2026-12-24: MSF ONC 7.4 read for card H474; only the 'Verify that there is no second twin.' line is added here (no dose change)."
+    ]
+   }
+  },
+  {
+   "id": "oxytocin_pph_treatment",
+   "append": {
+    "sources": [
+     {
+      "source": "MSF Essential obstetric and newborn care, '7.4 The use of oxytocin during labour' (no 'last updated' date; footer © Médecins Sans Frontières 2026). Read by drafter round 20b in 2 fetches with different prompts; the dilution, start, twin-row and contraindication wording matched",
+      "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/7-4-the-use-of-oxytocin-during-labour-51417519.html",
+      "quote": "Dilution: 'Dilute 5 IU in 500 ml or 10 IU in 1 litre of Ringer lactate or 0.9% sodium chloride' ('a solution of 10 milliunits per ml'). Labour induction: 'Start at 5 drops/minute, then increase by 5 drops/minute every 30 minutes.'; 'On average, 20 drops/minute results in satisfactory uterine contractions.'; 'Do not exceed 60 drops/minute.' 7.4.4 (high-risk women): 'maximum infusion rate of 30 drops/minute for 5 IU in 500 ml (i.e. 15 milli-units per minute)'. Twin row - Indication: 'No contractions 15 minutes after the birth of first twin'; Before administration: 'Verify that presentation is vertical (not transverse).'; Technique: 'Start or resume oxytocin infusion.As for labour induction, but increase more rapidly: by 5 drops every 5 minutes.'; Monitoring: 'Resumption or augmentation of contractions, uterine relaxation.Foetal heart rate.' This row has no maximum rate (asked directly). Stop: 'uterine hyperkinesia (more than 5 contractions in 10 minutes)' (rest of the stop sentence paraphrase: stop for foetal distress, hyperkinesia or hypertony). Drop factor of the infusion set: not printed (asked directly). Contraindications: 'Obvious foeto-pelvic disproportion, including malpresentation (brow, transverse, etc.).' 'Complete placenta praevia.' 'Spontaneous uterine hypertony.' 'Foetal distress.' 'Two or more prior caesarean sections.' 'Prior classical caesarean section (vertical uterine incision).' 'Absence of indication.' PPH prevention row: 'Verify that there is no second twin.' No 'last updated' date (footer © 2026) [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+      "tier": 1,
+      "date": "2026-12-24"
+     }
+    ],
+    "warnings": [
+     "TWINS: before oxytocin after a birth, MSF 7.4 (PPH prevention row): 'Verify that there is no second twin.' If a second twin is still inside and contractions have stopped, that is a different use: see oxytocin_labour_second_twin. (drafter round 20b, 2026-12-24)"
+    ],
+    "field_notes": [
+     "Drafter round 20b 2026-12-24: MSF ONC 7.4 read for card H474; only the 'Verify that there is no second twin.' line is added here (no dose change)."
+    ]
+   }
+  }
+ ],
+ "new_entries": [
+  {
+   "alternative_names": [
+    "povidone-iodine"
+   ],
+   "dose_mg_per_kg": null,
+   "frequency": "at each dressing change (every 48 hours routinely; daily if superinfection or perineum - MSF)",
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "Mix '1 volume of 7.5% povidone iodine + 4 volumes of 0.9% sodium chloride or sterile water' and clean the burn with it at each dressing change (MSF Burns). Dressing change: 'Routinely: every 48 hours.' 'Daily in the event of superinfection or in certain areas (e.g. perineum).'",
+   "duration": "for as long as burn dressings are needed (not printed as a number)",
+   "strengths": [
+    "7.5% povidone iodine (scrub), diluted 1 + 4 before use (MSF)"
+   ],
+   "contraindications": [],
+   "warnings": [
+    "Volume ratio, not a medicine weight dose: 1 part 7.5% povidone iodine to 4 parts 0.9% saline or sterile water (MSF). (drafter round 20b, 2026-12-24)",
+    "Clinical (ongoing) burn care. First aid for a fresh burn is different (cool with water): see card H063. (drafter round 20b, 2026-12-24)"
+   ],
+   "seek_help": [
+    "Severe burn criteria (see ringer_lactate_burns warnings, MSF): specialist care."
+   ],
+   "sources": [
+    {
+     "source": "MSF Clinical guidelines, 'Burns' (Last updated: August 2022), dressing / local treatment. Read by drafter round 20b (1 fetch)",
+     "url": "https://medicalguidelines.msf.org/viewport/CG/english/burns-18482397.html",
+     "quote": "'1 volume of 7.5% povidone iodine + 4 volumes of 0.9% sodium chloride or sterile water'; silver sulfadiazine 'in a uniform layer of 3-5 mm to all burned areas (except eyelids and lips)'; 'Routinely: every 48 hours.' 'Daily in the event of superinfection or in certain areas (e.g. perineum).'; 'to children 2 months and over and adults' (dressing technique); 'Not to be applied to children under 2 months.' (local infection section). The page does not mention pregnancy or other contraindications for silver sulfadiazine (asked directly). 'Last updated: August 2022' [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    }
+   ],
+   "disagreements": [],
+   "status": "Provisional",
+   "alternative_doses": [],
+   "field_notes": [
+    "Single publisher -> Provisional (drafter round 20b 2026-12-24).",
+    "No age limit, pregnancy rule or contraindication for povidone iodine is printed on the burns page (GAP). newborn_ok false is a drafter choice (nothing printed for newborns); lead/vetters decide. alternative_names: 'povidone-iodine' is a spelling variant (drafter). The H091 gap-fill line (MSF 8.4, povidone-iodine 10% perineal swab) is a different use and was not read this round."
+   ],
+   "id": "povidone_iodine_burn_cleaning",
+   "name": "povidone iodine",
+   "route": "topical (burn cleaning)",
+   "indication": "burn dressing change: cleaning the burn in clinical care (MSF), with silver sulfadiazine dressings"
+  },
+  {
+   "alternative_names": [
+    "silver sulphadiazine",
+    "SSD"
+   ],
+   "dose_mg_per_kg": null,
+   "frequency": "every 48 hours routinely; daily if superinfection or perineum (MSF)",
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0.167,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "After cleaning (see povidone_iodine_burn_cleaning), apply silver sulfadiazine 'in a uniform layer of 3-5 mm to all burned areas (except eyelids and lips)', then the dressing. Change: 'Routinely: every 48 hours.' 'Daily in the event of superinfection or in certain areas (e.g. perineum).' (MSF Burns)",
+   "duration": "for as long as burn dressings are needed (not printed as a number)",
+   "strengths": [],
+   "contraindications": [
+    "'Not to be applied to children under 2 months.' (MSF Burns, local infection section)",
+    "Not on eyelids or lips (MSF: 'except eyelids and lips')."
+   ],
+   "warnings": [
+    "Layer thickness, not a weight dose: a uniform 3-5 mm layer (MSF clinical care). (drafter round 20b, 2026-12-24)",
+    "Pregnancy and other contraindications: not printed on the MSF burns page (asked directly; GAP). (drafter round 20b, 2026-12-24)"
+   ],
+   "seek_help": [
+    "Severe burn criteria (see ringer_lactate_burns warnings, MSF): specialist care."
+   ],
+   "sources": [
+    {
+     "source": "MSF Clinical guidelines, 'Burns' (Last updated: August 2022), dressing / local treatment. Read by drafter round 20b (1 fetch)",
+     "url": "https://medicalguidelines.msf.org/viewport/CG/english/burns-18482397.html",
+     "quote": "'1 volume of 7.5% povidone iodine + 4 volumes of 0.9% sodium chloride or sterile water'; silver sulfadiazine 'in a uniform layer of 3-5 mm to all burned areas (except eyelids and lips)'; 'Routinely: every 48 hours.' 'Daily in the event of superinfection or in certain areas (e.g. perineum).'; 'to children 2 months and over and adults' (dressing technique); 'Not to be applied to children under 2 months.' (local infection section). The page does not mention pregnancy or other contraindications for silver sulfadiazine (asked directly). 'Last updated: August 2022' [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    }
+   ],
+   "disagreements": [],
+   "status": "Provisional",
+   "alternative_doses": [],
+   "field_notes": [
+    "Single publisher -> Provisional (drafter round 20b 2026-12-24).",
+    "min_age_years 0.167 = 2 months written as years (drafter arithmetic of the printed '2 months'). Not a chosen number; a design of experiment would not help.",
+    "Lead for vetters, NOT re-opened in round 20b: card H063 records that the IFRC 2020 first-aid guideline says silver sulfadiazine should not be used (first-aid context) and that Hesperian (home care) uses a thin layer. Different uses; vetters re-open IFRC/Hesperian before adding either here.",
+    "alternative_names: spelling variant and abbreviation (drafter; 'SSD' is how card H063 names it)."
+   ],
+   "id": "silver_sulfadiazine_burn",
+   "name": "silver sulfadiazine",
+   "route": "topical (skin)",
+   "indication": "burns: dressing in clinical care (MSF), children 2 months and over and adults"
+  },
+  {
+   "alternative_names": [
+    "Pitocin",
+    "Syntocinon",
+    "oxytocin injection"
+   ],
+   "dose_mg_per_kg": null,
+   "frequency": "continuous IV infusion, rate raised by 5 drops every 5 minutes (MSF twin row)",
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "Dilution (MSF 7.4): 'Dilute 5 IU in 500 ml or 10 IU in 1 litre of Ringer lactate or 0.9% sodium chloride' ('a solution of 10 milliunits per ml'). Twin row: 'Start or resume oxytocin infusion.As for labour induction, but increase more rapidly: by 5 drops every 5 minutes.' Labour induction starts 'at 5 drops/minute' (and there increases 'by 5 drops/minute every 30 minutes'). 'On average, 20 drops/minute results in satisfactory uterine contractions.' MAXIMUM: the twin row prints none; labour-induction row 'Do not exceed 60 drops/minute.'; 7.4.4 (high-risk women) 'maximum infusion rate of 30 drops/minute for 5 IU in 500 ml (i.e. 15 milli-units per minute)'. Drop size of the giving set is NOT printed (GAP): do not convert drops to ml.",
+   "duration": "not printed as a time; monitor 'Resumption or augmentation of contractions, uterine relaxation.Foetal heart rate.' (MSF twin row)",
+   "strengths": [],
+   "contraindications": [
+    "MSF 7.4 contraindications: 'Obvious foeto-pelvic disproportion, including malpresentation (brow, transverse, etc.).' 'Complete placenta praevia.' 'Spontaneous uterine hypertony.' 'Foetal distress.' 'Two or more prior caesarean sections.' 'Prior classical caesarean section (vertical uterine incision).' 'Absence of indication.'",
+    "Before giving: 'Verify that presentation is vertical (not transverse).' (MSF twin row)",
+    "Only for a woman in labour with a second twin still to be born (writer note: MSF gives no age or use outside labour). The calculator refuses this entry unless pregnant=True."
+   ],
+   "warnings": [
+    "Units are IU (and milliunits), not mg.",
+    "STOP the infusion for foetal distress, 'uterine hyperkinesia (more than 5 contractions in 10 minutes)' or uterine hypertony (MSF 7.4; the stop sentence was returned partly as paraphrase - vetters re-open). (drafter round 20b, 2026-12-24)",
+    "Two different printed maxima (different uses, neither is the twin row's): 60 drops/minute (labour induction) and 30 drops/minute for 5 IU in 500 ml (high-risk women, 7.4.4). Which women MSF counts as high-risk was not read (GAP). (drafter round 20b, 2026-12-24)",
+    "Different use from oxytocin_pph_prevention / oxytocin_pph_treatment (bleeding after birth). MSF PPH prevention row: 'Verify that there is no second twin.' (drafter round 20b, 2026-12-24)"
+   ],
+   "seek_help": [
+    "A second twin that does not come is an emergency for a skilled birth attendant (writer note; MSF ONC is written for skilled staff). See card H474."
+   ],
+   "sources": [
+    {
+     "source": "MSF Essential obstetric and newborn care, '7.4 The use of oxytocin during labour' (no 'last updated' date; footer © Médecins Sans Frontières 2026). Read by drafter round 20b in 2 fetches with different prompts; the dilution, start, twin-row and contraindication wording matched",
+     "url": "https://medicalguidelines.msf.org/en/viewport/ONC/english/7-4-the-use-of-oxytocin-during-labour-51417519.html",
+     "quote": "Dilution: 'Dilute 5 IU in 500 ml or 10 IU in 1 litre of Ringer lactate or 0.9% sodium chloride' ('a solution of 10 milliunits per ml'). Labour induction: 'Start at 5 drops/minute, then increase by 5 drops/minute every 30 minutes.'; 'On average, 20 drops/minute results in satisfactory uterine contractions.'; 'Do not exceed 60 drops/minute.' 7.4.4 (high-risk women): 'maximum infusion rate of 30 drops/minute for 5 IU in 500 ml (i.e. 15 milli-units per minute)'. Twin row - Indication: 'No contractions 15 minutes after the birth of first twin'; Before administration: 'Verify that presentation is vertical (not transverse).'; Technique: 'Start or resume oxytocin infusion.As for labour induction, but increase more rapidly: by 5 drops every 5 minutes.'; Monitoring: 'Resumption or augmentation of contractions, uterine relaxation.Foetal heart rate.' This row has no maximum rate (asked directly). Stop: 'uterine hyperkinesia (more than 5 contractions in 10 minutes)' (rest of the stop sentence paraphrase: stop for foetal distress, hyperkinesia or hypertony). Drop factor of the infusion set: not printed (asked directly). Contraindications: 'Obvious foeto-pelvic disproportion, including malpresentation (brow, transverse, etc.).' 'Complete placenta praevia.' 'Spontaneous uterine hypertony.' 'Foetal distress.' 'Two or more prior caesarean sections.' 'Prior classical caesarean section (vertical uterine incision).' 'Absence of indication.' PPH prevention row: 'Verify that there is no second twin.' No 'last updated' date (footer © 2026) [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    }
+   ],
+   "disagreements": [
+    "Maximum rate (different uses): MSF 7.4 labour induction 'Do not exceed 60 drops/minute'; MSF 7.4.4 high-risk women 30 drops/minute for 5 IU in 500 ml (15 milli-units per minute); the twin row prints no maximum. All kept; the 30 drops/minute figure is the lower (stricter) one but is printed for a different group, so it is not ranked as main."
+   ],
+   "status": "Provisional",
+   "alternative_doses": [],
+   "field_notes": [
+    "Single publisher -> Provisional (drafter round 20b 2026-12-24).",
+    "MSF ONC 7.4 read in 2 fetches (different prompts); wording matched. No drop factor printed: the drops/minute figures assume the giving set MSF uses (not printed; GAP) - drafter warning only.",
+    "newborn_ok false and pregnancy_only true as on the live oxytocin entries. No 'last updated' date."
+   ],
+   "id": "oxytocin_labour_second_twin",
+   "name": "oxytocin",
+   "route": "IV infusion",
+   "indication": "second twin: no contractions 15 minutes after the birth of the first twin (MSF), labour",
+   "pregnancy_only": true
+  },
+  {
+   "alternative_names": [
+    "cephalexin",
+    "Keflex"
+   ],
+   "dose_mg_per_kg": null,
+   "frequency": "daily (as printed; number of doses a day not printed)",
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 12,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "Cefalexin 250 to 500 mg by mouth daily. 'cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily' 'for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum' (Merck Professional).",
+   "duration": "remainder of pregnancy and until 4 to 6 weeks postpartum (Merck)",
+   "strengths": [],
+   "contraindications": [
+    "Allergy to cephalosporins; caution in penicillin allergy (writer adaptation: standard class rule, not read on the opened page). [copied from live cefalexin_cystitis_pregnancy - drafter round 20b]"
+   ],
+   "warnings": [
+    "Merck prints 'daily' only: how many doses a day is NOT printed (GAP); this entry gives no per-dose split. (drafter round 20b, 2026-12-24)",
+    "Starts after the pyelonephritis course (Merck: 'to complete a 14-day course'; see the pyelonephritis entries). (drafter round 20b, 2026-12-24)",
+    "Continues AFTER the birth (to 4-6 weeks postpartum): this entry is not pregnancy_only, so the calculator still answers after the birth; it is for this use only (drafter choice, lead decides). (drafter round 20b, 2026-12-24)",
+    "inference (drafter round 20b, from Merck's two facts: nitrofurantoin is 'contraindicated in pregnant patients at term' and the suppression continues to 4-6 weeks postpartum): near term and around the birth, cefalexin is the printed choice that remains. No new number."
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "Merck Manual Professional Version, 'Urinary Tract Infection in Pregnancy' (Full Review Jul 2024, last updated Jul 2026). Read by drafter round 20b (1 fetch). Tier 1 as used on card H467",
+     "url": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/urinary-tract-infection-in-pregnancy",
+     "quote": "Pyelonephritis: 'treated initially with intravenous antibiotics'; 'With clinical improvement, patients may be discharged and given oral antibiotics' 'to complete a 14-day course'. Suppressive therapy: 'cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily' 'for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum'. Nitrofurantoin: 'contraindicated in pregnant patients at term' 'when the onset of labor is imminent because hemolytic anemia in the neonate is possible'. 'Full Review: Jul 2024' 'Last updated: Jul 2026'; author Jessian L. Muñoz, MD, PhD, MPH, Baylor College of Medicine [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    }
+   ],
+   "disagreements": [],
+   "status": "Provisional",
+   "alternative_doses": [],
+   "field_notes": [
+    "Single publisher -> Provisional (drafter round 20b 2026-12-24).",
+    "min_age_years 12 copied from live cefalexin_cystitis_pregnancy (library convention for pregnancy entries; Merck prints no age) - drafter choice, not a sourced number. alternative_names and the allergy line copied from cefalexin_cystitis_pregnancy. Text only: no mg/kg; max fields null because the number of doses a day is not printed."
+   ],
+   "id": "cefalexin_pyelonephritis_suppression_pregnancy",
+   "name": "Cefalexin",
+   "route": "oral",
+   "indication": "after kidney infection (pyelonephritis) in pregnancy: suppressive therapy to 4-6 weeks after birth (Merck), cefalexin"
+  },
+  {
+   "alternative_names": [
+    "Macrobid",
+    "Macrodantin"
+   ],
+   "dose_mg_per_kg": null,
+   "frequency": "daily (as printed; number of doses a day not printed)",
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 12,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "Nitrofurantoin 100 mg by mouth daily. 'cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily' 'for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum' (Merck Professional).",
+   "duration": "remainder of pregnancy and until 4 to 6 weeks postpartum (Merck), but NOT at term (see contraindications)",
+   "strengths": [],
+   "contraindications": [
+    "Merck: nitrofurantoin is 'contraindicated in pregnant patients at term' 'when the onset of labor is imminent because hemolytic anemia in the neonate is possible'."
+   ],
+   "warnings": [
+    "Merck prints 'daily' only: how many doses a day is NOT printed (GAP); this entry gives no per-dose split. (drafter round 20b, 2026-12-24)",
+    "Starts after the pyelonephritis course (Merck: 'to complete a 14-day course'; see the pyelonephritis entries). (drafter round 20b, 2026-12-24)",
+    "Continues AFTER the birth (to 4-6 weeks postpartum): this entry is not pregnancy_only, so the calculator still answers after the birth; it is for this use only (drafter choice, lead decides). (drafter round 20b, 2026-12-24)",
+    "inference (drafter round 20b, from the two Merck facts above): switch to the cefalexin option before term. No new number."
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "Merck Manual Professional Version, 'Urinary Tract Infection in Pregnancy' (Full Review Jul 2024, last updated Jul 2026). Read by drafter round 20b (1 fetch). Tier 1 as used on card H467",
+     "url": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/urinary-tract-infection-in-pregnancy",
+     "quote": "Pyelonephritis: 'treated initially with intravenous antibiotics'; 'With clinical improvement, patients may be discharged and given oral antibiotics' 'to complete a 14-day course'. Suppressive therapy: 'cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily' 'for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum'. Nitrofurantoin: 'contraindicated in pregnant patients at term' 'when the onset of labor is imminent because hemolytic anemia in the neonate is possible'. 'Full Review: Jul 2024' 'Last updated: Jul 2026'; author Jessian L. Muñoz, MD, PhD, MPH, Baylor College of Medicine [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    }
+   ],
+   "disagreements": [],
+   "status": "Provisional",
+   "alternative_doses": [],
+   "field_notes": [
+    "Single publisher -> Provisional (drafter round 20b 2026-12-24).",
+    "min_age_years 12: drafter choice copied from the cefalexin pregnancy entry (Merck prints no age). Breastfeeding after the birth: not read (GAP). alternative_names copied from nitrofurantoin_cystitis_adult."
+   ],
+   "id": "nitrofurantoin_pyelonephritis_suppression_pregnancy",
+   "name": "Nitrofurantoin",
+   "route": "oral",
+   "indication": "after kidney infection (pyelonephritis) in pregnancy: suppressive therapy to 4-6 weeks after birth (Merck), nitrofurantoin"
+  },
+  {
+   "alternative_names": [
+    "VariZIG",
+    "VZIG",
+    "chickenpox immune globulin"
+   ],
+   "dose_mg_per_kg": null,
+   "frequency": "once (as printed: 'The recommended dose')",
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "'The recommended dose is 125 IU/10 kg of body weight, up to a maximum of 625 IU (five vials).' Give intramuscularly 'as directed by the manufacturer', 'as soon as possible after exposure to varicella-zoster virus and within 10 days.' (CDC MMWR 2013). Text only: the calculator does not work out the IU for a weight.",
+   "duration": "single dose",
+   "strengths": [],
+   "contraindications": [
+    "For a pregnant woman 'without evidence of immunity' (CDC); evidence of immunity is not defined on the quoted lines (GAP)."
+   ],
+   "warnings": [
+    "Units are IU, not mg. Maximum 625 IU (five vials) (CDC). (drafter round 20b, 2026-12-24)",
+    "Time window: 'as soon as possible' and 'within 10 days' of exposure (CDC). (drafter round 20b, 2026-12-24)",
+    "CDC's minimum dose line ('62.5 IU (0.5 vial) for patients weighing ≤2.0 kg') is for small infants, not for pregnant women; kept here as printed. (drafter round 20b, 2026-12-24)"
+   ],
+   "seek_help": [
+    "Chickenpox contact in pregnancy without known immunity: get the product from a clinic as soon as possible; it is not a home-stock medicine (writer note)."
+   ],
+   "sources": [
+    {
+     "source": "CDC MMWR, 'Updated Recommendations for Use of VariZIG — United States, 2013' (MMWR 62(28):574, 19 July 2013). Read by drafter round 20b (1 fetch)",
+     "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6228a4.htm",
+     "quote": "'The recommended dose is 125 IU/10 kg of body weight, up to a maximum of 625 IU (five vials).' 'The minimum dose is 62.5 IU (0.5 vial) for patients weighing ≤2.0 kg.' 'should be administered intramuscularly as directed by the manufacturer.' 'as soon as possible after exposure to varicella-zoster virus and within 10 days.' Eligible groups include 'Pregnant women without evidence of immunity.' Title: 'Updated Recommendations for Use of VariZIG — United States, 2013.' (MMWR Vol. 62, No. 28, p. 574; 2013-07-19) [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    }
+   ],
+   "disagreements": [],
+   "status": "Provisional",
+   "alternative_doses": [],
+   "field_notes": [
+    "Single publisher -> Provisional (drafter round 20b 2026-12-24).",
+    "CDC MMWR 2013 (older guidance). Mayo Clinic FAQ on card H467 gives a time window (not re-opened this round). alternative_names: 'VariZIG' is printed by CDC; 'VZIG' and 'chickenpox immune globulin' are drafter knowledge.",
+    "Other CDC-eligible groups (immunocompromised people, certain newborns and premature infants) are not covered by this entry (different uses)."
+   ],
+   "id": "varicella_zoster_immune_globulin_pregnancy",
+   "name": "varicella zoster immune globulin",
+   "route": "IM",
+   "indication": "chickenpox exposure in a pregnant woman without evidence of immunity: post-exposure prevention (CDC)",
+   "pregnancy_only": true
+  },
+  {
+   "alternative_names": [
+    "penicillin G",
+    "crystalline penicillin"
+   ],
+   "dose_mg_per_kg": null,
+   "frequency": "once",
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 18,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "WHO 'ADULT' (18 and over here): Penicillin G 'IV 8-12 million IU once.', with metronidazole (metronidazole_wound_prophylaxis_adult); 'given once (more than once if the surgical procedure is > 6 hours)'.",
+   "duration": "single dose (more than once if the surgical procedure is over 6 hours)",
+   "strengths": [],
+   "contraindications": [
+    "Penicillin allergy: WHO 'In case of known allergy to penicillin use erythromycin.' - no erythromycin dose printed (GAP)."
+   ],
+   "warnings": [
+    "Units are IU (million IU), not mg. (drafter round 20b, 2026-12-24)",
+    "WHO: 'Antibiotic prophylaxis is indicated in situations or wounds at high risk to become infected such as:' contaminated or penetrating wounds, abdominal trauma, compound fractures, lacerations over 5 cm, devitalized tissue, hand or foot (list returned as paraphrase - vetters re-open). (drafter round 20b, 2026-12-24)"
+   ],
+   "seek_help": [
+    "Wound already infected (pus, spreading redness, fever): treatment, not prophylaxis - see benzylpenicillin_wound_infection_adult and card H061."
+   ],
+   "sources": [
+    {
+     "source": "WHO (Department of Violence and Injury Prevention and Disability / Essential Health Technologies), 'Prevention and management of wound infection', Protocol 3 (antibiotic prophylaxis and treatment), p. 3; undated. Read by drafter round 20b in 2 fetches; treatment lines matched in both; prophylaxis lines read in 1",
+     "url": "https://www.who.int/docs/default-source/documents/publications/prevention-and-management-of-wound-infection.pdf",
+     "quote": "Protocol 3, p. 3. 'Antibiotic prophylaxis is indicated in situations or wounds at high risk to become infected such as:' (list returned as paraphrase: contaminated wounds, penetrating wounds, abdominal trauma, compound fractures, lacerations greater than 5 cm, wounds with devitalized tissue, high-risk sites such as hand or foot). Prophylaxis: Penicillin G adult 'IV 8-12 million IU once.'; child 'IV 200,000 IU/kg once.'; metronidazole adult 'IV 1,500 mg once (infused over 30 min).'; child 'IV 20 mg/kg once.'; 'given once (more than once if the surgical procedure is > 6 hours)'. Treatment: 'administer antibiotics via intravenous and not intramuscular route.'; 'Penicillin G and metronidazole for 5-7 days provide good coverage.'; '• Penicillin G ADULT: IV 1 - 5 MIU every 6 hours.'; 'CHILD: IV 100mg/kg daily divided doses (with higher doses in severe infections),'; 'After 2 days it is possible to use oral Penicillin: Penicillin V 2 tablets every 6 hours.'; metronidazole adult 'IV 500 mg every 8 hours (infused over 20 minutes).'; child 'CHILD: IV 7.5 mg/kg every 8 hours.'; 'In case of known allergy to penicillin use erythromycin.' (no erythromycin dose printed). Undated document [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    }
+   ],
+   "disagreements": [],
+   "status": "Provisional",
+   "alternative_doses": [],
+   "field_notes": [
+    "Single publisher -> Provisional (drafter round 20b 2026-12-24).",
+    "Age bands: WHO prints only 'ADULT' and 'CHILD' with no ages. Child 1 month to 17 years and adult 18 and over are copied from the live benzylpenicillin_leptospirosis entries (drafter choice, not a sourced number; a design of experiment would not help - lead/vetters decide). Newborns refused (WHO names none)."
+   ],
+   "id": "benzylpenicillin_wound_prophylaxis_adult",
+   "name": "Benzylpenicillin",
+   "route": "IV",
+   "indication": "wound at high risk of infection, antibiotic prophylaxis IV once (WHO Protocol 3): adult",
+   "doses_per_day": [
+    1,
+    1
+   ]
+  },
+  {
+   "alternative_names": [
+    "penicillin G",
+    "crystalline penicillin"
+   ],
+   "dose_mg_per_kg": null,
+   "frequency": "once",
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0.083,
+   "max_age_years": 17.99,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "WHO 'CHILD' (1 month to 17 years here): Penicillin G 'IV 200,000 IU/kg once.', with metronidazole (metronidazole_wound_prophylaxis_child); 'given once (more than once if the surgical procedure is > 6 hours)'. WHO prints no child maximum; the adult figure is 8-12 million IU. Text only: the calculator does not work out IU.",
+   "duration": "single dose (more than once if the surgical procedure is over 6 hours)",
+   "strengths": [],
+   "contraindications": [
+    "Penicillin allergy: WHO 'In case of known allergy to penicillin use erythromycin.' - no erythromycin dose printed (GAP)."
+   ],
+   "warnings": [
+    "Units are IU per kg, not mg. (drafter round 20b, 2026-12-24)",
+    "WHO: 'Antibiotic prophylaxis is indicated in situations or wounds at high risk to become infected such as:' contaminated or penetrating wounds, abdominal trauma, compound fractures, lacerations over 5 cm, devitalized tissue, hand or foot (list returned as paraphrase - vetters re-open). (drafter round 20b, 2026-12-24)",
+    "No child maximum is printed; for a heavy older child the per-kg figure can come to more than the adult 8-12 million IU (comparison only, no number written) - get help. (drafter round 20b, 2026-12-24)"
+   ],
+   "seek_help": [
+    "Wound already infected: treatment, not prophylaxis - the WHO child penicillin treatment line is NOT in this table (unit unclear on the page, see field notes of benzylpenicillin_wound_infection_adult)."
+   ],
+   "sources": [
+    {
+     "source": "WHO (Department of Violence and Injury Prevention and Disability / Essential Health Technologies), 'Prevention and management of wound infection', Protocol 3 (antibiotic prophylaxis and treatment), p. 3; undated. Read by drafter round 20b in 2 fetches; treatment lines matched in both; prophylaxis lines read in 1",
+     "url": "https://www.who.int/docs/default-source/documents/publications/prevention-and-management-of-wound-infection.pdf",
+     "quote": "Protocol 3, p. 3. 'Antibiotic prophylaxis is indicated in situations or wounds at high risk to become infected such as:' (list returned as paraphrase: contaminated wounds, penetrating wounds, abdominal trauma, compound fractures, lacerations greater than 5 cm, wounds with devitalized tissue, high-risk sites such as hand or foot). Prophylaxis: Penicillin G adult 'IV 8-12 million IU once.'; child 'IV 200,000 IU/kg once.'; metronidazole adult 'IV 1,500 mg once (infused over 30 min).'; child 'IV 20 mg/kg once.'; 'given once (more than once if the surgical procedure is > 6 hours)'. Treatment: 'administer antibiotics via intravenous and not intramuscular route.'; 'Penicillin G and metronidazole for 5-7 days provide good coverage.'; '• Penicillin G ADULT: IV 1 - 5 MIU every 6 hours.'; 'CHILD: IV 100mg/kg daily divided doses (with higher doses in severe infections),'; 'After 2 days it is possible to use oral Penicillin: Penicillin V 2 tablets every 6 hours.'; metronidazole adult 'IV 500 mg every 8 hours (infused over 20 minutes).'; child 'CHILD: IV 7.5 mg/kg every 8 hours.'; 'In case of known allergy to penicillin use erythromycin.' (no erythromycin dose printed). Undated document [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    }
+   ],
+   "disagreements": [],
+   "status": "Provisional",
+   "alternative_doses": [],
+   "field_notes": [
+    "Single publisher -> Provisional (drafter round 20b 2026-12-24).",
+    "Age bands: WHO prints only 'ADULT' and 'CHILD' with no ages. Child 1 month to 17 years and adult 18 and over are copied from the live benzylpenicillin_leptospirosis entries (drafter choice, not a sourced number; a design of experiment would not help - lead/vetters decide). Newborns refused (WHO names none)."
+   ],
+   "id": "benzylpenicillin_wound_prophylaxis_child",
+   "name": "Benzylpenicillin",
+   "route": "IV",
+   "indication": "wound at high risk of infection, antibiotic prophylaxis IV once (WHO Protocol 3): child",
+   "doses_per_day": [
+    1,
+    1
+   ]
+  },
+  {
+   "alternative_names": [
+    "Flagyl"
+   ],
+   "dose_mg_per_kg": null,
+   "frequency": "once",
+   "max_single_dose_mg": 1500,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 18,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 1500,
+   "adult_dose": null,
+   "fixed_dose": "WHO 'ADULT' (18 and over here): metronidazole 'IV 1,500 mg once (infused over 30 min).', with penicillin G (benzylpenicillin_wound_prophylaxis_adult).",
+   "duration": "single dose (more than once if the surgical procedure is over 6 hours)",
+   "strengths": [],
+   "contraindications": [],
+   "warnings": [
+    "Infuse over 30 minutes (WHO). (drafter round 20b, 2026-12-24)",
+    "WHO: 'Antibiotic prophylaxis is indicated in situations or wounds at high risk to become infected such as:' contaminated or penetrating wounds, abdominal trauma, compound fractures, lacerations over 5 cm, devitalized tissue, hand or foot (list returned as paraphrase - vetters re-open). (drafter round 20b, 2026-12-24)"
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "WHO (Department of Violence and Injury Prevention and Disability / Essential Health Technologies), 'Prevention and management of wound infection', Protocol 3 (antibiotic prophylaxis and treatment), p. 3; undated. Read by drafter round 20b in 2 fetches; treatment lines matched in both; prophylaxis lines read in 1",
+     "url": "https://www.who.int/docs/default-source/documents/publications/prevention-and-management-of-wound-infection.pdf",
+     "quote": "Protocol 3, p. 3. 'Antibiotic prophylaxis is indicated in situations or wounds at high risk to become infected such as:' (list returned as paraphrase: contaminated wounds, penetrating wounds, abdominal trauma, compound fractures, lacerations greater than 5 cm, wounds with devitalized tissue, high-risk sites such as hand or foot). Prophylaxis: Penicillin G adult 'IV 8-12 million IU once.'; child 'IV 200,000 IU/kg once.'; metronidazole adult 'IV 1,500 mg once (infused over 30 min).'; child 'IV 20 mg/kg once.'; 'given once (more than once if the surgical procedure is > 6 hours)'. Treatment: 'administer antibiotics via intravenous and not intramuscular route.'; 'Penicillin G and metronidazole for 5-7 days provide good coverage.'; '• Penicillin G ADULT: IV 1 - 5 MIU every 6 hours.'; 'CHILD: IV 100mg/kg daily divided doses (with higher doses in severe infections),'; 'After 2 days it is possible to use oral Penicillin: Penicillin V 2 tablets every 6 hours.'; metronidazole adult 'IV 500 mg every 8 hours (infused over 20 minutes).'; child 'CHILD: IV 7.5 mg/kg every 8 hours.'; 'In case of known allergy to penicillin use erythromycin.' (no erythromycin dose printed). Undated document [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    }
+   ],
+   "disagreements": [],
+   "status": "Provisional",
+   "alternative_doses": [],
+   "field_notes": [
+    "Single publisher -> Provisional (drafter round 20b 2026-12-24).",
+    "Age bands: WHO prints only 'ADULT' and 'CHILD' with no ages. Child 1 month to 17 years and adult 18 and over are copied from the live benzylpenicillin_leptospirosis entries (drafter choice, not a sourced number; a design of experiment would not help - lead/vetters decide). Newborns refused (WHO names none).",
+    "alternative_names copied from metronidazole_anaerobic."
+   ],
+   "id": "metronidazole_wound_prophylaxis_adult",
+   "name": "Metronidazole",
+   "route": "IV",
+   "indication": "wound at high risk of infection, antibiotic prophylaxis IV once (WHO Protocol 3): adult",
+   "doses_per_day": [
+    1,
+    1
+   ]
+  },
+  {
+   "alternative_names": [
+    "Flagyl"
+   ],
+   "dose_mg_per_kg": [
+    20,
+    20
+   ],
+   "frequency": "once",
+   "max_single_dose_mg": 1500,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0.083,
+   "max_age_years": 17.99,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": null,
+   "duration": "single dose (more than once if the surgical procedure is over 6 hours)",
+   "strengths": [],
+   "contraindications": [],
+   "warnings": [
+    "WHO 'CHILD': 'IV 20 mg/kg once.', with penicillin G (benzylpenicillin_wound_prophylaxis_child). (drafter round 20b, 2026-12-24)",
+    "WHO: 'Antibiotic prophylaxis is indicated in situations or wounds at high risk to become infected such as:' contaminated or penetrating wounds, abdominal trauma, compound fractures, lacerations over 5 cm, devitalized tissue, hand or foot (list returned as paraphrase - vetters re-open). (drafter round 20b, 2026-12-24)"
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "WHO (Department of Violence and Injury Prevention and Disability / Essential Health Technologies), 'Prevention and management of wound infection', Protocol 3 (antibiotic prophylaxis and treatment), p. 3; undated. Read by drafter round 20b in 2 fetches; treatment lines matched in both; prophylaxis lines read in 1",
+     "url": "https://www.who.int/docs/default-source/documents/publications/prevention-and-management-of-wound-infection.pdf",
+     "quote": "Protocol 3, p. 3. 'Antibiotic prophylaxis is indicated in situations or wounds at high risk to become infected such as:' (list returned as paraphrase: contaminated wounds, penetrating wounds, abdominal trauma, compound fractures, lacerations greater than 5 cm, wounds with devitalized tissue, high-risk sites such as hand or foot). Prophylaxis: Penicillin G adult 'IV 8-12 million IU once.'; child 'IV 200,000 IU/kg once.'; metronidazole adult 'IV 1,500 mg once (infused over 30 min).'; child 'IV 20 mg/kg once.'; 'given once (more than once if the surgical procedure is > 6 hours)'. Treatment: 'administer antibiotics via intravenous and not intramuscular route.'; 'Penicillin G and metronidazole for 5-7 days provide good coverage.'; '• Penicillin G ADULT: IV 1 - 5 MIU every 6 hours.'; 'CHILD: IV 100mg/kg daily divided doses (with higher doses in severe infections),'; 'After 2 days it is possible to use oral Penicillin: Penicillin V 2 tablets every 6 hours.'; metronidazole adult 'IV 500 mg every 8 hours (infused over 20 minutes).'; child 'CHILD: IV 7.5 mg/kg every 8 hours.'; 'In case of known allergy to penicillin use erythromycin.' (no erythromycin dose printed). Undated document [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    }
+   ],
+   "disagreements": [],
+   "status": "Provisional",
+   "alternative_doses": [],
+   "field_notes": [
+    "Single publisher -> Provisional (drafter round 20b 2026-12-24).",
+    "Age bands: WHO prints only 'ADULT' and 'CHILD' with no ages. Child 1 month to 17 years and adult 18 and over are copied from the live benzylpenicillin_leptospirosis entries (drafter choice, not a sourced number; a design of experiment would not help - lead/vetters decide). Newborns refused (WHO names none).",
+    "max_single_dose_mg 1500 = WHO's printed ADULT prophylaxis dose used as a cap for children (drafter choice, not printed as a child maximum; lead/vetters decide)."
+   ],
+   "id": "metronidazole_wound_prophylaxis_child",
+   "name": "Metronidazole",
+   "route": "IV",
+   "indication": "wound at high risk of infection, antibiotic prophylaxis IV once (WHO Protocol 3): child",
+   "doses_per_day": [
+    1,
+    1
+   ]
+  },
+  {
+   "alternative_names": [
+    "penicillin G",
+    "crystalline penicillin"
+   ],
+   "dose_mg_per_kg": null,
+   "frequency": "every 6 hours",
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 18,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": "WHO 'ADULT' (18 and over here): 'Penicillin G ADULT: IV 1 - 5 MIU every 6 hours.' with metronidazole (metronidazole_wound_infection_adult); 'Penicillin G and metronidazole for 5-7 days provide good coverage.' 'After 2 days it is possible to use oral Penicillin: Penicillin V 2 tablets every 6 hours.' (tablet strength NOT printed - GAP).",
+   "duration": "5-7 days (with metronidazole) (WHO)",
+   "strengths": [],
+   "contraindications": [
+    "Penicillin allergy: WHO 'In case of known allergy to penicillin use erythromycin.' - no erythromycin dose printed (GAP)."
+   ],
+   "warnings": [
+    "Units are MIU (million IU), not mg. (drafter round 20b, 2026-12-24)",
+    "WHO: 'administer antibiotics via intravenous and not intramuscular route.' (drafter round 20b, 2026-12-24)",
+    "Oral switch after 2 days: 'Penicillin V 2 tablets every 6 hours' - the tablet strength is not printed, so no mg is written here (GAP). (drafter round 20b, 2026-12-24)"
+   ],
+   "seek_help": [
+    "Spreading infection, fever, or a wound that smells or turns black: see card H061 and get help."
+   ],
+   "sources": [
+    {
+     "source": "WHO (Department of Violence and Injury Prevention and Disability / Essential Health Technologies), 'Prevention and management of wound infection', Protocol 3 (antibiotic prophylaxis and treatment), p. 3; undated. Read by drafter round 20b in 2 fetches; treatment lines matched in both; prophylaxis lines read in 1",
+     "url": "https://www.who.int/docs/default-source/documents/publications/prevention-and-management-of-wound-infection.pdf",
+     "quote": "Protocol 3, p. 3. 'Antibiotic prophylaxis is indicated in situations or wounds at high risk to become infected such as:' (list returned as paraphrase: contaminated wounds, penetrating wounds, abdominal trauma, compound fractures, lacerations greater than 5 cm, wounds with devitalized tissue, high-risk sites such as hand or foot). Prophylaxis: Penicillin G adult 'IV 8-12 million IU once.'; child 'IV 200,000 IU/kg once.'; metronidazole adult 'IV 1,500 mg once (infused over 30 min).'; child 'IV 20 mg/kg once.'; 'given once (more than once if the surgical procedure is > 6 hours)'. Treatment: 'administer antibiotics via intravenous and not intramuscular route.'; 'Penicillin G and metronidazole for 5-7 days provide good coverage.'; '• Penicillin G ADULT: IV 1 - 5 MIU every 6 hours.'; 'CHILD: IV 100mg/kg daily divided doses (with higher doses in severe infections),'; 'After 2 days it is possible to use oral Penicillin: Penicillin V 2 tablets every 6 hours.'; metronidazole adult 'IV 500 mg every 8 hours (infused over 20 minutes).'; child 'CHILD: IV 7.5 mg/kg every 8 hours.'; 'In case of known allergy to penicillin use erythromycin.' (no erythromycin dose printed). Undated document [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    }
+   ],
+   "disagreements": [],
+   "status": "Provisional",
+   "alternative_doses": [],
+   "field_notes": [
+    "Single publisher -> Provisional (drafter round 20b 2026-12-24).",
+    "Age bands: WHO prints only 'ADULT' and 'CHILD' with no ages. Child 1 month to 17 years and adult 18 and over are copied from the live benzylpenicillin_leptospirosis entries (drafter choice, not a sourced number; a design of experiment would not help - lead/vetters decide). Newborns refused (WHO names none).",
+    "DROPPED (not drafted): WHO child penicillin G treatment 'CHILD: IV 100mg/kg daily divided doses (with higher doses in severe infections),' - the page prints mg/kg for penicillin G while its other penicillin lines are in IU, and does not say how many divided doses; asked directly, the page does not explain the unit. Kept out of the table (GAP) until a second source settles it."
+   ],
+   "id": "benzylpenicillin_wound_infection_adult",
+   "name": "Benzylpenicillin",
+   "route": "IV",
+   "indication": "wound infection, antibiotic treatment IV (WHO Protocol 3): adult",
+   "doses_per_day": [
+    4,
+    4
+   ]
+  },
+  {
+   "alternative_names": [
+    "Flagyl"
+   ],
+   "dose_mg_per_kg": null,
+   "frequency": "every 8 hours",
+   "max_single_dose_mg": 500,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 18,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": 500,
+   "adult_dose": null,
+   "fixed_dose": "WHO 'ADULT' (18 and over here): metronidazole 'IV 500 mg every 8 hours (infused over 20 minutes).' with penicillin G; 'Penicillin G and metronidazole for 5-7 days provide good coverage.'",
+   "duration": "5-7 days (with penicillin G) (WHO)",
+   "strengths": [],
+   "contraindications": [],
+   "warnings": [
+    "Infuse over 20 minutes (WHO). (drafter round 20b, 2026-12-24)",
+    "WHO: 'administer antibiotics via intravenous and not intramuscular route.' (drafter round 20b, 2026-12-24)"
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "WHO (Department of Violence and Injury Prevention and Disability / Essential Health Technologies), 'Prevention and management of wound infection', Protocol 3 (antibiotic prophylaxis and treatment), p. 3; undated. Read by drafter round 20b in 2 fetches; treatment lines matched in both; prophylaxis lines read in 1",
+     "url": "https://www.who.int/docs/default-source/documents/publications/prevention-and-management-of-wound-infection.pdf",
+     "quote": "Protocol 3, p. 3. 'Antibiotic prophylaxis is indicated in situations or wounds at high risk to become infected such as:' (list returned as paraphrase: contaminated wounds, penetrating wounds, abdominal trauma, compound fractures, lacerations greater than 5 cm, wounds with devitalized tissue, high-risk sites such as hand or foot). Prophylaxis: Penicillin G adult 'IV 8-12 million IU once.'; child 'IV 200,000 IU/kg once.'; metronidazole adult 'IV 1,500 mg once (infused over 30 min).'; child 'IV 20 mg/kg once.'; 'given once (more than once if the surgical procedure is > 6 hours)'. Treatment: 'administer antibiotics via intravenous and not intramuscular route.'; 'Penicillin G and metronidazole for 5-7 days provide good coverage.'; '• Penicillin G ADULT: IV 1 - 5 MIU every 6 hours.'; 'CHILD: IV 100mg/kg daily divided doses (with higher doses in severe infections),'; 'After 2 days it is possible to use oral Penicillin: Penicillin V 2 tablets every 6 hours.'; metronidazole adult 'IV 500 mg every 8 hours (infused over 20 minutes).'; child 'CHILD: IV 7.5 mg/kg every 8 hours.'; 'In case of known allergy to penicillin use erythromycin.' (no erythromycin dose printed). Undated document [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    }
+   ],
+   "disagreements": [],
+   "status": "Provisional",
+   "alternative_doses": [],
+   "field_notes": [
+    "Single publisher -> Provisional (drafter round 20b 2026-12-24).",
+    "Age bands: WHO prints only 'ADULT' and 'CHILD' with no ages. Child 1 month to 17 years and adult 18 and over are copied from the live benzylpenicillin_leptospirosis entries (drafter choice, not a sourced number; a design of experiment would not help - lead/vetters decide). Newborns refused (WHO names none).",
+    "alternative_names copied from metronidazole_anaerobic."
+   ],
+   "id": "metronidazole_wound_infection_adult",
+   "name": "Metronidazole",
+   "route": "IV",
+   "indication": "wound infection, antibiotic treatment IV (WHO Protocol 3): adult",
+   "doses_per_day": [
+    3,
+    3
+   ]
+  },
+  {
+   "alternative_names": [
+    "Flagyl"
+   ],
+   "dose_mg_per_kg": [
+    7.5,
+    7.5
+   ],
+   "frequency": "every 8 hours",
+   "max_single_dose_mg": 500,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 0.083,
+   "max_age_years": 17.99,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "fixed_dose": null,
+   "duration": "5-7 days (with penicillin G) (WHO)",
+   "strengths": [],
+   "contraindications": [],
+   "warnings": [
+    "WHO: 'CHILD: IV 7.5 mg/kg every 8 hours.' (drafter round 20b, 2026-12-24)",
+    "The WHO child penicillin G treatment line is NOT in this table (unit unclear on the page; GAP): get help for the penicillin part. (drafter round 20b, 2026-12-24)"
+   ],
+   "seek_help": [],
+   "sources": [
+    {
+     "source": "WHO (Department of Violence and Injury Prevention and Disability / Essential Health Technologies), 'Prevention and management of wound infection', Protocol 3 (antibiotic prophylaxis and treatment), p. 3; undated. Read by drafter round 20b in 2 fetches; treatment lines matched in both; prophylaxis lines read in 1",
+     "url": "https://www.who.int/docs/default-source/documents/publications/prevention-and-management-of-wound-infection.pdf",
+     "quote": "Protocol 3, p. 3. 'Antibiotic prophylaxis is indicated in situations or wounds at high risk to become infected such as:' (list returned as paraphrase: contaminated wounds, penetrating wounds, abdominal trauma, compound fractures, lacerations greater than 5 cm, wounds with devitalized tissue, high-risk sites such as hand or foot). Prophylaxis: Penicillin G adult 'IV 8-12 million IU once.'; child 'IV 200,000 IU/kg once.'; metronidazole adult 'IV 1,500 mg once (infused over 30 min).'; child 'IV 20 mg/kg once.'; 'given once (more than once if the surgical procedure is > 6 hours)'. Treatment: 'administer antibiotics via intravenous and not intramuscular route.'; 'Penicillin G and metronidazole for 5-7 days provide good coverage.'; '• Penicillin G ADULT: IV 1 - 5 MIU every 6 hours.'; 'CHILD: IV 100mg/kg daily divided doses (with higher doses in severe infections),'; 'After 2 days it is possible to use oral Penicillin: Penicillin V 2 tablets every 6 hours.'; metronidazole adult 'IV 500 mg every 8 hours (infused over 20 minutes).'; child 'CHILD: IV 7.5 mg/kg every 8 hours.'; 'In case of known allergy to penicillin use erythromycin.' (no erythromycin dose printed). Undated document [fetch-tool output: the drafter asked for exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    }
+   ],
+   "disagreements": [
+    "Same mg/kg as live metronidazole_anaerobic (Medsafe 7.5 mg/kg every 8 h, oral, anaerobic infections): different route and use; not merged."
+   ],
+   "status": "Provisional",
+   "alternative_doses": [],
+   "field_notes": [
+    "Single publisher -> Provisional (drafter round 20b 2026-12-24).",
+    "Age bands: WHO prints only 'ADULT' and 'CHILD' with no ages. Child 1 month to 17 years and adult 18 and over are copied from the live benzylpenicillin_leptospirosis entries (drafter choice, not a sourced number; a design of experiment would not help - lead/vetters decide). Newborns refused (WHO names none).",
+    "max_single_dose_mg 500 = WHO's printed ADULT treatment dose used as a child cap (drafter choice; lead/vetters decide)."
+   ],
+   "id": "metronidazole_wound_infection_child",
+   "name": "Metronidazole",
+   "route": "IV",
+   "indication": "wound infection, antibiotic treatment IV (WHO Protocol 3): child",
+   "doses_per_day": [
+    3,
+    3
+   ]
+  }
+ ]
+}
