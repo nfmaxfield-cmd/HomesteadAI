@@ -250,3 +250,8 @@
 ## 2026-12-24 ~14:20 check-in
 - Round 21 vet B done (a596530): live holes found — bool age/strength read as numbers on all paths; SDK fallback path coerces pregnant "yes"/1 and weight_confirmed "true" into True. "no wound" still gives prophylaxis dose.
 - Round 21 merger running with lead rulings (merge c1/c2, d1, bool/type guard on all 4 paths, max_age_exclusive for zinc/vitamin A (+vit D/levothyroxine where pure arithmetic), EC 3 mg lead for inducers; drop a1/b1/b2; vet B chain-check test).
+
+## 2026-12-24 ~15:22 check-in
+- Round 21 MERGED (45c1190): bool/type guard all 4 paths (SDK no longer coerces pregnant/weight_confirmed), benzylpenicillin wound gate, "no wound" veto, EC inducer lead 3 mg + threw up, max_age_exclusive (zinc, vitamin A, vitamin D rickets <3 m). 555 tests, 0 dose-number changes. Oxytocin PPH min age stays null.
+- Running: post-merge independent check (POSTCHECK_21.md), incl. the 441 EC age refusals.
+- Next set round list: MED_MERGE_21.md "open for next set round".
