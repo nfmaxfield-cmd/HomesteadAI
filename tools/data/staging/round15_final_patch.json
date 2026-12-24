@@ -1,0 +1,290 @@
+{
+ "title": "Final round 15 patch (2026-12-24): drafter patch + all FIX items from med vet A (V0-V2, O1, O2) and B (M1-M3), append only, merged by staging/round15_merge.py.",
+ "how_to_apply": "Find each live entry by id. 'append': add each list item to the named list field. Round 15 has no 'set' and no 'set_items': no live value changes, nothing is removed, no new entries. WHO-PQ HR 75/150 continuation bands (TB068/TB085) added as alternatives; adult use is a labelled inference. Merge: append only; staged items corrected before merging (duration, 25to29 supersede warning, inference warning, TB085 source text); no set/set_items.",
+ "patches": [
+  {
+   "id": "hr_fdc_tb_continuation_25to29kg",
+   "append": {
+    "alternative_doses": [
+     {
+      "label": "WHO-PQ TB068/TB085 section 4.2 (patients 25 kg or over; adult use by inference): 2 tablets",
+      "when": "patients weighing 25 kg or over (WHO-PQ TB068/TB085 section 4.1; no age limit printed), continuation phase; adult use is an inference (same publisher's HRZE sheets TB090/TB070 print 'adults and children weighing more than 25 kg' with the same bands). Product-specific WHO-PQ text for prequalified HR 75/150 tablets, not WHO handbook Table A4.1; also given for age 20 and over, where the WHO child/adolescent main dose is withheld (drafter round 15)",
+      "dose_mg_per_kg": null,
+      "frequency": "once daily",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "duration": "'Treatment is normally given for a total of 4 or 6 months, depending on the regimen' (WHO-PQ TB068 and TB085 section 4.2, printed after the sentences on the 'initial, two-month intensive phase' and the continuation phase). The sheets do not say whether this total includes the intensive phase; reading it as the total for both phases is a reading, not printed (drafter round 15; relabelled vetter A round 15). Same finding, vetter B round 15 (M2): 'drafter reading: total for both phases'.",
+      "fixed_dose": "25 to under 30 kg: 2 HR 75/150 tablets once daily (isoniazid/rifampicin 150 mg/300 mg), continuation phase (WHO-PQ TB068/TB085 section 4.2, row '25 to less than 30 kg').",
+      "source_url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB068part4v2_1.pdf",
+      "quote": "WHO-PQ TB068 part 4 v2 section 4.2 (TB085 prints the same row): '25 to less than 30 kg' | '150 mg/300 mg' | '2'. 4.1: 'patients weighing 25 kg or over' [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "min_age_years": null,
+      "max_age_years": null,
+      "min_weight_kg": 25,
+      "max_weight_kg": 30,
+      "covers_outside_main": true
+     }
+    ],
+    "disagreements": [
+     "25 to under 30 kg, continuation phase (include-all, drafter round 15): WHO-PQ TB068/TB085 '25 to less than 30 kg' 2 HR 75/150 tablets (patients 25 kg or over; adult use by inference) differs from MSF/PIH Appendix 13 22-29 kg row (3 tablets, any age) by one tablet. It gives the same count as the live WHO Table 5.7 main dose (2; child/adolescent table, age-gated 19.99) and the SHINE paper row 25.0-36.9 kg (2; children's trial, unverified copy). Both kept, neither ranked (a tablet count, not a limit)."
+    ],
+    "warnings": [
+     "Adults (age 20 and over) at 25 to under 30 kg now get TWO unranked continuation doses on the calculator's first call, both marked as covering ages outside the WHO Table 5.7 main dose: MSF/PIH Appendix 13 (3 adult HR 75/150 tablets, 22-29 kg row) and WHO-PQ TB068/TB085 (2 HR 75/150 tablets, patients 25 kg or over; adult use by inference). Under 20 the WHO-PQ count equals the WHO Table 5.7 main dose (2). This supersedes the sentence 'the MSF/PIH Appendix 13 row (no age limit printed) is the only row read that is not limited to children/adolescents' in the 'Who the main dose is for' warning, the sentence 'This is the only dose read for this weight that is not limited to children/adolescents' in the age-gate warning, and 'the MSF/PIH row as the dose' in the age-20 warning; old text kept as is. Same finding, vetter B round 15 (M1): 'Also supersedes, in warnings[15], ...'; warnings[15] itself not edited (vetter A round 15 V2 wording used). (drafter round 15, 2026-12-24)",
+     "inference (adult use; lead ruling round 15): the WHO-PQ HR 75/150 bands apply to adults. Facts it rests on: (1) TB068 and TB085 section 4.1 say 'patients weighing 25 kg or over' and print no age limit ('adults', 'children', 'paediatric' do not appear in 4.1-4.2); (2) the same publisher's companion HRZE 75/150/400/275 sheets TB090 and TB070 (TB070 is Lupin, the same maker as TB068) print 'adults and children weighing more than 25 kg' with the same band edges (25, 30, 35, 65 kg) and the same counts (2, 3, 4, 5), and TB090 and TB070 both say the intensive phase is generally followed by isoniazid and rifampicin (TB070 credited, vetter A round 15 O1). Not printed on the HR sheets themselves. (drafter round 15, 2026-12-24)"
+    ],
+    "sources": [
+     {
+      "source": "WHO Prequalification (WHO-PQ), WHOPAR TB068 part 4 v2, isoniazid/rifampicin 75 mg/150 mg tablets (Lupin Ltd., Mumbai), date of revision July 2025, sections 2, 4.1 and 4.2 (read twice by drafter round 15, two fetches, different prompts; the reads agree)",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB068part4v2_1.pdf",
+      "quote": "4.2: '[TB068 trade name] is taken once daily in the following doses.' Table (weight | isoniazid/rifampicin | tablets): 'Less than 25 kg' | 'An alternative formulation should be used to supply the appropriate dose'; '25 to less than 30 kg' | '150 mg/300 mg' | '2'; '30 to less than 35 kg' | '225 mg/450 mg' | '3'; '35 to less than 65 kg' | '300 mg/600 mg' | '4'; '65 kg and over' | '375 mg/750 mg' | '5'. 4.1: 'is indicated in patients weighing 25 kg or over' for the treatment of tuberculosis due to Mycobacterium tuberculosis; 'It is also indicated for the prevention of tuberculosis in persons at risk.' 4.2: 'For the subsequent continuation phase of treatment, [TB068 trade name] is used alone'; 'Treatment is normally given for a total of 4 or 6 months, depending on the regimen.' Section 2: 'Each film-coated tablet contains 150 mg rifampicin and 75 mg isoniazid.' 'adults', 'children', 'paediatric' and 'elderly' do not appear in 4.1-4.2. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     },
+     {
+      "source": "WHO Prequalification (WHO-PQ), WHOPAR TB085 part 4 'WHO-recomm' (WHO-recommended text), isoniazid/rifampicin tablet 75mg/150mg, date of revision September 2025, manufacturer not named (deferred to WHOPAR part 1), sections 2, 4.1 and 4.2 (read twice by drafter round 15; the reads agree); fetch tool served a stored copy dated 2026-12-23; header 'WHO-recommended information for HCP'; product name a bracketed placeholder (vetter A round 15, O2)",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB085part4_WHO-recomm.pdf",
+      "quote": "4.2: '[Isoniazid/Rifampicin tablet 75mg/150mg] is taken once daily in the following doses.' Table (\"Patient's weight\" | 'Daily dose of isoniazid/rifampicin' | 'Number of ... tablets'): 'Less than 25 kg' | 'An alternative formulation should be used to supply the appropriate dose'; '25 to less than 30 kg' | '150 mg/300 mg' | '2'; '30 to less than 35 kg' | '225 mg/450 mg' | '3'; '35 to less than 65 kg' | '300 mg/600 mg' | '4'; '65 kg and over' | '375 mg/750 mg' | '5'. 4.1 (fetch-tool paraphrase): indicated for tuberculosis due to Mycobacterium tuberculosis in patients weighing 25 kg or over, and for prevention in persons at risk. 4.2 (paraphrase): for the continuation phase the tablet is used alone; treatment usually runs 4 or 6 months in total. 'adults', 'children', 'paediatric' and 'adolescent' do not appear in 4.1-4.2. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     },
+     {
+      "source": "WHO-PQ WHOPAR TB070 part 4 (Lupin Limited), HRZE 275/75/400/150 tablets, date of revision July 2022, section 4.2 (re-read once by drafter round 15). Companion HRZE sheet: cited here ONLY as fact (2) of the adult-use inference; no HR count comes from it",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB070part4.pdf",
+      "quote": "4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' '25–29.9 kg' '2 tablets once daily'; '30–34.9 kg' '3 tablets once daily'; '35–64.9 kg' '4 tablets once daily'; '65 kg and over' '5 tablets once daily'. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     },
+     {
+      "source": "WHO-PQ WHOPAR TB090 part 4, HRZE 275/75/400/150 tablets, date of revision March 2026, section 4.2 (re-read once by drafter round 15; fetch tool served a stored copy dated 2026-12-22). Companion HRZE sheet: cited here ONLY as fact (2) of the adult-use inference; no HR count comes from it",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB090part4v1.pdf",
+      "quote": "4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' '25–29.9 kg' : '2 tablets once daily'; '30–34.9 kg' : '3 tablets once daily'; '35–64.9 kg' : '4 tablets once daily'; '65 kg and over' : '5 tablets once daily'. Paraphrase: the intensive phase normally lasts 2 months and is generally followed by a continuation phase of isoniazid and rifampicin. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     }
+    ],
+    "field_notes": [
+     "Drafter round 15 2026-12-24: TB068 part 4 v2 and TB085 part 4 section 4.2 each read twice (four fetches, two prompts per sheet); all four reads gave the same five rows (band, mg, tablets), the same 'patients weighing 25 kg or over' wording and 'used alone' for the continuation phase. TB090 and TB070 section 4.2 re-read once each: same 'adults and children weighing more than 25 kg' lead-in and same rows as already live on the HRZE entries. This supersedes the 'Lead for the next round (vetter B round 14, M3)' note on this entry: the lead ruled (round 15) that the bands may be added as an alternative with adult use labelled as an inference.",
+     "Drafter round 15: WHO-PQ TB068 and TB085 entered as Tier 1 (WHO document; vetter B round 14 ruling R1). WHO-PQ (TB068, TB085, TB070, TB090) and WHO Table 5.7 count as ONE publisher (WHO) for agreement counting (R2). TB085 names no maker and may be WHO's template text for the same scheme, so the two HR sheets confirm the read, not the fact. MSF/PIH (the live main dose) differs at most bands. Status stays Provisional.",
+     "Band edges: printed on the HR sheets as '25 to less than 30 kg', '30 to less than 35 kg', '35 to less than 65 kg', '65 kg and over' and 'Less than 25 kg' (alternative formulation): no drafter choice needed. Each row is clipped to this entry's own band. A design of experiment would not help: these are printed bands.",
+     "Lead only, NOT drafted (drafter round 15): TB068/TB085 also indicate the tablet 'for the prevention of tuberculosis in persons at risk', 'taken alone once daily for 3 months' at the treatment doses. Not added as a dose here (this entry is TB treatment, continuation phase; prevention is a different use and was outside the round-15 brief). Next-round candidate for a separate HR prevention entry, two vetters.",
+     "Drafter round 15: append only; no live value edited. Status stays Provisional.",
+     "Vetter A round 15 (2026-12-24): TB068 part 4 v2 and TB085 part 4 section 4.1-4.2 re-read in two fetches each; all five rows confirmed cell for cell ('25 to less than 30 kg' '150 mg/300 mg' '2'; '30 to less than 35 kg' '225 mg/450 mg' '3'; '35 to less than 65 kg' '300 mg/600 mg' '4'; '65 kg and over' '375 mg/750 mg' '5'; 'Less than 25 kg' alternative formulation), 'patients weighing 25 kg or over', 'taken once daily', continuation phase 'used alone'. TB070/TB090 lead-in re-read once each. Ruling: TB085 is WHO-PQ recommended text (header 'WHO-recommended information for HCP'; product name a bracketed placeholder; no manufacturer named), not a second maker's leaflet; it confirms the read, not the fact. Band edges, Tier 1, one publisher and the adult-use inference accepted; status Provisional.",
+     "Vetter B round 15: no second publisher found for the HR 75/150 25/30/35/65 kg scheme (3 searches; PMC5909210 Tab2 gives no adult count; PMC7038290 T4 is an older 30–37/38–54/55–70/>70 layout, garbled read, lead only). NBK613096 and PMC5909210 Tab3 were rate-limited and not read."
+    ]
+   }
+  },
+  {
+   "id": "hr_fdc_tb_continuation_30to34kg",
+   "append": {
+    "alternative_doses": [
+     {
+      "label": "WHO-PQ TB068/TB085 section 4.2 (patients 25 kg or over; adult use by inference): 3 tablets",
+      "when": "patients weighing 25 kg or over (WHO-PQ TB068/TB085 section 4.1; no age limit printed), continuation phase; adult use is an inference (same publisher's HRZE sheets TB090/TB070 print 'adults and children weighing more than 25 kg' with the same bands). Product-specific WHO-PQ text for prequalified HR 75/150 tablets, not WHO handbook Table A4.1",
+      "dose_mg_per_kg": null,
+      "frequency": "once daily",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "duration": "'Treatment is normally given for a total of 4 or 6 months, depending on the regimen' (WHO-PQ TB068 and TB085 section 4.2, printed after the sentences on the 'initial, two-month intensive phase' and the continuation phase). The sheets do not say whether this total includes the intensive phase; reading it as the total for both phases is a reading, not printed (drafter round 15; relabelled vetter A round 15). Same finding, vetter B round 15 (M2): 'drafter reading: total for both phases'.",
+      "fixed_dose": "30 to under 35 kg: 3 HR 75/150 tablets once daily (isoniazid/rifampicin 225 mg/450 mg), continuation phase (WHO-PQ TB068/TB085 section 4.2, row '30 to less than 35 kg').",
+      "source_url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB068part4v2_1.pdf",
+      "quote": "WHO-PQ TB068 part 4 v2 section 4.2 (TB085 prints the same row): '30 to less than 35 kg' | '225 mg/450 mg' | '3'. 4.1: 'patients weighing 25 kg or over' [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "min_age_years": null,
+      "max_age_years": null,
+      "min_weight_kg": 30,
+      "max_weight_kg": 35,
+      "covers_outside_main": false
+     }
+    ],
+    "disagreements": [
+     "30 to under 35 kg, continuation phase (include-all, drafter round 15): WHO-PQ TB068/TB085 '30 to less than 35 kg' 3 HR 75/150 tablets (patients 25 kg or over; adult use by inference) differs from the live MSF/PIH main dose (2 tablets) and from the SHINE paper row 25.0-36.9 kg (2; children's trial, unverified copy); it agrees with WHO Table 5.7 (3; child/adolescent table, age-gated 19.99). Unlike Table 5.7, the WHO-PQ row has no age gate: from age 20 it shows applies True. Different uses and band layouts; all kept, neither ranked."
+    ],
+    "warnings": [
+     "From age 20 the WHO Table 5.7 alternative still shows applies False (child/adolescent table); the WHO-PQ TB068/TB085 alternative (3 tablets, no age limit printed, adult use by inference) shows applies True. The main dose (MSF/PIH, 2 tablets) is unchanged. (drafter round 15, 2026-12-24)",
+     "inference (adult use; lead ruling round 15): the WHO-PQ HR 75/150 bands apply to adults. Facts it rests on: (1) TB068 and TB085 section 4.1 say 'patients weighing 25 kg or over' and print no age limit ('adults', 'children', 'paediatric' do not appear in 4.1-4.2); (2) the same publisher's companion HRZE 75/150/400/275 sheets TB090 and TB070 (TB070 is Lupin, the same maker as TB068) print 'adults and children weighing more than 25 kg' with the same band edges (25, 30, 35, 65 kg) and the same counts (2, 3, 4, 5), and TB090 and TB070 both say the intensive phase is generally followed by isoniazid and rifampicin (TB070 credited, vetter A round 15 O1). Not printed on the HR sheets themselves. (drafter round 15, 2026-12-24)"
+    ],
+    "sources": [
+     {
+      "source": "WHO Prequalification (WHO-PQ), WHOPAR TB068 part 4 v2, isoniazid/rifampicin 75 mg/150 mg tablets (Lupin Ltd., Mumbai), date of revision July 2025, sections 2, 4.1 and 4.2 (read twice by drafter round 15, two fetches, different prompts; the reads agree)",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB068part4v2_1.pdf",
+      "quote": "4.2: '[TB068 trade name] is taken once daily in the following doses.' Table (weight | isoniazid/rifampicin | tablets): 'Less than 25 kg' | 'An alternative formulation should be used to supply the appropriate dose'; '25 to less than 30 kg' | '150 mg/300 mg' | '2'; '30 to less than 35 kg' | '225 mg/450 mg' | '3'; '35 to less than 65 kg' | '300 mg/600 mg' | '4'; '65 kg and over' | '375 mg/750 mg' | '5'. 4.1: 'is indicated in patients weighing 25 kg or over' for the treatment of tuberculosis due to Mycobacterium tuberculosis; 'It is also indicated for the prevention of tuberculosis in persons at risk.' 4.2: 'For the subsequent continuation phase of treatment, [TB068 trade name] is used alone'; 'Treatment is normally given for a total of 4 or 6 months, depending on the regimen.' Section 2: 'Each film-coated tablet contains 150 mg rifampicin and 75 mg isoniazid.' 'adults', 'children', 'paediatric' and 'elderly' do not appear in 4.1-4.2. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     },
+     {
+      "source": "WHO Prequalification (WHO-PQ), WHOPAR TB085 part 4 'WHO-recomm' (WHO-recommended text), isoniazid/rifampicin tablet 75mg/150mg, date of revision September 2025, manufacturer not named (deferred to WHOPAR part 1), sections 2, 4.1 and 4.2 (read twice by drafter round 15; the reads agree); fetch tool served a stored copy dated 2026-12-23; header 'WHO-recommended information for HCP'; product name a bracketed placeholder (vetter A round 15, O2)",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB085part4_WHO-recomm.pdf",
+      "quote": "4.2: '[Isoniazid/Rifampicin tablet 75mg/150mg] is taken once daily in the following doses.' Table (\"Patient's weight\" | 'Daily dose of isoniazid/rifampicin' | 'Number of ... tablets'): 'Less than 25 kg' | 'An alternative formulation should be used to supply the appropriate dose'; '25 to less than 30 kg' | '150 mg/300 mg' | '2'; '30 to less than 35 kg' | '225 mg/450 mg' | '3'; '35 to less than 65 kg' | '300 mg/600 mg' | '4'; '65 kg and over' | '375 mg/750 mg' | '5'. 4.1 (fetch-tool paraphrase): indicated for tuberculosis due to Mycobacterium tuberculosis in patients weighing 25 kg or over, and for prevention in persons at risk. 4.2 (paraphrase): for the continuation phase the tablet is used alone; treatment usually runs 4 or 6 months in total. 'adults', 'children', 'paediatric' and 'adolescent' do not appear in 4.1-4.2. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     },
+     {
+      "source": "WHO-PQ WHOPAR TB070 part 4 (Lupin Limited), HRZE 275/75/400/150 tablets, date of revision July 2022, section 4.2 (re-read once by drafter round 15). Companion HRZE sheet: cited here ONLY as fact (2) of the adult-use inference; no HR count comes from it",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB070part4.pdf",
+      "quote": "4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' '25–29.9 kg' '2 tablets once daily'; '30–34.9 kg' '3 tablets once daily'; '35–64.9 kg' '4 tablets once daily'; '65 kg and over' '5 tablets once daily'. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     },
+     {
+      "source": "WHO-PQ WHOPAR TB090 part 4, HRZE 275/75/400/150 tablets, date of revision March 2026, section 4.2 (re-read once by drafter round 15; fetch tool served a stored copy dated 2026-12-22). Companion HRZE sheet: cited here ONLY as fact (2) of the adult-use inference; no HR count comes from it",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB090part4v1.pdf",
+      "quote": "4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' '25–29.9 kg' : '2 tablets once daily'; '30–34.9 kg' : '3 tablets once daily'; '35–64.9 kg' : '4 tablets once daily'; '65 kg and over' : '5 tablets once daily'. Paraphrase: the intensive phase normally lasts 2 months and is generally followed by a continuation phase of isoniazid and rifampicin. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     }
+    ],
+    "field_notes": [
+     "Drafter round 15 2026-12-24: TB068 part 4 v2 and TB085 part 4 section 4.2 each read twice (four fetches, two prompts per sheet); all four reads gave the same five rows (band, mg, tablets), the same 'patients weighing 25 kg or over' wording and 'used alone' for the continuation phase. TB090 and TB070 section 4.2 re-read once each: same 'adults and children weighing more than 25 kg' lead-in and same rows as already live on the HRZE entries. This supersedes the 'Lead for the next round (vetter B round 14, M3)' note on this entry: the lead ruled (round 15) that the bands may be added as an alternative with adult use labelled as an inference.",
+     "Drafter round 15: WHO-PQ TB068 and TB085 entered as Tier 1 (WHO document; vetter B round 14 ruling R1). WHO-PQ (TB068, TB085, TB070, TB090) and WHO Table 5.7 count as ONE publisher (WHO) for agreement counting (R2). TB085 names no maker and may be WHO's template text for the same scheme, so the two HR sheets confirm the read, not the fact. MSF/PIH (the live main dose) differs at most bands. Status stays Provisional.",
+     "Band edges: printed on the HR sheets as '25 to less than 30 kg', '30 to less than 35 kg', '35 to less than 65 kg', '65 kg and over' and 'Less than 25 kg' (alternative formulation): no drafter choice needed. Each row is clipped to this entry's own band. A design of experiment would not help: these are printed bands.",
+     "Lead only, NOT drafted (drafter round 15): TB068/TB085 also indicate the tablet 'for the prevention of tuberculosis in persons at risk', 'taken alone once daily for 3 months' at the treatment doses. Not added as a dose here (this entry is TB treatment, continuation phase; prevention is a different use and was outside the round-15 brief). Next-round candidate for a separate HR prevention entry, two vetters.",
+     "Drafter round 15: append only; no live value edited. Status stays Provisional.",
+     "Vetter A round 15 (2026-12-24): TB068 part 4 v2 and TB085 part 4 section 4.1-4.2 re-read in two fetches each; all five rows confirmed cell for cell ('25 to less than 30 kg' '150 mg/300 mg' '2'; '30 to less than 35 kg' '225 mg/450 mg' '3'; '35 to less than 65 kg' '300 mg/600 mg' '4'; '65 kg and over' '375 mg/750 mg' '5'; 'Less than 25 kg' alternative formulation), 'patients weighing 25 kg or over', 'taken once daily', continuation phase 'used alone'. TB070/TB090 lead-in re-read once each. Ruling: TB085 is WHO-PQ recommended text (header 'WHO-recommended information for HCP'; product name a bracketed placeholder; no manufacturer named), not a second maker's leaflet; it confirms the read, not the fact. Band edges, Tier 1, one publisher and the adult-use inference accepted; status Provisional.",
+     "Vetter B round 15: no second publisher found for the HR 75/150 25/30/35/65 kg scheme (3 searches; PMC5909210 Tab2 gives no adult count; PMC7038290 T4 is an older 30–37/38–54/55–70/>70 layout, garbled read, lead only). NBK613096 and PMC5909210 Tab3 were rate-limited and not read."
+    ]
+   }
+  },
+  {
+   "id": "hr_fdc_tb_continuation_35to54kg",
+   "append": {
+    "alternative_doses": [
+     {
+      "label": "WHO-PQ TB068/TB085 section 4.2 (patients 25 kg or over; adult use by inference): 4 tablets",
+      "when": "patients weighing 25 kg or over (WHO-PQ TB068/TB085 section 4.1; no age limit printed), continuation phase; adult use is an inference (same publisher's HRZE sheets TB090/TB070 print 'adults and children weighing more than 25 kg' with the same bands). Product-specific WHO-PQ text for prequalified HR 75/150 tablets, not WHO handbook Table A4.1",
+      "dose_mg_per_kg": null,
+      "frequency": "once daily",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "duration": "'Treatment is normally given for a total of 4 or 6 months, depending on the regimen' (WHO-PQ TB068 and TB085 section 4.2, printed after the sentences on the 'initial, two-month intensive phase' and the continuation phase). The sheets do not say whether this total includes the intensive phase; reading it as the total for both phases is a reading, not printed (drafter round 15; relabelled vetter A round 15). Same finding, vetter B round 15 (M2): 'drafter reading: total for both phases'.",
+      "fixed_dose": "35 to under 55 kg: 4 HR 75/150 tablets once daily (isoniazid/rifampicin 300 mg/600 mg), continuation phase (WHO-PQ TB068/TB085 section 4.2, row '35 to less than 65 kg').",
+      "source_url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB068part4v2_1.pdf",
+      "quote": "WHO-PQ TB068 part 4 v2 section 4.2 (TB085 prints the same row): '35 to less than 65 kg' | '300 mg/600 mg' | '4'. 4.1: 'patients weighing 25 kg or over' [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "min_age_years": null,
+      "max_age_years": null,
+      "min_weight_kg": 35,
+      "max_weight_kg": 55,
+      "covers_outside_main": false
+     }
+    ],
+    "disagreements": [
+     "35 to under 55 kg, continuation phase (include-all, drafter round 15): WHO-PQ TB068/TB085 '35 to less than 65 kg' 4 HR 75/150 tablets (patients 25 kg or over; adult use by inference) differs from the live MSF/PIH main dose (3 tablets, 35-39 and 40-54 kg rows) and, at 35 to 36.9 kg, from the SHINE paper row 25.0-36.9 kg (2; children's trial, unverified copy); it agrees with WHO Table 5.7 (4 at 35-<50 and 50-<65 kg; child/adolescent table, age-gated 19.99). The WHO-PQ row has no age gate. Different uses and band layouts; all kept, neither ranked."
+    ],
+    "warnings": [
+     "From age 20 the WHO Table 5.7 alternative still shows applies False; the WHO-PQ TB068/TB085 alternative (4 tablets, no age limit printed, adult use by inference) shows applies True. The main dose (MSF/PIH, 3 tablets) is unchanged. (drafter round 15, 2026-12-24)",
+     "inference (adult use; lead ruling round 15): the WHO-PQ HR 75/150 bands apply to adults. Facts it rests on: (1) TB068 and TB085 section 4.1 say 'patients weighing 25 kg or over' and print no age limit ('adults', 'children', 'paediatric' do not appear in 4.1-4.2); (2) the same publisher's companion HRZE 75/150/400/275 sheets TB090 and TB070 (TB070 is Lupin, the same maker as TB068) print 'adults and children weighing more than 25 kg' with the same band edges (25, 30, 35, 65 kg) and the same counts (2, 3, 4, 5), and TB090 and TB070 both say the intensive phase is generally followed by isoniazid and rifampicin (TB070 credited, vetter A round 15 O1). Not printed on the HR sheets themselves. (drafter round 15, 2026-12-24)"
+    ],
+    "sources": [
+     {
+      "source": "WHO Prequalification (WHO-PQ), WHOPAR TB068 part 4 v2, isoniazid/rifampicin 75 mg/150 mg tablets (Lupin Ltd., Mumbai), date of revision July 2025, sections 2, 4.1 and 4.2 (read twice by drafter round 15, two fetches, different prompts; the reads agree)",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB068part4v2_1.pdf",
+      "quote": "4.2: '[TB068 trade name] is taken once daily in the following doses.' Table (weight | isoniazid/rifampicin | tablets): 'Less than 25 kg' | 'An alternative formulation should be used to supply the appropriate dose'; '25 to less than 30 kg' | '150 mg/300 mg' | '2'; '30 to less than 35 kg' | '225 mg/450 mg' | '3'; '35 to less than 65 kg' | '300 mg/600 mg' | '4'; '65 kg and over' | '375 mg/750 mg' | '5'. 4.1: 'is indicated in patients weighing 25 kg or over' for the treatment of tuberculosis due to Mycobacterium tuberculosis; 'It is also indicated for the prevention of tuberculosis in persons at risk.' 4.2: 'For the subsequent continuation phase of treatment, [TB068 trade name] is used alone'; 'Treatment is normally given for a total of 4 or 6 months, depending on the regimen.' Section 2: 'Each film-coated tablet contains 150 mg rifampicin and 75 mg isoniazid.' 'adults', 'children', 'paediatric' and 'elderly' do not appear in 4.1-4.2. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     },
+     {
+      "source": "WHO Prequalification (WHO-PQ), WHOPAR TB085 part 4 'WHO-recomm' (WHO-recommended text), isoniazid/rifampicin tablet 75mg/150mg, date of revision September 2025, manufacturer not named (deferred to WHOPAR part 1), sections 2, 4.1 and 4.2 (read twice by drafter round 15; the reads agree); fetch tool served a stored copy dated 2026-12-23; header 'WHO-recommended information for HCP'; product name a bracketed placeholder (vetter A round 15, O2)",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB085part4_WHO-recomm.pdf",
+      "quote": "4.2: '[Isoniazid/Rifampicin tablet 75mg/150mg] is taken once daily in the following doses.' Table (\"Patient's weight\" | 'Daily dose of isoniazid/rifampicin' | 'Number of ... tablets'): 'Less than 25 kg' | 'An alternative formulation should be used to supply the appropriate dose'; '25 to less than 30 kg' | '150 mg/300 mg' | '2'; '30 to less than 35 kg' | '225 mg/450 mg' | '3'; '35 to less than 65 kg' | '300 mg/600 mg' | '4'; '65 kg and over' | '375 mg/750 mg' | '5'. 4.1 (fetch-tool paraphrase): indicated for tuberculosis due to Mycobacterium tuberculosis in patients weighing 25 kg or over, and for prevention in persons at risk. 4.2 (paraphrase): for the continuation phase the tablet is used alone; treatment usually runs 4 or 6 months in total. 'adults', 'children', 'paediatric' and 'adolescent' do not appear in 4.1-4.2. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     },
+     {
+      "source": "WHO-PQ WHOPAR TB070 part 4 (Lupin Limited), HRZE 275/75/400/150 tablets, date of revision July 2022, section 4.2 (re-read once by drafter round 15). Companion HRZE sheet: cited here ONLY as fact (2) of the adult-use inference; no HR count comes from it",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB070part4.pdf",
+      "quote": "4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' '25–29.9 kg' '2 tablets once daily'; '30–34.9 kg' '3 tablets once daily'; '35–64.9 kg' '4 tablets once daily'; '65 kg and over' '5 tablets once daily'. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     },
+     {
+      "source": "WHO-PQ WHOPAR TB090 part 4, HRZE 275/75/400/150 tablets, date of revision March 2026, section 4.2 (re-read once by drafter round 15; fetch tool served a stored copy dated 2026-12-22). Companion HRZE sheet: cited here ONLY as fact (2) of the adult-use inference; no HR count comes from it",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB090part4v1.pdf",
+      "quote": "4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' '25–29.9 kg' : '2 tablets once daily'; '30–34.9 kg' : '3 tablets once daily'; '35–64.9 kg' : '4 tablets once daily'; '65 kg and over' : '5 tablets once daily'. Paraphrase: the intensive phase normally lasts 2 months and is generally followed by a continuation phase of isoniazid and rifampicin. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     }
+    ],
+    "field_notes": [
+     "Drafter round 15 2026-12-24: TB068 part 4 v2 and TB085 part 4 section 4.2 each read twice (four fetches, two prompts per sheet); all four reads gave the same five rows (band, mg, tablets), the same 'patients weighing 25 kg or over' wording and 'used alone' for the continuation phase. TB090 and TB070 section 4.2 re-read once each: same 'adults and children weighing more than 25 kg' lead-in and same rows as already live on the HRZE entries. This supersedes the 'Lead for the next round (vetter B round 14, M3)' note on this entry: the lead ruled (round 15) that the bands may be added as an alternative with adult use labelled as an inference.",
+     "Drafter round 15: WHO-PQ TB068 and TB085 entered as Tier 1 (WHO document; vetter B round 14 ruling R1). WHO-PQ (TB068, TB085, TB070, TB090) and WHO Table 5.7 count as ONE publisher (WHO) for agreement counting (R2). TB085 names no maker and may be WHO's template text for the same scheme, so the two HR sheets confirm the read, not the fact. MSF/PIH (the live main dose) differs at most bands. Status stays Provisional.",
+     "Band edges: printed on the HR sheets as '25 to less than 30 kg', '30 to less than 35 kg', '35 to less than 65 kg', '65 kg and over' and 'Less than 25 kg' (alternative formulation): no drafter choice needed. Each row is clipped to this entry's own band. A design of experiment would not help: these are printed bands.",
+     "Lead only, NOT drafted (drafter round 15): TB068/TB085 also indicate the tablet 'for the prevention of tuberculosis in persons at risk', 'taken alone once daily for 3 months' at the treatment doses. Not added as a dose here (this entry is TB treatment, continuation phase; prevention is a different use and was outside the round-15 brief). Next-round candidate for a separate HR prevention entry, two vetters.",
+     "Drafter round 15: append only; no live value edited. Status stays Provisional.",
+     "Vetter A round 15 (2026-12-24): TB068 part 4 v2 and TB085 part 4 section 4.1-4.2 re-read in two fetches each; all five rows confirmed cell for cell ('25 to less than 30 kg' '150 mg/300 mg' '2'; '30 to less than 35 kg' '225 mg/450 mg' '3'; '35 to less than 65 kg' '300 mg/600 mg' '4'; '65 kg and over' '375 mg/750 mg' '5'; 'Less than 25 kg' alternative formulation), 'patients weighing 25 kg or over', 'taken once daily', continuation phase 'used alone'. TB070/TB090 lead-in re-read once each. Ruling: TB085 is WHO-PQ recommended text (header 'WHO-recommended information for HCP'; product name a bracketed placeholder; no manufacturer named), not a second maker's leaflet; it confirms the read, not the fact. Band edges, Tier 1, one publisher and the adult-use inference accepted; status Provisional.",
+     "Vetter B round 15: no second publisher found for the HR 75/150 25/30/35/65 kg scheme (3 searches; PMC5909210 Tab2 gives no adult count; PMC7038290 T4 is an older 30–37/38–54/55–70/>70 layout, garbled read, lead only). NBK613096 and PMC5909210 Tab3 were rate-limited and not read."
+    ]
+   }
+  },
+  {
+   "id": "hr_fdc_tb_continuation_55kg",
+   "append": {
+    "alternative_doses": [
+     {
+      "label": "WHO-PQ TB068/TB085 section 4.2 (patients 25 kg or over; adult use by inference): 5 tablets",
+      "when": "patients weighing 25 kg or over (WHO-PQ TB068/TB085 section 4.1; no age limit printed), continuation phase; adult use is an inference (same publisher's HRZE sheets TB090/TB070 print 'adults and children weighing more than 25 kg' with the same bands). Product-specific WHO-PQ text for prequalified HR 75/150 tablets, not WHO handbook Table A4.1",
+      "dose_mg_per_kg": null,
+      "frequency": "once daily",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "duration": "'Treatment is normally given for a total of 4 or 6 months, depending on the regimen' (WHO-PQ TB068 and TB085 section 4.2, printed after the sentences on the 'initial, two-month intensive phase' and the continuation phase). The sheets do not say whether this total includes the intensive phase; reading it as the total for both phases is a reading, not printed (drafter round 15; relabelled vetter A round 15). Same finding, vetter B round 15 (M2): 'drafter reading: total for both phases'.",
+      "fixed_dose": "65 kg and over: 5 HR 75/150 tablets once daily (isoniazid/rifampicin 375 mg/750 mg), continuation phase (WHO-PQ TB068/TB085 section 4.2, row '65 kg and over').",
+      "source_url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB068part4v2_1.pdf",
+      "quote": "WHO-PQ TB068 part 4 v2 section 4.2 (TB085 prints the same row): '65 kg and over' | '375 mg/750 mg' | '5'. 4.1: 'patients weighing 25 kg or over' [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "min_age_years": null,
+      "max_age_years": null,
+      "min_weight_kg": 65,
+      "max_weight_kg": null,
+      "covers_outside_main": false
+     }
+    ],
+    "disagreements": [
+     "65 kg and over, continuation phase (include-all, drafter round 15): WHO-PQ TB068/TB085 '65 kg and over' 5 HR 75/150 tablets (patients 25 kg or over; adult use by inference) differs from the live MSF/PIH main dose (4 tablets, 55-70 and over 70 kg rows) and agrees with WHO Table 5.7 (5 at >=65 kg; child/adolescent table, age-gated 19.99). The WHO-PQ row has no age gate. Both kept, neither ranked."
+    ],
+    "warnings": [
+     "55 to under 65 kg: WHO-PQ TB068/TB085 '35 to less than 65 kg' 4 HR 75/150 tablets ('300 mg/600 mg') AGREES with the live MSF/PIH main dose (4 tablets) and with WHO Table 5.7 (50-<65 kg, 4); recorded here, not as a duplicate alternative. From 65 kg WHO-PQ prints 5 tablets (see alternatives). (drafter round 15, 2026-12-24)",
+     "inference (adult use; lead ruling round 15): the WHO-PQ HR 75/150 bands apply to adults. Facts it rests on: (1) TB068 and TB085 section 4.1 say 'patients weighing 25 kg or over' and print no age limit ('adults', 'children', 'paediatric' do not appear in 4.1-4.2); (2) the same publisher's companion HRZE 75/150/400/275 sheets TB090 and TB070 (TB070 is Lupin, the same maker as TB068) print 'adults and children weighing more than 25 kg' with the same band edges (25, 30, 35, 65 kg) and the same counts (2, 3, 4, 5), and TB090 and TB070 both say the intensive phase is generally followed by isoniazid and rifampicin (TB070 credited, vetter A round 15 O1). Not printed on the HR sheets themselves. (drafter round 15, 2026-12-24)"
+    ],
+    "sources": [
+     {
+      "source": "WHO Prequalification (WHO-PQ), WHOPAR TB068 part 4 v2, isoniazid/rifampicin 75 mg/150 mg tablets (Lupin Ltd., Mumbai), date of revision July 2025, sections 2, 4.1 and 4.2 (read twice by drafter round 15, two fetches, different prompts; the reads agree)",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB068part4v2_1.pdf",
+      "quote": "4.2: '[TB068 trade name] is taken once daily in the following doses.' Table (weight | isoniazid/rifampicin | tablets): 'Less than 25 kg' | 'An alternative formulation should be used to supply the appropriate dose'; '25 to less than 30 kg' | '150 mg/300 mg' | '2'; '30 to less than 35 kg' | '225 mg/450 mg' | '3'; '35 to less than 65 kg' | '300 mg/600 mg' | '4'; '65 kg and over' | '375 mg/750 mg' | '5'. 4.1: 'is indicated in patients weighing 25 kg or over' for the treatment of tuberculosis due to Mycobacterium tuberculosis; 'It is also indicated for the prevention of tuberculosis in persons at risk.' 4.2: 'For the subsequent continuation phase of treatment, [TB068 trade name] is used alone'; 'Treatment is normally given for a total of 4 or 6 months, depending on the regimen.' Section 2: 'Each film-coated tablet contains 150 mg rifampicin and 75 mg isoniazid.' 'adults', 'children', 'paediatric' and 'elderly' do not appear in 4.1-4.2. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     },
+     {
+      "source": "WHO Prequalification (WHO-PQ), WHOPAR TB085 part 4 'WHO-recomm' (WHO-recommended text), isoniazid/rifampicin tablet 75mg/150mg, date of revision September 2025, manufacturer not named (deferred to WHOPAR part 1), sections 2, 4.1 and 4.2 (read twice by drafter round 15; the reads agree); fetch tool served a stored copy dated 2026-12-23; header 'WHO-recommended information for HCP'; product name a bracketed placeholder (vetter A round 15, O2)",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB085part4_WHO-recomm.pdf",
+      "quote": "4.2: '[Isoniazid/Rifampicin tablet 75mg/150mg] is taken once daily in the following doses.' Table (\"Patient's weight\" | 'Daily dose of isoniazid/rifampicin' | 'Number of ... tablets'): 'Less than 25 kg' | 'An alternative formulation should be used to supply the appropriate dose'; '25 to less than 30 kg' | '150 mg/300 mg' | '2'; '30 to less than 35 kg' | '225 mg/450 mg' | '3'; '35 to less than 65 kg' | '300 mg/600 mg' | '4'; '65 kg and over' | '375 mg/750 mg' | '5'. 4.1 (fetch-tool paraphrase): indicated for tuberculosis due to Mycobacterium tuberculosis in patients weighing 25 kg or over, and for prevention in persons at risk. 4.2 (paraphrase): for the continuation phase the tablet is used alone; treatment usually runs 4 or 6 months in total. 'adults', 'children', 'paediatric' and 'adolescent' do not appear in 4.1-4.2. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     },
+     {
+      "source": "WHO-PQ WHOPAR TB070 part 4 (Lupin Limited), HRZE 275/75/400/150 tablets, date of revision July 2022, section 4.2 (re-read once by drafter round 15). Companion HRZE sheet: cited here ONLY as fact (2) of the adult-use inference; no HR count comes from it",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB070part4.pdf",
+      "quote": "4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' '25–29.9 kg' '2 tablets once daily'; '30–34.9 kg' '3 tablets once daily'; '35–64.9 kg' '4 tablets once daily'; '65 kg and over' '5 tablets once daily'. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     },
+     {
+      "source": "WHO-PQ WHOPAR TB090 part 4, HRZE 275/75/400/150 tablets, date of revision March 2026, section 4.2 (re-read once by drafter round 15; fetch tool served a stored copy dated 2026-12-22). Companion HRZE sheet: cited here ONLY as fact (2) of the adult-use inference; no HR count comes from it",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB090part4v1.pdf",
+      "quote": "4.2: 'Typical recommended doses for initial (intensive phase) treatment in adults and children weighing more than 25 kg:' '25–29.9 kg' : '2 tablets once daily'; '30–34.9 kg' : '3 tablets once daily'; '35–64.9 kg' : '4 tablets once daily'; '65 kg and over' : '5 tablets once daily'. Paraphrase: the intensive phase normally lasts 2 months and is generally followed by a continuation phase of isoniazid and rifampicin. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+      "tier": 1,
+      "date": "2026-12-24"
+     }
+    ],
+    "field_notes": [
+     "Drafter round 15 2026-12-24: TB068 part 4 v2 and TB085 part 4 section 4.2 each read twice (four fetches, two prompts per sheet); all four reads gave the same five rows (band, mg, tablets), the same 'patients weighing 25 kg or over' wording and 'used alone' for the continuation phase. TB090 and TB070 section 4.2 re-read once each: same 'adults and children weighing more than 25 kg' lead-in and same rows as already live on the HRZE entries. This supersedes the 'Lead for the next round (vetter B round 14, M3)' note on this entry: the lead ruled (round 15) that the bands may be added as an alternative with adult use labelled as an inference.",
+     "Drafter round 15: WHO-PQ TB068 and TB085 entered as Tier 1 (WHO document; vetter B round 14 ruling R1). WHO-PQ (TB068, TB085, TB070, TB090) and WHO Table 5.7 count as ONE publisher (WHO) for agreement counting (R2). TB085 names no maker and may be WHO's template text for the same scheme, so the two HR sheets confirm the read, not the fact. MSF/PIH (the live main dose) differs at most bands. Status stays Provisional.",
+     "Band edges: printed on the HR sheets as '25 to less than 30 kg', '30 to less than 35 kg', '35 to less than 65 kg', '65 kg and over' and 'Less than 25 kg' (alternative formulation): no drafter choice needed. Each row is clipped to this entry's own band. A design of experiment would not help: these are printed bands.",
+     "Lead only, NOT drafted (drafter round 15): TB068/TB085 also indicate the tablet 'for the prevention of tuberculosis in persons at risk', 'taken alone once daily for 3 months' at the treatment doses. Not added as a dose here (this entry is TB treatment, continuation phase; prevention is a different use and was outside the round-15 brief). Next-round candidate for a separate HR prevention entry, two vetters.",
+     "Drafter round 15: append only; no live value edited. Status stays Provisional.",
+     "Vetter A round 15 (2026-12-24): TB068 part 4 v2 and TB085 part 4 section 4.1-4.2 re-read in two fetches each; all five rows confirmed cell for cell ('25 to less than 30 kg' '150 mg/300 mg' '2'; '30 to less than 35 kg' '225 mg/450 mg' '3'; '35 to less than 65 kg' '300 mg/600 mg' '4'; '65 kg and over' '375 mg/750 mg' '5'; 'Less than 25 kg' alternative formulation), 'patients weighing 25 kg or over', 'taken once daily', continuation phase 'used alone'. TB070/TB090 lead-in re-read once each. Ruling: TB085 is WHO-PQ recommended text (header 'WHO-recommended information for HCP'; product name a bracketed placeholder; no manufacturer named), not a second maker's leaflet; it confirms the read, not the fact. Band edges, Tier 1, one publisher and the adult-use inference accepted; status Provisional.",
+     "Vetter B round 15: no second publisher found for the HR 75/150 25/30/35/65 kg scheme (3 searches; PMC5909210 Tab2 gives no adult count; PMC7038290 T4 is an older 30–37/38–54/55–70/>70 layout, garbled read, lead only). NBK613096 and PMC5909210 Tab3 were rate-limited and not read."
+    ]
+   }
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Medicine round 15, drafter (2026-12-24): WHO-PQ HR 75/150 continuation bands on the 4 adult HR entries
 
-STAGING ONLY, not merged, not vetted. Files: `round15_build.py`, `round15_live_patch.json`, this note.
+**MERGED 2026-12-24** after med vet A (0 PASS / 4 FIX) and B (3 PASS / 1 FIX) via `round15_merge.py` -> `round15_final_patch.json` (60 appended items, 0 live fields changed; backup `drug_doses.before_15merge.json`). The drafter text below is kept; merge fixes are listed under "Merge fixes". Files: `round15_build.py`, `round15_live_patch.json`, this note.
 Lead ruling applied: the WHO-PQ HR bands go on as an ALTERNATIVE, and adult use is labelled as an inference.
 
 **Web:** 3 searches, 6 fetches. who.int is approved (cards/approved_sites.txt line 340, grepped before each fetch). Every URL was fetched exactly as a search returned it. No redirects, no curl, no mirrors. All reads are fetch-tool summaries; the second read of each HR sheet gave per-cell quotes.
@@ -32,9 +32,9 @@ Each entry also gets:
 - 1 disagreement;
 - 1 or 2 warnings: the applies-to-adults note or the 55–<65 kg agreement, plus the labelled **inference** (facts 1 and 2);
 - 4 sources: TB068 and TB085 hold the counts; TB070 and TB090 are tagged "inference support only, no HR count";
-- 5 field notes: the reads, the tier and one-publisher rule (R1/R2), the band edges (printed as "to less than", so no drafter choice), the prevention lead, and the append-only statement.
+- 5 field notes (7 after merge: + vetter A V0, vetter B M3): the reads, the tier and one-publisher rule (R1/R2), the band edges (printed as "to less than", so no drafter choice), the prevention lead, and the append-only statement.
 
-On 25to29 a warning says the old sentences "only dose read… not limited to children/adolescents" (warnings[16]) and "the MSF/PIH row as the dose" (warnings[17]) are superseded. The old text is kept.
+On 25to29 a warning says the old sentences "the MSF/PIH Appendix 13 row (no age limit printed) is the only row read that is not limited to children/adolescents" (warnings[15]), "only dose read… not limited to children/adolescents" (warnings[16]) and "the MSF/PIH row as the dose" (warnings[17]) are superseded. The old text is kept (warnings[15] added at merge: vetter A V2 = vetter B M1).
 **Status: all 4 stay Provisional.** WHO-PQ and WHO 5.7 count as one publisher, and MSF/PIH differs.
 
 ## Calculator (patched temp copy, generic continuation indication, ages 15 and 40)
@@ -63,4 +63,13 @@ On 25to29 a warning says the old sentences "only dose read… not limited to chi
   - TB085 names no maker, so it may be WHO's template rather than a second product.
   - Adult use rests on an inference, not on printed text.
   - SHINE is still an unverified copy.
-  - "Total of 4 or 6 months" is printed for the whole treatment, not the continuation phase alone. The duration field says "total for both phases"; that wording is the drafter's reading.
+  - "Total of 4 or 6 months" is printed for the whole treatment, not the continuation phase alone. The duration field now labels "total for both phases" as a reading, not printed (vetter A V1 = vetter B M2, applied at merge).
+
+## Merge fixes (2026-12-24, `round15_merge.py`; append only, staged items corrected before merging)
+- **A V0 (all 4):** vetter A field note appended (rows confirmed cell for cell; TB085 is WHO-PQ recommended text).
+- **A V1 = B M2 (all 4):** the alternative's `duration` now reads: "'Treatment is normally given for a total of 4 or 6 months, depending on the regimen' (WHO-PQ TB068 and TB085 section 4.2, …). The sheets do not say whether this total includes the intensive phase; reading it as the total for both phases is a reading, not printed (drafter round 15; relabelled vetter A round 15)." B M2 credited.
+- **A V2 = B M1 (25to29):** the supersede warning also names warnings[15] ('Who the main dose is for'); warnings[15]-[17] themselves not edited.
+- **A O1 (all 4):** the inference warning says "TB090 and TB070 both say" the intensive phase is generally followed by isoniazid and rifampicin.
+- **A O2 (all 4):** TB085 source text adds "header 'WHO-recommended information for HCP'; product name a bracketed placeholder".
+- **B M3 (all 4):** field note appended: no second publisher found this round.
+- No count, band, gate or status change; all 4 stay **Provisional**. Tests: 74 pass (4 new round-15 tests). Grid: `round15_merge_calc_run.txt` (56 cases; 24.99 kg refused at all ages; 0 cases at 25 kg or over with no dose).
