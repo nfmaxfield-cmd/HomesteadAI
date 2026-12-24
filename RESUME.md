@@ -91,3 +91,8 @@
 - R18 writers launched: G1 H741-H747, G2 H748-H754 (cards/batchR18/). Remaining R18 groups: H755-H761, H762-H768, H769-H775, H776-H782, H783-H788.
 - Still to second-vet after first vet a: H693 H694 H695 H696 (likely).
 - Carry add-lye-to-water (Illinois DRS, Arizona RLSS pages, now on H722 [3][4]) to H601 in the next re-pass.
+
+## State 2026-12-23 ~22:40 (lead, check-in)
+- R17 second vet D done (1b40c4a). R18 first vet a done (858e234: H741-H747 all Provisional, all need 2nd vet).
+- Running: R17 second vet A (resumed after restart), R17 first vet a H692-H698 (waiting on owner permission), R18 writer G2 H748-H754 (resumed), R18 second vets E (H741-H743) and F (H744-H747), R18 writer G3 H755-H761.
+- Next: R16 re-pass; R18 writers H762-H768, H769-H775, H776-H782, H783-H788; first vets of G2/G3; second vet of H693-H696 after first vet a.
