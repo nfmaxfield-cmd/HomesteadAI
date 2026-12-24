@@ -149,3 +149,8 @@
 - Re-pass 5C (712ef01: H369 H354 -> Provisional), 5F (71122c2: H141 H320 -> Provisional) done. 5D waiting on owner permission.
 - Still Unverified, not yet reached: H213, H335, H377, H407, H410 (+ others still Unverified after passes). Leads: NBK613096 (A4.1 text), stoptb.org / msf.org approval for an independent TB source; HR prevention entry (PREV15 lead).
 - Permission-prompt pattern: stalls coincide with direct PDF downloads / redirects (e.g. research.fs.usda.gov PDF).
+
+## State 2026-12-24 ~04:30 (lead, check-in)
+- Library status counts (CARD line): 36 Unverified, ~768 Provisional, 3 Verified (grep "status X" on CARD lines).
+- Re-pass 5G resumed after its permission prompt was withdrawn (told: no PDFs, no off-domain hosts). 5D still waiting on owner permission prompt.
+- Most remaining Unverified cards wait on owner decisions (document libraries, planning cards). Next optional work: HR TB prevention entry (PREV15), retry NBK613096 (WHO A4.1).
