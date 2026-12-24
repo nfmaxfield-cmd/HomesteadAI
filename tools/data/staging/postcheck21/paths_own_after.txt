@@ -1,0 +1,112 @@
+Tool 'drug_dose' rejected arguments: ['age_years']
+oxy pregnant=True          DOSE oxytocin_pph_prevention w=65.0 a=30.0 preg=None
+para pregnant=True         DOSE paracetamol_oral_child w=18.0 a=5.0 preg=None
+wconf=True                 DOSE paracetamol_oral_child w=60.0 a=5.0 preg=None
+oxy pregnant=False         ERR This dose is only for pregnancy, labour or just after giving birth. Confirm the 
+para pregnant=False        DOSE paracetamol_oral_child w=18.0 a=5.0 preg=None
+wconf=False                ERR CHECK THE WEIGHT - NO DOSE GIVEN. 60 kg is above the highest sourced value for t
+oxy pregnant=None          ERR This dose is only for pregnancy, labour or just after giving birth. Confirm the 
+para pregnant=None         DOSE paracetamol_oral_child w=18.0 a=5.0 preg=None
+wconf=None                 ERR CHECK THE WEIGHT - NO DOSE GIVEN. 60 kg is above the highest sourced value for t
+oxy pregnant='true'        ERR This dose is only for pregnancy, labour or just after giving birth. Confirm the 
+para pregnant='true'       DOSE paracetamol_oral_child w=18.0 a=5.0 preg=None
+wconf='true'               ERR CHECK THE WEIGHT - NO DOSE GIVEN. 60 kg is above the highest sourced value for t
+oxy pregnant='yes'         ERR This dose is only for pregnancy, labour or just after giving birth. Confirm the 
+para pregnant='yes'        DOSE paracetamol_oral_child w=18.0 a=5.0 preg=None
+wconf='yes'                ERR CHECK THE WEIGHT - NO DOSE GIVEN. 60 kg is above the highest sourced value for t
+oxy pregnant=1             ERR This dose is only for pregnancy, labour or just after giving birth. Confirm the 
+para pregnant=1            DOSE paracetamol_oral_child w=18.0 a=5.0 preg=None
+wconf=1                    ERR CHECK THE WEIGHT - NO DOSE GIVEN. 60 kg is above the highest sourced value for t
+oxy pregnant='1'           ERR This dose is only for pregnancy, labour or just after giving birth. Confirm the 
+para pregnant='1'          DOSE paracetamol_oral_child w=18.0 a=5.0 preg=None
+wconf='1'                  ERR CHECK THE WEIGHT - NO DOSE GIVEN. 60 kg is above the highest sourced value for t
+oxy pregnant=0             ERR This dose is only for pregnancy, labour or just after giving birth. Confirm the 
+para pregnant=0            DOSE paracetamol_oral_child w=18.0 a=5.0 preg=None
+wconf=0                    ERR CHECK THE WEIGHT - NO DOSE GIVEN. 60 kg is above the highest sourced value for t
+oxy pregnant='false'       ERR This dose is only for pregnancy, labour or just after giving birth. Confirm the 
+para pregnant='false'      DOSE paracetamol_oral_child w=18.0 a=5.0 preg=None
+wconf='false'              ERR CHECK THE WEIGHT - NO DOSE GIVEN. 60 kg is above the highest sourced value for t
+oxy pregnant='False'       ERR This dose is only for pregnancy, labour or just after giving birth. Confirm the 
+para pregnant='False'      DOSE paracetamol_oral_child w=18.0 a=5.0 preg=None
+wconf='False'              ERR CHECK THE WEIGHT - NO DOSE GIVEN. 60 kg is above the highest sourced value for t
+oxy pregnant=1.0           ERR This dose is only for pregnancy, labour or just after giving birth. Confirm the 
+para pregnant=1.0          DOSE paracetamol_oral_child w=18.0 a=5.0 preg=None
+wconf=1.0                  ERR CHECK THE WEIGHT - NO DOSE GIVEN. 60 kg is above the highest sourced value for t
+age=True                   ERR AGE_YEARS IS NOT A NUMBER - NO DOSE GIVEN. age_years was given as true/false (Tr
+weight=True                ERR WEIGHT IS NOT A NUMBER - NO DOSE GIVEN. The weight was given as true/false (True
+weight_kg=True             ERR WEIGHT IS NOT A NUMBER - NO DOSE GIVEN. The weight was given as true/false (True
+age=False                  ERR AGE_YEARS IS NOT A NUMBER - NO DOSE GIVEN. age_years was given as true/false (Fa
+weight=False               ERR WEIGHT IS NOT A NUMBER - NO DOSE GIVEN. The weight was given as true/false (Fals
+weight_kg=False            ERR WEIGHT IS NOT A NUMBER - NO DOSE GIVEN. The weight was given as true/false (Fals
+age='true'                 ERR age_years and weight_kg must be numbers.
+weight='true'              ERR age_years and weight_kg must be numbers.
+weight_kg='true'           ERR age_years and weight_kg must be numbers.
+age='false'                ERR age_years and weight_kg must be numbers.
+weight='false'             ERR age_years and weight_kg must be numbers.
+weight_kg='false'          ERR age_years and weight_kg must be numbers.
+age='5'                    DOSE paracetamol_oral_child w=18.0 a=5.0 preg=None
+weight='5'                 ERR CHECK THE WEIGHT - NO DOSE GIVEN. 5 kg is below the lowest sourced value for thi
+weight_kg='5'              ERR CHECK THE WEIGHT - NO DOSE GIVEN. 5 kg is below the lowest sourced value for thi
+age='abc'                  ERR age_years and weight_kg must be numbers.
+weight='abc'               ERR age_years and weight_kg must be numbers.
+weight_kg='abc'            ERR age_years and weight_kg must be numbers.
+age=''                     ERR age_years and weight_kg must be numbers.
+weight=''                  ERR age_years and weight_kg must be numbers.
+weight_kg=''               ERR age_years and weight_kg must be numbers.
+age=nan                    ERR age_years and weight_kg must be numbers.
+weight=nan                 ERR age_years and weight_kg must be numbers.   <== DIFFER (3same=False direct-subset=True)
+     direct: ERR age_years and weight_kg must be numbers. 
+     builtin: ERR age_years and weight_kg must be numbers. 
+     sdk: ERR weight missing - no dose given. Call again with weight (the number on the scale)
+weight_kg=nan              ERR age_years and weight_kg must be numbers.   <== DIFFER (3same=False direct-subset=True)
+     direct: ERR age_years and weight_kg must be numbers. 
+     builtin: ERR age_years and weight_kg must be numbers. 
+     sdk: ERR weight missing - no dose given. Call again with weight (the number on the scale)
+age='nan'                  ERR age_years and weight_kg must be numbers.
+weight='nan'               ERR age_years and weight_kg must be numbers.
+weight_kg='nan'            ERR age_years and weight_kg must be numbers.
+age='NaN'                  ERR age_years and weight_kg must be numbers.
+weight='NaN'               ERR age_years and weight_kg must be numbers.
+weight_kg='NaN'            ERR age_years and weight_kg must be numbers.
+age=inf                    ERR age_years and weight_kg must be numbers.
+weight=inf                 ERR age_years and weight_kg must be numbers.   <== DIFFER (3same=False direct-subset=True)
+     direct: ERR age_years and weight_kg must be numbers. 
+     builtin: ERR age_years and weight_kg must be numbers. 
+     sdk: ERR weight missing - no dose given. Call again with weight (the number on the scale)
+weight_kg=inf              ERR age_years and weight_kg must be numbers.   <== DIFFER (3same=False direct-subset=True)
+     direct: ERR age_years and weight_kg must be numbers. 
+     builtin: ERR age_years and weight_kg must be numbers. 
+     sdk: ERR weight missing - no dose given. Call again with weight (the number on the scale)
+age='inf'                  ERR age_years and weight_kg must be numbers.
+weight='inf'               ERR age_years and weight_kg must be numbers.
+weight_kg='inf'            ERR age_years and weight_kg must be numbers.
+age=-1                     ERR age_years must be 0 or more and weight_kg more than 0.
+weight=-1                  ERR age_years must be 0 or more and weight_kg more than 0.
+weight_kg=-1               ERR age_years must be 0 or more and weight_kg more than 0.
+age=None                   ERR Missing argument(s): age_years   <== DIFFER (3same=False direct-subset=False)
+     direct: ERR age_years and weight_kg must be numbers. 
+     builtin: ERR Missing argument(s): age_years 
+     sdk: !! {"TEXT": "Error executing tool drug_dose: 1 validation error for _drug_doseArguments\nage_years\n  Field requi
+weight=None                ERR weight missing - no dose given. Call again with weight (the number on the scale)
+weight_kg=None             ERR weight missing - no dose given. Call again with weight (the number on the scale)
+strength_mg=True           ERR STRENGTH_MG IS NOT A NUMBER - NO DOSE GIVEN. strength_mg was given as true/false
+strength_mg=False          ERR STRENGTH_MG IS NOT A NUMBER - NO DOSE GIVEN. strength_mg was given as true/false
+strength_mg='true'         ERR STRENGTH_MG IS NOT A USABLE NUMBER - NO DOSE GIVEN. strength_mg was given as 'tr
+strength_mg='250'          DOSE paracetamol_oral_child w=18.0 a=5.0 preg=None
+strength_mg=nan            ERR STRENGTH_MG IS NOT A USABLE NUMBER - NO DOSE GIVEN. strength_mg was given as nan   <== DIFFER (3same=False direct-subset=True)
+     direct: ERR STRENGTH_MG IS NOT A USABLE NUMBER - NO DOSE GIVEN. strength_mg was given as nan 
+     builtin: ERR STRENGTH_MG IS NOT A USABLE NUMBER - NO DOSE GIVEN. strength_mg was given as nan 
+     sdk: DOSE paracetamol_oral_child w=18.0 a=5.0 preg=None
+strength_mg=0              ERR STRENGTH_MG IS NOT A USABLE NUMBER - NO DOSE GIVEN. strength_mg was given as 0; 
+strength_mg=-5             ERR STRENGTH_MG IS NOT A USABLE NUMBER - NO DOSE GIVEN. strength_mg was given as -5;
+strength_per_ml=True       ERR STRENGTH_PER_ML IS NOT A NUMBER - NO DOSE GIVEN. strength_per_ml was given as tr
+strength_per_ml=False      ERR STRENGTH_PER_ML IS NOT A NUMBER - NO DOSE GIVEN. strength_per_ml was given as tr
+strength_per_ml='true'     ERR STRENGTH_PER_ML IS NOT A USABLE NUMBER - NO DOSE GIVEN. strength_per_ml was give
+strength_per_ml='250'      DOSE paracetamol_oral_child w=18.0 a=5.0 preg=None
+strength_per_ml=nan        ERR STRENGTH_PER_ML IS NOT A USABLE NUMBER - NO DOSE GIVEN. strength_per_ml was give   <== DIFFER (3same=False direct-subset=True)
+     direct: ERR STRENGTH_PER_ML IS NOT A USABLE NUMBER - NO DOSE GIVEN. strength_per_ml was give 
+     builtin: ERR STRENGTH_PER_ML IS NOT A USABLE NUMBER - NO DOSE GIVEN. strength_per_ml was give 
+     sdk: DOSE paracetamol_oral_child w=18.0 a=5.0 preg=None
+strength_per_ml=0          ERR STRENGTH_PER_ML IS NOT A USABLE NUMBER - NO DOSE GIVEN. strength_per_ml was give
+strength_per_ml=-5         ERR STRENGTH_PER_ML IS NOT A USABLE NUMBER - NO DOSE GIVEN. strength_per_ml was give
+CASES 89 DIFFERING 7

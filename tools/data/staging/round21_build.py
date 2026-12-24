@@ -456,6 +456,44 @@ SERVER_EDITS = [
 ]
 
 
+# ------------------------------------------------------------------ post-merge check 21 fixes (POSTCHECK_21.md, 2026-12-24)
+# Found by the independent post-merge check, applied as two more anchored edits on the round 21 build (so the staged
+# module stays the build of the base and live stays equal to it). Tests: test_postcheck21.py.
+CALC_EDITS += [
+    # (P1) "no rifampin" / "no enzyme inducers" led with the 3 mg double dose: _negated() only counts "no" as an answer
+    # ("no" at a clause start or alone), so a lead word right after no/without/non now gives the CHECK warning too.
+    ("        if _negated(rest):\n"
+     "            res[\"warnings\"].insert(0, \"CHECK: the call names %s but also a negation or doubt word. If that \"\n",
+     "        # post-check 21 (P1): a lead word right after no/without/non ('no rifampin', 'no enzyme inducers') is a\n"
+     "        # negation too; before, it gave LEAD DOSE (3 mg) for a woman who is not on an enzyme inducer.\n"
+     "        if _negated(rest) or (set(hit) & _negated_words(rest)):\n"
+     "            res[\"warnings\"].insert(0, \"CHECK: the call names %s but also a negation or doubt word. If that \"\n"),
+    # (P2) strength_mg / strength_per_ml: a negative strength gave negative tablet or ml counts ("-54 tablets"), a
+    # text strength ("250") or NaN/inf crashed the tool, and 0 was silently ignored. Now: a number or numeric text
+    # above 0 is used (as a number); anything else is refused before any dose is worked out.
+    ("    if weight is not None and weight_kg is not None and weight is not weight_kg:\n"
+     "        same = False\n",
+     "    # post-check 21 (P2): a strength must be a finite number above 0. Before, strength_mg=-5 gave '-54 tablets',\n"
+     "    # strength_mg='250' or NaN crashed the tool, and 0 was ignored without a word. Numeric text is read as a\n"
+     "    # number, as age and weight are.\n"
+     "    _strength = {}\n"
+     "    for _nm, _v in ((\"strength_mg\", strength_mg), (\"strength_per_ml\", strength_per_ml)):\n"
+     "        if _v is None:\n"
+     "            continue\n"
+     "        try:\n"
+     "            _f = float(_v)\n"
+     "        except (TypeError, ValueError):\n"
+     "            _f = None\n"
+     "        if _f is None or not math.isfinite(_f) or _f <= 0:\n"
+     "            return {\"error\": \"%s IS NOT A USABLE NUMBER - NO DOSE GIVEN. %s was given as %r; it must be the \"\n"
+     "                             \"strength printed on the pack, a number above 0. Call again with %s set to that \"\n"
+     "                             \"number, or leave it out to get the dose in mg only.\" % (_nm.upper(), _nm, _v, _nm)}\n"
+     "        _strength[_nm] = _f\n"
+     "    strength_mg, strength_per_ml = _strength.get(\"strength_mg\"), _strength.get(\"strength_per_ml\")\n"
+     "    if weight is not None and weight_kg is not None and weight is not weight_kg:\n"
+     "        same = False\n"),
+]
+
 def _apply_edits(src, edits, what):
     for old, new in edits:
         assert src.count(old) == 1, "%s anchor not found once (rebase round 21): %r" % (what, old[:80])

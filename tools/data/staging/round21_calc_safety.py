@@ -886,6 +886,23 @@ def drug_dose(medicine, age_years, weight=None, indication=None, route=None,
         if isinstance(_v, bool):
             return {"error": "%s IS NOT A NUMBER - NO DOSE GIVEN. %s was given as true/false (%r), not as a "
                              "number. Call again with %s set to the number." % (_nm.upper(), _nm, _v, _nm)}
+    # post-check 21 (P2): a strength must be a finite number above 0. Before, strength_mg=-5 gave '-54 tablets',
+    # strength_mg='250' or NaN crashed the tool, and 0 was ignored without a word. Numeric text is read as a
+    # number, as age and weight are.
+    _strength = {}
+    for _nm, _v in (("strength_mg", strength_mg), ("strength_per_ml", strength_per_ml)):
+        if _v is None:
+            continue
+        try:
+            _f = float(_v)
+        except (TypeError, ValueError):
+            _f = None
+        if _f is None or not math.isfinite(_f) or _f <= 0:
+            return {"error": "%s IS NOT A USABLE NUMBER - NO DOSE GIVEN. %s was given as %r; it must be the "
+                             "strength printed on the pack, a number above 0. Call again with %s set to that "
+                             "number, or leave it out to get the dose in mg only." % (_nm.upper(), _nm, _v, _nm)}
+        _strength[_nm] = _f
+    strength_mg, strength_per_ml = _strength.get("strength_mg"), _strength.get("strength_per_ml")
     if weight is not None and weight_kg is not None and weight is not weight_kg:
         same = False
         try:
@@ -1276,7 +1293,9 @@ def _drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
         hit = sorted({str(w).lower() for w in a.get("lead_if_any_word") or []} & set(_words(rest)))
         if not hit or not b.get("applies"):
             continue
-        if _negated(rest):
+        # post-check 21 (P1): a lead word right after no/without/non ('no rifampin', 'no enzyme inducers') is a
+        # negation too; before, it gave LEAD DOSE (3 mg) for a woman who is not on an enzyme inducer.
+        if _negated(rest) or (set(hit) & _negated_words(rest)):
             res["warnings"].insert(0, "CHECK: the call names %s but also a negation or doubt word. If that "
                                        "applies to this person, the dose is the other dose '%s' (in other_doses), "
                                        "not the main dose." % (", ".join(hit), b.get("label")))
