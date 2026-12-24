@@ -193,3 +193,8 @@
 - Owner 07:54: "Finish all cards within 6 hours" = option 1: Unverified to 0 and resolve all open marks (1,019 marks on 398 cards; second-vet high-risk only; GAPs stay); continue with the rest (second-vet every card) if finished. Search cap lifted to ~900 for this job, pace ~125 pages/hour, stop ~14:00.
 - Brief: /home/claude/scratch/marks/BRIEF.md (copy in cards/marks_pass/BRIEF.md); batches /home/claude/scratch/marks/batch01..20.txt; logs cards/marks_pass/batchNN.psv.
 - Repass7 done (331399c, 3acd8f9, d3d2cd1): H412, H015 -> Provisional. Unverified 5: H014 H180 H098 H286 H391.
+
+## State 2026-12-24 ~08:25 (lead, check-in)
+- Marks pass: batches 02-06, 09-11, 15, 16 done (10/20). Running: 01, 07, 08, 12-14, 17; Unverified agent (H014 H180 H098 H286 H391; H075 dropped to Unverified in batch 03).
+- Round 18 weight-for-age guard: drafted (d31f674), vetted A (7d796c4) and B (5d37f30), merger running with lead rulings (gate+confirm for 5-17 and adults >95th; >=10x ceiling not confirmable; exact-clause confirm phrase; reject NaN/inf (also a live bug); low-weight warning >5y; smoothed 95th; infant caution).
+- Hunting/trapping 8 states done (4136014, ab71102). te.com awaiting approval.
