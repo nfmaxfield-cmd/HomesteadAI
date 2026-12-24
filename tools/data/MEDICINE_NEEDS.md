@@ -332,3 +332,6 @@ Lead ruling 2026-12-24: dose amounts, timings/intervals, course lengths and tape
 
 ## 2026-12-24 gap-fill (lead g2)
 - H046 (cards/batchR1/H046.md) — trimethoprim and folic acid, NHS "Pregnancy, breastfeeding and fertility while taking trimethoprim" (https://www.nhs.uk/medicines/trimethoprim/pregnancy-breastfeeding-and-fertility-while-taking-trimethoprim, opened 2026-12-24, page reviewed 26 Nov 2025): if trying to get pregnant or in the first 12 weeks and trimethoprim is needed, a doctor "will usually prescribe a higher dose of folic acid, 5mg per day" (fertility section: "high dose folic acid (5mg per day)"). For a table round (folic acid entry, use: with trimethoprim in early pregnancy; two vetters). Card has a GAP pointer.
+
+## 2026-12-24 gap-fill (lead g0)
+- H063 (cards/batchR2/H063.md) — inhaled bronchodilator for wheeze after smoke inhalation: Merck Consumer "Smoke Inhalation" (https://merckmanuals.com/home/injuries-and-poisoning/burns/smoke-inhalation, opened 2026-12-24) says wheezing "may be treated with albuterol" mist by face mask. No dose read. Same medicine as the H095 salbutamol GAP; needs a dose-table entry (medicine round).
