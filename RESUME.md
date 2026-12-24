@@ -246,3 +246,7 @@
 ## 2026-12-24 ~13:48 check-in
 - Round 21 vet A done (9b782c3): merge c1/c2, d1, e; drop a1, b1, b2. Fix age-band edges in code (max_age_exclusive; ~100 band gaps across the table); EC lead with 3 mg when an enzyme inducer is named; age display 4 sig figs under 1 y. Later set round: pelvic-infection antibiotics under-12 refusal; prophylaxis main-use widening.
 - Running: round 21 vet B.
+
+## 2026-12-24 ~14:20 check-in
+- Round 21 vet B done (a596530): live holes found — bool age/strength read as numbers on all paths; SDK fallback path coerces pregnant "yes"/1 and weight_confirmed "true" into True. "no wound" still gives prophylaxis dose.
+- Round 21 merger running with lead rulings (merge c1/c2, d1, bool/type guard on all 4 paths, max_age_exclusive for zinc/vitamin A (+vit D/levothyroxine where pure arithmetic), EC 3 mg lead for inducers; drop a1/b1/b2; vet B chain-check test).
