@@ -1,0 +1,34 @@
+calls 16548 same 16296 diff 252
+42 ('emergency contraception, no drugs such as rifampin', 'lead', 'nolead')
+42 ('emergency contraception, no medication or rifampin', 'lead', 'nolead')
+42 ('emergency contraception, no medication such as rifampin or efavirenz', 'lead', 'nolead')
+42 ('emergency contraception, no medicines or rifampin', 'lead', 'nolead')
+42 ('emergency contraception, no medicines such as rifampin', 'lead', 'nolead')
+42 ('emergency contraception, no vomiting on phenytoin', 'lead', 'nolead')
+CHECK   emergency contraception, no medicines such as rifampin
+noroute emergency contraception, no medicine like rifampin
+CHECK   emergency contraception, no drugs such as rifampin
+noroute emergency contraception, takes no medicines such as rifampin
+CHECK   emergency contraception, no medication or rifampin
+noroute emergency contraception, rifampin - none
+noroute emergency contraception, rifampin none
+LEAD    emergency contraception, no vomiting, rifampin
+CHECK   emergency contraception, no vomiting on phenytoin
+noroute emergency contraception, no other drugs on rifampin
+CHECK   emergency contraception, no enzyme inducing drugs or medicines
+CHECK   emergency contraception, no enzyme inducing drugs such as rifampin
+CHECK   emergency contraception, no medicines or rifampin
+CHECK   emergency contraception, no medication such as rifampin or efavirenz
+CHECK   emergency contraception, not taking enzyme inducing drugs such as rifampin
+CHECK   emergency contraception, she is not taking rifampin
+CHECK   emergency contraception, rape no drugs such as rifampin
+MAIN    emergency contraception, no drugs
+CHECK   emergency contraception, no inducers
+CHECK   emergency contraception, no rifampicin
+Traceback (most recent call last):
+  File "/tmp/rv/p1c.py", line 14, in <module>
+    print("%-7s %s%s"%(tag(cs.drug_dose("levonorgestrel",25,60,indication=pre+p,weight_unit="kg")),pre,p))
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+
+[exited with code 0]

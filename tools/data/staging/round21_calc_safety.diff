@@ -1,6 +1,6 @@
 --- a/tools/homestead_tools/calc_safety.py
 +++ b/tools/homestead_tools/calc_safety.py
-@@ -87,6 +87,22 @@
+@@ -87,6 +87,36 @@
      return bool(_NEG_RE.search(q)) or bool(_DOUBT_WORDS & set(_words(q)))
  
  
@@ -20,10 +20,24 @@
 +    return out
 +
 +
++def _clause_negated_words(q):
++    """Whole words of q that come anywhere after 'no', 'without' or 'non' in the same clause (review of
++    post-check 21, 2026-12-24). Used for lead_if_any_word only: 'no medicines such as rifampin' and 'no drugs
++    such as rifampin' put the lead word 3+ words after 'no', past _negated_words' 2-word window, and gave
++    LEAD DOSE. A comma, semicolon etc. ends the clause, so 'no vomiting, on carbamazepine' still leads."""
++    out = set()
++    for clause in re.split(r"[,;.:!?()\n]", str(q or "").lower()):
++        ws = _words(clause)
++        for i, w in enumerate(ws):
++            if _REQ_NEG_WORDS & set(ws[:i]):
++                out.add(w)
++    return out
++
++
  def _excluded_by_words(e, q):
      """True if the indication carries one of the entry's excluded_if_any_word (e.g. 'treatment' on a
      prevention entry). The entry id itself never excludes."""
-@@ -127,15 +143,34 @@
+@@ -127,15 +157,34 @@
      return _fmt(x)
  
  
@@ -59,7 +73,7 @@
      if mx - math.floor(mx) >= 0.98 - 1e-9:
          return age >= math.ceil(mx)
      return age > mx
-@@ -152,10 +187,12 @@
+@@ -152,10 +201,12 @@
      this age/weight, else None. Uses only spec's own limits."""
      mn = spec.get("min_age_years")
      if mn is not None and age < mn - 1e-9:
@@ -75,7 +89,7 @@
      mw = spec.get("min_weight_kg")
      if mw is not None and weight < mw - 1e-9:
          return "Not covered under %s kg (person is %s kg)." % (_fmt(mw), _fmt(weight))
-@@ -163,7 +200,7 @@
+@@ -163,7 +214,7 @@
      if xw is not None and weight >= xw:
          return "Only covers weight under %s kg (person is %s kg)." % (_fmt(xw), _fmt(weight))
      if _adult_only_fixed(spec) and age < ADULT_YEARS:
@@ -84,7 +98,7 @@
      if age < NEWBORN_YEARS and not newborn_ok and mn is None:
          return "Newborns (under 1 month) are not covered by this source."
      return None
-@@ -174,12 +211,13 @@
+@@ -174,12 +225,13 @@
      """Plain text of an entry's age/weight limits, e.g. 'age 1 to 6.99 years, 15 kg and over'."""
      parts = []
      mn, mx = e.get("min_age_years"), e.get("max_age_years")
@@ -101,7 +115,7 @@
      mw, xw = e.get("min_weight_kg"), e.get("max_weight_kg")
      if mw is not None and xw is not None:
          parts.append("%s to under %s kg" % (_fmt(mw), _fmt(xw)))
-@@ -202,8 +240,8 @@
+@@ -202,8 +254,8 @@
      mn, mx = e.get("min_age_years"), e.get("max_age_years")
      if mn is not None and age < mn:
          d = max(d, (mn - age) / max(mn, 1e-3))
@@ -112,7 +126,7 @@
      mw, xw = e.get("min_weight_kg"), e.get("max_weight_kg")
      if mw is not None and weight < mw:
          d = max(d, (mw - weight) / mw)
-@@ -835,6 +873,36 @@
+@@ -835,6 +887,36 @@
      yourself. weight_kg is a keyword-only legacy name: it is accepted only with weight_unit 'kg' (a number
      named kg sent with 'lb' or 'g' is refused - lead ruling A R1). weight_confirmed=True is the same as adding a
      ', weight confirmed' clause to the indication (same rules)."""
@@ -149,7 +163,7 @@
      if weight is not None and weight_kg is not None and weight is not weight_kg:
          same = False
          try:
-@@ -1115,7 +1183,9 @@
+@@ -1115,7 +1197,9 @@
              if _negated(q) or not any(k.lower() in _strip_own_use(e, q) for k in cc.get("keywords", [])):
                  return False
              need = {w.lower() for w in cc.get("requires_any_word") or []}
@@ -160,7 +174,7 @@
          if not all(_confirmed(e) for e in gated):
              return {"confirm": [{"id": e.get("id"), "question": e["confirm_condition"].get("question")}
                                  for e in gated if not _confirmed(e)],
-@@ -1215,6 +1285,27 @@
+@@ -1215,6 +1299,28 @@
      if res["other_doses"]:
          res["other_doses_note"] = ("Other sources give these doses. They are shown alongside the main "
                                     "dose; see disagreements for how they differ.")
@@ -174,7 +188,8 @@
 +            continue
 +        # post-check 21 (P1): a lead word right after no/without/non ('no rifampin', 'no enzyme inducers') is a
 +        # negation too; before, it gave LEAD DOSE (3 mg) for a woman who is not on an enzyme inducer.
-+        if _negated(rest) or (set(hit) & _negated_words(rest)):
++        # review of post-check 21: the whole clause before the lead word counts ('no drugs such as rifampin').
++        if _negated(rest) or (set(hit) & _clause_negated_words(rest)):
 +            res["warnings"].insert(0, "CHECK: the call names %s but also a negation or doubt word. If that "
 +                                       "applies to this person, the dose is the other dose '%s' (in other_doses), "
 +                                       "not the main dose." % (", ".join(hit), b.get("label")))

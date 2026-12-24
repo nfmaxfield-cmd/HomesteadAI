@@ -103,6 +103,20 @@ def _negated_words(q):
     return out
 
 
+def _clause_negated_words(q):
+    """Whole words of q that come anywhere after 'no', 'without' or 'non' in the same clause (review of
+    post-check 21, 2026-12-24). Used for lead_if_any_word only: 'no medicines such as rifampin' and 'no drugs
+    such as rifampin' put the lead word 3+ words after 'no', past _negated_words' 2-word window, and gave
+    LEAD DOSE. A comma, semicolon etc. ends the clause, so 'no vomiting, on carbamazepine' still leads."""
+    out = set()
+    for clause in re.split(r"[,;.:!?()\n]", str(q or "").lower()):
+        ws = _words(clause)
+        for i, w in enumerate(ws):
+            if _REQ_NEG_WORDS & set(ws[:i]):
+                out.add(w)
+    return out
+
+
 def _excluded_by_words(e, q):
     """True if the indication carries one of the entry's excluded_if_any_word (e.g. 'treatment' on a
     prevention entry). The entry id itself never excludes."""
@@ -1295,7 +1309,8 @@ def _drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
             continue
         # post-check 21 (P1): a lead word right after no/without/non ('no rifampin', 'no enzyme inducers') is a
         # negation too; before, it gave LEAD DOSE (3 mg) for a woman who is not on an enzyme inducer.
-        if _negated(rest) or (set(hit) & _negated_words(rest)):
+        # review of post-check 21: the whole clause before the lead word counts ('no drugs such as rifampin').
+        if _negated(rest) or (set(hit) & _clause_negated_words(rest)):
             res["warnings"].insert(0, "CHECK: the call names %s but also a negation or doubt word. If that "
                                        "applies to this person, the dose is the other dose '%s' (in other_doses), "
                                        "not the main dose." % (", ".join(hit), b.get("label")))

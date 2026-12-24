@@ -494,6 +494,32 @@ CALC_EDITS += [
      "        same = False\n"),
 ]
 
+# ------------------------------------------------------------------ review of post-check 21 (REVIEW_POSTCHECK_21.md, 2026-12-24)
+# (R1) P1's 2-word window missed "no medicines such as rifampin", "no drugs such as rifampin", "no medication or
+# rifampin": these route (the main use text carries "medicines or medication such as") and still gave LEAD DOSE.
+# The lead check now counts no/without/non anywhere earlier in the same clause. Tests: test_review_postcheck21.py.
+CALC_EDITS += [
+    ("def _excluded_by_words(e, q):\n",
+     "def _clause_negated_words(q):\n"
+     "    \"\"\"Whole words of q that come anywhere after 'no', 'without' or 'non' in the same clause (review of\n"
+     "    post-check 21, 2026-12-24). Used for lead_if_any_word only: 'no medicines such as rifampin' and 'no drugs\n"
+     "    such as rifampin' put the lead word 3+ words after 'no', past _negated_words' 2-word window, and gave\n"
+     "    LEAD DOSE. A comma, semicolon etc. ends the clause, so 'no vomiting, on carbamazepine' still leads.\"\"\"\n"
+     "    out = set()\n"
+     "    for clause in re.split(r\"[,;.:!?()\\n]\", str(q or \"\").lower()):\n"
+     "        ws = _words(clause)\n"
+     "        for i, w in enumerate(ws):\n"
+     "            if _REQ_NEG_WORDS & set(ws[:i]):\n"
+     "                out.add(w)\n"
+     "    return out\n"
+     "\n"
+     "\n"
+     "def _excluded_by_words(e, q):\n"),
+    ("        if _negated(rest) or (set(hit) & _negated_words(rest)):\n",
+     "        # review of post-check 21: the whole clause before the lead word counts ('no drugs such as rifampin').\n"
+     "        if _negated(rest) or (set(hit) & _clause_negated_words(rest)):\n"),
+]
+
 def _apply_edits(src, edits, what):
     for old, new in edits:
         assert src.count(old) == 1, "%s anchor not found once (rebase round 21): %r" % (what, old[:80])
