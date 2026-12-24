@@ -154,3 +154,9 @@
 - Library status counts (CARD line): 36 Unverified, ~768 Provisional, 3 Verified (grep "status X" on CARD lines).
 - Re-pass 5G resumed after its permission prompt was withdrawn (told: no PDFs, no off-domain hosts). 5D still waiting on owner permission prompt.
 - Most remaining Unverified cards wait on owner decisions (document libraries, planning cards). Next optional work: HR TB prevention entry (PREV15), retry NBK613096 (WHO A4.1).
+
+## State 2026-12-24 ~05:00 (lead, check-in)
+- Re-pass 5G done (58f82bc: H213 H377 H407 -> Provisional; H335 OSHA fall rules; H410 not reached). 5D done (55f0e62: no upgrades; H421 WHO Vol 4 PDF lead).
+- Permission-prompt cause nearly confirmed: direct PDF downloads with query strings (apps.who.int/iris/bitstream/...pdf?sequence=5&isAllowed=y) and off-host redirects.
+- Running: med round 16 drafter (3HR TB prevention new entries, staging only).
+- Remaining Unverified worth a pass when unblocked: H410, H412, H417, H419, H421 (needs WHO Vol 4 PDF), H432, H433, H444, H335 framing.
