@@ -30,3 +30,19 @@ H418 | STEP label | unverified: Type 2 sign wording | corrected | [1] | sign con
 H429 | FACT species-2 | unverified: webbing silk tubes | to GAP | [6] Clemson HGIC 2416 (new) tried | NCSU [1] fetch blocked (permission timeout); Clemson silent on webbing
 H429 | FACT herbs | unverified: may attract pantry pests | to GAP | [6] tried | not on Clemson; needs NCSU re-read
 H462 | STEP sterilise: dry heat or steam-2 | unverified: canner reaches 121C at 15-20 lb | corrected | [4] NDSU Pressure Can It Right (new) | "at 250 F under 15 psi"; labelled inference; altitude note
+H527 | STEP custom map | unverified: centre anywhere | confirmed | [1] USGS FAQ | "an exclusive feature of OnDemand Topos"; layers selectable
+H579 | FACT scc-trend | unverified: sudden rise | confirmed | [1] MSU P4132 PDF | sudden rise more indicative than absolute number
+H579 | FACT backup | unverified premise | confirmed | [1] | inference premise now confirmed
+H579 | VET first 2026-12-23 | history mention | relabelled | - | 
+H686 | FACT wool felts | unverified: [2] not re-opened | confirmed | [2] UMN Folder 611-1981 | verbatim
+H686 | DONT hot water wool | unverified: [2] not re-opened | confirmed | [2] | verbatim
+H686 | FACT tannin | unverified: bio-mordant clause | corrected | [8] Benli 2024 review on NCBI PMC (new) | tannin plants as bio-mordants sourced; aluminium-accumulating plants to GAP al-plants; Springer DOI URL not in search results so not re-fetched
+H686 | VET2 second 2026-12-23 status | history mention | relabelled | - | 
+H686 | VET first 2026-12-23 | history mention | relabelled | - | 
+H711 | STEP aframe-build | unverified: fastening | corrected | [1] FAO x6707e06 | bolted loosely 30 cm below tops; cross-piece bolted at 1.60 m; 2 x 6 cm soft wood
+H711 | FACT swale-stakes | unsupported: 10 m staking for A-frame | removed | [1] | no pin spacing printed; 4 m per set-up added to aframe-use
+H711 | STEP aframe-use | inline unsupported: 10 m stakes | corrected | [1] | replaced by no printed spacing, about 4 m per set-up
+H772 | FACT heritability: writer items | unsupported: drought | confirmed | [1] Cornell Small Farms | "susceptibility to disease or stressors such as drought"
+H772 | FACT heritability: writer items | unverified: many genes / one gene | confirmed | [1] | verbatim
+H772 | FACT inference: easy wins first | unsupported premise | relabelled | [1] | premise confirmed
+H772 | WARN diversity | unverified: keep variation | confirmed | [1] | "preserving genetic variation that doesn't have any negative impact"
