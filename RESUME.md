@@ -184,3 +184,7 @@
 - Queued for next owner message (search budget ~used): second vets H776/H630/H778 (NH 627:4 III(b)(c) possible reversed sense), H808/H065, H559 (stock hazards), 7 water/building cards; re-open un-reopened CDC/USFWS/Maine/NWS pages.
 - New approval box: malegislature.gov mi.gov nysenate.gov rilegislature.gov vermont.gov iccsafe.org ri.gov uri.edu healthvermont.gov vtfishandwildlife.com leevalley.com finewoodworking.com ccohs.gc.ca mtu.edu stlouisfed.org iko.com (rcfp.org not recommended).
 - Owner Q new: round 17 newborn <4 kg 3HR liquid band allowed while 4 kg+ entries refuse newborns.
+
+## State 2026-12-24 ~07:40 (lead)
+- Med round 17 MERGED (1f8fbd1): 491 live (+5 child 3HR prevention entries, MSF Table 16.2; 5 live entries appended). Lead rulings: newborn_ok true on 4-7.9 kg band (inference); tablets-per-10 ml stays GAP (owner Q); MSF not independent of WHO-PQ (no Verified). 994/5438 calc calls changed, all intended. 99 tests pass.
+- Known calculator gap (pre-existing, C1): no weight-for-age plausibility check (grams/pounds land in adult bands). Round 18 queued for next owner message.
