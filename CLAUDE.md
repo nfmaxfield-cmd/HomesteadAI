@@ -1,6 +1,6 @@
 # HomesteadAI — offline homestead AI and its vetted card library
 
-Owner: Nick. Purpose: an offline AI plus library for a future off-grid homestead (US or Canada), for a scenario about 2 years out where the rule of law has broken down. Runs on a Dell Inspiron 16 5630 (16 GB, Windows 11) with LM Studio, AnythingLLM, Kiwix and the homestead-tools MCP server (see docs/build_instructions.md).
+Owner: Nick. Purpose: an offline AI plus library for a future off-grid homestead (shortlist: New England, New York or Michigan), for a scenario about 2 years out where the rule of law has broken down. Runs on a Dell Inspiron 16 5630 (16 GB, Windows 11) with LM Studio, AnythingLLM, Kiwix and the homestead-tools MCP server (see docs/build_instructions.md).
 
 ## Hard rule learned 2026-12-17
 The whole library (575 cards, 90-entry dose table, tools, 615 approved sites) was lost when the cloud workspace was replaced, because it lived only there.
@@ -24,6 +24,9 @@ Lead with the realistic PRIMARY method and the BACKUP, and give planning numbers
 - (Owner, 2026-12-23) Logic is allowed: where no source covers a point, a card may carry a conclusion inferred from sourced facts, labelled "inference" with the facts it rests on. Vetters check the logic and keep sound inferences. No new numbers and no medicine doses by inference.
 - Never write a number that was not read on an opened page. Writer or vetter adaptations are labelled as such.
 - Medicine doses on cards only via TOOL drug_dose records that match tools/data/drug_doses.json; anything else is a GAP.
+- (Owner, 2026-12-24) Document libraries allowed: a copy hosted on a recognised library (SuSanA, SSWM, NCBI Bookshelf, Project Gutenberg and similar approved hosts) counts as the original publisher's source, credited to that publisher and noting where the copy was read. The "copy on library/other site - owner rule pending" marks are resolved by this.
+- (Owner, 2026-12-24) Planning cards: a card whose PRIMARY/BACKUP are household planning choices no source can settle may be Provisional when every safety fact on it is sourced and every planning choice is clearly labelled (writer adaptation / owner policy).
+- (Owner, 2026-12-24) Location shortlist: New England (CT, RI, MA, VT, NH, ME), New York or Michigan. Regional cards cover these states (Canada content may stay but is secondary).
 
 ## Vetting
 Writer -> first vetter (never deletes; marks [unsupported]/[unverified] or turns into GAP) -> second vetter for high-risk cards (re-checks from scratch, may remove unsupported records, resolves). Medicine entries: two independent vetters before merge, then all tests.
