@@ -1,0 +1,43 @@
+card | record label | mark | outcome | source | note
+H010 | FACT walls | unsupported: Tier 3 sole support | to GAP | [7] Fry thesis (Tier 3) | kept as labelled Tier 3 lead; no Tier 1/2 source on capture-wall depth
+H010 | FACT filter | unsupported: Tier 3 sole support | to GAP | [7] | Tier 3 lead kept as GAP
+H010 | FACT reservoir | unsupported: Tier 3 sole support | to GAP | [7] | Tier 3 lead kept as GAP; reservoir sizing GAP already open (box-design)
+H010 | STEP pipes | unsupported: Tier 3 sole support | to GAP | [7] | Tier 3 lead kept as GAP
+H010 | EXAMPLE sizing | unsupported: Tier 3 sole support | to GAP | [7] | arithmetic 6 L/min x 11 h = 3.96 m3 checked; Tier 3 lead
+H011 | WARN shrinking | unsupported: [2] does not discuss shrinking ponds | corrected | [5] NDSU Extension 2017 (new) | re-sourced with NDSU wording
+H058 | STEP plastic film | unverified: heat-shrink/hair dryer/single use | confirmed | [2] NRCan s.8 (natural-resources.canada.ca) | split into STEP + WARN plastic film-2; 35% figure added beside 25%
+H194 | FACT ignite | unverified: chemical-reaction step | confirmed | [1] UMN 1979 | quote added
+H194 | WARN mould | unverified: palatability/mycotoxin | confirmed | [1] UMN 1979 | quotes added
+H204 | WARN frost | unverified: cool-season greens and roots | corrected | [7] MSU Extension 2025 (new) | lettuce/spinach are damaged by frost; roots, cabbage, Brussels sprouts tolerate light frost; split frost-2
+H303 | VET2 second 2026-12-17 | history line | no action | - | marks already resolved 12-17
+H364 | FACT coef-max | unverified: several generations | confirmed | [1] UKY ASC-223 | full quote added
+H386 | STEP BACKUP | unverified: cold plate | confirmed | [2] OSU SP 50-746 | quote added
+H386 | FACT too soft: causes | unverified: undercooking | confirmed | [2] | quote added
+H386 | STEP too soft: wait | unverified: plum/bottled juice | to GAP | [1] NCHFP not openable (permission) | GAP slow-setting jellies; 2-week quote from [2]
+H428 | FACT disinfect | unverified: line drying, hot vs warm | confirmed | [1] UMN 1981 | quotes added
+H428 | STEP mildew-2 | unverified: 3/4 cup water | to GAP | [2] UGA not openable (permission) | GAP mildew-water
+H455 | DECIDE which red eye-2 | unverified: no source | corrected | [3] NHS Conjunctivitis (new) | re-sourced; added STOP which red eye-3 and STEP conjunctivitis care; GAP conjunctivitis narrowed
+H491 | FACT stress reactions | unverified: avoidance, jumpy | corrected | [1] mhGAP-HIG | list rewritten to page; avoidance/jumpy to GAP stress-avoidance
+H491 | FACT depression: recognition | unverified: considerable difficulty | confirmed | [1] | quote
+H491 | FACT low mood 2 weeks | unverified: struggling with stress | confirmed | [2] NHS anger | quote
+H491 | STEP rule out other causes first-2 | unverified: prolonged grief | confirmed | [1] | quote
+H491 | STEP PRIMARY psychosocial care | unverified: pleasurable activities, routine | confirmed | [1] | page wording
+H491 | STEP self-help-2 | unverified: focus on what you can change | corrected | [2] NHS anger | NHS wording 'do not focus on things you cannot change'
+H491 | STEP BACKUP structured talking therapy | unverified: therapy list | confirmed | [1] | list confirmed
+H491 | VET first / VET2 second 12-23 | history lines | no action | - | resolved above
+H521 | FACT driving | unverified: [3] not re-opened | confirmed | [3] OSU 4-H1321 | both quotes; body behind external link
+H521 | VET first 12-23 | history line | no action | - | -
+H575 | FACT compost-size | unverified | confirmed | [1] OSU ANSI-8219 | quote
+H575 | VET first / VET2 second 12-23 | history lines | no action | - | resolved above
+H591 | VET first 12-23 | history: Unverified until [1] re-opened | no action | - | resolved by VET2 2026-12-23 (EPA re-opened)
+H623 | FACT tinned | unverified: meta description only | confirmed | [1] BoatUS | meta description confirmed; body still not served; tinned-why note updated
+H623 | VET first 12-23 | history line | no action | - | -
+H647 | STOP roof collapse | unverified: varies greatly | confirmed | [1] USGS FS 027-00 | quote
+H647 | WARN filters | unverified: overheating | confirmed | [1] | quote; filter collapse added
+H647 | VET/VET2 12-23 | history lines (3) | no action | - | resolved above
+H684 | STEP sticker spacing | unverified: one foot better | confirmed | [1] Penn State | quote
+H684 | FACT drying time | unverified: much quicker | confirmed | [1] | quote
+H684 | VET first / VET2 12-23 | history lines | no action | - | lockout already GAP
+H692 | STEP square corner + VET/VET2 | history wording | relabelled | - | '[unverified]' wording in inference note reworded; claims already replaced in re-pass 4e
+H710 | VET first / VET2 12-23 | history lines | no action | - | 'west' resolved by USGS [5]
+H725 | FACT Knovel | unverified: handbooks and encyclopedias | confirmed | [2] Purdue guide | paraphrase confirmed
