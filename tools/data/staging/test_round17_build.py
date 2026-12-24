@@ -136,7 +136,8 @@ def test_calculator_on_temp_copy():
     assert not errs
     HR = "HR fixed-dose combination"
     OK = "TB prevention, active TB ruled out"
-    calls = [(HR, 0.02, 2.5, OK, None), (HR, 0.5, 4, OK, None), (HR, 0.8, 7.99, OK, None), (HR, 1, 8, OK, None),
+    # round 18 merge: 0.5 y at 4 kg is now under the WHO -3 SD band (weight check); the band edge is tested at 0.1 y
+    calls = [(HR, 0.02, 2.5, OK, None), (HR, 0.1, 4, OK, None), (HR, 0.8, 7.99, OK, None), (HR, 1, 8, OK, None),
              (HR, 3, 12, OK, None), (HR, 5, 16, OK, None), (HR, 7, 24.99, OK, None), (HR, 8, 25, OK, None),
              (HR, 3, 12, "TB prevention", None), (HR, 3, 12, "TB prevention, active TB not ruled out", None),
              (HR, 3, 12, "tuberculosis treatment", None), (HR, 0.02, 4.2, OK, None)]

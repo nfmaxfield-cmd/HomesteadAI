@@ -15,7 +15,11 @@ os.environ.setdefault("HOMESTEAD_TOOLDATA", os.path.join(TOOLS, "data"))
 spec = importlib.util.spec_from_file_location("r18cs", os.path.join(HERE, "round18_calc_safety.py"))
 cs = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(cs)
-from homestead_tools import calc_safety as live  # noqa: E402
+# round 18 merge: "live" here means the module as it was before the merge (archived copy), so these
+# draft tests keep testing the draft against the pre-guard behaviour
+_sp = importlib.util.spec_from_file_location("cs_before18", os.path.join(TOOLS, "homestead_tools", "calc_safety.before_18merge.py"))
+live = importlib.util.module_from_spec(_sp)
+_sp.loader.exec_module(live)
 
 HR, OK = "HR fixed-dose combination", "TB prevention, active TB ruled out"
 G = json.load(open(os.path.join(HERE, "round18_growth_limits.json")))

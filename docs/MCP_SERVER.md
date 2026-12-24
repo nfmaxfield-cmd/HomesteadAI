@@ -173,6 +173,7 @@ For any medicine dose, call drug_dose and give only what it returns; never dose 
 ## Notes for maintainers
 - Built-in server: newline-delimited JSON-RPC 2.0 on stdin/stdout, methods `initialize`, `ping`, `tools/list`, `tools/call` (plus empty `resources/list`, `prompts/list`). Tested with the official `mcp` 2.3.0 Python client.
 - `--sdk` runs the same tools through `mcp` 2.x (`MCPServer`). The SDK renamed FastMCP to MCPServer in 2.0, which is why the built-in server is the default: no package version can break it.
+- Weight check (round 18): `drug_dose` refuses a weight that is not plausible for the age (grams, pounds, slipped decimal) and asks to re-check; limits are in `tools/data/growth_limits.json` (same folder as the dose table; `HOMESTEAD_GROWTH` overrides). A real but unusual weight is confirmed with `weight_confirmed: true` or a separate `, weight confirmed` clause in the indication.
 - Env: `HOMESTEAD_TOOLDATA` (dose table and index folder), `HOMESTEAD_CARDS` (cards folder), `HOMESTEAD_CARDS_INDEX` (index file).
 - `cards_index.json` is not committed (it is rebuilt from the cards); a card whose file size or modified time differs from the index is re-read from its file.
 - Tests: `cd tools && python3 -m pytest -q homestead_tools`.

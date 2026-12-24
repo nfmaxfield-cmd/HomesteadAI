@@ -429,9 +429,292 @@ def _match_indication(cands, indication):
             if all(w in set(_words(_base_use(e.get("indication")))) for w in words)]
 
 
+# ---------------------------------------------------------------- weight-for-age guard
+# Added round 18 (merged 2026-12-24; vetter B round 17 C1; draft MED_DRAFT_18, vets MED_VET_18_A/B, merge
+# MED_MERGE_18): a weight that is not plausible for the age (weight entered in grams or pounds, or with a
+# slipped decimal point) gets no dose; the reply asks to check the units and shows the weight converted from
+# g and lb (arithmetic, labelled). Limits come only from tools/data/growth_limits.json (sources and values in
+# that file). Sex is not an input, so the widest of the male/female values is used. A real but unusual weight
+# is let through when the indication carries a clause that is exactly "weight confirmed" (see
+# _split_weight_confirm), unless the weight is one that cannot be a real kg weight (grams rule, 10 x rules).
+WEIGHT_CONFIRM_PHRASE = "weight confirmed"
+# Toggle kept per the owner's keep-features rule (lead ruling 1, round 18): True brings back the draft's
+# warning-only path for adults above the 95th percentile (dose given with a CHECK UNITS warning). Default OFF:
+# adults above the 95th are gated and need the confirm phrase, like children.
+ADULT_HIGH_WARN_ONLY = False
+# a whole clause (split on ; , . newline) that is exactly the phrase, optionally followed by "yes"
+_WCONF_EXACT_RE = re.compile(r"^\s*weight\s+confirmed(?:\s*[:=\-]?\s*yes)?\s*$", re.I)
+_WCONF_ANY_RE = re.compile(r"\bweight\s+confirmed\b", re.I)
+_CLAUSE_SPLIT_RE = re.compile(r"([;,.\n])")
+_GROWTH = {}
+
+
+def load_growth(path=None):
+    if path is None:
+        path = os.environ.get("HOMESTEAD_GROWTH") or os.path.join(_data_dir(), "growth_limits.json")
+        if not os.path.exists(path):
+            # growth limits are not part of a test fixture's data folder: use the package's own data
+            path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data",
+                                "growth_limits.json")
+    if path not in _GROWTH:
+        with open(path, encoding="utf-8") as f:
+            _GROWTH[path] = json.load(f)
+    return _GROWTH[path]
+
+
+def _split_weight_confirm(indication):
+    """(indication without the exact 'weight confirmed' clauses, True/False/None).
+    Allow-list (lead ruling 3, round 18; vetter B B3/B4, vetter A F2): a confirmation counts only when a whole
+    clause (split on ; , . newline) is exactly 'weight confirmed' (case-insensitive, optional ': yes' / ' yes').
+    Only those clauses are removed. False (refused) when any other clause still carries the phrase (it stays in
+    the indication, so condition matching and the condition-negation guard still see it), when a remaining
+    clause about the weight is negated or doubted, or when a bare 'no'/'not' clause comes right before the
+    exact clause. None = no exact clause and no phrase."""
+    if indication is None:
+        return None, None
+    text = str(indication)
+    parts = _CLAUSE_SPLIT_RE.split(text)          # [clause, sep, clause, sep, ..., clause]
+    clauses, seps = parts[0::2], parts[1::2]
+    exact = [i for i, c in enumerate(clauses) if _WCONF_EXACT_RE.match(c)]
+    other_phrase = any(_WCONF_ANY_RE.search(c) for i, c in enumerate(clauses) if i not in exact)
+    if not exact:
+        return indication, (False if other_phrase else None)
+    ok = not other_phrase
+    for i in exact:
+        # a bare negative answer just before the clause ("no, weight confirmed")
+        j = i - 1
+        while j >= 0 and not clauses[j].strip():
+            j -= 1
+        if j >= 0 and re.match(r"^\s*(?:no|not|nope|none|n)\s*[:\-]?\s*$", clauses[j], re.I):
+            ok = False
+    keep = [c for i, c in enumerate(clauses) if i not in exact]
+    # negation guard on the remaining text: a remaining clause about the weight that is negated or doubted
+    if any(re.search(r"\bweigh", c, re.I) and _negated(c) for c in keep):
+        ok = False
+    out = ""
+    for i, c in enumerate(clauses):
+        if i in exact:
+            continue
+        out += (seps[i - 1] if i > 0 else "") + c
+    rest = re.sub(r"\s*([;,.\n])(\s*[;,.\n])+", r"\1", out)      # collapse separators left behind
+    rest = re.sub(r"^[\s;,.]+|[\s;,.]+$", "", rest)
+    return (rest or None), ok
+
+
+def _who_band(age, g):
+    """Widest WHO -3 SD .. 3 SD band (boys/girls) for the bracketing whole months (no interpolation)."""
+    w = g["who_0_5"]
+    m = age * 12.0
+    lo_m, hi_m = int(math.floor(m + 1e-9)), int(math.ceil(m - 1e-9))
+    lo_m, hi_m = max(0, min(60, lo_m)), max(0, min(60, hi_m))
+    lo = min(w["boys"][str(lo_m)][0], w["girls"][str(lo_m)][0])
+    hi = max(w["boys"][str(hi_m)][1], w["girls"][str(hi_m)][1])
+    return lo, hi, "WHO Child Growth Standards weight-for-age simplified field tables, -3 SD to 3 SD (months %d-%d, boys and girls)" % (lo_m, hi_m)
+
+
+def _adult_group(age):
+    if age >= 80:
+        return "80+"
+    d = int(math.floor(age / 10.0)) * 10
+    return "%d-%d" % (d, d + 9)
+
+
+def _nhanes_rows(age, g):
+    """[(label, [p5, p95]) ...] for this age's row (completed years, or adult age group), both sexes."""
+    n = g["nhanes_5_plus"]
+    if age < 20:
+        k = str(int(math.floor(age)))
+        return [("male age %s" % k, n["male"][k]), ("female age %s" % k, n["female"][k])]
+    k = _adult_group(age)
+    return [("men %s" % k, n["adult_male"][k]), ("women %s" % k, n["adult_female"][k])]
+
+
+def _p95_ceiling_child(age, g):
+    """Ages over 5 and under 18: the higher of this completed year's and the next year's 95th percentile
+    (next year capped at 19). Lead ruling 6 / vetter A F4 - mechanics: widening to the next year row (removes the
+    step at 5.0 y and the NHANES dips such as males 16 y); no lower limit is changed."""
+    n = g["nhanes_5_plus"]
+    k = int(math.floor(age))
+    k1 = min(19, k + 1)
+    rows = [("male age %d" % k, n["male"][str(k)]), ("female age %d" % k, n["female"][str(k)]),
+            ("male age %d" % k1, n["male"][str(k1)]), ("female age %d" % k1, n["female"][str(k1)])]
+    return max(r[1][1] for r in rows), rows
+
+
+def weight_check(age, weight):
+    """None if the weight is plausible for the age, else a dict describing the problem.
+    'gate' True = no dose without the confirm phrase; False = warning only (dose still given).
+    'confirmable' False = the confirm phrase cannot let this weight through."""
+    g = load_growth()
+    lbkg = float(g["units"]["pound_kg"])
+    birth_lo = min(g["who_0_5"]["boys"]["0"][0], g["who_0_5"]["girls"]["0"][0])
+    confirmable = True
+    if age <= 5.0 + 1e-9:
+        lo, hi, src = _who_band(age, g)
+        ceil_label = "WHO 3 SD"
+        gate = True
+        if weight >= 1000.0 * birth_lo - 1e-9:
+            prob, confirmable = "high", False
+            rule = _gram_rule(g, birth_lo)
+        elif weight >= 10.0 * hi - 1e-9:
+            prob, confirmable = "high", False
+            rule = _ten_x_rule(hi, ceil_label)
+        elif weight < lo - 1e-9:
+            prob, rule = "low", "below the lowest sourced value for this age (%s kg, -3 SD)" % _fmt(lo)
+        elif weight > hi + 1e-9:
+            prob, rule = "high", "above the highest sourced value for this age (%s kg, 3 SD)" % _fmt(hi)
+        else:
+            return None
+    else:
+        rows = _nhanes_rows(age, g)
+        p5 = min(r[1][0] for r in rows)
+        p95_own = max(r[1][1] for r in rows)
+        if age < ADULT_YEARS:
+            p95, crow = _p95_ceiling_child(age, g)
+            ceil_label = "95th percentile, higher of this year and next year"
+            src_rows = rows + [r for r in crow if r not in rows]
+        else:
+            p95, ceil_label, src_rows = p95_own, "95th percentile", rows
+        lo, hi = p5, p95
+        src = ("CDC/NCHS Anthropometric Reference Data 2015-2018, weight 5th-95th percentile (%s)" %
+               ", ".join(r[0] for r in src_rows))
+        gate = True
+        if weight >= 1000.0 * birth_lo - 1e-9:
+            prob, confirmable = "high", False
+            rule = _gram_rule(g, birth_lo)
+        elif weight >= 10.0 * p95 - 1e-9:
+            prob, confirmable = "high", False
+            rule = _ten_x_rule(p95, ceil_label)
+        elif weight <= p95_own / 10.0 + 1e-9:
+            prob, confirmable = "low", False
+            rule = ("at or under one tenth of the 95th percentile for this age (%s kg / 10 = %s kg): inference - "
+                    "no real person of this age weighs that little; a slipped decimal point is likely" % (
+                        _fmt(p95_own), _fmt(p95_own / 10.0)))
+        elif weight > p95 + 1e-9:
+            prob = "high"
+            if age < ADULT_YEARS:
+                rule = "above the 95th percentile for this age (%s kg, %s)" % (_fmt(p95), ceil_label)
+            else:
+                rule = ("above the 95th percentile for this age (%s kg); no sourced adult ceiling is held - "
+                        "confirm if real" % _fmt(p95))
+                if ADULT_HIGH_WARN_ONLY:
+                    gate = False
+        elif weight < p5 - 1e-9:
+            # lead ruling 5 / vetter B M1: over 5 y, under the 5th percentile -> warning only, dose still given
+            prob, gate = "low", False
+            rule = ("below the 5th percentile for this age (%s kg); about 5%% of real people of this age are lighter, "
+                    "so the dose is given - check the units" % _fmt(p5))
+        else:
+            return None
+    hints = {"if_entered_in_grams_kg": round(weight / 1000.0, 3),
+             "if_entered_in_pounds_kg": round(weight * lbkg, 2)}
+    if prob == "low":
+        hints["if_decimal_point_slipped_kg"] = round(weight * 10.0, 2)
+    inside = {k: (lo - 1e-9 <= v <= hi + 1e-9) for k, v in hints.items()}
+    arith = "; ".join(
+        ["%s / 1000 = %s kg (if grams)" % (_fmt(weight), _fmt(hints["if_entered_in_grams_kg"])),
+         "%s x %s = %s kg (if pounds; 1 lb = %s kg, NIST)" % (_fmt(weight), lbkg, _fmt(hints["if_entered_in_pounds_kg"]), lbkg)]
+        + (["%s x 10 = %s kg (if the decimal point slipped)" % (_fmt(weight), _fmt(hints["if_decimal_point_slipped_kg"]))]
+           if prob == "low" else []))
+    return {"problem": prob, "gate": gate, "confirmable": confirmable, "rule": rule, "sourced_range_kg": [lo, hi], "range_source": src,
+            "hints_kg": hints, "hint_inside_sourced_range": inside, "hint_arithmetic": arith}
+
+
+def _gram_rule(g, birth_lo):
+    return ("at or over %s kg = 1000 x %s kg (the lowest sourced weight at any age, WHO -3 SD at birth): "
+            "inference - read as grams it is a possible human weight, read as kg it is over %s times the "
+            "highest 95th percentile held (%s kg), so it cannot be confirmed as kg" % (
+                _fmt(1000.0 * birth_lo), _fmt(birth_lo),
+                _fmt(math.floor(1000.0 * birth_lo / _max_p95(g))), _fmt(_max_p95(g))))
+
+
+def _ten_x_rule(ceiling, label):
+    # lead ruling 2 / vetter B B1, vetter A F5, vetter B L3: same one-decimal error model as the low rule
+    return ("at or over 10 x the highest sourced value for this age (10 x %s kg = %s kg, %s): inference - "
+            "the same decimal-slip error model as the low rule (factor 10); no real person of this age weighs "
+            "that much, so it cannot be confirmed as kg" % (_fmt(ceiling), _fmt(10.0 * ceiling), label))
+
+
+def _max_p95(g):
+    n = g["nhanes_5_plus"]
+    return max(v[1] for part in ("male", "female", "adult_male", "adult_female") for v in n[part].values())
+
+
+_BABY_CONFIRMED_CAUTION = (
+    "Baby under 1 year with a weight outside the sourced range: premature, very small or unusually large babies - "
+    "check this entry's own weight and newborn limits, and get help from a trained person if you can.")
+
+
 # ---------------------------------------------------------------- main API
 def drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
-              strength_mg=None, strength_per_ml=None, pregnant=None):
+              strength_mg=None, strength_per_ml=None, pregnant=None, weight_confirmed=None):
+    """weight_confirmed=True is the same as adding a ', weight confirmed' clause to the indication (same rules)."""
+    if weight_confirmed is True:
+        indication = (str(indication) + ", " if indication not in (None, "") else "") + WEIGHT_CONFIRM_PHRASE
+    indication, wconf = _split_weight_confirm(indication)
+    res = _drug_dose_preg(medicine, age_years, weight_kg, indication, route,
+                          strength_mg, strength_per_ml, pregnant)
+    if not isinstance(res, dict):
+        return res
+    err = str(res.get("error") or "")
+    if err.startswith("age_years") or err.startswith("No vetted entry for medicine"):
+        return res
+    age, weight = float(age_years), float(weight_kg)
+    chk = weight_check(age, weight)
+    if chk is None:
+        return res
+    if not chk["gate"]:
+        if chk["problem"] == "low":
+            res["weight_units_warning"] = (
+                "CHECK UNITS: %s kg is %s. Make sure the weight is in kg and the decimal point is right (if the decimal "
+                "point slipped it is %s kg - arithmetic: %s). The result above is for %s kg." % (
+                    _fmt(weight), chk["rule"], _fmt(chk["hints_kg"]["if_decimal_point_slipped_kg"]),
+                    chk["hint_arithmetic"], _fmt(weight)))
+        else:
+            res["weight_units_warning"] = (
+                "CHECK UNITS: %s kg is %s. Make sure the weight is in kg (if it was pounds it is %s kg; if grams, %s kg - "
+                "arithmetic: %s). The result above is for %s kg." % (
+                    _fmt(weight), chk["rule"], _fmt(chk["hints_kg"]["if_entered_in_pounds_kg"]),
+                    _fmt(chk["hints_kg"]["if_entered_in_grams_kg"]), chk["hint_arithmetic"], _fmt(weight)))
+        res["weight_check"] = chk
+        return res
+    if wconf is True and chk["confirmable"]:
+        res["weight_confirmed_note"] = (
+            "The weight %s kg is %s for age %s years (%s). The caller confirmed it is a real weight in kg, so the "
+            "result is for %s kg." % (_fmt(weight), chk["rule"], _fmt(age), chk["range_source"], _fmt(weight)))
+        if age < 1.0:
+            # lead ruling 7 / vetter A: wording only, no number
+            res["weight_confirmed_caution"] = _BABY_CONFIRMED_CAUTION
+        res["weight_check"] = chk
+        return res
+    msg = ("CHECK THE WEIGHT - NO DOSE GIVEN. %s kg is %s for age %s years (%s, sourced range %s-%s kg). "
+           "Is the weight in kg? If it was entered in grams it is %s kg; if in pounds it is %s kg%s "
+           "(arithmetic: %s). Weigh again or re-check the units and call again with the weight in kg. "
+           "%s" % (
+               _fmt(weight), chk["rule"], _fmt(age), chk["range_source"], _fmt(chk["sourced_range_kg"][0]),
+               _fmt(chk["sourced_range_kg"][1]), _fmt(chk["hints_kg"]["if_entered_in_grams_kg"]),
+               _fmt(chk["hints_kg"]["if_entered_in_pounds_kg"]),
+               ("; if the decimal point slipped it is %s kg" % _fmt(chk["hints_kg"]["if_decimal_point_slipped_kg"])
+                if "if_decimal_point_slipped_kg" in chk["hints_kg"] else ""),
+               chk["hint_arithmetic"],
+               ("If %s kg really is the person's weight, call again with a separate clause that is exactly '%s' "
+                "added to the indication (e.g. '..., %s')." % (
+                    _fmt(weight), WEIGHT_CONFIRM_PHRASE, WEIGHT_CONFIRM_PHRASE)) if chk["confirmable"] else
+               "This weight cannot be confirmed as kg (see the rule above); re-enter it in kg. If the weight "
+               "really cannot be entered any other way, get help from a trained person."))
+    if wconf is True and not chk["confirmable"]:
+        msg += " (The weight confirm phrase does not apply to this weight.)"
+    if wconf is False:
+        msg += (" (The weight confirm phrase was found but not as a clause on its own, or was negated or doubted, "
+                "so it does not count.)")
+    out = {"weight_check": chk, "error": msg, "medicine": medicine, "age_years": age, "weight_kg_entered": weight}
+    if chk["confirmable"]:
+        out["confirm_phrase"] = WEIGHT_CONFIRM_PHRASE
+    return out
+
+
+def _drug_dose_preg(medicine, age_years, weight_kg, indication=None, route=None,
+                    strength_mg=None, strength_per_ml=None, pregnant=None):
     res = _drug_dose(medicine, age_years, weight_kg, indication, route,
                      strength_mg, strength_per_ml, pregnant)
     if pregnant is True and isinstance(res, dict) and res.get("id"):
@@ -449,6 +732,9 @@ def _drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
         age = float(age_years)
         weight = float(weight_kg)
     except (TypeError, ValueError):
+        return {"error": "age_years and weight_kg must be numbers."}
+    if not (math.isfinite(age) and math.isfinite(weight)):
+        # round 18 (lead ruling 4; vetter A F3, vetter B B2): NaN / infinity are not numbers for this purpose
         return {"error": "age_years and weight_kg must be numbers."}
     if age < 0 or weight <= 0:
         return {"error": "age_years must be 0 or more and weight_kg more than 0."}

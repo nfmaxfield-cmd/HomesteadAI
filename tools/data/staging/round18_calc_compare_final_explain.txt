@@ -1,0 +1,40 @@
+
+EXPLANATION OF EVERY CHANGED CLASS (lead merge, 2026-12-24). Before = calc_safety.before_18merge.py (no guard);
+after = merged calc_safety.py with lead rulings 1-7 (MED_MERGE_18.md). Same data, 138 medicine names, 491 entries.
+
+A. existing: dose/choose/confirm/error -> WEIGHT CHECK (high, confirmable). (Age, weight) pairs above the sourced
+   ceiling for the age: the round 17 HR/isoniazid band grid (e.g. 0.5 y at 12-65 kg, 3 y at 25-65 kg, 10 y at 120 kg)
+   and the round 16 generator (6-11 y at 70 kg; widened 95th 34.8-72.4 kg). Confirmable: ', weight confirmed' gives
+   the old result back. Fewer than in the draft (172 draft-gated pairs such as 10.995 y at 70 kg now pass) because of
+   ruling 6 (next year's 95th).
+B. existing: ... -> WEIGHT CHECK (high, not confirmable) (2 calls): 0.02 y and 0.5 y at 120 kg are at or over 10 x the
+   WHO 3 SD ceiling (ruling 2; the draft let them be confirmed).
+C. existing: dose -> WEIGHT CHECK (low, confirmable) (15 calls): ages 0-5 under the WHO -3 SD value (e.g. 0.02 y and
+   0.5 y at 1.2 kg). Real preterm or severely underweight babies exist: they need the confirm phrase; the reply then adds
+   the wording-only baby caution (ruling 7).
+D. existing: ... -> WEIGHT CHECK (low, not confirmable): over 5 y at or under one tenth of the age's own 95th
+   (decimal slip; generator pairs such as age 30 with child weight bands 3.5-12 kg, 10 y at 1.2-4.2 kg). Unchanged from
+   the draft.
+E. existing: dose/choose/confirm/error -> same reply + 'weight_units_warning' and 'weight_check' (784 calls): ruling 5 -
+   over 5 y, under the age's 5th percentile but above one tenth of the 95th (e.g. age 30 with child weights 16.5-50 kg,
+   10.995 y at 23 kg). The dose, choose list, confirm question or error is exactly as before; only the CHECK UNITS
+   warning is added. In the draft these had no warning at all.
+F. unit-mistake grid (138 names x 5 people x grams / pounds / decimal slip): every mistake is gated EXCEPT the 8-year-old
+   (real 25 kg) entered in pounds (55.1), which is now under the widened ceiling (age 9 95th 57.1) and gets the normal
+   dose with no warning (138 calls, unchanged from before = a missed mistake; the draft gated it). The adult in pounds
+   (154.3 kg) is now gated and confirmable (ruling 1; the draft gave the dose with a warning). Grams at every age and
+   the infant/toddler pounds and all decimal slips are gated. Real weights: all 690 unchanged.
+G. merge grid (19 calls written for the rulings):
+   - 30 y at 700 kg (gentamicin, per-kg, no cap): dose -> gated, confirmable (ruling 1, vetter A F1).
+   - 30 y at 1500 kg; 0.08 y / 10 y at 1500 kg and 3 y at 494 kg with ', weight confirmed': gated, NOT confirmable
+     (ruling 2, vetter B B1); before, these gave doses up to 75-120 g of ceftriaxone or an 'error' reply.
+   - NaN / inf age or weight: dose or OverflowError -> 'age_years and weight_kg must be numbers.' (ruling 4).
+   - 0.5 y at 17.6 kg with '; weight confirmed by nobody': gated (ruling 3; the draft confirmed it).
+   - 0.5 y at 12 kg with ', weight confirmed': before = 'No vetted entry' (the module did not know the phrase), after =
+     the 12-15.9 kg band dose with weight_confirmed_note and the baby caution (the intended confirm path).
+   - 30 y at 14 kg and 80 y at 40 kg (ceftriaxone): dose + CHECK UNITS warning (ruling 5, vetter B M1).
+   - Unchanged (as intended): 30 y 70 kg with ', unsure but weight confirmed' / ', maybe weight confirmed' and 10 y 30 kg
+     with ', weight confirmed (active TB not ruled out)' are refused before and after (the draft gave a dose for the
+     first two); 5.01 y 29 kg, 16.5 y 110 kg pass (ruling 6 removes the draft's step and dip); 12 y 88.2 kg (40 kg in
+     pounds) passes - a missed mistake caused by ruling 6.
+Unchanged: every other call (4276 of 8217), including every plausible weight.

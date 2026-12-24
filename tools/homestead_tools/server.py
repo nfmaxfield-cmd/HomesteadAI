@@ -53,11 +53,12 @@ def _annotate_uses(res, by_id, meanings):
 
 
 def drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
-              strength_mg=None, strength_per_ml=None, pregnant=None):
-    """Wraps calc_safety.drug_dose and adds status information only."""
+              strength_mg=None, strength_per_ml=None, pregnant=None, weight_confirmed=None):
+    """Wraps calc_safety.drug_dose and adds status information only. weight_confirmed=True is the same as a
+    ', weight confirmed' clause in the indication (round 18 weight-for-age guard; same clause rules)."""
     res = calc_safety.drug_dose(medicine, age_years, weight_kg, indication=indication, route=route,
                                 strength_mg=strength_mg, strength_per_ml=strength_per_ml,
-                                pregnant=pregnant)
+                                pregnant=pregnant, weight_confirmed=weight_confirmed)
     table = _table()
     meanings = table.get("status_meanings") or {}
     by_id = {e.get("id"): e for e in table.get("entries", [])}
@@ -135,7 +136,9 @@ TOOLS = [
     {"name": "drug_dose", "fn": drug_dose,
      "description": ("Dose of a medicine from the vetted offline dose table, worked out for one "
                      "person's age and weight. Returns the dose, maximums, warnings, sources and "
-                     "the entry's status, or a list of uses to choose from, or an error. Never "
+                     "the entry's status, or a list of uses to choose from, or an error. A weight that "
+                     "is not plausible for the age gets CHECK THE WEIGHT and no dose: re-check the "
+                     "units (kg, not g or lb) before calling again. Never "
                      "give a dose this tool did not return."),
      "inputSchema": {"type": "object", "properties": {
          "medicine": dict(_STR, description="Medicine name, e.g. paracetamol or acetaminophen"),
@@ -145,7 +148,10 @@ TOOLS = [
          "route": dict(_STR, description="oral, rectal, IM, IV, topical ... (optional)"),
          "strength_mg": dict(_NUM, description="Tablet strength in mg, to count tablets (optional)"),
          "strength_per_ml": dict(_NUM, description="Liquid strength in mg per mL (optional)"),
-         "pregnant": {"type": "boolean", "description": "True if the person is pregnant"}},
+         "pregnant": {"type": "boolean", "description": "True if the person is pregnant"},
+         "weight_confirmed": {"type": "boolean", "description": (
+             "Only after a CHECK THE WEIGHT reply: true if the weight really is that many kg "
+             "(re-weighed). Never set it to get past the check without re-checking.")}},
          "required": ["medicine", "age_years", "weight_kg"]}},
     {"name": "list_medicines", "fn": list_medicines,
      "description": ("List the medicines in the offline dose table (names, ids, uses, routes, "
@@ -262,9 +268,11 @@ def serve_sdk():
     @app.tool(name="drug_dose", description=TOOL_BY_NAME["drug_dose"]["description"])
     def _drug_dose(medicine: str, age_years: float, weight_kg: float, indication: str | None = None,
                    route: str | None = None, strength_mg: float | None = None,
-                   strength_per_ml: float | None = None, pregnant: bool | None = None) -> str:
+                   strength_per_ml: float | None = None, pregnant: bool | None = None,
+                   weight_confirmed: bool | None = None) -> str:
         return json.dumps(drug_dose(medicine, age_years, weight_kg, indication, route,
-                                    strength_mg, strength_per_ml, pregnant), ensure_ascii=False, indent=1)
+                                    strength_mg, strength_per_ml, pregnant, weight_confirmed),
+                          ensure_ascii=False, indent=1)
 
     @app.tool(name="list_medicines", description=TOOL_BY_NAME["list_medicines"]["description"])
     def _list_medicines(query: str | None = None) -> str:

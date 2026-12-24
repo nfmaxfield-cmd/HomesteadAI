@@ -285,7 +285,8 @@ def test_small_daily_totals_not_rounded_away():
 
 
 def test_sibling_pointer_counts_alternatives():
-    r = drug_dose("testpreg", 0.008, 1.5, indication="TEST-nb-late")
+    # round 18 merge: 1.5 kg at 0.008 y is under the WHO -3 SD band, so the weight is confirmed (preterm newborn)
+    r = drug_dose("testpreg", 0.008, 1.5, indication="TEST-nb-late", weight_confirmed=True)
     assert "use_instead" in r and any(x["id"] == "TEST-nb-early" for x in r["use_instead"]), r
 
 
@@ -666,6 +667,9 @@ _GENUINE = {"allerg": ", severe allergy", "uncomplicated": ", uncomplicated", "p
             "long-lasting": ", recurring", "active tb ruled out": ", active TB ruled out"}
 
 
+ADULT_AGE_FOR_TEST = 18
+
+
 def _live_gated():
     live = cs.load_table(LIVE_TABLE)
     out = []
@@ -679,12 +683,17 @@ def _live_gated():
         a = (a0 + a1) / 2.0 if a1 else max(a0, 30)
         if w > 20 and a < 5:
             a = 12
+        if w < 20 and not a1 and a >= ADULT_AGE_FOR_TEST:
+            a = max(a0, 1)   # round 18 merge: a child weight band at age 30 is a non-confirmable decimal-slip weight
         out.append((e, a, w))
     return live, out
 
 
 def _call(live, e, a, w, ind):
-    return _with_table(live, lambda: drug_dose(e["name"], a, w, indication=ind, route=e.get("route")))
+    # round 18 merge: the generated (age, weight) pairs are not always plausible (e.g. 9 y at 70 kg), so the
+    # weight is confirmed; these tests are about condition confirms, which the weight phrase never confirms
+    return _with_table(live, lambda: drug_dose(e["name"], a, w, indication=ind, route=e.get("route"),
+                                               weight_confirmed=True))
 
 
 def test_use_text_alone_never_confirms():
