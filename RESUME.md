@@ -204,3 +204,9 @@
 - Round 18 MERGED (bce7c53) + ruling 6 reverted (6acf7b6): weight-for-age guard live; 309 tests. Known misses: light people entered in lb. Owner Q: round 19 require weight unit.
 - Second-vet pass (151 cards, cards/vet2_pass/v00-v12): v00, v02-v06 done; running v01, v07, v08, v09.
 - Lint 0 errors; Unverified 6 (H014 H180 H098 H286 H391 H075).
+
+## State 2026-12-24 ~09:30 (lead, check-in)
+- Marks pass: 17/20 batches + sweeps s0-s2 done; running 07, 12, 14. Unverified batch U done (H014 H180 H098 H286 H391 -> Provisional). Leftovers L1 running (H075 food storage still Unverified).
+- Second-vet pass: 12/13 done; v01 running.
+- Verified push (cards/verify_pass, 111 high-risk cards, p00-p11): p00 done (0 Verified; H274 3 items short, H172 1 item short); p01-p04 running.
+- Sites waiting: te.com pa.gov.
