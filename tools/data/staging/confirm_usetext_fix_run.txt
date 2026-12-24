@@ -1,0 +1,94 @@
+Confirm use-text fix (2026-12-24): before/after calc_safety over the whole live table (data/drug_doses.json, 486 entries).
+old = git HEAD 752160a tools/homestead_tools/calc_safety.py; new = fixed working copy. Call set = round16_calc_compare.calls().
+
+CHANGED Gentamicin | age 9.036499999999998 wt 70 | ind='open fracture antibiotic prophylaxis in severe penicillin or cephalosporin allergy, added to clindamycin: type II with significant contamination, or type III: child' | preg=None | dose:gentamicin_open_fracture_contaminated_child -> confirm | use-text-only
+CHANGED Gentamicin | age 9.036499999999998 wt 70 | ind='open fracture antibiotic prophylaxis in severe penicillin or cephalosporin allergy' | preg=None | dose:gentamicin_open_fracture_contaminated_child -> confirm | use-text-only
+CHANGED Clindamycin | age 9.036499999999998 wt 70 | ind='open fracture antibiotic prophylaxis with severe penicillin or cephalosporin allergy: child' | preg=None | dose:clindamycin_open_fracture_child -> confirm | use-text-only
+CHANGED Clindamycin | age 9.036499999999998 wt 70 | ind='open fracture antibiotic prophylaxis with severe penicillin or cephalosporin allergy' | preg=None | dose:clindamycin_open_fracture_child -> confirm | use-text-only
+CHANGED Clindamycin | age 30 wt 70 | ind='open fracture antibiotic prophylaxis with severe penicillin or cephalosporin allergy: adult' | preg=None | dose:clindamycin_open_fracture_adult -> confirm | use-text-only
+CHANGED Loperamide | age 30 wt 70 | ind='long-lasting or recurring diarrhoea (doctor-diagnosed cause): adult 18 and over, prescription use' | preg=None | dose:loperamide_chronic_diarrhoea_adult -> confirm | use-text-only
+CHANGED Loperamide | age 30 wt 70 | ind='long-lasting or recurring diarrhoea (doctor-diagnosed cause)' | preg=None | dose:loperamide_chronic_diarrhoea_adult -> confirm | use-text-only
+CHANGED artemether-lumefantrine | age 30 wt 3.5 | ind='uncomplicated falciparum malaria: 2 to under 5 kg' | preg=None | dose:artemether_lumefantrine_malaria_2to4kg -> confirm | use-text-only
+CHANGED artemether-lumefantrine | age 30 wt 3.5 | ind='uncomplicated falciparum malaria' | preg=None | dose:artemether_lumefantrine_malaria_2to4kg -> confirm | use-text-only
+CHANGED artemether-lumefantrine | age 30 wt 10.0 | ind='uncomplicated falciparum malaria: 5 to under 15 kg' | preg=None | dose:artemether_lumefantrine_malaria_5to14kg -> confirm | use-text-only
+CHANGED artemether-lumefantrine | age 30 wt 20.0 | ind='uncomplicated falciparum malaria: 15 to under 25 kg' | preg=None | dose:artemether_lumefantrine_malaria_15to24kg -> confirm | use-text-only
+CHANGED artemether-lumefantrine | age 30 wt 30.0 | ind='uncomplicated falciparum malaria: 25 to under 35 kg' | preg=None | dose:artemether_lumefantrine_malaria_25to34kg -> confirm | use-text-only
+CHANGED artemether-lumefantrine | age 30 wt 70 | ind='uncomplicated falciparum malaria: 35 kg and over (including adults)' | preg=None | dose:artemether_lumefantrine_malaria_35kg -> confirm | use-text-only
+CHANGED acetazolamide | age 30 wt 70 | ind='altitude sickness prevention (AMS and HACE): adult' | preg=None | dose:acetazolamide_altitude_prevention_adult -> confirm | use-text-only
+CHANGED acetazolamide | age 30 wt 70 | ind='altitude sickness prevention (AMS and HACE)' | preg=None | dose:acetazolamide_altitude_prevention_adult -> confirm | use-text-only
+CHANGED acetazolamide | age 8.995 wt 70 | ind='altitude sickness prevention (AMS and HACE): child' | preg=None | dose:acetazolamide_altitude_prevention_child -> confirm | use-text-only
+CHANGED dexamethasone | age 30 wt 70 | ind='altitude sickness prevention (AMS and HACE): adult' | preg=None | dose:dexamethasone_altitude_prevention_adult -> confirm | use-text-only
+CHANGED dexamethasone | age 30 wt 70 | ind='altitude sickness prevention (AMS and HACE)' | preg=None | dose:dexamethasone_altitude_prevention_adult -> confirm | use-text-only
+CHANGED Nifedipine | age 30 wt 70 | ind='high altitude pulmonary edema (HAPE) prevention: adult with past HAPE' | preg=None | dose:nifedipine_hape_prevention_adult -> confirm | use-text-only
+CHANGED HR fixed-dose combination | age 30 wt 27.5 | ind='TB prevention (tuberculosis preventive therapy 3HR; latent TB infection; only once active TB disease ruled out or excluded): 25 to under 30 kg' | preg=None | dose:hr_fdc_tb_prevention_3hr_25to29kg -> confirm | use-text-only
+CHANGED HR fixed-dose combination | age 30 wt 27.5 | ind='TB prevention (tuberculosis preventive therapy 3HR; latent TB infection; only once active TB disease ruled out or excluded)' | preg=None | dose:hr_fdc_tb_prevention_3hr_25to29kg -> confirm | use-text-only
+CHANGED HR fixed-dose combination | age 30 wt 32.5 | ind='TB prevention (tuberculosis preventive therapy 3HR; latent TB infection; only once active TB disease ruled out or excluded): 30 to under 35 kg' | preg=None | dose:hr_fdc_tb_prevention_3hr_30to34kg -> confirm | use-text-only
+CHANGED HR fixed-dose combination | age 30 wt 50.0 | ind='TB prevention (tuberculosis preventive therapy 3HR; latent TB infection; only once active TB disease ruled out or excluded): 35 to under 65 kg' | preg=None | dose:hr_fdc_tb_prevention_3hr_35to64kg -> confirm | use-text-only
+CHANGED HR fixed-dose combination | age 30 wt 70 | ind='TB prevention (tuberculosis preventive therapy 3HR; latent TB infection; only once active TB disease ruled out or excluded): 65 kg and over' | preg=None | dose:hr_fdc_tb_prevention_3hr_65kg -> confirm | use-text-only
+
+By entry:
+  acetazolamide_altitude_prevention_adult       x  4  dose:acetazolamide_altitude_prevention_adult -> confirm  [use-text-only]
+  acetazolamide_altitude_prevention_child       x  4  dose:acetazolamide_altitude_prevention_child -> confirm  [use-text-only]
+  artemether_lumefantrine_malaria_15to24kg      x  4  dose:artemether_lumefantrine_malaria_15to24kg -> confirm  [use-text-only]
+  artemether_lumefantrine_malaria_25to34kg      x  4  dose:artemether_lumefantrine_malaria_25to34kg -> confirm  [use-text-only]
+  artemether_lumefantrine_malaria_2to4kg        x  4  dose:artemether_lumefantrine_malaria_2to4kg -> confirm  [use-text-only]
+  artemether_lumefantrine_malaria_35kg          x  4  dose:artemether_lumefantrine_malaria_35kg -> confirm  [use-text-only]
+  artemether_lumefantrine_malaria_5to14kg       x  4  dose:artemether_lumefantrine_malaria_5to14kg -> confirm  [use-text-only]
+  clindamycin_open_fracture_adult               x  4  dose:clindamycin_open_fracture_adult -> confirm  [use-text-only]
+  clindamycin_open_fracture_child               x  4  dose:clindamycin_open_fracture_child -> confirm  [use-text-only]
+  dexamethasone_altitude_prevention_adult       x  4  dose:dexamethasone_altitude_prevention_adult -> confirm  [use-text-only]
+  gentamicin_open_fracture_contaminated_child   x  4  dose:gentamicin_open_fracture_contaminated_child -> confirm  [use-text-only]
+  hr_fdc_tb_prevention_3hr_25to29kg             x  4  dose:hr_fdc_tb_prevention_3hr_25to29kg -> confirm  [use-text-only]
+  hr_fdc_tb_prevention_3hr_30to34kg             x  4  dose:hr_fdc_tb_prevention_3hr_30to34kg -> confirm  [use-text-only]
+  hr_fdc_tb_prevention_3hr_35to64kg             x  4  dose:hr_fdc_tb_prevention_3hr_35to64kg -> confirm  [use-text-only]
+  hr_fdc_tb_prevention_3hr_65kg                 x  4  dose:hr_fdc_tb_prevention_3hr_65kg -> confirm  [use-text-only]
+  loperamide_chronic_diarrhoea_adult            x  4  dose:loperamide_chronic_diarrhoea_adult -> confirm  [use-text-only]
+  nifedipine_hape_prevention_adult              x  2  dose:nifedipine_hape_prevention_adult -> confirm  [use-text-only]
+TOTAL calls 5276, changed 66 (unique medicine+indication shown 24), not use-text-only 0
+
+pytest (cd tools && python3 -m pytest -q):
+84 passed in 5.46s
+
+---- comparison script used (run from tools/: python3 SCRIPT data OLD_CALC_SAFETY_PY) ----
+"""Confirm use-text fix: before/after over the whole live table, same call set as round16_calc_compare.py.
+old = HEAD calc_safety.py before the fix, new = working copy. Every change must be dose -> confirm on a call
+whose confirm keyword appears only inside the entry's own use text."""
+import json, os, sys, importlib.util, collections
+sys.path.insert(0, os.path.join(os.getcwd(), "data", "staging"))
+import round16_calc_compare as rc
+data = sys.argv[1]
+old = rc.load(sys.argv[2], "cs_old"); new = rc.load(rc.NEW, "cs_new")
+table = json.load(open(os.path.join(data, "drug_doses.json")))
+for m in (old, new):
+    m.load_table = lambda path=None, _t=table: _t   # same data, cached (speed only)
+cl = rc.calls(table)
+ro = rc.run(old, data, cl); rn = rc.run(new, data, cl)
+byid = {e["id"]: e for e in table["entries"]}
+changed = 0; bad = []; groups = collections.Counter(); shown = set()
+for c, a, b in zip(cl, ro, rn):
+    if a == b:
+        continue
+    changed += 1
+    ka, kb = rc.kind(a), rc.kind(b)
+    eid = ka[5:] if ka.startswith("dose:") else None
+    ok = False
+    if eid and kb == "confirm":
+        e = byid[eid]
+        q = " ".join(str(c[3] or "").lower().split())
+        rest = new._strip_own_use(e, q)
+        kws = [k.lower() for k in e["confirm_condition"].get("keywords", [])]
+        ok = any(k in q for k in kws) and not any(k in rest for k in kws)
+    groups[(eid or "?", ka, kb, "use-text-only" if ok else "OTHER")] += 1
+    if not ok:
+        bad.append((c, ka, kb))
+    if (c[0], c[3]) not in shown:
+        shown.add((c[0], c[3]))
+        print("CHANGED %s | age %s wt %s | ind=%r | preg=%s | %s -> %s | %s" % (c[0], c[1], c[2], c[3], c[4], ka, kb,
+              "use-text-only" if ok else "OTHER"))
+print("\nBy entry:")
+for k, n in sorted(groups.items()):
+    print("  %-45s x%3d  %s -> %s  [%s]" % (k[0], n, k[1], k[2], k[3]))
+print("TOTAL calls %d, changed %d (unique medicine+indication shown %d), not use-text-only %d" % (
+    len(cl), changed, len(shown), len(bad)))
+for c, ka, kb in bad:
+    print("OTHER CHANGE", c, ka, kb)

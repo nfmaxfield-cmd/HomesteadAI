@@ -655,3 +655,72 @@ def test_r16_continuation_unchanged_and_pregnancy_warning():
         r = _live16(30, w, TPT_OK, pregnant=True)
         assert "fixed_dose" in r and r.get("pregnancy_warning"), (w, r)
         assert any("postpartum" in c for c in r["pregnancy_cautions"]), r
+
+
+# ---------------------------------------------------------------- confirm use-text fix (2026-12-24)
+# The entry's own use text (full indication, or the main use a "choose" reply shows) used to count as
+# confirming the condition when it carried the confirm keyword. It is now removed before the keyword check.
+_GENUINE = {"allerg": ", severe allergy", "uncomplicated": ", uncomplicated", "prevent": ", prevention",
+            "long-lasting": ", recurring", "active tb ruled out": ", active TB ruled out"}
+
+
+def _live_gated():
+    live = cs.load_table(LIVE_TABLE)
+    out = []
+    for e in live["entries"]:
+        cc = e.get("confirm_condition") or {}
+        if not cc.get("keywords"):
+            continue
+        lo, hi = e.get("min_weight_kg") or 3, e.get("max_weight_kg")
+        w = (lo + hi) / 2.0 if hi else max(lo, 70)
+        a0, a1 = e.get("min_age_years") or 0, e.get("max_age_years")
+        a = (a0 + a1) / 2.0 if a1 else max(a0, 30)
+        if w > 20 and a < 5:
+            a = 12
+        out.append((e, a, w))
+    return live, out
+
+
+def _call(live, e, a, w, ind):
+    return _with_table(live, lambda: drug_dose(e["name"], a, w, indication=ind, route=e.get("route")))
+
+
+def test_use_text_alone_never_confirms():
+    live, gated = _live_gated()
+    assert len(gated) >= 17, len(gated)
+    for e, a, w in gated:
+        for ind in (e["indication"], cs._base_use(e["indication"]), e["indication"].upper(),
+                    "  " + "  ".join(e["indication"].split()) + " "):
+            r = _call(live, e, a, w, ind)
+            assert "confirm" in r and e["id"] in [c["id"] for c in r["confirm"]], (e["id"], ind, r)
+            assert "dose" not in r and "fixed_dose" not in r and not r.get("doses"), (e["id"], ind, r)
+
+
+def test_use_text_plus_genuine_confirm_doses():
+    live, gated = _live_gated()
+    for e, a, w in gated:
+        kw = e["confirm_condition"]["keywords"][0]
+        if e["id"] == "nifedipine_hape_prevention_adult":
+            inds = ["adult with past HAPE"]   # extra words after the main use do not match this entry's use
+        else:
+            inds = [cs._base_use(e["indication"]) + _GENUINE[kw]]   # the "use" a choose reply shows
+        for ind in inds:
+            r = _call(live, e, a, w, ind)
+            assert r.get("id") == e["id"] and "confirm" not in r, (e["id"], ind, r)
+
+
+def test_use_text_fix_keeps_id_negation_and_word_rules():
+    live, gated = _live_gated()
+    for e, a, w in gated:
+        r = _call(live, e, a, w, e["id"])
+        assert r.get("id") == e["id"] and "confirm" not in r, (e["id"], r)
+    base = cs._base_use(next(e for e, a, w in gated if e["id"].startswith("hr_fdc_tb_prevention"))["indication"])
+    for ind in (base + ", active TB ruled out? no", base + ", active TB not ruled out", "TB prevention"):
+        r = _live16(40, 50, ind)
+        assert "confirm" in r and "fixed_dose" not in r, (ind, r)
+    r = _live16(40, 50, "TB treatment, active TB ruled out")
+    assert not any("prevention" in str(i) for i in [r.get("id")] + [c["id"] for c in r.get("confirm", [])]), r
+    r = _live16(40, 50, "tuberculosis, active TB ruled out")   # no prevention word: requires_any_word
+    assert "fixed_dose" not in r, r
+    r = _live16(40, 50, TPT_OK)
+    assert r.get("id") == "hr_fdc_tb_prevention_3hr_35to64kg", r

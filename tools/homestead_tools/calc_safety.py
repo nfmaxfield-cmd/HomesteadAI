@@ -95,6 +95,17 @@ def _excluded_by_words(e, q):
     return bool(bad & set(_words(_PREVENTIVE_PHRASE_RE.sub(" ", q))))
 
 
+def _strip_own_use(e, q):
+    """q (already lower-cased, spaces normalised) with every exact occurrence of the entry's own use
+    texts removed: the full indication and its main use (the 'use' a choose reply shows). Longest
+    first, so the full indication goes before its main use. Confirm keywords are looked for in what
+    is left, so copying the use text alone never counts as confirming the condition."""
+    uses = {" ".join(str(s).lower().split()) for s in (e.get("indication"), _base_use(e.get("indication")))}
+    for u in sorted((u for u in uses if u), key=len, reverse=True):
+        q = q.replace(u, " ")
+    return q
+
+
 def _is_emergency(use):
     u = use.lower()
     return "radiation" in u or "emergency" in u
@@ -484,7 +495,9 @@ def _drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
             cc = e["confirm_condition"]
             if q == str(e.get("id", "")).lower():
                 return True
-            if _negated(q) or not any(k.lower() in q for k in cc.get("keywords", [])):
+            # the entry's own use text (e.g. copied from a "choose" reply) never confirms: remove it
+            # before looking for confirm keywords (added 2026-12-24, confirm use-text fix)
+            if _negated(q) or not any(k.lower() in _strip_own_use(e, q) for k in cc.get("keywords", [])):
                 return False
             need = {w.lower() for w in cc.get("requires_any_word") or []}
             return not need or bool(need & set(_words(q)))
