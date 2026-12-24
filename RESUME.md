@@ -160,3 +160,8 @@
 - Permission-prompt cause nearly confirmed: direct PDF downloads with query strings (apps.who.int/iris/bitstream/...pdf?sequence=5&isAllowed=y) and off-host redirects.
 - Running: med round 16 drafter (3HR TB prevention new entries, staging only).
 - Remaining Unverified worth a pass when unblocked: H410, H412, H417, H419, H421 (needs WHO Vol 4 PDF), H432, H433, H444, H335 framing.
+
+## State 2026-12-24 ~05:35 (lead, check-in)
+- Med round 16 (3HR TB prevention, 4 new entries): drafted (671867e), vetted A (395bc2a) and B (1697a3f); merge running with calculator safety fixes (prevention entries need a prevention token; negation guard for confirm keywords, whole-table before/after diff). Lead rulings: 65 kg main = CDC/Canada 300/600 mg in mg only; no tablet-count equivalent (owner Q).
+- New owner Qs: no chest x-ray -> decline 3HR? (A decline / B show Canada's requirement); tablet count for CDC dose at >=65 kg (A labelled arithmetic / B mg only, current).
+- Running: re-pass 5H (H410 H412 H432 H433 H444).
