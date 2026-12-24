@@ -15,3 +15,9 @@ Web: approved main domains only (grep cards/approved_sites.txt before EVERY fetc
 Git: pull first (`git pull -q --rebase --autostash origin main`; on "Cannot rebase onto multiple branches" use `git fetch -q origin main && git rebase -q --autostash FETCH_HEAD`). Back up to /home/claude/scratch/verify/backup_NN/. Log to cards/verify_pass/pNN.psv (card | critical facts | newly two-sourced | still single | status old->new). Lint `python3 tools/lint_cards.py --out /tmp/lint_pNN` (0 errors). Commit after each card: ONLY your files, then push (`git -c push.negotiate=true push -q origin main`). Never commit LINT_REPORT.md, lint_report.psv, COVERAGE.md or other agents' files.
 
 Report leanly: commit ids; per card status old->new; facts newly two-sourced; what blocks Verified; sites needing approval.
+
+## Lead rulings added 2026-12-24 ~09:45
+- Never leave a sourced figure, warning or method off a card to reach Verified. Purely descriptive figures that drive no action may be labelled "background (not used for action)" and are not critical.
+- Medicine doses AND dose timings/intervals go only via the dose table (record as a GAP for the dose table).
+- Publisher families: MedlinePlus, NIMH, NIH institutes = one family (NIH); CDC = HHS but counted separately from NIH only if its text is not copied from NIH. StatPearls on NCBI Bookshelf = StatPearls Publishing (its own publisher, document-library rule), not NIH. NY DOH + NY DEC = one (NY State). WHO + WHO-PQ = one.
+- Wave 2 batches q00+ are cards an earlier verify batch did not reach; aim 3–4 cards each, closest to Verified first.
