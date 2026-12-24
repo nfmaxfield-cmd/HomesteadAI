@@ -18,6 +18,7 @@ _B = os.path.join(HERE, "..", "drug_doses.before_20amerge.json")
 os.environ.setdefault("ROUND20A_BASE", _B if os.path.exists(_B) else os.path.join(HERE, "..", "drug_doses.json"))
 BASE = os.environ["ROUND20A_BASE"]
 import round20a_build as rb  # noqa: E402
+import round20a_final as rf  # noqa: E402  (merger: lead rulings on the two vets)
 
 FINAL = json.load(open(os.path.join(HERE, "round20a_final_patch.json"), encoding="utf-8"))
 DRAFTF = json.load(open(os.path.join(HERE, "round20a_draft.json"), encoding="utf-8"))
@@ -72,7 +73,9 @@ def test_draft_on_base_is_clean_and_append_only():
 def test_stored_files_equal_build():
     built = json.loads(json.dumps(rb.DRAFT, ensure_ascii=False))
     assert DRAFTF == built
-    assert FINAL == DRAFTF  # pre-vet: final = draft
+    # merge: final = draft + lead rulings (round20a_final.py)
+    assert FINAL == json.loads(json.dumps(rf.build(DRAFTF), ensure_ascii=False))
+    assert FINAL != DRAFTF
 
 
 def test_new_entries_shape():
@@ -142,9 +145,9 @@ def test_calculator_gates_and_bands():
         ("hepatitis B vaccine", 20, 60, "hepatitis B vaccination", None),      # 7
         ("hepatitis B vaccine", 0.02, 3.5, "hepatitis B vaccination", None),   # 8 newborn refused
         ("prednisolone", 50, 70, "steroid sick day", None),                    # 9 confirm
-        ("prednisolone", 50, 70, "steroid sick day, usual dose under 10 mg", None),       # 10 dose
-        ("prednisolone", 50, 70, "steroid sick day, usual dose not under 10 mg", None),   # 11 negated
-        ("prednisolone", 12, 40, "steroid sick day, usual dose under 10 mg", None),       # 12 under 18
+        ("prednisolone", 50, 70, "steroid sick day, fever, usual dose under 10 mg", None),       # 10 dose
+        ("prednisolone", 50, 70, "steroid sick day, fever, usual dose not under 10 mg", None),   # 11 negated
+        ("prednisolone", 12, 40, "steroid sick day, fever, usual dose under 10 mg", None),       # 12 under 18
     ])
     assert r[0].get("confirm") and not r[0].get("fixed_dose")
     assert r[1]["id"] == "tenofovir_lamivudine_hiv_pep" and "300 mg/lamivudine 300 mg" in r[1]["fixed_dose"]
@@ -194,3 +197,118 @@ def test_validate_only_mismatch_is_error(tmp_path):
     bad["patches"][0]["append"]["field_notes"].append("an extra note")
     r = _run_validate_only(bad, str(tmp_path))
     assert r.returncode == 1 and "differs from the DRAFT" in r.stdout, r.stdout + r.stderr
+
+
+# ---------------------------------------------------------------- merger (lead rulings 1-12, 2026-12-24)
+def _F(eid):
+    return next(n for n in FINAL["new_entries"] if n["id"] == eid)
+
+
+def _P(eid):
+    return next(p for p in FINAL["patches"] if p["id"] == eid)["append"]
+
+
+def test_ruling1_pep_source_positive_gets_dose_after_confirming():
+    for eid in ("tenofovir_lamivudine_hiv_pep", "dolutegravir_hiv_pep"):
+        cc = _F(eid)["confirm_condition"]
+        assert "positive" not in cc["excluded_if_any_word"]
+        for w in ("treatment", "treat", "treating", "prep", "art", "living", "already"):
+            assert w in cc["excluded_if_any_word"]
+        assert rf.EXPOSED_Q in cc["question"]
+        assert any(rf.EXPOSED_Q in w for w in _F(eid)["warnings"])
+    r = _calc(_tmp(), [
+        ("TDF/3TC", 30, 60, "HIV PEP, source partner HIV positive", None),                  # 0 confirm first
+        ("TDF/3TC", 30, 60, "source partner HIV positive, within 72 hours", None),          # 1 dose
+        ("TDF/3TC", 30, 60, "HIV PEP, within 72 hours, source partner HIV positive", None), # 2 dose
+        ("dolutegravir", 30, 60, "source partner HIV positive, within 72 hours", None),     # 3 dose
+        ("TDF/3TC", 30, 60, "HIV positive", None),                                          # 4 confirm, no dose
+        ("TDF/3TC", 30, 60, "living with HIV, within 72 hours", None),                      # 5 refused
+        ("TDF/3TC", 30, 60, "already has HIV, HIV PEP within 72 hours", None),              # 6 refused
+        ("TDF/3TC", 30, 60, "ART, HIV PEP within 72 hours", None),                          # 7 refused
+        ("TDF/3TC", 30, 60, "PrEP within 72 hours", None),                                  # 8 refused
+        ("TDF/3TC", 30, 60, "HIV PEP within 72 hours? no", None),                           # 9 negated
+    ])
+    assert r[0].get("confirm") and rf.EXPOSED_Q in r[0]["confirm"][0]["question"] and not r[0].get("fixed_dose")
+    assert r[1]["id"] == "tenofovir_lamivudine_hiv_pep" and "300 mg/lamivudine 300 mg" in r[1]["fixed_dose"]
+    assert r[2]["id"] == "tenofovir_lamivudine_hiv_pep" and r[2].get("fixed_dose")
+    assert r[3]["id"] == "dolutegravir_hiv_pep" and r[3]["fixed_dose"].startswith("Never alone")
+    assert r[4].get("confirm") and not r[4].get("fixed_dose")
+    for x in r[5:9]:
+        assert x.get("error") and not x.get("fixed_dose")
+    assert r[9].get("confirm") and not r[9].get("fixed_dose")
+
+
+def test_ruling2_within_3_days_matches():
+    r = _calc(_tmp(), [("TDF/3TC", 30, 60, "HIV PEP, within 3 days", None)])
+    assert r[0]["id"] == "tenofovir_lamivudine_hiv_pep" and r[0].get("fixed_dose")
+
+
+def test_rulings3to5_sick_day_gate_and_order():
+    pr = _F("prednisolone_sick_day_under10mg")
+    cc = pr["confirm_condition"]
+    assert cc["requires_any_word"] == ["fever", "temperature", "vomiting", "diarrhoea", "diarrhea", "injury", "shock"]
+    assert "less than 10 mg" in cc["keywords"] and "under 10 mg" in cc["keywords"]
+    cold = "Mild illness (for example, a cold) without a fever: Continue taking your usual steroid dose."
+    for quote in (cold, "A fever (a high temperature of 38°C or more)", "Mild vomiting or diarrhoea",
+                  "Physical injury or severe shock (for example, a bereavement or traffic accident)"):
+        assert quote in cc["question"] and any(quote in w for w in pr["warnings"]), quote
+    base = pr["indication"].split(":")[0]
+    assert "emergency" not in pr["indication"].lower() and "carries a steroid card" in pr["indication"].split(":", 1)[1]
+    assert "emergency" not in base.lower()
+    w = [x for x in pr["warnings"] if "hydrocortisone_severe_allergic_adult" in x]
+    assert w and all("DIFFERENT USE" in x and "GAP" in x for x in w)
+    r = _calc(_tmp(), [
+        ("prednisolone", 40, 70, "sick, usual dose under 10 mg", None),                           # 0 cold case
+        ("prednisolone", 40, 70, "unwell, usual dose less than 10 mg", None),                     # 1 no symptom
+        ("prednisolone", 40, 70, "steroid sick day, fever, usual dose less than 10 mg", None),    # 2 dose
+        ("prednisolone", 40, 70, "vomiting, usual dose under 10 mg", None),                       # 3 dose
+        ("prednisolone", 40, 70, "mild illness cold without a fever, usual dose under 10 mg", None),  # 4 no dose
+        ("prednisolone", 3, 14, "emergency", None),                                               # 5 not sick-day
+        ("prednisolone", 40, 70, "steroid emergency card", None),                                 # 6 not sick-day
+        ("prednisolone", 40, 70, None, None),                                                     # 7 choose order
+    ])
+    for x in r[0:2]:
+        assert x.get("confirm") and cold in x["confirm"][0]["question"] and not x.get("fixed_dose")
+    assert r[2]["id"] == "prednisolone_sick_day_under10mg" and "5mg twice daily" in r[2]["fixed_dose"]
+    assert r[3]["id"] == "prednisolone_sick_day_under10mg" and r[3].get("fixed_dose")
+    assert not r[4].get("fixed_dose")
+    for x in r[5:7]:
+        assert not x.get("confirm") and not x.get("fixed_dose")
+    assert r[7].get("choose") and "sick-day" not in r[7]["choose"][0]["use"]
+
+
+def test_ruling6_min_age_18_labelled_chosen():
+    pr = _F("prednisolone_sick_day_under10mg")
+    assert pr["min_age_years"] == 18
+    assert any("CHOSEN" in n and "writer" in n and "children" in n for n in pr["field_notes"])
+
+
+def test_ruling7_dolutegravir_never_alone():
+    dt = _F("dolutegravir_hiv_pep")
+    assert dt["fixed_dose"].startswith("Never alone: only with a two-drug backbone")
+    assert any("not drafted - GAP, get help" in w for w in dt["warnings"])
+
+
+def test_ruling8_tetanus_tagged_unverified():
+    tp = _P("tetanus_vaccine_wound_7plus")
+    tag = "[unverified: not found on re-read]"
+    assert tag in tp["warnings"][0] and tag in tp["disagreements"][0] and tag in tp["sources"][0]["quote"]
+    assert "MSF 2014 is the older MSF document" in tp["disagreements"][0] and "not ranked" in tp["disagreements"][0]
+
+
+def test_ruling9_amoxicillin_text_only_both_readings():
+    ap = _P("amoxicillin_severe")
+    alt = ap["alternative_doses"][0]
+    assert alt["dose_mg_per_kg"] is None and alt["min_age_years"] is None and alt["max_age_years"] is None
+    assert "Children 6 months to 15 years, outpatient" in alt["when"] and "under 5" in alt["when"]
+    assert any("not found on" in d and "30 mg/kg 3 times daily" in d for d in ap["disagreements"])
+
+
+def test_rulings10_11_text():
+    tl = _F("tenofovir_lamivudine_hiv_pep")
+    assert any('"Or emtricitabine."' in w for w in tl["warnings"])
+    assert any("INCLUSIVE" in n and "'over" in n and "calculator convention" in n for n in tl["field_notes"])
+    for eid in ("hepatitis_b_vaccine_under20", "hepatitis_b_vaccine_20plus"):
+        assert any("alternate schedules" in w and "11-19 y 1 mL" in w for w in _F(eid)["warnings"])
+    r = _calc(_tmp(), [("TDF/3TC", 10, 30, "HIV PEP within 72 hours", None)])
+    assert r[0].get("fixed_dose")

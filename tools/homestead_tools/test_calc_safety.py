@@ -664,7 +664,9 @@ def test_r16_continuation_unchanged_and_pregnancy_warning():
 # The entry's own use text (full indication, or the main use a "choose" reply shows) used to count as
 # confirming the condition when it carried the confirm keyword. It is now removed before the keyword check.
 _GENUINE = {"allerg": ", severe allergy", "uncomplicated": ", uncomplicated", "prevent": ", prevention",
-            "long-lasting": ", recurring", "active tb ruled out": ", active TB ruled out"}
+            "long-lasting": ", recurring", "active tb ruled out": ", active TB ruled out",
+            # round 20a merge (2026-12-24): HIV PEP and prednisolone sick-day gates
+            "within 72 hours": ", within 72 hours", "less than 10 mg": ", fever, usual dose less than 10 mg"}
 
 
 ADULT_AGE_FOR_TEST = 18
