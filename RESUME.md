@@ -255,3 +255,7 @@
 - Round 21 MERGED (45c1190): bool/type guard all 4 paths (SDK no longer coerces pregnant/weight_confirmed), benzylpenicillin wound gate, "no wound" veto, EC inducer lead 3 mg + threw up, max_age_exclusive (zinc, vitamin A, vitamin D rickets <3 m). 555 tests, 0 dose-number changes. Oxytocin PPH min age stays null.
 - Running: post-merge independent check (POSTCHECK_21.md), incl. the 441 EC age refusals.
 - Next set round list: MED_MERGE_21.md "open for next set round".
+
+## 2026-12-24 ~16:24 check-in
+- Post-merge check of round 21 done (d286771): P1 EC "no rifampin/no inducers" no longer LEADs; P2 strength must be finite > 0 (was -54 tablets / crash). 599 tests, lint 0 errors. Open: "stopped rifampin" and other unrouted EC phrasings, "no wound infection" wrong veto, girl 10-<16 inducer lead.
+- Running: independent review of the d286771 code fixes (REVIEW_POSTCHECK_21.md).
