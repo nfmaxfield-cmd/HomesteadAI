@@ -122,3 +122,8 @@
 - Med round 12 MERGED (f9971d3): 12 live entries patched (appends only), still 482 entries, tests 50 pass. WHO child/adolescent alternatives gated at max_age 19.99 (WHO M5 definitions). MSF 13.1 mislabel corrected by appended notes on 7 entries. Tularemia US 750 mg kidney rows allowed (inference labelled; IV GAP).
 - Round 13 candidates: apply the same 19.99 gate to the live WHO alternatives on hrze/hr 30to34kg and the WHO main doses on hrze/hr 25to29kg (edits live items -> needs 2 vets); WHO adult table Module 4 Annex 4 A4.1 (image only); MSF 14-22 kg rows; optional calculator confirm_condition on alternatives.
 - Re-pass 4A-4D done (9559b1b, 046f251, b1f5896, cd710d1). Still Unverified in R14-R18: H608, H692, H752, H766, H767, H784 (+ check others).
+
+## State 2026-12-24 ~02:15 (lead)
+- Med round 13 MERGED (7de8218): age gate 19.99 on live WHO 25-34 kg TB rows; MSF/PIH child rows 12-22 kg; build-script bugs B1-B5 fixed with 8 tests; calculator C1 (first call takes entry whose covers_outside_main alternative covers the person) + regression test; 51 tests pass; 482 entries.
+- Round 14 candidates: WHO Module 4 Annex 4 Table A4.1 adult TB weight bands (text in 2025 accessible handbook PDF on tbksp.who.int, offset ~1,000,000; a search returned it) — may change what adults see at 25-35 kg; age gate for child dispersible TB entries 3-25 kg (40-year-old at 24 kg gets child dose; no printed age limit — SHINE enrolled 0-16, needs a sourced approach or owner policy); Table 8.6 source URL not recorded.
+- Owner Qs added: fetch rule for download links on opened approved pages (A allow same site / B search only); newborn malaria band.
