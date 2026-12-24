@@ -85,3 +85,8 @@
 - R16 second vets all closed: d (f79ec72; only H664 re-checked, H669 lowered to Unverified), g (b9b8d6f; H656 H651 not re-opened).
 - R16 re-pass needed (fetches lost to restarts/budget): H666 (MN DNR treestand), H668 (ice/40F), H669 (Tier 1/2 milling + OSHA lockout), H670 (soy boil/tofu), H656 (UC Davis/LSU rice, FDA arsenic), H651 (2nd outlet source). Leads listed in vetting2_d.psv / vetting2_g.psv.
 - R17 second vet B done (05577a3: H729 H730 H733). Running: second vet A (H709 H707 H713 H715 H718), C (H739 H738 H737); first vet a (H692-H698, waiting on permission).
+
+## State 2026-12-23 ~22:10 (lead, check-in)
+- R17 second vets done: B (05577a3: H729 H730 H733), C (400c349: H737 H738 H739). Running: A (H709 H707 H713 H715 H718), D (H700 H703 H704 H710 H722 H723). First vet a (H692-H698) waiting on owner permission prompt.
+- R18 writers launched: G1 H741-H747, G2 H748-H754 (cards/batchR18/). Remaining R18 groups: H755-H761, H762-H768, H769-H775, H776-H782, H783-H788.
+- Still to second-vet after first vet a: H693 H694 H695 H696 (likely).
