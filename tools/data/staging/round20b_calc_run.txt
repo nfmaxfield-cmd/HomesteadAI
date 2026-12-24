@@ -25,25 +25,25 @@ silver sulfadiazine | age 30 | 70 kg | 'burns' | preg=None
    -> {"id": "silver_sulfadiazine_burn", "fixed_dose": "After cleaning (see povidone_iodine_burn_cleaning), apply silver sulfadiazine 'in a uniform layer of 3-5 mm to all burned areas (except eyelids and lips)', then the dressing. Change: 'Routinely: every 48 hours.' 'Daily in the event of superinfection or in certain areas (e.g. perineum).' (MSF Burns)", "arithmetic": "Fixed dose (not weight-based): After cleaning (see povidone_iodine_burn_cleaning), apply silver sulfadiazine 'in a uniform layer of 3-5 mm to all burned areas (except eyelids and lips)', then the dressing. Change: 'Routinely: every 4
    alts: []
 oxytocin | age 28 | 70 kg | 'second twin' | preg=True
-   -> {"id": "oxytocin_labour_second_twin", "fixed_dose": "Dilution (MSF 7.4): 'Dilute 5 IU in 500 ml or 10 IU in 1 litre of Ringer lactate or 0.9% sodium chloride' ('a solution of 10 milliunits per ml'). Twin row: 'Start or resume oxytocin infusion.As for labour induction, but increase more rapidly: by 5 drops every 5 minutes.' Labour induction starts 'at 5 drops/minute' (and there increases 'by 5 drops/minute every 30 minutes'). 'On average, 20 drops/minute results in satisfactory uterine contractions.' MAXIMUM: the twin row prints none; labour-induction row 'Do not exceed 60 drops/minute.'; 7.4.4
+   -> {"confirm": ["oxytocin_labour_second_twin"]}
    alts: []
 oxytocin | age 28 | 70 kg | 'second twin' | preg=None
-   -> {"id": "oxytocin_labour_second_twin", "error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
+   -> {"confirm": ["oxytocin_labour_second_twin"]}
    alts: []
 oxytocin | age 28 | 70 kg | 'heavy bleeding after birth' | preg=True
    -> {"choose": ["prevention of heavy bleeding after birth", "heavy bleeding after birth (postpartum haemorrhage from a soft uterus)"]}
    alts: []
 oxytocin | age 28 | 70 kg | None | preg=True
-   -> {"choose": ["prevention of heavy bleeding after birth", "heavy bleeding after birth (postpartum haemorrhage from a soft uterus)", "second twin"]}
+   -> {"choose": ["prevention of heavy bleeding after birth", "heavy bleeding after birth (postpartum haemorrhage from a soft uterus)", "second twin with contractions stopped"]}
    alts: []
 cefalexin | age 28 | 70 kg | 'cefalexin_pyelonephritis_suppression_pregnancy' | preg=True
-   -> {"id": "cefalexin_pyelonephritis_suppression_pregnancy", "fixed_dose": "Cefalexin 250 to 500 mg by mouth daily. 'cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily' 'for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum' (Merck Professional).", "arithmetic": "Fixed dose (not weight-based): Cefalexin 250 to 500 mg by mouth daily. 'cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily' 'for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum' (Merck Professional)."}
+   -> {"id": "cefalexin_pyelonephritis_suppression_pregnancy", "fixed_dose": "Cefalexin 250 to 500 mg by mouth daily. Merck: 'Women who have pyelonephritis or have had more than one UTI may require suppressive therapy, usually with cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum.' ('may require', 'usually': not every woman needs it.)", "arithmetic": "Fixed dose (not weight-based): Cefalexin 250 to 500 mg by mouth daily. Merck: 'Women who have pyelonephritis or have had more than one UTI may require 
    alts: []
 cefalexin | age 28 | 70 kg | 'cefalexin_pyelonephritis_suppression_pregnancy' | preg=False
-   -> {"id": "cefalexin_pyelonephritis_suppression_pregnancy", "fixed_dose": "Cefalexin 250 to 500 mg by mouth daily. 'cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily' 'for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum' (Merck Professional).", "arithmetic": "Fixed dose (not weight-based): Cefalexin 250 to 500 mg by mouth daily. 'cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily' 'for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum' (Merck Professional)."}
+   -> {"id": "cefalexin_pyelonephritis_suppression_pregnancy", "error": "This dose is only for pregnancy, labour or just after giving birth. Confirm the person is pregnant or has just given birth (pregnant=True); otherwise there is no vetted dose here - get help."}
    alts: []
 nitrofurantoin | age 28 | 70 kg | 'nitrofurantoin_pyelonephritis_suppression_pregnancy' | preg=True
-   -> {"id": "nitrofurantoin_pyelonephritis_suppression_pregnancy", "fixed_dose": "Nitrofurantoin 100 mg by mouth daily. 'cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily' 'for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum' (Merck Professional).", "arithmetic": "Fixed dose (not weight-based): Nitrofurantoin 100 mg by mouth daily. 'cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily' 'for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum' (Merck Professional)."}
+   -> {"id": "nitrofurantoin_pyelonephritis_suppression_pregnancy", "fixed_dose": "Nitrofurantoin 100 mg by mouth daily. Merck: 'Women who have pyelonephritis or have had more than one UTI may require suppressive therapy, usually with cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily for the remainder of pregnancy and continuing until 4 to 6 weeks postpartum.' ('may require', 'usually': not every woman needs it.)", "arithmetic": "Fixed dose (not weight-based): Nitrofurantoin 100 mg by mouth daily. Merck: 'Women who have pyelonephritis or have had more than one UTI may require
    alts: []
 cefalexin | age 28 | 70 kg | 'bladder infection' | preg=True
    -> {"choose": ["bladder infection (lower urinary tract infection; cystitis)", "bladder infection (lower urinary tract infection; cystitis) in pregnan"]}
@@ -73,13 +73,13 @@ Benzylpenicillin | age 30 | 70 kg | 'leptospirosis' | preg=None
    -> {"id": "benzylpenicillin_leptospirosis_adult", "fixed_dose": "Adults: 1 to 2 MIU (600 to 1200 mg) IV every 6 hours for 7 days (MSF).", "arithmetic": "1200 mg x 4 doses a day = 4800 mg a day"}
    alts: [('CDC adult dose', True)]
 metronidazole | age 30 | 70 kg | 'wound at high risk of infection' | preg=None
-   -> {"id": "metronidazole_wound_prophylaxis_adult", "fixed_dose": "WHO 'ADULT' (18 and over here): metronidazole 'IV 1,500 mg once (infused over 30 min).', with penicillin G (benzylpenicillin_wound_prophylaxis_adult).", "arithmetic": "Fixed dose (not weight-based): WHO 'ADULT' (18 and over here): metronidazole 'IV 1,500 mg once (infused over 30 min).', with penicillin G (benzylpenicillin_wound_prophylaxis_adult)."}
+   -> {"confirm": ["metronidazole_wound_prophylaxis_adult", "metronidazole_wound_prophylaxis_child"]}
    alts: []
 metronidazole | age 8 | 25 kg | 'wound at high risk of infection' | preg=None
-   -> {"id": "metronidazole_wound_prophylaxis_child", "arithmetic": "20-20 mg/kg x 25 kg = 500-500 mg per dose; 500 mg x 1 doses a day = 500 mg a day"}
+   -> {"confirm": ["metronidazole_wound_prophylaxis_adult", "metronidazole_wound_prophylaxis_child"]}
    alts: []
 metronidazole | age 16 | 90 kg | 'wound at high risk of infection' | preg=None
-   -> {"id": "metronidazole_wound_prophylaxis_child", "arithmetic": "20-20 mg/kg x 90 kg = 1800-1800 mg per dose; capped at the maximum single dose of 1500 mg; 1500 mg x 1 doses a day = 1500 mg a day"}
+   -> {"confirm": ["metronidazole_wound_prophylaxis_adult", "metronidazole_wound_prophylaxis_child"]}
    alts: []
 metronidazole | age 30 | 70 kg | 'wound infection' | preg=None
    -> {"id": "metronidazole_wound_infection_adult", "fixed_dose": "WHO 'ADULT' (18 and over here): metronidazole 'IV 500 mg every 8 hours (infused over 20 minutes).' with penicillin G; 'Penicillin G and metronidazole for 5-7 days provide good coverage.'", "arithmetic": "Fixed dose (not weight-based): WHO 'ADULT' (18 and over here): metronidazole 'IV 500 mg every 8 hours (infused over 20 minutes).' with penicillin G; 'Penicillin G and metronidazole for 5-7 days provide good coverage.'"}

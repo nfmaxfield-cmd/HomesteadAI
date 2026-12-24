@@ -666,7 +666,9 @@ def test_r16_continuation_unchanged_and_pregnancy_warning():
 _GENUINE = {"allerg": ", severe allergy", "uncomplicated": ", uncomplicated", "prevent": ", prevention",
             "long-lasting": ", recurring", "active tb ruled out": ", active TB ruled out",
             # round 20a merge (2026-12-24): HIV PEP and prednisolone sick-day gates
-            "within 72 hours": ", within 72 hours", "less than 10 mg": ", fever, usual dose less than 10 mg"}
+            "within 72 hours": ", within 72 hours", "less than 10 mg": ", fever, usual dose less than 10 mg",
+            # round 20b merge (2026-12-24): suppression after pyelonephritis, second twin, WHO wound prophylaxis
+            "suppress": ", suppression", "contractions stopped": ", contractions stopped", "wound": ", wound"}
 
 
 ADULT_AGE_FOR_TEST = 18

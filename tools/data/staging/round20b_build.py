@@ -28,6 +28,7 @@ Every figure was read through the fetch tool asking for exact short quotes (MED_
 ROUND20B_BASE=<path> picks the base table (default live; after a merge, the pre-merge backup). Never writes live.
 """
 import json, os, sys, copy, tempfile, subprocess, hashlib
+from urllib.parse import urlparse
 
 D = "2026-12-24"
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -556,6 +557,331 @@ DRAFT = {
     "new_entries": NEW,
 }
 
+# ================================================================== VET FIXES (merger round 20b, 2026-12-24)
+# FINAL = DRAFT + the lead's rulings on vetter A (R1-R8, O1-O5, O9) and vetter B (B1-B6, O1-O3, O5).
+# Every quote below is copied from MED_VET_20b_A.md / MED_VET_20b_B.md (vetters re-opened the pages
+# 2026-12-24) or from the draft. No number is added that is not in those files, except 0.499 (see zinc).
+M = " (merger round 20b, 2026-12-24, lead ruling)"
+VA = " [vetter A round 20b re-opened the page 2026-12-24; quote as returned verbatim by the fetch tool]"
+VB = " [vetter B round 20b re-opened the page 2026-12-24; quote as returned verbatim by the fetch tool]"
+UNVER = " [unverified: not on page re-read 2026-12-24]"
+U_MSF_TWIN = "https://medicalguidelines.msf.org/viewport/ONC/english/6-2-twin-pregnancy-51417219.html"
+EXPECTED_BASE_SHA256 = "39035e3a2a287820dbba8d49ab84b49fd43d3100fa3cdf2c70572bc939d59463"  # live table after the round 20a merge (8eb67db); rebased by the merger round 20b
+
+Q_MERCK_IV = ("'treated initially with intravenous antibiotics, including one of the following: ampicillin and "
+              "gentamicin; ceftriaxone; cefepime; or aztreonam (for patients with beta-lactam allergy).'")
+Q_MERCK_TRIG = ("'Women who have pyelonephritis or have had more than one UTI may require suppressive therapy, usually "
+                "with cephalexin (250 to 500 mg orally) or nitrofurantoin (100 mg orally) daily for the remainder of "
+                "pregnancy and continuing until 4 to 6 weeks postpartum.'")
+Q_MERCK_NIT = ("'contraindicated in pregnant patients at term, during labor and delivery, or when the onset of labor is "
+               "imminent because hemolytic anemia in the neonate is possible.'")
+Q_MERCK_G6PD = ("'Pregnant women with G6PD (glucose-6-phosphate dehydrogenase) deficiency should not take "
+                "nitrofurantoin.'")
+Q_MERCK_JAUN = ("'Incidence of neonatal jaundice is increased when pregnant women take nitrofurantoin during the last 30 "
+                "days of pregnancy.'")
+Q_MERCK_FIX = ("Pyelonephritis: " + Q_MERCK_IV + " (vetter A, verbatim); 'With clinical improvement, patients may be "
+               "discharged and given oral antibiotics' 'to complete a 14-day course'. Suppressive therapy (full sentence, "
+               "vetter A): " + Q_MERCK_TRIG + " Nitrofurantoin (full sentence, vetters A and B): " + Q_MERCK_NIT + " "
+               + Q_MERCK_G6PD + " " + Q_MERCK_JAUN + " (vetter B). 'Full Review: Jul 2024' 'Last updated: Jul 2026'; "
+               "author Jessian L. Muñoz, MD, PhD, MPH, Baylor College of Medicine. Quotes corrected by the merger round "
+               "20b from the two vet files (the draft quote stitched fragments and dropped 'during labor and delivery')")
+
+Q_STOP = ("'In the event of foetal distress, uterine hyperkinesia (more than 5 contractions in 10 minutes) or uterine "
+          "hypertony (absence of uterine relaxation): stop the oxytocin.'")
+Q_HIGHRISK = ("7.4.4 high-risk women: 'Prior single low transverse caesarean section.' 'Grand multiparity (5 deliveries "
+              "or more).' 'Overdistended uterus.' 'These factors increase the risk of uterine rupture.'")
+Q_EQUIV = "'maximum infusion rate of 30 drops/minute for 5 IU in 500 ml (i.e. 15 milli-units per minute)'"
+Q_INDUCT = ("'Start at 5 drops/minute, then increase by 5 drops/minute every 30 minutes, until contractions are effective "
+            "(3 to 4 contractions of more than 40 seconds in 10 minutes).'")
+Q_TWIN62 = ("'If contractions have not resumed after 15 to 30 minutes, administer an escalating-dose oxytocin infusion'; "
+            "'Usually 15 minutes; should not exceed 30 minutes.'; 'Never administer oxytocin for active management of the "
+            "third stage of labour before the second twin is delivered.'; 'the now too large uterus'")
+S_MSF_TWIN = {"source": ("MSF Essential obstetric and newborn care, '6.2 Twin pregnancy'. Same publisher as MSF ONC 7.4. "
+                         "Re-opened by vetter A round 20b (2026-12-24); added by the merger round 20b"),
+              "url": U_MSF_TWIN, "quote": Q_TWIN62 + VA, "tier": 1, "date": D}
+NEVER_62 = ("MSF 6.2: 'Never administer oxytocin for active management of the third stage of labour before the second twin "
+            "is delivered.'")
+
+WHO_LIST = ("WHO: 'Antibiotic prophylaxis is indicated in situations or wounds at high risk to become infected such as:' "
+            "'contaminated wounds, penetrating wounds, abdominal trauma, compound fractures, lacerations greater than 5 "
+            "cm, wounds with devitalized tissue, high risk anatomical sites such as hand or foot. etc.'" + VA)
+WHO_IV = "WHO: 'If infection is present or likely, administer antibiotics via intravenous and not intramuscular route.'"
+
+VZ_MIN = ("CDC: 'The minimum dose is 62.5 IU (0.5 vial) for patients weighing ≤2.0 kg and 125 IU (one vial) for patients "
+          "weighing 2.1–10.0 kg.' - for small patients (a different use, not pregnant women); kept as printed. Text only.")
+VZ_VIAL = ("'VariZIG is supplied in 125-IU vials and should be administered intramuscularly as directed by the "
+           "manufacturer.'")
+VZ_TIME = ("'CDC recommends administration of VariZIG as soon as possible after exposure to the varicella-zoster virus "
+           "and within 10 days.'")
+VZ_IMM = ("'Evidence of immunity to varicella includes 1) documentation of age-appropriate vaccination with varicella "
+          "vaccine.' (footnote opening only; the rest came back as paraphrase - GAP)")
+VZ_AV = "'Antiviral therapy should be instituted immediately if signs or symptoms of varicella occur.' (no dose: GAP)"
+
+NHS_NEW_Q = ("'Depending on your condition and how long you need to take prednisolone for, you may be given a card to "
+             "carry with you.'; serious side effects: 'They're more likely if you're taking a high dose or you've been "
+             "taking it for more than 2 weeks.'; 'Page last reviewed: 14 October 2026' / 'Next review due: 14 October "
+             "2029'. No blue or red card, no '3 weeks' and no '40mg' on this page as re-opened (2 fetches)")
+S_NHS_CQ2 = {"source": ("NHS (nhs.uk), 'Common questions about prednisolone tablets and liquid' (Page last reviewed: 14 "
+                        "October 2026). Re-opened by vetter B round 20b 2026-12-24; added by the merger round 20b"),
+             "url": U_NHS_CQ, "quote": NHS_NEW_Q + VB, "tier": 1, "date": D}
+
+MIN12_NOTE = ("min_age_years 12: CHOSEN (lead ruling round 20b), copied from the existing pregnancy entries "
+              "(cefalexin_cystitis_pregnancy and others); the source prints no age. Not a sourced number; a design of "
+              "experiment would not help.")
+
+
+def _rep(s, old, new):
+    assert old in s, (old[:60], s[:120])
+    return s.replace(old, new)
+
+
+def _find(lst, start):
+    hits = [i for i, x in enumerate(lst) if x.startswith(start)]
+    assert len(hits) == 1, (start, hits)
+    return hits[0]
+
+
+def build_final(draft):
+    f = copy.deepcopy(draft)
+    f["title"] = f["title"].replace("NOT applied. Apply only after two independent vets.",
+                                    "Vetted (MED_VET_20b_A/B) with the lead's rulings applied by the merger.")
+    f["vet_fixes"] = ("merger round 20b 2026-12-24: A R1-R8, O1-O5, O9; B B1-B6, O1-O3, O5 (see MED_MERGE_20b.md). "
+                      "Built by round20b_build.build_final(DRAFT).")
+    P = {p["id"]: p["append"] for p in f["patches"]}
+    N = {n["id"]: n for n in f["new_entries"]}
+
+    # ---- NHS prednisolone (B3)
+    a = P["prednisolone_allergic_inflammatory"]
+    a["sources"][1]["quote"] += UNVER + " (vetter B: page now 'Page last reviewed: 14 October 2026')"
+    a["sources"].append(copy.deepcopy(S_NHS_CQ2))
+    i = _find(a["warnings"], "Steroid cards (NHS)")
+    a["warnings"][i] = a["warnings"][i] + UNVER
+    a["warnings"].append(
+        "Steroid card (NHS, page reviewed 14 October 2026): 'Depending on your condition and how long you need to take "
+        "prednisolone for, you may be given a card to carry with you.' Serious side effects: 'They're more likely if "
+        "you're taking a high dose or you've been taking it for more than 2 weeks.'" + M)
+    a["disagreements"][0] = _rep(_rep(
+        a["disagreements"][0],
+        "blue card after 'longer than 3 weeks' or 'more than 40mg daily'.",
+        "blue card after 'longer than 3 weeks' or 'more than 40mg daily'" + UNVER + "."),
+        "The 3-week figure agrees (MSF taper, NHS card); NHS adds the 40 mg daily threshold (NHS only). All kept.",
+        "The NHS 3-week (blue card) line is unverified (merger round 20b), so the 3-week figure rests on MSF for now; NHS "
+        "adds the 40 mg daily threshold (NHS 'how and when' page). All kept.")
+    a["disagreements"].append(
+        "Three thresholds for three different uses, neither ranked (merger round 20b, from vetter B): NHS 'more than 2 "
+        "weeks' (serious side effects more likely; NHS page reviewed 14 October 2026); MSF longer than 3 weeks (reduce "
+        "gradually); NHS 'more than a few weeks' or 'more than 40mg daily' (withdrawal side effects; NHS 'how and when' "
+        "page). Different uses, so all kept.")
+    i = _find(a["field_notes"], "Drafter round 20b 2026-12-24: NHS prednisolone pages")
+    a["field_notes"][i] = _rep(
+        a["field_notes"][i],
+        "The 3-week threshold now has two publishers (MSF, NHS); the 40 mg daily threshold is NHS only.",
+        "[merger round 20b: reworded] The 3-week threshold is printed by MSF; the NHS 3-week (blue card) quote was not on "
+        "the common-questions page as re-opened 2026-12-24 (reviewed 14 October 2026), and the NHS 'how and when' page "
+        "says 'more than a few weeks', not 3 weeks - so the 3-week figure has one confirmed publisher (MSF). The 40 mg "
+        "daily threshold is NHS only.")
+    a["field_notes"].append(
+        "Merger round 20b 2026-12-24 (vetter B B3): the NHS 'how and when' quotes were confirmed word for word, but the "
+        "fetch served a stored copy retrieved 2026-10-21 (reviewed 24 Feb 2022), so that page may also have changed. "
+        "Common-questions quotes tagged unverified, not deleted (owner rule: never drop a sourced line).")
+
+    # ---- zinc (B O2/O3): non-overlapping 6-month edge
+    a = P["zinc_oral_diarrhoea_child"]
+    alt = a["alternative_doses"][1]
+    assert alt["label"].startswith("MSF Acute diarrhoea: under 6 months") and alt["max_age_years"] == 0.5
+    alt["max_age_years"] = 0.499
+    alt["when"] += ("; max age 0.499 = 'under 6 months' (merger arithmetic encoding, library convention as "
+                    "vitamin_a_measles_under6m); 6 months = 0.5 years starts the 20 mg line, so the two MSF lines do "
+                    "not overlap")
+    a["disagreements"][0] = _rep(a["disagreements"][0], "WHO/UNICEF 10-14 days (main);",
+                                 "WHO/UNICEF 10-14 days (in the duration field);")
+    a["disagreements"][0] = _rep(a["disagreements"][0], "all kept, neither ranked.",
+                                 "all kept, neither ranked (the duration field is not a ranking).")
+    a["disagreements"].append(
+        "Merger round 20b: the MSF under-6-month line now ends at 0.499 years (under 6 months, arithmetic encoding) and "
+        "the MSF 20 mg line starts at 0.5 years (the printed 6 months in years), so at exactly 6 months only the 20 mg "
+        "line applies. The live WHO under-6-month alternative still ends at 0.5 (live value; append-only round, not "
+        "changed - open item for the lead).")
+
+    # ---- Merck pyelonephritis patches (R2, R3, B5)
+    for k in ("ceftriaxone_pyelonephritis_adult", "amoxicillin_clavulanate_pyelonephritis_40kg",
+              "cefixime_pyelonephritis_adult"):
+        a = P[k]
+        a["sources"][0]["quote"] = Q_MERCK_FIX + FT
+        a["field_notes"][0] = _rep(
+            a["field_notes"][0],
+            "Merck prints no drug names for the IV/oral course on the quoted lines;",
+            "[merger round 20b, reworded per vetter B B5] Merck names IV options for the first treatment (ampicillin with "
+            "gentamicin, ceftriaxone, cefepime, or aztreonam for beta-lactam allergy - paraphrase here; no doses on "
+            "these lines, none added);")
+
+    # ---- oxytocin PPH patches (C5, O1): twin warning tagged, MSF 6.2 added
+    for k in ("oxytocin_pph_prevention", "oxytocin_pph_treatment"):
+        a = P[k]
+        a["warnings"][0] = a["warnings"][0] + " " + NEVER_62 + " [single publisher (MSF), not part of the Verified basis]"
+        a["sources"].append(copy.deepcopy(S_MSF_TWIN))
+        a["field_notes"].append(
+            "Merger round 20b 2026-12-24 (vetter A C5/O1): the second-twin warning is single publisher (MSF ONC 7.4 and "
+            "6.2); WHO-PPH has no such sentence (checked by vetter A). It narrows when to give the drug and adds no dose "
+            "or limit, so the status is unchanged; it is not part of the Verified basis.")
+
+    for e in N.values():
+        if e["sources"][0]["url"] == U_MERCK:
+            e["sources"][0]["quote"] = Q_MERCK_FIX + FT
+
+    # ---- suppression entries (R1-R3, B1, B4, C3)
+    supp_q = ("This entry is SUPPRESSIVE therapy only, given AFTER the full kidney-infection (pyelonephritis) course in "
+              "pregnancy is finished, to stop it coming back - NOT treatment of an active infection. Merck: acute "
+              "pyelonephritis in pregnancy is " + Q_MERCK_IV + " then oral antibiotics 'to complete a 14-day course'. "
+              "Has the full course been finished, and is this to prevent a return? If yes, call again with indication "
+              "set to this entry id. If the infection is active, see the pyelonephritis entries and get help.")
+    supp_ind = "suppression after kidney infection (pyelonephritis) in pregnancy: suppressive therapy to 4-6 weeks after birth (Merck)"
+    for k, drug in (("cefalexin_pyelonephritis_suppression_pregnancy", "cefalexin"),
+                    ("nitrofurantoin_pyelonephritis_suppression_pregnancy", "nitrofurantoin")):
+        e = N[k]
+        e["indication"] = supp_ind + ", " + drug
+        e["pregnancy_only"] = True
+        e["confirm_condition"] = {"keywords": ["suppress", "prevent"], "question": supp_q,
+                                  "excluded_if_any_word": ["treatment", "treat", "treating"]}
+        e["fixed_dose"] = _rep(e["fixed_dose"], SUPP_FD,
+                               "Merck: " + Q_MERCK_TRIG + " ('may require', 'usually': not every woman needs it.)")
+        e["warnings"] = ["NOT treatment of an active kidney infection." + M] + e["warnings"]
+        i = _find(e["warnings"], "Continues AFTER the birth")
+        e["warnings"][i] = ("[merger round 20b: replaces the drafter's 'not pregnancy_only' line] Continues after the birth "
+                            "(to 4-6 weeks postpartum, Merck). pregnancy_only is true (lead ruling, vetter A C3 / B1): "
+                            "the calculator answers only with pregnant=True, and its refusal text covers pregnancy, "
+                            "labour and just after giving birth - so for the postpartum weeks call with pregnant=True.")
+        e["warnings"].append(
+            "Different trigger on the same Merck line (a different use, labelled): 'or have had more than one UTI' - "
+            "suppression after repeated bladder infections in pregnancy, not only after pyelonephritis." + M)
+        e["field_notes"][1] = MIN12_NOTE + " " + e["field_notes"][1]
+        e["field_notes"].append(
+            "Merger round 20b 2026-12-24: confirm_condition added and pregnancy_only set true (vetter A R1/C3, vetter B "
+            "B1): before this, 'pyelonephritis' or 'kidney infection' returned this low-dose suppression regimen as if it "
+            "were the treatment, including for non-pregnant people. Main use renamed to start with 'suppression' (vetter "
+            "A optional) so 'pyelonephritis suppression' matches. 'daily' is quoted as printed; vetter B's fetch "
+            "paraphrased 'once daily' (not word for word) - doses a day stay a GAP.")
+    n = N["nitrofurantoin_pyelonephritis_suppression_pregnancy"]
+    n["contraindications"] = ["Merck: nitrofurantoin is " + Q_MERCK_NIT,
+                              "Merck: " + Q_MERCK_G6PD,
+                              "Merck: " + Q_MERCK_JAUN]
+    i = _find(n["warnings"], "inference (drafter round 20b")
+    n["warnings"][i] = _rep(n["warnings"][i], "switch to the cefalexin option before term.",
+                            "switch to the cefalexin option before term (and so before labour and delivery).")
+
+    # ---- oxytocin second twin (B2, R4, R5, R6, B6, O1, O2, O3)
+    e = N["oxytocin_labour_second_twin"]
+    e["min_age_years"] = 12
+    # main use now names the condition, so "<main use>, contractions stopped" matches and confirms (library pattern)
+    e["indication"] = _rep(e["indication"], "second twin: no contractions",
+                           "second twin with contractions stopped: no contractions")
+    e["confirm_condition"] = {
+        "keywords": ["contractions stopped", "contractions have stopped", "no contractions"],
+        "requires_any_word": ["twin"],
+        "excluded_if_any_word": ["induction", "augmentation", "bleeding", "haemorrhage", "hemorrhage", "pph", "placenta"],
+        "question": ("MSF twin row: 'No contractions 15 minutes after the birth of first twin' (MSF 6.2: 'If contractions "
+                     "have not resumed after 15 to 30 minutes'). Before giving: 'Verify that presentation is vertical (not "
+                     "transverse).' Is the FIRST twin born, is a SECOND twin still inside in a vertical (head or breech) "
+                     "position, and have contractions not come back? If yes, call again with indication set to this "
+                     "entry id. Bleeding after birth is a different use (oxytocin_pph_treatment).")}
+    e["fixed_dose"] = _rep(e["fixed_dose"], "MAXIMUM: the twin row prints none;",
+                           "MAXIMUM: the twin row prints none of its own; inference: it says 'As for labour induction', "
+                           "so the induction ceiling applies;")
+    e["fixed_dose"] = _rep(e["fixed_dose"],
+                           "(and there increases 'by 5 drops/minute every 30 minutes')",
+                           "(induction row in full: " + Q_INDUCT + ")")
+    i = _find(e["warnings"], "STOP the infusion")
+    e["warnings"][i] = "STOP (MSF 7.4, full sentence): " + Q_STOP + VA
+    i = _find(e["warnings"], "Two different printed maxima")
+    e["warnings"][i] = _rep(e["warnings"][i], " Which women MSF counts as high-risk was not read (GAP).",
+                            " " + Q_HIGHRISK + VA + " [gap closed, merger round 20b]")
+    e["warnings"].insert(i, "inference (merger round 20b, vetter A R5; no new number): the twin row says 'As for labour "
+                            "induction', and the induction row says 'Do not exceed 60 drops/minute.', so the 60 "
+                            "drops/minute induction ceiling applies to the second-twin infusion. The 30 drops/minute "
+                            "figure is for high-risk women (7.4.4), a different group.")
+    e["warnings"].append(NEVER_62 + M)
+    e["warnings"].append("Drops and milliunits: the only printed link is " + Q_EQUIV + " (MSF 7.4.4). Text only: no "
+                         "drops-per-ml figure is derived (it would be a new number); drop factor not printed (GAP)." + M)
+    e["warnings"].append(
+        "GAP (not inferred): MSF 7.4.4 lists 'Overdistended uterus.' as high-risk (30 drops/minute), and MSF 6.2 speaks "
+        "of 'the now too large uterus' after the first twin. Whether a twin uterus counts under 7.4.4 is NOT printed: "
+        "both lines are carried side by side, no rate is concluded (vetters A O3 / B B6).")
+    e["sources"].append(copy.deepcopy(S_MSF_TWIN))
+    e["sources"][0]["quote"] = _rep(
+        e["sources"][0]["quote"],
+        "Stop: 'uterine hyperkinesia (more than 5 contractions in 10 minutes)' (rest of the stop sentence paraphrase: "
+        "stop for foetal distress, hyperkinesia or hypertony).",
+        "Stop (full sentence, vetters A and B): " + Q_STOP + " " + Q_HIGHRISK + ". Induction row in full: " + Q_INDUCT)
+    e["disagreements"][0] = _rep(e["disagreements"][0], "the twin row prints no maximum.",
+                                 "the twin row prints no maximum of its own but says 'As for labour induction' (inference: "
+                                 "the 60 drops/minute ceiling applies).")
+    e["disagreements"].append(
+        "Wait before starting, same use and same quantity, one publisher (MSF), neither ranked (lead ruling): MSF 7.4 "
+        "twin row 'No contractions 15 minutes after the birth of first twin'; MSF 6.2 'If contractions have not resumed "
+        "after 15 to 30 minutes' and 'Usually 15 minutes; should not exceed 30 minutes.' Note: 15 minutes is in both "
+        "(7.4 uses it as the trigger, 6.2 as the usual time), and 6.2 sets 30 minutes as the outer limit.")
+    e["field_notes"].append(MIN12_NOTE)
+    e["field_notes"].append(
+        "Merger round 20b 2026-12-24: confirm_condition (vetter B B2): before this, 'labour' or 'no second twin' "
+        "returned this rising-rate infusion. Status stays Provisional (one publisher, MSF ONC 7.4 and 6.2). Sources now "
+        "2 MSF pages (same publisher).")
+
+    # ---- VZIG (R8, O4, B O1)
+    e = N["varicella_zoster_immune_globulin_pregnancy"]
+    e["min_age_years"] = 12
+    i = _find(e["warnings"], "CDC's minimum dose line")
+    e["warnings"][i] = VZ_MIN + VA
+    e["warnings"] += ["CDC: " + VZ_VIAL + VA, "CDC: " + VZ_TIME + VA, "CDC: " + VZ_AV + VA]
+    e["contraindications"][0] = _rep(e["contraindications"][0],
+                                     "evidence of immunity is not defined on the quoted lines (GAP).",
+                                     "evidence of immunity: CDC footnote " + VZ_IMM + VA)
+    e["sources"][0]["quote"] += (" Merger round 20b, from vetter A: " + VZ_MIN.split(" - ")[0] + " " + VZ_VIAL + " "
+                                 + VZ_TIME + " " + VZ_IMM + " " + VZ_AV + VA)
+    e["field_notes"].append(MIN12_NOTE)
+
+    # ---- WHO wound (R7, O5)
+    for k in ("benzylpenicillin_wound_prophylaxis_adult", "benzylpenicillin_wound_prophylaxis_child",
+              "metronidazole_wound_prophylaxis_adult", "metronidazole_wound_prophylaxis_child"):
+        e = N[k]
+        i = _find(e["warnings"], "WHO: 'Antibiotic prophylaxis is indicated")
+        e["warnings"][i] = WHO_LIST + M
+    for e in N.values():
+        if e["sources"][0]["url"] == U_WHO_WOUND:
+            e["sources"][0]["quote"] = _rep(
+                e["sources"][0]["quote"],
+                "(list returned as paraphrase: contaminated wounds, penetrating wounds, abdominal trauma, compound "
+                "fractures, lacerations greater than 5 cm, wounds with devitalized tissue, high-risk sites such as hand or "
+                "foot).",
+                "'contaminated wounds, penetrating wounds, abdominal trauma, compound fractures, lacerations greater than "
+                "5 cm, wounds with devitalized tissue, high risk anatomical sites such as hand or foot. etc.' (verbatim, "
+                "vetter A round 20b).")
+            e["sources"][0]["quote"] = _rep(e["sources"][0]["quote"],
+                                            "'administer antibiotics via intravenous and not intramuscular route.'",
+                                            WHO_IV[5:] + " (full line, vetter A)")
+    for k in ("benzylpenicillin_wound_infection_adult", "metronidazole_wound_infection_adult"):
+        e = N[k]
+        i = _find(e["warnings"], "WHO: 'administer antibiotics via")
+        e["warnings"][i] = WHO_IV + VA
+    wq = ("This is ONE dose of IV prophylaxis for a wound at HIGH risk of infection (WHO Protocol 3), not treatment and "
+          "not prophylaxis for anything else. " + WHO_LIST + " Is there such a wound or injury, not yet infected? If "
+          "yes, call again with indication set to this entry id. If already infected: "
+          "metronidazole_wound_infection_adult / _child.")
+    for k in ("metronidazole_wound_prophylaxis_adult", "metronidazole_wound_prophylaxis_child"):
+        e = N[k]
+        e["confirm_condition"] = {"keywords": ["wound", "injur", "laceration", "fracture", "trauma"],
+                                  "requires_any_word": ["wound", "wounds", "injury", "injuries", "injured", "laceration",
+                                                        "lacerations", "fracture", "fractures", "trauma"],
+                                  "question": wq}
+        e["field_notes"].append(
+            "Merger round 20b 2026-12-24 (vetter B O5, lead ruling): confirm_condition added so 'metronidazole' + "
+            "'prophylaxis' with no wound named no longer returns this IV dose; a wound or injury word (or the entry id) "
+            "is needed.")
+    return f
+
+
+FINAL = build_final(DRAFT)
+
+
 # ================================================================== apply + validate (never writes the live table)
 ALLOWED_PATCH_KEYS = {"id", "append"}
 
@@ -650,8 +976,9 @@ def check(live_t, draft):
         for a in n.get("alternative_doses", []):
             if a["source_url"] not in urls:
                 errs.append("%s: alternative source_url not among sources" % n["id"])
-        if len(urls) != 1:
-            errs.append("%s: expected exactly one source (single publisher)" % n["id"])
+        # single publisher = one host (merger round 20b: the twin entry carries two MSF pages)
+        if len({urlparse(u).netloc for u in urls}) != 1:
+            errs.append("%s: expected exactly one publisher (single host)" % n["id"])
     if len(tmp["entries"]) != len(live_t["entries"]) + len(draft.get("new_entries", [])):
         errs.append("entry count wrong")
     errs += ["live value changed: %s %s (%s)" % c for c in live_changes(live_t, tmp)]
@@ -734,15 +1061,21 @@ def dump(obj, path):
 if __name__ == "__main__":
     h0 = hashlib.sha256(open(LIVE_REAL, "rb").read()).hexdigest()
     pre = []
+    hb = hashlib.sha256(open(LIVE_PATH, "rb").read()).hexdigest()
+    if hb != EXPECTED_BASE_SHA256:
+        pre.append("base table sha256 %s is not the expected %s (rebase the patch)" % (hb[:16], EXPECTED_BASE_SHA256[:16]))
+    _norm = lambda o: json.dumps(json.loads(json.dumps(o, ensure_ascii=False)), sort_keys=True)
     if "--validate-only" in sys.argv:
-        draft = json.load(open(OUT_PATH, encoding="utf-8"))
-        if json.dumps(draft, sort_keys=True) != json.dumps(json.loads(json.dumps(DRAFT, ensure_ascii=False)), sort_keys=True):
+        draft = json.load(open(FINAL_PATH, encoding="utf-8"))
+        if _norm(json.load(open(OUT_PATH, encoding="utf-8"))) != _norm(DRAFT):
             pre.append("stored round20b_draft.json differs from the DRAFT this script builds")
+        if _norm(draft) != _norm(FINAL):
+            pre.append("stored round20b_final_patch.json differs from build_final(DRAFT)")
     else:
-        draft = DRAFT
+        draft = FINAL
         if "--calc-run" not in sys.argv:
             dump(DRAFT, OUT_PATH)
-            dump(DRAFT, FINAL_PATH)  # pre-vet: final = draft; the merger rewrites it after both vets
+            dump(FINAL, FINAL_PATH)  # merger round 20b: final = DRAFT + vet fixes (build_final)
             print("wrote", OUT_PATH, "and", FINAL_PATH)
     errs, tmp = check(LIVE, draft)
     errs = pre + errs
