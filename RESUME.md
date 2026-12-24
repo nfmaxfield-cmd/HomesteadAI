@@ -143,3 +143,9 @@
 - Re-pass 5B done (d187e92: H289 -> Provisional), 5E done (fab3469: H525 -> Provisional). Running: 5C (waiting on owner permission), 5D (resumed after restart), 5F (H014 H015 H098 H141 H180 H213 H320 H335), med round 15 drafter.
 - Lead ruling round 15: WHO-PQ HR 75/150 continuation bands (TB068/TB085) allowed as an alternative on the 4 adult HR entries, adult use labelled inference (no age limit on sheet + companion HRZE sheet says adults, same band scheme).
 - New owner Q: planning cards (A Provisional when all safety facts sourced and planning choices labelled / B stay Unverified). Document-library ruling now blocks several R8-R9 cards.
+
+## State 2026-12-24 ~03:55 (lead)
+- Med round 15 MERGED (01c7b38): WHO-PQ HR 75/150 continuation alternatives on 4 adult HR entries (adult use = labelled inference), 74 tests pass, 482 entries, all Provisional.
+- Re-pass 5C (712ef01: H369 H354 -> Provisional), 5F (71122c2: H141 H320 -> Provisional) done. 5D waiting on owner permission.
+- Still Unverified, not yet reached: H213, H335, H377, H407, H410 (+ others still Unverified after passes). Leads: NBK613096 (A4.1 text), stoptb.org / msf.org approval for an independent TB source; HR prevention entry (PREV15 lead).
+- Permission-prompt pattern: stalls coincide with direct PDF downloads / redirects (e.g. research.fs.usda.gov PDF).
