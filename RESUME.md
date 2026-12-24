@@ -107,3 +107,8 @@
 - R18 all 48 written (H741-H788). First vets done for all groups except b (H748-H754: stuck on owner permission prompt, resumed twice). Second vets done: E, F, h, i (H762 H764 H768). Running: j (H771 H774 H775), k (H785 H786 H787), l (H781 H778 H776 H779), re-pass 2 (H697 H780 H776 H670 H651 H784).
 - Next: second vet of H748 H749 H753 (+H750) once first vet b finishes; medicine round 11 (antimalarial, altitude meds, list in earlier entries); Tier 1/2 milling source (H669), rice source (H656), lens grinding (H771).
 - New owner ASKs: faith preference (H783, H785); holidays kept (H784). EXCLUDED_TOPICS reloading row now points to H778.
+
+## State 2026-12-24 ~00:40 (lead)
+- Med round 11 MERGED (84dcdec): live 465 -> 482. Verified: AL 5-14/15-24/25-34/35+ kg, acetazolamide prevention adult; 12 Provisional. Lead rulings: CDC/AAFP/MSD = one WMS line; NHS SPS independent; JTS not counted. AL 2-<5 kg newborn_ok=false pending OWNER decision (MSF/WHO/CALINA/Swissmedic vs CDC/FDA). Backup drug_doses.before_11merge.json. Tests 50 pass.
+- NEXT: add TOOL drug_dose records for the new ids to H695 (malaria) and H643 (altitude); re-pass 3 (H669 milling, H656 rice, H752 pedal power MIT PDF, H754 plastics USU, H750 pressure relief); WMS 2024 direct read needs wms.org approval.
+- R18 all second vets done (incl. m 69930ed). R16-R18 complete through second vet except re-pass items above.
