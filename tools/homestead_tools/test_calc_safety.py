@@ -524,3 +524,134 @@ def test_r15_under_25kg_refused():
     for age in (15, 20, 40):
         r = _live_hr(age, 24.99)
         assert "error" in r and "fixed_dose" not in r and not r.get("doses"), r
+
+
+# ---------------------------------------------------------------- round 16 calculator safety fixes (2026-12-24)
+def _gated_tick(cc):
+    """Fake data: the testacillin tick-bite prevention entry, gated with confirm_condition cc."""
+    import copy
+    t = copy.deepcopy(cs.load_table())
+    e = next(x for x in t["entries"] if x["id"] == "TEST-testacillin-tick")
+    e["confirm_condition"] = cc
+    e["indication"] = "tick bite prevention (preventive; only once bite confirmed): single dose"
+    t["entries"] = [x for x in t["entries"] if x["name"] == "testacillin"]
+    return t
+
+
+def _with_table(t, fn):
+    real = cs.load_table
+    cs.load_table = lambda path=None: t
+    try:
+        return fn()
+    finally:
+        cs.load_table = real
+
+
+def test_negation_guard_refuses_negated_confirmations():
+    """Vetter B round 16 build finding: '... ruled out? no' and '(no)' used to confirm (substring match)."""
+    t = _gated_tick({"keywords": ["bite confirmed"], "question": "Bite confirmed?"})
+    base = "tick bite prevention"
+    neg = [base + " bite confirmed? no", base + " bite confirmed: no", base + " bite confirmed - no",
+           base + " bite confirmed (no)", "no, " + base + " bite confirmed", base + " bite not confirmed",
+           base + " bite confirmed unsure", base + " bite confirmed unknown", base + " bite confirmed?",
+           base + " bite confirmed isn't", base + " if bite confirmed", base + " bite confirmed no"]
+    for ind in neg:
+        r = _with_table(t, lambda: drug_dose("testacillin", 30, 70, indication=ind))
+        assert "confirm" in r or "error" in r, (ind, r)
+        assert "dose" not in r and "doses" not in r, (ind, r)
+    assert not cs._negated("uncomplicated malaria, no severe signs")  # 'no' as a qualifier, not an answer
+    for ind in (base + " bite confirmed", "TEST-testacillin-tick"):
+        r = _with_table(t, lambda: drug_dose("testacillin", 30, 70, indication=ind))
+        assert "confirm" not in r and r.get("id") == "TEST-testacillin-tick" and "dose" in r, (ind, r)
+
+
+def test_excluded_and_required_words():
+    """Round 16 lead fix (i): a treatment word never matches a prevention entry; a prevention word is
+    needed to confirm; the entry id still works; 'preventive treatment' counts as prevention."""
+    t = _gated_tick({"keywords": ["bite confirmed"], "question": "Bite confirmed?",
+                     "requires_any_word": ["prevention", "preventive"],
+                     "excluded_if_any_word": ["treat", "treatment"]})
+    for ind in ("tick bite treatment bite confirmed", "treat tick bite, bite confirmed",
+                "tick bite prevention, treatment, bite confirmed"):
+        r = _with_table(t, lambda: drug_dose("testacillin", 30, 70, indication=ind))
+        assert "error" in r and "dose" not in r and "confirm" not in r, (ind, r)
+    r = _with_table(t, lambda: drug_dose("testacillin", 30, 70, indication="tick bite confirmed"))
+    assert "confirm" in r and "dose" not in r, r  # keyword but no prevention word
+    for ind in ("tick bite prevention, bite confirmed", "tick bite preventive treatment bite confirmed",
+                "TEST-testacillin-tick"):
+        r = _with_table(t, lambda: drug_dose("testacillin", 30, 70, indication=ind))
+        assert r.get("id") == "TEST-testacillin-tick" and "confirm" not in r and "dose" in r, (ind, r)
+
+
+# ---------------------------------------------------------------- round 16 regression (LIVE table)
+HR16 = "HR fixed-dose combination"
+TPT_OK = "TB prevention, active TB ruled out"
+
+
+def _live16(age, weight, ind, pregnant=None):
+    real = cs.load_table
+    live = real(LIVE_TABLE)
+    cs.load_table = lambda path=None: live
+    try:
+        return drug_dose(HR16, age, weight, indication=ind, pregnant=pregnant)
+    finally:
+        cs.load_table = real
+
+
+def test_r16_band_edges():
+    want = [(25, "25to29kg"), (29.99, "25to29kg"), (30, "30to34kg"), (34.99, "30to34kg"), (35, "35to64kg"),
+            (64.99, "35to64kg"), (65, "65kg"), (80, "65kg")]
+    for age in (15, 20, 40):
+        r = _live16(age, 24.99, TPT_OK)
+        assert "error" in r and "fixed_dose" not in r and not r.get("doses"), r
+        for w, tail in want:
+            r = _live16(age, w, TPT_OK)
+            assert r.get("id") == "hr_fdc_tb_prevention_3hr_" + tail and "fixed_dose" in r, (age, w, r)
+
+
+def test_r16_65kg_main_is_stricter_mg_only():
+    r = _live16(40, 70, TPT_OK)
+    assert r["id"] == "hr_fdc_tb_prevention_3hr_65kg", r
+    fd = r["fixed_dose"]
+    assert "STRICTER" in fd and "300 mg" in fd and "600 mg" in fd and "4 tablets" not in fd, fd
+    who = [d for d in r["other_doses"] if d["label"].startswith("WHO-PQ TB068/TB085")]
+    assert len(who) == 1 and who[0]["applies"] is True and "5 tablets" in who[0]["fixed_dose"], who
+
+
+def test_r16_confirm_gate_and_keywords():
+    for ind in ("TB prevention", "latent TB infection", "active TB ruled out", "tuberculosis active TB ruled out",
+                "TB prevention, active TB not ruled out", "TB prevention, TB disease not excluded",
+                "TB prevention active TB ruled out? no", "TB prevention, active TB ruled out (no)",
+                "TB prevention active TB ruled out: no", "TB prevention, active TB ruled out - no",
+                "TB prevention, active TB ruled out unsure"):
+        r = _live16(40, 50, ind)
+        assert ("confirm" in r or "error" in r) and "fixed_dose" not in r and not r.get("doses"), (ind, r)
+    for ind in (TPT_OK, "TB prevention, TB disease ruled out", "TB prevention, active TB excluded",
+                "TB prevention, TB disease excluded", "latent TB, TB disease excluded",
+                "TB preventive treatment, active TB ruled out", "hr_fdc_tb_prevention_3hr_35to64kg"):
+        r = _live16(40, 50, ind)
+        assert r.get("id") == "hr_fdc_tb_prevention_3hr_35to64kg", (ind, r)
+
+
+def test_r16_treatment_never_returns_prevention():
+    for ind in ("TB treatment active TB ruled out", "tuberculosis treatment", "TB treatment",
+                "TB disease treatment, active TB ruled out", "TB prevention continuation active TB ruled out",
+                "intensive TB prevention active TB ruled out", "treat TB, TB disease excluded",
+                "tuberculosis", None):
+        for w in (27, 50, 70):
+            r = _live16(40, w, ind)
+            ids = [r.get("id")] + [i for u in r.get("choose", []) for i in u["ids"]] + \
+                  [c["id"] for c in r.get("confirm", [])]
+            if ind in ("tuberculosis", None):
+                assert "choose" in r, (ind, r)   # generic call: choose, never a dose
+                continue
+            assert not any("prevention" in str(i) for i in ids), (ind, w, r)
+
+
+def test_r16_continuation_unchanged_and_pregnancy_warning():
+    r = _live16(40, 60, "tuberculosis continuation phase")
+    assert r.get("id") == "hr_fdc_tb_continuation_55kg", r
+    for w in (28, 60, 70):
+        r = _live16(30, w, TPT_OK, pregnant=True)
+        assert "fixed_dose" in r and r.get("pregnancy_warning"), (w, r)
+        assert any("postpartum" in c for c in r["pregnancy_cautions"]), r

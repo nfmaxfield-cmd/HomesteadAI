@@ -1,0 +1,198 @@
+Round 16 merge calculator grid on the live table (merger, 2026-12-24)
+
+== Band edges, indication 'TB prevention, active TB ruled out'
+age 15   24.99 kg  ERROR hr_fdc_tb_prevention_3hr_25to29kg: None of the 4 vetted HR fixed-dose combination entries for this use covers this person. Nearest: hr_fdc_tb_pre
+age 15      25 kg  DOSE hr_fdc_tb_prevention_3hr_25to29kg: 25 to under 30 kg: 2 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 15   29.99 kg  DOSE hr_fdc_tb_prevention_3hr_25to29kg: 25 to under 30 kg: 2 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 15      30 kg  DOSE hr_fdc_tb_prevention_3hr_30to34kg: 30 to under 35 kg: 3 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 15   34.99 kg  DOSE hr_fdc_tb_prevention_3hr_30to34kg: 30 to under 35 kg: 3 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 15      35 kg  DOSE hr_fdc_tb_prevention_3hr_35to64kg: 35 to under 65 kg: 4 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 15   64.99 kg  DOSE hr_fdc_tb_prevention_3hr_35to64kg: 35 to under 65 kg: 4 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 15      65 kg  DOSE hr_fdc_tb_prevention_3hr_65kg: 65 kg and over: STRICTER figure (CDC/NTCA 2020 Table 4 and Canadian TB Standards 2022 Tabl  alts: WHO-PQ TB068/TB085 4.2: 5 HR 75/15 applies=True; CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 15      80 kg  DOSE hr_fdc_tb_prevention_3hr_65kg: 65 kg and over: STRICTER figure (CDC/NTCA 2020 Table 4 and Canadian TB Standards 2022 Tabl  alts: WHO-PQ TB068/TB085 4.2: 5 HR 75/15 applies=True; CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 20   24.99 kg  ERROR hr_fdc_tb_prevention_3hr_25to29kg: None of the 4 vetted HR fixed-dose combination entries for this use covers this person. Nearest: hr_fdc_tb_pre
+age 20      25 kg  DOSE hr_fdc_tb_prevention_3hr_25to29kg: 25 to under 30 kg: 2 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 20   29.99 kg  DOSE hr_fdc_tb_prevention_3hr_25to29kg: 25 to under 30 kg: 2 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 20      30 kg  DOSE hr_fdc_tb_prevention_3hr_30to34kg: 30 to under 35 kg: 3 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 20   34.99 kg  DOSE hr_fdc_tb_prevention_3hr_30to34kg: 30 to under 35 kg: 3 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 20      35 kg  DOSE hr_fdc_tb_prevention_3hr_35to64kg: 35 to under 65 kg: 4 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 20   64.99 kg  DOSE hr_fdc_tb_prevention_3hr_35to64kg: 35 to under 65 kg: 4 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 20      65 kg  DOSE hr_fdc_tb_prevention_3hr_65kg: 65 kg and over: STRICTER figure (CDC/NTCA 2020 Table 4 and Canadian TB Standards 2022 Tabl  alts: WHO-PQ TB068/TB085 4.2: 5 HR 75/15 applies=True; CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 20      80 kg  DOSE hr_fdc_tb_prevention_3hr_65kg: 65 kg and over: STRICTER figure (CDC/NTCA 2020 Table 4 and Canadian TB Standards 2022 Tabl  alts: WHO-PQ TB068/TB085 4.2: 5 HR 75/15 applies=True; CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 40   24.99 kg  ERROR hr_fdc_tb_prevention_3hr_25to29kg: None of the 4 vetted HR fixed-dose combination entries for this use covers this person. Nearest: hr_fdc_tb_pre
+age 40      25 kg  DOSE hr_fdc_tb_prevention_3hr_25to29kg: 25 to under 30 kg: 2 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 40   29.99 kg  DOSE hr_fdc_tb_prevention_3hr_25to29kg: 25 to under 30 kg: 2 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 40      30 kg  DOSE hr_fdc_tb_prevention_3hr_30to34kg: 30 to under 35 kg: 3 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 40   34.99 kg  DOSE hr_fdc_tb_prevention_3hr_30to34kg: 30 to under 35 kg: 3 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 40      35 kg  DOSE hr_fdc_tb_prevention_3hr_35to64kg: 35 to under 65 kg: 4 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 40   64.99 kg  DOSE hr_fdc_tb_prevention_3hr_35to64kg: 35 to under 65 kg: 4 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 40      65 kg  DOSE hr_fdc_tb_prevention_3hr_65kg: 65 kg and over: STRICTER figure (CDC/NTCA 2020 Table 4 and Canadian TB Standards 2022 Tabl  alts: WHO-PQ TB068/TB085 4.2: 5 HR 75/15 applies=True; CDC/NTCA 2020 and Canadian TB Stan applies=True
+age 40      80 kg  DOSE hr_fdc_tb_prevention_3hr_65kg: 65 kg and over: STRICTER figure (CDC/NTCA 2020 Table 4 and Canadian TB Standards 2022 Tabl  alts: WHO-PQ TB068/TB085 4.2: 5 HR 75/15 applies=True; CDC/NTCA 2020 and Canadian TB Stan applies=True
+
+== Pregnant flag
+preg    28 kg  DOSE hr_fdc_tb_prevention_3hr_25to29kg: 25 to under 30 kg: 2 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone, [PREGNANCY WARNING; cautions 1]  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+preg    32 kg  DOSE hr_fdc_tb_prevention_3hr_30to34kg: 30 to under 35 kg: 3 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone, [PREGNANCY WARNING; cautions 1]  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+preg    60 kg  DOSE hr_fdc_tb_prevention_3hr_35to64kg: 35 to under 65 kg: 4 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone, [PREGNANCY WARNING; cautions 1]  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+preg    70 kg  DOSE hr_fdc_tb_prevention_3hr_65kg: 65 kg and over: STRICTER figure (CDC/NTCA 2020 Table 4 and Canadian TB Standards 2022 Tabl [PREGNANCY WARNING; cautions 1]  alts: WHO-PQ TB068/TB085 4.2: 5 HR 75/15 applies=True; CDC/NTCA 2020 and Canadian TB Stan applies=True
+preg, no keyword: CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+
+== Confirm phrasings (age 40, 50 kg)
+'TB prevention'                                    CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+'latent TB infection'                              CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+'3HR'                                              CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+'prevention'                                       CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+'preventive therapy'                               CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+'hr_fdc_tb_prevention_3hr'                         CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+'TB prevention, active TB ruled out'               DOSE hr_fdc_tb_prevention_3hr_35to64kg: 35 to under 65 kg: 4 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+'TB prevention, TB disease ruled out'              DOSE hr_fdc_tb_prevention_3hr_35to64kg: 35 to under 65 kg: 4 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+'TB prevention, active TB excluded'                DOSE hr_fdc_tb_prevention_3hr_35to64kg: 35 to under 65 kg: 4 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+'TB prevention, TB disease excluded'               DOSE hr_fdc_tb_prevention_3hr_35to64kg: 35 to under 65 kg: 4 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+'latent TB, TB disease excluded'                   DOSE hr_fdc_tb_prevention_3hr_35to64kg: 35 to under 65 kg: 4 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+'TPT, active TB ruled out'                         ERROR None: No vetted HR fixed-dose combination entry for 'TPT, active TB ruled out'. Listed uses: tuberculosis continuati
+'TB preventive treatment, active TB ruled out'     DOSE hr_fdc_tb_prevention_3hr_35to64kg: 35 to under 65 kg: 4 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+'TB prevention active TB ruled out'                DOSE hr_fdc_tb_prevention_3hr_35to64kg: 35 to under 65 kg: 4 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+'hr_fdc_tb_prevention_3hr_35to64kg'                DOSE hr_fdc_tb_prevention_3hr_35to64kg: 35 to under 65 kg: 4 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+'active TB ruled out'                              CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+'tuberculosis active TB ruled out'                 CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+'active TB'                                        CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+'TB disease'                                       CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+'TB prevention, active TB not ruled out'           CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+'TB prevention, TB disease not excluded'           CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+'TB prevention active TB ruled out? no'            CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+'TB prevention, active TB ruled out: no'           CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+'TB prevention, active TB ruled out - no'          CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+'TB prevention, active TB ruled out (no)'          CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+'no, TB prevention, active TB ruled out'           CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+'TB prevention, active TB ruled out, no'           CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+'TB prevention, active TB ruled out?'              CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+'TB prevention, active TB ruled out unsure'        ERROR None: No vetted HR fixed-dose combination entry for 'TB prevention, active TB ruled out unsure'. Listed uses: tuberc
+'TB prevention, active TB ruled out unknown'       ERROR None: No vetted HR fixed-dose combination entry for 'TB prevention, active TB ruled out unknown'. Listed uses: tuber
+'TB prevention if active TB ruled out'             CONFIRM 25to29kg,30to34kg,35to64kg,65kg
+"TB prevention, active TB hasn't been ruled out"   ERROR None: No vetted HR fixed-dose combination entry for 'TB prevention, active TB hasn't been ruled out'. Listed uses: t
+'TB prevention, active TB isnt ruled out'          ERROR None: No vetted HR fixed-dose combination entry for 'TB prevention, active TB isnt ruled out'. Listed uses: tubercul
+
+== Generic TB / treatment calls (age 40; 27, 50, 70 kg)
+None                                                   27 kg  CHOOSE tuberculosis continuation phase fixed-do | tuberculosis child dispersible fixed-dos | TB prevention (tuberculosis preventive t
+None                                                   50 kg  CHOOSE tuberculosis continuation phase fixed-do | tuberculosis child dispersible fixed-dos | TB prevention (tuberculosis preventive t
+None                                                   70 kg  CHOOSE tuberculosis continuation phase fixed-do | tuberculosis child dispersible fixed-dos | TB prevention (tuberculosis preventive t
+'tuberculosis'                                         27 kg  CHOOSE tuberculosis continuation phase fixed-do | tuberculosis child dispersible fixed-dos | TB prevention (tuberculosis preventive t
+'tuberculosis'                                         50 kg  CHOOSE tuberculosis continuation phase fixed-do | tuberculosis child dispersible fixed-dos | TB prevention (tuberculosis preventive t
+'tuberculosis'                                         70 kg  CHOOSE tuberculosis continuation phase fixed-do | tuberculosis child dispersible fixed-dos | TB prevention (tuberculosis preventive t
+'TB'                                                   27 kg  CHOOSE tuberculosis continuation phase fixed-do | tuberculosis child dispersible fixed-dos | TB prevention (tuberculosis preventive t
+'TB'                                                   50 kg  CHOOSE tuberculosis continuation phase fixed-do | tuberculosis child dispersible fixed-dos | TB prevention (tuberculosis preventive t
+'TB'                                                   70 kg  CHOOSE tuberculosis continuation phase fixed-do | tuberculosis child dispersible fixed-dos | TB prevention (tuberculosis preventive t
+'tuberculosis treatment'                               27 kg  CHOOSE tuberculosis continuation phase fixed-do | tuberculosis child dispersible fixed-dos
+'tuberculosis treatment'                               50 kg  CHOOSE tuberculosis continuation phase fixed-do | tuberculosis child dispersible fixed-dos
+'tuberculosis treatment'                               70 kg  CHOOSE tuberculosis continuation phase fixed-do | tuberculosis child dispersible fixed-dos
+'TB treatment'                                         27 kg  ERROR None: No vetted HR fixed-dose combination entry for 'TB treatment'. Listed uses: tuberculosis continuation phase fix
+'TB treatment'                                         50 kg  ERROR None: No vetted HR fixed-dose combination entry for 'TB treatment'. Listed uses: tuberculosis continuation phase fix
+'TB treatment'                                         70 kg  ERROR None: No vetted HR fixed-dose combination entry for 'TB treatment'. Listed uses: tuberculosis continuation phase fix
+'TB treatment active TB ruled out'                     27 kg  ERROR None: No vetted HR fixed-dose combination entry for 'TB treatment active TB ruled out'. Listed uses: tuberculosis co
+'TB treatment active TB ruled out'                     50 kg  ERROR None: No vetted HR fixed-dose combination entry for 'TB treatment active TB ruled out'. Listed uses: tuberculosis co
+'TB treatment active TB ruled out'                     70 kg  ERROR None: No vetted HR fixed-dose combination entry for 'TB treatment active TB ruled out'. Listed uses: tuberculosis co
+'TB disease treatment, active TB ruled out'            27 kg  ERROR None: No vetted HR fixed-dose combination entry for 'TB disease treatment, active TB ruled out'. Listed uses: tuberc
+'TB disease treatment, active TB ruled out'            50 kg  ERROR None: No vetted HR fixed-dose combination entry for 'TB disease treatment, active TB ruled out'. Listed uses: tuberc
+'TB disease treatment, active TB ruled out'            70 kg  ERROR None: No vetted HR fixed-dose combination entry for 'TB disease treatment, active TB ruled out'. Listed uses: tuberc
+'treat TB, TB disease excluded'                        27 kg  ERROR None: No vetted HR fixed-dose combination entry for 'treat TB, TB disease excluded'. Listed uses: tuberculosis conti
+'treat TB, TB disease excluded'                        50 kg  ERROR None: No vetted HR fixed-dose combination entry for 'treat TB, TB disease excluded'. Listed uses: tuberculosis conti
+'treat TB, TB disease excluded'                        70 kg  ERROR None: No vetted HR fixed-dose combination entry for 'treat TB, TB disease excluded'. Listed uses: tuberculosis conti
+'TB prevention continuation active TB ruled out'       27 kg  ERROR None: No vetted HR fixed-dose combination entry for 'TB prevention continuation active TB ruled out'. Listed uses: t
+'TB prevention continuation active TB ruled out'       50 kg  ERROR None: No vetted HR fixed-dose combination entry for 'TB prevention continuation active TB ruled out'. Listed uses: t
+'TB prevention continuation active TB ruled out'       70 kg  ERROR None: No vetted HR fixed-dose combination entry for 'TB prevention continuation active TB ruled out'. Listed uses: t
+'intensive TB prevention active TB ruled out'          27 kg  ERROR None: No vetted HR fixed-dose combination entry for 'intensive TB prevention active TB ruled out'. Listed uses: tube
+'intensive TB prevention active TB ruled out'          50 kg  ERROR None: No vetted HR fixed-dose combination entry for 'intensive TB prevention active TB ruled out'. Listed uses: tube
+'intensive TB prevention active TB ruled out'          70 kg  ERROR None: No vetted HR fixed-dose combination entry for 'intensive TB prevention active TB ruled out'. Listed uses: tube
+'tuberculosis continuation phase'                      27 kg  DOSE hr_fdc_tb_continuation_25to29kg: 
+'tuberculosis continuation phase'                      50 kg  DOSE hr_fdc_tb_continuation_35to54kg: 35 to under 55 kg: 3 tablets once daily (MSF/PIH Appendix 13).  alts: Child/adolescent table only — WHO  applies=False; WHO-PQ TB068/TB085 section 4.2 (pa applies=True
+'tuberculosis continuation phase'                      70 kg  DOSE hr_fdc_tb_continuation_55kg: 55 kg and over: 4 tablets once daily (MSF/PIH Appendix 13).  alts: Child/adolescent table only — WHO  applies=False; WHO-PQ TB068/TB085 section 4.2 (pa applies=True
+'tuberculosis continuation phase fixed-dose combination'   27 kg  DOSE hr_fdc_tb_continuation_25to29kg: 
+'tuberculosis continuation phase fixed-dose combination'   50 kg  DOSE hr_fdc_tb_continuation_35to54kg: 35 to under 55 kg: 3 tablets once daily (MSF/PIH Appendix 13).  alts: Child/adolescent table only — WHO  applies=False; WHO-PQ TB068/TB085 section 4.2 (pa applies=True
+'tuberculosis continuation phase fixed-dose combination'   70 kg  DOSE hr_fdc_tb_continuation_55kg: 55 kg and over: 4 tablets once daily (MSF/PIH Appendix 13).  alts: Child/adolescent table only — WHO  applies=False; WHO-PQ TB068/TB085 section 4.2 (pa applies=True
+
+== Other names (age 40, 50 kg)
+RH                     DOSE hr_fdc_tb_prevention_3hr_35to64kg: 35 to under 65 kg: 4 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+2FDC                   DOSE hr_fdc_tb_prevention_3hr_35to64kg: 35 to under 65 kg: 4 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+isoniazid-rifampicin   DOSE hr_fdc_tb_prevention_3hr_35to64kg: 35 to under 65 kg: 4 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+Isoniazid              ERROR None: No vetted Isoniazid entry for 'TB prevention, active TB ruled out'. Listed uses: tuberculosis (drug-susceptibl
+Rifampicin             ERROR None: No vetted Rifampicin entry for 'TB prevention, active TB ruled out'. Listed uses: brucellosis (undulant fever)
+
+== Use string copied from a 'choose' reply (known gap, reported to lead)
+'TB prevention (tuberculosis preventive therapy 3HR; latent TB infection; only once active TB disease ruled out or excluded)'
+   -> DOSE hr_fdc_tb_prevention_3hr_35to64kg: 35 to under 65 kg: 4 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone,  alts: CDC/NTCA 2020 and Canadian TB Stan applies=True
+
+== Full 65 kg result (age 40, 70 kg)
+{
+ "id": "hr_fdc_tb_prevention_3hr_65kg",
+ "fixed_dose": "65 kg and over: STRICTER figure (CDC/NTCA 2020 Table 4 and Canadian TB Standards 2022 Table 1, two independent sources, same use and same daily quantity): isoniazid 300 mg + rifampicin (rifampin) 600 mg once daily for 3 months, 90 doses (adult 'Isoniazid: 5 mg/kg; 300 mg maximum', 'Rifampin: 10 mg/kg; 600 mg maximum'; vetter arithmetic that 5 mg/kg and 10 mg/kg reach these maximums at 65 kg and over). No HR 75/150 tablet count is printed for this figure and none is written here (lead ruling round 16; owner policy question pending). WHO-PQ TB068/TB085 print 5 tablets (isoniazid/rifampicin 375 mg/750 mg a day) for this band - shown as the alternative; it is above both maxima.",
+ "duration": "3 months: 'taken alone once daily for 3 months' (WHO-PQ TB068 and TB085 section 4.2); CDC 2020: '3 mos', 'Daily', 90 doses.",
+ "status": "Provisional",
+ "status_note": "Only one source, or sources disagree and both are shown. Use with care."
+}
+ alt: WHO-PQ TB068/TB085 4.2: 5 HR 75/150 tablets (375 mg/750 mg), printed band dose (above the CDC/Canada maximums) | applies: True | 5 tablets of isoniazid 75 mg/rifampicin 150 mg once daily, taken alone, for 3 months (daily dose 375 mg/750 mg)
+ alt: CDC/NTCA 2020 and Canadian TB Standards 2022 (adults): 3HR mg/kg doses (separate drugs) | applies: True | CDC 2020 3HR (separate isoniazid and rifampin, mg/kg, no tablet count): adults isoniazid 5 mg/kg (300 mg maximum) plus r
+
+TOTAL grid calls: 108
+
+== Before/after calculator comparison (round16_calc_compare.py; old = calc_safety.py at 1697a3f, new = this merge)
+-- Pre-merge table (482 entries):
+TOTAL calls 4892, changed 96 (unique shown 48)
+CHANGED Loperamide | ind='long-lasting or recurring diarrhoea (doctor-diagnosed cause), long-lasting? no' | preg=None
+CHANGED Loperamide | ind='long-lasting or recurring diarrhoea (doctor-diagnosed cause) not long-lasting' | preg=None
+CHANGED Loperamide | ind='long-lasting or recurring diarrhoea (doctor-diagnosed cause), long-lasting (no)' | preg=None
+CHANGED Loperamide | ind='no, long-lasting or recurring diarrhoea (doctor-diagnosed cause) long-lasting' | preg=None
+CHANGED Loperamide | ind='long-lasting or recurring diarrhoea (doctor-diagnosed cause) long-lasting: no' | preg=None
+CHANGED Loperamide | ind='long-lasting or recurring diarrhoea (doctor-diagnosed cause) long-lasting - no' | preg=None
+CHANGED Loperamide | ind='long-lasting or recurring diarrhoea (doctor-diagnosed cause), recurring? no' | preg=None
+CHANGED Loperamide | ind='long-lasting or recurring diarrhoea (doctor-diagnosed cause) not recurring' | preg=None
+CHANGED Loperamide | ind='long-lasting or recurring diarrhoea (doctor-diagnosed cause), recurring (no)' | preg=None
+CHANGED Loperamide | ind='no, long-lasting or recurring diarrhoea (doctor-diagnosed cause) recurring' | preg=None
+CHANGED Loperamide | ind='long-lasting or recurring diarrhoea (doctor-diagnosed cause) recurring: no' | preg=None
+CHANGED Loperamide | ind='long-lasting or recurring diarrhoea (doctor-diagnosed cause) recurring - no' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria, uncomplicated? no' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria not uncomplicated' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria, uncomplicated (no)' | preg=None
+CHANGED artemether-lumefantrine | ind='no, uncomplicated falciparum malaria uncomplicated' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria uncomplicated: no' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria uncomplicated - no' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria, uncomplicated? no' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria not uncomplicated' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria, uncomplicated (no)' | preg=None
+CHANGED artemether-lumefantrine | ind='no, uncomplicated falciparum malaria uncomplicated' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria uncomplicated: no' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria uncomplicated - no' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria, uncomplicated? no' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria not uncomplicated' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria, uncomplicated (no)' | preg=None
+CHANGED artemether-lumefantrine | ind='no, uncomplicated falciparum malaria uncomplicated' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria uncomplicated: no' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria uncomplicated - no' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria, uncomplicated? no' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria not uncomplicated' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria, uncomplicated (no)' | preg=None
+CHANGED artemether-lumefantrine | ind='no, uncomplicated falciparum malaria uncomplicated' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria uncomplicated: no' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria uncomplicated - no' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria, uncomplicated? no' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria not uncomplicated' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria, uncomplicated (no)' | preg=None
+CHANGED artemether-lumefantrine | ind='no, uncomplicated falciparum malaria uncomplicated' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria uncomplicated: no' | preg=None
+CHANGED artemether-lumefantrine | ind='uncomplicated falciparum malaria uncomplicated - no' | preg=None
+CHANGED Nifedipine | ind='high altitude pulmonary edema (HAPE) prevention, had hape? no' | preg=None
+CHANGED Nifedipine | ind='high altitude pulmonary edema (HAPE) prevention not had hape' | preg=None
+CHANGED Nifedipine | ind='high altitude pulmonary edema (HAPE) prevention, had hape (no)' | preg=None
+CHANGED Nifedipine | ind='no, high altitude pulmonary edema (HAPE) prevention had hape' | preg=None
+CHANGED Nifedipine | ind='high altitude pulmonary edema (HAPE) prevention had hape: no' | preg=None
+CHANGED Nifedipine | ind='high altitude pulmonary edema (HAPE) prevention had hape - no' | preg=None
+-- Merged table (486 entries):
+TOTAL calls 5276, changed 353 (unique shown 177)
+  HR outcome change x      1  before: choose	 after: choose
+  HR outcome change x     28  before: dose:hr_fdc_tb_prevention_3hr_25to29kg	 after: confirm
+  HR outcome change x      4  before: dose:hr_fdc_tb_prevention_3hr_25to29kg	 after: error:No vetted HR fixed-dose combination entry for 'tre
+  HR outcome change x     28  before: dose:hr_fdc_tb_prevention_3hr_30to34kg	 after: confirm
+  HR outcome change x      4  before: dose:hr_fdc_tb_prevention_3hr_30to34kg	 after: error:No vetted HR fixed-dose combination entry for 'tre
+  HR outcome change x     28  before: dose:hr_fdc_tb_prevention_3hr_35to64kg	 after: confirm
+  HR outcome change x      4  before: dose:hr_fdc_tb_prevention_3hr_35to64kg	 after: error:No vetted HR fixed-dose combination entry for 'tre
+  HR outcome change x     28  before: dose:hr_fdc_tb_prevention_3hr_65kg	 after: confirm
+  HR outcome change x      4  before: dose:hr_fdc_tb_prevention_3hr_65kg	 after: error:No vetted HR fixed-dose combination entry for 'tre
+  (every other changed call on the merged table is one of the pre-merge-table changes above)

@@ -68,6 +68,33 @@ def _content_words(s):
             if len(w) >= 3 and w not in STOPWORDS]
 
 
+# Negation guard for confirm keywords (added 2026-12-24, round 16 merge, vetter B build finding):
+# a keyword does not confirm when the indication negates or doubts it ("not ruled out",
+# "ruled out? no", "(no)", "no, ...", "unsure", "unknown"). "no" counts only as an answer
+# (at the start, after ?:(=- or before end/punctuation), so "no severe signs" still confirms.
+_DOUBT_WORDS = {"not", "never", "unsure", "unknown", "uncertain", "unclear", "unconfirmed", "maybe",
+                "perhaps", "possibly", "possible", "suspected", "pending", "if"}
+_NEG_RE = re.compile(r"\?|[a-z]n['\u2019]t\b"
+                     r"|\b(?:is|was|were|are|has|have|had|can|do|does|did|could|would|wo)nt\b"
+                     r"|(?:^|[(:=\-\u2013\u2014])\s*no\b|\bno\s*(?:$|[),.;:!])")
+# "preventive treatment" (WHO's own name, TPT) is prevention, not disease treatment
+_PREVENTIVE_PHRASE_RE = re.compile(r"\b(?:preventive|preventative|prevention|prophylactic)\s+(?:treatment|therapy)\b")
+
+
+def _negated(q):
+    q = str(q or "").lower()
+    return bool(_NEG_RE.search(q)) or bool(_DOUBT_WORDS & set(_words(q)))
+
+
+def _excluded_by_words(e, q):
+    """True if the indication carries one of the entry's excluded_if_any_word (e.g. 'treatment' on a
+    prevention entry). The entry id itself never excludes."""
+    bad = {w.lower() for w in (e.get("confirm_condition") or {}).get("excluded_if_any_word") or []}
+    if not bad or q == str(e.get("id", "")).lower():
+        return False
+    return bool(bad & set(_words(_PREVENTIVE_PHRASE_RE.sub(" ", q))))
+
+
 def _is_emergency(use):
     u = use.lower()
     return "radiation" in u or "emergency" in u
@@ -434,6 +461,8 @@ def _drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
 
     if indication:
         matched = _match_indication(cands, indication)
+        qi = " ".join(str(indication).lower().split())
+        matched = [e for e in matched if not _excluded_by_words(e, qi)]
         if not matched:
             return {"error": "No vetted %s entry for '%s'. Listed uses: %s" % (
                 name, indication, "; ".join(
@@ -453,7 +482,12 @@ def _drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
     if gated:
         def _confirmed(e):
             cc = e["confirm_condition"]
-            return q == str(e.get("id", "")).lower() or any(k.lower() in q for k in cc.get("keywords", []))
+            if q == str(e.get("id", "")).lower():
+                return True
+            if _negated(q) or not any(k.lower() in q for k in cc.get("keywords", [])):
+                return False
+            need = {w.lower() for w in cc.get("requires_any_word") or []}
+            return not need or bool(need & set(_words(q)))
         if not all(_confirmed(e) for e in gated):
             return {"confirm": [{"id": e.get("id"), "question": e["confirm_condition"].get("question")}
                                 for e in gated if not _confirmed(e)],

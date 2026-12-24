@@ -70,3 +70,12 @@ Files: `round16.json` (4 new entries), `round16_build.py` (`--validate-only`: no
   - The TB070 quote was not re-opened.
   - The CDC "children" age is undefined.
   - Calling the CDC maxima "stricter" compares a maximum with a band dose.
+
+## MERGED (2026-12-24, merger)
+- `round16_merge.py` → `round16_final.json` → `drug_doses.json` (482 → 486; backup `drug_doses.before_16merge.json`). Schema-valid, no id clashes. All 4 **Provisional**.
+- **Applied:** vetter A C1–C8 on all 4 and M1–M3 on 65 kg; vetter B changes 1–8 and R1–R4 (Canada Ch. 6/Ch. 9, NICE NG33, WHO handbook 6.1 and Module 5 lines; avoid_in_pregnancy true, every view kept, Canada's isoniazid sentence applied to 3HR labelled inference). A/B overlaps edited once each (liver, contraception, pregnancy, breastfeeding, disagreements). New source: WHO handbook section 3 (node 632, vetter A).
+- **Lead rulings:** 65 kg+ main = isoniazid 300 mg + rifampicin 600 mg once daily (CDC/Canada, stricter, printed mg only, no tablet equivalent); WHO-PQ 5 tablets (375/750 mg) = alternative_doses[0]. Other bands: WHO-PQ main, CDC/Canada mg/kg unranked with a number-free note.
+- **Not as written by B:** the CDC/Canada alternative is KEPT on the 65 kg entry (it carries the CDC child mg/kg row; owner rule: never drop a sourced figure). B's shortened URLs were replaced by the URLs WebSearch returned for the same pages (NICE: `.../tuberculosis-pdf-1837390683589`).
+- **Calculator (calc_safety.py):** (i) `confirm_condition.excluded_if_any_word` (treat/treatment/treating/treated/continuation/intensive) drops these entries from matching; "preventive/prevention treatment|therapy" counts as prevention. `requires_any_word` (prevention/preventive/preventative/prophylaxis/prophylactic/tpt/latent) is needed to confirm. (ii) Negation guard on every gated entry. Confirm question now says "call again with 'TB prevention, active TB ruled out'" (merger wording, needed by fix i).
+- Grid and before/after diff: `round16_merge_calc_run.txt`. pytest 81 passed.
+- **Open:** copying the prevention use string from a `choose` reply still confirms (the use text contains the keyword) — lead to decide; owner policy on a tablet equivalent at 65 kg+; owner policy on ruling out active TB with no x-ray (vetter B); 'TPT, active TB ruled out' returns an error (TPT not in the use words; fails safe).
