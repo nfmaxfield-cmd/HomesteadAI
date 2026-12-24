@@ -112,3 +112,8 @@
 - Med round 11 MERGED (84dcdec): live 465 -> 482. Verified: AL 5-14/15-24/25-34/35+ kg, acetazolamide prevention adult; 12 Provisional. Lead rulings: CDC/AAFP/MSD = one WMS line; NHS SPS independent; JTS not counted. AL 2-<5 kg newborn_ok=false pending OWNER decision (MSF/WHO/CALINA/Swissmedic vs CDC/FDA). Backup drug_doses.before_11merge.json. Tests 50 pass.
 - NEXT: add TOOL drug_dose records for the new ids to H695 (malaria) and H643 (altitude); re-pass 3 (H669 milling, H656 rice, H752 pedal power MIT PDF, H754 plastics USU, H750 pressure relief); WMS 2024 direct read needs wms.org approval.
 - R18 all second vets done (incl. m 69930ed). R16-R18 complete through second vet except re-pass items above.
+
+## State 2026-12-24 ~01:20 (lead, check-in)
+- Re-pass 3 done (1a776bb): TOOL records for round 11 ids on H695 and H643; H754 -> Provisional; H669 H656 improved; H752 no figures; H750 not reached.
+- 28 Unverified cards in R14-R18 (69 library-wide). Running: re-pass 4A (H576 H592 H605 H608 H611 H614 H635), 4B (H637 H642 H645 H648 H652 H679 H789), med round 12 drafter (live patches: WHO 5.7 >=35 kg, PIH App 13 22-29 kg, levofloxacin renal 2nd source).
+- Next: re-pass 4C (H692 H698 H735 H736 H740 H762 H763 H766 H767 H776 H780 H784 H752 H656 H750); round 12 vetters A/B.
