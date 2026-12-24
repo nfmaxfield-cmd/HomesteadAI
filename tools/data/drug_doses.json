@@ -29763,7 +29763,12 @@
         "Severe tularemia: \"consider starting with an aminoglycoside if possible\" (gentamicin); combination of two classes (gentamicin + ciprofloxacin or gentamicin + doxycycline) can be used - CDC notes minimal evidence it improves outcomes.",
         "Persistent fever or abscesses: consider a longer course (CDC).",
         "Pregnancy: CDC says regimens may need adjusting but prints no pregnancy dose.",
-        "CDC: not FDA-approved for tularemia; used off-label."
+        "CDC: not FDA-approved for tularemia; used off-label.",
+        "Kidney disease (US levofloxacin label 2.3): 'No adjustment is necessary' at creatinine clearance 50 ml/min or more; below 50 the 750 mg every 24 hours regimen is reduced - see the three kidney alternatives. The US label has no row for creatinine clearance under 10 ml/min without dialysis (GAP). The UK SmPC on levofloxacin_epididymitis_adult has no 750 mg column. (writer round 12, 2026-12-24)",
+        "inference (vetter A round 12): the US label's kidney table is keyed to the normal-function regimen (750 mg every 24 hours), not to an infection, and adjusts 'to avoid the accumulation of levofloxacin'; its only infection-specific exception is uncomplicated UTI in the 250 mg row. CDC's tularemia regimen is 750 mg every 24 hours, so the label's printed 750 mg rows are used unchanged. Tularemia is not a labelled indication (off-label). No number is calculated. Settled: both round-12 vetters allow these rows (lead ruling round 12). (writer round 12, 2026-12-24)",
+        "inference from the US label (bands are set by creatinine clearance, a blood-test value): without a lab the band cannot be chosen from symptoms; with known kidney failure, use the band matching the last known result or get help (writer).",
+        "GAP (vetter A round 12): the three kidney alternatives are by mouth, from the tablet label. The IV/injection label kidney table was not opened, so there is no sourced kidney adjustment for the IV route.",
+        "Vetter B round 12 ruling: allowed - the US label's kidney table is keyed to the regimen '750 mg every 24 hours' (same drug and route as CDC's tularemia dose); every number was read on the label; only the use for tularemia (not a labelled indication) is an inference, labelled here. Third label copy (Redpharm/Macleods, DailyMed 2025) gives the same rows."
       ],
       "seek_help": [
         "Tularemia (rabbit/hare/rodent handling, tick or deer-fly bite; ulcer with big lymph nodes, pneumonia) is serious: get trained help."
@@ -29775,14 +29780,100 @@
           "quote": "Adults (18+): ciprofloxacin 400 mg IV every 8 h or 750 mg PO every 12 h, 10 days; levofloxacin 750 mg IV or PO every 24 h, 10 days; gentamicin 6 mg/kg IV or IM every 24 h, 10 days; doxycycline 200 mg loading dose then 100 mg IV or PO every 12 h, 14-21 days. Children 1 month to 17 years: ciprofloxacin 10 mg/kg IV every 8-12 h (max 400 mg/dose) or 15 mg/kg PO every 8-12 h (max 500 mg/dose every 8 h or 750 mg/dose every 12 h), 10 days; levofloxacin under 5 y 10 mg/kg every 12 h (max 375 mg/dose), 5 y and over 10 mg/kg every 24 h (max 750 mg/dose), 10 days; gentamicin 5-7.5 mg/kg IV or IM every 24 h (by age; up to 9.5 mg/kg with levels), 10 days; doxycycline 4.4 mg/kg loading (max 200 mg) then 2.2 mg/kg every 12 h (max 100 mg/dose), 14-21 days. Doxycycline alone not for severe infection or delays over 2 weeks. Regimens may need adjustment for pregnancy (no specific doses). [drafter paraphrase; vetter A re-opened 2026-12-17 (stored copy 2026-12-07): figures match]",
           "tier": 1,
           "date": "2026-12-17"
+        },
+        {
+          "source": "Levofloxacin tablet, film coated - US prescribing information (DailyMed; packager NuCare Pharmaceuticals, source NDC 31722-722, adverse-event contact Hetero Labs Limited; 'Revised: 1/2019', DailyMed updated March 4, 2025), section 2.3 Table 3 and 8.6; fetch tool served a stored copy dated 2026-10-28",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05d179f5-b200-8597-e063-6394a90a10cc",
+          "quote": "'No adjustment is necessary for patients with a creatinine clearance greater than or equal to 50 mL/minute.' Table 3 (layout clear, no inference): 750 mg every 24 hours - CrCl 20 to 49 '750 mg every 48 hours'; 10 to 19 '750 mg initial dose, then 500 mg every 48 hours'; hemodialysis or CAPD '750 mg initial dose, then 500 mg every 48 hours'. 500 mg every 24 hours - 20 to 49 '500 mg initial dose, then 250 mg every 24 hours'; 10 to 19 '500 mg initial dose, then 250 mg every 48 hours'; hemodialysis or CAPD '500 mg initial dose, then 250 mg every 48 hours'. 250 mg every 24 hours - 20 to 49 'No dosage adjustment required'; 10 to 19 '250 mg every 48 hours. If treating uncomplicated UTI, then no dosage adjustment is required'; hemodialysis or CAPD 'No information on dosing adjustment is available'. 8.6: 'supplemental doses of levofloxacin are not required following hemodialysis or CAPD'. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-24"
+        },
+        {
+          "source": "Levofloxacin tablet, film coated - US prescribing information (DailyMed; packager Blenheim Pharmacal, source NDCs 55111-280/-281, Dr. Reddy's Laboratories; 'Revised: 2/2014'), section 2.3 Table 3; fetch tool served a stored copy dated 2026-10-30",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ecc5ff4e-9ce4-4778-9b92-c84f6b82b5b4",
+          "quote": "No adjustment at CrCl 50 mL/min or higher; table covers CrCl below 50. 750 mg regimen: 20-49 750 mg every 48 hours; 10-19 750 mg initial dose, then 500 mg every 48 hours; hemodialysis or CAPD 750 mg initial, then 500 mg every 48 hours. 500 mg regimen: 20-49 500 mg initial, then 250 mg every 24 hours; 10-19 500 mg initial, then 250 mg every 48 hours; hemodialysis or CAPD 500 mg initial, then 250 mg every 48 hours. 250 mg regimen: 20-49 no adjustment; 10-19 250 mg every 48 hours (no adjustment for uncomplicated UTI); hemodialysis/CAPD no information. Tularemia not on the page. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+          "tier": 1,
+          "date": "2026-12-24"
+        },
+        {
+          "source": "LEVAQUIN (levofloxacin) tablets, US prescribing information ('Revised: 10/2018'), via accessdata.fda.gov, sections 2.3 and 8.6; fetch tool served a stored copy dated 2026-12-23",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/020634s070lbl.pdf",
+          "quote": "2.3: 'Administer LEVAQUIN with caution in patients with renal impairment.' 'No adjustment is necessary for patients with a creatinine clearance greater than or equal to 50 mL/minute.' Table 3 columns came out scrambled - cell values NOT read (only: 250 mg regimen no change at 20-49; 10-19 every 48 hours except uncomplicated UTI; no hemodialysis/CAPD information). 8.6: 'supplemental doses of LEVAQUIN are not required following hemodialysis or CAPD'. Tularemia not in the indications. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-24"
+        },
+        {
+          "source": "Levofloxacin tablets, US prescribing information (DailyMed; Redpharm Drug, adverse-event contact Macleods Pharma USA; effective 2025-04-09, version 4), 2.3 Table 3 and 8.6",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a0fd993-7bea-42d8-e063-6394a90a4e0e",
+          "quote": "'No adjustment is necessary for patients with a creatinine clearance greater than or equal to 50mL/minute'. Table 3 (flattened text, fetch-tool mapping): 750 mg/24 h - 20-49 750 mg every 48 hours; 10-19 750 mg initial dose, then 500 mg every 48 hours; hemodialysis/CAPD 750 mg initial dose, then 500 mg every 48 hours. 500 mg/24 h - 20-49 500 mg initial, then 250 mg every 24 hours; 10-19 and HD/CAPD 500 mg initial, then 250 mg every 48 hours. No row for CrCl under 10 off dialysis. 8.6 'supplemental doses of levofloxacin are not required following hemodialysis or CAPD'. Tularemia not mentioned. Same reference-label text as the other DailyMed copies = same source. [fetch-tool excerpt]",
+          "tier": 1,
+          "date": "2026-12-24"
         }
       ],
       "disagreements": [],
       "status": "Provisional",
-      "alternative_doses": [],
+      "alternative_doses": [
+        {
+          "label": "Kidney function reduced: creatinine clearance 20-49 ml/min (US label, 750 mg regimen)",
+          "when": "adult with creatinine clearance 20 to 49 ml/min (needs a blood test)",
+          "dose_mg_per_kg": null,
+          "frequency": "every 48 hours",
+          "max_single_dose_mg": null,
+          "max_daily_mg": null,
+          "max_daily_mg_per_kg": null,
+          "duration": "10 days (CDC)",
+          "fixed_dose": "Creatinine clearance 20-49 ml/min: 750 mg every 48 hours (US levofloxacin label, 750 mg every 24 hours regimen) (by mouth; from the tablet label. The IV/injection label kidney table was not opened: GAP for the IV route).",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05d179f5-b200-8597-e063-6394a90a10cc",
+          "quote": "US label Table 3, 750 mg every 24 hours regimen: CrCl 20 to 49 '750 mg every 48 hours'; 10 to 19 '750 mg initial dose, then 500 mg every 48 hours'; hemodialysis or CAPD '750 mg initial dose, then 500 mg every 48 hours' (DailyMed rev 1/2019, layout clear; DailyMed rev 2/2014 agrees) [fetch-tool excerpt]",
+          "min_age_years": 18,
+          "max_age_years": null,
+          "min_weight_kg": null,
+          "max_weight_kg": null,
+          "covers_outside_main": false
+        },
+        {
+          "label": "Kidney function reduced: creatinine clearance 10-19 ml/min (US label, 750 mg regimen)",
+          "when": "adult with creatinine clearance 10 to 19 ml/min (needs a blood test)",
+          "dose_mg_per_kg": null,
+          "frequency": "every 48 hours",
+          "max_single_dose_mg": null,
+          "max_daily_mg": null,
+          "max_daily_mg_per_kg": null,
+          "duration": "10 days (CDC)",
+          "fixed_dose": "Creatinine clearance 10-19 ml/min: 750 mg first dose, then 500 mg every 48 hours (US levofloxacin label, 750 mg every 24 hours regimen) (by mouth; from the tablet label. The IV/injection label kidney table was not opened: GAP for the IV route).",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05d179f5-b200-8597-e063-6394a90a10cc",
+          "quote": "US label Table 3, 750 mg every 24 hours regimen: CrCl 20 to 49 '750 mg every 48 hours'; 10 to 19 '750 mg initial dose, then 500 mg every 48 hours'; hemodialysis or CAPD '750 mg initial dose, then 500 mg every 48 hours' (DailyMed rev 1/2019, layout clear; DailyMed rev 2/2014 agrees) [fetch-tool excerpt]",
+          "min_age_years": 18,
+          "max_age_years": null,
+          "min_weight_kg": null,
+          "max_weight_kg": null,
+          "covers_outside_main": false
+        },
+        {
+          "label": "Kidney function reduced: haemodialysis or CAPD (US label, 750 mg regimen)",
+          "when": "adult on haemodialysis or CAPD (peritoneal dialysis)",
+          "dose_mg_per_kg": null,
+          "frequency": "every 48 hours",
+          "max_single_dose_mg": null,
+          "max_daily_mg": null,
+          "max_daily_mg_per_kg": null,
+          "duration": "10 days (CDC)",
+          "fixed_dose": "Haemodialysis or CAPD: 750 mg first dose, then 500 mg every 48 hours; no extra doses after dialysis (US levofloxacin label, 750 mg every 24 hours regimen) (by mouth; from the tablet label. The IV/injection label kidney table was not opened: GAP for the IV route).",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05d179f5-b200-8597-e063-6394a90a10cc",
+          "quote": "US label Table 3, 750 mg every 24 hours regimen: CrCl 20 to 49 '750 mg every 48 hours'; 10 to 19 '750 mg initial dose, then 500 mg every 48 hours'; hemodialysis or CAPD '750 mg initial dose, then 500 mg every 48 hours' (DailyMed rev 1/2019, layout clear; DailyMed rev 2/2014 agrees) [fetch-tool excerpt]",
+          "min_age_years": 18,
+          "max_age_years": null,
+          "min_weight_kg": null,
+          "max_weight_kg": null,
+          "covers_outside_main": false
+        }
+      ],
       "field_notes": [
         "Single source -> Provisional.",
-        "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page."
+        "Drafter round 6a 2026-12-17: alternative_names are writer knowledge, not read on a page.",
+        "Writer round 12 2026-12-24: kidney alternatives added from the US label (one source: two DailyMed copies of the same label text; FDA 2018 Table 3 not readable). Single source for the kidney rows -> entry stays Provisional (main CDC dose single source as before). Paediatric tularemia entries not changed: the US label prints no paediatric kidney dose.",
+        "Lead ruling round 12 (tularemia kidney rows): allowed by both vetters (A ruling 3, B R2). The writer's 'Vetters confirm this is allowed' warning is replaced by vetter A's inference line; vetter A's GAP that the IV kidney table was not opened is added.",
+        "Lead ruling round 12: status stays Provisional (both vetters)."
       ],
       "id": "levofloxacin_tularemia_adult",
       "name": "Levofloxacin",
@@ -31039,7 +31130,8 @@
         "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
         "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken.",
         "CHILD UNDER 25 kg: use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)",
-        "25 to under 30 kg: round 10 entry hrze_fdc_tb_intensive_25to29kg (WHO 2022 Table 5.7, 2 adult HRZE tablets) (writer round 10)."
+        "25 to under 30 kg: round 10 entry hrze_fdc_tb_intensive_25to29kg (WHO 2022 Table 5.7, 2 adult HRZE tablets) (writer round 10).",
+        "GAP (lead ruling round 12): the age gate on the WHO Table 5.7 alternative on this entry is pending - it carries no max age yet, so the calculator treats it as applying to adults too. The round-12 WHO alternatives on the 35 kg+ entries are gated at max_age_years 19.99 (WHO M5 definitions: 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over', vetter B round 12). WHO 5.2.7.4: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.'"
       ],
       "seek_help": [
         "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
@@ -31119,7 +31211,13 @@
         "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer).",
         "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back.",
         "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back.",
-        "Vetter A round 10 2026-12-23: WHO 2022 child handbook Table 5.7 (title read) prints 3 tablets at 30-<35 kg, not 2; added as a disagreement and alternative dose (not ranked). WHO rows for 35-<50 kg (4), 50-<65 kg (4) and >=65 kg (5) also differ from MSF/PIH bands; not patched this round (fetch-tool summary only) - next round should re-read Table 5.7 and decide on the 35 kg+ entries."
+        "Vetter A round 10 2026-12-23: WHO 2022 child handbook Table 5.7 (title read) prints 3 tablets at 30-<35 kg, not 2; added as a disagreement and alternative dose (not ranked). WHO rows for 35-<50 kg (4), 50-<65 kg (4) and >=65 kg (5) also differ from MSF/PIH bands; not patched this round (fetch-tool summary only) - next round should re-read Table 5.7 and decide on the 35 kg+ entries.",
+        "Writer round 12 2026-12-24: the WHO Table 5.7 rows for 35-<50, 50-<65 and >=65 kg noted above as 'not patched this round' are now proposed as disagreements and alternatives on the 35 kg+ entries (round12_live_patch.json). The 30-<35 kg 3-vs-2 disagreement here is kept unchanged.",
+        "Vetter A round 12 2026-12-24: corrected section label 13.2 → 13.1 Continuation phase. English and French online pages: HR table under 13.1 Continuation phase; 13.2 (2HPZ-Mfx/2HP-Mfx) holds HP/P/Z/Mfx at 40–49, 50–64, ≥65 kg only. The PDF text extraction places tables under the following heading. Tablet counts unchanged.",
+        "Vetter B round 12: the live MSF PDF quote's label '13.2 continuation phase' is wrong - the HR 75/150 table is under 13.1 'Continuation phase' (online page node/1205); 13.2 is the 2HPZ-Mfx/2HP-Mfx table (HP/P/Z/Mfx columns). Tablet counts unaffected.",
+        "Lead ruling round 12 (MSF heading): both vetters agree the MSF/PIH HR 75/150 table is Appendix 13.1 Conventional regimens – Continuation phase, not 13.2. The live MSF/PIH PDF source quote on this entry ('13.2 continuation phase, adult HR 75/150') is NOT rewritten (append-only); read it as '13.1 continuation phase'. Tablet counts unchanged.",
+        "Lead ruling round 12: age gate on this entry's WHO Table 5.7 alternative deliberately NOT applied this round (gate pending; see the GAP warning).",
+        "Lead ruling round 12: status stays Provisional (both vetters)."
       ],
       "id": "hrze_fdc_tb_intensive_30to34kg",
       "name": "HRZE fixed-dose combination",
@@ -31160,7 +31258,8 @@
         "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
         "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
         "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken.",
-        "CHILD UNDER 25 kg: use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)"
+        "CHILD UNDER 25 kg: use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)",
+        "GAP: WHO says adults follow adult dose recommendations (5.2.7.4); the WHO adult weight-band table (Module 4 Annex 4, Table A4.1, tbksp node/3053) is an image and was not read (vetter A round 12; vetter B round 12 agrees). Age gate: this WHO alternative is gated at max_age_years 19.99 (WHO M5 definitions 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over', vetter B round 12), so at age 20 and over it is shown with applies False (lead ruling round 12; replaces vetter A's 'owner policy on an age gate is pending')."
       ],
       "seek_help": [
         "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
@@ -31195,13 +31294,40 @@
           "quote": "Adult formulation (25.0-36.9 kg): intensive phase HRZE (75/150/400/275-mg FDC) 2 tablets; continuation phase HR (75/150-mg FDC) 2 tablets. Methods: 'Children >=25 kg received weight band-based adult doses, using RHZE (150/75/400/275-mg tablets)'. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [unverified: copy on library/other site - owner rule pending]",
           "tier": 1,
           "date": "2026-12-23"
+        },
+        {
+          "source": "WHO consolidated guidelines on tuberculosis, Module 5: management of tuberculosis in children and adolescents - Operational handbook (June 2022), via tbksp.who.int; Table 5.7 p.102 (section 5.2.7.4), read at character offset 262000 of 730646; fetch tool served a stored copy dated 2026-11-02",
+          "url": "https://tbksp.who.int/sites/default/files/inline-files/WHO%20OperationalHandbook_M5_Mx%20of%20TB%20in%20children%20%26%20adolescents_Jun22.pdf",
+          "quote": "Table 5.7 'Recommended dosage by weight for children and adolescents weighing over 25 kg using adult fixed-dose combinations' (excluding the short intensive TB meningitis regimen), p.102. Headers as extracted: 'Weight band (kg)', 'Intensive phase', 'HRZE 75/150/400/275 mg', 'HR 75/150 mg'. Rows (HRZE / HR tablets): 25-<30 (footnote a) 2 / 2; 30-<35 3 / 3; 35-<50 4 / 4; 50-<65 4 / 4; >=65 5 / 5. Footnote a 'Dosages based on expert opinion.' Fetch tool: the extracted text 'does not clearly show the table structure'; 'Intensive phase' appears above both drug columns and no 'continuation phase' label was extracted for the HR column; numbers were assigned to columns and bands by their order in each row ('consistent across all five rows'). Same rows as vetter A round 10's read at offset 265000. HTML page for 5.2.7.4 (tbksp.who.int/en/node/2147, opened 2026-12-24) embeds Table 5.7 only as an image; its text footnote says the dosages are 'based on expert opinion'. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text] 'Table 5.7 gives the recommended dosages by weight band using adult FDCs.' 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' The 4-month regimen applies 'under 16 years'; the 6-month part prints no age cap (vetter A round 12, offset 260000). Table 5.7 HRZE/HR counts re-read by vetter A round 12 (offset 260000): identical.",
+          "tier": 1,
+          "date": "2026-12-24"
         }
       ],
       "disagreements": [
-        "Band layout differs (include-all): Clin Infect Dis 2021 Table 1 (SHINE trial, children; PMC copy) prints an adult-formulation row '25.0-36.9 kg': intensive HRZE 75/150/400/275 2 tablets, continuation HR 75/150 2 tablets. MSF/PIH Appendix 13 prints 30-34 kg 2 tablets (both phases) and 35-39 kg 2 1/2 tablets intensive, 3 tablets continuation. They agree at 30-34.9 kg; at 35-36.9 kg CID gives 2 tablets and MSF/PIH 2 1/2 (intensive) / 3 (continuation). Different band layouts; both kept, neither ranked. Vetter B 8a: CID row re-read (25.0-36.9 kg, 2 and 2 tablets) - match. MSF/PIH re-read (node/1205): intensive 30-34 kg 2, 35-39 kg 2 1/2 - match; continuation 30-34 kg 2, 35-39 kg 3, but the fetch tool reported those two continuation rows as not clearly aligned (garbled layout) - the live values stand as earlier vetted."
+        "Band layout differs (include-all): Clin Infect Dis 2021 Table 1 (SHINE trial, children; PMC copy) prints an adult-formulation row '25.0-36.9 kg': intensive HRZE 75/150/400/275 2 tablets, continuation HR 75/150 2 tablets. MSF/PIH Appendix 13 prints 30-34 kg 2 tablets (both phases) and 35-39 kg 2 1/2 tablets intensive, 3 tablets continuation. They agree at 30-34.9 kg; at 35-36.9 kg CID gives 2 tablets and MSF/PIH 2 1/2 (intensive) / 3 (continuation). Different band layouts; both kept, neither ranked. Vetter B 8a: CID row re-read (25.0-36.9 kg, 2 and 2 tablets) - match. MSF/PIH re-read (node/1205): intensive 30-34 kg 2, 35-39 kg 2 1/2 - match; continuation 30-34 kg 2, 35-39 kg 3, but the fetch tool reported those two continuation rows as not clearly aligned (garbled layout) - the live values stand as earlier vetted.",
+        "35 to under 40 kg (include-all): MSF/PIH Appendix 13 (all ages; live main dose) prints 2 1/2 EHZR tablets (35-39 kg); WHO operational handbook 2022 Table 5.7 (children and adolescents over 25 kg, adult FDCs, first-line drug-susceptible TB, not TBM) prints 4 HRZE tablets (35-<50 kg). Different band layouts and populations; both kept, neither ranked; the WHO count is an alternative dose for children and adolescents. WHO prints no upper age for its table; whether an adult may use it is not stated (GAP). (writer round 12, 2026-12-24) 'Table 5.7 gives the recommended dosages by weight band using adult FDCs.' 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' The 4-month regimen applies 'under 16 years'; the 6-month part prints no age cap (vetter A round 12, offset 260000)."
       ],
       "status": "Provisional",
-      "alternative_doses": [],
+      "alternative_doses": [
+        {
+          "label": "Child/adolescent table only — WHO 2022 Table 5.7 (children and adolescents): 4 tablets",
+          "when": "child or adolescent treated by the WHO child/adolescent table (WHO 5.2.7.4: under 16 on the 4-month 2HRZ(E)/2HR regimen, or over 25 kg on the 6-month 2HRZE/4HR regimen; not the short TB meningitis regimen) WHO handbook definitions: adolescent 'aged 10–19 years (inclusive)', adult 'aged 20 years or over' (gate 19.99, vetter B round 12).",
+          "dose_mg_per_kg": null,
+          "frequency": "once daily",
+          "max_single_dose_mg": null,
+          "max_daily_mg": null,
+          "max_daily_mg_per_kg": null,
+          "duration": null,
+          "fixed_dose": "35 to under 40 kg: 4 adult HRZE 75/150/400/275 tablets once daily (WHO handbook 2022 Table 5.7, child and adolescent table, row 35-<50 kg).",
+          "source_url": "https://tbksp.who.int/sites/default/files/inline-files/WHO%20OperationalHandbook_M5_Mx%20of%20TB%20in%20children%20%26%20adolescents_Jun22.pdf",
+          "quote": "Table 5.7 rows (HRZE / HR adult tablets): 35-<50 kg 4 / 4; 50-<65 kg 4 / 4; >=65 kg 5 / 5 [fetch-tool excerpt, columns assigned by order - see source]",
+          "min_age_years": null,
+          "max_age_years": 19.99,
+          "min_weight_kg": 35,
+          "max_weight_kg": 40,
+          "covers_outside_main": false
+        }
+      ],
       "field_notes": [
         "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
         "Two reads of the same MSF/PIH Appendix 13 (PDF guide and online page) agree on the 30 kg and over rows - one publisher = one source.",
@@ -31212,7 +31338,14 @@
         "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md.",
         "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer).",
         "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back.",
-        "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back."
+        "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back.",
+        "Writer round 12 2026-12-24: WHO 2022 Table 5.7 re-read (offset 262000, fetch-tool excerpt; same five rows as vetter A round 10 at 265000). Added the WHO 35 kg+ rows as a disagreement and unranked alternative (round 10 had left them out: 'not patched this round'). The HR column's phase label was not in the extracted text and the column/band mapping is by row order - vetters re-open. Status unchanged (Provisional: the main MSF/PIH dose is one publisher; WHO differs, so it is not a second agreeing source).",
+        "Vetter B round 12 2026-12-24: re-read Table 5.7 at offset 258000, same five rows (B4). Gated at max_age 19.99 from WHO M5 p.xiii definitions: 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over'. Text before Table 5.7: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' WHO adult DS-TB weight bands (Module 4 handbook Annex 4 Table A4.1, tbksp node/3053) are image-only - not read (GAP).",
+        "Lead ruling round 12 (age gate): every WHO Table 5.7 alternative added in round 12 carries max_age_years 19.99, from vetter B's read of the WHO Module 5 operational handbook (June 2022, tbksp.who.int PDF, p.xiii): 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over'. Vetter A's 5.2.7.4 line and the 'Child/adolescent table only —' label prefix are also applied. The live WHO alternatives on the 30-34 kg entries and the live WHO main doses on the 25-29 kg entries are not gated this round (pending).",
+        "Vetter A round 12 2026-12-24: corrected section label 13.2 → 13.1 Continuation phase. English and French online pages: HR table under 13.1 Continuation phase; 13.2 (2HPZ-Mfx/2HP-Mfx) holds HP/P/Z/Mfx at 40–49, 50–64, ≥65 kg only. The PDF text extraction places tables under the following heading. Tablet counts unchanged.",
+        "Vetter B round 12: the live MSF PDF quote's label '13.2 continuation phase' is wrong - the HR 75/150 table is under 13.1 'Continuation phase' (online page node/1205); 13.2 is the 2HPZ-Mfx/2HP-Mfx table (HP/P/Z/Mfx columns). Tablet counts unaffected.",
+        "Lead ruling round 12 (MSF heading): both vetters agree the MSF/PIH HR 75/150 table is Appendix 13.1 Conventional regimens – Continuation phase, not 13.2. The live MSF/PIH PDF source quote on this entry ('13.2 continuation phase, adult HR 75/150') is NOT rewritten (append-only); read it as '13.1 continuation phase'. Tablet counts unchanged.",
+        "Lead ruling round 12: status stays Provisional (both vetters)."
       ],
       "id": "hrze_fdc_tb_intensive_35to39kg",
       "name": "HRZE fixed-dose combination",
@@ -31253,7 +31386,8 @@
         "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
         "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
         "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken.",
-        "CHILD UNDER 25 kg: use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)"
+        "CHILD UNDER 25 kg: use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)",
+        "GAP: WHO says adults follow adult dose recommendations (5.2.7.4); the WHO adult weight-band table (Module 4 Annex 4, Table A4.1, tbksp node/3053) is an image and was not read (vetter A round 12; vetter B round 12 agrees). Age gate: this WHO alternative is gated at max_age_years 19.99 (WHO M5 definitions 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over', vetter B round 12), so at age 20 and over it is shown with applies False (lead ruling round 12; replaces vetter A's 'owner policy on an age gate is pending')."
       ],
       "seek_help": [
         "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
@@ -31281,11 +31415,39 @@
           "quote": "2(HRZE)/2(HR) 4 months: children over 3 months and adolescents under 16 with non-severe PTB or EPTB. 2(HRZE)/4(HR) 6 months: PTB and EPTB (except miliary TB, TB meningitis, bone/joint TB) in adolescents 16 and over and adults, and children not eligible for the 4-month regimen. 2(HRZE)/10(HR) 12 months: miliary TB and TB meningitis. 2(HRZE)/7-10(HR): bone and joint TB. Ethambutol can be removed in non-HIV-infected children where HIV and/or isoniazid resistance is low. All conventional TB drugs except rifabutin can be used in pregnancy and breastfeeding. Pyridoxine 10 mg PO daily for pregnant and breastfeeding women; 5 mg daily for breastfed infants. Women in late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg PO daily for 2 weeks before expected delivery; neonates 1 mg IM once at birth. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
           "tier": 1,
           "date": "2026-12-23"
+        },
+        {
+          "source": "WHO consolidated guidelines on tuberculosis, Module 5: management of tuberculosis in children and adolescents - Operational handbook (June 2022), via tbksp.who.int; Table 5.7 p.102 (section 5.2.7.4), read at character offset 262000 of 730646; fetch tool served a stored copy dated 2026-11-02",
+          "url": "https://tbksp.who.int/sites/default/files/inline-files/WHO%20OperationalHandbook_M5_Mx%20of%20TB%20in%20children%20%26%20adolescents_Jun22.pdf",
+          "quote": "Table 5.7 'Recommended dosage by weight for children and adolescents weighing over 25 kg using adult fixed-dose combinations' (excluding the short intensive TB meningitis regimen), p.102. Headers as extracted: 'Weight band (kg)', 'Intensive phase', 'HRZE 75/150/400/275 mg', 'HR 75/150 mg'. Rows (HRZE / HR tablets): 25-<30 (footnote a) 2 / 2; 30-<35 3 / 3; 35-<50 4 / 4; 50-<65 4 / 4; >=65 5 / 5. Footnote a 'Dosages based on expert opinion.' Fetch tool: the extracted text 'does not clearly show the table structure'; 'Intensive phase' appears above both drug columns and no 'continuation phase' label was extracted for the HR column; numbers were assigned to columns and bands by their order in each row ('consistent across all five rows'). Same rows as vetter A round 10's read at offset 265000. HTML page for 5.2.7.4 (tbksp.who.int/en/node/2147, opened 2026-12-24) embeds Table 5.7 only as an image; its text footnote says the dosages are 'based on expert opinion'. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text] 'Table 5.7 gives the recommended dosages by weight band using adult FDCs.' 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' The 4-month regimen applies 'under 16 years'; the 6-month part prints no age cap (vetter A round 12, offset 260000). Table 5.7 HRZE/HR counts re-read by vetter A round 12 (offset 260000): identical.",
+          "tier": 1,
+          "date": "2026-12-24"
         }
       ],
-      "disagreements": [],
+      "disagreements": [
+        "40 to under 55 kg (include-all): MSF/PIH Appendix 13 (all ages; live main dose) prints 3 EHZR tablets (40-54 kg); WHO operational handbook 2022 Table 5.7 (children and adolescents over 25 kg, adult FDCs, first-line drug-susceptible TB, not TBM) prints 4 HRZE tablets (35-<50 kg and 50-<65 kg both print 4). Different band layouts and populations; both kept, neither ranked; the WHO count is an alternative dose for children and adolescents. WHO prints no upper age for its table; whether an adult may use it is not stated (GAP). (writer round 12, 2026-12-24) 'Table 5.7 gives the recommended dosages by weight band using adult FDCs.' 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' The 4-month regimen applies 'under 16 years'; the 6-month part prints no age cap (vetter A round 12, offset 260000)."
+      ],
       "status": "Provisional",
-      "alternative_doses": [],
+      "alternative_doses": [
+        {
+          "label": "Child/adolescent table only — WHO 2022 Table 5.7 (children and adolescents): 4 tablets",
+          "when": "child or adolescent treated by the WHO child/adolescent table (WHO 5.2.7.4: under 16 on the 4-month 2HRZ(E)/2HR regimen, or over 25 kg on the 6-month 2HRZE/4HR regimen; not the short TB meningitis regimen) WHO handbook definitions: adolescent 'aged 10–19 years (inclusive)', adult 'aged 20 years or over' (gate 19.99, vetter B round 12).",
+          "dose_mg_per_kg": null,
+          "frequency": "once daily",
+          "max_single_dose_mg": null,
+          "max_daily_mg": null,
+          "max_daily_mg_per_kg": null,
+          "duration": null,
+          "fixed_dose": "40 to under 55 kg: 4 adult HRZE 75/150/400/275 tablets once daily (WHO handbook 2022 Table 5.7, child and adolescent table, rows 35-<50 kg and 50-<65 kg).",
+          "source_url": "https://tbksp.who.int/sites/default/files/inline-files/WHO%20OperationalHandbook_M5_Mx%20of%20TB%20in%20children%20%26%20adolescents_Jun22.pdf",
+          "quote": "Table 5.7 rows (HRZE / HR adult tablets): 35-<50 kg 4 / 4; 50-<65 kg 4 / 4; >=65 kg 5 / 5 [fetch-tool excerpt, columns assigned by order - see source]",
+          "min_age_years": null,
+          "max_age_years": 19.99,
+          "min_weight_kg": 40,
+          "max_weight_kg": 55,
+          "covers_outside_main": false
+        }
+      ],
       "field_notes": [
         "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
         "Two reads of the same MSF/PIH Appendix 13 (PDF guide and online page) agree on the 30 kg and over rows - one publisher = one source.",
@@ -31295,7 +31457,14 @@
         "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
         "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md.",
         "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer).",
-        "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back."
+        "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back.",
+        "Writer round 12 2026-12-24: WHO 2022 Table 5.7 re-read (offset 262000, fetch-tool excerpt; same five rows as vetter A round 10 at 265000). Added the WHO 35 kg+ rows as a disagreement and unranked alternative (round 10 had left them out: 'not patched this round'). The HR column's phase label was not in the extracted text and the column/band mapping is by row order - vetters re-open. Status unchanged (Provisional: the main MSF/PIH dose is one publisher; WHO differs, so it is not a second agreeing source).",
+        "Vetter B round 12 2026-12-24: re-read Table 5.7 at offset 258000, same five rows (B4). Gated at max_age 19.99 from WHO M5 p.xiii definitions: 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over'. Text before Table 5.7: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' WHO adult DS-TB weight bands (Module 4 handbook Annex 4 Table A4.1, tbksp node/3053) are image-only - not read (GAP).",
+        "Lead ruling round 12 (age gate): every WHO Table 5.7 alternative added in round 12 carries max_age_years 19.99, from vetter B's read of the WHO Module 5 operational handbook (June 2022, tbksp.who.int PDF, p.xiii): 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over'. Vetter A's 5.2.7.4 line and the 'Child/adolescent table only —' label prefix are also applied. The live WHO alternatives on the 30-34 kg entries and the live WHO main doses on the 25-29 kg entries are not gated this round (pending).",
+        "Vetter A round 12 2026-12-24: corrected section label 13.2 → 13.1 Continuation phase. English and French online pages: HR table under 13.1 Continuation phase; 13.2 (2HPZ-Mfx/2HP-Mfx) holds HP/P/Z/Mfx at 40–49, 50–64, ≥65 kg only. The PDF text extraction places tables under the following heading. Tablet counts unchanged.",
+        "Vetter B round 12: the live MSF PDF quote's label '13.2 continuation phase' is wrong - the HR 75/150 table is under 13.1 'Continuation phase' (online page node/1205); 13.2 is the 2HPZ-Mfx/2HP-Mfx table (HP/P/Z/Mfx columns). Tablet counts unaffected.",
+        "Lead ruling round 12 (MSF heading): both vetters agree the MSF/PIH HR 75/150 table is Appendix 13.1 Conventional regimens – Continuation phase, not 13.2. The live MSF/PIH PDF source quote on this entry ('13.2 continuation phase, adult HR 75/150') is NOT rewritten (append-only); read it as '13.1 continuation phase'. Tablet counts unchanged.",
+        "Lead ruling round 12: status stays Provisional (both vetters)."
       ],
       "id": "hrze_fdc_tb_intensive_40to54kg",
       "name": "HRZE fixed-dose combination",
@@ -31336,7 +31505,9 @@
         "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
         "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
         "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken.",
-        "CHILD UNDER 25 kg: use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)"
+        "CHILD UNDER 25 kg: use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)",
+        "55 to under 65 kg: WHO Table 5.7 (50-<65 kg row, 4 tablets) agrees with MSF/PIH (4 tablets). 65 kg and over: WHO 5 tablets (children and adolescents), MSF/PIH 4 - see the alternative. (writer round 12, 2026-12-24)",
+        "GAP: WHO says adults follow adult dose recommendations (5.2.7.4); the WHO adult weight-band table (Module 4 Annex 4, Table A4.1, tbksp node/3053) is an image and was not read (vetter A round 12; vetter B round 12 agrees). Age gate: this WHO alternative is gated at max_age_years 19.99 (WHO M5 definitions 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over', vetter B round 12), so at age 20 and over it is shown with applies False (lead ruling round 12; replaces vetter A's 'owner policy on an age gate is pending')."
       ],
       "seek_help": [
         "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
@@ -31364,11 +31535,39 @@
           "quote": "2(HRZE)/2(HR) 4 months: children over 3 months and adolescents under 16 with non-severe PTB or EPTB. 2(HRZE)/4(HR) 6 months: PTB and EPTB (except miliary TB, TB meningitis, bone/joint TB) in adolescents 16 and over and adults, and children not eligible for the 4-month regimen. 2(HRZE)/10(HR) 12 months: miliary TB and TB meningitis. 2(HRZE)/7-10(HR): bone and joint TB. Ethambutol can be removed in non-HIV-infected children where HIV and/or isoniazid resistance is low. All conventional TB drugs except rifabutin can be used in pregnancy and breastfeeding. Pyridoxine 10 mg PO daily for pregnant and breastfeeding women; 5 mg daily for breastfed infants. Women in late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg PO daily for 2 weeks before expected delivery; neonates 1 mg IM once at birth. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
           "tier": 1,
           "date": "2026-12-23"
+        },
+        {
+          "source": "WHO consolidated guidelines on tuberculosis, Module 5: management of tuberculosis in children and adolescents - Operational handbook (June 2022), via tbksp.who.int; Table 5.7 p.102 (section 5.2.7.4), read at character offset 262000 of 730646; fetch tool served a stored copy dated 2026-11-02",
+          "url": "https://tbksp.who.int/sites/default/files/inline-files/WHO%20OperationalHandbook_M5_Mx%20of%20TB%20in%20children%20%26%20adolescents_Jun22.pdf",
+          "quote": "Table 5.7 'Recommended dosage by weight for children and adolescents weighing over 25 kg using adult fixed-dose combinations' (excluding the short intensive TB meningitis regimen), p.102. Headers as extracted: 'Weight band (kg)', 'Intensive phase', 'HRZE 75/150/400/275 mg', 'HR 75/150 mg'. Rows (HRZE / HR tablets): 25-<30 (footnote a) 2 / 2; 30-<35 3 / 3; 35-<50 4 / 4; 50-<65 4 / 4; >=65 5 / 5. Footnote a 'Dosages based on expert opinion.' Fetch tool: the extracted text 'does not clearly show the table structure'; 'Intensive phase' appears above both drug columns and no 'continuation phase' label was extracted for the HR column; numbers were assigned to columns and bands by their order in each row ('consistent across all five rows'). Same rows as vetter A round 10's read at offset 265000. HTML page for 5.2.7.4 (tbksp.who.int/en/node/2147, opened 2026-12-24) embeds Table 5.7 only as an image; its text footnote says the dosages are 'based on expert opinion'. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text] 'Table 5.7 gives the recommended dosages by weight band using adult FDCs.' 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' The 4-month regimen applies 'under 16 years'; the 6-month part prints no age cap (vetter A round 12, offset 260000). Table 5.7 HRZE/HR counts re-read by vetter A round 12 (offset 260000): identical.",
+          "tier": 1,
+          "date": "2026-12-24"
         }
       ],
-      "disagreements": [],
+      "disagreements": [
+        "55 kg and over (include-all): MSF/PIH Appendix 13 (all ages; live main dose) prints 4 EHZR tablets (55-70 kg and over 70 kg); WHO operational handbook 2022 Table 5.7 (children and adolescents over 25 kg, adult FDCs, first-line drug-susceptible TB, not TBM) prints 4 HRZE tablets at 50-<65 kg (agrees from 55 to under 65 kg) and 5 at >=65 kg (differs from 65 kg up). Different band layouts and populations; both kept, neither ranked; the WHO count is an alternative dose for children and adolescents. WHO prints no upper age for its table; whether an adult may use it is not stated (GAP). (writer round 12, 2026-12-24) 'Table 5.7 gives the recommended dosages by weight band using adult FDCs.' 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' The 4-month regimen applies 'under 16 years'; the 6-month part prints no age cap (vetter A round 12, offset 260000)."
+      ],
       "status": "Provisional",
-      "alternative_doses": [],
+      "alternative_doses": [
+        {
+          "label": "Child/adolescent table only — WHO 2022 Table 5.7 (children and adolescents): 5 tablets",
+          "when": "child or adolescent treated by the WHO child/adolescent table (WHO 5.2.7.4: under 16 on the 4-month 2HRZ(E)/2HR regimen, or over 25 kg on the 6-month 2HRZE/4HR regimen; not the short TB meningitis regimen) WHO handbook definitions: adolescent 'aged 10–19 years (inclusive)', adult 'aged 20 years or over' (gate 19.99, vetter B round 12).",
+          "dose_mg_per_kg": null,
+          "frequency": "once daily",
+          "max_single_dose_mg": null,
+          "max_daily_mg": null,
+          "max_daily_mg_per_kg": null,
+          "duration": null,
+          "fixed_dose": "65 kg and over: 5 adult HRZE 75/150/400/275 tablets once daily (WHO handbook 2022 Table 5.7, child and adolescent table, row >=65 kg).",
+          "source_url": "https://tbksp.who.int/sites/default/files/inline-files/WHO%20OperationalHandbook_M5_Mx%20of%20TB%20in%20children%20%26%20adolescents_Jun22.pdf",
+          "quote": "Table 5.7 rows (HRZE / HR adult tablets): 35-<50 kg 4 / 4; 50-<65 kg 4 / 4; >=65 kg 5 / 5 [fetch-tool excerpt, columns assigned by order - see source]",
+          "min_age_years": null,
+          "max_age_years": 19.99,
+          "min_weight_kg": 65,
+          "max_weight_kg": null,
+          "covers_outside_main": false
+        }
+      ],
       "field_notes": [
         "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
         "Two reads of the same MSF/PIH Appendix 13 (PDF guide and online page) agree on the 30 kg and over rows - one publisher = one source.",
@@ -31378,7 +31577,14 @@
         "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
         "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md.",
         "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer).",
-        "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back."
+        "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back.",
+        "Writer round 12 2026-12-24: WHO 2022 Table 5.7 re-read (offset 262000, fetch-tool excerpt; same five rows as vetter A round 10 at 265000). Added the WHO 35 kg+ rows as a disagreement and unranked alternative (round 10 had left them out: 'not patched this round'). The HR column's phase label was not in the extracted text and the column/band mapping is by row order - vetters re-open. Status unchanged (Provisional: the main MSF/PIH dose is one publisher; WHO differs, so it is not a second agreeing source).",
+        "Vetter B round 12 2026-12-24: re-read Table 5.7 at offset 258000, same five rows (B4). Gated at max_age 19.99 from WHO M5 p.xiii definitions: 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over'. Text before Table 5.7: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' WHO adult DS-TB weight bands (Module 4 handbook Annex 4 Table A4.1, tbksp node/3053) are image-only - not read (GAP).",
+        "Lead ruling round 12 (age gate): every WHO Table 5.7 alternative added in round 12 carries max_age_years 19.99, from vetter B's read of the WHO Module 5 operational handbook (June 2022, tbksp.who.int PDF, p.xiii): 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over'. Vetter A's 5.2.7.4 line and the 'Child/adolescent table only —' label prefix are also applied. The live WHO alternatives on the 30-34 kg entries and the live WHO main doses on the 25-29 kg entries are not gated this round (pending).",
+        "Vetter A round 12 2026-12-24: corrected section label 13.2 → 13.1 Continuation phase. English and French online pages: HR table under 13.1 Continuation phase; 13.2 (2HPZ-Mfx/2HP-Mfx) holds HP/P/Z/Mfx at 40–49, 50–64, ≥65 kg only. The PDF text extraction places tables under the following heading. Tablet counts unchanged.",
+        "Vetter B round 12: the live MSF PDF quote's label '13.2 continuation phase' is wrong - the HR 75/150 table is under 13.1 'Continuation phase' (online page node/1205); 13.2 is the 2HPZ-Mfx/2HP-Mfx table (HP/P/Z/Mfx columns). Tablet counts unaffected.",
+        "Lead ruling round 12 (MSF heading): both vetters agree the MSF/PIH HR 75/150 table is Appendix 13.1 Conventional regimens – Continuation phase, not 13.2. The live MSF/PIH PDF source quote on this entry ('13.2 continuation phase, adult HR 75/150') is NOT rewritten (append-only); read it as '13.1 continuation phase'. Tablet counts unchanged.",
+        "Lead ruling round 12: status stays Provisional (both vetters)."
       ],
       "id": "hrze_fdc_tb_intensive_55kg",
       "name": "HRZE fixed-dose combination",
@@ -31419,7 +31625,8 @@
         "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
         "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken.",
         "CHILD UNDER 25 kg: use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)",
-        "25 to under 30 kg: round 10 entry hr_fdc_tb_continuation_25to29kg (WHO 2022 Table 5.7, 2 adult HR tablets) (writer round 10)."
+        "25 to under 30 kg: round 10 entry hr_fdc_tb_continuation_25to29kg (WHO 2022 Table 5.7, 2 adult HR tablets) (writer round 10).",
+        "GAP (lead ruling round 12): the age gate on the WHO Table 5.7 alternative on this entry is pending - it carries no max age yet, so the calculator treats it as applying to adults too. The round-12 WHO alternatives on the 35 kg+ entries are gated at max_age_years 19.99 (WHO M5 definitions: 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over', vetter B round 12). WHO 5.2.7.4: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.'"
       ],
       "seek_help": [
         "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
@@ -31500,7 +31707,13 @@
         "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer).",
         "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back.",
         "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back.",
-        "Vetter A round 10 2026-12-23: WHO 2022 child handbook Table 5.7 (title read) prints 3 tablets at 30-<35 kg, not 2; added as a disagreement and alternative dose (not ranked). WHO rows for 35-<50 kg (4), 50-<65 kg (4) and >=65 kg (5) also differ from MSF/PIH bands; not patched this round (fetch-tool summary only) - next round should re-read Table 5.7 and decide on the 35 kg+ entries."
+        "Vetter A round 10 2026-12-23: WHO 2022 child handbook Table 5.7 (title read) prints 3 tablets at 30-<35 kg, not 2; added as a disagreement and alternative dose (not ranked). WHO rows for 35-<50 kg (4), 50-<65 kg (4) and >=65 kg (5) also differ from MSF/PIH bands; not patched this round (fetch-tool summary only) - next round should re-read Table 5.7 and decide on the 35 kg+ entries.",
+        "Writer round 12 2026-12-24: the WHO Table 5.7 rows for 35-<50, 50-<65 and >=65 kg noted above as 'not patched this round' are now proposed as disagreements and alternatives on the 35 kg+ entries (round12_live_patch.json). The 30-<35 kg 3-vs-2 disagreement here is kept unchanged.",
+        "Vetter A round 12 2026-12-24: corrected section label 13.2 → 13.1 Continuation phase. English and French online pages: HR table under 13.1 Continuation phase; 13.2 (2HPZ-Mfx/2HP-Mfx) holds HP/P/Z/Mfx at 40–49, 50–64, ≥65 kg only. The PDF text extraction places tables under the following heading. Tablet counts unchanged.",
+        "Vetter B round 12: the live MSF PDF quote's label '13.2 continuation phase' is wrong - the HR 75/150 table is under 13.1 'Continuation phase' (online page node/1205); 13.2 is the 2HPZ-Mfx/2HP-Mfx table (HP/P/Z/Mfx columns). Tablet counts unaffected.",
+        "Lead ruling round 12 (MSF heading): both vetters agree the MSF/PIH HR 75/150 table is Appendix 13.1 Conventional regimens – Continuation phase, not 13.2. The live MSF/PIH PDF source quote on this entry ('13.2 continuation phase, adult HR 75/150') is NOT rewritten (append-only); read it as '13.1 continuation phase'. Tablet counts unchanged.",
+        "Lead ruling round 12: age gate on this entry's WHO Table 5.7 alternative deliberately NOT applied this round (gate pending; see the GAP warning).",
+        "Lead ruling round 12: status stays Provisional (both vetters)."
       ],
       "id": "hr_fdc_tb_continuation_30to34kg",
       "name": "HR fixed-dose combination",
@@ -31540,7 +31753,8 @@
         "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
         "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
         "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken.",
-        "CHILD UNDER 25 kg: use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)"
+        "CHILD UNDER 25 kg: use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)",
+        "GAP: WHO says adults follow adult dose recommendations (5.2.7.4); the WHO adult weight-band table (Module 4 Annex 4, Table A4.1, tbksp node/3053) is an image and was not read (vetter A round 12; vetter B round 12 agrees). Age gate: this WHO alternative is gated at max_age_years 19.99 (WHO M5 definitions 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over', vetter B round 12), so at age 20 and over it is shown with applies False (lead ruling round 12; replaces vetter A's 'owner policy on an age gate is pending')."
       ],
       "seek_help": [
         "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
@@ -31575,13 +31789,40 @@
           "quote": "Adult formulation (25.0-36.9 kg): intensive phase HRZE (75/150/400/275-mg FDC) 2 tablets; continuation phase HR (75/150-mg FDC) 2 tablets. Methods: 'Children >=25 kg received weight band-based adult doses, using RHZE (150/75/400/275-mg tablets)'. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [unverified: copy on library/other site - owner rule pending]",
           "tier": 1,
           "date": "2026-12-23"
+        },
+        {
+          "source": "WHO consolidated guidelines on tuberculosis, Module 5: management of tuberculosis in children and adolescents - Operational handbook (June 2022), via tbksp.who.int; Table 5.7 p.102 (section 5.2.7.4), read at character offset 262000 of 730646; fetch tool served a stored copy dated 2026-11-02",
+          "url": "https://tbksp.who.int/sites/default/files/inline-files/WHO%20OperationalHandbook_M5_Mx%20of%20TB%20in%20children%20%26%20adolescents_Jun22.pdf",
+          "quote": "Table 5.7 'Recommended dosage by weight for children and adolescents weighing over 25 kg using adult fixed-dose combinations' (excluding the short intensive TB meningitis regimen), p.102. Headers as extracted: 'Weight band (kg)', 'Intensive phase', 'HRZE 75/150/400/275 mg', 'HR 75/150 mg'. Rows (HRZE / HR tablets): 25-<30 (footnote a) 2 / 2; 30-<35 3 / 3; 35-<50 4 / 4; 50-<65 4 / 4; >=65 5 / 5. Footnote a 'Dosages based on expert opinion.' Fetch tool: the extracted text 'does not clearly show the table structure'; 'Intensive phase' appears above both drug columns and no 'continuation phase' label was extracted for the HR column; numbers were assigned to columns and bands by their order in each row ('consistent across all five rows'). Same rows as vetter A round 10's read at offset 265000. HTML page for 5.2.7.4 (tbksp.who.int/en/node/2147, opened 2026-12-24) embeds Table 5.7 only as an image; its text footnote says the dosages are 'based on expert opinion'. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text] 'Table 5.7 gives the recommended dosages by weight band using adult FDCs.' 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' The 4-month regimen applies 'under 16 years'; the 6-month part prints no age cap (vetter A round 12, offset 260000).",
+          "tier": 1,
+          "date": "2026-12-24"
         }
       ],
       "disagreements": [
-        "Band layout differs (include-all): Clin Infect Dis 2021 Table 1 (SHINE trial, children; PMC copy) prints an adult-formulation row '25.0-36.9 kg': intensive HRZE 75/150/400/275 2 tablets, continuation HR 75/150 2 tablets. MSF/PIH Appendix 13 prints 30-34 kg 2 tablets (both phases) and 35-39 kg 2 1/2 tablets intensive, 3 tablets continuation. They agree at 30-34.9 kg; at 35-36.9 kg CID gives 2 tablets and MSF/PIH 2 1/2 (intensive) / 3 (continuation). Different band layouts; both kept, neither ranked. Vetter B 8a: CID row re-read (25.0-36.9 kg, 2 and 2 tablets) - match. MSF/PIH re-read (node/1205): intensive 30-34 kg 2, 35-39 kg 2 1/2 - match; continuation 30-34 kg 2, 35-39 kg 3, but the fetch tool reported those two continuation rows as not clearly aligned (garbled layout) - the live values stand as earlier vetted."
+        "Band layout differs (include-all): Clin Infect Dis 2021 Table 1 (SHINE trial, children; PMC copy) prints an adult-formulation row '25.0-36.9 kg': intensive HRZE 75/150/400/275 2 tablets, continuation HR 75/150 2 tablets. MSF/PIH Appendix 13 prints 30-34 kg 2 tablets (both phases) and 35-39 kg 2 1/2 tablets intensive, 3 tablets continuation. They agree at 30-34.9 kg; at 35-36.9 kg CID gives 2 tablets and MSF/PIH 2 1/2 (intensive) / 3 (continuation). Different band layouts; both kept, neither ranked. Vetter B 8a: CID row re-read (25.0-36.9 kg, 2 and 2 tablets) - match. MSF/PIH re-read (node/1205): intensive 30-34 kg 2, 35-39 kg 2 1/2 - match; continuation 30-34 kg 2, 35-39 kg 3, but the fetch tool reported those two continuation rows as not clearly aligned (garbled layout) - the live values stand as earlier vetted.",
+        "35 to under 55 kg (include-all): MSF/PIH Appendix 13 (all ages; live main dose) prints 3 HR 75/150 tablets (35-39 and 40-54 kg); WHO operational handbook 2022 Table 5.7 (children and adolescents over 25 kg, adult FDCs, first-line drug-susceptible TB, not TBM) prints 4 HR 75/150 tablets (35-<50 kg and 50-<65 kg both print 4). Different band layouts and populations; both kept, neither ranked; the WHO count is an alternative dose for children and adolescents. WHO prints no upper age for its table; whether an adult may use it is not stated (GAP). (writer round 12, 2026-12-24) 'Table 5.7 gives the recommended dosages by weight band using adult FDCs.' 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' The 4-month regimen applies 'under 16 years'; the 6-month part prints no age cap (vetter A round 12, offset 260000)."
       ],
       "status": "Provisional",
-      "alternative_doses": [],
+      "alternative_doses": [
+        {
+          "label": "Child/adolescent table only — WHO 2022 Table 5.7 (children and adolescents): 4 tablets",
+          "when": "child or adolescent treated by the WHO child/adolescent table (WHO 5.2.7.4: under 16 on the 4-month 2HRZ(E)/2HR regimen, or over 25 kg on the 6-month 2HRZE/4HR regimen; not the short TB meningitis regimen) WHO handbook definitions: adolescent 'aged 10–19 years (inclusive)', adult 'aged 20 years or over' (gate 19.99, vetter B round 12).",
+          "dose_mg_per_kg": null,
+          "frequency": "once daily",
+          "max_single_dose_mg": null,
+          "max_daily_mg": null,
+          "max_daily_mg_per_kg": null,
+          "duration": null,
+          "fixed_dose": "35 to under 55 kg: 4 adult HR 75/150 tablets once daily (WHO handbook 2022 Table 5.7, child and adolescent table, rows 35-<50 kg and 50-<65 kg).",
+          "source_url": "https://tbksp.who.int/sites/default/files/inline-files/WHO%20OperationalHandbook_M5_Mx%20of%20TB%20in%20children%20%26%20adolescents_Jun22.pdf",
+          "quote": "Table 5.7 rows (HRZE / HR adult tablets): 35-<50 kg 4 / 4; 50-<65 kg 4 / 4; >=65 kg 5 / 5 [fetch-tool excerpt, columns assigned by order - see source] inference: the HR 75/150 column is printed under the 'Intensive phase' header, but HR alone is given only in the continuation phase of the regimens (MSF/PIH Table 9.1, live source: 2(HRZE)/4(HR), 2(HRZE)/2(HR)), so the HR count is read as the continuation dose (vetter A round 12).",
+          "min_age_years": null,
+          "max_age_years": 19.99,
+          "min_weight_kg": 35,
+          "max_weight_kg": 55,
+          "covers_outside_main": false
+        }
+      ],
       "field_notes": [
         "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
         "Two reads of the same MSF/PIH Appendix 13 (PDF guide and online page) agree on the 30 kg and over rows - one publisher = one source.",
@@ -31593,7 +31834,14 @@
         "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md.",
         "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer).",
         "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back.",
-        "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back."
+        "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back.",
+        "Writer round 12 2026-12-24: WHO 2022 Table 5.7 re-read (offset 262000, fetch-tool excerpt; same five rows as vetter A round 10 at 265000). Added the WHO 35 kg+ rows as a disagreement and unranked alternative (round 10 had left them out: 'not patched this round'). The HR column's phase label was not in the extracted text and the column/band mapping is by row order - vetters re-open. Status unchanged (Provisional: the main MSF/PIH dose is one publisher; WHO differs, so it is not a second agreeing source).",
+        "Vetter B round 12 2026-12-24: re-read Table 5.7 at offset 258000, same five rows (B4). Gated at max_age 19.99 from WHO M5 p.xiii definitions: 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over'. Text before Table 5.7: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' WHO adult DS-TB weight bands (Module 4 handbook Annex 4 Table A4.1, tbksp node/3053) are image-only - not read (GAP).",
+        "Lead ruling round 12 (age gate): every WHO Table 5.7 alternative added in round 12 carries max_age_years 19.99, from vetter B's read of the WHO Module 5 operational handbook (June 2022, tbksp.who.int PDF, p.xiii): 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over'. Vetter A's 5.2.7.4 line and the 'Child/adolescent table only —' label prefix are also applied. The live WHO alternatives on the 30-34 kg entries and the live WHO main doses on the 25-29 kg entries are not gated this round (pending).",
+        "Vetter A round 12 2026-12-24: corrected section label 13.2 → 13.1 Continuation phase. English and French online pages: HR table under 13.1 Continuation phase; 13.2 (2HPZ-Mfx/2HP-Mfx) holds HP/P/Z/Mfx at 40–49, 50–64, ≥65 kg only. The PDF text extraction places tables under the following heading. Tablet counts unchanged.",
+        "Vetter B round 12: the live MSF PDF quote's label '13.2 continuation phase' is wrong - the HR 75/150 table is under 13.1 'Continuation phase' (online page node/1205); 13.2 is the 2HPZ-Mfx/2HP-Mfx table (HP/P/Z/Mfx columns). Tablet counts unaffected.",
+        "Lead ruling round 12 (MSF heading): both vetters agree the MSF/PIH HR 75/150 table is Appendix 13.1 Conventional regimens – Continuation phase, not 13.2. The live MSF/PIH PDF source quote on this entry ('13.2 continuation phase, adult HR 75/150') is NOT rewritten (append-only); read it as '13.1 continuation phase'. Tablet counts unchanged.",
+        "Lead ruling round 12: status stays Provisional (both vetters)."
       ],
       "id": "hr_fdc_tb_continuation_35to54kg",
       "name": "HR fixed-dose combination",
@@ -31633,7 +31881,9 @@
         "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
         "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
         "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken.",
-        "CHILD UNDER 25 kg: use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)"
+        "CHILD UNDER 25 kg: use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg); each covers both phases. 25 to under 30 kg: no tablet entry - use the single-drug child entries isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg and ethambutol_tb. (Clin Infect Dis 2021 Table 1, SHINE trial, single source: adult-formulation row 25.0-36.9 kg = 2 HRZE 75/150/400/275 tablets intensive, 2 HR 75/150 tablets continuation.)",
+        "55 to under 65 kg: WHO Table 5.7 (50-<65 kg row, 4 tablets) agrees with MSF/PIH (4 tablets). 65 kg and over: WHO 5 tablets (children and adolescents), MSF/PIH 4 - see the alternative. (writer round 12, 2026-12-24)",
+        "GAP: WHO says adults follow adult dose recommendations (5.2.7.4); the WHO adult weight-band table (Module 4 Annex 4, Table A4.1, tbksp node/3053) is an image and was not read (vetter A round 12; vetter B round 12 agrees). Age gate: this WHO alternative is gated at max_age_years 19.99 (WHO M5 definitions 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over', vetter B round 12), so at age 20 and over it is shown with applies False (lead ruling round 12; replaces vetter A's 'owner policy on an age gate is pending')."
       ],
       "seek_help": [
         "UNDER 30 kg: no fixed-dose tablet count is in this table. Use the single-drug entries instead: drug_dose('isoniazid', ..., indication='isoniazid_tb_child_under30kg'), drug_dose('rifampicin', ..., indication='rifampicin_tb_child_under30kg'), drug_dose('pyrazinamide', ..., indication='pyrazinamide_tb_child_under30kg') and, if used, drug_dose('ethambutol', ..., indication='ethambutol_tb').",
@@ -31661,11 +31911,39 @@
           "quote": "2(HRZE)/2(HR) 4 months: children over 3 months and adolescents under 16 with non-severe PTB or EPTB. 2(HRZE)/4(HR) 6 months: PTB and EPTB (except miliary TB, TB meningitis, bone/joint TB) in adolescents 16 and over and adults, and children not eligible for the 4-month regimen. 2(HRZE)/10(HR) 12 months: miliary TB and TB meningitis. 2(HRZE)/7-10(HR): bone and joint TB. Ethambutol can be removed in non-HIV-infected children where HIV and/or isoniazid resistance is low. All conventional TB drugs except rifabutin can be used in pregnancy and breastfeeding. Pyridoxine 10 mg PO daily for pregnant and breastfeeding women; 5 mg daily for breastfed infants. Women in late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg PO daily for 2 weeks before expected delivery; neonates 1 mg IM once at birth. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
           "tier": 1,
           "date": "2026-12-23"
+        },
+        {
+          "source": "WHO consolidated guidelines on tuberculosis, Module 5: management of tuberculosis in children and adolescents - Operational handbook (June 2022), via tbksp.who.int; Table 5.7 p.102 (section 5.2.7.4), read at character offset 262000 of 730646; fetch tool served a stored copy dated 2026-11-02",
+          "url": "https://tbksp.who.int/sites/default/files/inline-files/WHO%20OperationalHandbook_M5_Mx%20of%20TB%20in%20children%20%26%20adolescents_Jun22.pdf",
+          "quote": "Table 5.7 'Recommended dosage by weight for children and adolescents weighing over 25 kg using adult fixed-dose combinations' (excluding the short intensive TB meningitis regimen), p.102. Headers as extracted: 'Weight band (kg)', 'Intensive phase', 'HRZE 75/150/400/275 mg', 'HR 75/150 mg'. Rows (HRZE / HR tablets): 25-<30 (footnote a) 2 / 2; 30-<35 3 / 3; 35-<50 4 / 4; 50-<65 4 / 4; >=65 5 / 5. Footnote a 'Dosages based on expert opinion.' Fetch tool: the extracted text 'does not clearly show the table structure'; 'Intensive phase' appears above both drug columns and no 'continuation phase' label was extracted for the HR column; numbers were assigned to columns and bands by their order in each row ('consistent across all five rows'). Same rows as vetter A round 10's read at offset 265000. HTML page for 5.2.7.4 (tbksp.who.int/en/node/2147, opened 2026-12-24) embeds Table 5.7 only as an image; its text footnote says the dosages are 'based on expert opinion'. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text] 'Table 5.7 gives the recommended dosages by weight band using adult FDCs.' 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' The 4-month regimen applies 'under 16 years'; the 6-month part prints no age cap (vetter A round 12, offset 260000).",
+          "tier": 1,
+          "date": "2026-12-24"
         }
       ],
-      "disagreements": [],
+      "disagreements": [
+        "55 kg and over (include-all): MSF/PIH Appendix 13 (all ages; live main dose) prints 4 HR 75/150 tablets (55-70 kg and over 70 kg); WHO operational handbook 2022 Table 5.7 (children and adolescents over 25 kg, adult FDCs, first-line drug-susceptible TB, not TBM) prints 4 HR tablets at 50-<65 kg (agrees from 55 to under 65 kg) and 5 at >=65 kg (differs from 65 kg up). Different band layouts and populations; both kept, neither ranked; the WHO count is an alternative dose for children and adolescents. WHO prints no upper age for its table; whether an adult may use it is not stated (GAP). (writer round 12, 2026-12-24) 'Table 5.7 gives the recommended dosages by weight band using adult FDCs.' 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' The 4-month regimen applies 'under 16 years'; the 6-month part prints no age cap (vetter A round 12, offset 260000)."
+      ],
       "status": "Provisional",
-      "alternative_doses": [],
+      "alternative_doses": [
+        {
+          "label": "Child/adolescent table only — WHO 2022 Table 5.7 (children and adolescents): 5 tablets",
+          "when": "child or adolescent treated by the WHO child/adolescent table (WHO 5.2.7.4: under 16 on the 4-month 2HRZ(E)/2HR regimen, or over 25 kg on the 6-month 2HRZE/4HR regimen; not the short TB meningitis regimen) WHO handbook definitions: adolescent 'aged 10–19 years (inclusive)', adult 'aged 20 years or over' (gate 19.99, vetter B round 12).",
+          "dose_mg_per_kg": null,
+          "frequency": "once daily",
+          "max_single_dose_mg": null,
+          "max_daily_mg": null,
+          "max_daily_mg_per_kg": null,
+          "duration": null,
+          "fixed_dose": "65 kg and over: 5 adult HR 75/150 tablets once daily (WHO handbook 2022 Table 5.7, child and adolescent table, row >=65 kg).",
+          "source_url": "https://tbksp.who.int/sites/default/files/inline-files/WHO%20OperationalHandbook_M5_Mx%20of%20TB%20in%20children%20%26%20adolescents_Jun22.pdf",
+          "quote": "Table 5.7 rows (HRZE / HR adult tablets): 35-<50 kg 4 / 4; 50-<65 kg 4 / 4; >=65 kg 5 / 5 [fetch-tool excerpt, columns assigned by order - see source] inference: the HR 75/150 column is printed under the 'Intensive phase' header, but HR alone is given only in the continuation phase of the regimens (MSF/PIH Table 9.1, live source: 2(HRZE)/4(HR), 2(HRZE)/2(HR)), so the HR count is read as the continuation dose (vetter A round 12).",
+          "min_age_years": null,
+          "max_age_years": 19.99,
+          "min_weight_kg": 65,
+          "max_weight_kg": null,
+          "covers_outside_main": false
+        }
+      ],
       "field_notes": [
         "Provisional: all sources are MSF/PIH (one publisher = one source). No second publisher opened (WHO handbook tables are images; NCBI copy blocked by a browser check).",
         "Two reads of the same MSF/PIH Appendix 13 (PDF guide and online page) agree on the 30 kg and over rows - one publisher = one source.",
@@ -31675,7 +31953,14 @@
         "Vetter A 2026-12-23 (first medicine vetter): every source re-opened and checked; see MED_VET_7_A.md.",
         "Vetter B 2026-12-23 (second medicine vetter): re-opened every source from scratch; see MED_VET_7_B.md.",
         "Vetter A 8a 2026-12-23: child FDC pointer added (round 8a calculator finding: a child asked for under this name with indication 'tuberculosis intensive phase' matched only the 30 kg+ entries and was refused without a sibling pointer).",
-        "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back."
+        "Vetter B 8a 2026-12-23: patch re-checked. Child pointer ids exist (5 child bands in round8a.json); 'single-drug child entries listed above' replaced with the explicit live ids (they exist live) so the pointer does not refer back.",
+        "Writer round 12 2026-12-24: WHO 2022 Table 5.7 re-read (offset 262000, fetch-tool excerpt; same five rows as vetter A round 10 at 265000). Added the WHO 35 kg+ rows as a disagreement and unranked alternative (round 10 had left them out: 'not patched this round'). The HR column's phase label was not in the extracted text and the column/band mapping is by row order - vetters re-open. Status unchanged (Provisional: the main MSF/PIH dose is one publisher; WHO differs, so it is not a second agreeing source).",
+        "Vetter B round 12 2026-12-24: re-read Table 5.7 at offset 258000, same five rows (B4). Gated at max_age 19.99 from WHO M5 p.xiii definitions: 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over'. Text before Table 5.7: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' WHO adult DS-TB weight bands (Module 4 handbook Annex 4 Table A4.1, tbksp node/3053) are image-only - not read (GAP).",
+        "Lead ruling round 12 (age gate): every WHO Table 5.7 alternative added in round 12 carries max_age_years 19.99, from vetter B's read of the WHO Module 5 operational handbook (June 2022, tbksp.who.int PDF, p.xiii): 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over'. Vetter A's 5.2.7.4 line and the 'Child/adolescent table only —' label prefix are also applied. The live WHO alternatives on the 30-34 kg entries and the live WHO main doses on the 25-29 kg entries are not gated this round (pending).",
+        "Vetter A round 12 2026-12-24: corrected section label 13.2 → 13.1 Continuation phase. English and French online pages: HR table under 13.1 Continuation phase; 13.2 (2HPZ-Mfx/2HP-Mfx) holds HP/P/Z/Mfx at 40–49, 50–64, ≥65 kg only. The PDF text extraction places tables under the following heading. Tablet counts unchanged.",
+        "Vetter B round 12: the live MSF PDF quote's label '13.2 continuation phase' is wrong - the HR 75/150 table is under 13.1 'Continuation phase' (online page node/1205); 13.2 is the 2HPZ-Mfx/2HP-Mfx table (HP/P/Z/Mfx columns). Tablet counts unaffected.",
+        "Lead ruling round 12 (MSF heading): both vetters agree the MSF/PIH HR 75/150 table is Appendix 13.1 Conventional regimens – Continuation phase, not 13.2. The live MSF/PIH PDF source quote on this entry ('13.2 continuation phase, adult HR 75/150') is NOT rewritten (append-only); read it as '13.1 continuation phase'. Tablet counts unchanged.",
+        "Lead ruling round 12: status stays Provisional (both vetters)."
       ],
       "id": "hr_fdc_tb_continuation_55kg",
       "name": "HR fixed-dose combination",
@@ -33162,13 +33447,65 @@
           "quote": "Table 1 (WHO weight bands): paediatric dispersible, intensive HRZ (50/75/150-mg FDC) 1/2/3/4 tablets and E 100 mg 1/2/3/4 tablets for 4.0-7.9/8.0-11.9/12.0-15.9/16.0-24.9 kg; continuation HR (50/75-mg FDC) 1/2/3/4 tablets for the same bands. Adult formulation 25.0-36.9 kg: intensive HRZE (75/150/400/275-mg FDC) 2 tablets; continuation HR (75/150-mg FDC) 2 tablets. Methods: 'RHZ (75/50/150-mg dispersible tablets)', 'RH 75/50-mg tablets were used for children <24.9 kg'; 'Children >=25 kg received weight band-based adult doses, using RHZE (150/75/400/275-mg tablets)'; 'Ethambutol use was guided by local tuberculosis treatment recommendations'; South Africa 'if the child was HIV positive or >8 years of age'; Zambia 'all children received ethambutol'. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [unverified: copy on library/other site - owner rule pending]",
           "tier": 1,
           "date": "2026-12-23"
+        },
+        {
+          "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025), Appendix 13 Daily dose of TB drugs using fixed-dose combinations ('Update: October 2022'), pp.246-247, read at character offset 395000 of 503428 (two reads)",
+          "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+          "quote": "Intensive-phase headers as extracted (order): 'Weight (kg)', 'Paediatric formulations' / 'Adult formulations', 'HZR 50/150/75 mg', 'E 100 mg', 'E 400 mg', 'H 100 mg', 'EHZR 275/75/400/150 mg'. Raw rows: '14-15 3 tab 3 tab - - -'; '16-17 4 tab 3 tab - - -'; '18-22 4 tab - 1 tab - -'; '23-29 - - - 1 tab 2 tab'; '30-34 - - - - 2 tab'; '35-39 - - - - 2½ tab' (cells mapped by order; 'The dashes fit that mapping'; mapping inferred). HR table headers 'Paediatric formulation HR 50/75 mg', 'Adult formulation HR 75/150 mg'. Raw rows: '4-7 1 tab -'; '8-11 2 tab -'; '12-14 3 tab -'; '15-21 - 2 tab'; '22-29 - 3 tab'; '30-34 - 2 tab'; '35-39 - 3 tab'; '40-54 - 3 tab'. 15-21 and 22-29: count under the adult HR 75/150 column; 'The paediatric cell is a dash.' HR table is under 13.1 Conventional regimens – Continuation phase (vetter A round 12: English online page, two reads, and French online page). The PDF extraction put it under 13.2, an off-by-one heading artefact (it also put the EHZR table under 'Continuation phase'). Heading resolved (vetter B round 12): online page node/1205 puts the HR table under '13.1 Conventional regimens' - 'Continuation phase'. The 13.2 '2HPZ-Mfx/2HP-Mfx' table has columns HP 300/300, P 300, Z 400, Mfx 400. In the PDF text the 13.2 heading precedes the HR table (inference: extraction order). Vetter B PDF read at offset 394000: '23-29 − − − 1 tab 2 tab', '1 tab' in cell 4 = H 100 mg. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-24"
+        },
+        {
+          "source": "MSF/PIH Tuberculose: Guide pratique, Annexe 13 'Posologies journalieres des antituberculeux avec les associations a doses fixes' ('Mise a jour : Octobre 2022'), French online viewport page",
+          "url": "https://medicalguidelines.msf.org/fr/viewport/TUB/francais/annexe-8-posologies-journalieres-des-anti-tb-avec-les-adf-20323784.html",
+          "quote": "Intensive headers: Poids (kg) | HZR 50/150/75 mg | E 100 mg | E 400 mg | H 100 mg | EHZR 275/75/400/150 mg. Rows: 16-17: 4 cp | 3 cp | - | - | -; 18-22: 4 cp | - | 1 cp | - | -; 23-29: - | - | - | 1 cp | 2 cp; 30-34: - | - | - | - | 2 cp. Continuation headers: Poids (kg) | Formulation pediatrique HR 50/75 mg | (blank) | Formulation adulte HR 75/150 mg. Rows: 15-21: - | | 2 cp; 22-29: - | | 3 cp; 30-34: - | | 2 cp. Fetch tool: page came as Markdown converted from HTML; 'consistent cell counts' (6 intensive, 4 continuation); column mapping is a positional reading it 'consider[s] reliable, but it is still an inference'. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-24"
         }
       ],
       "disagreements": [
-        "Clin Infect Dis 2021 notes its table labels the tablet 50/75/150 mg while its text says 75/50/150 mg (R/H/Z order). Trials 2018 heading reads '50H, 75R, 150Z'. Same tablet, different letter order (writer reading) - vetters check."
+        "Clin Infect Dis 2021 notes its table labels the tablet 50/75/150 mg while its text says 75/50/150 mg (R/H/Z order). Trials 2018 heading reads '50H, 75R, 150Z'. Same tablet, different letter order (writer reading) - vetters check.",
+        "22/23 to under 25 kg (include-all): WHO Table 5.5 (live main dose) uses 4 child dispersible HRZ 50/75/150 (+ E 100) tablets in both phases up to under 25 kg; MSF/PIH Appendix 13 (Oct 2022) switches to adult tablets earlier: intensive 23-29 kg row = 2 adult EHZR 275/75/400/150 + 1 isoniazid 100 mg; continuation 22-29 kg row = 3 adult HR 75/150. Different band layouts and tablets; both kept, neither ranked; MSF/PIH rows are alternatives. (writer round 12, 2026-12-24)"
       ],
       "status": "Provisional",
-      "alternative_doses": [],
+      "alternative_doses": [
+        {
+          "label": "Intensive phase - MSF/PIH Appendix 13 (23-29 kg row): 2 EHZR tablets + 1 isoniazid 100 mg tablet",
+          "when": "any age, MSF/PIH Appendix 13 weight band (no age limit printed)",
+          "dose_mg_per_kg": null,
+          "frequency": "once daily",
+          "max_single_dose_mg": null,
+          "max_daily_mg": null,
+          "max_daily_mg_per_kg": null,
+          "duration": "Intensive phase: first 2 months (MSF/PIH Table 9.1).",
+          "fixed_dose": "23 to under 25 kg: 2 adult EHZR 275/75/400/150 tablets + 1 isoniazid (H) 100 mg tablet once daily, intensive phase (MSF/PIH Appendix 13, 23-29 kg row).",
+          "source_url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+          "quote": "Appendix 13 intensive phase row '23-29 - - - 1 tab 2 tab' (PDF p.246; columns HZR 50/150/75 | E 100 | E 400 | H 100 | EHZR 275/75/400/150) = H 100 mg 1 tablet + EHZR 2 tablets; French online page row 23-29 '- | - | - | 1 cp | 2 cp' agrees [fetch-tool excerpts; column mapping by cell order]",
+          "min_age_years": null,
+          "max_age_years": null,
+          "min_weight_kg": 23,
+          "max_weight_kg": 25,
+          "covers_outside_main": false
+        },
+        {
+          "label": "Continuation phase - MSF/PIH Appendix 13 (22-29 kg row): 3 adult HR 75/150 tablets",
+          "when": "any age, MSF/PIH Appendix 13 weight band (no age limit printed)",
+          "dose_mg_per_kg": null,
+          "frequency": "once daily",
+          "max_single_dose_mg": null,
+          "max_daily_mg": null,
+          "max_daily_mg_per_kg": null,
+          "duration": null,
+          "fixed_dose": "22 to under 25 kg: 3 adult HR 75/150 tablets once daily, continuation phase (MSF/PIH Appendix 13, 22-29 kg row).",
+          "source_url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+          "quote": "Appendix 13 HR table row '22-29 - 3 tab' (PDF p.246-247; columns paediatric HR 50/75 | adult HR 75/150) = 3 adult HR 75/150 tablets, 'The paediatric cell is a dash'; French online page row 22-29 '- | | 3 cp' (adult column) agrees [fetch-tool excerpts]",
+          "min_age_years": null,
+          "max_age_years": null,
+          "min_weight_kg": 22,
+          "max_weight_kg": 25,
+          "covers_outside_main": false
+        }
+      ],
       "field_notes": [
         "Provisional: the 4.0-24.9 kg intensive-phase counts agree in two journals (Trials 2018 and Clin Infect Dis 2021), but both are papers from the same SHINE trial group restating WHO guidance, [Vetter A 8a correction: Clin Infect Dis 2021 Table 1 also prints the continuation-phase counts 1/2/3/4 for 4.0-24.9 kg; only the 3.0-3.9 kg band comes from Trials 2018 alone]. No WHO page with a readable table was found (tbksp.who.int node/2145 and node/3053 tables are images).",
         "Band edges as printed with decimals: '4.0-7.9' = 4 to under 8 kg, etc. (calculator: min inclusive, max exclusive). No rounding choice needed.",
@@ -33180,7 +33517,10 @@
         "Vetter A 8a 2026-12-23: CID 50/75/150 vs 75/50/150 label: the read confirms the Table prints 'HRZ (50/75/150-mg FDC)' and the Methods print 'RHZ (75/50/150-mg)'; with H50/R75/Z150 both orders give the same tablet (letter order). Adult tablet likewise HRZE 75/150/400/275 = RHZE 150/75/400/275. No conflict in content.",
         "Vetter A 8a 2026-12-23: first medicine vet done; see tools/data/staging/MED_VET_8a_A.md.",
         "Vetter B 8a 2026-12-23: re-opened Trials 2018 Table 2 on PMC (3.0-3.9 kg 0.75; 4.0-7.9 1; 8.0-11.9 2; 12.0-15.9 3; 16.0-24.9 4; >=25 kg adult formulation; footnotes H 10 (7-15) max 300 mg/day, R 15 (10-20) max 600 mg/day, Z 35 (30-40), E 20 (15-25) - match), the Trials 2018 article page (eligibility 0-16 years, >=3 kg; excluded pregnancy and 'premature (<37 weeks) and aged under 3 months'; 4-month arm 8+8 weeks, 6-month arm 8+16 weeks - match) and Clin Infect Dis Table 1 (4.0-24.9 kg 1/2/3/4 in both phases; adult formulation 25.0-36.9 kg 2 HRZE / 2 HR; CID does not list a 3.0-3.9 kg row - match). Provisional kept (one trial group).",
-        "Vetter B 8a 2026-12-23: MSF/PIH TB guideline (medicalguidelines.msf.org/ar/node/1205) child dispersible table re-read, but the fetch tool reported the layout as garbled: intensive HRZ 4-7 kg 1, 8-11 kg 2, 12-15 kg 3, 16-22 kg 4 tablets; continuation HR 4-7 kg 1, 8-11 kg 2, 12-14 kg 3 (higher rows not assignable). These agree with Trials/CID where readable, but MSF's top child band reads 16-22 kg (not 16-24.9) and rows 23-29 kg could not be assigned. [unverified: garbled table read] - not used to upgrade status; a clean MSF/PIH or WHO table read would make these entries Verified (WHO consolidated guideline on NCBI Bookshelf NBK579377 was rate-limited by the fetch service, not read)."
+        "Vetter B 8a 2026-12-23: MSF/PIH TB guideline (medicalguidelines.msf.org/ar/node/1205) child dispersible table re-read, but the fetch tool reported the layout as garbled: intensive HRZ 4-7 kg 1, 8-11 kg 2, 12-15 kg 3, 16-22 kg 4 tablets; continuation HR 4-7 kg 1, 8-11 kg 2, 12-14 kg 3 (higher rows not assignable). These agree with Trials/CID where readable, but MSF's top child band reads 16-22 kg (not 16-24.9) and rows 23-29 kg could not be assigned. [unverified: garbled table read] - not used to upgrade status; a clean MSF/PIH or WHO table read would make these entries Verified (WHO consolidated guideline on NCBI Bookshelf NBK579377 was rate-limited by the fetch service, not read).",
+        "Writer round 12 2026-12-24: MSF/PIH Appendix 13 22/23-29 kg rows re-read three times: PDF p.246-247 (two reads, raw rows with dashes), French online page (Markdown cells) and the Arabic-UI online page (node/1205). PDF and French page agree: intensive 23-29 = H 100 mg 1 + EHZR 2; continuation 22-29 = adult HR 75/150 3 (paediatric cell a dash). The node/1205 read had no cell structure: intensive '1 tab' '2 tab' unassigned; continuation '3 tab' guessed under the PAEDIATRIC column ('the page doesn't confirm this') - the two reads that show the dash put it under the adult column. Band edges '23-29' = 23 to under 30 kg and '22-29' = 22 to under 30 kg are writer choices, as for the live 30 kg+ bands. MSF/PIH is one publisher (PDF and online pages = one source).",
+        "Read but NOT patched this round (outside the 22-29 kg task): MSF/PIH Appendix 13 rows inside this entry's 16-24.9 kg span - intensive '16-17 4 tab 3 tab - - -' (HZR 4 + E 100 3), '18-22 4 tab - 1 tab - -' (HZR 4 + E 400 1); HR table '15-21 - 2 tab' (2 adult HR 75/150). They differ from WHO Table 5.5's single 16-<25 kg row; next round should add them as include-all alternatives (writer round 12).",
+        "Lead ruling round 12: status stays Provisional (both vetters)."
       ],
       "id": "hrz_fdc_tb_child_16to24_9kg",
       "name": "HRZ child fixed-dose combination",
@@ -37180,7 +37520,9 @@
         "Iron, zinc or magnesium/aluminium antacids 'should not be taken 2 hours before or after Levofloxacin tablet administration'; sucralfate 2 hours after the levofloxacin (levofloxacin SmPC 4.5). Kidney impairment (creatinine clearance 50 ml/min or less): dose is reduced (SmPC bands; no reduced dose in this entry - GAP).",
         "CDC: levofloxacin alone for enteric-only infection can be considered when gonorrhoea has been ruled out by a Gram, MB or GV stain (needs a laboratory).",
         "Kidney disease (levofloxacin SmPC 4.2): the dose is lowered when creatinine clearance is 50 ml/min or less - see the three kidney alternatives. Liver disease: no change. Older adults: no change other than for kidney function. The earlier line '...no reduced dose in this entry - GAP' is superseded by the three kidney alternatives (kept for history) (vetter B round 10, 2026-12-23).",
-        "inference from the SmPC (bands are set by creatinine clearance, a blood-test value): without a lab the band cannot be chosen from symptoms; with known kidney failure, use the band matching the last known result or get help (writer)."
+        "inference from the SmPC (bands are set by creatinine clearance, a blood-test value): without a lab the band cannot be chosen from symptoms; with known kidney failure, use the band matching the last known result or get help (writer).",
+        "Second source for the kidney table (round 12): US levofloxacin prescribing information (DailyMed labels rev 1/2019 and 2/2014; FDA LEVAQUIN 10/2018 read only for the 50 ml/min and dialysis sentences). The US 500 mg table prints the 500 mg first dose in EVERY reduced row - this does not settle how the UK SmPC table is laid out (round 9/10 question), but no source opened prints a reduced row without a 500 mg first dose. (writer round 12, 2026-12-24)",
+        "Kidney alternatives now number five (three UK SmPC, two US label); the earlier line 'see the three kidney alternatives' predates the US rows. (vetter B round 12)"
       ],
       "seek_help": [
         "No better within 72 hours: get re-checked (CDC) - consider abscess, testicular tumour, infarction, TB or fungal infection.",
@@ -37207,9 +37549,48 @@
           "quote": "Creatinine clearance <=50 ml/min table. 500 mg/24 h regimen: 50-20 ml/min 'First dose: 500 mg, then 250 mg / 24 h'; 19-10 ml/min 'then 125 mg / 24 h'; <10 ml/min (including haemodialysis and CAPD) 'then 125 mg / 24 h'. 250 mg/24 h regimen: 50-20 first 250 mg then 125 mg/24 h; 19-10 then 125 mg/48 h; <10 then 125 mg/48 h. 500 mg/12 h regimen: 50-20 first 500 mg then 250 mg/12 h; 19-10 then 125 mg/12 h; <10 then 125 mg/24 h. Fetch tool: the first dose is printed only in the 50-20 row. No additional doses after haemodialysis or CAPD. Hepatic impairment: no adjustment (mainly excreted by the kidneys). Elderly: no adjustment other than for renal function; see 4.4 QT prolongation. No 750 mg regimen on this SmPC. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text]",
           "tier": 2,
           "date": "2026-12-23"
+        },
+        {
+          "source": "Levofloxacin tablet, film coated - US prescribing information (DailyMed; packager NuCare Pharmaceuticals, source NDC 31722-722, adverse-event contact Hetero Labs Limited; 'Revised: 1/2019', DailyMed updated March 4, 2025), section 2.3 Table 3 and 8.6; fetch tool served a stored copy dated 2026-10-28",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05d179f5-b200-8597-e063-6394a90a10cc",
+          "quote": "'No adjustment is necessary for patients with a creatinine clearance greater than or equal to 50 mL/minute.' Table 3 (layout clear, no inference): 750 mg every 24 hours - CrCl 20 to 49 '750 mg every 48 hours'; 10 to 19 '750 mg initial dose, then 500 mg every 48 hours'; hemodialysis or CAPD '750 mg initial dose, then 500 mg every 48 hours'. 500 mg every 24 hours - 20 to 49 '500 mg initial dose, then 250 mg every 24 hours'; 10 to 19 '500 mg initial dose, then 250 mg every 48 hours'; hemodialysis or CAPD '500 mg initial dose, then 250 mg every 48 hours'. 250 mg every 24 hours - 20 to 49 'No dosage adjustment required'; 10 to 19 '250 mg every 48 hours. If treating uncomplicated UTI, then no dosage adjustment is required'; hemodialysis or CAPD 'No information on dosing adjustment is available'. 8.6: 'supplemental doses of levofloxacin are not required following hemodialysis or CAPD'. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-24"
+        },
+        {
+          "source": "Levofloxacin tablet, film coated - US prescribing information (DailyMed; packager Blenheim Pharmacal, source NDCs 55111-280/-281, Dr. Reddy's Laboratories; 'Revised: 2/2014'), section 2.3 Table 3; fetch tool served a stored copy dated 2026-10-30",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ecc5ff4e-9ce4-4778-9b92-c84f6b82b5b4",
+          "quote": "No adjustment at CrCl 50 mL/min or higher; table covers CrCl below 50. 750 mg regimen: 20-49 750 mg every 48 hours; 10-19 750 mg initial dose, then 500 mg every 48 hours; hemodialysis or CAPD 750 mg initial, then 500 mg every 48 hours. 500 mg regimen: 20-49 500 mg initial, then 250 mg every 24 hours; 10-19 500 mg initial, then 250 mg every 48 hours; hemodialysis or CAPD 500 mg initial, then 250 mg every 48 hours. 250 mg regimen: 20-49 no adjustment; 10-19 250 mg every 48 hours (no adjustment for uncomplicated UTI); hemodialysis/CAPD no information. Tularemia not on the page. [fetch-tool PARAPHRASE of the page, not verbatim; vetters re-open]",
+          "tier": 1,
+          "date": "2026-12-24"
+        },
+        {
+          "source": "LEVAQUIN (levofloxacin) tablets, US prescribing information ('Revised: 10/2018'), via accessdata.fda.gov, sections 2.3 and 8.6; fetch tool served a stored copy dated 2026-12-23",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/020634s070lbl.pdf",
+          "quote": "2.3: 'Administer LEVAQUIN with caution in patients with renal impairment.' 'No adjustment is necessary for patients with a creatinine clearance greater than or equal to 50 mL/minute.' Table 3 columns came out scrambled - cell values NOT read (only: 250 mg regimen no change at 20-49; 10-19 every 48 hours except uncomplicated UTI; no hemodialysis/CAPD information). 8.6: 'supplemental doses of LEVAQUIN are not required following hemodialysis or CAPD'. Tularemia not in the indications. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-24"
+        },
+        {
+          "source": "Levofloxacin tablets, US prescribing information (DailyMed; Redpharm Drug, adverse-event contact Macleods Pharma USA; effective 2025-04-09, version 4), 2.3 Table 3 and 8.6",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a0fd993-7bea-42d8-e063-6394a90a4e0e",
+          "quote": "'No adjustment is necessary for patients with a creatinine clearance greater than or equal to 50mL/minute'. Table 3 (flattened text, fetch-tool mapping): 750 mg/24 h - 20-49 750 mg every 48 hours; 10-19 750 mg initial dose, then 500 mg every 48 hours; hemodialysis/CAPD 750 mg initial dose, then 500 mg every 48 hours. 500 mg/24 h - 20-49 500 mg initial, then 250 mg every 24 hours; 10-19 and HD/CAPD 500 mg initial, then 250 mg every 48 hours. No row for CrCl under 10 off dialysis. 8.6 'supplemental doses of levofloxacin are not required following hemodialysis or CAPD'. Tularemia not mentioned. Same reference-label text as the other DailyMed copies = same source. [fetch-tool excerpt]",
+          "tier": 1,
+          "date": "2026-12-24"
+        },
+        {
+          "source": "Levofloxacin 5 mg/ml solution for infusion, SmPC (Mercury Pharmaceuticals Ltd / ADVANZ Pharma; revision 18/09/2024), via emc medicines.org.uk, 4.2 renal table; fetch tool served a stored copy dated 2026-10-15",
+          "url": "https://www.medicines.org.uk/emc/product/11107/smpc",
+          "quote": "CrCl <=50 ml/min: 500 mg/24 h regimen - 50-20 'First dose 500 mg, then 250 mg/24 h'; 19-10 'then 125 mg/24 h'; <10 (including haemodialysis and CAPD) 'then 125 mg/24 h'. 250 mg/24 h and 500 mg/12 h columns as on the Ipca SmPC. 'First dose' printed once, on the 50-20 row. 'No additional doses are required after haemodialysis or continuous ambulatory peritoneal dialysis (CAPD).' No 750 mg in 4.2. Infusion product; same renal table. [fetch-tool excerpt]",
+          "tier": 2,
+          "date": "2026-12-24"
         }
       ],
-      "disagreements": [],
+      "disagreements": [
+        "Kidney dose, creatinine clearance 50-20 / 20-49 ml/min: UK SmPC (500 mg/24 h regimen, 50-20 ml/min) 'First dose: 500 mg, then 250 mg / 24 h'; US label (20 to 49 ml/min) '500 mg initial dose, then 250 mg every 24 hours'. AGREE on the dose. Band edge differs: SmPC 50-20 includes 50 ml/min; US label 'No adjustment is necessary' at 'greater than or equal to 50 mL/minute'. At exactly 50 ml/min: SmPC reduce, US no change (include-all). (writer round 12, 2026-12-24)",
+        "Kidney dose, creatinine clearance 19-10 / 10-19 ml/min: UK SmPC 'then 125 mg / 24 h' (first dose as printed only in the 50-20 row - see field notes); US label '500 mg initial dose, then 250 mg every 48 hours'. Same use, same band, different schedule; both kept, neither ranked (the mg amounts differ per dose; neither is a limit). (writer round 12, 2026-12-24)",
+        "Kidney dose, under 10 ml/min and dialysis: UK SmPC '<10 ml/min (including haemodialysis and CAPD)' 'then 125 mg / 24 h'; US label prints a 'hemodialysis or CAPD' row only ('500 mg initial dose, then 250 mg every 48 hours') and NO row for creatinine clearance under 10 ml/min without dialysis (GAP in the US label). Both kept, neither ranked. Both say no extra dose after dialysis (SmPC: no additional doses; US 8.6: 'supplemental doses ... are not required following hemodialysis or CAPD'). (writer round 12, 2026-12-24)"
+      ],
       "status": "Provisional",
       "alternative_doses": [
         {
@@ -37265,6 +37646,42 @@
           "min_weight_kg": null,
           "max_weight_kg": null,
           "covers_outside_main": false
+        },
+        {
+          "label": "Kidney function reduced: creatinine clearance 10-19 ml/min (US label)",
+          "when": "adult with creatinine clearance 10 to 19 ml/min (needs a blood test)",
+          "dose_mg_per_kg": null,
+          "frequency": "every 48 hours",
+          "max_single_dose_mg": null,
+          "max_daily_mg": null,
+          "max_daily_mg_per_kg": null,
+          "duration": "10 days (CDC)",
+          "fixed_dose": "Creatinine clearance 10-19 ml/min: 500 mg first dose, then 250 mg every 48 hours (US levofloxacin label, 500 mg every 24 hours regimen).",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05d179f5-b200-8597-e063-6394a90a10cc",
+          "quote": "US label Table 3, 500 mg every 24 hours regimen: CrCl 20 to 49 '500 mg initial dose, then 250 mg every 24 hours'; 10 to 19 '500 mg initial dose, then 250 mg every 48 hours'; hemodialysis or CAPD '500 mg initial dose, then 250 mg every 48 hours' (DailyMed rev 1/2019, layout clear; DailyMed rev 2/2014 agrees) [fetch-tool excerpt]",
+          "min_age_years": 18,
+          "max_age_years": null,
+          "min_weight_kg": null,
+          "max_weight_kg": null,
+          "covers_outside_main": false
+        },
+        {
+          "label": "Kidney function reduced: haemodialysis or CAPD (US label)",
+          "when": "adult on haemodialysis or CAPD (peritoneal dialysis)",
+          "dose_mg_per_kg": null,
+          "frequency": "every 48 hours",
+          "max_single_dose_mg": null,
+          "max_daily_mg": null,
+          "max_daily_mg_per_kg": null,
+          "duration": "10 days (CDC)",
+          "fixed_dose": "Haemodialysis or CAPD: 500 mg first dose, then 250 mg every 48 hours; no extra doses after dialysis (US levofloxacin label, 500 mg every 24 hours regimen).",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05d179f5-b200-8597-e063-6394a90a10cc",
+          "quote": "US label Table 3, 500 mg every 24 hours regimen: CrCl 20 to 49 '500 mg initial dose, then 250 mg every 24 hours'; 10 to 19 '500 mg initial dose, then 250 mg every 48 hours'; hemodialysis or CAPD '500 mg initial dose, then 250 mg every 48 hours' (DailyMed rev 1/2019, layout clear; DailyMed rev 2/2014 agrees) [fetch-tool excerpt]",
+          "min_age_years": 18,
+          "max_age_years": null,
+          "min_weight_kg": null,
+          "max_weight_kg": null,
+          "covers_outside_main": false
         }
       ],
       "field_notes": [
@@ -37273,7 +37690,10 @@
         "Vetter A round 9 2026-12-23: Pregnancy flag SET (SmPC: must not be used in pregnancy; contraindicated when breastfeeding). The SmPC 'children or growing adolescents' contraindication supports the adult-only band for this entry. The writer's quinolone spacing warning (Rennie 1-2 h) is kept; the levofloxacin SmPC prints 2 hours before or after.",
         "Vetter A round 9 2026-12-23: CDC page re-opened: no age cut-off is printed (no '<35 years', no children). min_age 18 stays a WRITER CHOICE (CDC says 'men'); vetter B decide whether a 16-17 band is supportable. Doses, 10 days, the >=150 kg 1 g footnote, torsion and 72-hour follow-up confirmed.",
         "Vetter B round 9 2026-12-23: re-opened CDC epididymitis and Ipca SmPC. 500 mg once daily 10 days (CDC only - Provisional; SmPC prints 500 mg once daily for chronic prostatitis, a different use). 4.3 re-read: epilepsy, fluoroquinolone tendon history, 'children or growing adolescents', 'during pregnancy', 'in breast-feeding women'. avoid_in_pregnancy kept. 4.5 2-hour spacing re-read. Renal 500 mg/24 h column read (CrCl 50-20: 500 mg then 250 mg/24 h; 19-10 and <10: 500 mg then 125 mg/24 h) but the table text was garbled, so NOT entered - candidate for a clean re-read.",
-        "Writer round 10 2026-12-23: renal table re-read cleanly (vetter B round 9 had found it garbled). First dose: the fetch tool says the table prints 'First dose: 500 mg' only in the 50-20 row; vetter B's round 9 read gave 500 mg first for the 19-10 and <10 rows too (in many SmPC layouts the first-dose cell spans all rows). Both readings kept; vetters re-open the table. Single source (SmPC) -> stays Provisional. Vetter A round 10 re-read: flattened page text shows 'first dose' only in row 1 (50-20) of all three regimen columns; no merge markup, so a spanning cell cannot be ruled out - both readings stay. Not applied to levofloxacin_tularemia_adult: that is 750 mg/24 h (CDC) and this SmPC has no 750 mg column (GAP)."
+        "Writer round 10 2026-12-23: renal table re-read cleanly (vetter B round 9 had found it garbled). First dose: the fetch tool says the table prints 'First dose: 500 mg' only in the 50-20 row; vetter B's round 9 read gave 500 mg first for the 19-10 and <10 rows too (in many SmPC layouts the first-dose cell spans all rows). Both readings kept; vetters re-open the table. Single source (SmPC) -> stays Provisional. Vetter A round 10 re-read: flattened page text shows 'first dose' only in row 1 (50-20) of all three regimen columns; no merge markup, so a spanning cell cannot be ruled out - both readings stay. Not applied to levofloxacin_tularemia_adult: that is 750 mg/24 h (CDC) and this SmPC has no 750 mg column (GAP).",
+        "Writer round 12 2026-12-24: second kidney source = US label (two DailyMed generic labels give the same Table 3; LEVAQUIN FDA label 10/2018 Table 3 came out scrambled, only its text read). US generic labels copy the reference label: counted as ONE source (writer call; vetters decide). Agreement with the UK SmPC at 20-49/50-20 ml/min; disagreement at 10-19, under 10 and dialysis - all kept. Status stays Provisional: the main 500 mg x 10 days for epididymitis is CDC only. Tier: DailyMed recorded as Tier 1, matching 50 of 54 live DailyMed sources.",
+        "Vetter B round 12: SmPC rows confirmed by a second UK SmPC from a different company (Mercury/ADVANZ infusion, emc 11107): same numbers, same once-only 'First dose' layout - the spanning-cell question stays open. Status stays Provisional (main dose CDC only).",
+        "Lead ruling round 12: status stays Provisional (both vetters)."
       ],
       "id": "levofloxacin_epididymitis_adult",
       "name": "Levofloxacin",
@@ -37841,7 +38261,11 @@
         "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
         "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
         "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken.",
-        "MSF/PIH Appendix 13 (Oct 2022) uses a 23-29 kg band (intensive) and a 22-29 kg band (continuation) rather than 25-29 kg; the tablet counts in those rows could not be read reliably (garbled fetch, vetter B round 10) - GAP, re-read next round; if they differ from WHO Table 5.7, add them as a disagreement (include-all)."
+        "MSF/PIH Appendix 13 (Oct 2022) uses a 23-29 kg band (intensive) and a 22-29 kg band (continuation) rather than 25-29 kg; the tablet counts in those rows could not be read reliably (garbled fetch, vetter B round 10) - GAP, re-read next round; if they differ from WHO Table 5.7, add them as a disagreement (include-all).",
+        "The earlier line 'MSF/PIH Appendix 13 ... tablet counts in those rows could not be read reliably ... GAP, re-read next round' is superseded: re-read in round 12 (see the MSF/PIH alternative and disagreement); kept for history. (writer round 12, 2026-12-24)",
+        "MSF/PIH 23-29 kg row starts at 23 kg: 23 to under 25 kg is covered on hrz_fdc_tb_child_16to24_9kg as an MSF/PIH alternative (WHO uses child dispersible tablets below 25 kg). (writer round 12, 2026-12-24)",
+        "Who the main dose is for: WHO Table 5.7 is for children and adolescents (WHO M5 definitions: adolescent 10–19 years inclusive; adult 20 or over). For an adult of 25 to under 30 kg, the MSF/PIH Appendix 13 row (no age limit printed) is the only row read that is not limited to children/adolescents; WHO's adult table was not readable (image) - GAP. (vetter B round 12)",
+        "GAP (lead ruling round 12): the age gate on the WHO Table 5.7 main dose on this entry is pending - it carries no max age yet, so the calculator treats it as applying to adults too. The round-12 WHO alternatives on the 35 kg+ entries are gated at max_age_years 19.99 (WHO M5 definitions: 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over', vetter B round 12). WHO 5.2.7.4: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.'"
       ],
       "seek_help": [
         "UNDER 25 kg: use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg). 30 kg and over: the hrze/hr 30-34 kg and heavier entries. Single-drug alternative at 25 to under 30 kg: isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg, ethambutol_tb. (vetter A round 10, 2026-12-23)",
@@ -37854,15 +38278,54 @@
           "quote": "Table 5.5 'Dosing table for first-line medicines (excluding the short intensive TBM regimen)': intensive HRZ 50/75/150, E 100, continuation HR 50/75 tablets: 4-<8 kg 1/1/1; 8-<12 kg 2/2/2; 12-<16 kg 3/3/3; 16-<25 kg 4/4/4; '≥25 Adult dosages recommended.' Footnote a 'Ideally, tablets should be dissolved in 50 mL water.' Footnote b: ethambutol added in the intensive phase for extensive disease, HIV, or high HIV or isoniazid-resistance settings. 5.2.7.4 (p.102): 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' Table 5.7 (p.102), adult fixed-dose combinations HRZE 75/150/400/275 mg and HR 75/150 mg: 25-<30 kg 2 tablets in both phases; footnote a 'Dosages based on expert opinion.' Table 5.7's title was NOT read (vetters confirm it is the first-line drug-susceptible table, not a TBM or other regimen table). Vetter A round 10 re-read (offset 265000, two fetch-tool summaries, not verbatim): Table 5.7 title 'Recommended dosage by weight for children and adolescents weighing over 25 kg using adult fixed-dose combinations', excluding the short intensive TB meningitis regimen; section 5.2.7.4 'Dosing of first-line medicines in older children and adolescents over 25 kg' (drug-susceptible first-line, not TBM). Rows HRZE 75/150/400/275 / HR 75/150 tablets: 25-<30 kg 2/2 (footnote a 'Dosages based on expert opinion'); 30-<35 kg 3/3; 35-<50 kg 4/4; 50-<65 kg 4/4; >=65 kg 5/5. Applies to children and adolescents under 16 weighing 25 kg or more on the 4-month 2HRZ(E)/2HR regimen and those over 25 kg on the 6-month 2HRZE/4HR regimen; adolescents 12+ on the 4-month HPZM regimen use Table 5.8. Table 5.6 = 'Dosing table: Short intensive TB meningitis regimen (6HRZEto)'. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [read at character offset 270000 of 730646; vetter A at 265000]",
           "tier": 1,
           "date": "2026-12-23"
+        },
+        {
+          "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025), Appendix 13 Daily dose of TB drugs using fixed-dose combinations ('Update: October 2022'), pp.246-247, read at character offset 395000 of 503428 (two reads)",
+          "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+          "quote": "Intensive-phase headers as extracted (order): 'Weight (kg)', 'Paediatric formulations' / 'Adult formulations', 'HZR 50/150/75 mg', 'E 100 mg', 'E 400 mg', 'H 100 mg', 'EHZR 275/75/400/150 mg'. Raw rows: '14-15 3 tab 3 tab - - -'; '16-17 4 tab 3 tab - - -'; '18-22 4 tab - 1 tab - -'; '23-29 - - - 1 tab 2 tab'; '30-34 - - - - 2 tab'; '35-39 - - - - 2½ tab' (cells mapped by order; 'The dashes fit that mapping'; mapping inferred). HR table headers 'Paediatric formulation HR 50/75 mg', 'Adult formulation HR 75/150 mg'. Raw rows: '4-7 1 tab -'; '8-11 2 tab -'; '12-14 3 tab -'; '15-21 - 2 tab'; '22-29 - 3 tab'; '30-34 - 2 tab'; '35-39 - 3 tab'; '40-54 - 3 tab'. 15-21 and 22-29: count under the adult HR 75/150 column; 'The paediatric cell is a dash.' HR table is under 13.1 Conventional regimens – Continuation phase (vetter A round 12: English online page, two reads, and French online page). The PDF extraction put it under 13.2, an off-by-one heading artefact (it also put the EHZR table under 'Continuation phase'). Heading resolved (vetter B round 12): online page node/1205 puts the HR table under '13.1 Conventional regimens' - 'Continuation phase'. The 13.2 '2HPZ-Mfx/2HP-Mfx' table has columns HP 300/300, P 300, Z 400, Mfx 400. In the PDF text the 13.2 heading precedes the HR table (inference: extraction order). Vetter B PDF read at offset 394000: '23-29 − − − 1 tab 2 tab', '1 tab' in cell 4 = H 100 mg. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-24"
+        },
+        {
+          "source": "MSF/PIH Tuberculose: Guide pratique, Annexe 13 'Posologies journalieres des antituberculeux avec les associations a doses fixes' ('Mise a jour : Octobre 2022'), French online viewport page",
+          "url": "https://medicalguidelines.msf.org/fr/viewport/TUB/francais/annexe-8-posologies-journalieres-des-anti-tb-avec-les-adf-20323784.html",
+          "quote": "Intensive headers: Poids (kg) | HZR 50/150/75 mg | E 100 mg | E 400 mg | H 100 mg | EHZR 275/75/400/150 mg. Rows: 16-17: 4 cp | 3 cp | - | - | -; 18-22: 4 cp | - | 1 cp | - | -; 23-29: - | - | - | 1 cp | 2 cp; 30-34: - | - | - | - | 2 cp. Continuation headers: Poids (kg) | Formulation pediatrique HR 50/75 mg | (blank) | Formulation adulte HR 75/150 mg. Rows: 15-21: - | | 2 cp; 22-29: - | | 3 cp; 30-34: - | | 2 cp. Fetch tool: page came as Markdown converted from HTML; 'consistent cell counts' (6 intensive, 4 continuation); column mapping is a positional reading it 'consider[s] reliable, but it is still an inference'. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-24"
         }
       ],
-      "disagreements": [],
+      "disagreements": [
+        "25 to under 30 kg (include-all): WHO 2022 Table 5.7 (live main dose; children and adolescents) prints 2 adult HRZE 75/150/400/275 tablets ('Dosages based on expert opinion'); MSF/PIH Appendix 13 (Oct 2022; any age) prints, in its 23-29 kg row, 2 adult EHZR 275/75/400/150 tablets PLUS 1 isoniazid 100 mg tablet. Same 4-drug tablet and count; MSF/PIH adds isoniazid 100 mg. Both kept, neither ranked; MSF/PIH is an alternative dose. (writer round 12, 2026-12-24)"
+      ],
       "status": "Provisional",
-      "alternative_doses": [],
+      "alternative_doses": [
+        {
+          "label": "MSF/PIH Appendix 13 (23-29 kg row): 2 EHZR tablets + 1 isoniazid 100 mg tablet",
+          "when": "any age, MSF/PIH Appendix 13 weight band (no age limit printed)",
+          "dose_mg_per_kg": null,
+          "frequency": "once daily",
+          "max_single_dose_mg": null,
+          "max_daily_mg": null,
+          "max_daily_mg_per_kg": null,
+          "duration": "Intensive phase: first 2 months (MSF/PIH Table 9.1).",
+          "fixed_dose": "25 to under 30 kg: 2 adult EHZR 275/75/400/150 tablets + 1 isoniazid (H) 100 mg tablet once daily, intensive phase (MSF/PIH Appendix 13, 23-29 kg row).",
+          "source_url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+          "quote": "Appendix 13 intensive phase row '23-29 - - - 1 tab 2 tab' (PDF p.246; columns HZR 50/150/75 | E 100 | E 400 | H 100 | EHZR 275/75/400/150) = H 100 mg 1 tablet + EHZR 2 tablets; French online page row 23-29 '- | - | - | 1 cp | 2 cp' agrees [fetch-tool excerpts; column mapping by cell order]",
+          "min_age_years": null,
+          "max_age_years": null,
+          "min_weight_kg": 25,
+          "max_weight_kg": 30,
+          "covers_outside_main": false
+        }
+      ],
       "field_notes": [
         "Single source (WHO operational handbook 2022, Table 5.7, read by fetch-tool summary at offset 270000) -> Provisional. Table 5.7's title was not read by the writer. Vetter A round 10: title read ('Recommended dosage by weight for children and adolescents weighing over 25 kg using adult fixed-dose combinations', excluding the short intensive TBM regimen; section 5.2.7.4, first-line drug-susceptible) - confirmed.",
         "Writer: copies the live hrze_fdc_tb_intensive_30to34kg duration, contraindications and general warnings (MSF/PIH sources, not re-read this round); the source list here holds only WHO because the dose is WHO's. max_weight 30 exclusive meets the live 30-34 kg entry. Vetter A correction: the counts are NOT the same across sources at 30-34 kg - WHO Table 5.7 prints 3 tablets at 30-<35 kg, MSF/PIH 2 (see warnings and the live patch). Seek_help routing lines rewritten by vetter A (the copied live lines said there was no 25-<30 kg tablet entry).",
-        "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page."
+        "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+        "Writer round 12 2026-12-24: MSF/PIH Appendix 13 22/23-29 kg rows re-read three times: PDF p.246-247 (two reads, raw rows with dashes), French online page (Markdown cells) and the Arabic-UI online page (node/1205). PDF and French page agree: intensive 23-29 = H 100 mg 1 + EHZR 2; continuation 22-29 = adult HR 75/150 3 (paediatric cell a dash). The node/1205 read had no cell structure: intensive '1 tab' '2 tab' unassigned; continuation '3 tab' guessed under the PAEDIATRIC column ('the page doesn't confirm this') - the two reads that show the dash put it under the adult column. Band edges '23-29' = 23 to under 30 kg and '22-29' = 22 to under 30 kg are writer choices, as for the live 30 kg+ bands. MSF/PIH is one publisher (PDF and online pages = one source).",
+        "Status Provisional (vetter A round 12): WHO and MSF/PIH share the 2-tablet count, but MSF/PIH adds isoniazid 100 mg, so the regimens differ and are not two agreeing sources.",
+        "Lead ruling round 12: age gate on this entry's WHO Table 5.7 main dose deliberately NOT applied this round (gate pending; see the GAP warning).",
+        "Lead ruling round 12: status stays Provisional (both vetters)."
       ],
       "id": "hrze_fdc_tb_intensive_25to29kg",
       "name": "HRZE fixed-dose combination",
@@ -37908,7 +38371,11 @@
         "Pregnancy and breastfeeding (MSF/PIH 9.4.1): all conventional TB drugs except rifabutin can be used. Pyridoxine 10 mg by mouth once daily for the whole treatment course for pregnant and breastfeeding women; 5 mg once daily for breastfed neonates and infants (live entries pyridoxine_isoniazid_prevention, pyridoxine_isoniazid_neuropathy). Late pregnancy on rifampicin or rifabutin: phytomenadione 10 mg by mouth once daily for 2 weeks before expected delivery (vitamin_k_rifampicin_late_pregnancy); neonate 1 mg IM once at birth (vitamin_k_newborn_term).",
         "Liver (MSF/PIH Table 9.4): liver function tests at baseline and then monthly for patients with pre-existing liver disease; bilirubin if liver enzymes are raised. Isoniazid sheet lists concurrent rifampicin, chronic liver disease, alcohol dependence and age 35 or over as liver-risk groups.",
         "Contraception (MSF/PIH 9.4.1 and rifampicin sheet): rifamycins reduce the effectiveness of implants and oral contraceptives; 'Women on contraception should use an intra-uterine device or a progestogen-only injectable' (9.4.1); rifampicin sheet: 'use injectable medroxyprogesterone or an intrauterine device'. Vetter adaptation (not printed): keep this for the whole time rifampicin is taken.",
-        "MSF/PIH Appendix 13 (Oct 2022) uses a 23-29 kg band (intensive) and a 22-29 kg band (continuation) rather than 25-29 kg; the tablet counts in those rows could not be read reliably (garbled fetch, vetter B round 10) - GAP, re-read next round; if they differ from WHO Table 5.7, add them as a disagreement (include-all)."
+        "MSF/PIH Appendix 13 (Oct 2022) uses a 23-29 kg band (intensive) and a 22-29 kg band (continuation) rather than 25-29 kg; the tablet counts in those rows could not be read reliably (garbled fetch, vetter B round 10) - GAP, re-read next round; if they differ from WHO Table 5.7, add them as a disagreement (include-all).",
+        "The earlier line 'MSF/PIH Appendix 13 ... tablet counts in those rows could not be read reliably ... GAP, re-read next round' is superseded: re-read in round 12 (see the MSF/PIH alternative and disagreement); kept for history. (writer round 12, 2026-12-24)",
+        "MSF/PIH next band up (30-34 kg) prints 2 adult HR tablets - fewer than its own 22-29 kg row (3). Printed so; not a reading error as far as the two agreeing reads show. MSF/PIH 22-29 kg row starts at 22 kg: 22 to under 25 kg is covered on hrz_fdc_tb_child_16to24_9kg as an MSF/PIH alternative. (writer round 12, 2026-12-24)",
+        "Who the main dose is for: WHO Table 5.7 is for children and adolescents (WHO M5 definitions: adolescent 10–19 years inclusive; adult 20 or over). For an adult of 25 to under 30 kg, the MSF/PIH Appendix 13 row (no age limit printed) is the only row read that is not limited to children/adolescents; WHO's adult table was not readable (image) - GAP. (vetter B round 12)",
+        "GAP (lead ruling round 12): the age gate on the WHO Table 5.7 main dose on this entry is pending - it carries no max age yet, so the calculator treats it as applying to adults too. The round-12 WHO alternatives on the 35 kg+ entries are gated at max_age_years 19.99 (WHO M5 definitions: 'Adolescent: aged 10–19 years (inclusive)'; 'Adult: aged 20 years or over', vetter B round 12). WHO 5.2.7.4: 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.'"
       ],
       "seek_help": [
         "UNDER 25 kg: use the child dispersible tablet entries by weight - drug_dose('HRZ child fixed-dose combination', ..., indication=<id>) with id hrz_fdc_tb_child_3to3_9kg (3 to under 4 kg), hrz_fdc_tb_child_4to7_9kg (4 to under 8 kg), hrz_fdc_tb_child_8to11_9kg (8 to under 12 kg), hrz_fdc_tb_child_12to15_9kg (12 to under 16 kg) or hrz_fdc_tb_child_16to24_9kg (16 to under 25 kg). 30 kg and over: the hrze/hr 30-34 kg and heavier entries. Single-drug alternative at 25 to under 30 kg: isoniazid_tb_child_under30kg, rifampicin_tb_child_under30kg, pyrazinamide_tb_child_under30kg, ethambutol_tb. (vetter A round 10, 2026-12-23)",
@@ -37921,15 +38388,53 @@
           "quote": "Table 5.5 'Dosing table for first-line medicines (excluding the short intensive TBM regimen)': intensive HRZ 50/75/150, E 100, continuation HR 50/75 tablets: 4-<8 kg 1/1/1; 8-<12 kg 2/2/2; 12-<16 kg 3/3/3; 16-<25 kg 4/4/4; '≥25 Adult dosages recommended.' Footnote a 'Ideally, tablets should be dissolved in 50 mL water.' Footnote b: ethambutol added in the intensive phase for extensive disease, HIV, or high HIV or isoniazid-resistance settings. 5.2.7.4 (p.102): 'For children and adolescents weighing 25 kg or over, adult guidance and dose recommendations should be followed.' Table 5.7 (p.102), adult fixed-dose combinations HRZE 75/150/400/275 mg and HR 75/150 mg: 25-<30 kg 2 tablets in both phases; footnote a 'Dosages based on expert opinion.' Table 5.7's title was NOT read (vetters confirm it is the first-line drug-susceptible table, not a TBM or other regimen table). Vetter A round 10 re-read (offset 265000, two fetch-tool summaries, not verbatim): Table 5.7 title 'Recommended dosage by weight for children and adolescents weighing over 25 kg using adult fixed-dose combinations', excluding the short intensive TB meningitis regimen; section 5.2.7.4 'Dosing of first-line medicines in older children and adolescents over 25 kg' (drug-susceptible first-line, not TBM). Rows HRZE 75/150/400/275 / HR 75/150 tablets: 25-<30 kg 2/2 (footnote a 'Dosages based on expert opinion'); 30-<35 kg 3/3; 35-<50 kg 4/4; 50-<65 kg 4/4; >=65 kg 5/5. Applies to children and adolescents under 16 weighing 25 kg or more on the 4-month 2HRZ(E)/2HR regimen and those over 25 kg on the 6-month 2HRZE/4HR regimen; adolescents 12+ on the 4-month HPZM regimen use Table 5.8. Table 5.6 = 'Dosing table: Short intensive TB meningitis regimen (6HRZEto)'. [fetch-tool excerpt; fetch tool returns a model summary, not raw page text] [read at character offset 270000 of 730646; vetter A at 265000]",
           "tier": 1,
           "date": "2026-12-23"
+        },
+        {
+          "source": "MSF/Partners In Health, Tuberculosis: Practical guide (Feb 2025), Appendix 13 Daily dose of TB drugs using fixed-dose combinations ('Update: October 2022'), pp.246-247, read at character offset 395000 of 503428 (two reads)",
+          "url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+          "quote": "Intensive-phase headers as extracted (order): 'Weight (kg)', 'Paediatric formulations' / 'Adult formulations', 'HZR 50/150/75 mg', 'E 100 mg', 'E 400 mg', 'H 100 mg', 'EHZR 275/75/400/150 mg'. Raw rows: '14-15 3 tab 3 tab - - -'; '16-17 4 tab 3 tab - - -'; '18-22 4 tab - 1 tab - -'; '23-29 - - - 1 tab 2 tab'; '30-34 - - - - 2 tab'; '35-39 - - - - 2½ tab' (cells mapped by order; 'The dashes fit that mapping'; mapping inferred). HR table headers 'Paediatric formulation HR 50/75 mg', 'Adult formulation HR 75/150 mg'. Raw rows: '4-7 1 tab -'; '8-11 2 tab -'; '12-14 3 tab -'; '15-21 - 2 tab'; '22-29 - 3 tab'; '30-34 - 2 tab'; '35-39 - 3 tab'; '40-54 - 3 tab'. 15-21 and 22-29: count under the adult HR 75/150 column; 'The paediatric cell is a dash.' HR table is under 13.1 Conventional regimens – Continuation phase (vetter A round 12: English online page, two reads, and French online page). The PDF extraction put it under 13.2, an off-by-one heading artefact (it also put the EHZR table under 'Continuation phase'). Heading resolved (vetter B round 12): online page node/1205 puts the HR table under '13.1 Conventional regimens' - 'Continuation phase'. The 13.2 '2HPZ-Mfx/2HP-Mfx' table has columns HP 300/300, P 300, Z 400, Mfx 400. In the PDF text the 13.2 heading precedes the HR table (inference: extraction order). Vetter B PDF read at offset 394000: '23-29 − − − 1 tab 2 tab', '1 tab' in cell 4 = H 100 mg. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-24"
+        },
+        {
+          "source": "MSF/PIH Tuberculose: Guide pratique, Annexe 13 'Posologies journalieres des antituberculeux avec les associations a doses fixes' ('Mise a jour : Octobre 2022'), French online viewport page",
+          "url": "https://medicalguidelines.msf.org/fr/viewport/TUB/francais/annexe-8-posologies-journalieres-des-anti-tb-avec-les-adf-20323784.html",
+          "quote": "Intensive headers: Poids (kg) | HZR 50/150/75 mg | E 100 mg | E 400 mg | H 100 mg | EHZR 275/75/400/150 mg. Rows: 16-17: 4 cp | 3 cp | - | - | -; 18-22: 4 cp | - | 1 cp | - | -; 23-29: - | - | - | 1 cp | 2 cp; 30-34: - | - | - | - | 2 cp. Continuation headers: Poids (kg) | Formulation pediatrique HR 50/75 mg | (blank) | Formulation adulte HR 75/150 mg. Rows: 15-21: - | | 2 cp; 22-29: - | | 3 cp; 30-34: - | | 2 cp. Fetch tool: page came as Markdown converted from HTML; 'consistent cell counts' (6 intensive, 4 continuation); column mapping is a positional reading it 'consider[s] reliable, but it is still an inference'. [fetch-tool excerpt; the fetch tool returns a model summary, not raw page text]",
+          "tier": 1,
+          "date": "2026-12-24"
         }
       ],
-      "disagreements": [],
+      "disagreements": [
+        "25 to under 30 kg (include-all): WHO 2022 Table 5.7 (live main dose; children and adolescents) prints 2 adult HR 75/150 tablets ('Dosages based on expert opinion'); MSF/PIH Appendix 13 (Oct 2022; any age), 22-29 kg row, prints 3 adult HR 75/150 tablets. Same tablet, same use, different count; both kept, neither ranked (no rule makes either the stricter one: it is a tablet count, not a limit). (writer round 12, 2026-12-24)"
+      ],
       "status": "Provisional",
-      "alternative_doses": [],
+      "alternative_doses": [
+        {
+          "label": "MSF/PIH Appendix 13 (22-29 kg row): 3 adult HR 75/150 tablets",
+          "when": "any age, MSF/PIH Appendix 13 weight band (no age limit printed)",
+          "dose_mg_per_kg": null,
+          "frequency": "once daily",
+          "max_single_dose_mg": null,
+          "max_daily_mg": null,
+          "max_daily_mg_per_kg": null,
+          "duration": null,
+          "fixed_dose": "25 to under 30 kg: 3 adult HR 75/150 tablets once daily, continuation phase (MSF/PIH Appendix 13, 22-29 kg row).",
+          "source_url": "https://medicalguidelines.msf.org/sites/default/files/pdf/guideline-1063-en.pdf",
+          "quote": "Appendix 13 HR table row '22-29 - 3 tab' (PDF p.246-247; columns paediatric HR 50/75 | adult HR 75/150) = 3 adult HR 75/150 tablets, 'The paediatric cell is a dash'; French online page row 22-29 '- | | 3 cp' (adult column) agrees [fetch-tool excerpts]",
+          "min_age_years": null,
+          "max_age_years": null,
+          "min_weight_kg": 25,
+          "max_weight_kg": 30,
+          "covers_outside_main": false
+        }
+      ],
       "field_notes": [
         "Single source (WHO operational handbook 2022, Table 5.7) -> Provisional. Vetter A round 10: Table 5.7 title confirmed (first-line drug-susceptible, adult FDCs, children and adolescents over 25 kg, excludes TBM); seek_help routing rewritten (see hrze_fdc_tb_intensive_25to29kg).",
         "Writer: duration, contraindications and general warnings copied from live hr_fdc_tb_continuation_30to34kg (MSF/PIH, not re-read).",
-        "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page."
+        "Writer round 10 2026-12-23: alternative_names are writer knowledge (copied from live entries of the same medicine where they exist), not read on a page.",
+        "Writer round 12 2026-12-24: MSF/PIH Appendix 13 22/23-29 kg rows re-read three times: PDF p.246-247 (two reads, raw rows with dashes), French online page (Markdown cells) and the Arabic-UI online page (node/1205). PDF and French page agree: intensive 23-29 = H 100 mg 1 + EHZR 2; continuation 22-29 = adult HR 75/150 3 (paediatric cell a dash). The node/1205 read had no cell structure: intensive '1 tab' '2 tab' unassigned; continuation '3 tab' guessed under the PAEDIATRIC column ('the page doesn't confirm this') - the two reads that show the dash put it under the adult column. Band edges '23-29' = 23 to under 30 kg and '22-29' = 22 to under 30 kg are writer choices, as for the live 30 kg+ bands. MSF/PIH is one publisher (PDF and online pages = one source).",
+        "Lead ruling round 12: age gate on this entry's WHO Table 5.7 main dose deliberately NOT applied this round (gate pending; see the GAP warning).",
+        "Lead ruling round 12: status stays Provisional (both vetters)."
       ],
       "id": "hr_fdc_tb_continuation_25to29kg",
       "name": "HR fixed-dose combination",
@@ -40742,6 +41247,11 @@
       "date": "2026-12-24",
       "by": "lead",
       "change": "merged round 11 (17 entries: artemether-lumefantrine uncomplicated falciparum malaria x5 weight bands; altitude illness - acetazolamide prevention/treatment adult and child, dexamethasone prevention, AMS and HACE adult and child, nifedipine HAPE treatment and prevention, ibuprofen AMS prevention) after med vet A and B (MED_VET_11_A.md, MED_VET_11_B.md); all FIX items applied in staging/round11_merge.py -> round11_final.json. Lead rulings: CDC/AAFP/MSD one WMS line, NHS SPS independent, JTS not counted -> only acetazolamide_altitude_prevention_adult Verified among altitude entries; AL 5-35+ kg Verified (CDC 5-day course unranked alternative); AL 2-<5 kg Provisional, newborn_ok false pending owner policy. Nifedipine prevention confirm question now names the entry id. Verified: 5, Provisional: 12. 465 -> 482 entries."
+    },
+    {
+      "date": "2026-12-24",
+      "by": "lead",
+      "change": "merged round 12 live patches (12 entries, append-only, nothing removed, no new entries) via staging/round12_merge.py -> round12_final_patch.json, after med vet A (3 PASS/9 FIX) and B (2 PASS/10 FIX); all FIX items applied. WHO Table 5.7 35 kg+ rows added as unranked alternatives on hrze 35to39/40to54/55kg and hr 35to54/55kg; MSF/PIH Appendix 13 22/23-29 kg rows on hrze/hr 25to29kg and hrz_fdc_tb_child_16to24_9kg; US label kidney rows on levofloxacin epididymitis/tularemia. Lead rulings round 12: new WHO alternatives gated max_age_years 19.99 (WHO M5 definitions, vetter B) with 'Child/adolescent table only —' labels; live 30to34 WHO alternatives and 25to29 WHO main doses gate pending (GAP); MSF '13.2' label on 7 live entries corrected by appended field note (13.1 Continuation phase), quote not rewritten; tularemia kidney rows allowed (inference line, IV GAP). All 12 stay Provisional. 482 -> 482 entries."
     }
   ]
 }
