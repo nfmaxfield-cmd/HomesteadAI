@@ -80,3 +80,8 @@
 - Med round 11 candidate added: an antimalarial (none in table; from H695).
 - New owner ASK: may the offline AI keep the OpenStax Calculus PDF as a reading document (licence bars LLM training without permission)? (H728)
 - dea.gov added to needs_approval (H718).
+
+## State 2026-12-23 ~22:00 (lead)
+- R16 second vets all closed: d (f79ec72; only H664 re-checked, H669 lowered to Unverified), g (b9b8d6f; H656 H651 not re-opened).
+- R16 re-pass needed (fetches lost to restarts/budget): H666 (MN DNR treestand), H668 (ice/40F), H669 (Tier 1/2 milling + OSHA lockout), H670 (soy boil/tofu), H656 (UC Davis/LSU rice, FDA arsenic), H651 (2nd outlet source). Leads listed in vetting2_d.psv / vetting2_g.psv.
+- R17 second vet B done (05577a3: H729 H730 H733). Running: second vet A (H709 H707 H713 H715 H718), C (H739 H738 H737); first vet a (H692-H698, waiting on permission).
