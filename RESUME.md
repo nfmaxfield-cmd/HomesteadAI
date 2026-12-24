@@ -133,3 +133,8 @@
 - 45 cards Unverified library-wide. Running: re-pass 5A (R1: H005 H010 H014 H015 H023 H024 H025 H036), 5B (H286 H289 H311 H312 H320 H335 H336 H342), med round 14 drafter (WHO A4.1 adult TB bands).
 - Remaining re-pass groups: R9 H343 H354 H369; R10 H377 H391 H407 H410 H412 H417 H419; R11 H421 H432 H433 H444; R12 H479; R13 H519 H522 H525 H556 H557 H559; R2-R6 H098 H141 H180 H213; R18 H752 H766 H767 H784.
 - Owner Q added: age limit for child TB entries under 25 kg (A under-20 owner policy / B open with warning).
+
+## State 2026-12-24 ~03:00 (lead)
+- Med round 14 MERGED (18a40c4): WHO-PQ TB090 (+TB070 same publisher) adult HRZE bands as alternatives on 5 intensive entries; SHINE disagreements; HR continuation lead (TB068/TB085) as note only; build guard fixes B6-B8 + 8 tests; 3 calculator tests; 70 tests pass; 482 entries, all Provisional.
+- Round 15 candidates: HR continuation alternatives from WHO-PQ TB068/TB085 (adult use = labelled inference, lead to rule); WHO A4.1 still image-only (owner fetch-rule Q); child TB age gate (owner Q).
+- Re-pass 5A done (963df52: H005 H023 H025 -> Provisional). Running: 5B (waiting on owner permission), 5C (R9-R10).
