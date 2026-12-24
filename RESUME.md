@@ -117,3 +117,8 @@
 - Re-pass 3 done (1a776bb): TOOL records for round 11 ids on H695 and H643; H754 -> Provisional; H669 H656 improved; H752 no figures; H750 not reached.
 - 28 Unverified cards in R14-R18 (69 library-wide). Running: re-pass 4A (H576 H592 H605 H608 H611 H614 H635), 4B (H637 H642 H645 H648 H652 H679 H789), med round 12 drafter (live patches: WHO 5.7 >=35 kg, PIH App 13 22-29 kg, levofloxacin renal 2nd source).
 - Next: re-pass 4C (H692 H698 H735 H736 H740 H762 H763 H766 H767 H776 H780 H784 H752 H656 H750); round 12 vetters A/B.
+
+## State 2026-12-24 ~01:50 (lead)
+- Med round 12 MERGED (f9971d3): 12 live entries patched (appends only), still 482 entries, tests 50 pass. WHO child/adolescent alternatives gated at max_age 19.99 (WHO M5 definitions). MSF 13.1 mislabel corrected by appended notes on 7 entries. Tularemia US 750 mg kidney rows allowed (inference labelled; IV GAP).
+- Round 13 candidates: apply the same 19.99 gate to the live WHO alternatives on hrze/hr 30to34kg and the WHO main doses on hrze/hr 25to29kg (edits live items -> needs 2 vets); WHO adult table Module 4 Annex 4 A4.1 (image only); MSF 14-22 kg rows; optional calculator confirm_condition on alternatives.
+- Re-pass 4A-4D done (9559b1b, 046f251, b1f5896, cd710d1). Still Unverified in R14-R18: H608, H692, H752, H766, H767, H784 (+ check others).
