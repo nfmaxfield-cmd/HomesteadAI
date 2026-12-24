@@ -1,3 +1,5 @@
 card | gap | outcome | sources
 H109 | normal-values | narrowed (temps 2 sources differ, pulse/resp 1 source; poultry/rabbit pulse, rumen rate open) | merckvetmanual.com table; pubs.ext.vt.edu APSC-169
 H109 | handler-safety | narrowed (lamb/kid tube placement checks added; adult cattle kick/crush open) | WSU EB1998 via smallfarms.oregonstate.edu
+H046 | nitro_trim_cautions | closed (NHS nitrofurantoin pregnancy/breastfeeding, trimethoprim cautions/pregnancy; folic acid dose to MEDICINE_NEEDS) | nhs.uk x3
+H046 | retention_women | narrowed (signs, causes, catheter first, overdistension, post-obstructive diuresis, red flags; insertion technique open) | ncbi.nlm.nih.gov NBK538497; nbt.nhs.uk pathway
