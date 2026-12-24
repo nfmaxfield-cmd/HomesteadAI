@@ -21,3 +21,19 @@ H489 | FACT vitamin D | unverified deficiency/interaction | confirmed | [1] NIMH
 H545 | FACT what stammering is | unverified severity | confirmed | [1] NHS stammering | verbatim
 H594 | FACT idling | unverified | corrected | [1] AFDC idle reduction | quote wording fixed; WHY idling updated
 H632 | FACT kit-home-vet | unverified rest of quote | to GAP | [1] not re-opened (search budget) | kit-home trimmed to re-confirmed part
+H649 | FACT dowsing | unverified not re-opened | confirmed | [1] USGS dowsing | quotes re-read
+H649 | FACT why it seems to work (cont.) | unverified, empty record | removed | [1] USGS dowsing | record held only the mark; parent confirmed
+H649 | FACT proper method (cont.) | unverified, empty record | removed | [1] USGS dowsing | record held only the mark; parent confirmed
+H649 | STEP test | unverified not re-opened | confirmed | [1] USGS dowsing | verbatim
+H649 | FACT 50 ft (cont.) | unverified over 1 animal unit | confirmed | [2] MSU P3319 | "greater than 1 animal unit"; definition added
+H770 | FACT US zones | unverified coldest ever | corrected | [1] USDA ARS | printed wording substituted
+H770 | FACT US zone width | unverified a/b | confirmed | [1] USDA ARS | "A" and "B"
+H770 | FACT US shift | unverified other half | confirmed | [1] USDA ARS | "remained in the same half zone"
+H770 | WARN US caveat | unverified better methods | confirmed | [1] USDA ARS | "increasingly sophisticated mapping methods"
+H792 | WARN GPIO12 | unverified 1.8 V / eFuse | confirmed | [3] Espressif schematic checklist (new) | same publisher as [1]
+H792 | FACT inference strap 2 | rests on unverified | confirmed | [1][3] | inference now on confirmed facts
+H795 | WARN diode direction | unverified | corrected | [1] MIT, [5] UNLV (new) | relabelled inference: reverse-biased in normal use
+H795 | WARN diode direction 2 | unverified | unresolved: unsourced safety lead | none approved | te.com (TE relay-coil page) logged for approval
+H629 | VET/VET2 | history lines | no action | - | no open marks on records
+H735 | VET/VET2 | history lines | no action | - | no open marks on records
+H742 | VET writer | history line | no action | - | no open marks on records
