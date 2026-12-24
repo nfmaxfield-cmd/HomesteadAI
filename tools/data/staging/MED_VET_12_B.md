@@ -52,7 +52,7 @@ The limit stands: there is no row for CrCl <10 off dialysis (GAP), and no paedia
 
 What it means for the live entries:
 - The tablet counts on hr_fdc_tb_continuation_30to34kg, _35to54kg and _55kg are **correct and cite the right table**.
-- But the **live MSF PDF source quote on all eight MSF-cited 30 kg+ TB entries says "13.2 continuation phase, adult HR 75/150"**. The label is wrong; the numbers are right. Append a correcting field_note to each (do not rewrite the live quote).
+- But the **live MSF PDF source quote on all seven MSF-cited 30 kg+ TB entries says "13.2 continuation phase, adult HR 75/150"**. The label is wrong; the numbers are right. Append a correcting field_note to each (do not rewrite the live quote).
 - The round-12 MSF PDF source quote's sentence "this contradicts ... vetters re-check" is resolved in the staged text (M4).
 
 **R4. Are the 22/23 to under 30 kg band edges right? Yes, PASS.**
