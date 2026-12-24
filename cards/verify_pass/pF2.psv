@@ -1,1 +1,2 @@
 H068 | F2: ppm bands, snow on vents, hospital O2/hyperbaric, alarm trigger | 4 (ppm bands CPSC+MDHHS, snow vents CPSC+Mass DFS, O2 mask Mayo+NHS+Merck, hyperbaric Mayo+Merck; alarm trigger CPSC+MDHHS new) | 0 | Provisional->Verified
+H068 | rule fix: restore items F2 left off (owner rule 2026-12-17) | OSHA table [17], NIOSH/ACGIH + home levels [16], Merck half-lives [15] as background FACT; MDHHS personal-monitor WARN [12] | 1 (personal-monitor WARN single source; CPSC FY26 memo silent) | Verified->Provisional
