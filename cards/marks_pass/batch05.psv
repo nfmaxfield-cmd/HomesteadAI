@@ -1,0 +1,51 @@
+card | record label | mark | outcome | source | note
+H004 | VET2 second (anisakis) | [unverified] anisakis line | confirmed (historical) | none | anisakis FACT moved to H035 in split; no record on H004
+H046 | VET first (TOOL pointers) | [unverified] 5 TOOL pointers | confirmed (historical) | tools/data/drug_doses.json | 4 TOOL records present, all ids in table
+H141 | VET first changes | [unverified] unread items | confirmed (historical) | none | resolved by VET2 2026-12-17
+H141 | VET2 second (P) cont | [unverified] brucellosis routes | confirmed (historical) | none | already resolved
+H191 | bread-temp | [unverified: Tier 3 sole support] | corrected | NMSU E-206 (new [6]) | kitchen-oven temps sourced; wood-oven Tier 3 kept as lead; hollow-tap to GAP bread-done
+H293 | how long (cont.) | [unverified] several years | confirmed | USGS [2] | quote is in listed USGS 2023 publication abstract; relabelled
+H316 | bare-soil | [unverified] mowing clause | confirmed | FAO ch6 [1] | quoted
+H316 | mulch | [unverified] plastic clauses | corrected | FAO ch6 [1] | clear plastic "improve soil heat storage" (not "raises minimum surface temperature")
+H316 | sprinkler-start | [unverified] 0 C safer start | corrected | FAO ch7 [2] | start a bit above Tc; 0 C less risky; ice-loading clause removed
+H316 | sprinkler-low | [unverified] windy/dry clause | confirmed | FAO ch7 [2] | quoted
+H356 | tools-up | [unverified] carry only what climb needs | corrected | OSHA HB-3731 [1] | carry clause confirmed; "by line" not printed, removed
+H378 | backup | [unverified] Expensive | corrected | NY DEC [1] | "cost and size ... disadvantages"
+H378 | coyote-foothold | [unverified] No. 1.75 | confirmed | ICWDM [2] | "Nos. 1.75 or greater"
+H378 | tularemia | [unverified] beaver | confirmed | NY DEC [1] ch9 | beaver same precautions as muskrat
+H379 | electric | [unverified] USDA | confirmed | ICWDM [1] | USDA Sheep Experiment Station
+H379 | dogs | [unverified] brush/hills | confirmed | ICWDM [1] | quoted
+H379 | scare-2 | [unverified] radios and bells | corrected | ICWDM [1] | radios not very effective; bells no difference detected
+H379 | traps | [unverified] No. 1.75 | confirmed | ICWDM [1] | quoted
+H379 | toxicants-2 | [unverified] M-44 dogs | corrected | ICWDM [1] | page wording; "incompatible with guard dogs" labelled inference
+H420 | overload | [unverified] wastewater to surface | corrected | UMD [2] | surfacing is drainfield-overload text, attributed so
+H420 | causes | [unverified] sludge/roots/pipes | confirmed | UMD [2] | paraphrase
+H451 | back prevention-2 | [unverified] stretches/lifting | confirmed | Hesperian WTND ch13 [1] | p.174 twist quote, p.177 lifting
+H513 | VET first | [unverified] list | confirmed (historical) | none | resolved by VET2 2026-12-23
+H513 | VET first | [unsupported] white tray | confirmed (historical) | none | removed by VET2 2026-12-23
+H517 | life jacket choice | [unverified] no single style | confirmed | Alaska [1] | quoted
+H517 | cold water | [unverified] researchers | confirmed | Alaska [1] | quoted
+H517 | in the water | [unverified] fight the water | confirmed | Alaska [1] | quoted
+H517 | capsize stay with boat | [unverified] flotation, spot | confirmed | Alaska [1] | quoted
+H517 | HELP position | [unverified] armpits/knees | confirmed | Alaska [1] | quoted
+H517 | huddle | [unverified] children centre | confirmed | Alaska [1] | quoted
+H517 | overboard response | [unverified] with a line | corrected | Alaska [1] | "ideally with attached floating line"
+H517 | hypothermia care | [unverified] get medical care | corrected | Alaska [1] | transport to medical care for moderate-severe
+H517 | do not give up | [unverified] BLS clause | confirmed | Alaska [1] | quoted
+H517 | VET first | [unverified] list | confirmed (historical) | none | all items resolved above
+H570 | trees: free keys | [unverified] URLs | confirmed | UW-Madison [1] | URLs match
+H570 | trees: free keys (cont.)-2 | [unverified] URLs/VT | confirmed | UW-Madison [1] | URLs match
+H570 | VET first (g) | [unverified] key URLs | confirmed | UW-Madison [1] | same item
+H589 | quench | [unsupported] oil flare warning | relabelled [unsourced safety lead] | none | safety record kept
+H618 | VET first | [unverified] 3 clauses | confirmed (historical) | none | resolved by VET2 2026-12-23
+H618 | VET2 second (a) | [unverified] | confirmed (historical) | none | already resolved
+H674 | vinegar from syrup | [unverified] | confirmed | NCSU vinegar (H676 #2) | sugar vinegar from "sugar sirup, molasses, or refiner's sirup"
+H674 | VET vinegar check | [unverified] | confirmed (historical) | NCSU | same item
+H674 | VET first | [unverified] | confirmed (historical) | NCSU | same item
+H674 | VET2 second | [unverified] | confirmed (historical) | NCSU | same item
+H678 | what it is | [unverified] firebox/channels | confirmed | EPA [1] | quoted
+H678 | how it works | [unverified] slow release | confirmed | EPA [1] | quoted
+H678 | VET first | [unverified] | confirmed (historical) | EPA [1] | same items
+H703 | VET first (2) | [unsupported] fire WARN | confirmed (historical) | none | already relabelled writer adaptation by VET2
+H703 | VET2 second (2) | [unsupported] | confirmed (historical) | none | same
+H715 | VET first (cont) | [unverified] sink/wastebasket quote | removed (historical) | none | removed by VET2 2026-12-23
