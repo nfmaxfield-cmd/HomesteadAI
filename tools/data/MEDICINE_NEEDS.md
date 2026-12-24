@@ -341,3 +341,6 @@ Lead ruling 2026-12-24: dose amounts, timings/intervals, course lengths and tape
   - `STEP | backup | BACKUP: if it lasts over 5 minutes, rectal diazepam (pre-hospital route in MSF), repeat once after 5 more minutes if still fitting; no more than 2 doses | [1]; [3] agrees on 5 min and benzodiazepine first line (verify pass)`
   - `FACT | benzo-rule | MSF first line: a benzodiazepine, no more than 2 doses; pre-hospital routes are buccal or nasal midazolam or rectal diazepam; repeat the same dose if still fitting 5 minutes after the first; after the second dose, second-line drugs are needed | [1]; [3] (verify pass)`
   - `DECIDE | rescue | Rule: under 5 minutes, first aid only. Over 5 minutes, or a second fit without waking, give rectal diazepam; second dose only if still fitting 5 minutes later; never a third | [1]`
+
+## 2026-12-24 second vet
+- H091 (cards/batchR2/H091.md, record "late PPH what to do") — antibiotic course timing moved off card verbatim as the card carried it from MSF 8.3 [8]: "IV until at least 48 hours after fever goes, then oral to complete the course". Same as the lead g3 line above; for a table round (two vetters).
