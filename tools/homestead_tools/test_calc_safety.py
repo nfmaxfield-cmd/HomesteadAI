@@ -603,7 +603,9 @@ def test_r16_band_edges():
             (64.99, "35to64kg"), (65, "65kg"), (80, "65kg")]
     for age in (15, 20, 40):
         r = _live16(age, 24.99, TPT_OK)
-        assert "error" in r and "fixed_dose" not in r and not r.get("doses"), r
+        # round 17 merge (2026-12-24): under 25 kg is now covered by the MSF Table 16.2 child bands (HR 50/75
+        # dispersible); before round 17 this asserted a refusal ("no TB-prevention dose under 25 kg").
+        assert r.get("id") == "hr_fdc_tb_prevention_3hr_child_16to24_9kg" and "fixed_dose" in r, r
         for w, tail in want:
             r = _live16(age, w, TPT_OK)
             assert r.get("id") == "hr_fdc_tb_prevention_3hr_" + tail and "fixed_dose" in r, (age, w, r)

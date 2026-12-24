@@ -18,6 +18,9 @@ _B = os.path.join(HERE, "..", "drug_doses.before_17merge.json")
 os.environ.setdefault("ROUND17_BASE", _B if os.path.exists(_B) else os.path.join(HERE, "..", "drug_doses.json"))
 BASE = os.environ["ROUND17_BASE"]
 import round17_build as rb  # noqa: E402
+import round17_fixes as rf  # noqa: E402
+
+FINAL = json.load(open(os.path.join(HERE, "round17_final_patch.json"), encoding="utf-8"))
 
 
 def fake():
@@ -67,9 +70,11 @@ def test_draft_on_base_is_clean_and_append_only():
 
 
 def test_stored_files_equal_build():
+    # merger round 17: the draft stays the drafter original; the final patch = round17_fixes.fixes(draft)
     built = json.loads(json.dumps(rb.DRAFT, ensure_ascii=False))
-    for f in ("round17_draft.json", "round17_final_patch.json"):
-        assert json.load(open(os.path.join(HERE, f), encoding="utf-8")) == built, f
+    assert json.load(open(os.path.join(HERE, "round17_draft.json"), encoding="utf-8")) == built
+    assert json.load(open(os.path.join(HERE, "round17_final_patch.json"), encoding="utf-8")) == \
+        json.loads(json.dumps(rf.fixes(built), ensure_ascii=False))
 
 
 def test_new_entries_gates_and_bands():
@@ -127,7 +132,7 @@ def _calc(tmp, calls):
 
 def test_calculator_on_temp_copy():
     base = json.load(open(BASE, encoding="utf-8"))
-    errs, tmp = rb.check(base, rb.DRAFT)
+    errs, tmp = rb.check(base, FINAL)
     assert not errs
     HR = "HR fixed-dose combination"
     OK = "TB prevention, active TB ruled out"
@@ -144,7 +149,8 @@ def test_calculator_on_temp_copy():
     assert all(not x["error"] for x in r[:8])
     assert r[8]["confirm"] and r[9]["confirm"]          # confirm gate + negation guard
     assert not any(u.startswith("TB prevention") for u in r[10]["choose"])  # treatment never reaches prevention
-    assert r[11]["error"]                               # 4.2 kg newborn refused (newborn_ok false from 4 kg)
+    # merger round 17, lead ruling 1 (A-F1/B-F3): a 4.2 kg newborn now gets the 4 to 7.9 kg band
+    assert r[11]["id"] == "hr_fdc_tb_prevention_3hr_child_4to7_9kg" and not r[11]["error"]
 
 
 def _run_validate_only(stored, tmpdir):
@@ -167,3 +173,63 @@ def test_validate_only_mismatch_is_error(tmp_path):
     bad["patches"][0]["append"]["field_notes"].append("an extra note")
     r = _run_validate_only(bad, str(tmp_path))
     assert r.returncode == 1 and "differs from the DRAFT" in r.stdout, r.stdout + r.stderr
+
+
+# ---------------------------------------------------------------- merger round 17 (lead rulings + vetter fixes)
+def _final_tmp():
+    base = json.load(open(BASE, encoding="utf-8"))
+    errs, tmp = rb.check(base, FINAL)
+    assert errs == [] and tmp is not None, errs
+    return tmp
+
+
+def test_final_rulings_applied():
+    N = {e["id"]: e for e in FINAL["new_entries"]}
+    assert N["hr_fdc_tb_prevention_3hr_child_under4kg"]["newborn_ok"] is True
+    assert N["hr_fdc_tb_prevention_3hr_child_4to7_9kg"]["newborn_ok"] is True
+    assert all(not N[i]["newborn_ok"] for i in rb.CHILD_IDS[2:])          # larger bands as drafted
+    assert any("inference (lead ruling 2026-12-24)" in x for x in N["hr_fdc_tb_prevention_3hr_child_4to7_9kg"]["field_notes"])
+    assert not any(x.startswith("newborn_ok false") for x in N["hr_fdc_tb_prevention_3hr_child_4to7_9kg"]["field_notes"])
+    u4 = N["hr_fdc_tb_prevention_3hr_child_under4kg"]
+    assert "NOT printed (GAP)" in u4["fixed_dose"]                          # ruling 2: GAP kept
+    w = " ".join(u4["warnings"])
+    assert "ONLY from HR 50/75 dispersible tablets" in w and "This dose IS weight-based" in w
+    assert "multiply 2 ml" in w and "how long the made-up solution keeps" in w
+    for e in N.values():
+        assert e["alternative_doses"][0]["label"].startswith("CDC/NTCA 2020 (adults and children)")
+    s = json.dumps(FINAL, ensure_ascii=False)
+    assert "Candidate for Verified" not in s and "NOT independent of WHO-PQ" in s
+    iso = next(p for p in FINAL["patches"] if p["id"] == "isoniazid_tb_child_under30kg")["append"]
+    assert "stoptb.org/node/15449" in iso["sources"][0]["source"] and "mg/kg/day" in iso["sources"][0]["source"]
+    assert not any("WHO is a publisher independent of MSF" in x for x in iso["field_notes"])
+
+
+def test_f7a_newborn_4_2kg_gets_1_tablet():
+    r = _calc(_final_tmp(), [("HR fixed-dose combination", 0.02, 4.2, "TB prevention, active TB ruled out", None)])
+    assert r[0]["id"] == "hr_fdc_tb_prevention_3hr_child_4to7_9kg" and not r[0]["error"]
+    N = {e["id"]: e for e in FINAL["new_entries"]}
+    assert "1 dispersible tablet " in N["hr_fdc_tb_prevention_3hr_child_4to7_9kg"]["fixed_dose"]
+
+
+def test_f7b_under25_never_gets_adult_no_dose_line():
+    tmp = _final_tmp()
+    T = {e["id"]: e for e in tmp["entries"]}
+    OK = "TB prevention, active TB ruled out"
+    calls = [("HR fixed-dose combination", a, w, OK, None)
+             for a, w in ((0.02, 2.5), (0.3, 4), (1, 8), (3, 12), (5, 16), (7, 24.99))]
+    for x in _calc(tmp, calls):
+        assert x["id"] and x["id"].startswith("hr_fdc_tb_prevention_3hr_child_"), x
+        assert not any("this table has no TB-prevention dose under 25 kg" in h for h in T[x["id"]]["seek_help"])
+
+
+def test_f7c_nothing_computed_without_maximum():
+    for e in FINAL["new_entries"]:
+        assert e["dose_mg_per_kg"] is None, e["id"]
+        assert all(a["dose_mg_per_kg"] is None for a in e["alternative_doses"]), e["id"]
+    for p in FINAL["patches"]:
+        assert all(a["dose_mg_per_kg"] is None for a in p["append"].get("alternative_doses", [])), p["id"]
+
+
+def test_f7d_negated_confirm_on_child_weight():
+    r = _calc(_final_tmp(), [("HR fixed-dose combination", 3, 12, "TB prevention, active TB not excluded", None)])
+    assert r[0]["confirm"] and not r[0]["id"], r

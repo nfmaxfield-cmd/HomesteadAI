@@ -1,5 +1,5 @@
 {
- "title": "Round 17 medicine draft (2026-12-24): append-only patches on 5 live entries + 5 new child 3HR entries. NOT applied. Apply only after two independent vets.",
+ "title": "Round 17 medicine FINAL patch (2026-12-24): round17_draft.json + lead rulings + vetter A/B fixes (round17_fixes.py). Append-only patches on 5 live entries + 5 new child 3HR entries.",
  "how_to_apply": "'patches': find each live entry by id; 'append': add each list item to the named list field (no 'set', no 'set_items', nothing removed). 'new_entries': add each complete entry to 'entries'.",
  "patches": [
   {
@@ -21,7 +21,7 @@
      "Pregnancy (same use): MSF Tuberculosis guideline 16.3.2 - 3HR 'can be used regardless of HIV status in children, adolescents and adults, including pregnant or breastfeeding women' - agrees with WHO-PQ/WHO and differs from Canada 2022 (isoniazid-based regimens avoided until 3 months postpartum). All kept (drafter round 17)."
     ],
     "field_notes": [
-     "Drafter round 17 2026-12-24: MSF Tuberculosis guideline Table 16.2 row '25 to 29.9' | '−' | '2 tab' for HR 75/150 AGREES with the live WHO-PQ count (2 tablets once daily for 3 months; MSF 'once daily for 3 months'). MSF is a new publisher for this entry, so the tablet count now has two agreeing Tier 1 publishers (WHO-PQ, MSF), both opened. Candidate for Verified - status NOT changed here (append-only round); lead/vetters decide whether any other critical fact still rests on one publisher. Band edges: MSF prints '25 to 29.9' (one decimal), WHO-PQ '25 to less than 30 kg'; the live band (25 to under 30 kg) holds both.",
+     "Drafter round 17 2026-12-24: MSF Tuberculosis guideline Table 16.2 row '25 to 29.9' | '−' | '2 tab' for HR 75/150 AGREES with the live WHO-PQ count (2 tablets once daily for 3 months; MSF 'once daily for 3 months'). MSF is a different publisher from WHO-PQ but is NOT independent of WHO-PQ for these tablet counts (lead ruling 2026-12-24, overturnable by owner; vetter A F4): MSF's 3HR section is titled 'WHO-approved treatment regimens' and cites WHO 2024, so MSF restates WHO dosing. The agreement is recorded, but it does not count as two independent sources: NOT a candidate for Verified; status stays Provisional. Band edges: MSF prints '25 to 29.9' (one decimal), WHO-PQ '25 to less than 30 kg'; the live band (25 to under 30 kg) holds both.",
      "Drafter round 17: adult use is now PRINTED by MSF ('in children, adolescents and adults'; Table 16.2 bands from 25 kg up use HR 75/150), so the adult-use inference in warnings has a direct source. Inference text kept."
     ]
    }
@@ -45,7 +45,7 @@
      "Pregnancy (same use): MSF Tuberculosis guideline 16.3.2 - 3HR 'can be used regardless of HIV status in children, adolescents and adults, including pregnant or breastfeeding women' - agrees with WHO-PQ/WHO and differs from Canada 2022 (isoniazid-based regimens avoided until 3 months postpartum). All kept (drafter round 17)."
     ],
     "field_notes": [
-     "Drafter round 17 2026-12-24: MSF Tuberculosis guideline Table 16.2 row '30 to 34.9' | '−' | '3 tab' for HR 75/150 AGREES with the live WHO-PQ count (3 tablets once daily for 3 months; MSF 'once daily for 3 months'). MSF is a new publisher for this entry, so the tablet count now has two agreeing Tier 1 publishers (WHO-PQ, MSF), both opened. Candidate for Verified - status NOT changed here (append-only round); lead/vetters decide whether any other critical fact still rests on one publisher. Band edges: MSF prints '30 to 34.9' (one decimal), WHO-PQ '30 to less than 35 kg'; the live band (30 to under 35 kg) holds both.",
+     "Drafter round 17 2026-12-24: MSF Tuberculosis guideline Table 16.2 row '30 to 34.9' | '−' | '3 tab' for HR 75/150 AGREES with the live WHO-PQ count (3 tablets once daily for 3 months; MSF 'once daily for 3 months'). MSF is a different publisher from WHO-PQ but is NOT independent of WHO-PQ for these tablet counts (lead ruling 2026-12-24, overturnable by owner; vetter A F4): MSF's 3HR section is titled 'WHO-approved treatment regimens' and cites WHO 2024, so MSF restates WHO dosing. The agreement is recorded, but it does not count as two independent sources: NOT a candidate for Verified; status stays Provisional. Band edges: MSF prints '30 to 34.9' (one decimal), WHO-PQ '30 to less than 35 kg'; the live band (30 to under 35 kg) holds both.",
      "Drafter round 17: adult use is now PRINTED by MSF ('in children, adolescents and adults'; Table 16.2 bands from 25 kg up use HR 75/150), so the adult-use inference in warnings has a direct source. Inference text kept."
     ]
    }
@@ -69,7 +69,7 @@
      "Pregnancy (same use): MSF Tuberculosis guideline 16.3.2 - 3HR 'can be used regardless of HIV status in children, adolescents and adults, including pregnant or breastfeeding women' - agrees with WHO-PQ/WHO and differs from Canada 2022 (isoniazid-based regimens avoided until 3 months postpartum). All kept (drafter round 17)."
     ],
     "field_notes": [
-     "Drafter round 17 2026-12-24: MSF Tuberculosis guideline Table 16.2 row '≥ 35' | '−' | '4 tab' for HR 75/150 AGREES with the live WHO-PQ count (4 tablets once daily for 3 months; MSF 'once daily for 3 months'). MSF is a new publisher for this entry, so the tablet count now has two agreeing Tier 1 publishers (WHO-PQ, MSF), both opened. Candidate for Verified - status NOT changed here (append-only round); lead/vetters decide whether any other critical fact still rests on one publisher. Band edges: MSF prints '≥ 35' with no upper weight; this entry's band (35 to under 65 kg) lies inside it.",
+     "Drafter round 17 2026-12-24: MSF Tuberculosis guideline Table 16.2 row '≥ 35' | '−' | '4 tab' for HR 75/150 AGREES with the live WHO-PQ count (4 tablets once daily for 3 months; MSF 'once daily for 3 months'). MSF is a different publisher from WHO-PQ but is NOT independent of WHO-PQ for these tablet counts (lead ruling 2026-12-24, overturnable by owner; vetter A F4): MSF's 3HR section is titled 'WHO-approved treatment regimens' and cites WHO 2024, so MSF restates WHO dosing. The agreement is recorded, but it does not count as two independent sources: NOT a candidate for Verified; status stays Provisional. Band edges: MSF prints '≥ 35' with no upper weight; this entry's band (35 to under 65 kg) lies inside it.",
      "Drafter round 17: adult use is now PRINTED by MSF ('in children, adolescents and adults'; Table 16.2 bands from 25 kg up use HR 75/150), so the adult-use inference in warnings has a direct source. Inference text kept."
     ]
    }
@@ -127,7 +127,7 @@
    "append": {
     "sources": [
      {
-      "source": "World Health Organization, interim 'Dosing instructions for the use of currently available fixed-dose combination TB medicines for children' (September 2009), Document 1, 'Introduction'. Copy hosted on stoptb.org (Stop TB Partnership), credited to WHO under the owner's document-library rule (2026-12-24). Read by drafter round 17 in 3 fetches",
+      "source": "World Health Organization, interim 'Dosing instructions for the use of currently available fixed-dose combination TB medicines for children' (September 2009), Document 1, 'Introduction'. Copy hosted on stoptb.org (Stop TB Partnership), credited to WHO under the owner's document-library rule (2026-12-24). Read by drafter round 17 in 3 fetches Vetter A round 17: no publisher/author named on the pages read; credit to WHO rests on 'the WHO recommendations for these medicines have been revised to be as follows'. Vetter B round 17: publisher WHO (Global Tuberculosis Programme, Global Drug Facility and Department of Essential Medicines and Pharmaceutical Policies) per the stoptb.org/node/15449 landing page (fetch-tool paraphrase); no author line in the PDF itself. The range was read in both forms, '(10 to 15 mg/kg/d)' (drafter re-read) and '(10 to 15 mg/kg/day)' (drafter first read, vetters A and B): same numbers. (merger round 17, 2026-12-24)",
       "url": "https://www.stoptb.org/sites/default/files/2024-10/Interim%20Paediatric%20FDCs%20dosing%20instructions_Sept%202009.pdf",
       "quote": "'the WHO recommendations for these medicines have been revised to be as follows' ... 'isoniazid: 10 mg/kg/d (10 to 15 mg/kg/d)' (a targeted re-read gave '(10 to 15 mg/kg/d)'; one earlier read gave '(10 to 15 mg/kg/day)' - same numbers); 'rifampicin: 15 mg/kg/d (10 to 20 mg/kg/day)'; 'pyrazinamide: 35 mg/kg/d (30 to 40 mg/kg/day)'. Maximum daily isoniazid dose in mg: none printed (asked directly). Children over 30 kg 'should be treated according to the current adult treatment guidelines.' Use: treatment - 'ALL children being treated for TB should be weighed at least once every month.' [fetch-tool output: the drafter asked for exact cell strings / exact short quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
       "tier": 1,
@@ -161,7 +161,7 @@
      "WHO 2009 (alternative) prints no maximum daily dose. MSF/PIH: maximum 300 mg daily (main dose) - the only printed maximum in this entry. (drafter round 17, 2026-12-24)"
     ],
     "field_notes": [
-     "Drafter round 17 2026-12-24: WHO 2009 interim child dosing read in 3 fetches on stoptb.org (WHO document; document-library owner rule 2026-12-24). WHO is a publisher independent of MSF; the range disagrees on its lower bound, and the 300 mg maximum is still single-publisher (MSF) -> status stays Provisional.",
+     "Drafter round 17 2026-12-24: WHO 2009 interim child dosing read in 3 fetches on stoptb.org (WHO document; document-library owner rule 2026-12-24). the recommendations are WHO's (as presented in the document), independent of MSF; the range disagrees on its lower bound, and the 300 mg maximum is still single-publisher (MSF) -> status stays Provisional.",
      "Drafter round 17 choice: the WHO 2009 alternative is text only (dose_mg_per_kg null). Reason: WHO 2009 prints no maximum, so a computed alternative would show mg amounts above the MSF 300 mg maximum for heavier children with nothing beside it to cap them. Lead may switch it to dose_mg_per_kg [10, 15] if the owner wants it computed. Not a number choice - a design of experiment would not help."
     ]
    }
@@ -215,7 +215,10 @@
     "Breastfeeding: 'breast-feeding should not be discouraged' (TB068, TB085 4.6); isoniazid and rifampicin pass into breast milk 'in low concentrations' (TB068); infants monitored for vitamin B6 deficiency and 'pyridoxine supplementation should be given to both the mother and infant' (TB085). Both sheets 4.6: 'Concentrations in breast milk are too low to be relied upon for adequate tuberculosis prophylaxis or therapy for nursing infants' (a breastfed infant is not protected through the milk); TB068: 'Rifampicin may result in discoloration of the milk.' (vetter A round 16). Canadian TB Standards: isoniazid and rifampin pass into milk in small amounts, well below infant doses, unlikely to pose a substantial risk (paraphrase). [copied from live hr_fdc_tb_prevention_3hr_25to29kg (same medicines, same use); the WHO-PQ quotes are from the HR 75/150 tablet sheets for 25 kg and over - drafter round 17]",
     "Other rifampicin interactions: CDC 'Potential drug interactions with rifampin' is a consideration; the full interaction table (WHO-PQ 4.5) was not read this round beyond contraceptives (GAP). Live entry artemether-lumefantrine lists rifampicin as a contraindication (MA091). Canadian TB Standards: rifamycins lower levels of antihypertensives, anticoagulants, antifungals, methadone, some immunosuppressants, hormonal contraceptives, antiretrovirals (paraphrase). [copied from live hr_fdc_tb_prevention_3hr_25to29kg (same medicines, same use); the WHO-PQ quotes are from the HR 75/150 tablet sheets for 25 kg and over - drafter round 17]",
     "MSF Tuberculosis guideline 16.3.2: 3HR 'can be used regardless of HIV status in children, adolescents and adults, including pregnant or breastfeeding women'; 'People who are at risk of peripheral neuropathy should receive pyridoxine (vitamin B6)' for the whole treatment (MSF Appendix 17 doses not read; live entry pyridoxine_isoniazid_prevention). (drafter round 17, 2026-12-24)",
-    "Under 25 kg use the HR 50/75 DISPERSIBLE tablet (MSF Table 16.2 'HR 50/75 mg disp. tablet'); from 25 kg the HR 75/150 tablet (entries hr_fdc_tb_prevention_3hr_25to29kg and up). (drafter round 17, 2026-12-24)"
+    "Under 25 kg use the HR 50/75 DISPERSIBLE tablet (MSF Table 16.2 'HR 50/75 mg disp. tablet'); from 25 kg the HR 75/150 tablet (entries hr_fdc_tb_prevention_3hr_25to29kg and up). (drafter round 17, 2026-12-24)",
+    "Make the 10 ml solution ONLY from HR 50/75 dispersible tablets (MSF Table 16.2 column 'HR 50/75 mg disp. tablet', footnote (a)). Inference (vetter B round 17), resting on the printed 5 mg isoniazid / 7.5 mg rifampicin per ml and the printed tablet strengths: HR 75/150 tablets would not give the printed per-ml content, so 2 ml/kg would not give the printed dose. If no HR 50/75 tablet is available, this entry has no dose - get help.",
+    "This dose IS weight-based: 2 ml of the solution per kg of body weight (MSF footnote (a): 'i.e. 2 ml/kg'; example 'for a neonate weighing 2.5 kg, administer 5 ml'). The calculator's 'Fixed dose (not weight-based)' label does not apply to the volume. (vetter A round 17) The calculator returns this as text only: the AI must multiply 2 ml × the child's weight in kg to get the volume, given once a day (MSF footnote (a); vetter B F4).",
+    "GAP: how long the made-up solution keeps, and whether leftover is discarded - MSF prints nothing on this (MSF 16.3.2 re-opened by vetter B round 17). Do not guess. (merger round 17, 2026-12-24)"
    ],
    "seek_help": [
     "Possible active TB - do not start prevention; get help (active TB needs the treatment regimen). WHO TPT handbook section 3: 'exclusion of TB disease before initiating TPT is a critical step'; TPT given to a person with TB disease 'can delay resolution of disease and lead to emergence of drug resistance'. Symptom screens, each for its group: adults and adolescents with HIV aged 10 and over 'any one of cough, fever, night sweats or weight loss'; child close contacts under 15 'any one of cough, fever or poor weight gain'; children with HIV under 10 'cough, fever, weight loss or lack of weight gain and reduced playfulness'; infants and children with HIV 'any one of current cough, fever, poor weight gain or close contact with someone with TB'. [copied from live hr_fdc_tb_prevention_3hr_25to29kg (same medicines, same use); the WHO-PQ quotes are from the HR 75/150 tablet sheets for 25 kg and over - drafter round 17]",
@@ -315,7 +318,7 @@
    "status": "Provisional",
    "alternative_doses": [
     {
-     "label": "CDC/NTCA 2020 and Canadian TB Standards 2022 (adults): 3HR mg/kg doses (separate drugs)",
+     "label": "CDC/NTCA 2020 (adults and children) and Canadian TB Standards 2022 (adults): 3HR mg/kg doses (separate drugs)",
      "when": "3HR for latent TB infection, CDC U.S. guidance; adults and children (ages not defined)",
      "dose_mg_per_kg": null,
      "frequency": "once daily",
@@ -337,8 +340,10 @@
     "Drafter round 17 2026-12-24: MSF Tuberculosis guideline Table 16.2 read in 4 fetches; row '< 4' | '2 ml per kg' | '−' identical in the 3 reads that asked for the table. Single publisher -> Provisional. Band edges as printed with one decimal (calculator: min inclusive, max exclusive), as on the live hrz_fdc_tb_child_* entries; no drafter number choice, a design of experiment would not help.",
     "No age limits printed (weight only); min/max age null as on the live child TB entries. Same confirm gate as the adult 3HR entries (keywords, requires_any_word, excluded_if_any_word, negation guard); only the question's last sentence names the child treatment entries. avoid_in_pregnancy true, copied from the adult 3HR entries (Canada 2022 caution; MSF itself allows pregnancy).",
     "Warnings, contraindications, seek_help and their sources are copied from live hr_fdc_tb_prevention_3hr_25to29kg (same medicines, same use), each marked as copied; only MSF supports the child count. The 'UNDER 25 kg' seek_help line was not copied (it is about the adult tablet). Name and alternative_names copied from the adult 3HR entries, so 'HR fixed-dose combination' + a prevention indication reaches these bands by weight.",
-    "newborn_ok TRUE (drafter choice, differs from the live child TB treatment entries, which refuse newborns as a writer choice): MSF prints this band for 'neonates and infants weighing < 4 kg' with a neonate example; with newborn_ok false the entry could not reach the neonates it is printed for. Lead/vetters decide.",
-    "No lower weight printed for '< 4' (min_weight_kg null). GAP: the number of HR 50/75 tablets dispersed in the 10 ml is not printed (asked directly); no tablet count is written here (no number not read). The 5 mg isoniazid + 7.5 mg rifampicin per ml concentration and 2 ml/kg are printed."
+    "newborn_ok TRUE (drafter choice, differs from the live child TB treatment entries, which refuse newborns as a writer choice): MSF prints this band for 'neonates and infants weighing < 4 kg' with a neonate example; with newborn_ok false the entry could not reach the neonates it is printed for. Lead/vetters decide. Vetters A and B approved newborn_ok true on this entry; kept (lead ruling 2026-12-24, overturnable by owner).",
+    "No lower weight printed for '< 4' (min_weight_kg null). GAP: the number of HR 50/75 tablets dispersed in the 10 ml is not printed (asked directly); no tablet count is written here (no number not read). The 5 mg isoniazid + 7.5 mg rifampicin per ml concentration and 2 ml/kg are printed.",
+    "CDC alternative label edited from the live copy by vetter A round 17: its text includes the CDC child row; Canada figures are adult-only. Applied on the 5 new entries only (live 3HR entries are append-only). (merger round 17, 2026-12-24)",
+    "Tablets per 10 ml: the GAP is kept as drafted (lead ruling 2026-12-24, overturnable by owner; vetter A F6 / vetter B F2). An owner question is pending on whether labelled arithmetic from the printed numbers may be shown; until then no tablet count is written and no dose is added by inference. (merger round 17, 2026-12-24)"
    ],
    "id": "hr_fdc_tb_prevention_3hr_child_under4kg",
    "name": "HR fixed-dose combination",
@@ -391,7 +396,7 @@
    "max_age_years": null,
    "min_weight_kg": 4,
    "max_weight_kg": 8,
-   "newborn_ok": false,
+   "newborn_ok": true,
    "adult_dose_mg": null,
    "adult_dose": null,
    "fixed_dose": "Child 4 to under 8 kg: 1 dispersible tablet of isoniazid 50 mg/rifampicin 75 mg (HR 50/75) once daily for 3 months (MSF Tuberculosis guideline Table 16.2 row '4 to 7.9' | '1 tab' | '−').",
@@ -423,7 +428,8 @@
     "Breastfeeding: 'breast-feeding should not be discouraged' (TB068, TB085 4.6); isoniazid and rifampicin pass into breast milk 'in low concentrations' (TB068); infants monitored for vitamin B6 deficiency and 'pyridoxine supplementation should be given to both the mother and infant' (TB085). Both sheets 4.6: 'Concentrations in breast milk are too low to be relied upon for adequate tuberculosis prophylaxis or therapy for nursing infants' (a breastfed infant is not protected through the milk); TB068: 'Rifampicin may result in discoloration of the milk.' (vetter A round 16). Canadian TB Standards: isoniazid and rifampin pass into milk in small amounts, well below infant doses, unlikely to pose a substantial risk (paraphrase). [copied from live hr_fdc_tb_prevention_3hr_25to29kg (same medicines, same use); the WHO-PQ quotes are from the HR 75/150 tablet sheets for 25 kg and over - drafter round 17]",
     "Other rifampicin interactions: CDC 'Potential drug interactions with rifampin' is a consideration; the full interaction table (WHO-PQ 4.5) was not read this round beyond contraceptives (GAP). Live entry artemether-lumefantrine lists rifampicin as a contraindication (MA091). Canadian TB Standards: rifamycins lower levels of antihypertensives, anticoagulants, antifungals, methadone, some immunosuppressants, hormonal contraceptives, antiretrovirals (paraphrase). [copied from live hr_fdc_tb_prevention_3hr_25to29kg (same medicines, same use); the WHO-PQ quotes are from the HR 75/150 tablet sheets for 25 kg and over - drafter round 17]",
     "MSF Tuberculosis guideline 16.3.2: 3HR 'can be used regardless of HIV status in children, adolescents and adults, including pregnant or breastfeeding women'; 'People who are at risk of peripheral neuropathy should receive pyridoxine (vitamin B6)' for the whole treatment (MSF Appendix 17 doses not read; live entry pyridoxine_isoniazid_prevention). (drafter round 17, 2026-12-24)",
-    "Under 25 kg use the HR 50/75 DISPERSIBLE tablet (MSF Table 16.2 'HR 50/75 mg disp. tablet'); from 25 kg the HR 75/150 tablet (entries hr_fdc_tb_prevention_3hr_25to29kg and up). (drafter round 17, 2026-12-24)"
+    "Under 25 kg use the HR 50/75 DISPERSIBLE tablet (MSF Table 16.2 'HR 50/75 mg disp. tablet'); from 25 kg the HR 75/150 tablet (entries hr_fdc_tb_prevention_3hr_25to29kg and up). (drafter round 17, 2026-12-24)",
+    "Newborns (under 1 month) weighing 4 kg to under 8 kg get this band's dose - inference (lead ruling 2026-12-24): MSF Table 16.2 bands are weight-only and its <4 kg row explicitly covers neonates; refusing a 4.0 kg newborn while dosing a 3.9 kg one is inconsistent. Under 4 kg use entry hr_fdc_tb_prevention_3hr_child_under4kg (2 ml/kg of the solution). (merger round 17, 2026-12-24)"
    ],
    "seek_help": [
     "Possible active TB - do not start prevention; get help (active TB needs the treatment regimen). WHO TPT handbook section 3: 'exclusion of TB disease before initiating TPT is a critical step'; TPT given to a person with TB disease 'can delay resolution of disease and lead to emergence of drug resistance'. Symptom screens, each for its group: adults and adolescents with HIV aged 10 and over 'any one of cough, fever, night sweats or weight loss'; child close contacts under 15 'any one of cough, fever or poor weight gain'; children with HIV under 10 'cough, fever, weight loss or lack of weight gain and reduced playfulness'; infants and children with HIV 'any one of current cough, fever, poor weight gain or close contact with someone with TB'. [copied from live hr_fdc_tb_prevention_3hr_25to29kg (same medicines, same use); the WHO-PQ quotes are from the HR 75/150 tablet sheets for 25 kg and over - drafter round 17]",
@@ -522,7 +528,7 @@
    "status": "Provisional",
    "alternative_doses": [
     {
-     "label": "CDC/NTCA 2020 and Canadian TB Standards 2022 (adults): 3HR mg/kg doses (separate drugs)",
+     "label": "CDC/NTCA 2020 (adults and children) and Canadian TB Standards 2022 (adults): 3HR mg/kg doses (separate drugs)",
      "when": "3HR for latent TB infection, CDC U.S. guidance; adults and children (ages not defined)",
      "dose_mg_per_kg": null,
      "frequency": "once daily",
@@ -544,7 +550,8 @@
     "Drafter round 17 2026-12-24: MSF Tuberculosis guideline Table 16.2 read in 4 fetches; row '4 to 7.9' | '1 tab' | '−' identical in the 3 reads that asked for the table. Single publisher -> Provisional. Band edges as printed with one decimal (calculator: min inclusive, max exclusive), as on the live hrz_fdc_tb_child_* entries; no drafter number choice, a design of experiment would not help.",
     "No age limits printed (weight only); min/max age null as on the live child TB entries. Same confirm gate as the adult 3HR entries (keywords, requires_any_word, excluded_if_any_word, negation guard); only the question's last sentence names the child treatment entries. avoid_in_pregnancy true, copied from the adult 3HR entries (Canada 2022 caution; MSF itself allows pregnancy).",
     "Warnings, contraindications, seek_help and their sources are copied from live hr_fdc_tb_prevention_3hr_25to29kg (same medicines, same use), each marked as copied; only MSF supports the child count. The 'UNDER 25 kg' seek_help line was not copied (it is about the adult tablet). Name and alternative_names copied from the adult 3HR entries, so 'HR fixed-dose combination' + a prevention indication reaches these bands by weight.",
-    "newborn_ok false, as on the live hrz_fdc_tb_child_* entries (writer choice there; MSF prints weight only). Different use, same count: live TREATMENT entry hrz_fdc_tb_child_4to7_9kg prints the same HR 50/75 count for this band (Trials 2018, WHO-based); prevention and treatment are different uses and are not merged."
+    "newborn_ok TRUE - inference (lead ruling 2026-12-24): MSF Table 16.2 bands are weight-only and its <4 kg row explicitly covers neonates; refusing a 4.0 kg newborn while dosing a 3.9 kg one is inconsistent. Vetter A F1 / vetter B F3: no row other than '< 4' mentions neonates or an age limit (vetter A fetch of node/1183), so a neonate weighing 4 kg or more is in the '4 to 7.9' row. Overturnable by owner. Differs from the live hrz_fdc_tb_child_* TREATMENT entries (newborn_ok false, writer choice there, different use). Different use, same count: live TREATMENT entry hrz_fdc_tb_child_4to7_9kg prints the same HR 50/75 count for this band (Trials 2018, WHO-based); prevention and treatment are not merged. Larger child bands (8 kg and up) keep newborn_ok false as drafted. (merger round 17, 2026-12-24)",
+    "CDC alternative label edited from the live copy by vetter A round 17: its text includes the CDC child row; Canada figures are adult-only. Applied on the 5 new entries only (live 3HR entries are append-only). (merger round 17, 2026-12-24)"
    ],
    "id": "hr_fdc_tb_prevention_3hr_child_4to7_9kg",
    "name": "HR fixed-dose combination",
@@ -728,7 +735,7 @@
    "status": "Provisional",
    "alternative_doses": [
     {
-     "label": "CDC/NTCA 2020 and Canadian TB Standards 2022 (adults): 3HR mg/kg doses (separate drugs)",
+     "label": "CDC/NTCA 2020 (adults and children) and Canadian TB Standards 2022 (adults): 3HR mg/kg doses (separate drugs)",
      "when": "3HR for latent TB infection, CDC U.S. guidance; adults and children (ages not defined)",
      "dose_mg_per_kg": null,
      "frequency": "once daily",
@@ -750,7 +757,8 @@
     "Drafter round 17 2026-12-24: MSF Tuberculosis guideline Table 16.2 read in 4 fetches; row '8 to 11.9' | '2 tab' | '−' identical in the 3 reads that asked for the table. Single publisher -> Provisional. Band edges as printed with one decimal (calculator: min inclusive, max exclusive), as on the live hrz_fdc_tb_child_* entries; no drafter number choice, a design of experiment would not help.",
     "No age limits printed (weight only); min/max age null as on the live child TB entries. Same confirm gate as the adult 3HR entries (keywords, requires_any_word, excluded_if_any_word, negation guard); only the question's last sentence names the child treatment entries. avoid_in_pregnancy true, copied from the adult 3HR entries (Canada 2022 caution; MSF itself allows pregnancy).",
     "Warnings, contraindications, seek_help and their sources are copied from live hr_fdc_tb_prevention_3hr_25to29kg (same medicines, same use), each marked as copied; only MSF supports the child count. The 'UNDER 25 kg' seek_help line was not copied (it is about the adult tablet). Name and alternative_names copied from the adult 3HR entries, so 'HR fixed-dose combination' + a prevention indication reaches these bands by weight.",
-    "newborn_ok false, as on the live hrz_fdc_tb_child_* entries (writer choice there; MSF prints weight only). Different use, same count: live TREATMENT entry hrz_fdc_tb_child_8to11_9kg prints the same HR 50/75 count for this band (Trials 2018, WHO-based); prevention and treatment are different uses and are not merged."
+    "newborn_ok false, as on the live hrz_fdc_tb_child_* entries (writer choice there; MSF prints weight only). Different use, same count: live TREATMENT entry hrz_fdc_tb_child_8to11_9kg prints the same HR 50/75 count for this band (Trials 2018, WHO-based); prevention and treatment are different uses and are not merged.",
+    "CDC alternative label edited from the live copy by vetter A round 17: its text includes the CDC child row; Canada figures are adult-only. Applied on the 5 new entries only (live 3HR entries are append-only). (merger round 17, 2026-12-24)"
    ],
    "id": "hr_fdc_tb_prevention_3hr_child_8to11_9kg",
    "name": "HR fixed-dose combination",
@@ -934,7 +942,7 @@
    "status": "Provisional",
    "alternative_doses": [
     {
-     "label": "CDC/NTCA 2020 and Canadian TB Standards 2022 (adults): 3HR mg/kg doses (separate drugs)",
+     "label": "CDC/NTCA 2020 (adults and children) and Canadian TB Standards 2022 (adults): 3HR mg/kg doses (separate drugs)",
      "when": "3HR for latent TB infection, CDC U.S. guidance; adults and children (ages not defined)",
      "dose_mg_per_kg": null,
      "frequency": "once daily",
@@ -956,7 +964,8 @@
     "Drafter round 17 2026-12-24: MSF Tuberculosis guideline Table 16.2 read in 4 fetches; row '12 to 15.9' | '3 tab' | '−' identical in the 3 reads that asked for the table. Single publisher -> Provisional. Band edges as printed with one decimal (calculator: min inclusive, max exclusive), as on the live hrz_fdc_tb_child_* entries; no drafter number choice, a design of experiment would not help.",
     "No age limits printed (weight only); min/max age null as on the live child TB entries. Same confirm gate as the adult 3HR entries (keywords, requires_any_word, excluded_if_any_word, negation guard); only the question's last sentence names the child treatment entries. avoid_in_pregnancy true, copied from the adult 3HR entries (Canada 2022 caution; MSF itself allows pregnancy).",
     "Warnings, contraindications, seek_help and their sources are copied from live hr_fdc_tb_prevention_3hr_25to29kg (same medicines, same use), each marked as copied; only MSF supports the child count. The 'UNDER 25 kg' seek_help line was not copied (it is about the adult tablet). Name and alternative_names copied from the adult 3HR entries, so 'HR fixed-dose combination' + a prevention indication reaches these bands by weight.",
-    "newborn_ok false, as on the live hrz_fdc_tb_child_* entries (writer choice there; MSF prints weight only). Different use, same count: live TREATMENT entry hrz_fdc_tb_child_12to15_9kg prints the same HR 50/75 count for this band (Trials 2018, WHO-based); prevention and treatment are different uses and are not merged."
+    "newborn_ok false, as on the live hrz_fdc_tb_child_* entries (writer choice there; MSF prints weight only). Different use, same count: live TREATMENT entry hrz_fdc_tb_child_12to15_9kg prints the same HR 50/75 count for this band (Trials 2018, WHO-based); prevention and treatment are different uses and are not merged.",
+    "CDC alternative label edited from the live copy by vetter A round 17: its text includes the CDC child row; Canada figures are adult-only. Applied on the 5 new entries only (live 3HR entries are append-only). (merger round 17, 2026-12-24)"
    ],
    "id": "hr_fdc_tb_prevention_3hr_child_12to15_9kg",
    "name": "HR fixed-dose combination",
@@ -1140,7 +1149,7 @@
    "status": "Provisional",
    "alternative_doses": [
     {
-     "label": "CDC/NTCA 2020 and Canadian TB Standards 2022 (adults): 3HR mg/kg doses (separate drugs)",
+     "label": "CDC/NTCA 2020 (adults and children) and Canadian TB Standards 2022 (adults): 3HR mg/kg doses (separate drugs)",
      "when": "3HR for latent TB infection, CDC U.S. guidance; adults and children (ages not defined)",
      "dose_mg_per_kg": null,
      "frequency": "once daily",
@@ -1162,7 +1171,8 @@
     "Drafter round 17 2026-12-24: MSF Tuberculosis guideline Table 16.2 read in 4 fetches; row '16 to 24.9' | '4 tab' | '−' identical in the 3 reads that asked for the table. Single publisher -> Provisional. Band edges as printed with one decimal (calculator: min inclusive, max exclusive), as on the live hrz_fdc_tb_child_* entries; no drafter number choice, a design of experiment would not help.",
     "No age limits printed (weight only); min/max age null as on the live child TB entries. Same confirm gate as the adult 3HR entries (keywords, requires_any_word, excluded_if_any_word, negation guard); only the question's last sentence names the child treatment entries. avoid_in_pregnancy true, copied from the adult 3HR entries (Canada 2022 caution; MSF itself allows pregnancy).",
     "Warnings, contraindications, seek_help and their sources are copied from live hr_fdc_tb_prevention_3hr_25to29kg (same medicines, same use), each marked as copied; only MSF supports the child count. The 'UNDER 25 kg' seek_help line was not copied (it is about the adult tablet). Name and alternative_names copied from the adult 3HR entries, so 'HR fixed-dose combination' + a prevention indication reaches these bands by weight.",
-    "newborn_ok false, as on the live hrz_fdc_tb_child_* entries (writer choice there; MSF prints weight only). Different use, same count: live TREATMENT entry hrz_fdc_tb_child_16to24_9kg prints the same HR 50/75 count for this band (Trials 2018, WHO-based); prevention and treatment are different uses and are not merged."
+    "newborn_ok false, as on the live hrz_fdc_tb_child_* entries (writer choice there; MSF prints weight only). Different use, same count: live TREATMENT entry hrz_fdc_tb_child_16to24_9kg prints the same HR 50/75 count for this band (Trials 2018, WHO-based); prevention and treatment are different uses and are not merged.",
+    "CDC alternative label edited from the live copy by vetter A round 17: its text includes the CDC child row; Canada figures are adult-only. Applied on the 5 new entries only (live 3HR entries are append-only). (merger round 17, 2026-12-24)"
    ],
    "id": "hr_fdc_tb_prevention_3hr_child_16to24_9kg",
    "name": "HR fixed-dose combination",
