@@ -102,3 +102,8 @@
 - Running: R18 first vet b H748-H754 (waiting on owner permission), writer G4 H762-H768 (resumed), writer G5 H769-H775, re-pass (H715 NIOSH, H601 lye carry, H669 H666 H668 H656 H670 H651).
 - Next: second vet of H748 H749 H753 (+H750) after first vet b; R18 writers H776-H782 (care: H776 unarmed self-defense, H778 reloading process/safety NO load data, H781 requests to die = palliative/communication/law, no methods) and H783-H788; first vets of G4/G5.
 - Medicine round 11 candidates also: antimalarial (H695).
+
+## State 2026-12-23 ~23:45 (lead, check-in)
+- R18 all 48 written (H741-H788). First vets done for all groups except b (H748-H754: stuck on owner permission prompt, resumed twice). Second vets done: E, F, h, i (H762 H764 H768). Running: j (H771 H774 H775), k (H785 H786 H787), l (H781 H778 H776 H779), re-pass 2 (H697 H780 H776 H670 H651 H784).
+- Next: second vet of H748 H749 H753 (+H750) once first vet b finishes; medicine round 11 (antimalarial, altitude meds, list in earlier entries); Tier 1/2 milling source (H669), rice source (H656), lens grinding (H771).
+- New owner ASKs: faith preference (H783, H785); holidays kept (H784). EXCLUDED_TOPICS reloading row now points to H778.
