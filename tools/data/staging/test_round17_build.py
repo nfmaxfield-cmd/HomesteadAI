@@ -1,3 +1,4 @@
+# round 19 merge (2026-12-24): drug_dose calls on the live module name weight_unit='kg' (round19_migrate_tests.py)
 """Tests for round17_build (drafter round 17, 2026-12-24). Pattern follows test_round14_build.py.
 
 Run:  cd tools/data/staging && python3 -m pytest -q test_round17_build.py
@@ -120,7 +121,7 @@ def _calc(tmp, calls):
         json.dump(tmp, open(os.path.join(d, "drug_doses.json"), "w"), ensure_ascii=False)
         code = ("import json,sys; sys.path.insert(0, %r)\nfrom homestead_tools.calc_safety import drug_dose\n"
                 "out=[]\nfor m,a,w,i,p in json.loads(sys.argv[1]):\n"
-                "    r = drug_dose(m, a, w, indication=i, pregnant=p)\n"
+                "    r = drug_dose(m, a, w, indication=i, pregnant=p, weight_unit='kg')\n"
                 "    out.append({'id': r.get('id'), 'error': r.get('error'), 'confirm': bool(r.get('confirm')),"
                 " 'choose': [c['use'] for c in r.get('choose') or []]})\n"
                 "print(json.dumps(out))\n") % TOOLS

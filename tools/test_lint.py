@@ -103,6 +103,20 @@ class TestLint(Base):
         self.assertEqual(sorted(r[3] for r in rows), ["tool_dose_no_id", "tool_dose_unknown_id"])
         self.assertIn("madeup_drug", [r[5] for r in rows if r[3] == "tool_dose_unknown_id"][0])
 
+    def test_tool_dose_weight_unit(self):
+        # round 19 merge: a TOOL drug_dose call text without weight_unit is an error
+        p = os.path.join(self.root, "cards", "batchR1", "H005.md")
+        with open(p, "w") as fh:
+            fh.write("\n".join([
+                "CARD | H005 | Unit card | status Provisional",
+                'TOOL | drug_dose | paracetamol (id: paracetamol_oral_child) | call drug_dose("paracetamol", age, weight, indication="paracetamol_oral_child") | x',
+                'TOOL | drug_dose | paracetamol (id: paracetamol_oral_child) | call drug_dose("paracetamol", age, weight, weight_unit=unit, indication="paracetamol_oral_child") | x',
+                'TOOL | drug_dose | paracetamol (id: paracetamol_oral_child) | call drug_dose("paracetamol", age, weight) | x',
+            ]) + "\n")
+        rows = [r for r in self.issues() if r[0] == "H005" and r[3] == "tool_dose_no_weight_unit"]
+        self.assertEqual(sorted(r[2] for r in rows), [2, 4])
+        self.assertTrue(all(r[4] == "error" for r in rows))
+
     def test_possible_dose(self):
         lines = [r[2] for r in self.issues() if r[3] == "possible_dose"]
         self.assertEqual(lines, [7])   # veterinary line exempt

@@ -1,3 +1,4 @@
+# round 19 merge (2026-12-24): drug_dose calls on the live module name weight_unit='kg' (round19_migrate_tests.py)
 """Round 20a medicine DRAFTER build script (2026-12-24). STAGING ONLY - NOT merged, NOT vetted.
 
 Brief: the "2026-12-24 dose items moved off cards" items in tools/data/MEDICINE_NEEDS.md for cards H472 (sexual
@@ -594,7 +595,7 @@ def calc_run(tmp):
         json.dump(tmp, open(os.path.join(d, "drug_doses.json"), "w"), ensure_ascii=False)
         code = ("import json,sys; sys.path.insert(0, %r)\nfrom homestead_tools.calc_safety import drug_dose\n"
                 "for m,a,w,i,p in json.loads(sys.argv[1]):\n"
-                "    r = drug_dose(m, a, w, indication=i, pregnant=p)\n"
+                "    r = drug_dose(m, a, w, indication=i, pregnant=p, weight_unit='kg')\n"
                 "    keep = {k: r.get(k) for k in ('id','error','fixed_dose','dose_text','main_dose_withheld','pregnancy_warning') if r.get(k) is not None}\n"
                 "    if r.get('confirm'): keep['confirm'] = [c['id'] for c in r['confirm']]\n"
                 "    if r.get('choose'): keep['choose'] = [c['use'][:60] for c in r['choose']]\n"

@@ -10,7 +10,10 @@ Each call is run in several modes against the live reply:
   E  same person in grams:   weight=w*1000, weight_unit='g'    vs live(w*1000/1000) (exact) and live(w) (kind)
   F  known-miss grid: pounds number with 'lb'                  vs live(pounds number) (the round 18 miss)
 Every changed class must have an explanation below, or the script fails.
-Usage: cd tools && python3 data/staging/round19_calc_compare.py   (writes round19_calc_compare.txt next to it)"""
+Usage: cd tools && python3 data/staging/round19_calc_compare.py   (writes round19_calc_compare.txt next to it)
+Round 19 merge (2026-12-24): after the merge, "before" = the archive homestead_tools/calc_safety.before_19merge.py.
+New classes for the lead rulings: R3 (under-5 floor), R4 (lb number whose kg reading is in range: gated), and the
+O1 / O5 wording (small weights shown to 3 significant figures; no-dose replies do not say "so the dose is given")."""
 import importlib.util
 import json
 import os
@@ -50,6 +53,29 @@ def kind(r):
     if "error" in r:
         return "error:" + e[:40] + extra
     return "dose" + extra
+
+
+def norm_wc(wc):
+    """weight_check with the merge's wording-only changes undone (O1 small-number display, O5 rule wording)."""
+    if not isinstance(wc, dict):
+        return wc
+    wc = {k: v for k, v in wc.items() if k != "hint_arithmetic"}
+    if isinstance(wc.get("rule"), str):
+        wc["rule"] = wc["rule"].replace(" - check the units", ", so the dose is given - check the units").replace(
+            ", so the dose is given, so the dose is given", ", so the dose is given")
+    return wc
+
+
+def merge_rule(r):
+    """'R3' / 'R4' if the reply's weight check comes from a round 19 merge ruling, else None."""
+    wc = (r or {}).get("weight_check") or {}
+    rule = str(wc.get("rule", ""))
+    if "vetter A R4" in rule:
+        return "R4"
+    if rule.startswith("at or under one tenth of the lowest sourced value") or \
+            rule.startswith("at or under one tenth of the highest sourced value"):
+        return "R3"
+    return None
 
 
 def strip(r, keys=("weight_entered",)):
@@ -94,11 +120,44 @@ EXPLAIN = {
         "now for 30.62 kg. Adult paracetamol is a fixed dose (mg_high None in the rows below): the weight changes only "
         "the guard and the weight-limit checks."),
     ("C", "identical"): "Compatibility toggle ON: identical to live apart from the added 'weight_unit_note'.",
+    ("B", "merge R3 under-5 floor"): (
+        "Lead ruling A R3 / B R6 (vetter A's floor): under 5 y, a weight at or under one tenth of the WHO band (under "
+        "1 y: -3 SD / 10; 1-5 y: 3 SD / 10) can no longer be confirmed. Live gated these too, but let 'weight "
+        "confirmed' through (e.g. 0.5 y at 0.0035 kg got an HR dose). Inference, no new number. Same gate, now "
+        "not confirmable; with the confirm phrase the dose goes away."),
+    ("B", "same kind, wording (merge O1/O5)"): (
+        "As 'same kind, wording', plus the merge's wording-only weight_check changes: hint_arithmetic shows weights "
+        "under 0.01 kg to 3 significant figures (O1), and a no-dose reply's rule no longer says 'so the dose is "
+        "given' (O5). Same gate, confirmability and numbers."),
+    ("D", "merge R4 lb kg-reading gate"): (
+        "Lead ruling A R4 (the owner may overturn): an lb entry that the round 18 rule only warned about (over 5 y, "
+        "under the 5th percentile) is gated when the same number read as kg is inside the sourced range - a kg "
+        "number sent as 'lb' would get a dose for about 2.2 x too little. Confirmable: a real light person weighed in "
+        "lb needs one 'weight confirmed'. Overrides round 18 ruling 5 for lb entries only (toggle LB_KG_READING_GATE)."),
+    ("D", "merge R3 under-5 floor"): "As B / merge R3 (the converted kg is at or under the floor).",
+    ("D", "kind differs from real kg (merge R3)"): "The same calls as D / merge R3, counted against the live reply at the real kg.",
+    ("E", "kind differs from real kg (merge R3)"): "The same calls as E / merge R3, counted against the live reply at the real kg.",
+    ("D", "kind differs from real kg (merge R4)"): "The same calls as D / merge R4, counted against the live reply at the real kg.",
+    ("C", "merge R3 under-5 floor"): (
+        "Toggle ON restores the round 18 unit handling (a missing unit read as kg), not the round 18 guard: the "
+        "merge's under-5 floor (R3) applies as for kg. A safety rule, so it is not switched off by the unit toggle "
+        "(its own toggle is UNDER5_FLOOR)."),
+    ("C", "identical apart from merge O1/O5 wording"): (
+        "Toggle ON: identical to live plus 'weight_unit_note', apart from the merge's wording-only weight_check "
+        "changes (O1 small-number display, O5 no-dose rule wording)."),
+    ("E", "merge R3 under-5 floor"): "As B / merge R3 (the converted kg is at or under the floor).",
+    ("D", "same kind, wording (merge O1/O5)"): "As B / same kind, wording (merge O1/O5).",
+    ("E", "same kind, wording (merge O1/O5)"): "As B / same kind, wording (merge O1/O5).",
+    ("F", "miss caught, confirm needed (merge R4)"): (
+        "Known miss with weight_unit='lb' where the pounds number read as kg is inside the sourced range and the real "
+        "weight is under the 5th percentile (e.g. 14 y 42 kg = 92.6 lb): lead ruling A R4 asks for 'weight "
+        "confirmed' first; the converted kg is the real weight. Still no 2.2 x dose."),
 }
 
 
 def main():
-    old = load(os.path.join(TOOLS, "homestead_tools", "calc_safety.py"), "cs_live")
+    _arch = os.path.join(TOOLS, "homestead_tools", "calc_safety.before_19merge.py")
+    old = load(_arch if os.path.exists(_arch) else os.path.join(TOOLS, "homestead_tools", "calc_safety.py"), "cs_live")
     new = load(os.path.join(HERE, "round19_calc_safety.py"), "cs_r19")
     table = json.load(open(os.path.join(DATA, "drug_doses.json"), encoding="utf-8"))
     old.load_table = new.load_table = lambda path=None, _t=table: _t   # speed only: one parsed copy, read-only
@@ -165,11 +224,19 @@ def main():
         if J(ra) == J(rb):
             continue
         nB += 1
-        same = (set(ra) == set(rb) and J(strip(ra, WORDING)) == J(strip(rb, WORDING)) and kind(ra) == kind(rb)
-                and J(ra.get("weight_check")) == J(rb.get("weight_check")))
-        add("B", "same kind, wording" if same else "OTHER", kind(ra).split(":")[0], kind(rb).split(":")[0], c)
-        if not same:
+        base = (set(ra) == set(rb) and J(strip(ra, WORDING)) == J(strip(rb, WORDING)) and kind(ra) == kind(rb))
+        same = base and J(ra.get("weight_check")) == J(rb.get("weight_check"))
+        same_m = base and J(norm_wc(ra.get("weight_check"))) == J(norm_wc(rb.get("weight_check")))
+        if same:
+            cls = "same kind, wording"
+        elif same_m:
+            cls = "same kind, wording (merge O1/O5)"
+        elif merge_rule(rb) == "R3":
+            cls = "merge R3 under-5 floor"
+        else:
+            cls = "OTHER"
             bad_B.append(c)
+        add("B", cls, kind(ra).split(":")[0], kind(rb).split(":")[0], c)
     # ---- C: toggle
     new.ASSUME_KG_WHEN_UNIT_MISSING = True
     nC = 0
@@ -178,8 +245,17 @@ def main():
         if J(ra) == J(rb):
             continue
         nC += 1
-        add("C", "identical" if J(ra) == J(strip(rb, ("weight_unit_note",))) else "OTHER",
-            kind(ra).split(":")[0], kind(rb).split(":")[0], c)
+        rs = strip(rb, ("weight_unit_note",))
+        if J(ra) == J(rs):
+            cls = "identical"
+        elif (set(ra) == set(rs) and J(strip(ra, WORDING)) == J(strip(rs, WORDING)) and kind(ra) == kind(rs)
+              and J(norm_wc(ra.get("weight_check"))) == J(norm_wc(rs.get("weight_check")))):
+            cls = "identical apart from merge O1/O5 wording"
+        elif merge_rule(rs) == "R3":
+            cls = "merge R3 under-5 floor"
+        else:
+            cls = "OTHER"
+        add("C", cls, kind(ra).split(":")[0], kind(rb).split(":")[0], c)
     new.ASSUME_KG_WHEN_UNIT_MISSING = False
     # ---- D / E: same person in lb / g
     conv = {}
@@ -199,11 +275,20 @@ def main():
             except (TypeError, ValueError):
                 kgv = v
             ref_exact = run(old, (nm, a, kgv, i, p))
-            exact = (set(strip(rb)) == set(ref_exact)
-                     and J(strip(strip(rb), WORDING)) == J(strip(ref_exact, WORDING))
-                     and kind(strip(rb)) == kind(ref_exact)
-                     and J((ref_exact.get("weight_check") or {}).get("rule")) == J((rb.get("weight_check") or {}).get("rule")))
-            if not exact:
+            base = (set(strip(rb)) == set(ref_exact)
+                    and J(strip(strip(rb), WORDING)) == J(strip(ref_exact, WORDING))
+                    and kind(strip(rb)) == kind(ref_exact))
+            exact = base and J((ref_exact.get("weight_check") or {}).get("rule")) == J((rb.get("weight_check") or {}).get("rule"))
+            exact_m = base and J(norm_wc(ref_exact.get("weight_check") or {}).get("rule")) == \
+                J(norm_wc(rb.get("weight_check") or {}).get("rule"))
+            mr = merge_rule(rb)
+            if not exact and exact_m:
+                add(mode, "same kind, wording (merge O1/O5)", kind(ref_exact).split(":")[0], kind(rb).split(":")[0], c)
+            elif not exact and mr == "R4" and mode == "D":
+                add(mode, "merge R4 lb kg-reading gate", kind(ref_exact).split(":")[0], kind(rb).split(":")[0], c)
+            elif not exact and mr == "R3":
+                add(mode, "merge R3 under-5 floor", kind(ref_exact).split(":")[0], kind(rb).split(":")[0], c)
+            elif not exact:
                 n_exact_fail += 1
                 add(mode, "OTHER (not equal to live at the converted kg)", kind(ref_exact).split(":")[0],
                     kind(rb).split(":")[0], c)
@@ -212,7 +297,8 @@ def main():
             ra = live_cache[repr(c)]
             if kind(ra).split(":")[0] != kind(strip(rb)).split(":")[0]:
                 n_kind += 1
-                add(mode, "kind differs from real kg", kind(ra).split(":")[0], kind(rb).split(":")[0], c)
+                add(mode, "kind differs from real kg" + (" (merge %s)" % mr if mr else ""),
+                    kind(ra).split(":")[0], kind(rb).split(":")[0], c)
         conv[mode] = (n_exact_fail, n_kind)
     # ---- F: known misses (MED_MERGE_18), real kg inside each listed miss range; paracetamol and HR
     misses = [(4, 11.0), (4, 11.3), (4.5, 11.5), (4.5, 12.0), (8, 21.6), (9, 24.7), (10, 26.8), (11, 30.6),
@@ -229,7 +315,14 @@ def main():
             caught = (str(ra.get("error", "")).startswith("CHECK THE WEIGHT") is False
                       and not str(rb.get("error", "")).startswith("CHECK THE WEIGHT")
                       and ent.get("unit") == "lb" and abs(ent.get("weight_kg", -1) - real) < 0.05)
-            add("F", "miss caught" if caught else "OTHER", kind(ra).split(":")[0], kind(rb).split(":")[0], c)
+            r4 = (merge_rule(rb) == "R4" and rb["weight_check"]["confirmable"]
+                  and not str(ra.get("error", "")).startswith("CHECK THE WEIGHT"))
+            if r4:
+                rc = run(new, c, weight_unit="lb", weight_confirmed=True)
+                ent = rc.get("weight_entered") or {}
+                r4 = ent.get("unit") == "lb" and abs(ent.get("weight_kg", -1) - real) < 0.05
+            add("F", "miss caught" if caught else ("miss caught, confirm needed (merge R4)" if r4 else "OTHER"),
+                kind(ra).split(":")[0], kind(rb).split(":")[0], c)
             if nm == "paracetamol":
                 d0, d1 = ra.get("dose") or {}, rb.get("dose") or {}
                 Frows.append("  %s y real %s kg on the scale as %s lb: live dose for %s kg (%s mg per dose, top); round 19 dose for "
@@ -256,7 +349,7 @@ def main():
     lines.append("KNOWN-MISS GRID (paracetamol rows):")
     lines += Frows
     lines.append("")
-    lines.append("EXPLANATION OF EVERY CHANGED CLASS (drafter, 2026-12-24)")
+    lines.append("EXPLANATION OF EVERY CHANGED CLASS (drafter, 2026-12-24; merge classes added by the round 19 merger)")
     for (mode, cls), txt in sorted(EXPLAIN.items()):
         if any(k[0] == mode and k[1] == cls for k in classes):
             lines.append("%s / %s: %s" % (mode, cls, txt))
@@ -265,9 +358,9 @@ def main():
         lines.append("UNEXPLAINED CLASSES (must be looked at):")
         for u in unexplained:
             lines.append("  %s" % (u,))
-    hdr = ("# round19_calc_compare.txt - drug_dose, live tools/homestead_tools/calc_safety.py (before, round 18) vs "
-           "staging round19_calc_safety.py (after), SAME data (drug_doses.json, %d entries). Generated by "
-           "round19_calc_compare.py 2026-12-24.\n\n" % len(table["entries"]))
+    hdr = ("# round19_calc_compare.txt - drug_dose, round 18 calculator (before: %s) vs "
+           "round19_calc_safety.py (after, = live after the merge), SAME data (drug_doses.json, %d entries). Generated by "
+           "round19_calc_compare.py 2026-12-24.\n\n" % (os.path.basename(old.__file__), len(table["entries"])))
     open(OUT, "w", encoding="utf-8").write(hdr + "\n".join(lines) + "\n")
     print("\n".join(lines))
     return 1 if unexplained else 0

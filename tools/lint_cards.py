@@ -220,6 +220,12 @@ def lint_card(path, known_ids, master_ids, dose_ids):
             called = set(re.findall(r'indication\s*=\s*"([a-z0-9_]+)"', line))
             for m in re.finditer(r"\(ids?:\s*([^)]+)\)", line):
                 called.update(re.findall(r"[a-z][a-z0-9]*(?:_[a-z0-9]+)+", m.group(1)))
+            # added 2026-12-24 (round 19 merge): drug_dose needs weight_unit; a call text without it would get
+            # WEIGHT UNIT MISSING (no dose)
+            for m in re.finditer(r"drug_dose\(([^()]*)\)", line):
+                if m.group(1).strip() and "weight_unit" not in m.group(1):
+                    add(i, "tool_dose_no_weight_unit", "error",
+                        "drug_dose call text has no weight_unit: %s" % m.group(0)[:100])
             preg = sorted(called & pregnancy_only_ids())
             if preg and "drug_dose(" in line and not re.search(r"pregnant\s*=\s*True", line):
                 add(i, "tool_dose_pregnancy_flag", "error", "%s is pregnancy_only; the call needs pregnant=True" % ", ".join(preg))

@@ -1,3 +1,4 @@
+# round 19 merge (2026-12-24): drug_dose calls on the live module name weight_unit='kg' (round19_migrate_tests.py)
 # Round 20a merger: whole-table calculator compare. Usage: python3 -I round20a_compare.py <data dir holding drug_doses.json> <out.json> <union table json>. Run once on the backup, once on live, then diff the two outputs.
 import json, os, sys, collections
 TOOLS = "/home/claude/homesteadai/tools"
@@ -31,7 +32,7 @@ for n in sorted(by):
     for a, w in AW:
         for i in inds:
             try:
-                r = drug_dose(n, a, w, indication=i)
+                r = drug_dose(n, a, w, indication=i, weight_unit='kg')
             except Exception as ex:
                 r = {"EXC": repr(ex)}
             res["%s|%s|%s|%s" % (n, a, w, i)] = json.dumps(r, sort_keys=True, default=str)

@@ -4,7 +4,7 @@ All numbers come from tools/data/drug_doses.json (schema documented in that
 file's "field_notes"). This module never contains a dose of its own.
 
 Data directory: env HOMESTEAD_TOOLDATA, else tools/data next to this package.
-Main entry point: drug_dose(...), which returns a dict (never raises for bad
+Main entry point: drug_dose(...) (round 19: weight_unit 'kg'/'lb'/'g' required), which returns a dict (never raises for bad
 input; problems come back as {"error": ...} or {"choose": [...]}).
 """
 
@@ -12,6 +12,7 @@ import json
 import math
 import os
 import re
+import unicodedata
 
 NEWBORN_YEARS = 1.0 / 12.0
 ADULT_YEARS = 18
@@ -116,6 +117,14 @@ def _fmt(x):
         return "None"
     x = round(float(x), 2)
     return str(int(x)) if x == int(x) else ("%g" % x)
+
+
+def _fmt_w(x):
+    """Weights in the unit and guard texts (round 19 merge, vetter A O1): under 0.01 kg, 3 significant figures
+    (so 3.5 g shows as 0.0035 kg, not 0 kg); otherwise the same as _fmt."""
+    if x is not None and 0 < abs(float(x)) < 0.01:
+        return "%.3g" % float(x)
+    return _fmt(x)
 
 
 # ---------------------------------------------------------------- limits
@@ -448,6 +457,14 @@ ADULT_HIGH_WARN_ONLY = False
 # 3 SD at 60 months. Smoothing removes the 5.0 y step and the 16 y dip but lets more pound entries through for
 # ordinary-weight children; OFF only costs extra "weight confirmed" requests (the safe direction).
 CEILING_SMOOTHING = None
+# Toggle (round 19 merge, lead ruling A R3 / B R6 = vetter A's floor): under 5 y, a weight at or under one tenth
+# of the WHO band cannot be confirmed. "hi_from_1y" (default) = under 1 y: -3 SD / 10; from 1 y to 5 y: 3 SD / 10.
+# "lo" = -3 SD / 10 at every age under 5 (drafter's version). None = off (round 18: any low weight confirmable).
+UNDER5_FLOOR = "hi_from_1y"
+# Toggle (round 19 merge, lead ruling A R4; the owner may overturn): an 'lb' entry whose number, read as kg, is
+# inside the sourced range is gated (confirmable) instead of warning-only. Overrides round 18 ruling 5 (over 5 y,
+# under the 5th percentile = warning only) for lb entries only. False = ruling 5 for lb entries too.
+LB_KG_READING_GATE = True
 # a whole clause (split on ; , . newline) that is exactly the phrase, optionally followed by "yes"
 _WCONF_EXACT_RE = re.compile(r"^\s*weight\s+confirmed(?:\s*[:=\-]?\s*yes)?\s*$", re.I)
 _WCONF_ANY_RE = re.compile(r"\bweight\s+confirmed\b", re.I)
@@ -583,10 +600,14 @@ def weight_check(age, weight):
         elif weight >= 10.0 * hi - 1e-9:
             prob, confirmable = "high", False
             rule = _ten_x_rule(hi, ceil_label)
+        elif UNDER5_FLOOR and weight <= (lo if UNDER5_FLOOR == "lo" or age < 1.0 else hi) / 10.0 + 1e-9:
+            prob, confirmable = "low", False
+            rule = _under5_floor_rule(lo if UNDER5_FLOOR == "lo" or age < 1.0 else hi,
+                                      UNDER5_FLOOR == "lo" or age < 1.0)
         elif weight < lo - 1e-9:
-            prob, rule = "low", "below the lowest sourced value for this age (%s kg, -3 SD)" % _fmt(lo)
+            prob, rule = "low", "below the lowest sourced value for this age (%s kg, -3 SD)" % _fmt_w(lo)
         elif weight > hi + 1e-9:
-            prob, rule = "high", "above the highest sourced value for this age (%s kg, 3 SD)" % _fmt(hi)
+            prob, rule = "high", "above the highest sourced value for this age (%s kg, 3 SD)" % _fmt_w(hi)
         else:
             return None
     else:
@@ -612,22 +633,22 @@ def weight_check(age, weight):
             prob, confirmable = "low", False
             rule = ("at or under one tenth of the 95th percentile for this age (%s kg / 10 = %s kg): inference - "
                     "no real person of this age weighs that little; a slipped decimal point is likely" % (
-                        _fmt(p95_own), _fmt(p95_own / 10.0)))
+                        _fmt_w(p95_own), _fmt_w(p95_own / 10.0)))
         elif weight > p95 + 1e-9:
             prob = "high"
             if age < ADULT_YEARS:
-                rule = ("above the 95th percentile for this age (%s kg)" % _fmt(p95) if CEILING_SMOOTHING is None
-                        else "above the 95th percentile for this age (%s kg, %s)" % (_fmt(p95), ceil_label))
+                rule = ("above the 95th percentile for this age (%s kg)" % _fmt_w(p95) if CEILING_SMOOTHING is None
+                        else "above the 95th percentile for this age (%s kg, %s)" % (_fmt_w(p95), ceil_label))
             else:
                 rule = ("above the 95th percentile for this age (%s kg); no sourced adult ceiling is held - "
-                        "confirm if real" % _fmt(p95))
+                        "confirm if real" % _fmt_w(p95))
                 if ADULT_HIGH_WARN_ONLY:
                     gate = False
         elif weight < p5 - 1e-9:
             # lead ruling 5 / vetter B M1: over 5 y, under the 5th percentile -> warning only, dose still given
             prob, gate = "low", False
             rule = ("below the 5th percentile for this age (%s kg); about 5%% of real people of this age are lighter, "
-                    "so the dose is given - check the units" % _fmt(p5))
+                    "so the dose is given - check the units" % _fmt_w(p5))
         else:
             return None
     hints = {"if_entered_in_grams_kg": round(weight / 1000.0, 3),
@@ -636,9 +657,9 @@ def weight_check(age, weight):
         hints["if_decimal_point_slipped_kg"] = round(weight * 10.0, 2)
     inside = {k: (lo - 1e-9 <= v <= hi + 1e-9) for k, v in hints.items()}
     arith = "; ".join(
-        ["%s / 1000 = %s kg (if grams)" % (_fmt(weight), _fmt(hints["if_entered_in_grams_kg"])),
-         "%s x %s = %s kg (if pounds; 1 lb = %s kg, NIST)" % (_fmt(weight), lbkg, _fmt(hints["if_entered_in_pounds_kg"]), lbkg)]
-        + (["%s x 10 = %s kg (if the decimal point slipped)" % (_fmt(weight), _fmt(hints["if_decimal_point_slipped_kg"]))]
+        ["%s / 1000 = %s kg (if grams)" % (_fmt_w(weight), _fmt_w(hints["if_entered_in_grams_kg"])),
+         "%s x %s = %s kg (if pounds; 1 lb = %s kg, NIST)" % (_fmt_w(weight), lbkg, _fmt_w(hints["if_entered_in_pounds_kg"]), lbkg)]
+        + (["%s x 10 = %s kg (if the decimal point slipped)" % (_fmt_w(weight), _fmt_w(hints["if_decimal_point_slipped_kg"]))]
            if prob == "low" else []))
     return {"problem": prob, "gate": gate, "confirmable": confirmable, "rule": rule, "sourced_range_kg": [lo, hi], "range_source": src,
             "hints_kg": hints, "hint_inside_sourced_range": inside, "hint_arithmetic": arith}
@@ -659,6 +680,20 @@ def _ten_x_rule(ceiling, label):
             "that much, so it cannot be confirmed as kg" % (_fmt(ceiling), _fmt(10.0 * ceiling), label))
 
 
+def _under5_floor_rule(base, bottom):
+    # round 19 merge, lead ruling A R3 / B R6 (vetter A's version): no new number - 10 is the existing
+    # decimal-slip factor and both band ends are the sourced WHO values already used above
+    if bottom:
+        return ("at or under one tenth of the lowest sourced value for this age (WHO -3 SD %s kg / 10 = %s kg): "
+                "inference - the same decimal-slip error model as the other rules (factor 10); under 1 year the "
+                "floor uses the bottom of the band to leave room for premature babies, but no real baby weighs "
+                "this little, so it cannot be confirmed" % (_fmt_w(base), _fmt_w(base / 10.0)))
+    return ("at or under one tenth of the highest sourced value for this age (WHO 3 SD %s kg / 10 = %s kg): "
+            "inference - a one-decimal slip of any real weight at this age lands here (the same rule as over 5 "
+            "years, which uses the top of the band); no real child of this age weighs this little, so it cannot "
+            "be confirmed" % (_fmt_w(base), _fmt_w(base / 10.0)))
+
+
 def _max_p95(g):
     n = g["nhanes_5_plus"]
     return max(v[1] for part in ("male", "female", "adult_male", "adult_female") for v in n[part].values())
@@ -669,10 +704,199 @@ _BABY_CONFIRMED_CAUTION = (
     "check this entry's own weight and newborn limits, and get help from a trained person if you can.")
 
 
+# ---------------------------------------------------------------- weight unit (round 19)
+# Added round 19 (draft MED_DRAFT_19): the round 18 guard cannot catch a light person whose weight in pounds
+# still looks like a plausible kg weight (MED_MERGE_18 "known weak spots"). The fix makes the unit explicit:
+# every call names the unit the person was weighed in (weight_unit "kg", "lb" or "g"); the tool converts to kg
+# (1 lb = 0.45359237 kg, NIST Handbook 44, from growth_limits.json "units"; 1 g = 1/1000 kg, the same arithmetic
+# the round 18 guard already uses) BEFORE every check (round 18 guard, confirms, negation guard, bands). A call
+# with no unit gets no dose and is asked for the unit; kg is never assumed.
+# Toggle kept per the owner's keep-features rule: True = old behaviour (a missing unit is read as kg, the reply
+# is the pre-round-19 reply plus a 'weight_unit_note'). Default OFF.
+ASSUME_KG_WHEN_UNIT_MISSING = False
+WEIGHT_UNITS = ("kg", "lb", "g")
+_UNIT_ALIASES = {
+    "kg": "kg", "kgs": "kg", "kilo": "kg", "kilos": "kg", "kilogram": "kg", "kilograms": "kg",
+    "kilogramme": "kg", "kilogrammes": "kg",
+    "lb": "lb", "lbs": "lb", "pound": "lb", "pounds": "lb",
+    "g": "g", "gram": "g", "grams": "g", "gramme": "g", "grammes": "g",
+}
+# units that are real but not accepted: each gets its own message (a wrong reading would be a factor-of-1000 or
+# mixed-unit error); no conversion factor is held for them
+_UNIT_REFUSED = {
+    "mg": "milligrams", "milligram": "milligrams", "milligrams": "milligrams",
+    "mcg": "micrograms", "ug": "micrograms", "\u00b5g": "micrograms", "\u03bcg": "micrograms", "microgram": "micrograms",
+    "micrograms": "micrograms",
+    "oz": "ounces", "ounce": "ounces", "ounces": "ounces",
+    "st": "stone", "stone": "stone", "stones": "stone",
+    "t": "tonnes", "ton": "tonnes", "tons": "tonnes", "tonne": "tonnes", "tonnes": "tonnes",
+}
+_UNIT_HELP = ("Set weight_unit to the unit the person was actually weighed in: 'kg' (kilograms), 'lb' (pounds) or "
+              "'g' (grams). Give the number exactly as read on the scale - do not convert it yourself; the tool "
+              "converts it to kg (1 lb = 0.45359237 kg, NIST; 1 g = 1/1000 kg).")
+
+
+def parse_weight_unit(unit):
+    """('kg'|'lb'|'g', None) or (None, reason). Case and spaces do not matter; one trailing '.' is allowed."""
+    if unit is None:
+        return None, "missing"
+    if not isinstance(unit, str):
+        return None, "bad"
+    # vetter A O4: NFKC folds fullwidth and compatibility forms (e.g. fullwidth 'kg', the single-character kg
+    # sign U+338F) into plain text before matching
+    s = " ".join(unicodedata.normalize("NFKC", unit).lower().split())
+    if s.endswith("."):
+        s = s[:-1].strip()
+    if s == "":
+        return None, "missing"
+    if s in _UNIT_ALIASES:
+        return _UNIT_ALIASES[s], None
+    if s in _UNIT_REFUSED or re.search(r"\b(?:oz|ounces?)\b", s):
+        return None, "refused:" + _UNIT_REFUSED.get(s, "ounces")
+    return None, "bad"
+
+
+def _unit_error(reason, unit, value, medicine, age_years):
+    if reason == "missing":
+        msg = ("WEIGHT UNIT MISSING - NO DOSE GIVEN. The weight %s was given without its unit, and the tool does not "
+               "assume kg (a weight in pounds can look like a real kg weight). Ask how the person was weighed, then "
+               "call again with the same number and weight_unit. %s" % (value, _UNIT_HELP))
+    elif reason.startswith("refused:"):
+        what = reason.split(":", 1)[1]
+        msg = ("WEIGHT UNIT NOT ACCEPTED - NO DOSE GIVEN. weight_unit %r reads as %s, which this tool does not take. "
+               "%s%s" % (unit, what, _UNIT_HELP,
+                         " Pounds-and-ounces readings: weigh again in kg or g if you can, or get help from a trained "
+                         "person; do not type the ounces as a decimal of the pounds." if what == "ounces" else ""))
+    else:
+        msg = "WEIGHT UNIT NOT RECOGNISED - NO DOSE GIVEN. weight_unit %r is not a unit this tool knows. %s" % (
+            unit, _UNIT_HELP)
+    return {"error": msg, "weight_unit_required": True, "weight_unit_options": list(WEIGHT_UNITS),
+            "weight_unit_entered": unit, "weight_entered": value, "medicine": medicine, "age_years": age_years}
+
+
+def _medicine_unknown(medicine):
+    """The pre-round-19 'No vetted entry' reply if the medicine is not in the table, else None."""
+    table = load_table()
+    key = _n(medicine)
+    for e in table.get("entries", []):
+        if _n(e.get("name")) == key or key in {_n(a) for a in e.get("alternative_names") or []}:
+            return None
+    return {"error": "No vetted entry for medicine '%s'. It is not in the dose table; "
+                     "do not guess a dose." % medicine, "excluded": table.get("excluded")}
+
+
+def to_kg(value, unit):
+    """(kg, arithmetic text). value must already be a finite float; unit one of WEIGHT_UNITS."""
+    if unit == "kg":
+        return value, "%s kg (entered in kg, no conversion)" % _fmt_w(value)
+    if unit == "lb":
+        f = float(load_growth()["units"]["pound_kg"])
+        kg = value * f
+        return kg, "%s lb x %s = %s kg (1 lb = %s kg, NIST)" % (_fmt_w(value), f, _fmt_w(kg), f)
+    kg = value / 1000.0
+    return kg, "%s g / 1000 = %s kg" % (_fmt_w(value), _fmt_w(kg))
+
+
+def _unit_hints(value, unit, kg, chk):
+    """Round 19: when the unit was given as lb or g, the hints read the ENTERED number in the other units
+    (what it would be if the unit was wrong), not the converted kg number."""
+    lbkg = float(load_growth()["units"]["pound_kg"])
+    lo, hi = chk["sourced_range_kg"]
+    hints, parts = {}, []
+    if unit == "lb":
+        hints["if_unit_was_kg_kg"] = round(value, 3)
+        hints["if_unit_was_g_kg"] = round(value / 1000.0, 3)
+        parts += ["%s kg (if the number was kg)" % _fmt_w(value),
+                  "%s / 1000 = %s kg (if grams)" % (_fmt_w(value), _fmt_w(value / 1000.0))]
+    else:  # g
+        hints["if_unit_was_kg_kg"] = round(value, 3)
+        hints["if_unit_was_lb_kg"] = round(value * lbkg, 2)
+        parts += ["%s kg (if the number was kg)" % _fmt_w(value),
+                  "%s x %s = %s kg (if pounds; 1 lb = %s kg, NIST)" % (_fmt_w(value), lbkg, _fmt_w(value * lbkg), lbkg)]
+    if chk["problem"] == "low":
+        hints["if_decimal_point_slipped_kg"] = round(kg * 10.0, 2)
+        parts.append("%s x 10 = %s kg (if the decimal point slipped)" % (_fmt_w(kg), _fmt_w(kg * 10.0)))
+    chk = dict(chk)
+    chk["hints_kg"] = hints
+    chk["hint_inside_sourced_range"] = {k: (lo - 1e-9 <= v <= hi + 1e-9) for k, v in hints.items()}
+    chk["hint_arithmetic"] = "; ".join(parts)
+    return chk
+
+
 # ---------------------------------------------------------------- main API
-def drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
-              strength_mg=None, strength_per_ml=None, pregnant=None, weight_confirmed=None):
-    """weight_confirmed=True is the same as adding a ', weight confirmed' clause to the indication (same rules)."""
+def drug_dose(medicine, age_years, weight=None, indication=None, route=None,
+              strength_mg=None, strength_per_ml=None, pregnant=None, weight_confirmed=None,
+              weight_unit=None, *, weight_kg=None):
+    """drug_dose(medicine, age_years, weight, indication=None, route=None, strength_mg=None,
+    strength_per_ml=None, pregnant=None, weight_confirmed=None, weight_unit=None, *, weight_kg=None)
+
+    Round 19: weight_unit ('kg', 'lb' or 'g') is required. weight (the third positional argument) is the number
+    exactly as weighed; it is read in weight_unit and converted to kg before every check. Never convert it
+    yourself. weight_kg is a keyword-only legacy name: it is accepted only with weight_unit 'kg' (a number
+    named kg sent with 'lb' or 'g' is refused - lead ruling A R1). weight_confirmed=True is the same as adding a
+    ', weight confirmed' clause to the indication (same rules)."""
+    if weight is not None and weight_kg is not None and weight is not weight_kg:
+        same = False
+        try:
+            same = float(weight) == float(weight_kg)
+        except (TypeError, ValueError):
+            pass
+        if not same:
+            return {"error": "Give the weight once: 'weight' and its legacy name 'weight_kg' were both given with "
+                             "different numbers (%s and %s). No dose given." % (weight, weight_kg)}
+    value = weight if weight is not None else weight_kg
+    if value is None:
+        return {"error": "weight missing - no dose given. Call again with weight (the number on the scale) and "
+                         "weight_unit. " + _UNIT_HELP, "weight_unit_options": list(WEIGHT_UNITS)}
+    unit, why = parse_weight_unit(weight_unit)
+    if weight_kg is not None and unit in ("lb", "g"):
+        # lead ruling A R1: the legacy name says kg, so pairing it with another unit is a contradiction (often a
+        # number the caller already converted) - reading it in that unit would convert a second time
+        return {"error": "WEIGHT NAME AND UNIT DISAGREE - NO DOSE GIVEN. weight_kg (legacy name) means the number "
+                         "is in kg, but weight_unit is %r. Call again with weight set to the number exactly as "
+                         "weighed and weight_unit set to the unit it was weighed in. %s" % (weight_unit, _UNIT_HELP),
+                "weight_unit_required": True, "weight_unit_options": list(WEIGHT_UNITS),
+                "weight_unit_entered": weight_unit, "weight_entered": value, "medicine": medicine,
+                "age_years": age_years}
+    if unit is None and why == "missing" and ASSUME_KG_WHEN_UNIT_MISSING:
+        res = _drug_dose_kg(medicine, age_years, value, indication, route, strength_mg, strength_per_ml,
+                            pregnant, weight_confirmed, entered=None)
+        if isinstance(res, dict):
+            res["weight_unit_note"] = ("No weight_unit was given; the number was read as kg (compatibility toggle "
+                                       "ASSUME_KG_WHEN_UNIT_MISSING is on). If it was pounds or grams, call again "
+                                       "with weight_unit.")
+        return res
+    if unit is None:
+        unknown = _medicine_unknown(medicine)
+        if unknown is not None:
+            return unknown
+        return _unit_error(why, weight_unit, value, medicine, age_years)
+    try:
+        v = float(value)
+    except (TypeError, ValueError):
+        v = None
+    if v is None or not math.isfinite(v):
+        # not a number: the round 18 reply ("age_years and weight_kg must be numbers.")
+        res = _drug_dose_kg(medicine, age_years, value, indication, route, strength_mg, strength_per_ml,
+                            pregnant, weight_confirmed, entered=None)
+        return res
+    kg, conv = to_kg(v, unit)
+    entered = {"value": v, "unit": unit, "weight_kg": kg, "conversion": conv}
+    res = _drug_dose_kg(medicine, age_years, kg, indication, route, strength_mg, strength_per_ml,
+                        pregnant, weight_confirmed, entered=entered)
+    err = str(res.get("error") or "") if isinstance(res, dict) else ""
+    if (unit != "kg" and isinstance(res, dict)
+            and not (err.startswith("age_years") or err.startswith("No vetted entry for medicine"))):
+        # lb / g only: the reply shows the number as entered and the conversion. kg replies (and input errors:
+        # bad age / weight, unknown medicine) stay the round 18 reply, apart from the CHECK wording for kg.
+        res["weight_entered"] = entered
+    return res
+
+
+def _drug_dose_kg(medicine, age_years, weight_kg, indication=None, route=None,
+                  strength_mg=None, strength_per_ml=None, pregnant=None, weight_confirmed=None, entered=None):
+    """The round 18 public drug_dose, now fed a kg weight. entered=None gives the round 18 wording exactly
+    (compatibility toggle); entered = the round 19 unit record gives unit-aware wording."""
     if weight_confirmed is True:
         indication = (str(indication) + ", " if indication not in (None, "") else "") + WEIGHT_CONFIRM_PHRASE
     indication, wconf = _split_weight_confirm(indication)
@@ -687,45 +911,122 @@ def drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
     chk = weight_check(age, weight)
     if chk is None:
         return res
+    unit = entered["unit"] if entered else None
+    if unit in ("lb", "g"):
+        chk = _unit_hints(entered["value"], unit, weight, chk)
+        ent_txt = " (entered as %s %s; %s)" % (_fmt_w(entered["value"]), unit, entered["conversion"])
+    else:
+        ent_txt = ""
+    if (not chk["gate"] and unit == "lb" and LB_KG_READING_GATE
+            and chk["hint_inside_sourced_range"].get("if_unit_was_kg_kg")):
+        # lead ruling A R4 (round 19 merge; the owner may overturn): overrides round 18 ruling 5 (warning only)
+        # for lb entries. The same number read as kg is a normal weight for this age, so a kg number sent as 'lb'
+        # (a dose for about 2.2 x too little) is likely: no dose until the weight is confirmed. No new number.
+        chk = dict(chk)
+        chk["gate"] = True
+        chk["rule"] = chk["rule"].replace(", so the dose is given - check the units", "") + (
+            "; read as kg, the same number (%s kg) is inside the sourced range for this age: inference - a kg "
+            "weight sent as 'lb' is likely, so it must be confirmed (round 19 lead ruling, vetter A R4)" % (
+                _fmt_w(chk["hints_kg"]["if_unit_was_kg_kg"])))
     if not chk["gate"]:
-        if chk["problem"] == "low":
+        no_dose = "dose" not in res and "doses" not in res
+        if no_dose and ", so the dose is given - check the units" in chk["rule"]:
+            # vetter A O5: this reply holds no dose (an error or a list to choose from), so do not say one is given
+            chk = dict(chk)
+            chk["rule"] = chk["rule"].replace(", so the dose is given - check the units", " - check the units")
+        if unit in ("lb", "g"):
+            res["weight_units_warning"] = (
+                "CHECK UNITS: %s kg%s is %s. Make sure the unit is right (if the number was really kg it is %s kg; "
+                "if the decimal point slipped it is %s kg - arithmetic: %s). The result above is for %s kg." % (
+                    _fmt_w(weight), ent_txt, chk["rule"], _fmt_w(chk["hints_kg"]["if_unit_was_kg_kg"]),
+                    _fmt_w(chk["hints_kg"].get("if_decimal_point_slipped_kg", weight * 10.0)),
+                    chk["hint_arithmetic"], _fmt_w(weight)))
+        elif chk["problem"] == "low":
             res["weight_units_warning"] = (
                 "CHECK UNITS: %s kg is %s. Make sure the weight is in kg and the decimal point is right (if the decimal "
                 "point slipped it is %s kg - arithmetic: %s). The result above is for %s kg." % (
-                    _fmt(weight), chk["rule"], _fmt(chk["hints_kg"]["if_decimal_point_slipped_kg"]),
-                    chk["hint_arithmetic"], _fmt(weight)))
+                    _fmt_w(weight), chk["rule"], _fmt_w(chk["hints_kg"]["if_decimal_point_slipped_kg"]),
+                    (chk["hint_arithmetic"] if unit is None else
+                     "%s x 10 = %s kg" % (_fmt_w(weight), _fmt_w(chk["hints_kg"]["if_decimal_point_slipped_kg"]))),
+                    _fmt_w(weight)))
+        elif unit == "kg":
+            # vetter B O2: no converted pounds / grams number for a kg entry (the caller would re-send it as kg);
+            # _KG_RECALL below asks for the same number with its unit instead
+            res["weight_units_warning"] = (
+                "CHECK UNITS: %s kg is %s. Make sure the weight is in kg. The result above is for %s kg." % (
+                    _fmt_w(weight), chk["rule"], _fmt_w(weight)))
         else:
             res["weight_units_warning"] = (
                 "CHECK UNITS: %s kg is %s. Make sure the weight is in kg (if it was pounds it is %s kg; if grams, %s kg - "
                 "arithmetic: %s). The result above is for %s kg." % (
-                    _fmt(weight), chk["rule"], _fmt(chk["hints_kg"]["if_entered_in_pounds_kg"]),
-                    _fmt(chk["hints_kg"]["if_entered_in_grams_kg"]), chk["hint_arithmetic"], _fmt(weight)))
+                    _fmt_w(weight), chk["rule"], _fmt_w(chk["hints_kg"]["if_entered_in_pounds_kg"]),
+                    _fmt_w(chk["hints_kg"]["if_entered_in_grams_kg"]), chk["hint_arithmetic"], _fmt_w(weight)))
+        if unit == "kg":
+            res["weight_units_warning"] += _KG_RECALL
+        if no_dose:
+            res["weight_units_warning"] = res["weight_units_warning"].replace(
+                " The result above is for %s kg." % _fmt_w(weight), " No dose is in this reply.")
         res["weight_check"] = chk
         return res
     if wconf is True and chk["confirmable"]:
         res["weight_confirmed_note"] = (
-            "The weight %s kg is %s for age %s years (%s). The caller confirmed it is a real weight in kg, so the "
-            "result is for %s kg." % (_fmt(weight), chk["rule"], _fmt(age), chk["range_source"], _fmt(weight)))
+            "The weight %s kg%s is %s for age %s years (%s). The caller confirmed it is a real weight%s, so the "
+            "result is for %s kg." % (_fmt_w(weight), ent_txt, chk["rule"], _fmt_w(age), chk["range_source"],
+                                      " in kg" if unit in (None, "kg") else
+                                      # vetter A O3: lb / g - the number as weighed, in its unit
+                                      " as weighed (%s %s)" % (_fmt_w(entered["value"]), unit), _fmt_w(weight)))
         if age < 1.0:
             # lead ruling 7 / vetter A: wording only, no number
             res["weight_confirmed_caution"] = _BABY_CONFIRMED_CAUTION
         res["weight_check"] = chk
         return res
-    msg = ("CHECK THE WEIGHT - NO DOSE GIVEN. %s kg is %s for age %s years (%s, sourced range %s-%s kg). "
-           "Is the weight in kg? If it was entered in grams it is %s kg; if in pounds it is %s kg%s "
-           "(arithmetic: %s). Weigh again or re-check the units and call again with the weight in kg. "
-           "%s" % (
-               _fmt(weight), chk["rule"], _fmt(age), chk["range_source"], _fmt(chk["sourced_range_kg"][0]),
-               _fmt(chk["sourced_range_kg"][1]), _fmt(chk["hints_kg"]["if_entered_in_grams_kg"]),
-               _fmt(chk["hints_kg"]["if_entered_in_pounds_kg"]),
-               ("; if the decimal point slipped it is %s kg" % _fmt(chk["hints_kg"]["if_decimal_point_slipped_kg"])
-                if "if_decimal_point_slipped_kg" in chk["hints_kg"] else ""),
-               chk["hint_arithmetic"],
-               ("If %s kg really is the person's weight, call again with a separate clause that is exactly '%s' "
-                "added to the indication (e.g. '..., %s')." % (
-                    _fmt(weight), WEIGHT_CONFIRM_PHRASE, WEIGHT_CONFIRM_PHRASE)) if chk["confirmable"] else
-               "This weight cannot be confirmed as kg (see the rule above); re-enter it in kg. If the weight "
-               "really cannot be entered any other way, get help from a trained person."))
+    if unit in ("lb", "g"):
+        h = chk["hints_kg"]
+        other = ("if grams, %s kg" % _fmt_w(h["if_unit_was_g_kg"]) if unit == "lb"
+                 else "if pounds, %s kg" % _fmt_w(h["if_unit_was_lb_kg"]))
+        head = ("CHECK THE WEIGHT - NO DOSE GIVEN. %s kg%s is %s for age %s years (%s, sourced range %s-%s kg). "
+                "Is the unit right? If the number was really kg it is %s kg; %s%s (arithmetic: %s). Weigh again or "
+                "re-check the unit and call again with the number as weighed and its weight_unit. " % (
+                    _fmt_w(weight), ent_txt, chk["rule"], _fmt_w(age), chk["range_source"],
+                    _fmt_w(chk["sourced_range_kg"][0]), _fmt_w(chk["sourced_range_kg"][1]),
+                    _fmt_w(h["if_unit_was_kg_kg"]), other,
+                    ("; if the decimal point slipped it is %s kg" % _fmt_w(h["if_decimal_point_slipped_kg"])
+                     if "if_decimal_point_slipped_kg" in h else ""),
+                    chk["hint_arithmetic"]))
+    elif unit == "kg":
+        # vetter B O2 (lead): no converted number - the caller is asked for the same number with its unit
+        head = ("CHECK THE WEIGHT - NO DOSE GIVEN. %s kg is %s for age %s years (%s, sourced range %s-%s kg). "
+                "Is the weight in kg? If the person was weighed in pounds or grams, call again with the same "
+                "number and weight_unit 'lb' or 'g' - do not convert it yourself%s. Weigh again or re-check the "
+                "units and call again with the number as weighed and its weight_unit (kg, lb or g). " % (
+                    _fmt_w(weight), chk["rule"], _fmt_w(age), chk["range_source"], _fmt_w(chk["sourced_range_kg"][0]),
+                    _fmt_w(chk["sourced_range_kg"][1]),
+                    ("; if the decimal point slipped it is %s kg (%s x 10)" % (
+                        _fmt_w(chk["hints_kg"]["if_decimal_point_slipped_kg"]), _fmt_w(weight))
+                     if "if_decimal_point_slipped_kg" in chk["hints_kg"] else "")))
+    else:
+        head = ("CHECK THE WEIGHT - NO DOSE GIVEN. %s kg is %s for age %s years (%s, sourced range %s-%s kg). "
+                "Is the weight in kg? If it was entered in grams it is %s kg; if in pounds it is %s kg%s "
+                "(arithmetic: %s). %s " % (
+                    _fmt_w(weight), chk["rule"], _fmt_w(age), chk["range_source"], _fmt_w(chk["sourced_range_kg"][0]),
+                    _fmt_w(chk["sourced_range_kg"][1]), _fmt_w(chk["hints_kg"]["if_entered_in_grams_kg"]),
+                    _fmt_w(chk["hints_kg"]["if_entered_in_pounds_kg"]),
+                    ("; if the decimal point slipped it is %s kg" % _fmt_w(chk["hints_kg"]["if_decimal_point_slipped_kg"])
+                     if "if_decimal_point_slipped_kg" in chk["hints_kg"] else ""),
+                    chk["hint_arithmetic"],
+                    ("Weigh again or re-check the units and call again with the weight in kg." if unit is None else
+                     "Weigh again or re-check the units and call again with the number as weighed and its "
+                     "weight_unit (kg, lb or g) - do not convert it yourself.")))
+    msg = head + (
+        ("If %s really is the person's weight%s, call again with a separate clause that is exactly '%s' "
+         "added to the indication (e.g. '..., %s')." % (
+             ("%s kg" % _fmt_w(weight)) if unit in (None, "kg") else ("%s %s" % (_fmt_w(entered["value"]), unit)),
+             "" if unit in (None, "kg") else " as weighed",  # vetter A O3
+             WEIGHT_CONFIRM_PHRASE, WEIGHT_CONFIRM_PHRASE)) if chk["confirmable"] else
+        ("This weight cannot be confirmed as kg (see the rule above); re-enter it in kg. If the weight "
+         "really cannot be entered any other way, get help from a trained person." if unit is None else
+         "This weight cannot be confirmed (see the rule above); re-check the number and its unit. If the weight "
+         "really cannot be entered any other way, get help from a trained person."))
     if wconf is True and not chk["confirmable"]:
         msg += " (The weight confirm phrase does not apply to this weight.)"
     if wconf is False:
@@ -735,6 +1036,10 @@ def drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
     if chk["confirmable"]:
         out["confirm_phrase"] = WEIGHT_CONFIRM_PHRASE
     return out
+
+
+_KG_RECALL = (" If the person was weighed in pounds or grams, call again with that number and weight_unit 'lb' or "
+              "'g' - do not convert it yourself.")
 
 
 def _drug_dose_preg(medicine, age_years, weight_kg, indication=None, route=None,
@@ -916,14 +1221,18 @@ def _drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
 if __name__ == "__main__":
     import sys
     raw = sys.argv[1:]
-    pregnant = None
+    pregnant, unit = None, None
     if "--pregnant" in raw:
         pregnant = True
         raw = [a for a in raw if a != "--pregnant"]
+    if "--unit" in raw:
+        i = raw.index("--unit")
+        unit = raw[i + 1] if i + 1 < len(raw) else ""
+        raw = raw[:i] + raw[i + 2:]
     if len(raw) < 3:
-        print("usage: calc_safety.py MEDICINE AGE_YEARS WEIGHT_KG [INDICATION] [ROUTE] [--pregnant]")
+        print("usage: calc_safety.py MEDICINE AGE_YEARS WEIGHT --unit kg|lb|g [INDICATION] [ROUTE] [--pregnant]")
         sys.exit(2)
     print(json.dumps(drug_dose(raw[0], raw[1], raw[2],
                                raw[3] if len(raw) > 3 else None,
                                raw[4] if len(raw) > 4 else None,
-                               pregnant=pregnant), indent=1))
+                               pregnant=pregnant, weight_unit=unit), indent=1))

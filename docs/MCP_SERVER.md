@@ -5,7 +5,7 @@ A small program that LM Studio starts in the background. It gives the AI four to
 
 | Tool | What the AI uses it for |
 |---|---|
-| `drug_dose` | A medicine dose for one person's age and weight, from the vetted dose table only, with warnings, sources and the entry's status |
+| `drug_dose` | A medicine dose for one person's age and weight (the number as weighed plus its unit: `weight_unit` kg, lb or g, required), from the vetted dose table only, with warnings, sources and the entry's status |
 | `list_medicines` | Which medicines and uses are in the dose table |
 | `search_cards` | Keyword search of the homestead cards (first aid, water, food, farming, repairs ...) |
 | `get_card` | The whole text of one card, by its id (e.g. H001) |
@@ -157,7 +157,7 @@ py C:\Users\YOURNAME\HomesteadAI\tools\homestead_tools\server.py --selftest
 In the chat's right-hand panel, find **System Prompt** and paste:
 
 ```
-For any medicine dose, call drug_dose and give only what it returns; never dose from memory. If drug_dose returns `choose`, ask which use and call again with that id. If it returns `confirm`, ask the person its question; call again with the entry id only if the answer is yes. If it returns `error`, give no dose and follow its seek_help. If it returns pregnancy_warning, say it first. For practical questions, call search_cards, then get_card. Always say the status (Verified, Provisional or Unverified) of the card or dose you used.
+For any medicine dose, call drug_dose and give only what it returns; never dose from memory. Ask how the person was weighed (kilograms, pounds or grams); pass the number exactly as weighed with weight_unit kg, lb or g; never convert it yourself. If it returns WEIGHT UNIT MISSING or CHECK THE WEIGHT, ask again and re-check the number and its unit. If drug_dose returns `choose`, ask which use and call again with that id. If it returns `confirm`, ask the person its question; call again with the entry id only if the answer is yes. If it returns `error`, give no dose and follow its seek_help. If it returns pregnancy_warning, say it first. For practical questions, call search_cards, then get_card. Always say the status (Verified, Provisional or Unverified) of the card or dose you used.
 ```
 
 ---
@@ -173,6 +173,7 @@ For any medicine dose, call drug_dose and give only what it returns; never dose 
 ## Notes for maintainers
 - Built-in server: newline-delimited JSON-RPC 2.0 on stdin/stdout, methods `initialize`, `ping`, `tools/list`, `tools/call` (plus empty `resources/list`, `prompts/list`). Tested with the official `mcp` 2.3.0 Python client.
 - `--sdk` runs the same tools through `mcp` 2.x (`MCPServer`). The SDK renamed FastMCP to MCPServer in 2.0, which is why the built-in server is the default: no package version can break it.
+- Weight unit (round 19): `drug_dose` needs `weight` (the number exactly as weighed) and `weight_unit` (`kg`, `lb` or `g`; both are `required` in the schema, with the unit enum, on the built-in and the `--sdk` path). The tool converts (1 lb = 0.45359237 kg, NIST, from `growth_limits.json`; g / 1000) before every check. No unit = `WEIGHT UNIT MISSING - NO DOSE GIVEN` (kg is never assumed); ounces, stone and mg are refused. `weight_kg` is an old name, no longer offered to the model, accepted only with `weight_unit` `kg`. Toggles in `calc_safety.py`: `ASSUME_KG_WHEN_UNIT_MISSING` (default off), `UNDER5_FLOOR` (under-5 decimal-slip floor, default on), `LB_KG_READING_GATE` (an lb number that reads as a normal kg weight needs `weight confirmed`, default on). Command line: `calc_safety.py MEDICINE AGE WEIGHT --unit kg|lb|g [INDICATION] [ROUTE] [--pregnant]`.
 - Weight check (round 18): `drug_dose` refuses a weight that is not plausible for the age (grams, pounds, slipped decimal) and asks to re-check; limits are in `tools/data/growth_limits.json` (same folder as the dose table; `HOMESTEAD_GROWTH` overrides). A real but unusual weight is confirmed with `weight_confirmed: true` or a separate `, weight confirmed` clause in the indication.
 - Env: `HOMESTEAD_TOOLDATA` (dose table and index folder), `HOMESTEAD_CARDS` (cards folder), `HOMESTEAD_CARDS_INDEX` (index file).
 - `cards_index.json` is not committed (it is rebuilt from the cards); a card whose file size or modified time differs from the index is re-read from its file.

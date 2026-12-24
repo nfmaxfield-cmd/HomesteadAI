@@ -1,5 +1,6 @@
+# round 19 merge (2026-12-24): drug_dose calls on the live module name weight_unit='kg' (round19_migrate_tests.py)
 """Round 18 weight-for-age plausibility guard (merged 2026-12-24): calc_safety.weight_check / drug_dose,
-growth_limits.json, the confirm clause and server.drug_dose(weight_confirmed=...).
+growth_limits.json, the confirm clause and server.drug_dose(weight_confirmed=..., weight_unit='kg').
 Draft tests (against the staging copy) stay in data/staging/test_round18_guard.py; this file tests the live
 module with the lead's merge rulings (MED_MERGE_18.md). Uses the REAL dose table.
 Run: cd tools && python3 -m pytest -q homestead_tools/test_weight_guard.py"""
@@ -34,7 +35,7 @@ def _real_data(monkeypatch):
 
 
 def dose(a, w, ind=OK, med=HR, **kw):
-    return cs.drug_dose(med, a, w, indication=ind, **kw)
+    return cs.drug_dose(med, a, w, indication=ind, **kw, weight_unit='kg')
 
 
 def gated(r):
@@ -100,7 +101,10 @@ def test_pounds_missed_with_next_year_toggle(monkeypatch, age, real_kg):
 
 def test_eight_year_old_pounds_caught_again():
     r = dose(8, 55.1)                       # 25 kg entered in pounds
-    assert gated(r) and "55.1 x 0.45359237 = 24.99 kg (if pounds" in r["error"]
+    # round 19 merge (vetter B O2): the kg reply asks for the same number with weight_unit 'lb' instead of
+    # giving the converted number; the arithmetic stays in weight_check
+    assert gated(r) and "55.1 x 0.45359237 = 24.99 kg (if pounds" in r["weight_check"]["hint_arithmetic"]
+    assert "call again with the same number and weight_unit 'lb' or 'g'" in r["error"] and "24.99" not in r["error"]
 
 
 def before_draft_guard(age, w):
@@ -121,7 +125,8 @@ def test_child_grams_and_pounds(age, real_kg):
 def test_vetter_b_r17_example_grams_infant():
     r = dose(0.5, 3800)
     assert gated(r) and r["weight_check"]["confirmable"] is False
-    assert "3800 / 1000 = 3.8 kg (if grams)" in r["error"]
+    assert "3800 / 1000 = 3.8 kg (if grams)" in r["weight_check"]["hint_arithmetic"]   # round 19 merge, B O2
+    assert "weight_unit 'lb' or 'g'" in r["error"]
     assert gated(dose(0.5, 3800, OK + ", weight confirmed"))
 
 
@@ -132,7 +137,7 @@ def test_known_miss_teen_pounds_documented():
 
 # ---------------------------------------------------------------- ruling 1: adults above the 95th are gated (A-F1)
 def test_adult_high_gated_and_confirmable():
-    r = cs.drug_dose("Gentamicin", 30, 700, indication="gentamicin_severe_adult")
+    r = cs.drug_dose("Gentamicin", 30, 700, indication="gentamicin_severe_adult", weight_unit='kg')
     assert gated(r) and r["weight_check"]["confirmable"] is True and r["confirm_phrase"] == "weight confirmed"
     r = dose(30, 154.3)                     # 70 kg entered in pounds
     assert gated(r) and r["weight_check"]["confirmable"] is True
@@ -161,7 +166,7 @@ def test_adult_warning_only_toggle_default_off(monkeypatch):
     ("Gentamicin", 18, 1999.9, "gentamicin_severe_adult, weight confirmed", None),   # B-L3
 ])
 def test_ten_x_ceiling_not_confirmable(med, a, w, ind, route):
-    r = cs.drug_dose(med, a, w, indication=ind, route=route)
+    r = cs.drug_dose(med, a, w, indication=ind, route=route, weight_unit='kg')
     assert gated(r), r
     assert r["weight_check"]["confirmable"] is False and "confirm_phrase" not in r
     assert "does not apply to this weight" in r["error"]
@@ -248,10 +253,10 @@ def test_unmatched_phrase_message():
 
 
 def test_weight_confirm_does_not_confirm_condition():
-    r = cs.drug_dose(HR, 0.5, 7.0, indication="TB prevention, weight confirmed")
+    r = cs.drug_dose(HR, 0.5, 7.0, indication="TB prevention, weight confirmed", weight_unit='kg')
     rl = before.drug_dose(HR, 0.5, 7.0, indication="TB prevention")
     assert r == rl
-    r = cs.drug_dose(HR, 0.5, 7.0, indication="TB prevention", weight_confirmed=True)
+    r = cs.drug_dose(HR, 0.5, 7.0, indication="TB prevention", weight_confirmed=True, weight_unit='kg')
     assert r == rl
 
 
@@ -267,15 +272,15 @@ def test_split_keeps_other_text():
 @pytest.mark.parametrize("a,w", [(float("nan"), 10), (3, float("nan")), (3, float("inf")), (float("inf"), 10),
                                  ("nan", 70), (0.5, "nan"), (0.5, "inf"), ("-inf", 10), (3, float("-inf"))])
 def test_non_finite_rejected(a, w):
-    r = cs.drug_dose("paracetamol", a, w)
+    r = cs.drug_dose("paracetamol", a, w, weight_unit='kg')
     assert r == {"error": "age_years and weight_kg must be numbers."}
-    r = cs.drug_dose(HR, a, w, indication=OK)
+    r = cs.drug_dose(HR, a, w, indication=OK, weight_unit='kg')
     assert r == {"error": "age_years and weight_kg must be numbers."}
 
 
 # ---------------------------------------------------------------- ruling 5: > 5 y under the 5th -> warning only (B-M1)
 def test_low_over5_warning_only():
-    r = cs.drug_dose("ceftriaxone", 30, 14.0, indication="severe bacterial infection")
+    r = cs.drug_dose("ceftriaxone", 30, 14.0, indication="severe bacterial infection", weight_unit='kg')
     assert has_dose(r) or "choose" in r or "confirm" in r
     assert "weight_units_warning" in r and r["weight_check"]["gate"] is False and r["weight_check"]["problem"] == "low"
     assert "decimal point" in r["weight_units_warning"]
@@ -352,29 +357,29 @@ def test_baby_confirmed_caution():
 @pytest.mark.parametrize("a,w", [(0.02, 3.3), (0.5, 7.5), (2, 12), (4, 16), (7, 23), (12, 40), (16, 60), (30, 70), (70, 80)])
 def test_plausible_weights_identical_to_before(a, w):
     for med, ind in [(HR, OK), ("Paracetamol", None), ("Ibuprofen", None)]:
-        assert cs.drug_dose(med, a, w, indication=ind) == before.drug_dose(med, a, w, indication=ind)
+        assert cs.drug_dose(med, a, w, indication=ind, weight_unit='kg') == before.drug_dose(med, a, w, indication=ind)
 
 
 def test_bad_inputs_unchanged():
-    assert cs.drug_dose(HR, "x", 3800) == before.drug_dose(HR, "x", 3800)
-    assert cs.drug_dose("Nonexistentium", 0.5, 3800) == before.drug_dose("Nonexistentium", 0.5, 3800)
-    assert cs.drug_dose(HR, 0.5, 0) == before.drug_dose(HR, 0.5, 0)
+    assert cs.drug_dose(HR, "x", 3800, weight_unit='kg') == before.drug_dose(HR, "x", 3800)
+    assert cs.drug_dose("Nonexistentium", 0.5, 3800, weight_unit='kg') == before.drug_dose("Nonexistentium", 0.5, 3800)
+    assert cs.drug_dose(HR, 0.5, 0, weight_unit='kg') == before.drug_dose(HR, 0.5, 0)
 
 
 # ---------------------------------------------------------------- server and CLI
 def test_server_weight_confirmed_argument(monkeypatch):
     from homestead_tools import server
     monkeypatch.setattr(server, "_table", lambda: cs.load_table())
-    r = server.drug_dose(HR, 0.5, 12.0, indication=OK)
+    r = server.drug_dose(HR, 0.5, 12.0, indication=OK, weight_unit='kg')
     assert gated(r) and "dose_rule" in r
-    r = server.drug_dose(HR, 0.5, 12.0, indication=OK, weight_confirmed=True)
+    r = server.drug_dose(HR, 0.5, 12.0, indication=OK, weight_confirmed=True, weight_unit='kg')
     assert has_dose(r) and "weight_confirmed_note" in r and r.get("status")
-    r = server.call_tool("drug_dose", {"medicine": HR, "age_years": 0.5, "weight_kg": 12.0, "indication": OK,
+    r = server.call_tool("drug_dose", {"medicine": HR, "age_years": 0.5, "weight_kg": 12.0, "weight_unit": "kg", "indication": OK,
                                        "weight_confirmed": True})
     assert has_dose(r)
-    r = server.drug_dose(HR, 0.5, 12.0, indication=OK + ", weight not confirmed", weight_confirmed=True)
+    r = server.drug_dose(HR, 0.5, 12.0, indication=OK + ", weight not confirmed", weight_confirmed=True, weight_unit='kg')
     assert gated(r)                       # the same clause rules apply to the argument
-    r = server.drug_dose(HR, 0.5, 3800, indication=OK, weight_confirmed=True)
+    r = server.drug_dose(HR, 0.5, 3800, indication=OK, weight_confirmed=True, weight_unit='kg')
     assert gated(r) and r["weight_check"]["confirmable"] is False
     props = server.TOOL_BY_NAME["drug_dose"]["inputSchema"]["properties"]
     assert props["weight_confirmed"]["type"] == "boolean"
@@ -382,7 +387,7 @@ def test_server_weight_confirmed_argument(monkeypatch):
 
 def test_cli_gram_weight():
     env = dict(os.environ, HOMESTEAD_TOOLDATA=DATA, PYTHONIOENCODING="utf-8")
-    p = subprocess.run([sys.executable, os.path.join(HERE, "calc_safety.py"), HR, "0.5", "3800", OK],
+    p = subprocess.run([sys.executable, os.path.join(HERE, "calc_safety.py"), "--unit", "kg", HR, "0.5", "3800", OK],
                        capture_output=True, text=True, env=env)
     assert p.returncode == 0, p.stderr
     r = json.loads(p.stdout)

@@ -52,13 +52,17 @@ def _annotate_uses(res, by_id, meanings):
         it["status_note"] = meanings.get(st, "")
 
 
-def drug_dose(medicine, age_years, weight_kg, indication=None, route=None,
-              strength_mg=None, strength_per_ml=None, pregnant=None, weight_confirmed=None):
+def drug_dose(medicine, age_years, weight=None, indication=None, route=None,
+              strength_mg=None, strength_per_ml=None, pregnant=None, weight_confirmed=None,
+              weight_unit=None, *, weight_kg=None):
     """Wraps calc_safety.drug_dose and adds status information only. weight_confirmed=True is the same as a
-    ', weight confirmed' clause in the indication (round 18 weight-for-age guard; same clause rules)."""
-    res = calc_safety.drug_dose(medicine, age_years, weight_kg, indication=indication, route=route,
+    ', weight confirmed' clause in the indication (round 18 weight-for-age guard; same clause rules).
+    Round 19: weight (3rd positional; the number as weighed) is read in weight_unit ('kg', 'lb' or 'g'), which is
+    required. weight_kg is a keyword-only legacy name, accepted only with weight_unit 'kg' (lead ruling A R1)."""
+    res = calc_safety.drug_dose(medicine, age_years, weight, indication=indication, route=route,
                                 strength_mg=strength_mg, strength_per_ml=strength_per_ml,
-                                pregnant=pregnant, weight_confirmed=weight_confirmed)
+                                pregnant=pregnant, weight_confirmed=weight_confirmed,
+                                weight_unit=weight_unit, weight_kg=weight_kg)
     table = _table()
     meanings = table.get("status_meanings") or {}
     by_id = {e.get("id"): e for e in table.get("entries", [])}
@@ -136,23 +140,35 @@ TOOLS = [
     {"name": "drug_dose", "fn": drug_dose,
      "description": ("Dose of a medicine from the vetted offline dose table, worked out for one "
                      "person's age and weight. Returns the dose, maximums, warnings, sources and "
-                     "the entry's status, or a list of uses to choose from, or an error. A weight that "
+                     "the entry's status, or a list of uses to choose from, or an error. Give the weight exactly "
+                     "as read on the scale with its unit (weight_unit kg, lb or g); never convert it "
+                     "yourself - the tool converts. A call without the unit gets no dose. A weight that "
                      "is not plausible for the age gets CHECK THE WEIGHT and no dose: re-check the "
-                     "units (kg, not g or lb) before calling again. Never "
+                     "number and its unit before calling again. Never "
                      "give a dose this tool did not return."),
      "inputSchema": {"type": "object", "properties": {
          "medicine": dict(_STR, description="Medicine name, e.g. paracetamol or acetaminophen"),
          "age_years": dict(_NUM, description="Age in years (e.g. 0.5 for 6 months)"),
-         "weight_kg": dict(_NUM, description="Body weight in kilograms (pounds / 2.2)"),
+         "weight": dict(_NUM, description="Body weight as read on the scale, in the unit given in weight_unit "
+                                          "(do not convert it)"),
+         "weight_unit": {"type": "string", "enum": ["kg", "lb", "g"], "description": (  # = calc_safety.WEIGHT_UNITS (tested)
+             "Unit the person was weighed in: kg (kilograms), lb (pounds) or g (grams). Required; the tool "
+             "never assumes kg. Ounces, stone and mg are not accepted.")},
          "indication": dict(_STR, description="What it is for, or an entry id from list_medicines"),
          "route": dict(_STR, description="oral, rectal, IM, IV, topical ... (optional)"),
          "strength_mg": dict(_NUM, description="Tablet strength in mg, to count tablets (optional)"),
          "strength_per_ml": dict(_NUM, description="Liquid strength in mg per mL (optional)"),
          "pregnant": {"type": "boolean", "description": "True if the person is pregnant"},
          "weight_confirmed": {"type": "boolean", "description": (
-             "Only after a CHECK THE WEIGHT reply: true if the weight really is that many kg "
-             "(re-weighed). Never set it to get past the check without re-checking.")}},
-         "required": ["medicine", "age_years", "weight_kg"]}},
+             "Only after a CHECK THE WEIGHT reply: true if the weight really is the number as entered, in its "
+             "weight_unit (re-weighed). Never set it to get past the check without re-checking.")}},
+         "required": ["medicine", "age_years", "weight", "weight_unit"]},
+     # round 19: these required fields are checked by calc_safety itself (fuller refusal text, legacy
+     # weight_kg accepted for weight, ASSUME_KG_WHEN_UNIT_MISSING toggle), not by call_tool's generic check
+     "checked_by_fn": ["weight", "weight_unit"],
+     # round 19 merge (vetter B O1): weight_kg is no longer offered to the model (a field named kg invites a
+     # converted number); older callers may still send it, and calc_safety accepts it only with weight_unit 'kg'
+     "legacy_args": ["weight_kg"]},
     {"name": "list_medicines", "fn": list_medicines,
      "description": ("List the medicines in the offline dose table (names, ids, uses, routes, "
                      "status). Optional query filters by name, use or id."),
@@ -180,8 +196,10 @@ def call_tool(name, arguments):
     if t is None:
         raise KeyError(name)
     props = t["inputSchema"]["properties"]
-    args = {k: v for k, v in (arguments or {}).items() if k in props and v is not None}
-    missing = [k for k in t["inputSchema"].get("required", []) if k not in args]
+    legacy = t.get("legacy_args", ())
+    args = {k: v for k, v in (arguments or {}).items() if (k in props or k in legacy) and v is not None}
+    missing = [k for k in t["inputSchema"].get("required", []) if k not in args
+               and k not in t.get("checked_by_fn", ())]
     if missing:
         return {"error": "Missing argument(s): %s" % ", ".join(missing)}
     return t["fn"](**args)
@@ -259,20 +277,50 @@ def serve_builtin(stdin=None, stdout=None):
 
 
 # ------------------------------------------------------------------ optional SDK server
-def serve_sdk():
-    """Same tools through the official `mcp` package (version 2.x API: MCPServer)."""
+def sdk_schema_patch(app):
+    """Lead ruling A R2 (round 19 merge): make the SDK's advertised drug_dose schema require weight and
+    weight_unit, with the unit enum, as the built-in schema does. It touches a private attribute of the mcp
+    package (2.x), so any failure leaves the SDK schema as it was (calc_safety still refuses a call with no
+    unit). Returns True if the schema was patched."""
+    try:
+        params = app._tool_manager.get_tool("drug_dose").parameters
+        built = TOOL_BY_NAME["drug_dose"]["inputSchema"]
+        params["required"] = list(built["required"])
+        params["properties"].pop("weight_kg", None)      # legacy name: accepted, not offered (vetter B O1)
+        params["properties"]["weight_unit"]["enum"] = list(built["properties"]["weight_unit"]["enum"])
+        for k, v in built["properties"].items():   # same field descriptions as the built-in schema
+            if k in params["properties"] and v.get("description"):
+                params["properties"][k]["description"] = v["description"]
+        return True
+    except Exception as e:  # noqa: BLE001 - a schema patch must never stop the server
+        sys.stderr.write("SDK schema patch skipped (%s: %s); calc_safety still refuses a missing unit.\n"
+                         % (type(e).__name__, e))
+        return False
+
+
+def build_sdk_app():
+    """The SDK server object with all four tools registered (used by serve_sdk and the schema test).
+    Same tools through the official `mcp` package (version 2.x API: MCPServer)."""
     from mcp.server.mcpserver import MCPServer
 
     app = MCPServer(SERVER_NAME, instructions=INSTRUCTIONS, version=SERVER_VERSION)
 
     @app.tool(name="drug_dose", description=TOOL_BY_NAME["drug_dose"]["description"])
-    def _drug_dose(medicine: str, age_years: float, weight_kg: float, indication: str | None = None,
+    def _drug_dose(medicine: str, age_years: float, weight: float | None = None,
+                   weight_unit: str | None = None, indication: str | None = None,
                    route: str | None = None, strength_mg: float | None = None,
                    strength_per_ml: float | None = None, pregnant: bool | None = None,
-                   weight_confirmed: bool | None = None) -> str:
-        return json.dumps(drug_dose(medicine, age_years, weight_kg, indication, route,
-                                    strength_mg, strength_per_ml, pregnant, weight_confirmed),
+                   weight_confirmed: bool | None = None, weight_kg: float | None = None) -> str:
+        # round 19: weight and weight_unit have Python defaults so a missing one reaches calc_safety's refusal
+        # text (the SDK would otherwise answer with a bare validation error). The advertised schema is patched
+        # below to mark them required, with the unit enum (lead ruling A R2). weight_kg stays accepted for older
+        # callers but is taken out of the advertised schema (vetter B O1), as on the built-in path.
+        return json.dumps(drug_dose(medicine, age_years, weight, indication, route,
+                                    strength_mg, strength_per_ml, pregnant, weight_confirmed,
+                                    weight_unit, weight_kg=weight_kg),
                           ensure_ascii=False, indent=1)
+
+    sdk_schema_patch(app)
 
     @app.tool(name="list_medicines", description=TOOL_BY_NAME["list_medicines"]["description"])
     def _list_medicines(query: str | None = None) -> str:
@@ -286,7 +334,12 @@ def serve_sdk():
     def _get_card(card_id: str) -> str:
         return json.dumps(get_card(card_id), ensure_ascii=False, indent=1)
 
-    app.run("stdio")
+    return app
+
+
+def serve_sdk():
+    """Same tools through the official `mcp` package (version 2.x API: MCPServer)."""
+    build_sdk_app().run("stdio")
 
 
 def selftest():
@@ -297,7 +350,7 @@ def selftest():
     s = search_cards("burn", limit=1)
     top = s["results"][0] if s["results"] else None
     print("Search 'burn' top card:", top and "%s (%s)" % (top["card_id"], top["status"]))
-    d = drug_dose("paracetamol", 30, 70)
+    d = drug_dose("paracetamol", 30, weight=70, weight_unit="kg")
     print("Dose check paracetamol 30 y 70 kg:",
           "answered" if "error" not in d else "ERROR " + d["error"][:100],
           "| status:", d.get("status"))

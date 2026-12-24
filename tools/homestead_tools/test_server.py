@@ -1,3 +1,4 @@
+# round 19 merge (2026-12-24): drug_dose calls on the live module name weight_unit='kg' (round19_migrate_tests.py)
 """Tests for server.py, cards.py and build_index.py using FAKE data only
 (test_data/drug_doses.json and the fixture cards in test_data/cards).
 
@@ -41,8 +42,8 @@ def test_drug_dose_wraps_calc_exactly():
         (("testamol", 10, 30), {"indication": "fever", "route": "Oral", "strength_mg": 500}),
     ]
     for args, kw in cases:
-        raw = calc_safety.drug_dose(*args, **kw)
-        wrapped = server.drug_dose(*args, **kw)
+        raw = calc_safety.drug_dose(*args, **kw, weight_unit='kg')
+        wrapped = server.drug_dose(*args, **kw, weight_unit='kg')
         for k, v in raw.items():
             if k in ("choose", "use_instead"):  # only status fields added to each item
                 for a, b in zip(v, wrapped[k]):
@@ -53,10 +54,10 @@ def test_drug_dose_wraps_calc_exactly():
 
 
 def test_drug_dose_carries_status():
-    r = server.drug_dose("testamol", 10, 30, indication="fever", route="Oral")
+    r = server.drug_dose("testamol", 10, 30, indication="fever", route="Oral", weight_unit='kg')
     assert r["status"] == "Provisional"
     assert r["status_note"] == calc_safety.load_table()["status_meanings"]["Provisional"]
-    c = server.drug_dose("testacillin", 30, 70)
+    c = server.drug_dose("testacillin", 30, 70, weight_unit='kg')
     assert c["choose"] and all(it["status_by_id"] for it in c["choose"])
     for it in c["choose"]:
         for i, st in it["status_by_id"].items():
@@ -65,7 +66,7 @@ def test_drug_dose_carries_status():
 
 def test_call_tool_arguments():
     assert "error" in server.call_tool("drug_dose", {"medicine": "testamol"})  # missing age/weight
-    r = server.call_tool("drug_dose", {"medicine": "testamol", "age_years": 10, "weight_kg": 30,
+    r = server.call_tool("drug_dose", {"medicine": "testamol", "age_years": 10, "weight_kg": 30, "weight_unit": "kg",
                                        "indication": "fever", "route": "Oral", "junk": 1,
                                        "strength_mg": None})
     assert r["id"] == "TEST-testamol-oral"
@@ -181,12 +182,12 @@ def test_stdio_round_trip_builtin():
         assert names == {"drug_dose", "list_medicines", "search_cards", "get_card"}
         r = _rpc(proc, {"jsonrpc": "2.0", "id": 3, "method": "tools/call",
                         "params": {"name": "drug_dose", "arguments": {
-                            "medicine": "testamol", "age_years": 10, "weight_kg": 30,
+                            "medicine": "testamol", "age_years": 10, "weight_kg": 30, "weight_unit": "kg",
                             "indication": "fever", "route": "Oral"}}})
         body = json.loads(r["result"]["content"][0]["text"])
         assert r["result"]["isError"] is False
         assert body == json.loads(json.dumps(server.drug_dose("testamol", 10, 30, indication="fever",
-                                                              route="Oral")))
+                                                              route="Oral", weight_unit='kg')))
         s = _rpc(proc, {"jsonrpc": "2.0", "id": 4, "method": "tools/call",
                         "params": {"name": "search_cards", "arguments": {"query": "boil"}}})
         assert json.loads(s["result"]["content"][0]["text"])["results"][0]["card_id"] == "H901"
@@ -222,7 +223,7 @@ def test_stdio_round_trip_sdk():
                 assert {t.name for t in tools.tools} == {"drug_dose", "list_medicines",
                                                          "search_cards", "get_card"}
                 r = await s.call_tool("drug_dose", {"medicine": "testamol", "age_years": 10,
-                                                    "weight_kg": 30, "indication": "fever",
+                                                    "weight_kg": 30, "weight_unit": "kg", "indication": "fever",
                                                     "route": "Oral"})
                 body = json.loads(r.content[0].text)
                 assert body["id"] == "TEST-testamol-oral" and body["status"] == "Provisional"
