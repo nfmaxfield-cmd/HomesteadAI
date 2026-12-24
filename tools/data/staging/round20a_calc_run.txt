@@ -1,0 +1,80 @@
+# round20a_calc_run.txt - calculator (calc_safety.drug_dose) on a TEMP copy: base drug_doses.json + round20a_draft.json (4 patches, 5 new entries). Live table not written. 2026-12-24
+
+TDF/3TC | age 25 | 60 kg | 'HIV PEP after rape' | preg=None
+   -> {"confirm": ["tenofovir_lamivudine_hiv_pep"]}
+   alts: []
+TDF/3TC | age 25 | 60 kg | 'HIV PEP after rape, within 72 hours' | preg=None
+   -> {"id": "tenofovir_lamivudine_hiv_pep", "fixed_dose": "One tablet of tenofovir disoproxil fumarate 300 mg/lamivudine 300 mg once daily for 28 days, together with a third drug (WHO CMR 2020 Annex 9: '300 mg/300 mg 1 tablet once daily 28 days'; MSF 2014: 'TDF*/3TC', '300 mg/300 mg 1 tablet x 1/day', 'PEP for 28 days').", "arithmetic": "Fixed dose (not weight-based): One tablet of tenofovir disoproxil fumarate 300 mg/lamivudine 300 mg once daily for 28 days, together with a third drug (WHO CMR 2020 Annex 9: '300 mg/300 mg 1 tablet once daily 28 days'; MSF 2014: 'TDF*/3TC', '300 mg/300 mg 1 tablet x 1/day', 'PEP for 28 days').", "duration": "28 days (WHO CMR 2020; MSF 2014; CDC 28-day course)"}
+   alts: []
+TDF/3TC | age 25 | 60 kg | 'HIV PEP after rape, not within 72 hours' | preg=None
+   -> {"confirm": ["tenofovir_lamivudine_hiv_pep"]}
+   alts: []
+TDF/3TC | age 25 | 60 kg | 'HIV treatment, within 72 hours' | preg=None
+   -> {"error": "No vetted tenofovir disoproxil fumarate/lamivudine entry for 'HIV treatment, within 72 hours'. Listed uses: HIV post-exposure prophylaxis (HIV PEP after rape or sexual assault or other exposure; only within 72 hours of exposure) (tenofovir_lamivudine_hiv_pep)"}
+   alts: []
+TDF/3TC | age 25 | 60 kg | 'HIV PEP, within 72 hours' | preg=True
+   -> {"id": "tenofovir_lamivudine_hiv_pep", "fixed_dose": "One tablet of tenofovir disoproxil fumarate 300 mg/lamivudine 300 mg once daily for 28 days, together with a third drug (WHO CMR 2020 Annex 9: '300 mg/300 mg 1 tablet once daily 28 days'; MSF 2014: 'TDF*/3TC', '300 mg/300 mg 1 tablet x 1/day', 'PEP for 28 days').", "arithmetic": "Fixed dose (not weight-based): One tablet of tenofovir disoproxil fumarate 300 mg/lamivudine 300 mg once daily for 28 days, together with a third drug (WHO CMR 2020 Annex 9: '300 mg/300 mg 1 tablet once daily 28 days'; MSF 2014: 'TDF*/3TC', '300 mg/300 mg 1 tablet x 1/day', 'PEP for 28 days').", "duration": "28 days (WHO CMR 2020; MSF 2014; CDC 28-day course)"}
+   alts: []
+TDF/3TC | age 9 | 28 kg | 'HIV PEP, within 72 hours' | preg=None
+   -> {"id": "tenofovir_lamivudine_hiv_pep", "error": "Not covered under age 10 years (person is 9). No vetted dose covers this person; get help."}
+   alts: []
+TDF/3TC | age 12 | 29 kg | 'HIV PEP, within 72 hours' | preg=None
+   -> {"id": "tenofovir_lamivudine_hiv_pep", "error": "Not covered under 30 kg (person is 29 kg). No vetted dose covers this person; get help."}
+   alts: []
+tenofovir/lamivudine | age 14 | 45 kg | 'tenofovir_lamivudine_hiv_pep' | preg=None
+   -> {"id": "tenofovir_lamivudine_hiv_pep", "fixed_dose": "One tablet of tenofovir disoproxil fumarate 300 mg/lamivudine 300 mg once daily for 28 days, together with a third drug (WHO CMR 2020 Annex 9: '300 mg/300 mg 1 tablet once daily 28 days'; MSF 2014: 'TDF*/3TC', '300 mg/300 mg 1 tablet x 1/day', 'PEP for 28 days').", "arithmetic": "Fixed dose (not weight-based): One tablet of tenofovir disoproxil fumarate 300 mg/lamivudine 300 mg once daily for 28 days, together with a third drug (WHO CMR 2020 Annex 9: '300 mg/300 mg 1 tablet once daily 28 days'; MSF 2014: 'TDF*/3TC', '300 mg/300 mg 1 tablet x 1/day', 'PEP for 28 days').", "duration": "28 days (WHO CMR 2020; MSF 2014; CDC 28-day course)"}
+   alts: []
+dolutegravir | age 25 | 60 kg | 'HIV PEP, within 72 hours' | preg=None
+   -> {"id": "dolutegravir_hiv_pep", "fixed_dose": "Dolutegravir 50 mg once daily for 28 days, with the two-drug backbone (WHO CMR 2020 Annex 9: 'Dolutegravir 50 mg can be used once daily from 20 kg.'; 28 days).", "arithmetic": "Fixed dose (not weight-based): Dolutegravir 50 mg once daily for 28 days, with the two-drug backbone (WHO CMR 2020 Annex 9: 'Dolutegravir 50 mg can be used once daily from 20 kg.'; 28 days).", "duration": "28 days (WHO CMR 2020; CDC 28-day course)"}
+   alts: []
+dolutegravir | age 8 | 19 kg | 'HIV PEP, within 72 hours' | preg=None
+   -> {"id": "dolutegravir_hiv_pep", "error": "Not covered under 20 kg (person is 19 kg). No vetted dose covers this person; get help."}
+   alts: []
+dolutegravir | age 8 | 22 kg | 'HIV PEP, within 72 hours' | preg=None
+   -> {"id": "dolutegravir_hiv_pep", "fixed_dose": "Dolutegravir 50 mg once daily for 28 days, with the two-drug backbone (WHO CMR 2020 Annex 9: 'Dolutegravir 50 mg can be used once daily from 20 kg.'; 28 days).", "arithmetic": "Fixed dose (not weight-based): Dolutegravir 50 mg once daily for 28 days, with the two-drug backbone (WHO CMR 2020 Annex 9: 'Dolutegravir 50 mg can be used once daily from 20 kg.'; 28 days).", "duration": "28 days (WHO CMR 2020; CDC 28-day course)"}
+   alts: []
+Engerix-B | age 15 | 50 kg | 'hepatitis B vaccination' | preg=None
+   -> {"id": "hepatitis_b_vaccine_under20", "fixed_dose": "Engerix-B 0.5 mL (10 mcg) IM per dose; 3 doses on a 0-, 1-, 6-month schedule (label, birth through 19 years). WHO CMR and MSF 2014 schedules: see warnings.", "arithmetic": "Fixed dose (not weight-based): Engerix-B 0.5 mL (10 mcg) IM per dose; 3 doses on a 0-, 1-, 6-month schedule (label, birth through 19 years). WHO CMR and MSF 2014 schedules: see warnings.", "duration": "3-dose series (label); MSF 2014 4 doses (accelerated)"}
+   alts: []
+hepatitis B vaccine | age 19.99 | 60 kg | 'hepatitis B vaccination' | preg=None
+   -> {"id": "hepatitis_b_vaccine_under20", "fixed_dose": "Engerix-B 0.5 mL (10 mcg) IM per dose; 3 doses on a 0-, 1-, 6-month schedule (label, birth through 19 years). WHO CMR and MSF 2014 schedules: see warnings.", "arithmetic": "Fixed dose (not weight-based): Engerix-B 0.5 mL (10 mcg) IM per dose; 3 doses on a 0-, 1-, 6-month schedule (label, birth through 19 years). WHO CMR and MSF 2014 schedules: see warnings.", "duration": "3-dose series (label); MSF 2014 4 doses (accelerated)"}
+   alts: []
+hepatitis B vaccine | age 20 | 60 kg | 'hepatitis B vaccination' | preg=None
+   -> {"id": "hepatitis_b_vaccine_20plus", "fixed_dose": "Engerix-B 1 mL (20 mcg) IM per dose; 3 doses on a 0-, 1-, 6-month schedule (label, adults 20 and older). WHO CMR and MSF 2014 schedules: see warnings.", "arithmetic": "Fixed dose (not weight-based): Engerix-B 1 mL (20 mcg) IM per dose; 3 doses on a 0-, 1-, 6-month schedule (label, adults 20 and older). WHO CMR and MSF 2014 schedules: see warnings.", "duration": "3-dose series (label); MSF 2014 4 doses (accelerated)"}
+   alts: []
+hepatitis B vaccine | age 30 | 60 kg | 'hepatitis B vaccination' | preg=True
+   -> {"id": "hepatitis_b_vaccine_20plus", "fixed_dose": "Engerix-B 1 mL (20 mcg) IM per dose; 3 doses on a 0-, 1-, 6-month schedule (label, adults 20 and older). WHO CMR and MSF 2014 schedules: see warnings.", "arithmetic": "Fixed dose (not weight-based): Engerix-B 1 mL (20 mcg) IM per dose; 3 doses on a 0-, 1-, 6-month schedule (label, adults 20 and older). WHO CMR and MSF 2014 schedules: see warnings.", "duration": "3-dose series (label); MSF 2014 4 doses (accelerated)"}
+   alts: []
+hepatitis B vaccine | age 0.02 | 3.5 kg | 'hepatitis B vaccination' | preg=None
+   -> {"id": "hepatitis_b_vaccine_under20", "error": "None of the 2 vetted hepatitis B vaccine entries for this use covers this person. Nearest: hepatitis_b_vaccine_under20 (age up to 19.99 years, not newborns under 1 month): Newborns (under 1 month) are not covered by this source. Others: hepatitis_b_vaccine_20plus (age 20 years and over). No vetted dose covers this person; get help."}
+   alts: []
+prednisolone | age 50 | 70 kg | 'steroid sick day' | preg=None
+   -> {"confirm": ["prednisolone_sick_day_under10mg"]}
+   alts: []
+prednisolone | age 50 | 70 kg | 'steroid sick day, usual dose under 10 mg' | preg=None
+   -> {"id": "prednisolone_sick_day_under10mg", "fixed_dose": "Usual prednisolone dose under 10 mg a day: 'Take 5mg twice daily (morning and evening).' until better, then back to the usual dose (UHS NHS leaflet). Vomited or diarrhoea within 30 minutes of a dose: take another dose straight away.", "arithmetic": "Fixed dose (not weight-based): Usual prednisolone dose under 10 mg a day: 'Take 5mg twice daily (morning and evening).' until better, then back to the usual dose (UHS NHS leaflet). Vomited or diarrhoea within 30 minutes of a dose: take another dose straight away.", "duration": "until recovered from the illness, then the usual dose (UHS NHS)"}
+   alts: []
+prednisolone | age 50 | 70 kg | 'steroid sick day, usual dose not under 10 mg' | preg=None
+   -> {"confirm": ["prednisolone_sick_day_under10mg"]}
+   alts: []
+prednisolone | age 50 | 70 kg | None | preg=None
+   -> {"choose": ["steroid sick-day rules (unwell while on regular daily predni", "allergic and inflammatory diseases or reactions (symptom tre", "asthma attack", "croup", "trichinellosis (trichinosis)"]}
+   alts: []
+prednisolone | age 12 | 40 kg | 'steroid sick day, usual dose under 10 mg' | preg=None
+   -> {"id": "prednisolone_sick_day_under10mg", "error": "Not covered under age 18 years (person is 12). No vetted dose covers this person; get help."}
+   alts: []
+levonorgestrel | age 25 | 60 kg | 'emergency contraception after unprotected sex' | preg=None
+   -> {"id": "levonorgestrel_emergency_contraception", "fixed_dose": "One 1.5 mg tablet once, as soon as possible: WHO SmPC preferably within 12 hours and no later than 72 hours; Plan B US label within 72 hours (3 days); MSF preferably within 72 hours, still recommended up to 120 hours (5 days). Vomited: MSF within 2 hours re-administer at once; WHO within 3 hours take another tablet at once; Plan B within 2 hours call a health professional about repeating. Repeated vomiting: tablet may be given vaginally (WHO SmPC).", "arithmetic": "Fixed dose (not weight-based): One 1.5 mg tablet once, as soon as possible: WHO SmPC preferably within 12 hours and no later than 72 hours; Plan B US label within 72 
+   alts: [('Taking enzyme-inducing medicines: double dose', True), ('Girl 10 to under 16 (WHO SmPC: only with medical supervision; MSF prin', False)]
+tetanus vaccine | age 25 | 60 kg | 'wound' | preg=None
+   -> {"id": "tetanus_vaccine_wound_7plus", "fixed_dose": "One dose of Tdap (preferred, especially 11+ with no Tdap before) or Td (CDC), 0.5 ml IM (MSF; Boostrix FDA label), if the wound rule says so. Booster every 10 years (CDC). Unvaccinated adult: MSF TV1 now, TV2 at least 4 weeks later, TV3 6 months to 1 year after TV2, TV4 1-5 years later, TV5 1-10 years later; CDC 3 doses, one Tdap.", "arithmetic": "Fixed dose (not weight-based): One dose of Tdap (preferred, especially 11+ with no Tdap before) or Td (CDC), 0.5 ml IM (MSF; Boostrix FDA label), if the wound rule says so. Booster every 10 years (CDC). Unvaccinated adult: MSF TV1 now, TV2 at least 4 weeks later, TV3 6 months to 1 year after TV2,
+   alts: []
+amoxicillin | age 3 | 14 kg | 'pneumonia' | preg=None
+   -> {"id": "amoxicillin_severe", "arithmetic": "13.33-13.33 mg/kg x 14 kg = 186.66-186.66 mg per dose; 186.66 mg x 3 doses a day = 559.99 mg a day"}
+   alts: [('US label 12-hourly option', True), ('Medsafe NZ label', True), ("MSF pneumonia without signs of severity (MSF 'high dosage')", True), ('Solomon Islands STM pneumonia dose', True), ("MSF 'Pneumonia in children under 5' (content updated April 2026): outp", True)]
+amoxicillin | age 40 | 70 kg | 'pneumonia' | preg=None
+   -> {"id": "amoxicillin_severe_adult", "fixed_dose": "40 kg and over and adults: 500 mg every 8 hours, or 875 mg every 12 hours (US label). Medsafe lower respiratory tract: 500 mg every 8 hours.", "arithmetic": "Fixed dose (not weight-based): 40 kg and over and adults: 500 mg every 8 hours, or 875 mg every 12 hours (US label). Medsafe lower respiratory tract: 500 mg every 8 hours."}
+   alts: [('MSF pneumonia without signs of severity, adult', True)]
+epinephrine | age 30 | 70 kg | 'anaphylaxis' | preg=None
+   -> {"choose": ["Anaphylaxis (severe allergic reaction)", "stridor in anaphylaxis (noisy breathing from throat swelling"]}
+   alts: []

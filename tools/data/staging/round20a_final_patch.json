@@ -1,0 +1,568 @@
+{
+ "title": "Round 20a medicine draft (2026-12-24): append-only patches on 4 live entries + 5 new entries (HIV PEP x2, hepatitis B vaccine x2, prednisolone sick day). NOT applied. Apply only after two independent vets.",
+ "how_to_apply": "'patches': find each live entry by id; 'append': add each list item to the named list field (no 'set', nothing removed). 'new_entries': add each complete entry to 'entries'.",
+ "patches": [
+  {
+   "id": "levonorgestrel_emergency_contraception",
+   "append": {
+    "sources": [
+     {
+      "source": "WHO/UNFPA/UNHCR, 'Clinical management of rape and intimate partner violence survivors: developing protocols for use in humanitarian settings' (2020), copy hosted by UNHCR Emergency Handbook (credited to WHO under the owner's document-library rule, 2026-12-24); search returned cms.emergency.unhcr.org, which redirected (302, same domain) to this URL. Read in 4 fetches",
+      "url": "https://emergency.unhcr.org/sites/default/files/2024-01/CMR-IPV-protocols%20(humanitarian).pdf",
+      "quote": "Part 3, Step 5, 'Instructions for taking emergency contraception pills': \"If she vomits within 2 hours after taking EC pills, she should return for another dose as soon as possible.\" \"If the patient had been taking one of these medications before the rape, she will need to take a double dose of EC pills.\" (the same bullet names \"enzyme-inducing medications (e.g. rifampicin or efavirenz)\"; full sentence over the tool's quote limit). Annex: \"Single-dose 1.5 mg LNG (or 2 x 0.75 mg LNG tablets)\", \"within 120 hours after the incident\". [fetch-tool output: the drafter asked for short exact quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+      "tier": 1,
+      "date": "2026-12-24"
+     },
+     {
+      "source": "MSF (Medecins Sans Frontieres), 'Medical protocol for sexual violence care' (2014), English, hosted on anesthesiologist.msf.org (MSF's own site). Read in 1 fetch",
+      "url": "https://anesthesiologist.msf.org/sites/default/files/imce/GAS/Gynecologue/164211%20En_Med%20Protocol%20Sex%20Violence_2014.pdf",
+      "quote": "\"if the woman vomits within 2 hours after taking ECP, she should take another dose\"; \"A double dose of EC is recommended (3 mg levonorgestrel)\" with \"ARVs like efavirenz (EFZ) or rifampicin\". [fetch-tool output: the drafter asked for short exact quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+      "tier": 1,
+      "date": "2026-12-24"
+     }
+    ],
+    "strengths": [
+     "0.75 mg tablet: 2 x 0.75 mg tablets = one 1.5 mg dose (WHO CMR 2020 Annex: 'Single-dose 1.5 mg LNG (or 2 x 0.75 mg LNG tablets)') (drafter round 20a, 2026-12-24)"
+    ],
+    "warnings": [
+     "After rape (WHO CMR 2020; MSF 2014 sexual-violence protocol): vomited within 2 hours -> another dose as soon as possible; enzyme-inducing medicines (e.g. rifampicin, efavirenz) taken before the rape -> double dose (MSF 2014: 3 mg levonorgestrel). Same rules as the live MSF Essential Drugs line. (drafter round 20a, 2026-12-24)"
+    ],
+    "field_notes": [
+     "[drafter round 20a 2026-12-24] Card H472 items 'EC vomiting re-dose' and 'enzyme-inducer double dose' moved here. Two more publishers' documents opened (WHO/UNFPA/UNHCR CMR 2020; MSF 2014 protocol): both print the 2-hour re-dose and the double dose, agreeing with the live MSF ED and WHO SmPC doubling. CMR 'within 120 hours' agrees with MSF. No live value changed; status stays Provisional (the chosen lower age 10 is unchanged)."
+    ]
+   }
+  },
+  {
+   "id": "tetanus_vaccine_wound_7plus",
+   "append": {
+    "sources": [
+     {
+      "source": "WHO/UNFPA/UNHCR, 'Clinical management of rape and intimate partner violence survivors: developing protocols for use in humanitarian settings' (2020), copy hosted by UNHCR Emergency Handbook (credited to WHO under the owner's document-library rule, 2026-12-24); search returned cms.emergency.unhcr.org, which redirected (302, same domain) to this URL. Read in 4 fetches",
+      "url": "https://emergency.unhcr.org/sites/default/files/2024-01/CMR-IPV-protocols%20(humanitarian).pdf",
+      "quote": "Part 3, Step 5 'Prevent tetanus': \"second dose at 4 weeks, third dose at 6 months to 1 year\". \"If she has not been fully vaccinated, vaccinate immediately, no matter how long it has been since the incident.\" \"Tetanus usually has an incubation period of 3-21 days, but it can be many months.\" Table 3.2 (cells as extracted): \"3 or more doses No, unless last dose > 10 years ago\" (clean/minor wound); \"No, unless last dose > 5 years ago\" (all other wounds); footnote \"For persons 7 years and older, Td is preferred to tetanus toxoid alone.\" (Uncertain or fewer than 3 doses: TT yes; TIG for all other wounds - the tool reconstructed these rows from garbled cells, not verbatim.) [fetch-tool output: the drafter asked for short exact quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+      "tier": 1,
+      "date": "2026-12-24"
+     },
+     {
+      "source": "MSF (Medecins Sans Frontieres), 'Medical protocol for sexual violence care' (2014), English, hosted on anesthesiologist.msf.org (MSF's own site). Read in 1 fetch",
+      "url": "https://anesthesiologist.msf.org/sites/default/files/imce/GAS/Gynecologue/164211%20En_Med%20Protocol%20Sex%20Violence_2014.pdf",
+      "quote": "\"TV1 Day 0\", \"TV2 4 weeks after TV1\", \"TV3 6 months after TV2\", \"TV4 1 year after TV3\", \"TV5 1 year after TV4\". [fetch-tool output: the drafter asked for short exact quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+      "tier": 1,
+      "date": "2026-12-24"
+     }
+    ],
+    "warnings": [
+     "After rape or sexual violence (WHO CMR 2020): any break in skin or mucosa - if not fully vaccinated, vaccinate immediately, no matter how long it has been since the incident; second dose at 4 weeks, third dose at 6 months to 1 year. Table 3.2 uses the same 10-year (clean/minor) and 5-year (other wounds) rule as CDC/MSF; for 7 years and older Td is preferred to tetanus toxoid alone. (drafter round 20a, 2026-12-24)"
+    ],
+    "disagreements": [
+     "Tetanus series intervals, same use (unvaccinated adult/adolescent): MSF Clinical guidelines (live) TV2 4 weeks after TV1, TV3 6 months-1 year after TV2, TV4 1-5 years after, TV5 1-10 years after; MSF 2014 sexual-violence protocol TV3 '6 months after TV2', TV4 '1 year after TV3', TV5 '1 year after TV4'; WHO CMR 2020 dose 2 at 4 weeks, dose 3 at 6 months to 1 year; WHO PQ Boostrix 1 and 6 months; CDC 3 doses. All agree on dose 2 at about 4 weeks; later intervals differ. All shown, not ranked (MSF 2014 is the older MSF document). (drafter round 20a, 2026-12-24)"
+    ],
+    "field_notes": [
+     "[drafter round 20a 2026-12-24] Card H472 tetanus schedule moved here. Added WHO CMR 2020 and MSF 2014 as sources. Live status (Verified) is not touched by this append-only patch; the new sources add a schedule disagreement only, no new dose amount."
+    ]
+   }
+  },
+  {
+   "id": "amoxicillin_severe",
+   "append": {
+    "sources": [
+     {
+      "source": "MSF Clinical guidelines, 'Pneumonia in children under 5 years of age' ('Content updated: April 2026', 'Published: December 2026'). Read in 1 fetch",
+      "url": "https://medicalguidelines.msf.org/viewport/CG/english/pneumonia-in-children-under-5-years-of-age-16689531.html",
+      "quote": "\"amoxicillin PO: 40 to 45 mg/kg (max. 1 g) 2 times daily for 5 days\" (outpatient, \"Treat as outpatient, unless there is an indication to admit for inpatient care\"); severe: \"ampicillin slow IV: 50 mg/kg (max. 1 g) every 8 hours\", \"switch to amoxicillin/clavulanic acid (co-amoxiclav) PO\", \"complete a total of 5 to 7 days of treatment\"; \"Reassess all children if there is no clinical improvement after 48-72 hours of treatment\". Age groups printed: \"Neonates under 1 month\", \"Infants 1 to < 6 months\", \"Children 6 months to 15 years\" (the fetch did not tie the outpatient line to one group). 'Under 2 months / 2 months to 5 years' wording: not printed in this version. [fetch-tool output: the drafter asked for short exact quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+      "tier": 1,
+      "date": "2026-12-24"
+     }
+    ],
+    "alternative_doses": [
+     {
+      "label": "MSF 'Pneumonia in children under 5' (content updated April 2026): outpatient amoxicillin - TEXT ONLY",
+      "when": "pneumonia treated as outpatient (no indication to admit). Age group: the page lists 'Neonates under 1 month', 'Infants 1 to < 6 months', 'Children 6 months to 15 years'; the fetch did not tie this line to one group - re-open before use. Text only (no calculated amount): drafter choice, because the age group is not confirmed.",
+      "dose_mg_per_kg": null,
+      "frequency": "2 times daily",
+      "max_single_dose_mg": null,
+      "max_daily_mg": null,
+      "max_daily_mg_per_kg": null,
+      "duration": "5 days (MSF)",
+      "fixed_dose": "amoxicillin PO: 40 to 45 mg/kg (max. 1 g) 2 times daily for 5 days (MSF, April 2026 text)",
+      "source_url": "https://medicalguidelines.msf.org/viewport/CG/english/pneumonia-in-children-under-5-years-of-age-16689531.html",
+      "quote": "\"amoxicillin PO: 40 to 45 mg/kg (max. 1 g) 2 times daily for 5 days\" [fetch-tool output: the drafter asked for short exact quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+      "min_age_years": null,
+      "max_age_years": null,
+      "min_weight_kg": null,
+      "max_weight_kg": null,
+      "covers_outside_main": false,
+      "doses_per_day": [
+       2,
+       2
+      ]
+     }
+    ],
+    "warnings": [
+     "Course length (not a dose amount): MSF under-5 page (April 2026) outpatient 5 days; severe pneumonia started on IV ampicillin, then co-amoxiclav by mouth: 'complete a total of 5 to 7 days of treatment'; reassess if no improvement after 48-72 hours (then MSF adds azithromycin). Live alternatives: MSF 5 days (2026-12-17 read), Solomon Islands STM 7 days; US label prints no length. WHO pocket book 3 vs 5 days (non-HIV vs HIV settings) and MedlinePlus adult 3-5 days were NOT re-opened this round (GAP). (drafter round 20a, 2026-12-24)"
+    ],
+    "disagreements": [
+     "MSF child pneumonia dose changed between reads: live alternative (vetter B 2026-12-17) 'amoxicillin PO: 30 mg/kg 3 times daily for 5 days' (MSF 'high dosage'); MSF under-5 page re-opened 2026-12-24 ('Content updated: April 2026', 'Published: December 2026') prints '40 to 45 mg/kg (max. 1 g) 2 times daily for 5 days'. Both kept (owner rule: never drop a sourced figure); the newer page text is a text-only alternative. Lead/vetters: re-open both MSF pages and decide whether the 2026-12-17 line is superseded. (drafter round 20a, 2026-12-24)"
+    ],
+    "field_notes": [
+     "[drafter round 20a 2026-12-24] Card H084 'course-length' and 'course-length-msf' items moved here. The entry 'duration' field is null and cannot be set in an append-only round; the lead may set it at merge (suggested text: the warning above). Main dose unchanged (owner decision 2026-12-17)."
+    ]
+   }
+  },
+  {
+   "id": "amoxicillin_severe_adult",
+   "append": {
+    "warnings": [
+     "Course length (not a dose amount): MSF adult pneumonia 5 days (live MSF alternative quote 'Adults: 1 g 3 times daily for 5 days'); US label and Medsafe quotes print no length. MedlinePlus adult 'usually 3 to 5 days' (card H084) was NOT re-opened this round (GAP). (drafter round 20a, 2026-12-24)"
+    ],
+    "field_notes": [
+     "[drafter round 20a 2026-12-24] Card H084 course-length item: only the live MSF quote supports a length here; no new page opened for adults (fetch budget). 'duration' is null; the lead may set it at merge."
+    ]
+   }
+  }
+ ],
+ "new_entries": [
+  {
+   "dose_mg_per_kg": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 10,
+   "max_age_years": null,
+   "min_weight_kg": 30,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "contraindications": [],
+   "warnings": [
+    "PEP is three drugs for 28 days (CDC: 'a 28-day course of a three-drug antiretroviral regimen'; WHO CMR and MSF 2014: 28 days). WHO CMR 2020 third drug: dolutegravir 50 mg once daily (see dolutegravir_hiv_pep). MSF 2014 third drug: atazanavir/ritonavir '300 mg/100 mg 1 tablet x 1/day' (no separate table entry drafted). CDC preferred regimens are different products (bictegravir/emtricitabine/tenofovir alafenamide, or dolutegravir with a backbone; mg not printed on the page read).",
+    "Pregnancy: WHO CMR 2020 'Pregnancy is not a contraindication to PEP.'; CDC 'The preferred PEP regimens remain the same during pregnancy.'",
+    "HIV testing: CDC follow-up HIV testing at 4-6 weeks and 12 weeks; MSF 2014 re-test after 3 months (card H472 also carries the WHO 6-month test)."
+   ],
+   "seek_help": [
+    "Exposure more than 72 hours ago, or the person may already have HIV: not PEP - get help.",
+    "Child under 10 years or under 30 kg: WHO CMR Annex 9 uses weight-band child regimens (zidovudine/lamivudine with lopinavir/ritonavir or dolutegravir) - not drafted (not read verbatim): GAP, get help."
+   ],
+   "disagreements": [
+    "Third drug differs by document, same use: WHO CMR 2020 dolutegravir 50 mg once daily; MSF 2014 atazanavir/ritonavir 300/100 mg once daily; CDC preferred bictegravir/emtricitabine/tenofovir alafenamide or dolutegravir-based (no mg on the page read). The TDF/3TC 300/300 mg once daily backbone and 28 days agree in WHO CMR and MSF 2014. Age/weight cut-off 'over 10 years (over 30 kg)' is WHO CMR only. All shown."
+   ],
+   "alternative_doses": [],
+   "field_notes": [
+    "[drafter round 20a 2026-12-24] NEW from card H472 'HIV prevention (PEP)' / 'PEP check'. Provisional: backbone dose agrees in two publishers' documents (WHO CMR 2020, MSF 2014) but the CMR row's drug names come from the fetch-tool summary, the MSF document is from 2014, and the age/weight band is single-source. min_age 10 / min_weight 30 = CMR 'over 10 years (over 30 kg)' (the calculator treats the limits as 'from'; the 'over' boundary is not resolved - vetters decide).",
+    "Confirm gate: 72-hour window (three sources agree). Negated or doubted answers are refused by the calculator's negation guard."
+   ],
+   "status": "Provisional",
+   "avoid_in_pregnancy": false,
+   "id": "tenofovir_lamivudine_hiv_pep",
+   "name": "tenofovir disoproxil fumarate/lamivudine",
+   "alternative_names": [
+    "TDF/3TC",
+    "tenofovir/lamivudine",
+    "tenofovir-lamivudine",
+    "tenofovir lamivudine",
+    "lamivudine/tenofovir"
+   ],
+   "route": "oral",
+   "indication": "HIV post-exposure prophylaxis (HIV PEP after rape or sexual assault or other exposure; only within 72 hours of exposure): adults and adolescents over 10 years and over 30 kg, with a third drug",
+   "frequency": "once daily",
+   "doses_per_day": [
+    1,
+    1
+   ],
+   "fixed_dose": "One tablet of tenofovir disoproxil fumarate 300 mg/lamivudine 300 mg once daily for 28 days, together with a third drug (WHO CMR 2020 Annex 9: '300 mg/300 mg 1 tablet once daily 28 days'; MSF 2014: 'TDF*/3TC', '300 mg/300 mg 1 tablet x 1/day', 'PEP for 28 days').",
+   "duration": "28 days (WHO CMR 2020; MSF 2014; CDC 28-day course)",
+   "strengths": [
+    "tenofovir disoproxil fumarate 300 mg/lamivudine 300 mg tablet (WHO CMR; MSF 2014)"
+   ],
+   "sources": [
+    {
+     "source": "WHO/UNFPA/UNHCR, 'Clinical management of rape and intimate partner violence survivors: developing protocols for use in humanitarian settings' (2020), copy hosted by UNHCR Emergency Handbook (credited to WHO under the owner's document-library rule, 2026-12-24); search returned cms.emergency.unhcr.org, which redirected (302, same domain) to this URL. Read in 4 fetches",
+     "url": "https://emergency.unhcr.org/sites/default/files/2024-01/CMR-IPV-protocols%20(humanitarian).pdf",
+     "quote": "Part 3, Step 5: \"should be started as soon as possible and up to 72 hours after possible exposure to HIV\"; \"The medication needs to be taken for 28 days, either once or twice daily depending on the regimen used.\" Annex 9: \"PEP for adults and adolescents over 10 years (over 30 kg)\"; table cells \"300 mg/300 mg 1 tablet once daily 28 days\" (the fetch tool named this row lamivudine plus tenofovir - name association is fetch-tool summary; MSF 2014 prints 'TDF*/3TC' with the same strength); \"Pregnancy is not a contraindication to PEP.\"; \"Dolutegravir 50 mg can be used once daily from 20 kg.\"; \"Duration for PEP for children: 28 days\". Child weight-band rows (zidovudine/lamivudine with lopinavir/ritonavir or dolutegravir) were NOT returned verbatim -> not drafted. [fetch-tool output: the drafter asked for short exact quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    },
+    {
+     "source": "MSF (Medecins Sans Frontieres), 'Medical protocol for sexual violence care' (2014), English, hosted on anesthesiologist.msf.org (MSF's own site). Read in 1 fetch",
+     "url": "https://anesthesiologist.msf.org/sites/default/files/imce/GAS/Gynecologue/164211%20En_Med%20Protocol%20Sex%20Violence_2014.pdf",
+     "quote": "\"PEP should be started at the earliest opportunity within the first 72 hours\"; \"PEP for 28 days\"; \"TDF*/3TC\", \"300 mg/300 mg 1 tablet x 1/day\", \"atazanavir/ritonavir\", \"300 mg/100 mg 1 tablet x 1/day\"; \"patients should ideally be re-tested after 3 months\". PEP in pregnancy: not printed in the part read. [fetch-tool output: the drafter asked for short exact quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    },
+    {
+     "source": "CDC HIV Nexus, 'Clinical Guidance for PEP' (cdc.gov). Read in 1 fetch; prints no mg doses (supports window, 28-day course, three drugs, pregnancy and testing only; no mg)",
+     "url": "https://www.cdc.gov/hivnexus/hcp/pep/index.html",
+     "quote": "\"Start PEP as soon as possible, ideally within 24 hours and no later than 72 hours after exposure.\" \"Prescribe a 28-day course of a three-drug antiretroviral regimen for all people starting PEP.\" Preferred: \"bictegravir (BIC)/emtricitabine (FTC)/tenofovir alafenamide (TAF)\"; \"dolutegravir (DTG)\" (mg doses NOT printed). \"The preferred PEP regimens remain the same during pregnancy.\" \"facilitates follow-up HIV testing at 4-6 weeks and 12 weeks.\" [fetch-tool output: the drafter asked for short exact quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    }
+   ],
+   "confirm_condition": {
+    "keywords": [
+     "within 72 hours",
+     "less than 72 hours",
+     "under 72 hours",
+     "within 72 h",
+     "within 3 days"
+    ],
+    "question": "This is HIV POST-EXPOSURE PROPHYLAXIS (PEP) only. WHO CMR 2020: 'should be started as soon as possible and up to 72 hours after possible exposure to HIV'; MSF 2014: 'within the first 72 hours'; CDC: 'ideally within 24 hours and no later than 72 hours after exposure'. Was the exposure less than 72 hours ago? If yes, call again with 'HIV PEP, within 72 hours' in the indication (or the entry id). If it is more than 72 hours, or the person already has HIV, this is NOT the dose: get help (treatment is a different plan).",
+    "requires_any_word": [
+     "pep",
+     "prophylaxis",
+     "post-exposure",
+     "postexposure",
+     "exposure",
+     "exposed",
+     "rape",
+     "assault"
+    ],
+    "excluded_if_any_word": [
+     "treatment",
+     "treat",
+     "treating",
+     "positive",
+     "prep"
+    ]
+   }
+  },
+  {
+   "dose_mg_per_kg": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": null,
+   "min_weight_kg": 20,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "contraindications": [],
+   "warnings": [
+    "Pregnancy: WHO CMR 2020 'Pregnancy is not a contraindication to PEP.'; CDC 'The preferred PEP regimens remain the same during pregnancy.'",
+    "HIV testing: CDC follow-up HIV testing at 4-6 weeks and 12 weeks; MSF 2014 re-test after 3 months (card H472 also carries the WHO 6-month test).",
+    "Backbone: adults/adolescents over 10 years and over 30 kg - tenofovir disoproxil fumarate/lamivudine 300/300 mg (see tenofovir_lamivudine_hiv_pep). 20 to 30 kg: WHO CMR child backbone (zidovudine/lamivudine by weight band) not drafted - GAP, get help."
+   ],
+   "seek_help": [
+    "Exposure more than 72 hours ago, or the person may already have HIV: not PEP - get help.",
+    "Child under 10 years or under 30 kg: WHO CMR Annex 9 uses weight-band child regimens (zidovudine/lamivudine with lopinavir/ritonavir or dolutegravir) - not drafted (not read verbatim): GAP, get help."
+   ],
+   "disagreements": [
+    "MSF 2014 uses atazanavir/ritonavir as the third drug instead (300/100 mg once daily); CDC lists dolutegravir among preferred regimens (no mg on the page read). Shown, not ranked."
+   ],
+   "alternative_doses": [],
+   "field_notes": [
+    "[drafter round 20a 2026-12-24] NEW from card H472. Single source for the 50 mg dose and the 20 kg limit (WHO CMR 2020 Annex 9) -> Provisional. CDC supports dolutegravir as a PEP drug, not the dose."
+   ],
+   "status": "Provisional",
+   "avoid_in_pregnancy": false,
+   "id": "dolutegravir_hiv_pep",
+   "name": "dolutegravir",
+   "alternative_names": [
+    "DTG",
+    "Tivicay"
+   ],
+   "route": "oral",
+   "indication": "HIV post-exposure prophylaxis (HIV PEP after rape or sexual assault or other exposure; only within 72 hours of exposure): third drug with a two-drug backbone, 20 kg and over",
+   "frequency": "once daily",
+   "doses_per_day": [
+    1,
+    1
+   ],
+   "fixed_dose": "Dolutegravir 50 mg once daily for 28 days, with the two-drug backbone (WHO CMR 2020 Annex 9: 'Dolutegravir 50 mg can be used once daily from 20 kg.'; 28 days).",
+   "duration": "28 days (WHO CMR 2020; CDC 28-day course)",
+   "strengths": [
+    "dolutegravir 50 mg tablet (WHO CMR)"
+   ],
+   "sources": [
+    {
+     "source": "WHO/UNFPA/UNHCR, 'Clinical management of rape and intimate partner violence survivors: developing protocols for use in humanitarian settings' (2020), copy hosted by UNHCR Emergency Handbook (credited to WHO under the owner's document-library rule, 2026-12-24); search returned cms.emergency.unhcr.org, which redirected (302, same domain) to this URL. Read in 4 fetches",
+     "url": "https://emergency.unhcr.org/sites/default/files/2024-01/CMR-IPV-protocols%20(humanitarian).pdf",
+     "quote": "Part 3, Step 5: \"should be started as soon as possible and up to 72 hours after possible exposure to HIV\"; \"The medication needs to be taken for 28 days, either once or twice daily depending on the regimen used.\" Annex 9: \"PEP for adults and adolescents over 10 years (over 30 kg)\"; table cells \"300 mg/300 mg 1 tablet once daily 28 days\" (the fetch tool named this row lamivudine plus tenofovir - name association is fetch-tool summary; MSF 2014 prints 'TDF*/3TC' with the same strength); \"Pregnancy is not a contraindication to PEP.\"; \"Dolutegravir 50 mg can be used once daily from 20 kg.\"; \"Duration for PEP for children: 28 days\". Child weight-band rows (zidovudine/lamivudine with lopinavir/ritonavir or dolutegravir) were NOT returned verbatim -> not drafted. [fetch-tool output: the drafter asked for short exact quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    },
+    {
+     "source": "CDC HIV Nexus, 'Clinical Guidance for PEP' (cdc.gov). Read in 1 fetch; prints no mg doses (supports window, 28-day course, three drugs, pregnancy and testing only; no mg)",
+     "url": "https://www.cdc.gov/hivnexus/hcp/pep/index.html",
+     "quote": "\"Start PEP as soon as possible, ideally within 24 hours and no later than 72 hours after exposure.\" \"Prescribe a 28-day course of a three-drug antiretroviral regimen for all people starting PEP.\" Preferred: \"bictegravir (BIC)/emtricitabine (FTC)/tenofovir alafenamide (TAF)\"; \"dolutegravir (DTG)\" (mg doses NOT printed). \"The preferred PEP regimens remain the same during pregnancy.\" \"facilitates follow-up HIV testing at 4-6 weeks and 12 weeks.\" [fetch-tool output: the drafter asked for short exact quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    }
+   ],
+   "confirm_condition": {
+    "keywords": [
+     "within 72 hours",
+     "less than 72 hours",
+     "under 72 hours",
+     "within 72 h",
+     "within 3 days"
+    ],
+    "question": "This is HIV POST-EXPOSURE PROPHYLAXIS (PEP) only. WHO CMR 2020: 'should be started as soon as possible and up to 72 hours after possible exposure to HIV'; MSF 2014: 'within the first 72 hours'; CDC: 'ideally within 24 hours and no later than 72 hours after exposure'. Was the exposure less than 72 hours ago? If yes, call again with 'HIV PEP, within 72 hours' in the indication (or the entry id). If it is more than 72 hours, or the person already has HIV, this is NOT the dose: get help (treatment is a different plan).",
+    "requires_any_word": [
+     "pep",
+     "prophylaxis",
+     "post-exposure",
+     "postexposure",
+     "exposure",
+     "exposed",
+     "rape",
+     "assault"
+    ],
+    "excluded_if_any_word": [
+     "treatment",
+     "treat",
+     "treating",
+     "positive",
+     "prep"
+    ]
+   }
+  },
+  {
+   "dose_mg_per_kg": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": null,
+   "max_age_years": 19.99,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "contraindications": [
+    "Severe allergic reaction (e.g. anaphylaxis) after a previous dose of any hepatitis B-containing vaccine, or to any vaccine component, including yeast (Engerix-B label)."
+   ],
+   "warnings": [
+    "Schedules differ (all shown): Engerix-B label 0, 1, 6 months (alternates '0, 1, 2, 12 months' and '0, 12, 24 months' for some age groups - read the label); WHO CMR 2020 1st dose at first visit, 2nd 1-2 months later (or at the 3-month visit), 3rd 4-6 months after the first; MSF 2014 accelerated: day 0, 7 days later, 4 weeks after dose 2, then 12 months after dose 3.",
+    "Started but incomplete: complete the series as scheduled; completed series: no need to re-vaccinate (WHO CMR 2020).",
+    "After sexual assault: 'A vaccine without hepatitis B immunoglobulin (HBIG) can be used.' (WHO CMR 2020). Card H472: CDC adds HBIG when the assailant is known HBsAg positive (not re-opened this round).",
+    "Give IM in the deltoid (WHO CMR; MSF 2014); not in the buttock/gluteal region (Engerix-B label).",
+    "Pregnancy (Engerix-B label): no adequate well-controlled US studies; available data do not suggest an increased risk of major birth defects and miscarriage.",
+    "Storage: 2-8 C; do not freeze; discard if frozen (Engerix-B label).",
+    "Volumes are for ENGERIX-B (10 mcg/0.5 mL, 20 mcg/1 mL). Other brands have different volumes - read that label."
+   ],
+   "seek_help": [
+    "Newborn (under 1 month): not covered here (drafter choice) - a baby of a mother with hepatitis B needs a birth plan this entry does not hold: get help."
+   ],
+   "disagreements": [
+    "Same use, different schedules: label 0-1-6 months; WHO CMR 0 / 1-2 months / 4-6 months after the first; MSF 2014 day 0 / day 7 / 4 weeks after dose 2 / 12 months after dose 3. Neither ranked: the label is the standard schedule; the MSF accelerated schedule gives the doses sooner and adds a fourth dose."
+   ],
+   "alternative_doses": [],
+   "field_notes": [
+    "[drafter round 20a 2026-12-24] NEW from card H472 'hepatitis B' / 'hep B check' / 'hep B schedules differ'. Volume single source (Engerix-B label) -> Provisional. newborn_ok false although the label covers 'birth': drafter choice for this exposure entry (no birth-dose plan or HBIG source opened); lead decides. max_age 19.99 = label 'birth through 19 years'."
+   ],
+   "status": "Provisional",
+   "avoid_in_pregnancy": false,
+   "id": "hepatitis_b_vaccine_under20",
+   "name": "hepatitis B vaccine",
+   "alternative_names": [
+    "Engerix-B",
+    "HepB vaccine",
+    "hep B vaccine",
+    "HBV vaccine"
+   ],
+   "route": "IM (deltoid; not gluteal)",
+   "indication": "hepatitis B vaccination (never vaccinated or incomplete series; e.g. after sexual assault or blood exposure): under 20 years, Engerix-B",
+   "frequency": "one dose per visit on the schedule",
+   "doses_per_day": [
+    1,
+    1
+   ],
+   "fixed_dose": "Engerix-B 0.5 mL (10 mcg) IM per dose; 3 doses on a 0-, 1-, 6-month schedule (label, birth through 19 years). WHO CMR and MSF 2014 schedules: see warnings.",
+   "duration": "3-dose series (label); MSF 2014 4 doses (accelerated)",
+   "strengths": [
+    "Engerix-B 10 mcg/0.5 mL prefilled syringe (label)"
+   ],
+   "sources": [
+    {
+     "source": "DailyMed (US NLM), ENGERIX-B hepatitis B vaccine (recombinant) label, GlaxoSmithKline, 'Revised: 5/2026'. Read in 1 fetch",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ec65f7e-4aa2-4b41-b578-885ea59d6e9d",
+     "quote": "Birth through 19 years: \"A series of 3 doses (0.5 mL each) on a 0-, 1-, 6-month schedule.\" \"0.5 mL (10 mcg) prefilled TIP-LOK syringes\". Adults 20 and older: \"A series of 3 doses (1 mL each) on a 0-, 1-, 6-month schedule.\" \"1 mL (20 mcg) single-dose vials and prefilled TIP-LOK syringes\". Alternate schedules printed: \"0, 1, 2, 12 months\"; \"0, 12, 24 months\" (age groups not quoted verbatim); \"an additional dose at 12 months is recommended for prolonged maintenance of protective titers.\" \"Administer ENGERIX-B intramuscularly.\" \"ENGERIX-B should not be administered in the gluteal region.\" Contraindication: \"Severe allergic reaction (e.g., anaphylaxis)\" after \"a previous dose of any hepatitis B-containing vaccine,\" or to \"any component of ENGERIX-B, including yeast.\" Pregnancy: \"There are no adequate and well-controlled studies of ENGERIX-B in pregnant women in the U.S.\" \"Available data do not suggest an increased risk of major birth defects and miscarriage.\" \"Store refrigerated between 2 and 8 C (36 and 46 F).\" \"Do not freeze; discard if product has been frozen.\" No 0-7-21-day schedule on the page. [fetch-tool output: the drafter asked for short exact quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    },
+    {
+     "source": "WHO/UNFPA/UNHCR, 'Clinical management of rape and intimate partner violence survivors: developing protocols for use in humanitarian settings' (2020), copy hosted by UNHCR Emergency Handbook (credited to WHO under the owner's document-library rule, 2026-12-24); search returned cms.emergency.unhcr.org, which redirected (302, same domain) to this URL. Read in 4 fetches (schedule only; no volume)",
+     "url": "https://emergency.unhcr.org/sites/default/files/2024-01/CMR-IPV-protocols%20(humanitarian).pdf",
+     "quote": "Part 3, Step 5 'Prevent hepatitis B' and Table 3.3: \"Give the vaccine intramuscularly in the deltoid region of the arm.\" \"A vaccine without hepatitis B immunoglobulin (HBIG) can be used.\" \"1st dose of vaccine: at first visit\"; \"2nd dose: 1-2 months after the first dose (or at the 3-month follow-up visit* if not done earlier)\"; \"3rd dose: 4-6 months after the first dose\"; started but incomplete: \"Complete the series as scheduled\"; \"Yes, completed series of hepatitis B vaccinations\" -> \"No need to re-vaccinate\". Dose volume: not printed. [fetch-tool output: the drafter asked for short exact quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    },
+    {
+     "source": "MSF (Medecins Sans Frontieres), 'Medical protocol for sexual violence care' (2014), English, hosted on anesthesiologist.msf.org (MSF's own site). Read in 1 fetch (schedule only; no volume)",
+     "url": "https://anesthesiologist.msf.org/sites/default/files/imce/GAS/Gynecologue/164211%20En_Med%20Protocol%20Sex%20Violence_2014.pdf",
+     "quote": "\"HBs1 Day 0\", \"HBs2 7 days after HBs1\", \"HBs3 4 weeks after HBs2\", \"HBs4 12 months after HBs3\"; \"IM injection\" into the deltoid (adults and older children - tool paraphrase). Volume: not printed. [fetch-tool output: the drafter asked for short exact quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "dose_mg_per_kg": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 20,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "contraindications": [
+    "Severe allergic reaction (e.g. anaphylaxis) after a previous dose of any hepatitis B-containing vaccine, or to any vaccine component, including yeast (Engerix-B label)."
+   ],
+   "warnings": [
+    "Schedules differ (all shown): Engerix-B label 0, 1, 6 months (alternates '0, 1, 2, 12 months' and '0, 12, 24 months' for some age groups - read the label); WHO CMR 2020 1st dose at first visit, 2nd 1-2 months later (or at the 3-month visit), 3rd 4-6 months after the first; MSF 2014 accelerated: day 0, 7 days later, 4 weeks after dose 2, then 12 months after dose 3.",
+    "Started but incomplete: complete the series as scheduled; completed series: no need to re-vaccinate (WHO CMR 2020).",
+    "After sexual assault: 'A vaccine without hepatitis B immunoglobulin (HBIG) can be used.' (WHO CMR 2020). Card H472: CDC adds HBIG when the assailant is known HBsAg positive (not re-opened this round).",
+    "Give IM in the deltoid (WHO CMR; MSF 2014); not in the buttock/gluteal region (Engerix-B label).",
+    "Pregnancy (Engerix-B label): no adequate well-controlled US studies; available data do not suggest an increased risk of major birth defects and miscarriage.",
+    "Storage: 2-8 C; do not freeze; discard if frozen (Engerix-B label).",
+    "Volumes are for ENGERIX-B (10 mcg/0.5 mL, 20 mcg/1 mL). Other brands have different volumes - read that label."
+   ],
+   "seek_help": [],
+   "disagreements": [
+    "Same use, different schedules: label 0-1-6 months; WHO CMR 0 / 1-2 months / 4-6 months after the first; MSF 2014 day 0 / day 7 / 4 weeks after dose 2 / 12 months after dose 3. Neither ranked: the label is the standard schedule; the MSF accelerated schedule gives the doses sooner and adds a fourth dose."
+   ],
+   "alternative_doses": [],
+   "field_notes": [
+    "[drafter round 20a 2026-12-24] NEW from card H472. Volume single source (Engerix-B label) -> Provisional. min_age 20 = label 'Adults 20 and older'."
+   ],
+   "status": "Provisional",
+   "avoid_in_pregnancy": false,
+   "id": "hepatitis_b_vaccine_20plus",
+   "name": "hepatitis B vaccine",
+   "alternative_names": [
+    "Engerix-B",
+    "HepB vaccine",
+    "hep B vaccine",
+    "HBV vaccine"
+   ],
+   "route": "IM (deltoid; not gluteal)",
+   "indication": "hepatitis B vaccination (never vaccinated or incomplete series; e.g. after sexual assault or blood exposure): 20 years and over, Engerix-B",
+   "frequency": "one dose per visit on the schedule",
+   "doses_per_day": [
+    1,
+    1
+   ],
+   "fixed_dose": "Engerix-B 1 mL (20 mcg) IM per dose; 3 doses on a 0-, 1-, 6-month schedule (label, adults 20 and older). WHO CMR and MSF 2014 schedules: see warnings.",
+   "duration": "3-dose series (label); MSF 2014 4 doses (accelerated)",
+   "strengths": [
+    "Engerix-B 20 mcg/1 mL vial or prefilled syringe (label)"
+   ],
+   "sources": [
+    {
+     "source": "DailyMed (US NLM), ENGERIX-B hepatitis B vaccine (recombinant) label, GlaxoSmithKline, 'Revised: 5/2026'. Read in 1 fetch",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ec65f7e-4aa2-4b41-b578-885ea59d6e9d",
+     "quote": "Birth through 19 years: \"A series of 3 doses (0.5 mL each) on a 0-, 1-, 6-month schedule.\" \"0.5 mL (10 mcg) prefilled TIP-LOK syringes\". Adults 20 and older: \"A series of 3 doses (1 mL each) on a 0-, 1-, 6-month schedule.\" \"1 mL (20 mcg) single-dose vials and prefilled TIP-LOK syringes\". Alternate schedules printed: \"0, 1, 2, 12 months\"; \"0, 12, 24 months\" (age groups not quoted verbatim); \"an additional dose at 12 months is recommended for prolonged maintenance of protective titers.\" \"Administer ENGERIX-B intramuscularly.\" \"ENGERIX-B should not be administered in the gluteal region.\" Contraindication: \"Severe allergic reaction (e.g., anaphylaxis)\" after \"a previous dose of any hepatitis B-containing vaccine,\" or to \"any component of ENGERIX-B, including yeast.\" Pregnancy: \"There are no adequate and well-controlled studies of ENGERIX-B in pregnant women in the U.S.\" \"Available data do not suggest an increased risk of major birth defects and miscarriage.\" \"Store refrigerated between 2 and 8 C (36 and 46 F).\" \"Do not freeze; discard if product has been frozen.\" No 0-7-21-day schedule on the page. [fetch-tool output: the drafter asked for short exact quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    },
+    {
+     "source": "WHO/UNFPA/UNHCR, 'Clinical management of rape and intimate partner violence survivors: developing protocols for use in humanitarian settings' (2020), copy hosted by UNHCR Emergency Handbook (credited to WHO under the owner's document-library rule, 2026-12-24); search returned cms.emergency.unhcr.org, which redirected (302, same domain) to this URL. Read in 4 fetches (schedule only; no volume)",
+     "url": "https://emergency.unhcr.org/sites/default/files/2024-01/CMR-IPV-protocols%20(humanitarian).pdf",
+     "quote": "Part 3, Step 5 'Prevent hepatitis B' and Table 3.3: \"Give the vaccine intramuscularly in the deltoid region of the arm.\" \"A vaccine without hepatitis B immunoglobulin (HBIG) can be used.\" \"1st dose of vaccine: at first visit\"; \"2nd dose: 1-2 months after the first dose (or at the 3-month follow-up visit* if not done earlier)\"; \"3rd dose: 4-6 months after the first dose\"; started but incomplete: \"Complete the series as scheduled\"; \"Yes, completed series of hepatitis B vaccinations\" -> \"No need to re-vaccinate\". Dose volume: not printed. [fetch-tool output: the drafter asked for short exact quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    },
+    {
+     "source": "MSF (Medecins Sans Frontieres), 'Medical protocol for sexual violence care' (2014), English, hosted on anesthesiologist.msf.org (MSF's own site). Read in 1 fetch (schedule only; no volume)",
+     "url": "https://anesthesiologist.msf.org/sites/default/files/imce/GAS/Gynecologue/164211%20En_Med%20Protocol%20Sex%20Violence_2014.pdf",
+     "quote": "\"HBs1 Day 0\", \"HBs2 7 days after HBs1\", \"HBs3 4 weeks after HBs2\", \"HBs4 12 months after HBs3\"; \"IM injection\" into the deltoid (adults and older children - tool paraphrase). Volume: not printed. [fetch-tool output: the drafter asked for short exact quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "dose_mg_per_kg": null,
+   "max_single_dose_mg": null,
+   "max_daily_mg": null,
+   "max_daily_mg_per_kg": null,
+   "min_age_years": 18,
+   "max_age_years": null,
+   "min_weight_kg": null,
+   "max_weight_kg": null,
+   "newborn_ok": false,
+   "adult_dose_mg": null,
+   "adult_dose": null,
+   "contraindications": [],
+   "warnings": [
+    "Vomiting or diarrhoea within 30 minutes of a dose: 'You will need to take another dose of your steroids straight away.' (UHS NHS).",
+    "Minor dental procedure: 'take an additional 5mg prednisolone or 20mg hydrocortisone one hour before your procedure.' (UHS NHS).",
+    "Steroid emergency card for regular oral steroids at '40mg prednisolone or more' (also '120mg hydrocortisone or more', '4mg dexamethasone or more') (UHS NHS).",
+    "Adrenal crisis signs: dizziness or light-headedness, confusion or drowsiness, low blood pressure; usually treated with steroid injections (usually hydrocortisone) (UHS NHS). Injection dose: see hydrocortisone_severe_allergic_adult only if a clinician directs - the leaflet prints no injection dose.",
+    "Usual dose 10 mg or more, hydrocortisone or dexamethasone users: rows not read verbatim - GAP."
+   ],
+   "seek_help": [
+    "Continuing mild vomiting or diarrhoea: seek medical advice (UHS: NHS 111).",
+    "Severe vomiting or diarrhoea: emergency care (UHS: call 999 or go to the emergency department).",
+    "Signs of adrenal crisis (dizziness, confusion or drowsiness, low blood pressure): emergency."
+   ],
+   "disagreements": [],
+   "alternative_doses": [],
+   "field_notes": [
+    "[drafter round 20a 2026-12-24] NEW from card H464 'steroid sick days' (vomiting re-dose; fever/injury increases were a GAP). Single source -> Provisional. min_age 18 is CHOSEN (the leaflet is an adult hospital leaflet and prints no age; child sick-day rules differ by source, none opened) - owner/lead decide. The row label 'under 10mg' was given by the fetch tool beside the verbatim cell; vetters must re-open and read the table, and add the other rows if verbatim."
+   ],
+   "status": "Provisional",
+   "avoid_in_pregnancy": false,
+   "id": "prednisolone_sick_day_under10mg",
+   "name": "prednisolone",
+   "alternative_names": [
+    "prednisolone sick day",
+    "steroid sick day rules"
+   ],
+   "route": "oral",
+   "indication": "steroid sick-day rules (unwell while on regular daily prednisolone; usual daily dose under 10 mg; e.g. steroid emergency card): adult",
+   "frequency": "twice daily (morning and evening)",
+   "doses_per_day": [
+    2,
+    2
+   ],
+   "fixed_dose": "Usual prednisolone dose under 10 mg a day: 'Take 5mg twice daily (morning and evening).' until better, then back to the usual dose (UHS NHS leaflet). Vomited or diarrhoea within 30 minutes of a dose: take another dose straight away.",
+   "duration": "until recovered from the illness, then the usual dose (UHS NHS)",
+   "strengths": [
+    "prednisolone 5 mg tablet (implied by '5mg'; drafter note - strength list not read)"
+   ],
+   "sources": [
+    {
+     "source": "University Hospital Southampton NHS FT, 'Your steroid medication and emergency card' (leaflet 3997, 'Version 1. Published October 2025. Due for review October 2028.'). Read in 2 fetches",
+     "url": "https://www.uhs.nhs.uk/Media/UHS-website-2019/Patientinformation/Medicinestherapiesandanaesthetics/Your-steroid-medication-and-emergency-card-3997-PIL.pdf",
+     "quote": "\"Increase your steroid dose as per the steroid dosage guidance in the table below until you feel better.\" Table row (prednisolone, usual dose under 10mg - row label as given by the tool): \"Take 5mg twice daily (morning and evening).\" \"If you vomit or have diarrhoea within 30 minutes of taking your steroid medication\" ... \"You will need to take another dose of your steroids straight away.\" \"If you continue to experience mild vomiting or diarrhoea, you should seek medical advice from NHS 111.\" \"If the vomiting or diarrhoea is severe, you should call 999 or go to your nearest emergency department.\" \"You can return to your usual steroid dose once you have recovered from your illness\". Dental: \"take an additional 5mg prednisolone or 20mg hydrocortisone one hour before your procedure.\" Crisis signs: \"dizziness or light-headedness\", \"confusion or drowsiness\", \"low blood pressure\"; crisis \"usually treated with steroid injections (usually hydrocortisone).\" Card threshold for regular steroids: \"40mg prednisolone or more\" (also \"120mg hydrocortisone or more\", \"4mg dexamethasone or more\"). Other table rows (prednisolone 10 mg or more, hydrocortisone, dexamethasone) and the illness list for the table were returned ONLY as paraphrase -> not used. [fetch-tool output: the drafter asked for short exact quotes; the fetch tool returns a model answer, not raw page text - vetters re-open]",
+     "tier": 1,
+     "date": "2026-12-24"
+    }
+   ],
+   "confirm_condition": {
+    "keywords": [
+     "under 10 mg",
+     "under 10mg",
+     "less than 10 mg",
+     "below 10 mg"
+    ],
+    "question": "STEROID SICK-DAY RULE for someone on REGULAR daily prednisolone who is unwell. UHS NHS leaflet (Oct 2025): 'Increase your steroid dose as per the steroid dosage guidance in the table below until you feel better.' This entry holds ONLY the table row for a usual dose UNDER 10 mg a day. Rows for 10 mg or more, hydrocortisone and dexamethasone were not read verbatim: GAP - use the person's own steroid plan or get help. Is the usual daily prednisolone dose under 10 mg? If yes, call again with 'steroid sick day, usual dose under 10 mg' in the indication (or the entry id). An existing steroid management plan from the person's doctor comes first.",
+    "requires_any_word": [
+     "sick",
+     "unwell",
+     "ill",
+     "illness",
+     "fever",
+     "vomiting",
+     "diarrhoea",
+     "diarrhea",
+     "injury",
+     "infection"
+    ],
+    "excluded_if_any_word": [
+     "hydrocortisone",
+     "dexamethasone",
+     "asthma",
+     "croup"
+    ]
+   }
+  }
+ ]
+}
