@@ -90,3 +90,4 @@
 - R17 second vets done: B (05577a3: H729 H730 H733), C (400c349: H737 H738 H739). Running: A (H709 H707 H713 H715 H718), D (H700 H703 H704 H710 H722 H723). First vet a (H692-H698) waiting on owner permission prompt.
 - R18 writers launched: G1 H741-H747, G2 H748-H754 (cards/batchR18/). Remaining R18 groups: H755-H761, H762-H768, H769-H775, H776-H782, H783-H788.
 - Still to second-vet after first vet a: H693 H694 H695 H696 (likely).
+- Carry add-lye-to-water (Illinois DRS, Arizona RLSS pages, now on H722 [3][4]) to H601 in the next re-pass.
