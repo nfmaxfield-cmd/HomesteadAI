@@ -171,3 +171,7 @@
 - Confirm use-text bypass FIXED (4800e6a): own use text no longer counts as confirmation; 66 calls dose->confirm, all intended; 84 tests pass.
 - Re-pass 5H done (752160a: H444 -> Provisional). H433 still unsourced.
 - Known calculator limits (fail safe): nifedipine HAPE prevention confirms only by id or part of its indication; extra words after full indication match nothing.
+
+## State 2026-12-24 ~06:35 (lead, upkeep check-in)
+- Re-pass 5I done (2e7d045, d8c382d): H433 and H335 -> Provisional. nc.gov and awc.org added to approval box (H335 stairs/nailing/bracing/design values).
+- Upkeep: lint 0 errors; 84 tests pass; 30 cards Unverified library-wide. Remaining work waits on owner decisions/approvals. Check-ins are upkeep-only until the owner replies.
