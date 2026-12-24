@@ -242,3 +242,7 @@
 - Round 21 drafted (6bfc6c3, staging): zinc edge, oxytocin PPH min age, benzylpenicillin wound gate, EC main use, bool weight guard. 529 tests.
 - Lead leanings sent to vets: no hard under-12 refusal for oxytocin PPH (review 20b min-age-12 entries too); fix zinc edge in code (exclusive "under X" bound) instead of 0.499; fix bool on SDK path and age_years.
 - Running: round 21 vets A and B. Then merger.
+
+## 2026-12-24 ~13:48 check-in
+- Round 21 vet A done (9b782c3): merge c1/c2, d1, e; drop a1, b1, b2. Fix age-band edges in code (max_age_exclusive; ~100 band gaps across the table); EC lead with 3 mg when an enzyme inducer is named; age display 4 sig figs under 1 y. Later set round: pelvic-infection antibiotics under-12 refusal; prophylaxis main-use widening.
+- Running: round 21 vet B.
